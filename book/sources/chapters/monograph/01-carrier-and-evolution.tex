@@ -197,7 +197,7 @@
     i\,(\partial_t z_c)\,z_c^* \;=\; \underbrace{-\mu^2\,\partial_t\varphi_c}_{\text{чётный канал фазы }\mathcal{C}_3} \;+\; i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{нечётный канал потока }\mathcal{S}_3} \;=\; -\gamma\Bigl(\bigl(\mathcal{Z}_{\mathrm{real},c} - |O_2(3)|\,Q_\square\,\mu^2\bigr) + i\,\mathcal{Z}_{\mathrm{imag},c}\Bigr).
   \end{equation}
   Из~\eqref{eq:mono-holonomy-polar-split} следует, что чётный дефицит голономии $\delta\mathcal{Z}_{\mathrm{real},c} = Q_\square\mu(\mathbf{x})\Sigma_\mu(\mathbf{x}) - \mathcal{Z}_{\mathrm{real},c}$ управляет частотой вращения фазы $\varphi_c$, а нечётная голономия $\mathcal{Z}_{\mathrm{imag},c}$ задаёт дивергенцию антисимметричного рёберного потока $J_c(\mathbf{x}\to\mathbf{y}) = -J_c(\mathbf{y}\to\mathbf{x})$ с тождественно нулевым глобальным источником $\sum_{\mathbf{x}}\mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) \equiv 0$.
-\item \textbf{Единые естественные координаты и единственная механическая шкала ячейки:}
+\item \textbf{Единые естественные координаты, единственная механическая шкала ячейки и проектор перевода в единицы СИ ($\pi_{\mathcal{M}\to\mathrm{SI}}$):}
   таким образом, естественный набор координат ДКМ на носителе~$\mathcal{M}$ состоит из дискретных координат узла и такта $(\mathbf{x}, t) \in \mathbb{Z}^3 \times \mathbb{Z}$ (с тремя плоскостями углов Эйлера $(xy, xz, yz)$ на $O_2(3)$ и элементарными шагами $dh = 1,\ dt = 1,\ dV = \kappa_{\mathrm{geom}}\,dh^3$) и полярных регистров ячейки $(\mu, \varphi_0, \varphi_1) \in \{1,\dots,64\}\times\mathbb{Z}_{512}^2$ на единственной естественной механической шкале ($dh = 1,\ dt = 1,\ s_0 = 1/2$):
   \begin{equation}
     \label{eq:mono-natural-scale-ladder}
@@ -207,6 +207,13 @@
     p_0 = \frac{s_0}{dh} = \frac{1}{2}, \quad
     F_0 = \frac{s_0}{dh\cdot dt} = \frac{1}{2}, \quad
     m_{\mathrm{arg}} = \frac{2 s_0\,dt}{dh^2} = 1.
+  \end{equation}
+  Все теоремы монографии формулируются исключительно в этих безразмерных координатах, а перевод безразмерных инвариантов в конвенциональные единицы СИ (`м`, `с`, `эВ`, `нм`, `мкм`) осуществляется в одном месте --- при проекции $\pi_{\mathcal{M}\to\mathrm{SI}}$ через три эталона ($\hbar = 2 s_0$, $c = \kappa_{\mathrm{geom}} dh / dt$ при $dh \leftrightarrow \ell_{\mathrm{P}},\ dt \leftrightarrow h_T = \kappa_{\mathrm{geom}} t_{\mathrm{P}}$ и $E_0 = s_0 / dt$, где дискретному фазовому вычету $r_{\mathcal{M}} = \Delta\varphi_{\mathrm{disc}}(3)/\phaseRingCount(3) = 41/512 \approx 0{,}080078$ в сферическом пределе $\mathcal{T}$-слоя отвечает телесный фактор $1/(4\pi) \approx 0{,}079577$ с боровским радиусом $a_0 = \hbar / (m_e c \alpha_{\mathrm{fs}}) \approx 0{,}529177\times 10^{-10}\text{ м}$ и ридберговской энергией $\mathrm{BE}_{\mathrm{H}} = \frac{1}{2}\alpha_{\mathrm{fs}}^2 m_e c^2 \approx 13{,}6057\text{ эВ}$). В частности, приведённый шаг фотона $\bar{\lambda}(E) := s_0 c / E$ в единицах боровского масштаба $\bar{\lambda}_0 := a_0\alpha_{\mathrm{fs}}^{-1} \approx 7{,}25163\text{ нм}$ является чисто алгебраическим и не содержит~$\pi$ ($\widehat{\Lambda}_{\mathrm{Ly}} := \bar{\lambda}_{\mathrm{Ly}} / (a_0\alpha_{\mathrm{fs}}^{-1}) = d - 1 = 2$), а переход к циклической длине волны полного фазового оборота в лабораторном $\mathcal{T}$-спектрографе умножает $\bar{\lambda}$ на $2\pi$:
+  \begin{equation}
+    \label{eq:mono-si-wavelength-bridge}
+    \lambda_{\mathrm{SI}}(\widehat{\Lambda}) \;=\; 2\pi\,\bar{\lambda} \;=\; \widehat{\Lambda}\cdot\bigl(2\pi\,a_0\,\alpha_{\mathrm{fs}}^{-1}\bigr),
+    \qquad
+    2\pi\,a_0\,\alpha_{\mathrm{fs}}^{-1} \;=\; \frac{1}{2 R_\infty} \;\approx\; 45{,}56335\text{ нм}.
   \end{equation}
 \end{itemize}
 В этих естественных полярных координатах двухшаговый оператор эволюции $\mathcal{G}_3$ (\texttt{fieldStepOp 3} в модуле \texttt{lean/\allowbreak MtCarrier/\allowbreak WorldTrajectory.lean}) действует на пятёрку целочисленных полей:
