@@ -5,6 +5,7 @@
 -- 4. Converts theorem/lemma/proposition/corollary/definition/remark/proof/abstract Divs into MkDocs Material admonitions.
 -- 5. When `split_out_dir` metadata is passed (`-M split_out_dir=...`), writes each top-level chapter (`Header(1, ...)`) to `ch01.md`, `ch02.md`, ...
 
+local MD_FORMAT = "markdown-raw_attribute-smart-multiline_tables-simple_tables-grid_tables"
 local gls_symbols = {}
 local current_ch = 0
 local current_sec = 0
@@ -181,6 +182,24 @@ local function resolve_ref_id(ref_id)
   return pandoc.Link({ pandoc.Str(info.text) }, target_url)
 end
 
+local function pass2_cite(el)
+  local parts = pandoc.List()
+  parts:insert(pandoc.Str("["))
+  for i, c in ipairs(el.citations) do
+    if i > 1 then
+      parts:insert(pandoc.Str(", "))
+    end
+    local target = labels["bib:" .. c.id] and ("#bib:" .. c.id) or nil
+    if target then
+      parts:insert(pandoc.Link({ pandoc.Str(c.id) }, target))
+    else
+      parts:insert(pandoc.Str(c.id))
+    end
+  end
+  parts:insert(pandoc.Str("]"))
+  return parts
+end
+
 local function pass2_link(el)
   local ref_id = el.attributes and el.attributes["reference"]
   if ref_id and ref_id ~= "" then
@@ -202,11 +221,17 @@ local function pass2_link(el)
 end
 
 local function pass2_table(el)
-  if el.identifier and el.identifier ~= "" then
-    local anchor = pandoc.RawBlock("markdown", string.format('<a id="%s"></a>', el.identifier))
+  local id_attr = el.identifier
+  el = el:walk({
+    LineBreak = function()
+      return pandoc.RawInline("html", "<br>")
+    end,
+  })
+  if id_attr and id_attr ~= "" then
+    local anchor = pandoc.RawBlock("markdown", string.format('<a id="%s"></a>', id_attr))
     return { anchor, el }
   end
-  return nil
+  return el
 end
 
 local function strip_outer_emph(blocks)
@@ -269,30 +294,95 @@ local function pass2_div(el)
   elseif classes:includes("abstract") then
     adm_kind = "abstract"
     default_title = "Аннотация / Abstract"
+  elseif classes:includes("thebibliography") then
+    local items = pandoc.List()
+    for _, blk in ipairs(el.content) do
+      if blk.t == "Para" or blk.t == "Plain" then
+        local inlines = blk.content
+        local cur = pandoc.List()
+        for idx, inl in ipairs(inlines) do
+          if idx == 1 and inl.t == "Span" then
+            -- skip the {9} width argument of \begin{thebibliography}{9}
+          elseif inl.t == "SoftBreak" or inl.t == "LineBreak" then
+            if #cur > 0 then
+              items:insert({ pandoc.Plain(cur) })
+              cur = pandoc.List()
+            end
+          else
+            cur:insert(inl)
+          end
+        end
+        if #cur > 0 then
+          items:insert({ pandoc.Plain(cur) })
+        end
+      end
+    end
+    return {
+      pandoc.Header(2, { pandoc.Str("Литература / References") }),
+      pandoc.OrderedList(items),
+    }
+  elseif classes:includes("center") or classes:includes("description") then
+    return el.content
+  elseif classes:includes("refsection") then
+    return {}
   end
 
   if not adm_kind then
     return nil
   end
 
-  local clean_blocks = strip_outer_emph(el.content)
-  clean_blocks = pandoc.Pandoc(clean_blocks):walk({
+  local raw_blocks = pandoc.Pandoc(el.content):walk({
+    Cite = pass2_cite,
     Link = pass2_link,
     Span = pass2_span,
     Str = process_str,
   }).blocks
 
   local header_title = default_title
-  if #clean_blocks > 0 and (clean_blocks[1].t == "Para" or clean_blocks[1].t == "Plain") then
-    local first_inlines = clean_blocks[1].content
+  if #raw_blocks > 0 and (raw_blocks[1].t == "Para" or raw_blocks[1].t == "Plain") then
+    local first_inlines = raw_blocks[1].content
     if #first_inlines >= 1 and first_inlines[1].t == "Strong" then
-      local strong_txt = pandoc.utils.stringify(first_inlines[1])
-      if strong_txt ~= "" then
-        header_title = strong_txt
-        table.remove(first_inlines, 1)
+      local title_inlines = pandoc.List()
+      title_inlines:extend(first_inlines[1].content)
+      table.remove(first_inlines, 1)
+
+      if not (classes:includes("definition") or classes:includes("axiom") or classes:includes("remark")) then
+        -- Theorem/Lemma/Proposition/Corollary: body is wrapped in Emph, so any inlines before Emph belong to the optional [Title]
+        while #first_inlines >= 1 and first_inlines[1].t ~= "Emph" do
+          local inl = table.remove(first_inlines, 1)
+          title_inlines:insert(inl)
+        end
+      else
+        -- Definition/Axiom/Remark: body is plain text; if an optional [Title] is present, it starts with "(" right after Strong
         if #first_inlines >= 1 and first_inlines[1].t == "Space" then
           table.remove(first_inlines, 1)
         end
+        if #first_inlines >= 1 and first_inlines[1].t == "Str" and first_inlines[1].text:match("^%(") then
+          title_inlines:insert(pandoc.Space())
+          local depth = 0
+          while #first_inlines >= 1 do
+            local inl = table.remove(first_inlines, 1)
+            local s = pandoc.utils.stringify(inl)
+            for _ in s:gmatch("%(") do depth = depth + 1 end
+            for _ in s:gmatch("%)") do depth = depth - 1 end
+            if depth <= 0 and inl.t == "Str" and inl.text:match("%)%.$") then
+              inl.text = inl.text:gsub("%.$", "")
+              title_inlines:insert(inl)
+              break
+            end
+            title_inlines:insert(inl)
+            if depth <= 0 then break end
+          end
+          if #first_inlines >= 1 and first_inlines[1].t == "Space" then
+            table.remove(first_inlines, 1)
+          end
+        end
+      end
+
+      local title_md = pandoc.write(pandoc.Pandoc({ pandoc.Plain(title_inlines) }), MD_FORMAT, { wrap_text = "wrap-none" })
+      title_md = title_md:gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", ""):gsub("%.$", "")
+      if title_md ~= "" then
+        header_title = title_md
       end
     elseif classes:includes("proof") and #first_inlines >= 1 then
       local first_txt = pandoc.utils.stringify(first_inlines[1])
@@ -305,12 +395,14 @@ local function pass2_div(el)
     end
   end
 
+  local clean_blocks = strip_outer_emph(raw_blocks)
+
   local id_anchor = ""
   if el.identifier and el.identifier ~= "" then
     id_anchor = string.format('<a id="%s"></a>\n', el.identifier)
   end
 
-  local body_md = pandoc.write(pandoc.Pandoc(clean_blocks), "markdown-raw_attribute", { wrap_text = "wrap-none" })
+  local body_md = pandoc.write(pandoc.Pandoc(clean_blocks), MD_FORMAT, { wrap_text = "wrap-none" })
   local indented_lines = {}
   for line in (body_md .. "\n"):gmatch("(.-)\n") do
     if line:match("^%s*$") then
@@ -388,12 +480,13 @@ function Pandoc(doc)
     for ch_idx, ch_blocks in ipairs(chapters) do
       active_ch = ch_idx
       local ch_doc = pandoc.Pandoc(ch_blocks):walk({
+        Cite = pass2_cite,
         Link = pass2_link,
         Span = pass2_span,
         Table = pass2_table,
         Div = pass2_div,
       })
-      local ch_md = pandoc.write(ch_doc, "markdown-raw_attribute", { wrap_text = "wrap-none" })
+      local ch_md = pandoc.write(ch_doc, MD_FORMAT, { wrap_text = "wrap-none" })
       local out_path = string.format("%s/ch%02d.md", split_out_dir, ch_idx)
       local f = assert(io.open(out_path, "w"))
       f:write(ch_md)
@@ -403,6 +496,7 @@ function Pandoc(doc)
   else
     active_ch = 1
     doc = doc:walk({
+      Cite = pass2_cite,
       Link = pass2_link,
       Span = pass2_span,
       Table = pass2_table,
@@ -416,8 +510,8 @@ function Pandoc(doc)
       prefix_blocks:insert(pandoc.Header(1, title_inlines))
     end
     if doc.meta.abstract then
-      local abs_doc = pandoc.Pandoc(doc.meta.abstract):walk({ Str = process_str, Math = pass1_math, Link = pass2_link })
-      local abs_md = pandoc.write(abs_doc, "markdown-raw_attribute", { wrap_text = "wrap-none" })
+      local abs_doc = pandoc.Pandoc(doc.meta.abstract):walk({ Str = process_str, Math = pass1_math, Cite = pass2_cite, Link = pass2_link })
+      local abs_md = pandoc.write(abs_doc, MD_FORMAT, { wrap_text = "wrap-none" })
       local indented = {}
       for line in (abs_md .. "\n"):gmatch("(.-)\n") do
         if line:match("^%s*$") then

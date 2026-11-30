@@ -29,6 +29,8 @@
 \newcommand{\proves}[1]{}
 \newcommand{\resizebox}[3]{#3}
 \renewcommand{\part}[1]{}
+\newenvironment{thebibliography}[1]{\section*{Литература / References}\begin{itemize}}{\end{itemize}}
+\renewcommand{\bibitem}[1]{\item \textbf{[#1]}\label{bib:#1}}
 \newenvironment{deadend}[1]{\par\textbf{Тупик:} \textit{#1}\par}{}
 
 \input{glossary/proof-phrases.tex}

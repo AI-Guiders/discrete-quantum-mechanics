@@ -2,7 +2,7 @@
 
 !!! abstract "Аннотация / Abstract"
 
-    In this first paper of the series, we construct an exact, pole-free projective difference, variational, and integral calculus in homogeneous coordinates over the number fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$, parameterized by a cyclic phase ring $\mathbb{Z}_{4Q}$. In classical analysis, the universal trigonometric substitution of Weierstrass exhibits a pole at the half-turn angle, whereas in piecewise-linear $L^1$ trigonometry the derivatives break down at the four vertices of the diamond and direct multiplication of residues modulo composite $4Q$ possesses zero divisors. We prove that representing the discrete Euler exponential on the closed $L^1$-diamond and lifting it via the homogeneous Weierstrass map into projective coordinates over $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$ resolves both obstacles simultaneously: the Weierstrass denominator is strictly positive across all phases and bounded away from zero, while the one-step difference Wronskian is identically equal to the quarter-period $Q$ at every point of the ring, including the four diamond corners. On this foundation, we construct an inductive tower of higher difference derivatives $D^n f$ of all orders $n \in \mathbb{N}$ with strictly positive denominators (the discrete algebraic counterpart of pole-free infinite differentiability), an exact remainder-free Taylor--Newton expansion, and a variational Euler--Lagrange derivative on composite trajectory monoids. As direct consequences, we obtain closed-form integer evaluations of the discrete ring sums (integrals) of Fresnel, Jacobi, Dirichlet, Parseval, and Bessel type on $\mathbb{Z}_{512}$, together with an exact $13$-point three-dimensional Simpson cubature rule on the cuboctahedron $O_2(3)$ of radius $\sqrt{2} \in \mathbb{Q}(\sqrt{2})$. All definitions and theorems are formally verified in the **Lean 4** theorem prover without non-constructive axioms (`0 sorryAx`, `0 Classical.choice`).
+    In this first paper of the series, we construct an exact, pole-free projective difference, variational, and integral calculus in homogeneous coordinates over the number fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$, parameterized by a cyclic phase ring $\mathbb{Z}_{4Q}$. In classical analysis, the universal trigonometric substitution of Weierstrass exhibits a pole at the half-turn angle, whereas in piecewise-linear $L^1$ trigonometry the derivatives break down at the four vertices of the diamond and direct multiplication of residues modulo composite $4Q$ possesses zero divisors. We prove that representing the discrete Euler exponential on the closed $L^1$-diamond and lifting it via the homogeneous Weierstrass map into projective coordinates over $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$ resolves both obstacles simultaneously: the Weierstrass denominator is strictly positive across all phases and bounded away from zero, while the one-step difference Wronskian is identically equal to the quarter-period $Q$ at every point of the ring, including the four diamond corners. On this foundation, we construct an inductive tower of higher difference derivatives $D^n f$ of all orders $n \in \mathbb{N}$ with strictly positive denominators (the discrete algebraic counterpart of pole-free infinite differentiability), an exact remainder-free Taylor–Newton expansion, and a variational Euler–Lagrange derivative on composite trajectory monoids. As direct consequences, we obtain closed-form integer evaluations of the discrete ring sums (integrals) of Fresnel, Jacobi, Dirichlet, Parseval, and Bessel type on $\mathbb{Z}_{512}$, together with an exact $13$-point three-dimensional Simpson cubature rule on the cuboctahedron $O_2(3)$ of radius $\sqrt{2} \in \mathbb{Q}(\sqrt{2})$. All definitions and theorems are formally verified in the **Lean 4** theorem prover without non-constructive axioms (`0 sorryAx`, `0 Classical.choice`).
 
 ## Introduction and Historical Overview {#sec:intro}
 
@@ -20,13 +20,13 @@ The construction of a closed differential and integral calculus free of irration
     (C : S) \;\sim\; (\lambda C : \lambda S)
     $$ lacked a canonical finite cyclic gauge section with uniform phase stepping.
 
-2.  **Calculus of finite differences and factorial Taylor--Newton series (Gregory 1670, Newton 1687, Taylor 1715, Boole 1860 [@Boole1860]).** The forward difference operator <a id="eq:intro-forward-diff"></a>$$
+2.  **Calculus of finite differences and factorial Taylor–Newton series (Gregory 1670, Newton 1687, Taylor 1715, Boole 1860 \[Boole1860\]).** The forward difference operator <a id="eq:intro-forward-diff"></a>$$
     (Df)(x) \;=\; f(x+1) - f(x) \tag{4}
     $$ and its iterates $D^n f$ yield exact polynomial expansions in falling factorials without truncation error, but in classical analysis they were applied only to polynomials on the open integer line $\mathbb{Z}$ rather than to rational projective functions on a closed cyclic phase ring $\mathbb{Z}_{4Q}$.
 
-3.  **Piecewise-linear $L^1$ trigonometry on the Minkowski diamond (Minkowski, Krause 1986 [@Krause1986], Thompson 2011--2012 [@Thompson2011; @Thompson2012]).** Parameterizing the $L^1$-diamond <a id="eq:intro-l1-diamond"></a>$$
+3.  **Piecewise-linear $L^1$ trigonometry on the Minkowski diamond (Minkowski, Krause 1986 \[Krause1986\], Thompson 2011–2012 \[Thompson2011, Thompson2012\]).** Parameterizing the $L^1$-diamond <a id="eq:intro-l1-diamond"></a>$$
     |C| + |S| \;=\; Q \tag{5}
-    $$ by arc length defines a natural cyclic phase register $\varphi \in \mathbb{Z}_{4Q}$. Yet in [@Thompson2011; @Thompson2012] three fundamental obstacles remained unresolved:
+    $$ by arc length defines a natural cyclic phase register $\varphi \in \mathbb{Z}_{4Q}$. Yet in \[Thompson2011, Thompson2012\] three fundamental obstacles remained unresolved:
 
     1.  piecewise derivatives broke down at the four diamond corners and lost coupling to the Euclidean circle;
 
@@ -34,7 +34,7 @@ The construction of a closed differential and integral calculus free of irration
 
     3.  integral calculus, the lift to the Euclidean circle, and classical non-elementary integrals (Fresnel, Jacobi, Bessel, Dirichlet) remained open.
 
-4.  **Invariant three-dimensional cubature rules on the cuboctahedron $O_2(3)$ (Stroud 1971 [@Stroud1971], S. L. Sobolev 1974 [@Sobolev1974]).** Spherical and polyhedral cubature theory [@Sobolev1974; @Stroud1971] established isotropic three-dimensional integration over the $12$ vertices of the cuboctahedron plus the origin, but treated the nodes and weights in floating-point real arithmetic without linking $O_2(3)$ to the quadratic field $\mathbb{Q}(\sqrt{2})$ and the discrete Euler exponential on $\mathbb{Z}_{4Q}$.
+4.  **Invariant three-dimensional cubature rules on the cuboctahedron $O_2(3)$ (Stroud 1971 \[Stroud1971\], S. L. Sobolev 1974 \[Sobolev1974\]).** Spherical and polyhedral cubature theory \[Sobolev1974, Stroud1971\] established isotropic three-dimensional integration over the $12$ vertices of the cuboctahedron plus the origin, but treated the nodes and weights in floating-point real arithmetic without linking $O_2(3)$ to the quadratic field $\mathbb{Q}(\sqrt{2})$ and the discrete Euler exponential on $\mathbb{Z}_{4Q}$.
 
 In this paper, we unite these four traditions by selecting the closed $L^1$-diamond [(5)](#eq:intro-l1-diamond) on $\mathbb{Z}_{4Q}$ as the canonical global gauge section of the projective line $\mathbb{P}^1(\mathbb{Q})$. For the three-dimensional cubature in Section [Гл. 4](#sec:continuum-emergence), we consider the integer cuboctahedral shell in dimension $d = 3$: <a id="eq:cuboct-shell-def"></a>$$
 O_2(d) \;=\; \bigl\{\,e = (e_x, e_y, e_z) \in \{-1, 0, +1\}^3 \;\big|\; e_x^2 + e_y^2 + e_z^2 = d - 1\,\bigr\}, \tag{6}
@@ -52,7 +52,7 @@ $$ Because the Euclidean radius of every vertex $e \in O_2(3)$ is $|e|_2 = \sqrt
   \Phi_{\mathrm{half}}(d) &= 2\,Q_\square(d) = 256, \\
   N_{\mathrm{ring}}(d) &= 4\,Q_\square(d) = 512, \\
   K_P(d) &= \frac{N_{\mathrm{ring}}(d)}{N_{\mathrm{tri}}(d)} = 64. \end{aligned} \tag{8}
-$$ All definitions and theorems in this work are formalized in the self-contained **Lean 4** [@Moura2021] module `RotatorQuadrature.lean`.
+$$ All definitions and theorems in this work are formalized in the self-contained **Lean 4** \[Moura2021\] module `RotatorQuadrature.lean`.
 
 ## Discrete Euler Exponential, Constant Wronskian, and Homogeneous Arithmetic in the Fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$ {#sec:wronskian-euler}
 
@@ -65,16 +65,16 @@ $$ In terms of this folding, the branchless piecewise-linear cosine and sine pro
 $$
 
 <a id="def:euler-exp-wronskian"></a>
-!!! info "Definition 1"
+!!! info "Definition 1 (Discrete Euler exponential and one-step difference Wronskian)"
 
-    (Discrete Euler exponential and one-step difference Wronskian). The discrete Euler exponential on the cyclic phase ring $\mathbb{Z}_{N_{\mathrm{ring}}(d)}$ is the ordered pair of projections <a id="eq:euler-exp-pair"></a>$$
+    The discrete Euler exponential on the cyclic phase ring $\mathbb{Z}_{N_{\mathrm{ring}}(d)}$ is the ordered pair of projections <a id="eq:euler-exp-pair"></a>$$
     \mathcal{E}_d(\varphi) \;:=\; \bigl(\mathcal{C}_d(\varphi),\, \mathcal{S}_d(\varphi)\bigr) \;\in\; \mathbb{Z}^2. \tag{11}
     $$ The one-step difference Wronskian of the pair $(\mathcal{C}_d, \mathcal{S}_d)$ is the quantity <a id="eq:rotator-wronskian"></a>$$
     \mathcal{W}_d(\varphi) \;:=\; \mathcal{C}_d(\varphi)\,\mathcal{S}_d(\varphi+1) - \mathcal{S}_d(\varphi)\,\mathcal{C}_d(\varphi+1)
       \;=\; \mathcal{C}_d(\varphi)\,\Delta\mathcal{S}_d(\varphi) - \mathcal{S}_d(\varphi)\,\Delta\mathcal{C}_d(\varphi), \tag{12}
     $$ where $\Delta f(\varphi) = f(\varphi+1) - f(\varphi)$ denotes the forward first difference operator.
 
-To each phase $\varphi \in \mathbb{Z}_{N_{\mathrm{ring}}(d)}$ we associate the homogeneous projective Brahmagupta--Weierstrass triple on the Euclidean circle $X^2 + Y^2 = R^2$: <a id="eq:weierstrass-x"></a><a id="eq:weierstrass-y"></a><a id="eq:weierstrass-r"></a>$$
+To each phase $\varphi \in \mathbb{Z}_{N_{\mathrm{ring}}(d)}$ we associate the homogeneous projective Brahmagupta–Weierstrass triple on the Euclidean circle $X^2 + Y^2 = R^2$: <a id="eq:weierstrass-x"></a><a id="eq:weierstrass-y"></a><a id="eq:weierstrass-r"></a>$$
 \begin{aligned}
   X_d(\varphi) &:= \mathcal{C}_d(\varphi)^2 - \mathcal{S}_d(\varphi)^2, \\
   Y_d(\varphi) &:= 2\,\mathcal{C}_d(\varphi)\,\mathcal{S}_d(\varphi), \\
@@ -82,9 +82,9 @@ To each phase $\varphi \in \mathbb{Z}_{N_{\mathrm{ring}}(d)}$ we associate the h
 $$
 
 <a id="thm:main-1"></a>
-!!! note "Theorem 2"
+!!! note "Theorem 2 (Discrete Euler’s Identity, Multi-Turn Periodicity, and Constant Difference Wronskian)"
 
-    (Discrete Euler's Identity, Multi-Turn Periodicity, and Constant Difference Wronskian). For any quarter-period $Q \in \mathbb{Z}$, intra-quadrant phase $m \in \mathbb{Z}$, turn count $k_{\mathrm{turns}} \in \mathbb{Z}$, and integration horizon $L \in \mathbb{N}$, the discrete Euler exponential $\mathcal{E}_Q = (\mathcal{C}_Q, \mathcal{S}_Q)$ on $\mathbb{Z}_{4Q}$ satisfies the following laws (`thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz`):
+    For any quarter-period $Q \in \mathbb{Z}$, intra-quadrant phase $m \in \mathbb{Z}$, turn count $k_{\mathrm{turns}} \in \mathbb{Z}$, and integration horizon $L \in \mathbb{N}$, the discrete Euler exponential $\mathcal{E}_Q = (\mathcal{C}_Q, \mathcal{S}_Q)$ on $\mathbb{Z}_{4Q}$ satisfies the following laws (`thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz`):
 
     1.  **Multi-turn periodicity and constant $L^1$ norm:** <a id="eq:rotator-period"></a><a id="eq:rotator-l1"></a>$$
         \begin{aligned}
@@ -92,7 +92,7 @@ $$
             |\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)| &\equiv Q. \end{aligned} \tag{14}
         $$
 
-    2.  **Quarter-turn rotation and discrete Euler's identity $e^{i\pi} + 1 = 0$:** <a id="eq:rotator-quarter-turn"></a><a id="eq:rotator-euler-identity"></a>$$
+    2.  **Quarter-turn rotation and discrete Euler’s identity $e^{i\pi} + 1 = 0$:** <a id="eq:rotator-quarter-turn"></a><a id="eq:rotator-euler-identity"></a>$$
         \begin{aligned}
             \mathcal{E}_Q(\varphi + Q) &= \bigl(-\mathcal{S}_Q(\varphi),\, +\mathcal{C}_Q(\varphi)\bigr), \\
             \mathcal{E}_Q(\varphi + 2Q) + \mathcal{E}_Q(\varphi) &= (0,\, 0). \end{aligned} \tag{15}
@@ -111,7 +111,7 @@ $$
 
 ???+ success "Доказательство"
 
-    We prove claims (i)--(iv) in sequence.
+    We prove claims (i)–(iv) in sequence.
 
     Claim (i). By definition [(9)](#eq:wrap-ring), shifting the argument $x$ by an integer multiple of the full period $4Q\,k_{\mathrm{turns}}$ leaves the residue modulo $4Q$ unchanged: $$
     \bigl(2Q - (\varphi + 4Q\,k_{\mathrm{turns}})\bigr) \bmod 4Q \;=\; (2Q - \varphi) \bmod 4Q,
@@ -155,11 +155,11 @@ $$
     $$ proves [(17)](#eq:constant-extraction), while distributivity of multiplication in $\mathbb{Z}$ gives [(17)](#eq:linear-factor-extraction). ◻
 
 <a id="thm:main-1b"></a>
-!!! note "Theorem 3"
+!!! note "Theorem 3 (Weierstrass Euclidean Circle Identity and Brahmagupta Step Laws)"
 
-    (Weierstrass Euclidean Circle Identity and Brahmagupta Step Laws). For all integer projections $\mathcal{C}_0, \mathcal{S}_0, \mathcal{C}_1, \mathcal{S}_1 \in \mathbb{Z}$, the Weierstrass coordinates [(13)](#eq:weierstrass-x)--[(13)](#eq:weierstrass-r) satisfy the Euclidean circle identity <a id="eq:weierstrass-circle-id"></a>$$
+    For all integer projections $\mathcal{C}_0, \mathcal{S}_0, \mathcal{C}_1, \mathcal{S}_1 \in \mathbb{Z}$, the Weierstrass coordinates [(13)](#eq:weierstrass-x)–[(13)](#eq:weierstrass-r) satisfy the Euclidean circle identity <a id="eq:weierstrass-circle-id"></a>$$
     X_0^2 + Y_0^2 \;=\; (\mathcal{C}_0^2 - \mathcal{S}_0^2)^2 + (2\mathcal{C}_0\mathcal{S}_0)^2 \;=\; (\mathcal{C}_0^2 + \mathcal{S}_0^2)^2 \;=\; R_0^2, \tag{18}
-    $$ and for the inner product $\mathcal{I} = \mathcal{C}_0\mathcal{C}_1 + \mathcal{S}_0\mathcal{S}_1$ and Wronskian $\mathcal{W} = \mathcal{C}_0\mathcal{S}_1 - \mathcal{S}_0\mathcal{C}_1$ of two states, the three Brahmagupta--Weierstrass step relations hold: <a id="eq:brahmagupta-step-1"></a><a id="eq:brahmagupta-step-2"></a><a id="eq:brahmagupta-step-3"></a>$$
+    $$ and for the inner product $\mathcal{I} = \mathcal{C}_0\mathcal{C}_1 + \mathcal{S}_0\mathcal{S}_1$ and Wronskian $\mathcal{W} = \mathcal{C}_0\mathcal{S}_1 - \mathcal{S}_0\mathcal{C}_1$ of two states, the three Brahmagupta–Weierstrass step relations hold: <a id="eq:brahmagupta-step-1"></a><a id="eq:brahmagupta-step-2"></a><a id="eq:brahmagupta-step-3"></a>$$
     \begin{aligned}
       R_0 R_1 - \mathcal{I}^2 &= \mathcal{W}^2, \\
       X_0 Y_1 - Y_0 X_1 &= 2\,\mathcal{W}\,\mathcal{I}, \\
@@ -174,7 +174,7 @@ $$
       &= \mathcal{C}_0^4 + 2\mathcal{C}_0^2\mathcal{S}_0^2 + \mathcal{S}_0^4 \\
       &= (\mathcal{C}_0^2 + \mathcal{S}_0^2)^2 \;=\; R_0^2.
     \end{aligned}
-    $$ Identity [(19)](#eq:brahmagupta-step-1) follows from the two-square identity of Brahmagupta--Fibonacci: $$
+    $$ Identity [(19)](#eq:brahmagupta-step-1) follows from the two-square identity of Brahmagupta–Fibonacci: $$
     \begin{aligned}
       R_0 R_1 &= (\mathcal{C}_0^2 + \mathcal{S}_0^2)(\mathcal{C}_1^2 + \mathcal{S}_1^2) \\
       &= (\mathcal{C}_0\mathcal{C}_1 + \mathcal{S}_0\mathcal{S}_1)^2 + (\mathcal{C}_0\mathcal{S}_1 - \mathcal{S}_0\mathcal{C}_1)^2 \\
@@ -191,9 +191,9 @@ $$
     $$ Equating real and imaginary parts establishes [(19)](#eq:brahmagupta-step-2) and [(19)](#eq:brahmagupta-step-3). ◻
 
 <a id="thm:main-1c"></a>
-!!! note "Theorem 4"
+!!! note "Theorem 4 (Fundamental Theorem of Discrete Calculus for Antiderivative Sums)"
 
-    (Fundamental Theorem of Discrete Calculus for Antiderivative Sums). For any function $f\colon \mathbb{Z} \to \mathbb{Z}$ with cumulative antiderivative sum <a id="eq:antiderivative-sum-def"></a>$$
+    For any function $f\colon \mathbb{Z} \to \mathbb{Z}$ with cumulative antiderivative sum <a id="eq:antiderivative-sum-def"></a>$$
     \Phi_f(L) \;:=\; \sum_{\varphi=0}^{L-1} f(\varphi) \tag{20}
     $$ and for all $d, L \in \mathbb{N}$ and turn count $k_{\mathrm{turns}} \in \mathbb{Z}$, the following identities hold (`thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz`): <a id="eq:newton-leibniz-general"></a><a id="eq:newton-leibniz-c"></a><a id="eq:newton-leibniz-s"></a><a id="eq:full-turn-zero"></a><a id="eq:half-wave-area"></a>$$
     \begin{aligned}
@@ -208,31 +208,31 @@ $$
 
     From the recursive definition of the cumulative sum [(20)](#eq:antiderivative-sum-def), we have $$
     \Delta\Phi_f(L) \;=\; \Phi_f(L + 1) - \Phi_f(L) \;=\; \biggl(\sum_{\varphi=0}^{L-1} f(\varphi) + f(L)\biggr) - \sum_{\varphi=0}^{L-1} f(\varphi) \;=\; f(L),
-    $$ which proves [(21)](#eq:newton-leibniz-general)--[(21)](#eq:newton-leibniz-s). Over a full period $N_{\mathrm{ring}}(3) = 512 = 4Q$ ($Q = 128$), partitioning the summation range into $256$ antipodal pairs $(\varphi,\, \varphi + 256)$ for $\varphi \in [0, 255]$ gives $$
+    $$ which proves [(21)](#eq:newton-leibniz-general)–[(21)](#eq:newton-leibniz-s). Over a full period $N_{\mathrm{ring}}(3) = 512 = 4Q$ ($Q = 128$), partitioning the summation range into $256$ antipodal pairs $(\varphi,\, \varphi + 256)$ for $\varphi \in [0, 255]$ gives $$
     \sum_{\varphi=0}^{511} \mathcal{E}_3(\varphi) \;=\; \sum_{\varphi=0}^{255} \bigl(\mathcal{E}_3(\varphi) + \mathcal{E}_3(\varphi + 256)\bigr) \;=\; (0,\, 0)
-    $$ by Euler's identity [(15)](#eq:rotator-euler-identity), establishing [(21)](#eq:full-turn-zero). Over the positive half-wave $\varphi \in [0, 255]$ ($2Q = 256$), grouping pairs $(m,\, Q + m)$ for $m \in [0, Q - 1]$ yields $$
+    $$ by Euler’s identity [(15)](#eq:rotator-euler-identity), establishing [(21)](#eq:full-turn-zero). Over the positive half-wave $\varphi \in [0, 255]$ ($2Q = 256$), grouping pairs $(m,\, Q + m)$ for $m \in [0, Q - 1]$ yields $$
     \mathcal{S}_Q(m) + \mathcal{S}_Q(Q + m) \;=\; m + (Q - m) \;=\; Q,
     $$ whence the half-wave sum equals $$
     \Phi_{\mathcal{S}}(3, 256) \;=\; \sum_{m=0}^{Q-1} Q \;=\; Q^2 \;=\; 128^2 \;=\; 16,384,
     $$ proving [(21)](#eq:half-wave-area). ◻
 
 <a id="rem:quarter-square"></a>
-!!! tip "Remark 5"
+!!! tip "Remark 5 (Quarter-square multiplication)"
 
-    (Quarter-square multiplication). Alongside Theorem [Theorem 4](#thm:main-1c), `thm1` verifies the quarter-square identity <a id="eq:quarter-square-mul"></a>$$
+    Alongside Theorem [Theorem 4](#thm:main-1c), `thm1` verifies the quarter-square identity <a id="eq:quarter-square-mul"></a>$$
     (x + y)^2 - (x - y)^2 \;=\; 4xy \qquad (\forall x, y \in \mathbb{Z}), \tag{22}
     $$ which reduces bilinear products in the Weierstrass coordinates and Wronskian to differences of squares.
 
 <a id="thm:main-34-field"></a>
-!!! note "Theorem 6"
+!!! note "Theorem 6 (Homogeneous Projective Arithmetic of the Fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$, Embedding of the $L^1$-Diamond into $\mathbb{Q}(i)^\times$, and the All-Order Difference Derivative Tower)"
 
-    (Homogeneous Projective Arithmetic of the Fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$, Embedding of the $L^1$-Diamond into $\mathbb{Q}(i)^\times$, and the All-Order Difference Derivative Tower). Unlike the residue ring $\mathbb{Z}_{4Q}$ modulo composite $4Q$ (which possesses zero divisors), homogeneous triples $(X, Y, R) \in \mathbb{Z}^3$ ($R \ge 1$) and $(a, b, D) \in \mathbb{Z}^3$ ($D \ge 1$) define exact projective arithmetic in the number fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$, while every point $(C, S) = (\mathcal{C}_Q(\varphi), \mathcal{S}_Q(\varphi))$ on the $L^1$-diamond $|C| + |S| = Q \ge 1$ and its Weierstrass lift $(X_T, Y_T, R_T) = (C^2 - S^2, 2CS, C^2 + S^2)$ embed into the multiplicative group $\mathbb{Q}(i)^\times$ of non-zero invertible elements of the field $\mathbb{Q}(i)$ (`thm34`, `thm35`, `thm38`):
+    Unlike the residue ring $\mathbb{Z}_{4Q}$ modulo composite $4Q$ (which possesses zero divisors), homogeneous triples $(X, Y, R) \in \mathbb{Z}^3$ ($R \ge 1$) and $(a, b, D) \in \mathbb{Z}^3$ ($D \ge 1$) define exact projective arithmetic in the number fields $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt{2})$, while every point $(C, S) = (\mathcal{C}_Q(\varphi), \mathcal{S}_Q(\varphi))$ on the $L^1$-diamond $|C| + |S| = Q \ge 1$ and its Weierstrass lift $(X_T, Y_T, R_T) = (C^2 - S^2, 2CS, C^2 + S^2)$ embed into the multiplicative group $\mathbb{Q}(i)^\times$ of non-zero invertible elements of the field $\mathbb{Q}(i)$ (`thm34`, `thm35`, `thm38`):
 
     1.  **Strict norm positivity on the $L^1$-diamond and closure in $\mathbb{Q}(i)^\times$:** for $|C| + |S| = Q \ge 1$, the following inequalities hold: <a id="eq:diamond-norm-positivity"></a><a id="eq:weierstrass-denom-pos"></a>$$
         \begin{aligned}
             2\bigl(C^2 + S^2\bigr) &= (C + S)^2 + (C - S)^2 \;\ge\; Q^2 \;\ge\; 1, \\
             R_T(\varphi) &= C^2 + S^2 \;\ge\; 1 \;>\; 0, \end{aligned} \tag{23}
-        $$ and by Brahmagupta--Fibonacci norm multiplicativity <a id="eq:brahmagupta-no-zero-divisors"></a>$$
+        $$ and by Brahmagupta–Fibonacci norm multiplicativity <a id="eq:brahmagupta-no-zero-divisors"></a>$$
         (C_1 C_2 - S_1 S_2)^2 + (C_1 S_2 + S_1 C_2)^2 \;=\; (C_1^2 + S_1^2)(C_2^2 + S_2^2) \;\ge\; 1, \tag{24}
         $$ the Gaussian product of any two points on the $L^1$-diamond is non-zero and invertible in $\mathbb{Q}(i)$.
 
@@ -264,7 +264,7 @@ $$
             \zeta_8\,\bar{\zeta}_8 &= (4,\; 0,\; 0,\; 0,\; 4) \;\sim\; +1. \end{aligned} \tag{32}
         $$
 
-    4.  **Derivative operator $Df$, quotient-derivative Wronskian law, and variational Euler--Lagrange derivative (`thm35`):** for any functions $f, g\colon \mathbb{Z} \to \mathbb{Z}$, the difference derivative $(Df)(x) = f(x+1) - f(x)$ satisfies linearity, the Leibniz product rule, the second-derivative formula, and the Wronskian law for the numerator of the quotient derivative $D(f/g)$: <a id="eq:deriv-lin"></a><a id="eq:deriv-leibniz"></a><a id="eq:deriv-second"></a><a id="eq:deriv-quotient-wronskian"></a>$$
+    4.  **Derivative operator $Df$, quotient-derivative Wronskian law, and variational Euler–Lagrange derivative (`thm35`):** for any functions $f, g\colon \mathbb{Z} \to \mathbb{Z}$, the difference derivative $(Df)(x) = f(x+1) - f(x)$ satisfies linearity, the Leibniz product rule, the second-derivative formula, and the Wronskian law for the numerator of the quotient derivative $D(f/g)$: <a id="eq:deriv-lin"></a><a id="eq:deriv-leibniz"></a><a id="eq:deriv-second"></a><a id="eq:deriv-quotient-wronskian"></a>$$
         \begin{aligned}
             D(af + bg)(x) &= a\,Df(x) + b\,Dg(x), \\
             D(f\cdot g)(x) &= f(x+1)\,Dg(x) + Df(x)\,g(x), \\
@@ -276,14 +276,14 @@ $$
         \delta\mathcal{S} \;=\; \mathcal{S}(D_w') - \mathcal{S}(D_w) \;=\; P_1\,(D_w' - D_w)\,Q_2, \tag{35}
         $$ where for $P_1, Q_2 \ge 1$ the stationarity condition $\delta\mathcal{S} = 0$ is equivalent to $D_w' = D_w$.
 
-    5.  **Inductive tower of higher difference derivatives $D^n f$ of all orders $n \in \mathbb{N}$ (discrete algebraic counterpart of class $C^\infty$) and exact Taylor--Newton expansion (`thm38`):** the term "discrete $C^\infty$ tower" is used here strictly as the algebraic counterpart of infinite differentiability on $\mathbb{Z}$ (the existence of finite differences of all orders $n \in \mathbb{N}$ with non-vanishing denominators, distinct from topological smoothness on continuum manifolds). The inductive derivative tower <a id="eq:field-deriv-n-def"></a>$$
+    5.  **Inductive tower of higher difference derivatives $D^n f$ of all orders $n \in \mathbb{N}$ (discrete algebraic counterpart of class $C^\infty$) and exact Taylor–Newton expansion (`thm38`):** the term “discrete $C^\infty$ tower” is used here strictly as the algebraic counterpart of infinite differentiability on $\mathbb{Z}$ (the existence of finite differences of all orders $n \in \mathbb{N}$ with non-vanishing denominators, distinct from topological smoothness on continuum manifolds). The inductive derivative tower <a id="eq:field-deriv-n-def"></a>$$
         (D^0 f)(x) \;:=\; f(x),
             \qquad
             (D^{n+1} f)(x) \;:=\; (D^n f)(x+1) - (D^n f)(x) \tag{36}
         $$ satisfies the semigroup composition law <a id="eq:field-deriv-composition"></a>$$
         D^m\bigl(D^n f\bigr)(x) \;=\; \bigl(D^{m+n} f\bigr)(x)
             \qquad (\forall m, n \in \mathbb{N}), \tag{37}
-        $$ annihilates quadratic polynomials $f_2(x) = c_2 x^2 + c_1 x + c_0$ at all orders $n \ge 3$ and cubic polynomials $f_3(x) = c_3 x^3 + c_2 x^2 + c_1 x + c_0$ at all orders $n \ge 4$, reconstructs $f_2(x+h)$ and $f_3(x+h)$ by exact finite Taylor--Newton series without remainder: <a id="eq:taylor-newton-quad"></a><a id="eq:taylor-newton-cubic"></a>$$
+        $$ annihilates quadratic polynomials $f_2(x) = c_2 x^2 + c_1 x + c_0$ at all orders $n \ge 3$ and cubic polynomials $f_3(x) = c_3 x^3 + c_2 x^2 + c_1 x + c_0$ at all orders $n \ge 4$, reconstructs $f_2(x+h)$ and $f_3(x+h)$ by exact finite Taylor–Newton series without remainder: <a id="eq:taylor-newton-quad"></a><a id="eq:taylor-newton-cubic"></a>$$
         \begin{aligned}
             2\,f_2(x+h) &= 2\,f_2(x) + 2h\,Df_2(x) + h(h-1)\,D^2f_2(x), \\
             6\,f_3(x+h) &= 6\,f_3(x) + 6h\,Df_3(x) + 3h(h-1)\,D^2f_3(x) + h(h-1)(h-2)\,D^3f_3(x), \end{aligned} \tag{38}
@@ -300,13 +300,13 @@ $$
 
 ???+ success "Доказательство"
 
-    We establish items (i)--(v) in order.
+    We establish items (i)–(v) in order.
 
     Item (i). Expanding the squares gives the parallelogram identity: $$
     (C + S)^2 + (C - S)^2 \;=\; (C^2 + 2CS + S^2) + (C^2 - 2CS + S^2) \;=\; 2(C^2 + S^2).
-    $$ On the $L^1$-diamond $|C| + |S| = Q \ge 1$, the integers $C$ and $S$ have either the same sign (so $|C + S| = |C| + |S| = Q$) or opposite signs (so $|C - S| = |C| + |S| = Q$). In either case, one of the squares $(C + S)^2$ or $(C - S)^2$ equals $Q^2 \ge 1$ while the other is non-negative as the square of an integer. This yields [(23)](#eq:diamond-norm-positivity) and [(23)](#eq:weierstrass-denom-pos). Equation [(24)](#eq:brahmagupta-no-zero-divisors) is the Brahmagupta--Fibonacci identity; since the product of two integers $\ge 1$ is $\ge 1$, the product of any two diamond points never vanishes.
+    $$ On the $L^1$-diamond $|C| + |S| = Q \ge 1$, the integers $C$ and $S$ have either the same sign (so $|C + S| = |C| + |S| = Q$) or opposite signs (so $|C - S| = |C| + |S| = Q$). In either case, one of the squares $(C + S)^2$ or $(C - S)^2$ equals $Q^2 \ge 1$ while the other is non-negative as the square of an integer. This yields [(23)](#eq:diamond-norm-positivity) and [(23)](#eq:weierstrass-denom-pos). Equation [(24)](#eq:brahmagupta-no-zero-divisors) is the Brahmagupta–Fibonacci identity; since the product of two integers $\ge 1$ is $\ge 1$, the product of any two diamond points never vanishes.
 
-    Items (ii)--(iii). Commutativity, associativity, and distributivity of [(25)](#eq:gauss-field-add)--[(25)](#eq:gauss-field-mul) and [(28)](#eq:sqrt2-field-add)--[(28)](#eq:sqrt2-field-mul), as well as Pell norm multiplicativity [(29)](#eq:pell-norm-mult), follow by polynomial expansion over $\mathbb{Z}$. Evaluating the product on the left-hand side of [(27)](#eq:gauss-field-inverse) via [(25)](#eq:gauss-field-mul) gives: $$
+    Items (ii)–(iii). Commutativity, associativity, and distributivity of [(25)](#eq:gauss-field-add)–[(25)](#eq:gauss-field-mul) and [(28)](#eq:sqrt2-field-add)–[(28)](#eq:sqrt2-field-mul), as well as Pell norm multiplicativity [(29)](#eq:pell-norm-mult), follow by polynomial expansion over $\mathbb{Z}$. Evaluating the product on the left-hand side of [(27)](#eq:gauss-field-inverse) via [(25)](#eq:gauss-field-mul) gives: $$
     \begin{aligned}
       (X, Y, R) \otimes \bigl(RX,\; -RY,\; X^2 + Y^2\bigr)
       &= \bigl(X(RX) - Y(-RY),\; X(-RY) + Y(RX),\; R(X^2 + Y^2)\bigr) \\
@@ -318,7 +318,7 @@ $$
       &= \bigl(a(Da) + m\,b(-Db),\; a(-Db) + b(Da),\; D(a^2 - m\,b^2)\bigr) \\
       &= \bigl(D(a^2 - m\,b^2),\; 0,\; D(a^2 - m\,b^2)\bigr) \;\sim\; (1, 0, 1).
     \end{aligned}
-    $$ For $\zeta_8 = (0, 1, 0, 1, 2)$ in $\mathbb{Q}(i, \sqrt{2})$ at $m = 2$, direct multiplication by $((a_1 + b_1\sqrt{2}) + i(c_1 + d_1\sqrt{2}))((a_2 + b_2\sqrt{2}) + i(c_2 + d_2\sqrt{2}))$ using $(b_1 d_2 + d_1 b_2)(\sqrt{2})^2 = 2(1\cdot 1 + 1\cdot 1) = 4$ in the imaginary part yields $\zeta_8^2 = (0, 0, 4, 0, 4) \sim i$, from which repeated squaring gives [(32)](#eq:zeta8-pow4)--[(32)](#eq:zeta8-norm).
+    $$ For $\zeta_8 = (0, 1, 0, 1, 2)$ in $\mathbb{Q}(i, \sqrt{2})$ at $m = 2$, direct multiplication by $((a_1 + b_1\sqrt{2}) + i(c_1 + d_1\sqrt{2}))((a_2 + b_2\sqrt{2}) + i(c_2 + d_2\sqrt{2}))$ using $(b_1 d_2 + d_1 b_2)(\sqrt{2})^2 = 2(1\cdot 1 + 1\cdot 1) = 4$ in the imaginary part yields $\zeta_8^2 = (0, 0, 4, 0, 4) \sim i$, from which repeated squaring gives [(32)](#eq:zeta8-pow4)–[(32)](#eq:zeta8-norm).
 
     Item (iv). Adding and subtracting $f(x+1)g(x)$ in the forward difference of a product yields the Leibniz rule [(33)](#eq:deriv-leibniz): $$
     \begin{aligned}
@@ -358,15 +358,15 @@ $$
 
 ## Closed-Form Evaluation of Discrete Ring Sums (Integrals) of Fresnel, Jacobi, Dirichlet, Parseval, and Bessel Type {#sec:integrals}
 
-In Liouville's continuum differential algebra, improper Fresnel diffraction integrals, elliptic integrals, Dirichlet's sine integral, and Bessel integrals admit no closed form in elementary functions. On the finite phase ring $\mathbb{Z}_{N_{\mathrm{ring}}(d)}$, their discrete ring analogs (finite Riemann sums over a full period or quadrant of the ring) evaluate in closed integer form via two operators:
+In Liouville’s continuum differential algebra, improper Fresnel diffraction integrals, elliptic integrals, Dirichlet’s sine integral, and Bessel integrals admit no closed form in elementary functions. On the finite phase ring $\mathbb{Z}_{N_{\mathrm{ring}}(d)}$, their discrete ring analogs (finite Riemann sums over a full period or quadrant of the ring) evaluate in closed integer form via two operators:
 
 1.  The two-tick symplectic Verlet difference recurrence <a id="eq:verlet-recurrence"></a>$$
     \varphi(t+1) - 2\varphi(t) + \varphi(t-1) \;=\; \Phi_{\mathrm{accel}} \tag{41}
     $$ has the exact quadratic-phase solution <a id="eq:verlet-parabola"></a>$$
     \varphi(t) \;=\; \varphi_0 + \omega_0 t + \Phi_{\mathrm{accel}}\,\frac{t(t-1)}{2}, \tag{42}
-    $$ which generates Liouville's elementary circular basis at zero acceleration ($\Phi_{\mathrm{accel}} = 0$) and the quadratic-phase Fresnel--Airy-type basis at constant non-zero acceleration ($\Phi_{\mathrm{accel}} \ne 0$).
+    $$ which generates Liouville’s elementary circular basis at zero acceleration ($\Phi_{\mathrm{accel}} = 0$) and the quadratic-phase Fresnel–Airy-type basis at constant non-zero acceleration ($\Phi_{\mathrm{accel}} \ne 0$).
 
-2.  On two coupled rings at Gauss's lemniscate modulus $k^2 = 1/|e|_2^2 = 1/2$ ($k = \sqrt{2}/2 \in \mathbb{Q}(\sqrt{2})$), the discrete Jacobi-type triad is defined by: <a id="eq:jacobi-sn"></a><a id="eq:jacobi-cn"></a><a id="eq:jacobi-dn"></a>$$
+2.  On two coupled rings at Gauss’s lemniscate modulus $k^2 = 1/|e|_2^2 = 1/2$ ($k = \sqrt{2}/2 \in \mathbb{Q}(\sqrt{2})$), the discrete Jacobi-type triad is defined by: <a id="eq:jacobi-sn"></a><a id="eq:jacobi-cn"></a><a id="eq:jacobi-dn"></a>$$
     \begin{aligned}
         \mathrm{sn}_Q(\varphi) &:= \mathcal{S}_Q(\varphi), \\
         \mathrm{cn}_Q(\varphi) &:= \mathcal{C}_Q(\varphi), \\
@@ -384,9 +384,9 @@ Define the five canonical discrete ring sums (ring analogs of the classical Fres
 $$ where $\mathrm{tdiv}(a, b)$ denotes integer division truncated toward zero.
 
 <a id="thm:main-2"></a>
-!!! note "Theorem 7"
+!!! note "Theorem 7 (Invariants of the Discrete Lemniscate Jacobi-Type Triad and Parametric Ring Sums)"
 
-    (Invariants of the Discrete Lemniscate Jacobi-Type Triad and Parametric Ring Sums). For all $Q, m, k_{\mathrm{turns}}, a, b \in \mathbb{Z}$ and any summation horizon $L \in \mathbb{N}$, the discrete Jacobi-type triad [(43)](#eq:jacobi-sn)--[(43)](#eq:jacobi-dn) on $\mathbb{Z}_{4Q}$ satisfies the pointwise conservation laws (`thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals`): <a id="eq:jacobi-inv-1"></a><a id="eq:jacobi-inv-2"></a>$$
+    For all $Q, m, k_{\mathrm{turns}}, a, b \in \mathbb{Z}$ and any summation horizon $L \in \mathbb{N}$, the discrete Jacobi-type triad [(43)](#eq:jacobi-sn)–[(43)](#eq:jacobi-dn) on $\mathbb{Z}_{4Q}$ satisfies the pointwise conservation laws (`thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals`): <a id="eq:jacobi-inv-1"></a><a id="eq:jacobi-inv-2"></a>$$
     \begin{aligned}
       |\mathrm{sn}_Q(\varphi)| + |\mathrm{cn}_Q(\varphi)| &= m + (Q - m) \;\equiv\; Q, \\
       2\,\mathrm{dn}_Q(\varphi) + |\mathrm{sn}_Q(\varphi)| &= (2Q - m) + m \;\equiv\; 2Q, \end{aligned} \tag{45}
@@ -412,15 +412,15 @@ $$ where $\mathrm{tdiv}(a, b)$ denotes integer division truncated toward zero.
     $$ proving [(47)](#eq:parametric-elliptic-quad). ◻
 
 <a id="thm:main-2b"></a>
-!!! note "Theorem 8"
+!!! note "Theorem 8 (Closed-Form Discrete Ring Sums of Fresnel, Dirichlet, Parseval, and Bessel Type)"
 
-    (Closed-Form Discrete Ring Sums of Fresnel, Dirichlet, Parseval, and Bessel Type). At $d = 3$, for all $c_{\mathrm{sq}}, k_{\mathrm{turns}} \in \mathbb{Z}$, the discrete ring sums [(44)](#eq:def-fresnel-c)--[(44)](#eq:def-bessel) take the following exact values (`thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals`):
+    At $d = 3$, for all $c_{\mathrm{sq}}, k_{\mathrm{turns}} \in \mathbb{Z}$, the discrete ring sums [(44)](#eq:def-fresnel-c)–[(44)](#eq:def-bessel) take the following exact values (`thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals`):
 
     1.  **Quadratic-phase ring sums of Fresnel type:** <a id="eq:fresnel-closed"></a>$$
         \sum_{\varphi=0}^{511} c_{\mathrm{sq}}\,\mathcal{C}_3(\varphi^2) \;=\; \sum_{\varphi=0}^{511} c_{\mathrm{sq}}\,\mathcal{S}_3(\varphi^2) \;=\; 2048\,c_{\mathrm{sq}}, \tag{48}
         $$ where the entire non-zero contribution is concentrated at the $32$ points of the stationary-phase bisector $\psi = K_P(3) = 64$.
 
-    2.  **Harmonic orthogonality, discrete Dirichlet-type sum, and arbitrary-$Q$ Parseval decomposition (`thm2`, `thm39`):** the cosine and sine projections are strictly orthogonal over the full period of the ring, the Dirichlet sum is constant across the second quadrant, and the Parseval energy sum for any quarter-period $Q \in \mathbb{Z}$ decomposes into the continuum cubic main term $8Q^3$ plus the exact discrete Euler--Maclaurin correction $4Q$: <a id="eq:ortho-cs-zero"></a><a id="eq:dirichlet-closed"></a><a id="eq:parseval-general-q"></a><a id="eq:parseval-closed"></a>$$
+    2.  **Harmonic orthogonality, discrete Dirichlet-type sum, and arbitrary-$Q$ Parseval decomposition (`thm2`, `thm39`):** the cosine and sine projections are strictly orthogonal over the full period of the ring, the Dirichlet sum is constant across the second quadrant, and the Parseval energy sum for any quarter-period $Q \in \mathbb{Z}$ decomposes into the continuum cubic main term $8Q^3$ plus the exact discrete Euler–Maclaurin correction $4Q$: <a id="eq:ortho-cs-zero"></a><a id="eq:dirichlet-closed"></a><a id="eq:parseval-general-q"></a><a id="eq:parseval-closed"></a>$$
         \begin{aligned}
             \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)\,\mathcal{S}_3(\varphi) &= 0, \\
             \mathrm{Si}_3(128) &= \mathrm{Si}_3(256) \;=\; 128, \\
@@ -437,11 +437,11 @@ $$ where $\mathrm{tdiv}(a, b)$ denotes integer division truncated toward zero.
 
 ???+ success "Доказательство"
 
-    We prove items (i)--(iii) in sequence.
+    We prove items (i)–(iii) in sequence.
 
     Item (i). Partition the $512$ residues $\varphi \in \{0, 1, \dots, 511\}$ by their $2$-adic valuation:
 
-    - For odd $\varphi = 2k + 1$ ($256$ points) and even $\varphi \equiv 2, 4, 6 \pmod 8$ ($192$ points), shifting the argument by $+128$ or $+64$ shifts the quadratic phase $\varphi^2 \pmod{512}$ by the exact half-period $+256$. By Euler's identity [(15)](#eq:rotator-euler-identity), these $448$ terms cancel pairwise to zero: $$
+    - For odd $\varphi = 2k + 1$ ($256$ points) and even $\varphi \equiv 2, 4, 6 \pmod 8$ ($192$ points), shifting the argument by $+128$ or $+64$ shifts the quadratic phase $\varphi^2 \pmod{512}$ by the exact half-period $+256$. By Euler’s identity [(15)](#eq:rotator-euler-identity), these $448$ terms cancel pairwise to zero: $$
       \mathcal{E}_3(\psi + 256) + \mathcal{E}_3(\psi) \;=\; (0,\, 0).
       $$
 
@@ -459,18 +459,18 @@ $$ where $\mathrm{tdiv}(a, b)$ denotes integer division truncated toward zero.
     \mathrm{Si}_3(128) \;=\; \sum_{\varphi=1}^{128} 1 \;=\; 128.
     $$ On the second quadrant $129 \le \varphi \le 256$, we have $0 \le \mathcal{S}_3(\varphi) = 256 - \varphi < \varphi$, so truncated integer division gives $\mathrm{tdiv}(256 - \varphi, \varphi) = 0$, whence $\mathrm{Si}_3(256) = \mathrm{Si}_3(128) = 128$, proving [(49)](#eq:dirichlet-closed).
 
-    For Parseval's sum [(44)](#eq:def-parseval) at an arbitrary quarter-period $Q \ge 1$, the sum of squares across the four quadrants of length $Q$ consists of two peaks $\pm Q$ and four sums of squares from $1$ to $Q - 1$: $$
+    For Parseval’s sum [(44)](#eq:def-parseval) at an arbitrary quarter-period $Q \ge 1$, the sum of squares across the four quadrants of length $Q$ consists of two peaks $\pm Q$ and four sums of squares from $1$ to $Q - 1$: $$
     \mathcal{I}_{\mathrm{Parseval}}(Q) \;=\; 2\,Q^2 + 4\sum_{m=1}^{Q-1} m^2 \;=\; 2\,Q^2 + \frac{4(Q - 1)Q(2Q - 1)}{6} \;=\; \frac{4Q(2Q^2 + 1)}{6},
     $$ giving $6\,\mathcal{I}_{\mathrm{Parseval}}(Q) = 4Q(2Q^2 + 1) = 8Q^3 + 4Q$, which proves [(49)](#eq:parseval-general-q) (where $8Q^3 / (6\cdot 4Q\cdot Q^2) = 1/3$ is the continuum integral $\int_0^1 (1-2t)^2\,\mathrm{d}t$ and $4Q$ is the exact discrete trapezoidal correction). Substituting $Q = 128$ ($4Q = 512$, $2Q^2 + 1 = 32,769$) gives [(49)](#eq:parseval-closed).
 
-    Item (iii). At $k = 0$, $\mathcal{C}_3(0) = 128$ at all $512$ points, giving $\mathcal{J}_{0,3}(0) = 512 \times 128 = 65,536$. At $k = 1$, since $|\mathcal{S}_3(\varphi)| \le 128$, we have $\mathcal{C}_3(\mathcal{S}_3(\varphi)) = 128 - |\mathcal{S}_3(\varphi)| = |\mathcal{C}_3(\varphi)|$, whose sum over the ring is $2\,Q^2 = 32,768$. At $k = 4$, as $\varphi$ traverses each quadrant of length $128$, the argument $4\,\mathcal{S}_3(\varphi)$ steps by $\pm 4$ across a full period of $512$, over which the sum of $\mathcal{C}_3$ vanishes by [(21)](#eq:full-turn-zero). This proves [(50)](#eq:bessel-k0)--[(50)](#eq:bessel-k4). ◻
+    Item (iii). At $k = 0$, $\mathcal{C}_3(0) = 128$ at all $512$ points, giving $\mathcal{J}_{0,3}(0) = 512 \times 128 = 65,536$. At $k = 1$, since $|\mathcal{S}_3(\varphi)| \le 128$, we have $\mathcal{C}_3(\mathcal{S}_3(\varphi)) = 128 - |\mathcal{S}_3(\varphi)| = |\mathcal{C}_3(\varphi)|$, whose sum over the ring is $2\,Q^2 = 32,768$. At $k = 4$, as $\varphi$ traverses each quadrant of length $128$, the argument $4\,\mathcal{S}_3(\varphi)$ steps by $\pm 4$ across a full period of $512$, over which the sum of $\mathcal{C}_3$ vanishes by [(21)](#eq:full-turn-zero). This proves [(50)](#eq:bessel-k0)–[(50)](#eq:bessel-k4). ◻
 
 ## Multidimensional Riemann Cubature on Shells $O_2(d)$ in Arbitrary Dimension $d$ and Rational Brackets for $\pi$ {#sec:continuum-emergence}
 
 <a id="rem:q-sqrt2-cuboctahedron-closure"></a>
-!!! tip "Remark 9"
+!!! tip "Remark 9 (Internal closure of the $\mathbb{Q}(\sqrt{d-1}) \leftrightarrow O_{d-1}(d)$ coupling in arbitrary dimension $d \ge 2$ and projection onto the unit sphere $S^{d-1}$)"
 
-    (Internal closure of the $\mathbb{Q}(\sqrt{d-1}) \leftrightarrow O_{d-1}(d)$ coupling in arbitrary dimension $d \ge 2$ and projection onto the unit sphere $S^{d-1}$). In arbitrary dimension $d \ge 2$, every vertex $e = (e_1, \dots, e_d) \in O_{d-1}(d) \subset \{-1, 0, +1\}^d$ satisfies $\sum_{i=1}^d e_i^2 = d - 1 =: m$ and lies on the Euclidean sphere of radius $|e|_2 = \sqrt{d - 1} = \sqrt{m}$ (at $d = 3$, $m = 2$, the shell $O_2(3)$ is the $12$-vertex cuboctahedron of radius $\sqrt{2}$). In the homogeneous projective arithmetic of the field $\mathbb{Q}(\sqrt{m})$ from Theorem [Theorem 6](#thm:main-34-field)(iii) (`thm39`), the radial projection of any vertex $e \in O_{d-1}(d)$ onto the unit sphere $S^{d-1}$ is represented without leaving $\mathbb{Q}(\sqrt{m})$ for $\mathbb{R}$ by integer triples $(a, b, D) \in \mathbb{Z}^3$ encoding $(a + b\sqrt{m})/D$: <a id="eq:unit-sphere-sqrt2-triple"></a>$$
+    In arbitrary dimension $d \ge 2$, every vertex $e = (e_1, \dots, e_d) \in O_{d-1}(d) \subset \{-1, 0, +1\}^d$ satisfies $\sum_{i=1}^d e_i^2 = d - 1 =: m$ and lies on the Euclidean sphere of radius $|e|_2 = \sqrt{d - 1} = \sqrt{m}$ (at $d = 3$, $m = 2$, the shell $O_2(3)$ is the $12$-vertex cuboctahedron of radius $\sqrt{2}$). In the homogeneous projective arithmetic of the field $\mathbb{Q}(\sqrt{m})$ from Theorem [Theorem 6](#thm:main-34-field)(iii) (`thm39`), the radial projection of any vertex $e \in O_{d-1}(d)$ onto the unit sphere $S^{d-1}$ is represented without leaving $\mathbb{Q}(\sqrt{m})$ for $\mathbb{R}$ by integer triples $(a, b, D) \in \mathbb{Z}^3$ encoding $(a + b\sqrt{m})/D$: <a id="eq:unit-sphere-sqrt2-triple"></a>$$
     \hat{e}_i \;=\; \frac{e_i}{\sqrt{m}} \;=\; \frac{0 + e_i\sqrt{m}}{m} \;\longleftrightarrow\; (0,\, e_i,\, m) \;\in\; \mathbb{Z}^3
       \qquad (i = 1, \dots, d). \tag{51}
     $$ Squaring each component via the multiplication rule [(28)](#eq:sqrt2-field-mul) in $\mathbb{Q}(\sqrt{m})$ yields <a id="eq:unit-sphere-sqrt2-square"></a>$$
@@ -488,9 +488,9 @@ For any three-dimensional function $F\colon \mathbb{Z}^3 \to \mathbb{Z}$, define
 $$
 
 <a id="thm:main-3"></a>
-!!! note "Theorem 10"
+!!! note "Theorem 10 (Equizonal Partition and Functional 3D Cubature on the Cuboctahedron)"
 
-    (Equizonal Partition and Functional 3D Cubature on the Cuboctahedron). At $d = 3$, for any functions $F, G\colon \mathbb{Z}^3 \to \mathbb{Z}$ of arbitrary degree and any coefficients $c_0, c_x, c_y, c_z, c_{xy}, c_{xz}, c_{yz} \in \mathbb{Z}$, the following statements hold (`thm3_continuum_integration_from_cuboctahedron_archimedes_layers`):
+    At $d = 3$, for any functions $F, G\colon \mathbb{Z}^3 \to \mathbb{Z}$ of arbitrary degree and any coefficients $c_0, c_x, c_y, c_z, c_{xy}, c_{xz}, c_{yz} \in \mathbb{Z}$, the following statements hold (`thm3_continuum_integration_from_cuboctahedron_archimedes_layers`):
 
     1.  **Equizonal partition and Simpson weights:** projecting the $12$ vertices of the cuboctahedron $O_2(3)$ onto any coordinate axis $e_x \in \{-1, 0, +1\}$ partitions the shell into three equizonal belts of $4$ vertices each: <a id="eq:equizonal-444"></a>$$
         \bigl(|Z_{-1}|,\, |Z_0|,\, |Z_{+1}|\bigr) \;=\; (4,\, 4,\, 4), \tag{57}
@@ -518,7 +518,7 @@ $$
 
 ???+ success "Доказательство"
 
-    We prove items (i)--(iii) in sequence.
+    We prove items (i)–(iii) in sequence.
 
     Item (i). The twelve vertices of $O_2(3) = \{e \in \{-1, 0, +1\}^3 \mid e_x^2 + e_y^2 + e_z^2 = 2\}$ partition by the coordinate $e_x \in \{-1, 0, +1\}$ into three disjoint slices: $$
     \begin{aligned}
@@ -549,12 +549,12 @@ $$
       3\iiint_{[-1,1]^3} 1\,\mathrm{d}V &= 3 \times 8 \;=\; 24, \\
       3\iiint_{[-1,1]^3} x^2\,\mathrm{d}V &= 3 \times \biggl(4\int_{-1}^{1} x^2\,\mathrm{d}x\biggr) \;=\; 3 \times \frac{8}{3} \;=\; 8,
     \end{aligned}
-    $$ and noting that all odd monomials integrate to zero by [(59)](#eq:functional-central-odd)--[(59)](#eq:functional-axis-odd), we obtain [(61)](#eq:riemann-3d-exact). Finally, expanding $(\mathbf{k}\cdot e)^2 = \sum_i k_i^2 e_i^2 + 2\sum_{i<j} k_i k_j e_i e_j$ and $(\mathbf{k}\cdot e)^4$ and substituting into [(60)](#eq:unified-even-cubature) at $c_0 = 0$ yields [(62)](#eq:cuboct-isotropy-2) and [(62)](#eq:cuboct-isotropy-4). ◻
+    $$ and noting that all odd monomials integrate to zero by [(59)](#eq:functional-central-odd)–[(59)](#eq:functional-axis-odd), we obtain [(61)](#eq:riemann-3d-exact). Finally, expanding $(\mathbf{k}\cdot e)^2 = \sum_i k_i^2 e_i^2 + 2\sum_{i<j} k_i k_j e_i e_j$ and $(\mathbf{k}\cdot e)^4$ and substituting into [(60)](#eq:unified-even-cubature) at $c_0 = 0$ yields [(62)](#eq:cuboct-isotropy-2) and [(62)](#eq:cuboct-isotropy-4). ◻
 
 <a id="thm:main-3b"></a>
-!!! note "Theorem 11"
+!!! note "Theorem 11 (Wronskian-Cube Rational $\pi(n)$ Brackets, Verlet-Parabola Sine Defect Law, and 3D Euler Norm-Scaling)"
 
-    (Wronskian-Cube Rational $\pi(n)$ Brackets, Verlet-Parabola Sine Defect Law, and 3D Euler Norm-Scaling). For all $Q, p, q, X, Y, x, y \in \mathbb{Z}$, the following relations hold (`thm3_continuum_integration_from_cuboctahedron_archimedes_layers`):
+    For all $Q, p, q, X, Y, x, y \in \mathbb{Z}$, the following relations hold (`thm3_continuum_integration_from_cuboctahedron_archimedes_layers`):
 
     1.  **Weierstrass radius bound and Wronskian-cube rational $\pi(n)$ brackets:** on the $L^1$-diamond $|C| + |S| = Q$, the Weierstrass radius is bounded below by <a id="eq:parallelogram-radius-bound"></a>$$
         2\,R_Q(\varphi) \;=\; Q^2 + \bigl(|\mathcal{C}_Q(\varphi)| - |\mathcal{S}_Q(\varphi)|\bigr)^2 \;\ge\; Q^2, \tag{63}
@@ -562,7 +562,7 @@ $$
         \pi_{\mathrm{out}}(n) - \pi_{\mathrm{in}}(n) \;=\; \sum_{j=0}^{n/2-1}\frac{W_s(js)^3}{I_s(js)\,R_3(js)\,R_3((j+1)s)} \;>\; 0, \tag{64}
         $$ with strict nested monotonicity as $n$ increases: <a id="eq:pi-nested-chain"></a>$$
         \pi_{\mathrm{in}}(8) = 2 \;<\; \pi_{\mathrm{in}}(16) = \frac{14}{5} \;<\; \pi_{\mathrm{in}}(32) = \frac{6486}{2125} \;<\; \pi_{\mathrm{out}}(32) = \frac{2209}{693} \;<\; \pi_{\mathrm{out}}(16) = \frac{10}{3} \;<\; \pi_{\mathrm{out}}(8) = 4, \tag{65}
-        $$ and the Huygens--Snellius combination at $n = 16$ evaluates to <a id="eq:huygens-snellius-16"></a>$$
+        $$ and the Huygens–Snellius combination at $n = 16$ evaluates to <a id="eq:huygens-snellius-16"></a>$$
         \pi_3(16) \;:=\; \frac{1}{3}\bigl(\pi_{\mathrm{in}}(16) + 2\,\pi_{\mathrm{out}}(16)\bigr) \;=\; \frac{142}{45}. \tag{66}
         $$
 
@@ -576,7 +576,7 @@ $$
 
     We prove items (i) and (ii).
 
-    Item (i). Substituting $Q = |\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)|$ into the parallelogram identity gives [(63)](#eq:parallelogram-radius-bound). On each $j$-th chord of the $n$-gon with step $s$, set for brevity $R_0 := R_3(js)$, $R_1 := R_3((j+1)s)$, $I_s := I_s(js)$, and $W_s := W_s(js)$. Then the circumscribed tangent segment is $W_s / I_s$ and the inscribed sine chord is $(W_s I_s)/(R_0 R_1)$. Subtracting the latter from the former and substituting Brahmagupta's step identity $R_0 R_1 - I_s^2 = W_s^2$ from Theorem [Theorem 3](#thm:main-1b) [(19)](#eq:brahmagupta-step-1) yields: $$
+    Item (i). Substituting $Q = |\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)|$ into the parallelogram identity gives [(63)](#eq:parallelogram-radius-bound). On each $j$-th chord of the $n$-gon with step $s$, set for brevity $R_0 := R_3(js)$, $R_1 := R_3((j+1)s)$, $I_s := I_s(js)$, and $W_s := W_s(js)$. Then the circumscribed tangent segment is $W_s / I_s$ and the inscribed sine chord is $(W_s I_s)/(R_0 R_1)$. Subtracting the latter from the former and substituting Brahmagupta’s step identity $R_0 R_1 - I_s^2 = W_s^2$ from Theorem [Theorem 3](#thm:main-1b) [(19)](#eq:brahmagupta-step-1) yields: $$
     \frac{W_s}{I_s} - \frac{W_s I_s}{R_0 R_1} \;=\; \frac{W_s(R_0 R_1 - I_s^2)}{I_s R_0 R_1} \;=\; \frac{W_s^3}{I_s R_0 R_1} \;>\; 0.
     $$ Summing over the semicircle $j \in \{0, \dots, n/2 - 1\}$ establishes [(64)](#eq:pi-wronskian-cube-gap). Direct evaluation of the finite rational sums at $n = 8, 16, 32$ and reduction to common denominators verify the inequality chain [(65)](#eq:pi-nested-chain) and identity [(66)](#eq:huygens-snellius-16): $$
     \pi_3(16) \;=\; \frac{1}{3}\biggl(\frac{14}{5} + \frac{20}{3}\biggr) \;=\; \frac{1}{3}\cdot\frac{42 + 100}{15} \;=\; \frac{142}{45}.
@@ -584,15 +584,15 @@ $$
 
     Item (ii). Expanding the left-hand side of [(67)](#eq:verlet-sine-defect) gives: $$
     5q^2 - 5(2pq - p^2) \;=\; 5(q^2 - 2pq + p^2) \;=\; 5(q - p)^2 \;\ge\; 0.
-    $$ Finally, identity [(68)](#eq:euler-norm-scaling) is the Brahmagupta--Fibonacci identity for the product of sums of two squares. ◻
+    $$ Finally, identity [(68)](#eq:euler-norm-scaling) is the Brahmagupta–Fibonacci identity for the product of sums of two squares. ◻
 
 ## Formal Verification in Lean 4 {#sec:lean4}
 
-The formalization of Theorems [Theorem 2](#thm:main-1)--[Theorem 11](#thm:main-3b) resides in the self-contained module `RotatorQuadrature.lean` in the open repository <https://github.com/AI-Guiders/scientific-papers> and comprises the following verified theorems (`0 sorryAx`, `0 Classical.choice`):
+The formalization of Theorems [Theorem 2](#thm:main-1)–[Theorem 11](#thm:main-3b) resides in the self-contained module `RotatorQuadrature.lean` in the open repository <https://github.com/AI-Guiders/scientific-papers> and comprises the following verified theorems (`0 sorryAx`, `0 Classical.choice`):
 
 - `thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz` (Theorems [Theorem 2](#thm:main-1), [Theorem 3](#thm:main-1b), [Theorem 4](#thm:main-1c));
 
-- `thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields` (Theorem [Theorem 6](#thm:main-34-field)(i)--(iii));
+- `thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields` (Theorem [Theorem 6](#thm:main-34-field)(i)–(iii));
 
 - `thm35_general_field_derivative_operator_quotient_wronskian_and_variational_euler_lagrange` (Theorem [Theorem 6](#thm:main-34-field)(iv));
 
@@ -604,8 +604,14 @@ The formalization of Theorems [Theorem 2](#thm:main-1)--[Theorem 11](#thm:main-
 
 - `thm3_continuum_integration_from_cuboctahedron_archimedes_layers` (Theorems [Theorem 10](#thm:main-3), [Theorem 11](#thm:main-3b)).
 
-::: thebibliography
-9 G. Boole, *A Treatise on the Calculus of Finite Differences*, Macmillan and Co., Cambridge--London, 1860. A. H. Stroud, *Approximate Calculation of Multiple Integrals*, Prentice-Hall, Englewood Cliffs, NJ, 1971. S. L. Sobolev, *Introduction to the Theory of Cubature Formulae*, Nauka, Moscow, 1974 (English transl.: *Cubature Formulas and Modern Analysis*, Gordon and Breach, 1992). E. F. Krause, *Taxicab Geometry: An Adventure in Non-Euclidean Geometry*, Dover Publications, New York, 1986. K. P. Thompson, "The nature of length, area, and volume in taxicab geometry," `arXiv:1101.2922` \[math.MG\], 2011. K. P. Thompson, "Taxicab calculus: Trig derivatives," `arXiv:1205.3814v2` \[math.MG\], 2012. L. de Moura and S. Ullrich, "The Lean 4 theorem prover and programming language," in *CADE 28*, LNCS vol. 12699, Springer, 2021, pp. 625--635.
-:::
+### Литература / References
+
+1.  G. Boole, *A Treatise on the Calculus of Finite Differences*, Macmillan and Co., Cambridge–London, 1860.
+2.  A. H. Stroud, *Approximate Calculation of Multiple Integrals*, Prentice-Hall, Englewood Cliffs, NJ, 1971.
+3.  S. L. Sobolev, *Introduction to the Theory of Cubature Formulae*, Nauka, Moscow, 1974 (English transl.: *Cubature Formulas and Modern Analysis*, Gordon and Breach, 1992).
+4.  E. F. Krause, *Taxicab Geometry: An Adventure in Non-Euclidean Geometry*, Dover Publications, New York, 1986.
+5.  K. P. Thompson, “The nature of length, area, and volume in taxicab geometry,” `arXiv:1101.2922` \[math.MG\], 2011.
+6.  K. P. Thompson, “Taxicab calculus: Trig derivatives,” `arXiv:1205.3814v2` \[math.MG\], 2012.
+7.  L. de Moura and S. Ullrich, “The Lean 4 theorem prover and programming language,” in *CADE 28*, LNCS vol. 12699, Springer, 2021, pp. 625–635.
 
 [^1]: AI-Guiders Research (<https://github.com/AI-Guiders/scientific-papers>). Formal verification in Lean 4 was conducted in collaboration with AI researcher Luch (AI-Guiders). Licensed under strong reciprocal Copyleft: text and tables under Creative Commons Attribution-ShareAlike 4.0 International (`CC-BY-SA-4.0`); Lean 4 proof code under GNU General Public License v3.0 or later (`GPL-3.0-or-later`).
