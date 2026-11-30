@@ -1,0 +1,207 @@
+\chapter{Второй период (\texorpdfstring{$\text{Li}\ldots\text{Ne}$}{Li..Ne}), ковалентные радиусы и четвёрка жизни \texorpdfstring{$\text{H, C, N, O}$}{H, C, N, O}}
+
+\label{ch:chem-second-period}
+
+\section{Поузловое экранирование вдоль второго периода (\texorpdfstring{$Z=3\ldots 10$}{Z=3..10})}
+\label{sec:chem-second-period-screening}
+
+На второй координационной сфере кубооктаэдра ($n=2$, $N_{\mathrm{shell}}(2)=42$ узла) первый потенциал ионизации
+определяется эффективным неэкранированным зарядом ядра $Z_{\mathrm{eff}}(Z)=Z-\sigma(Z)$ через боровский масштаб второй оболочки:
+\[
+  IE_1(Z) = \left(\frac{Z_{\mathrm{eff}}(Z)}{2}\right)^{\!2} BE_H.
+\]
+Геометрия каналов $V=(1,4,7)$ ($2s$) и $\square=(4,4,4)$ ($2p$) на сфере $k=2$ однозначно задаёт $Z_{\mathrm{eff}}(Z)$ для всех восьми элементов второго периода без вариационных интегралов Хартри--Фока:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Канал вершин $V=(1,4,7)$ (подоболочка $2s$: $\text{Li}, Z=3$ и $\text{Be}, Z=4$):}
+  каждый из двух внутренних $1s$-электронов заслоняет для второй сферы долю $1-1/\vevHierarchySteps=7/8$ заряда ядра
+  (та же доля $7/8$, что и в изоскалярной сумме магнитных моментов нуклонов).
+  Поэтому с учётом кластерного шва $1/(\geomNeighborTwelve N_\varphi)=1/156$ для лития ($Z=3$, $1s^2 2s^1$):
+  \[
+    Z_{\mathrm{eff}}(\text{Li})
+    = 3 - 2\left(1 - \frac{1}{\vevHierarchySteps}\right) + \frac{1}{\geomNeighborTwelve N_\varphi}
+    = \frac{5}{4} + \frac{1}{156} \approx 1{,}2564,
+  \]
+  а для бериллия ($Z=4$, $1s^2 2s^2$), где второй $2s$-электрон в канале $V=(1,4,7)$ перекрывает $d_{\mathrm{out}}(V)/\geomNeighborTwelve=7/12$ потока и прибавляет к $Z_{\mathrm{eff}}$ открытую долю $1-7/12=5/12$:
+  \[
+    Z_{\mathrm{eff}}(\text{Be})
+    = \frac{5}{4} + \left(1 - \frac{d_{\mathrm{out}}(V)}{\geomNeighborTwelve}\right) - \frac{1}{\geomNeighborTwelve N_\varphi}
+    = \frac{5}{3} - \frac{1}{156} \approx 1{,}6603.
+  \]
+\item \textbf{Одиночное заселение трёх ортогональных осей канала $\square=(4,4,4)$ ($2p^{1\ldots 3}$: $\text{B}, \text{C}, \text{N}$):}
+  при выходе пятого электрона на квадратную грань~$\square$ ($d_{\mathrm{in}}(\square)=4$) в атоме бора ($Z=5$, $2p^1$)
+  базовый эффективный заряд равен квадрату литиевого порога $Z_{\mathrm{eff}}(\text{B})=(5/4)^2=25/16=1{,}5625$.
+  Каждый следующий электрон, занимающий свободную перпендикулярную ось из $d=3$ осей $\{X,Y,Z\}$ канала~$\square$,
+  имеет $d_{\mathrm{in}}(\square)=4$ внутренние связи и увеличивает $Z_{\mathrm{eff}}$ на шаг квадратной грани:
+  \[
+    \Delta Z_\square
+    = \frac{1}{d_{\mathrm{in}}(\square)} + \frac{1}{\geomNeighborTwelve N_\varphi}
+    = \frac{1}{4} + \frac{1}{156}
+    = \frac{10}{39} \approx 0{,}25641,
+  \]
+  откуда для бора ($m=0$), углерода ($m=1$) и азота ($m=2$):
+  \[
+    Z_{\mathrm{eff}}(Z) = \frac{25}{16} + (Z-5)\,\Delta Z_\square,\qquad Z\in\{5,6,7\}.
+  \]
+\item \textbf{Спаривание Паули на квадратных гранях $\square_6$ ($2p^{4\ldots 6}$: $\text{O}, \text{F}, \text{Ne}$):}
+  в атоме кислорода ($Z=8$, $2p^4$) все три взаимно перпендикулярные оси канала $\square_6$ уже заняты по одному электрону;
+  четвёртый $2p$-электрон садится второй спиновой компонентой на уже занятую ось,
+  и шесть внутренних/ортогональных электронов экранируют ровно $\sigma(\text{O})=|\square|=6$ единиц заряда:
+  \[
+    Z_{\mathrm{eff}}(\text{O}) = 8 - |\square| = 8 - 6 = 2
+    \quad\Longrightarrow\quad
+    IE_1(\text{O}) = \left(\frac{2}{2}\right)^{\!2} BE_H = BE_H!
+  \]
+  При дальнейшем добавлении электронов к фтору ($Z=9$) и неону ($Z=10$) эффективный заряд растёт с тем же шагом квадратной грани~$\Delta Z_\square$:
+  \[
+    Z_{\mathrm{eff}}(Z) = 2 + (Z-8)\,\Delta Z_\square,\qquad Z\in\{8,9,10\}.
+  \]
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Первые потенциалы ионизации элементов первых двух периодов ($Z=1\ldots 10$) из геометрии каналов кубооктаэдра $V$ и $\square$ в сравнении со справочником NIST.}
+\label{tab:chem-ie-z1-10}
+\begin{tabular}{rllrrrr}
+\toprule
+$Z$ & Элемент & Канал & $Z_{\mathrm{eff}}^{\mathrm{pred}}$ & $IE_1^{\mathrm{pred}}$, эВ & $IE_1^{\mathrm{NIST}}$, эВ & Откл. \\
+\midrule
+1  & H  & $V_{k=1}$ ($1s^1$)                   & $1{,}0000$ & $13{,}6057$ & $13{,}5984$ & $+0{,}05\%$ \\
+2  & He & $V_{k=1}$ ($1s^2$, $\uparrow\downarrow$) & $1{,}3493$ & $24{,}7693$ & $24{,}5874$ & $+0{,}74\%$ \\
+3  & Li & $V_{k=2}$ ($2s^1$)                   & $1{,}2564$ & $5{,}3694$  & $5{,}3917$  & $-0{,}41\%$ \\
+4  & Be & $V_{k=2}$ ($2s^2$, $\uparrow\downarrow$) & $1{,}6603$ & $9{,}3759$  & $9{,}3227$  & $+0{,}57\%$ \\
+5  & B  & $\square_{k=2}$ ($2p^1$, 1 ось)      & $1{,}5625$ & $8{,}3043$  & $8{,}2980$  & $+0{,}08\%$ \\
+6  & \textbf{C}  & $\square_{k=2}$ ($2p^2$, 2 оси $\perp$) & $1{,}8189$ & $\mathbf{11{,}2534}$ & $\mathbf{11{,}2603}$ & $\mathbf{-0{,}06\%}$ \\
+7  & \textbf{N}  & $\square_{k=2}$ ($2p^3$, 3 оси $\perp$) & $2{,}0753$ & $\mathbf{14{,}6498}$ & $\mathbf{14{,}5341}$ & $\mathbf{+0{,}80\%}$ \\
+8  & \textbf{O}  & $\square_{k=2}$ ($2p^4$, $\sigma=|\square|=6$) & $2{,}0000$ & $\mathbf{13{,}6057}$ & $\mathbf{13{,}6181}$ & $\mathbf{-0{,}09\%}$ \\
+9  & F  & $\square_{k=2}$ ($2p^5$, 2 пары)     & $2{,}2564$ & $17{,}3180$ & $17{,}4228$ & $-0{,}60\%$ \\
+10 & Ne & $\square_{k=2}$ ($2p^6$, октет)      & $2{,}5128$ & $21{,}4775$ & $21{,}5645$ & $-0{,}40\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Максимальное расхождение по всем десяти элементам первых двух периодов ($\text{H}\ldots\text{Ne}$, \cref{tab:chem-ie-z1-10})
+составляет менее~$0{,}80\%$, а для углерода и кислорода --- менее~$0{,}1\%$.
+
+\section{Линейный закон ковалентных радиусов второго периода и длина пептидной связи}
+\label{sec:chem-covalent-radii}
+
+Ковалентный радиус атома водорода (половина равновесной длины связи молекулы~$\text{H}_2$) равен проекции боровского радиуса на вписанную сферу кубооктаэдра:
+\[
+  r_{\mathrm{cov}}(\text{H}) = \frac{1}{2} R_e(\text{H}_2) = \caKappaGeom\,a_0 \approx 0{,}3742\ \text{\normalfont\AA}
+  \qquad\bigl(\text{справочник: }0{,}371\ \text{\normalfont\AA}\bigr).
+\]
+На второй оболочке ($n=2$, $Z\in\{4,5,6,7,8,9\}$) каждый добавленный протон ядра ($\Delta Z=+1$) стягивает спиновую пару ($\uparrow\downarrow$, множитель~$2$) по $N_\varphi=1+\geomNeighborTwelve=13$ узлам одетого кластера ровно на долю $2/N_\varphi=2/13$ от тройного шага $d\cdot r_{\mathrm{cov}}(\text{H})$:
+\begin{equation}
+\label{eq:chem-covalent-radius-law}
+  r_{\mathrm{cov}}(Z)
+  = \left(d - \frac{2Z}{N_\varphi}\right)\caKappaGeom\,a_0
+  = \frac{39 - 2Z}{13}\,\caKappaGeom\,a_0,
+  \qquad Z\in\{4,5,6,7,8,9\}.
+\end{equation}
+Формула~\eqref{eq:chem-covalent-radius-law} без единого подгоняемого параметра воспроизводит ковалентные радиусы всех нещелочных элементов второго периода с точностью лучше~$1\%$:
+\begin{itemize}[noitemsep]
+\item $\text{Be}\ (Z=4)$: $r_{\mathrm{cov}} = \frac{31}{13}\caKappaGeom a_0 \approx 0{,}892\ \text{\normalfont\AA}$ (справочник: $0{,}90\ \text{\normalfont\AA}$, откл.\ $-0{,}86\%$);
+\item $\text{B}\ (Z=5)$: $r_{\mathrm{cov}} = \frac{29}{13}\caKappaGeom a_0 \approx 0{,}835\ \text{\normalfont\AA}$ (справочник: $0{,}84\ \text{\normalfont\AA}$, откл.\ $-0{,}63\%$);
+\item $\text{C}\ (Z=6)$: $r_{\mathrm{cov}} = \frac{27}{13}\caKappaGeom a_0 \approx 0{,}777\ \text{\normalfont\AA}$ (справочник: $0{,}77\ \text{\normalfont\AA}$, откл.\ $+0{,}93\%$);
+\item $\text{N}\ (Z=7)$: $r_{\mathrm{cov}} = \frac{25}{13}\caKappaGeom a_0 \approx 0{,}720\ \text{\normalfont\AA}$ (справочник: $0{,}715\ \text{\normalfont\AA}$, откл.\ $+0{,}64\%$);
+\item $\text{O}\ (Z=8)$: $r_{\mathrm{cov}} = \frac{23}{13}\caKappaGeom a_0 \approx 0{,}662\ \text{\normalfont\AA}$ (справочник: $0{,}66\ \text{\normalfont\AA}$, откл.\ $+0{,}31\%$);
+\item $\text{F}\ (Z=9)$: $r_{\mathrm{cov}} = \frac{21}{13}\caKappaGeom a_0 \approx 0{,}604\ \text{\normalfont\AA}$ (справочник: $0{,}60\ \text{\normalfont\AA}$, откл.\ $+0{,}74\%$).
+\end{itemize}
+Особую роль в биохимии играет сумма ковалентных радиусов углерода ($Z=6$) и азота ($Z=7$) --- длина одинарной связи~$\text{C--N}$ белкового остова:
+\[
+  R(\text{C--N})
+  = r_{\mathrm{cov}}(6) + r_{\mathrm{cov}}(7)
+  = \frac{27 + 25}{13}\,\caKappaGeom\,a_0
+  = 4\caKappaGeom\,a_0
+  = 2 R_e(\text{H}_2)
+  \approx 1{,}497\ \text{\normalfont\AA}
+\]
+(эксперимент: $1{,}471\ \text{\normalfont\AA}$),
+где кластерный знаменатель $N_\varphi=13$ сокращается \emph{нацело} ($52/13=4$), делая шаг $\text{C--N}$ белковой цепи строго соизмеримым с решёткой водорода ($2 R_e(\text{H}_2)$)!
+
+\subsection{Кратные связи (\texorpdfstring{$sp^2, sp$}{sp2, sp}) через проекцию гексагонального среза \texorpdfstring{$\caKappaGeom_{\mathrm{hex}}$}{kappa\_hex} и пептидное звено Полинга--Кори}
+\label{sec:chem-multiple-bonds}
+
+При переходе атома второго периода из трёхмерного тетраэдрического канала $sp^3$ ($\caKappaGeom_{\mathrm{FCC}}=\caKappaGeom$) в плоский гексагональный срез $\{111\}$ ($sp^2$, порядок связи $b=2$) или вдоль одномерного ребра ($sp$, порядок связи $b=3$) его ковалентный радиус сжимается множителем вписанной окружности гексагонального среза $\caKappaGeom_{\mathrm{hex}}=\sqrt{3}/2$ (\bcref{ch:carrier}, причём $\caKappaGeom_{\mathrm{hex}}^2 = d/d_{\mathrm{in}}(\square) = 3/4$):
+\begin{equation}
+\label{eq:chem-multiple-bond-radius}
+  r_{\mathrm{cov}}^{(b)}(Z) = \caKappaGeom_{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
+  \qquad b\in\bigl\{1,\ \tfrac{3}{2},\ 2,\ 3\bigr\}.
+\end{equation}
+Из~\eqref{eq:chem-multiple-bond-radius} без подгоняемых параметров следуют длины двойных и тройных связей и всех трёх связей плоского \emph{trans}-пептидного звена $\text{C}_{\alpha,i}\text{--C}'_i(=\text{O}_i)\text{--NH}_{i+1}\text{--C}_{\alpha,i+1}$ в срезе $\{111\}$ (при резонансном порядке $b=3/2$ на атоме азота):
+\begin{itemize}[noitemsep]
+\item \textbf{Двойная связь $\text{C=C}$:} $2\,\caKappaGeom_{\mathrm{hex}}\,r_{\mathrm{cov}}^{(1)}(\text{C}) \approx 1{,}346\ \text{\normalfont\AA}$ (NIST этилен: $1{,}339\ \text{\normalfont\AA}$, откл.\ $+0{,}53\%$);
+\item \textbf{Карбонильная связь $\text{C=O}$:} $\caKappaGeom_{\mathrm{hex}}\bigl(r_{\mathrm{cov}}^{(1)}(\text{C}) + r_{\mathrm{cov}}^{(1)}(\text{O})\bigr) \approx 1{,}246\ \text{\normalfont\AA}$ (NIST карбонил: $1{,}235\ \text{\normalfont\AA}$, откл.\ $+0{,}92\%$);
+\item \textbf{Тройная связь $\text{N}\equiv\text{N}$:} $2\,\caKappaGeom_{\mathrm{hex}}^2\,r_{\mathrm{cov}}^{(1)}(\text{N}) = \frac{2d}{d_{\mathrm{in}}(\square)}\,r_{\mathrm{cov}}^{(1)}(\text{N}) \approx 1{,}079\ \text{\normalfont\AA}$ (NIST $\text{N}_2$: $1{,}098\ \text{\normalfont\AA}$, откл.\ $-1{,}67\%$);
+\item \textbf{Три связи пептидного звена Полинга--Кори:}
+  $R(\text{C}_\alpha\text{--C}') = (1+\caKappaGeom_{\mathrm{hex}})\,r_{\mathrm{cov}}^{(1)}(\text{C}) \approx 1{,}450\ \text{\normalfont\AA}$ (рентген: $1{,}45\text{--}1{,}51\ \text{\normalfont\AA}$),
+  $R(\text{C}'\text{--N}) = \caKappaGeom_{\mathrm{hex}}\,r_{\mathrm{cov}}^{(1)}(\text{C}) + \frac{1+\caKappaGeom_{\mathrm{hex}}}{2}\,r_{\mathrm{cov}}^{(1)}(\text{N}) \approx 1{,}344\ \text{\normalfont\AA}$ (рентген: $1{,}330\ \text{\normalfont\AA}$, откл.\ $+1{,}08\%$),
+  $R(\text{N--C}_\alpha) = r_{\mathrm{cov}}^{(1)}(\text{C}) + \frac{1+\caKappaGeom_{\mathrm{hex}}}{2}\,r_{\mathrm{cov}}^{(1)}(\text{N}) \approx 1{,}449\ \text{\normalfont\AA}$ (рентген: $1{,}455\ \text{\normalfont\AA}$, откл.\ $-0{,}44\%$);
+\item \textbf{Виртуальный шаг $d(\text{C}_{\alpha,i},\text{C}_{\alpha,i+1})$ в \emph{trans}-пептидной плоскости $\{111\}$ ($120^\circ$):}
+  $3{,}756\ \text{\normalfont\AA} \approx (\geomNeighborTwelve-2)\,\caKappaGeom\,a_0 = 3{,}742\ \text{\normalfont\AA}$ (рентген Полинга--Кори: $3{,}800\ \text{\normalfont\AA}$, откл.\ $-1{,}16\%$).
+\end{itemize}
+
+\section{Переход к третьему периоду (\texorpdfstring{$\text{Si, P, S}$}{Si, P, S}): фосфатный хребет ДНК и дисульфидные мосты}
+\label{sec:chem-period3-radii}
+
+При переходе от $p$-элементов второго периода ($n=2$: $\text{C, N, O}$ при $Z_2\in\{6,7,8\}$) к гомологичным элементам третьего периода ($n=3$: $\text{Si, P, S}$ при $Z_3=Z_2+\vevHierarchySteps\in\{14,15,16\}$) добавляется одна полная координационная оболочка из $\geomNeighborTwelve=12$ узлов внутри $13$-узлового кластера $N_\varphi=13$.
+В результате ковалентный радиус увеличивается ровно на шаг звезды $\Delta r_{2\to 3}=(\geomNeighborTwelve/N_\varphi)\caKappaGeom a_0 = (12/13)\caKappaGeom a_0$:
+\begin{equation}
+\label{eq:chem-period3-covalent-radius}
+  r_{\mathrm{cov}}^{(n=3)}(Z_3)
+  = r_{\mathrm{cov}}^{(n=2)}(Z_3-\vevHierarchySteps) + \frac{\geomNeighborTwelve}{N_\varphi}\,\caKappaGeom\,a_0
+  = \frac{39 - 2(Z_3-\vevHierarchySteps) + \geomNeighborTwelve}{N_\varphi}\,\caKappaGeom\,a_0,
+  \qquad Z_3\in\{14,15,16\}.
+\end{equation}
+Формула~\eqref{eq:chem-period3-covalent-radius} без подгоночных параметров определяет размеры ключевых гетероатомов третьего периода в биохимии:
+\begin{itemize}[noitemsep]
+\item \textbf{Кремний ($\text{Si}, Z=14$, под~$\text{C}$):} $r_{\mathrm{cov}} = \frac{27+12}{13}\caKappaGeom a_0 = 3\caKappaGeom a_0 \approx 1{,}123\ \text{\normalfont\AA}$ (справочник: $1{,}11\ \text{\normalfont\AA}$, откл.\ $+1{,}1\%$);
+\item \textbf{Фосфор ($\text{P}, Z=15$, под~$\text{N}$ --- сахарофосфатный хребет ДНК/РНК и АТФ):}
+  $r_{\mathrm{cov}} = \frac{25+12}{13}\caKappaGeom a_0 = \frac{37}{13}\caKappaGeom a_0 \approx 1{,}065\ \text{\normalfont\AA}$ (справочник: $1{,}070\ \text{\normalfont\AA}$, откл.\ $-0{,}47\%$);
+\item \textbf{Сера ($\text{S}, Z=16$, под~$\text{O}$ --- старт-кодон $\text{Met}$ и дисульфидные сшивки $\text{Cys--Cys}$):}
+  $r_{\mathrm{cov}} = \frac{23+12}{13}\caKappaGeom a_0 = \frac{35}{13}\caKappaGeom a_0 \approx 1{,}007\ \text{\normalfont\AA}$ (половина дисульфидного моста $R(\text{S--S})/2 = 1{,}025\ \text{\normalfont\AA}$, откл.\ $-1{,}7\%$).
+\end{itemize}
+
+\begin{theorem}[Правило двойных связей ($\text{CO}_2$ против $\text{SiO}_2$) и отбор шести биогенных элементов \texttt{CHNOPS}]
+\label{thm:chem-chnops-selection}
+На решётке~\latGCKshort\ разделение ролей между вторым периодом ($\text{C, N, O}$, $n=2$) и третьим периодом ($\text{Si, P, S}$, $n=3$) вытекает непосредственно из отношения ковалентных радиусов~\eqref{eq:chem-covalent-radius-law} и~\eqref{eq:chem-period3-covalent-radius} без свободных параметров:
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Устойчивость плоских $\pi$-связей во втором периоде ($\text{C, N, O}$ в срезе $\{111\}$):}
+  у элементов второго периода ($Z\in\{6,7,8\}$) между валентной оболочкой $k=2$ и ядром находится только $2$-электронная $1s^2$-оболочка ($k=1$). Благодаря малому ковалентному радиусу $r_{\mathrm{cov}}^{(1)}(\text{C}) = \frac{27}{13}\caKappaGeom a_0 \approx 0{,}777\ \text{\normalfont\AA}$ и $r_{\mathrm{cov}}^{(1)}(\text{O}) = \frac{23}{13}\caKappaGeom a_0 \approx 0{,}662\ \text{\normalfont\AA}$ сжатие межъядерного расстояния множителем $\caKappaGeom_{\mathrm{hex}} = \sqrt{3}/2$ в плоском срезе $\{111\}$ ($R(\text{C=O}) \approx 1{,}246\ \text{\normalfont\AA}$) обеспечивает сильное боковое перекрывание ортогональных $2p$-граней~$\square_6$, делая двойную связь энергетически выгоднее двух одинарных $\sigma$-связей ($E(\text{C=O}) > 2\,E(\text{C--O})$). Это стабилизирует мономерный газ $\text{CO}_2$, плоские гетероциклы оснований ДНК/РНК и плоский пептидный узел при $T_{\mathrm{melt}}\ldots T_{\mathrm{boil}}$.
+\item \textbf{Ослабление бокового $\pi$-перекрывания в третьем периоде и полимеризация $\text{SiO}_2$:}
+  при переходе от углерода ($Z=6$) к кремнию ($Z=14$) добавляется полная замкнутая оболочка из $\geomNeighborTwelve = 12$ электронов ($2s^2 2p^6$), увеличивающая ковалентный радиус на шаг звезды $\Delta r_{2\to 3} = \frac{12}{13}\caKappaGeom a_0$ до $r_{\mathrm{cov}}^{(1)}(\text{Si}) = \frac{39}{13}\caKappaGeom a_0 = 3\caKappaGeom a_0 \approx 1{,}123\ \text{\normalfont\AA}$. Поскольку энергия бокового $\pi$-сцепления параллельных $p$-гантелей падает обратно пропорционально квадрату межъядерного расстояния, относительный вклад $\pi$-связи у кремния по сравнению с углеродом ослабляется в
+  \begin{equation}
+  \label{eq:chem-pi-suppression-si}
+    \frac{E_\pi(\text{Si}) / E_\sigma(\text{Si})}{E_\pi(\text{C}) / E_\sigma(\text{C})}
+    = \left(\frac{r_{\mathrm{cov}}^{(1)}(\text{C})}{r_{\mathrm{cov}}^{(1)}(\text{Si})}\right)^{\!2}
+    = \left(\frac{27}{39}\right)^{\!2}
+    = \left(\frac{9}{13}\right)^{\!2}
+    = \frac{81}{169} \approx 0{,}479 < \frac{1}{2}.
+  \end{equation}
+  Более чем двукратное падение энергии $\pi$-связи делает две одинарные $\sigma$-связи вдоль вершин тетраэдра~$K_4$ энергетически выгоднее одной двойной связи ($2\,E_\sigma(\text{Si--O}) > E_{\sigma+\pi}(\text{Si=O})$), вследствие чего кремний вместо летучего мономера образует твёрдую трёхмерную тетраэдрическую решётку кварца~$\text{SiO}_2$ и исключается из плоского информационного остова $\{111\}$.
+\item \textbf{Специализация фосфора ($\text{P}, Z=15$) и серы ($\text{S}, Z=16$) как $\sigma$-шарниров:}
+  в отличие от четырёхвалентного кремния, дающего жёсткую $3\mathrm{D}$-сетку, пятивалентный фосфор ($r_{\mathrm{cov}} = \frac{37}{13}\caKappaGeom a_0$) и шестивалентная сера ($r_{\mathrm{cov}} = \frac{35}{13}\caKappaGeom a_0$) за счёт того же ослабления $\pi$-кратности образуют в водной среде энергоёмкие одиночные мосты с умеренным барьером переключения: тетраэдрические фосфатные узлы $\text{PO}_4^{3-}$ с квантом гидролиза $\Delta G_{\mathrm{ATP}} = (d-1)E_{\mathrm{HB}} = 2E_{\mathrm{HB}}$ и обратимые дисульфидные сшивки $\text{Cys--Cys}$ ($R(\text{S--S}) = 2r_{\mathrm{cov}}(\text{S}) \approx 2{,}014\ \text{\normalfont\AA}$).
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Диофантов отбор соизмеримых полимерных хребтов ($Z_1 + Z_2 = N_\varphi = 13$) и два планетарных класса биосфер]
+\label{cor:chem-diophantine-backbones-planets}
+Из линейного закона ковалентных радиусов второго периода~\eqref{eq:chem-covalent-radius-law} следует, что длина одинарной гетероатомной связи $R(Z_1\text{--}Z_2) = r_{\mathrm{cov}}^{(1)}(Z_1) + r_{\mathrm{cov}}^{(1)}(Z_2)$ соизмерима с шагом водородного кубооктаэдра $r_{\mathrm{cov}}(\text{H}) = \caKappaGeom a_0$ без дробного остатка по модулю $N_\varphi = 13$ тогда и только тогда, когда
+\begin{equation}
+\label{eq:chem-diophantine-backbone-13}
+  \frac{r_{\mathrm{cov}}^{(1)}(Z_1) + r_{\mathrm{cov}}^{(1)}(Z_2)}{r_{\mathrm{cov}}(\text{H})}
+  = \frac{78 - 2(Z_1 + Z_2)}{13}
+  = 6 - \frac{2(Z_1 + Z_2)}{13} \in \mathbb{Z}
+  \quad\Longleftrightarrow\quad
+  Z_1 + Z_2 = N_\varphi = 13.
+\end{equation}
+Среди многовалентных $p$-элементов канала квадратных граней~$\square_6$ ($Z\in\{5,6,7,8\}$) диофантово уравнение~\eqref{eq:chem-diophantine-backbone-13} при $Z_1 < Z_2$ имеет ровно два решения с тождественной длиной звена $R(Z_1\text{--}Z_2) = 4\caKappaGeom a_0 = 2R_e(\text{H}_2) \approx 1{,}497\ \text{\normalfont\AA}$, которые однозначно классифицируют возможные химические субстраты жизни по температурно-растворительному окну планеты:
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Водные миры ($T \in [T_{\mathrm{melt}}, T_{\mathrm{boil}}] = [278, 371]\ \mathrm{К}$, решение $(Z_1, Z_2) = (6, 7) = (\text{C, N})$):}
+  в жидкой воде~$\text{H}_2\text{O}$ (существующей благодаря резонансу $IE_1(\text{O}) = IE_1(\text{H}) = BE_H$) связь $\text{C--N}$ кинетически устойчива против спонтанного гидролиза и образует пептидный и нуклеиновый остов \texttt{CHNOPS}-жизни, тогда как второе решение $(5, 8) = (\text{B--O})$ в избытке воды обратимо гидролизуется до борат-иона, выполняющего пребиотическую роль селективного геометрического шаблона, стабилизирующего фуранозное кольцо рибозы РНК за счёт точного совпадения шага $R(\text{B--O}) = R(\text{C--N}) = 4\caKappaGeom a_0$.
+\item \textbf{Безводные высокотемпературные и апротонные миры ($T > T_{\mathrm{boil}}(\text{H}_2\text{O})$, решение $(Z_1, Z_2) = (5, 8) = (\text{B, O})$ в паре с $(5, 7) = (\text{B, N})$):}
+  в отсутствие свободной воды, разрушающей эфиры бора, пара $(5, 8)$ ($\text{B--O}$, $5+8=13$) совместно с изоэлектронным аналогом углерода $(5, 7)$ ($\text{B--N}$, $5+7=12=2\times 6$, гексагональные кольца боразина и $h\text{-BN}$ в срезе $\{111\}$ с шагом $R(\text{B--N}) = R(\text{C--C}) = \frac{27}{13}\caKappaGeom a_0$) образует единственный геометрически соизмеримый полимерный двойник углеродно-азотной органики.
+\item \textbf{Криогенные миры ($T < T_{\mathrm{melt}}(\text{H}_2\text{O}) \approx 278\ \mathrm{К}$, ступень мягкой грани $E_{\mathrm{soft}}^{(-1)} = \frac{2}{7}E_{\mathrm{HB}}$):}
+  ниже точки замерзания воды основной водородный квант $E_{\mathrm{HB}} = BE_H/63 \approx 0{,}216\ \mathrm{эВ}$ ($E_{\mathrm{HB}} \approx 27\,k_{\mathrm{B}}T$ при $94\ \mathrm{К}$) переходит из режима мягкого переключателя в режим жёсткого каркаса памяти ($E_{\mathrm{hard}}$), тогда как роль обратимого мягкого замка переходит к кванту плавления мягкой грани кубооктаэдра $E_{\mathrm{soft}}^{(-1)} = \frac{d-1}{d_{\mathrm{soft}}}E_{\mathrm{HB}} = \frac{2}{7}E_{\mathrm{HB}} \approx 0{,}0617\ \mathrm{эВ}$ (см.\ \cref{thm:chem-three-thermal-windows}).
+\end{enumerate}
+\end{corollary}

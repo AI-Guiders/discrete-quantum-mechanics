@@ -1,0 +1,255 @@
+\chapter{Критические эксперименты и инженерные гейты верификации (серия CE-RD)}
+
+\label{ch:applied-critical-experiments}
+
+\begin{labseries}{Серия CE-RD: когерентное схлопывание барьера кубооктаэдра, фазовый храповик и 4-канальная голономная томография}{sec:lab-series-ce-rd}
+\begin{labrecord}{CE-RD-01 · Когерентное схлопывание импеданса барьера \texorpdfstring{$D(x)\to\varepsilon=8\,192$}{D(x)->8192} в 12-лучевом кубооктаэдре (\texorpdfstring{$25\times\text{--}587\times$}{25x-587x})}{lab:ce-rd-01}
+\label{exp:cerd01}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Во сколько раз когерентная противофазная накачка $12$ вершин кубооктаэдра~$O_2$ во втором квадранте фазового кольца ($139 \le |A_{xy}| \le 256$, $C(A_{xy}) \le -11$) снижает реактивный знаменатель барьера $D(x) = \zeta_{\mathrm{real}}(x) + 128\mu(x)^2 + \varepsilon$ по сравнению с некогерентным тепловым режимом ($|A_{xy}| \le 41$, $C(A_{xy}) \ge +87$), и разрушается ли рождение вихревой пары на такте $t=2$ при отключении защитного пола $D \le 0 \mapsto \varepsilon = 8\,192$?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Точные целочисленные значения импеданса $D_{\mathrm{thermal}}(13) = 206\,260$, $D_{\mathrm{thermal}}(64) = 4\,808\,704$ и $D_{\max}(64) = 6\,823\,936$ в первом квадранте (\texttt{coherent\_\allowbreak cuboctahedron\_\allowbreak barrier\_\allowbreak collapse\_\allowbreak 587x}).
+\item Схлопывание знаменателя $D_{\mathrm{coherent}}(64) = \varepsilon = 8\,192$ при $|A_{xy}| = 139$ ($C(139) = -11$, $D_{\mathrm{raw}} = -8\,192 \le 0$) и отношения барьеров $25\times$, $587\times$ и $833\times$.
+\item Реальное срабатывание порога $D_{\mathrm{raw}} = -113\,826 \le 0 \mapsto D = 8\,192$ в узле $(-2,-1,-1)$ на такте $t=1$ эволюции $\mathrm{IV}(3)=263$ (\texttt{ablation\_\allowbreak no\_\allowbreak denom\_\allowbreak guard\_\allowbreak corrupts\_\allowbreak t2\_\allowbreak vortex\_\allowbreak pair}).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Когерентная противофазная накачка по $12$ направлениям кубооктаэдра снижает знаменатель барьера ровно в $25$ раз при $\mu=13$ и в $587$ раз при $\mu=64$ ($833$ раза относительно синфазного потолка), а снятие защитного пола $D>0$ роняет число рождённых $xy$-вихрей на $t=2$ с $26$ до $24$.
+
+\textbf{Наблюдаемые.}
+Знаменатели $D_{\mathrm{thermal}}(\mu)$, $D_{\mathrm{coherent}}(\mu)$, коэффициенты редукции барьера $K_{13}, K_{64}, K_{\max}$ и число рождённых $xy$-вихрей $N_{xy}(t=2)$ (табл.~\ref{tab:exp-ce-rd-01}).
+
+\textbf{Критерий согласия с теорией.}
+Точные целочисленные равенства $K_{13} = 25$, $K_{64} = 587$, $K_{\max} = 833$ и $N_{xy}(t=2) = 26$ (тип~B, машинная верификация в Lean~4).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:applied-barrier-collapse} при $|A_{xy}| = 139$ тиков проекция грани равна $C(139) = 128 - 139 = -11$, так что сумма по $12$ соседям кубооктаэдра $\zeta_{\mathrm{real}} = -132\mu^2$ компенсирует собственный барьер $+128\mu^2$, переводя знаменатель~$D$ на вакуумный пол $\varepsilon = 8\,192$.
+
+\textbf{Проверка размерностей.}
+В естественных единицах ядра~$\Mlayer$ амплитуда $\mu\in\{1,\dots,64\}$ измеряется в квантах, проекция грани $C(A)\in[-128,128]$ --- в долях $Q_\square=128$, а все слагаемые знаменателя~$D$ ($\zeta_{\mathrm{real}}$, $128\mu^2$ и $\varepsilon = 64\times 128 = 8\,192$) имеют единую размерность $\mathrm{кванты}^2\cdot Q_\square$, поэтому отношение $K = D_{\mathrm{thermal}}/D_{\mathrm{coherent}}$ строго безразмерно ($[K] = 1$).
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{UnifiedOperators.lean}, \texttt{WorldTrajectory.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Вычислить в целочисленной арифметике $D_{\mathrm{thermal}}(\mu)$ при $|A_{xy}|=41$ и $D_{\mathrm{coherent}}(\mu)$ при $|A_{xy}|=139$ для $\mu\in\{13, 64\}$.
+\item Проверить срабатывание условия $D_{\mathrm{raw}} \le 0 \mapsto \varepsilon = 8\,192$ на такте $t=1$ траектории $g^t(\mathrm{IV}(3)=263)$ в узле $(-2,-1,-1)$.
+\item Сравнить полный 3D-ценз вихревых плакетов при $t=2$ с защитным полом $D>0$ и при его отключении.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Верификация когерентного схлопывания барьера кубооктаэдра (CE-RD-01)}
+\label{tab:exp-ce-rd-01}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Гейт / Наблюдаемое & Теоретическая формула & Значение (Lean 4 / Python) & Допуск & Статус \\
+\midrule
+Тепловой барьер $D_{\mathrm{thermal}}(13)$ & $1172\cdot 13^2 + 8192$ & $206\,260$ & $0$ & PASS \\
+Тепловой барьер $D_{\mathrm{thermal}}(64)$ & $1172\cdot 64^2 + 8192$ & $4\,808\,704$ & $0$ & PASS \\
+Когерентный пол $D_{\mathrm{coherent}}(64)$ & $|A|=139 \implies \varepsilon$ & $8\,192$ & $0$ & PASS \\
+Выигрыш барьера $(K_{13}, K_{64}, K_{\max})$ & $\lfloor D / 8192\rfloor$ & $(25\times,\ 587\times,\ 833\times)$ & $0$ & PASS \\
+Абляция защиты $D>0$ на $t=1\to 2$ & $N_{xy}(2)\colon 26 \to 24$ & $D_{\mathrm{raw}}=-113\,826,\ 26\ne 24$ & $0$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Все вычисления выполнены в точной целочисленной арифметике $\mathbb{Z}$ без погрешности округления ($\Delta = 0$, тип~B) и проверены ядром Lean~4 без использования аксиом (`does not depend on any axioms`).
+
+\textbf{Вывод.}
+Перевод $12$ лучей кубооктаэдра во второй квадрант фазового кольца ($|A_{xy}|\ge 139$ тиков) компенсирует собственный барьер узла $+128\mu^2$ отрицательной продольной голономией $\zeta_{\mathrm{real}}\le -132\mu^2$ и снижает порог топологического пробоя смены ветви в $25\text{--}587$ раз без теплового разогрева числителя.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-rd-01}.
+\end{labrecord}
+
+\begin{labrecord}{CE-RD-02 · Квантовый фазовый храповик \texorpdfstring{$-1$}{-1} тик на доменной стенке (\texttt{Int.fdiv}) и топологический сброс \texorpdfstring{$512\,n_f$}{512 n\_f}}{lab:ce-rd-02}
+\label{exp:cerd02}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Порождает ли целочисленное деление с остатком вниз $\lfloor u/D\rfloor$ (\texttt{Int.fdiv}) в законе ворот~$\Phi$ неустранимую киральную асимметрию $-1$ тик между противоположными берегами плоской доменной стенки при симметричном по модулю возбуждении $\pm u$, и сохраняется ли строго сумма топологических зарядов $\Delta n_{f_+} + \Delta n_{f_-} = 0$ при каждом сбросе $512$ тиков связности через общее ребро?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Асимметрию импульсов $\Phi_+ = +76$ и $\Phi_- = -77$ тиков ($\Phi_+ + \Phi_- = -1$ тик) на плоской доменной стенке $\mathrm{IV}(3)=263$ при $t=0$ (\texttt{iv263\_\allowbreak flat\_\allowbreak domain\_\allowbreak wall\_\allowbreak asymmetry\_\allowbreak t0}).
+\item Полное исчезновение кирального эффекта ($\Phi_+^{\mathrm{tdiv}} + \Phi_-^{\mathrm{tdiv}} = +76 + (-76) = 0$) при замене деления вниз \texttt{Int.fdiv} на усечение к нулю \texttt{Int.tdiv} (\texttt{ablation\_\allowbreak tdiv\_\allowbreak destroys\_\allowbreak domain\_\allowbreak wall\_\allowbreak chiral\_\allowbreak asymmetry}).
+\item Точное равенство $(d_1 A)_f = 512\,n_f$ и сохранение заряда $\Delta n_{f_+} + \Delta n_{f_-} = 0$ при перебросе общего ребра на $\Delta k_e = \pm 1$ (\texttt{plaquette\_\allowbreak flux\_\allowbreak eq\_\allowbreak 512\_\allowbreak mul\_\allowbreak winding}, \texttt{shared\_\allowbreak edge\_\allowbreak charge\_\allowbreak conservation}).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Деление с остатком вниз $\lfloor u/D\rfloor$ действует как точный квантовый храповик с шагом $-1$ тик за такт на любой доменной стенке с $u\bmod D\ne 0$, а каждый переход ребра через разрез Паули $\pm 256$ высвобождает или запасает ровно $512$ тиков фазовой связности при нулевом изменении суммарного топологического заряда.
+
+\textbf{Наблюдаемые.}
+Импульсы $\Phi_+, \Phi_-$, сумма храповика $\Delta\Phi_{\mathrm{ratchet}} = \Phi_+ + \Phi_-$, результат абляции $\Delta\Phi_{\mathrm{tdiv}}$ и квант сброса потока $\Delta B_f$ (табл.~\ref{tab:exp-ce-rd-02}).
+
+\textbf{Критерий согласия с теорией.}
+Точные целочисленные равенства $\Delta\Phi_{\mathrm{ratchet}} = -1$, $\Delta\Phi_{\mathrm{tdiv}} = 0$, $\Delta B_f = 512\,\Delta n_f$ и $\Delta n_{f_+} + \Delta n_{f_-} = 0$ (тип~B, нулевой допуск).
+
+\subsubsection*{Теоретическая часть}
+Для любого целого числителя $u = qD + r$ с остатком $0 < r < D$ имеем $\lfloor +u/D\rfloor = q$, тогда как $-u = -(q+1)D + (D-r)$ даёт $\lfloor -u/D\rfloor = -(q+1)$, откуда $\lfloor +u/D\rfloor + \lfloor -u/D\rfloor = -1$ независимо от величины~$q$.
+
+\textbf{Проверка размерностей.}
+Фазовые импульсы $\Phi_\pm$, реберная связность $A_e \in (-256,256]$ и плакетный поток $B_f = 512\,n_f$ измеряются в безразмерных тиках кольца $\mathbb{Z}_{512}$ ($[\Phi] = [B_f] = 1\ \text{тик}$), которым на макроуровне~$\Tlayer$ отвечает квант действия $s_0 = h / 512$.
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{WorldTrajectory.lean}, \texttt{HolonomyMaxwell.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Вычислить голономии $(\zeta_{\mathrm{real}},\zeta_{\mathrm{imag}}) = (134\,862,\ \pm 70\,980)$ на противоположных сторонах плоской стенки октантов $\mathrm{IV}(3)=263$.
+\item Сравнить выход ворот при делении вниз \texttt{Int.fdiv} ($+76$ и $-77$) и при усечении к нулю \texttt{Int.tdiv} ($+76$ и $-76$).
+\item Проверить рождение первого вихревого плакета $B_f(2) = 32 + 85 + 196 + 199 = 512$ ($n_f(2) = +1$) в центральном углу~$K_3$ на такте $t=2$.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Верификация квантового фазового храповика и топологического сброса $512\,n_f$ (CE-RD-02)}
+\label{tab:exp-ce-rd-02}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Гейт / Наблюдаемое & Теоретическая формула & Значение (Lean 4 / Python) & Допуск & Статус \\
+\midrule
+Импульсы стенки $(\Phi_+, \Phi_-)$ & $\lfloor\pm 12\,524\,928 / 164\,686\rfloor$ & $(+76,\ -77)$ тиков & $0$ & PASS \\
+Шаг фазового храповика $\Phi_+ + \Phi_-$ & $\lfloor +u/D\rfloor + \lfloor -u/D\rfloor$ & $-1$ тик & $0$ & PASS \\
+Абляция \texttt{Int.tdiv} ($\Phi_+^{\mathrm{tdiv}} + \Phi_-^{\mathrm{tdiv}}$) & $76 + (-76)$ & $0$ (эффект исчезает) & $0$ & PASS \\
+Квант плакетного потока $B_f(t=2)$ & $(d_1 A)_f = 512\,n_f$ & $32+85+196+199 = 512$ & $0$ & PASS \\
+Закон сохранения на общем ребре & $\Delta n_{f_+} + \Delta n_{f_-}$ & $0$ (тождественно) & $0$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Арифметика целочисленного деления с остатком точна ($\Delta = 0$, тип~B); обе теоремы в \texttt{WorldTrajectory.lean} не зависят ни от одной аксиомы Lean~4.
+
+\textbf{Вывод.}
+Сдвиг округления вниз $\lfloor u/D\rfloor$ на доменной стенке формирует точный однонаправленный фазовый храповик в $-1$ тик за такт, а переброс ребра через разрез Паули $\pm 256$ квантует запас и сброс вихревого потока порциями ровно по $512$ тиков.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-rd-02}.
+\end{labrecord}
+
+\begin{labrecord}{CE-RD-03 · Четырёхканальная голономная томография \texorpdfstring{$\mathcal{M}(x,t,N)$}{M(x,t,N)} и устойчивость геодинамо при \texorpdfstring{$D(x)\ge 8\,192$}{D(x)>=8192}}{lab:ce-rd-03}
+\label{exp:cerd03}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Выполняются ли для замкнутого $4$-канального оператора измерения макроприбора $\mathcal{M}(x,t,N) = \mathcal{B}_N[\mathcal{O}(\Psi^t)](x)$ при любом конечном окне $N\ge 1$ точные тождества голономной томографии ($\delta K_{xy} = \mu_x\mu_y|A_{xy}|$, $J_{xy}+J_{yx}=0$, $(d_1\mathcal{B}_N[A])_f = 512\,\mathcal{B}_N[n_f]$, $\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f]\equiv 0$) и строгая положительность оптического знаменателя $D(x,t) \ge 8\,192 > 0$, исключающая сингулярность $g_{00}^{(N)}\to 0$ в сжатых ядрах планет?
+
+\textbf{Что проверяем.}
+{\sloppy
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Замкнутую линейную формулу для чётного дефицита Бома $\delta K_{xy} = 128\mu_x\mu_y - \mu_x\mu_y C(d\varphi) = \mu_x\mu_y|\mathrm{wrap}_{512}(d\varphi)|$ и антисимметрию тока $J_{xy}+J_{yx}=0$ на всех $512$ углах кольца (\texttt{even\_\allowbreak holonomy\_\allowbreak bohm\_\allowbreak deficit\_\allowbreak eq\_\allowbreak abs\_\allowbreak connection}, \texttt{odd\_\allowbreak holonomy\_\allowbreak current\_\allowbreak pairwise\_\allowbreak conservation\_\allowbreak all\_\allowbreak 512}).
+\item Точную коммутацию оператора прибора~$\mathcal{B}_N$ с уравнениями Максвелла--Гаусса--Фарадея при любом конечном~$N\ge 1$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak plaquette\_\allowbreak flux\_\allowbreak exact}, \texttt{instrument\_\allowbreak convolution\_\allowbreak gauss\_\allowbreak monopole\_\allowbreak free\_\allowbreak exact}).
+\item Строгую нижнюю границу $D(x,t) > 0$ ($D\ge 8\,192$), тождество полноты ДКМ без тёмного остатка $D_{\mathrm{dark}} \equiv D - (D_{\mathrm{baryon}} - \delta K) \equiv 0$ ($D_{\mathrm{vac}}(0)=9\,856$, $D_{\mathrm{vac}}(41)=9\,364$, $W_{\mathrm{halo}}/W_{\mathrm{core}} = 2\,048/384 = 16/3$) и нулевую дивергенцию куба $\max|\operatorname{div}_{\mathrm{cube}} n_f| = 0$ на $86$ вихревых плакетах 3D-решётки $\mathrm{IV}(3)=263$ (\texttt{gravity\_\allowbreak denominator\_\allowbreak strictly\_\allowbreak positive\_\allowbreak floor\_\allowbreak 8192}, \texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo}, \texttt{closed\_\allowbreak form\_\allowbreak unified\_\allowbreak 4channel\_\allowbreak measurement\_\allowbreak iv263\_\allowbreak t2}).
+\end{enumerate}\par}
+
+\textbf{Рабочая гипотеза.}
+На любом конечном масштабе прибора $N\ge 1$ все четыре канала измерения $\mathcal{M}(x,t,N)$ связаны безынтегральными алгебраическими тождествами с нулевой погрешностью ($\Delta \equiv 0$).
+
+\textbf{Наблюдаемые.}
+Погрешность линейной реконструкции дефицита Бома $\Delta_{\mathrm{Bohm}}$, невязка тока $\Delta_J = \max|J_{xy}+J_{yx}|$, максимальная дивергенция куба $\max|\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f]|$, полный вихревой поток $\sum |B_f(t=2)|$ и минимум знаменателя $\min D(x,t)$ (табл.~\ref{tab:exp-ce-rd-03}).
+
+\textbf{Критерий согласия с теорией.}
+Точные равенства $\Delta_{\mathrm{Bohm}} = 0$, $\Delta_J = 0$, $\max|\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f]| = 0$, $\sum |B_f(2)| = 44\,032$ тика и $\min D \ge 8\,192 > 0$ (тип~B).
+
+\subsubsection*{Теоретическая часть}
+Поскольку $C(d\varphi) = 128 - |\mathrm{wrap}_{512}(d\varphi)|$, сумма $C(d\varphi) + |\mathrm{wrap}_{512}(d\varphi)| \equiv 128$ позволяет однозначно разделять плотностной множитель $\mu_x\mu_y$ и фазовый разрыв $|A_{xy}|$ по совместному замеру продольной задержки~$D$ и дисперсионного дефицита~$\delta K_{xy}$.
+
+\textbf{Проверка размерностей.}
+Оператор окна прибора $W_N(z) = 12^{-2N}\#\{\gamma\in O_2^{2N}\}$ безразмерен и нормирован на единицу ($\sum_z W_N(z) = 1$), поэтому все сглаженные наблюдаемые $\mathcal{B}_N[F]$ сохраняют точную физическую размерность исходных решёточных полей~$F$.
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{UnifiedOperators.lean}, \texttt{HolonomyMaxwell.lean}, \texttt{WorldTrajectory.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Проверить тождества $128 - C(r) = |r|$ и $S(r) + S((512-r)\bmod 512) = 0$ по всем $512$ остаткам кольца $\mathbb{Z}_{512}$.
+\item Вычислить 3D-эволюцию $\symCapitalPsi^t = g^t(\mathrm{IV}(3)=263)$ при $t=0,1,2$ и измерить полный вихревой поток $512\times(26_{xy}+26_{yz}+34_{xz})$ и дивергенцию во всех элементарных кубах.
+\item Проверить выполнение коммутационных тождеств прибора~$\mathcal{B}_N$ для произвольного конечного списка весов~$w_i\in\mathbb{Z}$.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Верификация 4-канальной голономной томографии и регулярности ядра (CE-RD-03)}
+\label{tab:exp-ce-rd-03}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Гейт / Наблюдаемое & Теоретическая формула & Значение (Lean 4 / Python) & Допуск & Статус \\
+\midrule
+Линейная формула Бома $\delta K_{xy}$ & $\mu_x\mu_y(128 - C) = \mu_x\mu_y|A|$ & $\Delta_{\mathrm{Bohm}} = 0$ ($\forall\mu,d\varphi\in\mathbb{Z}$) & $0$ & PASS \\
+Антисимметрия тока $J_{xy}+J_{yx}$ & $\mu_x\mu_y(S(r)+S(-r))$ & $0$ (на всех $512$ углах) & $0$ & PASS \\
+Поток вихревого ядра $\sum |B_f(2)|$ & $512\times(26+26+34)$ & $44\,032$ тика ($86$ плакетов) & $0$ & PASS \\
+Дивергенция под прибором $\mathcal{B}_N$ & $\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f]$ & $0$ ($\forall N\ge 1$) & $0$ & PASS \\
+Нижняя грань импеданса $\min D(x,t)$ & $\max(D_{\mathrm{raw}}, \varepsilon)$ & $\ge 8\,192 > 0$ ($g_{00}^{(N)} > 0$) & $0$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Все пять операторных тождеств доказаны в Lean~4 для произвольных целочисленных входов без аппроксимаций ($\Delta = 0$, тип~B).
+
+\textbf{Вывод.}
+Замкнутая 4-канальная формула $\mathcal{M}(x,t,N)$ обеспечивает точную алгебраическую реконструкцию внутренних профилей плотности и фазовой связности при любом конечном окне прибора $N\ge 1$ и гарантирует отсутствие сингулярностей в сверхплотных ядрах.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-rd-03}.
+\end{labrecord}
+
+\begin{labrecord}{CE-RD-04 · Аналитические операторы химических реакций, седловая точка \texorpdfstring{$|A^\ddagger|=128$}{|A|=128}, селективность Вудворда--Хоффмана и катализ на кубооктаэдре \texorpdfstring{$O_2$}{O2}}{lab:ce-rd-04}
+\label{exp:cerd04}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Позволяет ли сквозная цепочка целочисленных операторов от единственного корня уравнения Каталана $1+2^d=d^2 \iff d=3$ (\texttt{catalan\_\allowbreak lock\_\allowbreak iff\_\allowbreak d3}) выписать и аналитически доказать без континуального многоэлектронного уравнения Шрёдингера и без эмпирических функционалов плотности (DFT) точные операторы энергии ковалентной связи $\mathcal{E}_{\mathrm{bond}}$, деформации Бома $\delta K_{\mathrm{bond}}$, реакционного тока переноса $\mathcal{J}_{\mathrm{rxn}}$, седловой точки переходного состояния $|A^\ddagger| = Q_\square(d) = 128$, закона Гесса, стабильности валентного триплета $3\Delta\varphi_{\mathrm{disc}}(d) = 123 < 128$, порога $4$-квантовой активации $4\Delta\varphi_{\mathrm{disc}}(d) = 164 > 128$, селективности Вудворда--Хоффмана $[4+2]$ против $[2+2]$ и открытия ворот реакции в кубооктаэдральной полости катализатора~$O_2$ (\cref{thm:applied-chemical-reactions-and-catalysis})?
+
+\textbf{Что проверяем.}
+{\sloppy
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Точное сохранение полного бюджета связи $\mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} = 128\,b\,\mu_x\mu_y$, $\ell_1$-инвариантность $|\mathcal{E}_{\mathrm{bond}}| + |\mathcal{J}_{\mathrm{rxn}}| = 128\,b\,\mu_x\mu_y$ вдоль всей координаты реакции и обращение связывающей проекции в нуль в седловой точке переходного состояния $|A^\ddagger| = 128$ при максимуме реакционного тока $S(128) = 128$ (\texttt{chemical\_\allowbreak bond\_\allowbreak holonomy\_\allowbreak conservation\_\allowbreak and\_\allowbreak saddle\_\allowbreak 128}).
+\item Точную независимость энтальпии многостадийной реакции от пути (закон Гесса) и нулевую суммарную энтальпию замкнутого каталитического цикла (\texttt{hess\_\allowbreak law\_\allowbreak and\_\allowbreak catalytic\_\allowbreak cycle\_\allowbreak zero\_\allowbreak enthalpy}).
+\item Сквозной вывод из $1+2^d=d^2$ стабильности $3$-квантового валентного сдвига $3\Delta\varphi_{\mathrm{disc}}(d) = 123 < 128$ ($C(123) = +5 = d_{\mathrm{out}}(E)(d) > 0$), прохождения седловой точки при $4$-квантовой активации $4\Delta\varphi_{\mathrm{disc}}(d) = 164 > 128$ ($C(164) = -36 < 0$), совпадения $6$-центрового кольца $[4+2]$ Дильса--Альдера с гексагональным сечением $\{111\}$ кубооктаэдра~$O_2$ ($n_f=0$) и фотохимического порога $|\square(d)| = 6$ квантов для $[2+2]$-циклоприсоединения (\texttt{woodward\_\allowbreak hoffmann\_\allowbreak and\_\allowbreak valence\_\allowbreak 123\_\allowbreak stability\_\allowbreak from\_\allowbreak d3}).
+\item Аналитическое открытие ворот реакции при $z_i = 0$ в кубооктаэдре катализатора~$O_2$: переход от закрытого порогового затвора ($\Phi_{\mathrm{gate}} = 0$, $\widehat{n}_E = 0$ при $D_{\mathrm{uncat}} = 206\,260$, $\Phi_{\mathrm{raw}} = 25 < 41$) к открытому надседловому импульсу $|\Phi_{\mathrm{gate}}| = 160 > 128$ ($C(-160) = -32 < 0$ при $D_{\mathrm{cat}} = 7\,516$, \texttt{catalytic\_\allowbreak reaction\_\allowbreak gate\_\allowbreak opening\_\allowbreak on\_\allowbreak cuboctahedron}).
+\end{enumerate}\par}
+
+\textbf{Наблюдаемые.}
+Связывающая проекция $C(A)$, реакционный ток $S(A)$, пороги $3\Delta\varphi_{\mathrm{disc}}$ и $4\Delta\varphi_{\mathrm{disc}}$, знаменатели $D_{\mathrm{uncat}}, D_{\mathrm{cat}}$ и выходные импульсы ворот $\Phi_{\mathrm{gate}}$ (табл.~\ref{tab:exp-ce-rd-04}).
+
+\textbf{Критерий согласия с теорией.}
+Побитовое совпадение всех четырёх аналитических теорем в Lean~4 (`0 sorry`, `0 Classical.choice`, `0 if`, `0 let`).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:applied-chemical-reactions-and-catalysis} ковалентная связь вдоль клики кубооктаэдра кратности $b\in\{1,2,3\}$ определяется операторами $\mathcal{E}_{\mathrm{bond}} = b\mu_x\mu_y C(d\varphi)$, $\delta K_{\mathrm{bond}} = b\mu_x\mu_y|\mathrm{wrap}_{512}(d\varphi)|$ и $\mathcal{J}_{\mathrm{rxn}} = b\mu_x\mu_y S(d\varphi)$, а каталитическое ускорение — снижением знаменателя импеданса $D(x)$ за счёт отрицательной реальной голономии $\zeta_{\mathrm{real}}^{\mathrm{cat}} < 0$ координационной полости кубооктаэдра~$O_2$.
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{UnifiedOperators.lean}, \texttt{AxiomGuard.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Аналитические режимы химической связи, переходного состояния $TS^\ddagger$ и катализа на кубооктаэдре~$O_2$ (CE-RD-04)}
+\label{tab:exp-ce-rd-04}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Режим / координата реакции & $|A|$ (тики) & $C(A)$ & $|S(A)|$ & $\Phi_{\mathrm{gate}}$ (тики) & Физический статус связи \\
+\midrule
+Равновесная ковалентная яма & $0$ & $+128$ & $0$ & $0$ & Максимум связи $\sigma/\pi$, ток $0$ \\
+Тепловые ИК-колебания ($|\Phi_{\mathrm{raw}}|<41$) & $25$ & $+103$ & $25$ & $0$ & Затвор Гейзенберга закрыт ($\widehat{n}_E=0$) \\
+Валентный триплет ($3\Delta\varphi_{\mathrm{disc}}$) & $123$ & $+5$ & $123$ & --- & Стабилен ($123<128$, $C=+d_{\mathrm{out}}(E)>0$) \\
+Седловая точка $TS^\ddagger$ ($Q_\square$) & $128$ & $0$ & $128$ & --- & Связь разблокирована ($C=0$, $\max|\mathcal{J}_{\mathrm{rxn}}|$) \\
+Каталитическая полость~$O_2$ ($z_i=0$) & $139\to 160$ & $-32$ & $96$ & $-160$ & Пробой седла ($160>128$, $D_{\mathrm{cat}}=7\,516$) \\
+$4$-квантовая активация ($4\Delta\varphi_{\mathrm{disc}}$) & $164$ & $-36$ & $92$ & --- & Антисвязывающий разрыв $\sigma^*$ ($C<0$) \\
+Фотохимический противофазный порог $[2+2]$ & $256$ & $-128$ & $0$ & $\pm 256$ & Переворот ветви $\Delta k_e=\pm 1$ ($\widehat{n}_E=6$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ и выводы}
+Химическая кинетика, теория переходного состояния, правила орбитальной симметрии Вудворда--Хоффмана и гетерогенный/ферментативный катализ выводятся как замкнутые целочисленные следствия уравнения Каталана $1+2^d=d^2$ на кубооктаэдре~$O_2$.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-rd-04}.
+\end{labrecord}
+\end{labseries}

@@ -1,0 +1,17 @@
+% Журнал CE: полный текст опыта --- в book/sources/lab-journal/<id>.tex (обычный LaTeX).
+% labrecord = только заголовок подраздела + \input.
+
+\newenvironment{labseries}[2]{%
+  \section{#1}%
+  \label{#2}%
+  \par\medskip
+}{%
+  \par\medskip
+}
+
+\newenvironment{labrecord}[2]{%
+  \subsection{#1}%
+  \label{#2}%
+}{%
+  \par\medskip
+}

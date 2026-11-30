@@ -1,0 +1,39 @@
+\chapter{Физика когерентного макро-узла \texorpdfstring{$(M, R_{\mathrm{eff}})$}{(M, R\_eff)}: системные кванты \texorpdfstring{$(\Delta x_{\mathrm{sys}}, \Delta t_{\mathrm{sys}})$}{(dx, dt)} и закон масштабирования}
+\label{ch:observer-system-quanta}
+
+В классической механике и стандартной биофизике живой организм или измерительный прибор рассматривают как внешнюю по отношению к фундаментальной физике конструкцию, чей темп обработки сигналов определяется исключительно случайными скоростями биохимической диффузии.
+В дискретной теории решёточной жидкости на~\latGCK\ любой устойчивый макроскопический объект массы~$M$ и эффективного каузального радиуса~$R_{\mathrm{eff}}$ является связанным конгломератом из $N_{\mathrm{vort}} = M / m_{\mathrm{arg}}$ элементарных фазовых квантов, погружённым в единый тактовый океан с шагом $\caStepSpace = \ell_P$, тактом $\htick = t_P/\sqrt{2}$ и шагом действия $s_0 = \planckHbar/2$.
+
+Поскольку макроскопический узел реагирует на внешнее возмущение как единое когерентное целое, минимальный сдвиг его центра инерции, различимый над фазовым порогом дискретности $\Delta\varphi_{\min} = s_0/\planckHbar = 1/2$, определяется его приведённой комптоновской длиной волны $\Delta x_{\mathrm{sys}} = \bar\lambda_{\mathrm{C}}(M)$ и соответствующим системным тактом $\Delta t_{\mathrm{sys}}$:
+
+\begin{theorem}[Системные кванты когерентного узла $(M, R_{\mathrm{eff}})$ и точное сокращение массы в длительности кадра $\tau_{\mathrm{frame}}$]
+\label{thm:observer-system-quanta-frame}
+Пусть $(M, R_{\mathrm{eff}})$ --- когерентный макроскопический узел массы~$M$ и каузального радиуса связности~$R_{\mathrm{eff}}$ на решётке~\latGCK\ с отношением радиусов сфер кубооктаэдра $\caKappaGeom = R_{\mathrm{in}}/R_{\mathrm{out}} = c/\caSignalSpeed = 1/\sqrt{2}$ и битовым бюджетом ячейки $\caBitBudget = 2\pi/\ln 2 \approx 9{,}065\ \mathrm{бит}$. Тогда без введения каких-либо свободных или биологических параметров выполняются следующие тождества:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Фрактальный закон системного шага и такта ($\varepsilon := m_P / M$):}
+  собственный пространственный квант $\Delta x_{\mathrm{sys}}$ и собственный такт $\Delta t_{\mathrm{sys}}$ узла относятся к планковскому шагу $\ell_P$ и такту~$\htick$ в точности как отношение планковской массы~$m_P$ к массе узла~$M$:
+  \begin{equation}
+  \label{eq:observer-fractal-quanta}
+    \Delta x_{\mathrm{sys}} := \frac{\planckHbar}{M c} = \frac{m_P}{M}\,\ell_P = \varepsilon\,\ell_P,
+    \qquad
+    \Delta t_{\mathrm{sys}} := \frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed} = \frac{\planckHbar}{M\caSignalSpeed c} = \frac{m_P}{M}\,\htick = \varepsilon\,\htick.
+  \end{equation}
+  Чем меньше масса когерентного узла~$M$, тем ближе его собственные кванты $(\Delta x_{\mathrm{sys}}, \Delta t_{\mathrm{sys}})$ к фундаментальному шагу решётки $(\ell_P, \htick)$.
+\item \textbf{Информационная ёмкость Бекештейна $I_{\max}$ на один полный обход узла:}
+  максимальное число бит упорядоченной фазовой информации, которое может быть накоплено в объёме радиуса~$R_{\mathrm{eff}}$ при энергии покоя~$M c^2$, равно:
+  \begin{equation}
+  \label{eq:observer-bekenstein-imax}
+    I_{\max}(M, R_{\mathrm{eff}}) = \frac{2\pi\,M c\,R_{\mathrm{eff}}}{\planckHbar\ln 2} = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}} = \frac{\caBitBudget}{\varepsilon}\,\frac{R_{\mathrm{eff}}}{\ell_P}.
+  \end{equation}
+\item \textbf{Точное сокращение массы~$M$ в длительности кадра восприятия $\tau_{\mathrm{frame}}$:}
+  время $\tau_{\mathrm{frame}}$, необходимое узлу для полной последовательной свёртки всех $I_{\max}$ бит со скоростью системного такта $\Delta t_{\mathrm{sys}}$, \emph{не зависит от массы~$M$} ($M$ в числителе~$I_{\max}$ и в знаменателе~$\Delta t_{\mathrm{sys}}$ сокращается тождественно) и определяется только геометрическим радиусом связности~$R_{\mathrm{eff}}$, проекцией кубооктаэдра~$\caKappaGeom$ и битовым бюджетом~$\caBitBudget$:
+  \begin{equation}
+  \label{eq:observer-tau-frame}
+    \tau_{\mathrm{frame}} := I_{\max}\,\Delta t_{\mathrm{sys}}
+    = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed}
+    = \caBitBudget\,\caKappaGeom\,\frac{R_{\mathrm{eff}}}{c}
+    = \frac{2\pi\,\caKappaGeom}{\ln 2}\,\frac{R_{\mathrm{eff}}}{c}.
+  \end{equation}
+  При параллельной развёртке по $\caBitBudget$ битовым каналам ячейки базовое каузальное время прохода равно $\tau_{\mathrm{causal}} = \tau_{\mathrm{frame}}/\caBitBudget = \caKappaGeom R_{\mathrm{eff}}/c = R_{\mathrm{eff}}/\caSignalSpeed$.
+\end{enumerate}
+\end{theorem}

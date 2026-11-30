@@ -1,0 +1,1121 @@
+\chapter{Геометрия носителя}
+
+\label{ch:carrier}
+
+\section{Что уже введено}
+\label{sec:carrier-motivation}
+
+Носитель как счётное множество узлов~$\carrierLattice$, элементарные шаг~$\caStepSpace$ и такт~$\htick$,
+тактовая скорость $\caSignalSpeed=\caStepSpace/\htick$, окрестность одного такта и поле на узле
+появились в конце спуска (\cref{sec:planck-floor}).
+Абсолютные условия $A_1$--$A_{16}$ (гл.~\ref{ch:axiom-rationale}, \ref{ch:axioms})
+ограничивают класс локальных законов на этом носителе
+(\cref{fig:carrier-lattice-field,fig:carrier-field-z-spinor,fig:carrier-field-z-law}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=1.1cm, y=1.0cm]
+  \foreach \r in {0,...,2} {
+    \foreach \c in {0,...,3} {
+      \node[carrier site, minimum size=3pt] at (\c,\r) {};
+    }
+  }
+  \foreach \r in {0,...,2} {
+    \foreach \c in {0,...,2} {
+      \draw[carrier muted, line width=0.35pt] (\c,\r) -- (\c+1,\r);
+      \draw[carrier muted, line width=0.35pt] (\c,\r) -- (\c,\r+1);
+    }
+  }
+  \node[carrier site, minimum size=5pt] at (1,1) {};
+  \node[anchor=south west, inner sep=2pt] at (1.1,1.12) {$x$};
+  \CarrierDimH{1}{2}{0.42}{$\caStepSpace$}
+  \node[anchor=north west, font=\footnotesize] at (-0.05,2.55) {$\carrierLattice$};
+
+  \begin{scope}[shift={(4.0,0.2)}, x=1.05cm, y=1.05cm]
+    \draw[carrier muted, -{Stealth[length=1.6mm]}] (0,0) -- (0,1.2)
+      node[anchor=east, inner sep=2pt, font=\scriptsize] {$t$};
+    \draw[carrier muted, -{Stealth[length=1.6mm]}] (0,0) -- (1.3,0)
+      node[anchor=north, inner sep=2pt, font=\scriptsize] {$x$};
+    \draw[carrier arrow, line width=0.95pt] (0,0) -- (1,1);
+    \node[anchor=south west, inner sep=1pt] at (0.48,0.62) {$\caSignalSpeed$};
+    \CarrierDimH{0}{1}{-0.12}{$\caStepSpace$}
+    \CarrierDimV{0}{1}{-0.12}{$\caStepTime$}
+  \end{scope}
+\end{tikzpicture}
+  \caption{Носитель $\carrierLattice$, шаг $\caStepSpace$, такт $\htick$.}
+  \label{fig:carrier-lattice-field}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \filldraw[carrier object] (0,0) circle (2.2pt);
+  \node[anchor=east, inner sep=2pt] at (-0.06,0.02) {$x$};
+  \node[draw, carrier object, carrier fill, align=center, inner sep=4pt, anchor=west] (zbox) at (0.55,0.15)
+    {$z(x)=\binom{z_1}{z_2}\in\spaceC^2$};
+  \draw[carrier arrow] (0.06,0.04) -- (zbox.west);
+\end{tikzpicture}
+  \caption{Состояние узла: спинор $z(x)\in\mathbb{C}^2$.}
+  \label{fig:carrier-field-z-spinor}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \CarrierHexRing{0.36}{0.62}
+  \filldraw[carrier object] (0,0) circle (2.2pt);
+  \node[anchor=south west, inner sep=1pt] at (-0.1,0.08) {$x$};
+  \node[anchor=south, inner sep=2pt] at (0,0.95) {$N(x)$};
+  \node[draw, carrier object, carrier fill, minimum width=0.9cm, minimum height=0.9cm] (g) at (2.35,0) {$g$};
+  \node[draw, carrier object, circle, minimum size=0.95cm, align=center, inner sep=1pt] (z1) at (4.05,0) {\scriptsize $z(x,t{+}1)$};
+  \foreach \a in {-60,0,60} {
+    \draw[carrier arrow, carrier muted] ({0.62*cos(\a)}, {0.62*sin(\a)}) -- (g.west);
+  }
+  \draw[carrier arrow] (g.east) -- (z1.west);
+\end{tikzpicture}
+  \caption{Локальный закон $g$ на окрестности $N(x)$.}
+  \label{fig:carrier-field-z-law}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=0.72cm, y=0.64cm]
+  \newcommand{\snapcell}[3]{
+    \fill[gray!#3] (#1,#2) circle (0.17);
+    \draw[carrier object] (#1,#2) circle (0.17);
+    \node[carrier site, minimum size=2pt] at (#1,#2) {};
+  }
+  \foreach \r in {0,...,3} \foreach \c in {0,...,3} {
+    \draw[carrier muted, line width=0.35pt] (\c,\r) -- (\c+1,\r);
+    \draw[carrier muted, line width=0.35pt] (\c,\r) -- (\c,\r+1);
+  }
+  \snapcell{0}{3}{35}\snapcell{1}{3}{55}\snapcell{2}{3}{35}\snapcell{3}{3}{15}
+  \snapcell{0}{2}{55}\snapcell{1}{2}{75}\snapcell{2}{2}{35}\snapcell{3}{2}{55}
+  \snapcell{0}{1}{15}\snapcell{1}{1}{55}\snapcell{2}{1}{75}\snapcell{3}{1}{35}
+  \snapcell{0}{0}{35}\snapcell{1}{0}{15}\snapcell{2}{0}{55}\snapcell{3}{0}{35}
+  \fill[carrier hifill, opacity=0.45] (1,2) circle (0.34);
+  \foreach \n in {(1,3),(1,1),(0,2),(2,2)} {
+    \fill[carrier hifill, opacity=0.3] \n circle (0.34);
+  }
+  \draw[carrier object] (1,2) circle (0.28);
+  \node[anchor=west] at (1.08,2.08) {$x$};
+\end{tikzpicture}
+  \caption{Синхронный такт: поле $\Psi^t$ (окрестность чтения выделена).}
+  \label{fig:carrier-sync-psi-t}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=0.72cm, y=0.64cm]
+  \newcommand{\snapcell}[3]{
+    \fill[gray!#3] (#1,#2) circle (0.17);
+    \draw[carrier object] (#1,#2) circle (0.17);
+    \node[carrier site, minimum size=2pt] at (#1,#2) {};
+  }
+  \foreach \r in {0,...,3} \foreach \c in {0,...,3} {
+    \draw[carrier muted, line width=0.35pt] (\c,\r) -- (\c+1,\r);
+    \draw[carrier muted, line width=0.35pt] (\c,\r) -- (\c,\r+1);
+  }
+  \snapcell{0}{3}{35}\snapcell{1}{3}{55}\snapcell{2}{3}{55}\snapcell{3}{3}{15}
+  \snapcell{0}{2}{75}\snapcell{1}{2}{35}\snapcell{2}{2}{55}\snapcell{3}{2}{55}
+  \snapcell{0}{1}{15}\snapcell{1}{1}{75}\snapcell{2}{1}{55}\snapcell{3}{1}{35}
+  \snapcell{0}{0}{35}\snapcell{1}{0}{35}\snapcell{2}{0}{55}\snapcell{3}{0}{35}
+  \draw[carrier object, dashed] (1,2) circle (0.24);
+\end{tikzpicture}
+  \caption{Синхронный такт: поле $\Psi^{t+1}$ после параллельного применения $g$.}
+  \label{fig:carrier-sync-psi-t1}
+\end{figure}
+
+\section{Каузальная окрестность одного такта}
+\label{sec:epsilon}
+
+В дискретном пространстве-времени распространение любого физического возмущения складывается из элементарных переходов за один такт времени~$\htick$.
+Поскольку максимальная скорость передачи сигнала по связям решётки равна $\caSignalSpeed = \caStepSpace / \htick$ (\cref{def:step-tick}),
+состояние узла~$x$ в момент $t + \htick$ может зависеть только от состояния самого узла~$x$ и тех его ближайших соседей, которые находятся на расстоянии ровно одного пространственного шага~$\caStepSpace$.
+
+\begin{definition}[Каузальная $\varepsilon$-окрестность одного такта]
+\label{def:epsilon}
+Для всякого узла $x\in\carrierLattice$ его каузальной однотактовой окрестностью $N(x)\subset\carrierLattice$ называется конечное множество соседних узлов~$y$, соединённых с~$x$ светоподобными рёбрами равной длины~$\caStepSpace$, вдоль которых интервал Минковского на микроуровне обращается в нуль:
+\[
+  N(x) = \bigl\{\,y \in \carrierLattice \;\big|\; \|y - x\| = \caStepSpace,\quad \Delta s_{\Mlayer}^2 = \caSignalSpeed^2 \htick^2 - \|y - x\|^2 = 0\,\bigr\}.
+\]
+\end{definition}
+
+Условие равенства длины всех рёбрам~$\caStepSpace$ в~\cref{def:epsilon} имеет прямой физический смысл:
+любая более длинная связь (например, диагональ квадратной ячейки в окрестности Мура длины $\sqrt{2}\,\caStepSpace$ или связь со второй координационной сферой) за тот же такт~$\htick$ имела бы пространственноподобный интервал $\Delta s_{\Mlayer}^2 < 0$ и требовала бы скорости переноса выше~$\caSignalSpeed$, что запрещено условием локальной каузальности~$A_1$ (\cref{ch:axioms}).
+Поэтому однотактовая окрестность~$N(x)$ исчерпывается первой координационной сферой решётки (\cref{fig:carrier-epsilon}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, scale=1.35]
+  \CarrierHexRing{0.42}{0.72}
+  \filldraw[carrier object] (0,0) circle (2.5pt);
+  \node[anchor=west, inner sep=2pt] at (0.08,-0.02) {$x$};
+  \node[anchor=south, inner sep=3pt] at (0,1.05) {$N(x)$};
+  \draw[carrier arrow, carrier muted] (0.42,0) -- (0.72,0);
+  \node[anchor=south, carrier muted, inner sep=1pt] at (0.57,-0.12) {$\caStepSpace$};
+\end{tikzpicture}
+  \caption{Каузальная $\varepsilon$-окрестность $N(x)$: множество ближайших узлов на светоподобном расстоянии~$\caStepSpace$, достижимых за один такт~$\htick$.}
+  \label{fig:carrier-epsilon}
+\end{figure}
+\section{Гексагональный срез $(2{+}1)$}
+\label{sec:hex-slice}
+
+\subsection{Регулярные замощения плоскости}
+
+Локальный закон на плоскости требует замощения без разрывов.
+На плоскости существуют ровно три регулярных типа: треугольник, квадрат и шестиугольник
+(\cref{fig:carrier-tiling-triangle,fig:carrier-tiling-square,fig:carrier-tiling-hex}).
+Число соседей $|N(x)|$ на одном такте --- отдельный вопрос: узлы стоят в центрах плиток
+или в вершинах, и квадратная решётка допускает диагональ $\caStepSpace\sqrt{2}$, недостижимую за один~$\htick$
+(\cref{fig:carrier-neighbors-tri,fig:carrier-neighbors-sq,fig:carrier-neighbors-hex}).
+Наиплотнейшая изотропная упаковка центров даёт гексагональную ячейку Вороного, $|N|=6$
+(\cref{fig:carrier-hex-neighbors}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \foreach \i in {-1,...,1} {
+    \foreach \j in {-1,...,1} {
+      \pgfmathsetmacro{\x}{\i*0.55 + mod(\j,2)*0.275}
+      \pgfmathsetmacro{\y}{\j*0.48}
+      \draw[carrier object, carrier fill]
+        (\x,\y) -- ++(1,0) -- ++(-0.5,0.866) -- cycle;
+    }
+  }
+  \draw[carrier object, carrier hifill] (0,0) -- (1,0) -- (0.5,0.866) -- cycle;
+\end{tikzpicture}
+  \caption{Треугольное замощение (выделена одна плитка).}
+  \label{fig:carrier-tiling-triangle}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \foreach \i in {0,...,2} {
+    \foreach \j in {0,...,2} {
+      \draw[carrier object, carrier fill] (\i,\j) rectangle ++(1,1);
+    }
+  }
+  \draw[carrier object, carrier hifill] (1,1) rectangle ++(1,1);
+  \CarrierDimH{1}{2}{-0.35}{$a$}
+\end{tikzpicture}
+  \caption{Квадратное замощение (выделена одна плитка).}
+  \label{fig:carrier-tiling-square}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \foreach \r in {-1,...,1} {
+    \foreach \c in {-1,...,1} {
+      \pgfmathsetmacro{\cx}{\c*0.75 + mod(\r,2)*0.375}
+      \pgfmathsetmacro{\cy}{\r*0.65}
+      \CarrierHex{0.32}{(\cx,\cy)}
+    }
+  }
+  \draw[carrier object, carrier hifill]
+    (30:0.32) \foreach \a in {90,150,...,330} { -- (\a:0.32) } -- cycle;
+\end{tikzpicture}
+  \caption{Шестиугольное замощение (выделена одна плитка).}
+  \label{fig:carrier-tiling-hex}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \foreach \i in {-1,...,1} {
+    \foreach \j in {-1,...,1} {
+      \pgfmathsetmacro{\x}{\i*0.55 + mod(\j,2)*0.275}
+      \pgfmathsetmacro{\y}{\j*0.48}
+      \draw[carrier object, carrier fill]
+        (\x,\y) -- ++(1,0) -- ++(-0.5,0.866) -- cycle;
+    }
+  }
+  \fill[carrier hifill] (0.5,0.29) circle (2pt);
+  \node[carrier site] at (0.5,0.29) {};
+\end{tikzpicture}
+  \caption{Треугольная решётка: $|N(x)|=3$.}
+  \label{fig:carrier-neighbors-tri}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \foreach \i in {0,...,2} {
+    \foreach \j in {0,...,2} {
+      \draw[carrier object, carrier fill] (\i,\j) rectangle ++(1,1);
+    }
+  }
+  \foreach \i/\j in {1/1,2/1,0/1,1/2,1/0} {
+    \draw[carrier object, carrier hifill] (\i,\j) rectangle ++(1,1);
+  }
+  \node[carrier site] at (1.5,1.5) {};
+  \draw[carrier muted, dashed] (1.5,1.5) -- (2.71,2.71);
+  \node[carrier muted, font=\scriptsize] at (2.35,2.45) {$\caStepSpace\sqrt{2}$};
+\end{tikzpicture}
+  \caption{Квадратная решётка: $|N(x)|=4$; диагональ $\caStepSpace\sqrt{2}$ недостижима за один такт.}
+  \label{fig:carrier-neighbors-sq}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \CarrierHexNeighborhood{0.36}{0.62}
+  \node[carrier site] at (0,0) {};
+\end{tikzpicture}
+  \caption{Гексагональная решётка: $|N(x)|=6$.}
+  \label{fig:carrier-neighbors-hex}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, scale=1.4]
+  \CarrierHexRing{0.4}{0.68}
+  \filldraw[carrier object] (0,0) circle (2.5pt);
+  \draw[carrier object, carrier muted] (0,0) circle (0.4);
+  \draw[carrier arrow] (0,0) -- (0.4,0);
+  \node[anchor=south, inner sep=1pt] at (0.2,-0.06) {$a=\caStepSpace$};
+  \node[anchor=west, inner sep=2pt] at (0.06,0) {$x$};
+  \node[anchor=south, inner sep=2pt] at (0,0.92) {$|N(x)|=6$};
+\end{tikzpicture}
+  \caption{Гексагональная ячейка Вороного: ребро $a=\caStepSpace$ и $|N(x)|=6$.}
+  \label{fig:carrier-hex-neighbors}
+\end{figure}
+
+\subsection{Константы на гексагональном слое}
+
+Центр правильного шестиугольника и его вершина разделены ребром~$a=\caStepSpace$.
+Апофема --- расстояние от центра до стороны --- есть высота равностороннего треугольника со стороной~$a$:
+\[
+  R_{\mathrm{in}}=\frac{\sqrt{3}}{2}\,a.
+\]
+Это чистая геометрия однотактового тела, без соседей
+(\cref{fig:carrier-hex-radii}).
+Отношение к радиусу до вершины $R_{\mathrm{out}}=a$ даёт геометрический множитель среза
+\[
+  \caKappaGeom_{\mathrm{hex}}=\frac{R_{\mathrm{in}}}{R_{\mathrm{out}}}=\frac{\sqrt{3}}{2}.
+\]
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, scale=1.5]
+  \def\a{1}
+  \pgfmathsetmacro{\rin}{0.866*\a}
+  \draw[carrier object] (0,0) circle (\a);
+  \draw[carrier muted, dashed] (0,0) circle (\rin);
+  \draw[carrier object, carrier fill] (0:\a) \foreach \b in {60,120,...,300} { -- (\b:\a) } -- cycle;
+  \node[carrier site] at (0,0) {};
+  \draw[carrier arrow] (0,0) -- (\a,0);
+  \node[anchor=south, inner sep=1pt] at (0.5*\a,-0.06) {$R_{\mathrm{out}}=a$};
+  \draw[carrier arrow, carrier muted] (0,0) -- (0,\rin);
+  \node[anchor=west, carrier muted, inner sep=1pt] at (0.08,0.5*\rin) {$R_{\mathrm{in}}$};
+  \node[anchor=north, font=\footnotesize] at (0,-1.35)
+    {$\kappa_{\mathrm{hex}}=R_{\mathrm{in}}/R_{\mathrm{out}}=\sqrt{3}/2$};
+\end{tikzpicture}
+  \caption{Вписанный и описанный радиусы правильного шестиугольника: $\caKappaGeom_{\mathrm{hex}}$.}
+  \label{fig:carrier-hex-radii}
+\end{figure}
+
+Тактовая скорость $\caSignalSpeed=\caStepSpace/\htick$ и макроскопическая~$\speedC$ связаны этим же отношением, $\speedC=\caKappaGeom_{\mathrm{hex}} \caSignalSpeed$,
+поэтому
+\begin{align}
+  \htick &= \caKappaGeom_{\mathrm{hex}}\,t_P, \\
+  \caSignalSpeed &= \frac{2}{\sqrt{3}}\,c, \\
+  \kappa_{\mathrm{link}} &= \frac{1}{|N|} = \frac{1}{6}.
+  \label{eq:hex-bridge-constants}
+\end{align}
+Число~$\speedC$ одно и на срезе, и на трёхмерном носителе, который будет выбран ниже;
+меняется только разбиение $\speedC=\caKappaGeom \caSignalSpeed$.
+
+\section{Выбор \latGCKgen\ с двенадцатью соседями из правила «один такт = одно ребро»}
+\label{sec:fcc-choice}
+
+В~\cref{sec:epsilon} установлено главное правило дискретного переноса: \emph{перемещаться можно только по рёбрам каузальной окрестности $N(x)$ --- один такт~$\htick$ равен одному ребру}. Если между двумя узлами нет ребра, однотактовый переход между ними невозможен. Посмотрим, что из этого правила с необходимостью следует для размерности пространства~$d$ и устройства самой оболочки~$N(x)$.
+
+Пусть в $d$-мерном пространстве заданы $d$ единичных базисных векторов $\mathbf{e}_1,\dots,\mathbf{e}_d$.
+\begin{enumerate}
+\item \textbf{Откуда берётся уравнение Каталана $1+2^d=d^2$ и размерность $d=3$:}
+  на планковском полу (\cref{sec:planck-floor,sec:descent-phase-disc}) неделимая элементарная ячейка~$\caPlanckCell$ не может быть заполнена дробно --- она либо свободна ($0$), либо занята ($1$). Поэтому внутри одного узла собственное состояние выбора складывается из $1$~бита занятости самой центральной ячейки (остаться на месте вне осей) и $2^d$ бинарных комбинаций участия (свободно/занято) вдоль $d$ единичных векторов $\mathbf{e}_1,\dots,\mathbf{e}_d$ --- всего $1+2^d$ состояний. С другой стороны, любой элементарный акт движения или поворота на решётке есть перенос занятости с одного единичного вектора $\mathbf{e}_i$ на другой единичный вектор $\mathbf{e}_j$; таких упорядоченных пар единичных векторов $(\mathbf{e}_i\to\mathbf{e}_j)$ существует ровно $d\times d = d^2$. Чтобы узел кодировал все элементарные переходы $(\mathbf{e}_i\to\mathbf{e}_j)$ своим собственным состоянием без внешней памяти, число состояний выбора обязано совпадать с числом пар переходов:
+  \begin{equation}
+    \label{eq:catalan-from-edges}
+    1 + 2^d \;=\; d^2 \quad\Longleftrightarrow\quad d = 3 \qquad \bigl(1 + 2^3 = 9 = 3^2\bigr).
+  \end{equation}
+\item \textbf{Почему поворот обязан быть ребром $\pm\mathbf{e}_i\pm\mathbf{e}_j$ ($4+4+4=12$ рёбер кубооктаэдра):}
+  разложим $d^2=9$ пар переходов $(\mathbf{e}_i\to\mathbf{e}_j)$ на $d=3$ продольные пары $(\mathbf{e}_i\to\mathbf{e}_i)$ вдоль одной и той же оси и $d(d-1)=6$ внедиагональных пар $(\mathbf{e}_i\to\mathbf{e}_j)$ ($i\ne j$), переводящих движение с оси~$i$ на другую ось~$j$:
+  \[
+    d^2 \;=\; d + d(d-1) \;=\; 3 + 6 \;=\; 9.
+  \]
+  Если один такт равен одному ребру, то \emph{поворот обязан быть ребром}. Простая кубическая сетка (\latPKshort, рёбра $\pm\mathbf{e}_i$, $|N|=6$) составлена только из продольных пар $(\mathbf{e}_i\to\mathbf{e}_i)$ и не содержит ни одного ребра, меняющего направление за один шаг. Чтобы поворот с $\mathbf{e}_i$ на $\mathbf{e}_j$ ($i\ne j$) осуществлялся за один такт, само ребро обязано иметь вид
+  \begin{equation}
+    \label{eq:turn-edge-cuboct}
+    e \;=\; \pm\mathbf{e}_i \pm\mathbf{e}_j \qquad (1\le i < j \le d).
+  \end{equation}
+  В трёх измерениях ($d=3$) число независимых плоскостей вращения и наклона (число углов Эйлера $\dim\mathrm{SO}(d)=d(d-1)/2$) в точности совпадает с числом осей $d=3$: это три координатные плоскости $(xy,xz,yz)$. В каждой из трёх плоскостей лежат $4$ знаковые комбинации~\eqref{eq:turn-edge-cuboct}, что даёт
+  \[
+    |N(x)| \;=\; 4 + 4 + 4 \;=\; 2d(d-1) \;=\; 12
+  \]
+  поворотных рёбер строго одинаковой евклидовой длины $\|\pm\mathbf{e}_i\pm\mathbf{e}_j\|_2 = \sqrt{1^2+1^2} = \sqrt{2}$ (в единицах полушага куба), концы которых образуют \textbf{кубооктаэдр} гранецентрированной кубической решётки (\latGCKshort).
+\end{enumerate}
+
+\begin{definition}[Типы упаковки в трёх измерениях]
+\label{def:packing-types}
+Сравнивая носители, используем стандартную кристаллографическую терминологию
+(без англоязычных аббревиатур SC, BCC, FCC, HCP в прозе):
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.52\linewidth}cc@{}}
+\toprule
+название & сокр. & $|N|$ \\
+\midrule
+\latPK & \latPKshort & $6$ \\
+\latOCK & \latOCKshort & $8$ \\
+\latGCK & \latGCKshort & $12$ \\
+\latGPU & \latGPUshort & $12$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Носитель модели --- \latGCK\ $\carrierLattice\subset\mathbb{R}^3$.
+В формулах иногда пишут $\mathrm{FCC}$ как условное обозначение этого типа Браве.
+\end{definition}
+
+\begin{theorem}[Носитель в $(3{+}1)$]
+\label{thm:fcc-choice}
+Пусть выполнены: замощение без дыр; единственная длина~$\caStepSpace$;
+только светоподобные рёбра за один~$\htick$;
+изотропия вакуума; один носитель на узел; физическое пространство трёхмерно.
+Тогда $\carrierLattice$ --- \latGCK, $|N(x)|=12$ для всех узлов,
+$\kappa_{\mathrm{link}}=1/12$.
+\end{theorem}
+
+\begin{proof}
+Сначала отбираем упаковки с одной длиной ребра и без дыр, затем отсекаем вторую оболочку световым конусом.
+
+\emph{Упаковка.}
+\pusing{модели шара радиуса $\caStepSpace/2$ на узле}
+Ячейку представляем шаром радиуса $\caStepSpace/2$: касание двух шаров есть ребро длины~$\caStepSpace$.
+В трёх измерениях плотнейшая упаковка равных шаров --- гранецентрированная кубическая или гексагональная плотная (теорема Кеплера).
+У каждого шара тогда ровно двенадцать соседей на расстоянии~$\caStepSpace$.
+\latPK\ имеет шесть соседей, \latOCK --- восемь; обе реже и отпадают, раз требуется максимальная плотность при одной длине ребра
+(\cref{fig:carrier-packing-sc,fig:carrier-packing-bcc,fig:carrier-packing-fcc}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+  \def\r{0.38}
+  \IsoSphereInk{0}{0}{0}{\r}
+  \foreach \x/\y/\z in {1,0,0/-1,0,0/0,1,0/0,-1,0/0,0,1/0,0,-1} {
+    \IsoSphereMuted{\x}{\y}{\z}{\r}
+  }
+  \node[anchor=north, font=\footnotesize] at (0,-1.15) {ПК, $|N|=6$};
+\end{tikzpicture}
+  \caption{\latPK\ (\latPKshort): $|N|=6$.}
+  \label{fig:carrier-packing-sc}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+  \def\r{0.36}
+  \IsoSphereInk{0}{0}{0}{\r}
+  \foreach \s in {-1,1} {
+    \IsoSphereMuted{\s}{\s}{\s}{\r}
+    \IsoSphereMuted{\s}{\s}{-\s}{\r}
+    \IsoSphereMuted{\s}{-\s}{\s}{\r}
+    \IsoSphereMuted{-\s}{\s}{\s}{\r}
+  }
+  \node[anchor=north, font=\footnotesize] at (0,-1.2) {ОЦК, $|N|=8$};
+\end{tikzpicture}
+  \caption{\latOCK\ (\latOCKshort): $|N|=8$.}
+  \label{fig:carrier-packing-bcc}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+  \def\r{0.34}
+  \IsoSphereInk{0}{0}{0}{\r}
+  \foreach \x/\y/\z in {
+    1,1,0/1,-1,0/-1,1,0/-1,-1,0,
+    1,0,1/1,0,-1/-1,0,1/-1,0,-1,
+    0,1,1/0,1,-1/0,-1,1/0,-1,-1
+  } {
+    \IsoSphereMuted{\x}{\y}{\z}{\r}
+  }
+  \node[anchor=north, font=\footnotesize] at (0,-1.25) {ГЦК, $|N|=12$};
+\end{tikzpicture}
+  \caption{\latGCK\ (\latGCKshort): $|N|=12$.}
+  \label{fig:carrier-packing-fcc}
+\end{figure}
+
+Плотность и $|N|$ у \latGCKshort\ и \latGPUshort\ совпадают; их различает симметрия.
+\pfrom{требования изотропии вакуума}
+у \latGCKshort\ три равные кубические оси, у \latGPUshort --- выделенная ось слоёв.
+\phence носитель --- \latGCK.
+
+\emph{Световой конус.}
+Двенадцать соседей узла в начале координат, при ребре кубической ячейки $\caStepSpace\sqrt{2}$, суть все перестановки
+\[
+  \bigl(\pm\caStepSpace/\sqrt{2},\ \pm\caStepSpace/\sqrt{2},\ 0\bigr).
+\]
+Расстояние до начала
+\[
+  \sqrt{2\cdot(\caStepSpace/\sqrt{2})^2}=\caStepSpace.
+\]
+Вторая оболочка --- перестановки $(\pm\caStepSpace\sqrt{2},0,0)$, расстояние $\caStepSpace\sqrt{2}$.
+\pusing{одного такта $\caSignalSpeed\htick=\caStepSpace$}
+интервал до узла второй оболочки
+\[
+  \caSignalSpeed^2\htick^2-(\caStepSpace\sqrt{2})^2=\caStepSpace^2-2\caStepSpace^2=-\caStepSpace^2<0.
+\]
+\pfollows
+узел второй оболочки за этот такт недостижим
+(\cref{fig:carrier-light-cone-2d,fig:carrier-light-cone-3d}).
+Остаётся первая оболочка: $|N(x)|=12$ (\cref{fig:carrier-fcc-shell}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \CarrierLightCone{1.15}{1.35}
+  \fill[carrier muted, opacity=0.25] (-1.35,1.15) -- (0,0) -- (1.35,1.15) -- cycle;
+  \node[carrier site] at (0,0) {};
+  \node[carrier muted, font=\scriptsize] at (-0.35,0.55) {будущее};
+  \draw[carrier object] (0,0) -- (1.0,1.15);
+  \node[carrier site, minimum size=2.5pt] at (1.0,1.15) {};
+  \draw[carrier muted, dashed] (0,0) -- (1.41,1.15);
+  \node[carrier muted, font=\scriptsize] at (1.05,0.75) {$\caStepSpace\sqrt{2}$};
+  \CarrierDimH{0}{1.0}{1.15}{$\caStepSpace$}
+  \CarrierDimV{0}{1.15}{0}{$\caStepTime$}
+\end{tikzpicture}
+  \caption{Световой конус $\caSignalSpeed$ в срезе $(x,t)$: первая оболочка на конусе, вторая ($\caStepSpace\sqrt{2}$) --- вне.}
+  \label{fig:carrier-light-cone-2d}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+  \foreach \a in {0,45,...,315} {
+    \draw[carrier muted] (0,0,0) -- ({1.1*cos(\a)},{1.1*sin(\a)},1.1);
+  }
+  \draw[carrier object] (0,0,0) -- (0,0,1.1);
+  \fill[carrier fill, opacity=0.5] (0,0,0) -- (1.1,0,1.1) -- (0,1.1,1.1) -- cycle;
+  \node[carrier site] at (0,0,0) {};
+\end{tikzpicture}
+  \caption{Световой конус в объёме $(x,y,t)$.}
+  \label{fig:carrier-light-cone-3d}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=1.05]
+  \def\r{0.36}
+  \IsoSphereInk{0}{0}{0}{\r}
+  \foreach \x/\y/\z in {
+    1,1,0/1,-1,0/-1,1,0/-1,-1,0,
+    1,0,1/1,0,-1/-1,0,1/-1,0,-1,
+    0,1,1/0,1,-1/0,-1,1/0,-1,-1
+  } {
+    \IsoSphereMuted{\x}{\y}{\z}{\r}
+  }
+  \draw[carrier arrow, carrier muted] (0,0,0) -- (1,0,0);
+  \node[carrier muted, font=\scriptsize, anchor=west] at (0.55,-0.15) {$\caStepSpace$};
+\end{tikzpicture}
+  \caption{Плотнейшая \latGCK: $|N|=12$ касающихся сфер.}
+  \label{fig:carrier-fcc-shell}
+\end{figure}
+
+\emph{Связь.}
+\pfrom{изотропии микрошага на двенадцати рёбрах}
+\[
+  \kappa_{\mathrm{link}}=\frac{1}{|N|}=\frac{1}{12}.
+\]
+\end{proof}
+
+\subsection{Однотактовое тело: почему кубооктаэдр}
+\label{sec:one-tick-hull}
+
+Кубооктаэдр в тексте появляется не как «выбранный из каталога Архимеда'' многогранник,
+а как \emph{имя} пространственного следа одного микрошага при уже принятом носителе.
+
+\begin{definition}[Однотактовая оболочка на $\Mlayer$]
+\label{def:one-tick-hull}
+Пусть $N(x)=\{y:|y-x|=\caStepSpace\}$ --- первая координационная сфера (\cref{thm:fcc-choice}).
+При условии~\ref{ax:A1} за один~$\htick$ из~$x$ достижимы только точки~$N(x)$.
+Пространственное тело одного такта --- выпуклая оболочка $\mathcal{K}(x)=\mathrm{conv}\,N(x)$.
+\end{definition}
+
+На альтернативных решётках, отсечённых в доказательстве~\ref{thm:fcc-choice}, то же определение
+даёт другие тела --- и это показывает, что многогранник \emph{следует} за решёткой, а не подменяет её:
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+решётка & $|N|$ & $\mathcal{K}(x)=\mathrm{conv}\,N(x)$ \\
+\midrule
+\latPKshort & $6$ & октаэдр \\
+\latOCKshort & $8$ & куб \\
+\latGCKshort\ / \latGPUshort & $12$ & кубооктаэдр / призма с шестиугольным основанием \\
+\bottomrule
+\end{tabular}
+\end{center}
+\latGPU\ с той же плотностью, что \latGCK, оставляет выделенную ось слоёв;
+\pfrom{изотропии вакуума в \cref{thm:fcc-choice}}
+носитель --- \latGCK, а не \latGPU.
+
+\begin{proposition}[Кубооктаэдр как оболочка \latGCKshort, три плоскости углов Эйлера и закон изотропии $O(|\mathbf{k}|^2)$ с анизотропией $O(|\mathbf{k}|^4)$]
+\label{prop:cubocta-fcc}
+Пусть $\carrierLattice$ --- \latGCK\ и $a=\caStepSpace$.
+Тогда $N(0)$ --- все двенадцать поворотных векторов $(\pm a/\sqrt{2},\pm a/\sqrt{2},0)$ (в безразмерных полушагах куба: $O_2(3)=\{\pm\mathbf{e}_i\pm\mathbf{e}_j \mid 1\le i<j\le 3\}$),
+и $\mathcal{K}(0)=\mathrm{conv}\,N(0)$ --- правильный кубооктаэдр с ребром~$a$,
+шестью квадратными и восемью треугольными гранями (\cref{fig:carrier-cuboctahedron}), обладающий следующими свойствами:
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Три плоскости углов Эйлера и углы наклона на треугольных гранях:}
+  двенадцать вершин $O_2(3)$ распадаются на три взаимно ортогональных экваториальных квадрата по $4$~вершины в координатных плоскостях $(xy,xz,yz)$, отвечающих трём углам Эйлера ($\dim\mathrm{SO}(3)=d(d-1)/2=3$), тогда как каждая из $8$~треугольных граней соединяет по одной вершине из плоскостей $xy$, $xz$ и $yz$, задавая углы наклона между ортогональными плоскостями вращения при переходе вдоль ребра кубооктаэдра.
+\item \textbf{Точная сферическая изотропия во втором порядке $O(|\mathbf{k}|^2)$ и точный закон анизотропии в четвёртом порядке $O(|\mathbf{k}|^4)$:}
+  для любого волнового вектора $\mathbf{k}=(k_1,k_2,k_3)$ сумма степеней проекций по $12$ вершинам $e_j\in O_2(3)$ удовлетворяет точным тождествам
+  \begin{equation}
+    \label{eq:cuboct-moments-2-4}
+    \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^2 \;=\; 8\,|\mathbf{k}|^2,\qquad
+    \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^4 \;=\; 12\,|\mathbf{k}|^4 - 4\sum_{i=1}^3 k_i^4,
+  \end{equation}
+  вследствие чего дисперсионное разложение
+  \begin{equation}
+    \label{eq:cuboct-dispersion-2-4}
+    \sum_{j=1}^{12}\bigl(1 - \cos(\mathbf{k}\cdot e_j)\bigr)
+    \;=\; \underbrace{4\,|\mathbf{k}|^2}_{\text{сферический фронт }O(|\mathbf{k}|^2)}
+    \;-\; \underbrace{\left(\frac{1}{2}\,|\mathbf{k}|^4 - \frac{1}{6}\sum_{i=1}^3 k_i^4\right)}_{\text{кубическая анизотропия }O(|\mathbf{k}|^4)}
+    \;+\; O(|\mathbf{k}|^6)
+  \end{equation}
+  строго изотропно во втором порядке, а решёточная анизотропия возникает только в четвёртом порядке, где отношение $\sum_{i=1}^3 k_i^4/|\mathbf{k}|^4$ отличается ровно в $d=3$ раза между координатной осью $(1,0,0)$ ($12-4=8$) и пространственной диагональю $(1,1,1)$ ($12-4/3=32/3$, вдоль диагонали грани $(1,1,0)$ --- $12-2=10$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Двенадцать точек лежат на сфере радиуса~$a$ и попарно симметричны относительно координатных плоскостей.
+Любая грань $\mathrm{conv}\,N(0)$ обязана лежать в плоскости, несущей максимальную аффинную оболочку подмножества~$N(0)$.
+Такие плоскости --- координатные квадраты (четыре соседа в одной плоскости $x=\mathrm{const}$)
+и равносторонние треугольники на диагональных сечениях $x+y+z=\mathrm{const}$.
+Других вершин у выпуклой оболочки нет: все точки $N(0)$ уже вершины.
+Полученное тело совпадает с классическим кубооктаэдром (дуальный ромбическому додекаэдру --- ячейке Вороного на \latGCKshort).
+\end{proof}
+
+\begin{remark}[Что не рассматривается]
+Икосаэдр, додекаэдр или усечённый октаэдр \emph{не} возникают как $\mathrm{conv}\,N(x)$ у периодической решётки
+с одной длиной ребра~$\caStepSpace$ и первой координационной сферой в~$\mathbb{R}^3$:
+у Браве-носителя соседи --- фиксированный дискретный набор, а не произвольные двенадцать точек на сфере.
+Ячейка Вороного на \latGCKshort --- ромбический додекаэдр; это \emph{зона одного узла}, а не однотактовая каузальная оболочка (\cref{def:one-tick-hull}).
+\end{remark}
+
+\subsection{Геометрия однотактового тела на \latGCKshort}
+\label{sec:fcc-kappa}
+
+Далее метрика тела $\mathcal{K}(x)$ из \cref{prop:cubocta-fcc}.
+Вершины --- те же точки $(\pm a/\sqrt{2},\pm a/\sqrt{2},0)$ и перестановки, где $a=\caStepSpace$.
+Расстояние от центра до вершины уже сосчитано:
+\[
+  R_{\mathrm{out}}=a.
+\]
+Четыре точки $(a/\sqrt{2},\pm a/\sqrt{2},0)$ и $(a/\sqrt{2},0,\pm a/\sqrt{2})$ лежат в плоскости $x=a/\sqrt{2}$ и образуют квадрат со стороной~$a$.
+Таких квадратных граней шесть.
+Расстояние от центра до грани
+\[
+  R_{\mathrm{in}}^{\mathrm{hull}}=a/\sqrt{2}.
+\]
+Отношение двух длин одного и того же тела
+\[
+  \caKappaGeom=R_{\mathrm{in}}^{\mathrm{hull}}/R_{\mathrm{out}}=1/\sqrt{2}
+\]
+ещё не использует скорость света: это геометрия оболочки.
+Треугольная грань через $(a/\sqrt{2},a/\sqrt{2},0)$, $(a/\sqrt{2},0,a/\sqrt{2})$ и $(0,a/\sqrt{2},a/\sqrt{2})$ лежит в плоскости $x+y+z=a\sqrt{2}$ и отстоит от центра на $a\sqrt{2/3}$.
+Квадратные и треугольные грани лежат на разных расстояниях, поэтому одной вписанной сферы, касающейся всех граней, нет.
+В мост $\speedC=\caKappaGeom \caSignalSpeed$ входит расстояние до квадратной грани
+(\cref{fig:carrier-cuboctahedron,fig:carrier-cubocta-meridian}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=1.15]
+  \foreach \x/\y/\z in {1,1,0/1,-1,0/-1,1,0/-1,-1,0/1,0,1/1,0,-1/-1,0,1/-1,0,-1/0,1,1/0,1,-1/0,-1,1/0,-1,-1} {
+    \fill[carrier fill] (\x,\y,\z) circle (1.8pt);
+  }
+  \node[carrier site] at (0,0,0) {};
+  \draw[carrier object] (1,1,0)--(1,0,1)--(0,1,1)--(-1,1,0)--(-1,0,1)--(0,-1,1)--(1,-1,0)--(1,0,-1)--(0,1,-1)--(-1,1,0);
+  \draw[carrier muted, dashed] (1,1,0)--(0,1,1)--(-1,1,0);
+  \fill[carrier hifill, opacity=0.5] (1,1,0)--(1,0,1)--(0,1,1)--cycle;
+\end{tikzpicture}
+  \caption{Кубооктаэдр --- выпуклая оболочка двенадцати соседей \latGCKshort.}
+  \label{fig:carrier-cuboctahedron}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \draw[carrier muted] (-0.05,0) -- (1.3,0);
+  \node[carrier site] at (0,0) {};
+  \draw[carrier object] (0.72,0) -- (0.72,-0.38) -- (0.72,0.38);
+  \draw[carrier arrow] (0,0) -- (0.72,0);
+  \node[anchor=south, font=\scriptsize] at (0.36,-0.12) {$R_{\mathrm{in}}^{\mathrm{hull}}$};
+  \draw[carrier arrow] (0,0) -- (0.55,0.48);
+  \node[anchor=west, font=\scriptsize] at (0.6,0.5) {$R_{\mathrm{out}}=a$};
+  \draw[carrier muted, dashed] (0.48,0.62) -- (0.72,0.62);
+  \node[carrier muted, font=\scriptsize] at (0.6,0.75) {$a\sqrt{2/3}$};
+\end{tikzpicture}
+  \caption{Меридиан: квадратная и треугольная грани на разных расстояниях от центра.}
+  \label{fig:carrier-cubocta-meridian}
+\end{figure}
+
+Объём ячейки Вороного считается отдельно.
+Кубическая ячейка со стороной $A=a\sqrt{2}$ имеет объём $A^3=2\sqrt{2}\,a^3$ и содержит четыре узла \latGCKshort, поэтому на один узел
+\[
+  v_{\hv}=A^3/4=a^3/\sqrt{2}.
+\]
+Стена Вороного проходит посредине ребра к соседу, на расстоянии $a/2$ от узла.
+Это не радиус оболочки:
+\[
+  R_{\mathrm{in}}^{\mathrm{Voronoi}}=a/2=\caKappaGeom\, R_{\mathrm{in}}^{\mathrm{hull}}.
+\]
+(\cref{fig:carrier-hull-voronoi,fig:carrier-voronoi-cell}).
+Двенадцать соседей двойственны двенадцати ромбам этой ячейки.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, scale=1.45]
+  \node[carrier site] at (0,0) {};
+  \draw[carrier object] (0,0) circle (1);
+  \draw[carrier muted] (0,0) circle ({1/sqrt(2)});
+  \draw[carrier muted, dashed] (0,0) circle (0.5);
+  \draw[carrier arrow] (0,0) -- (1,0);
+  \node[anchor=south, inner sep=1pt] at (0.5,-0.06) {$R_{\mathrm{out}}=a$};
+  \draw[carrier arrow, carrier muted] (0,0) -- ({0.5/sqrt(2)},{0.5/sqrt(2)});
+  \node[carrier muted, font=\scriptsize, anchor=west] at (0.42,0.38) {$R_{\mathrm{in}}^{\mathrm{hull}}$};
+  \draw[carrier arrow, carrier muted, dashed] (0,0) -- (0.5,0);
+  \node[carrier muted, font=\scriptsize, anchor=north] at (0.5,0.08) {$R_{\mathrm{in}}^{\mathrm{Voronoi}}$};
+  \node[anchor=north, font=\footnotesize] at (0,-1.25)
+    {$\caKappaGeom=1/\sqrt{2}$};
+\end{tikzpicture}
+  \caption{Три радиуса однотактового тела на одном узле.}
+  \label{fig:carrier-hull-voronoi}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=1.0]
+  \node[carrier site] at (0,0,0) {};
+  \fill[carrier hifill, opacity=0.55]
+    (1,0,0) -- (0,1,0) -- (-1,0,0) -- (0,-1,0) -- cycle;
+  \draw[carrier object]
+    (1,0,0) -- (0,1,0) -- (-1,0,0) -- (0,-1,0) -- cycle;
+  \foreach \x/\y/\z in {1,1,0/1,-1,0/-1,1,0/-1,-1,0/1,0,1/1,0,-1/-1,0,1/-1,0,-1/0,1,1/0,1,-1/0,-1,1/0,-1,-1} {
+    \draw[carrier muted, line width=0.4pt] (0,0,0) -- (\x*0.55,\y*0.55,\z*0.55);
+    \fill[carrier fill, opacity=0.35] (\x*0.55,\y*0.55,\z*0.55) circle (1.5pt);
+  }
+  \draw[carrier object] (0.55,0.55,0) -- (0.55,0,0.55) -- (0,0.55,0.55) -- cycle;
+\end{tikzpicture}
+  \caption{Замощение $\mathbb{R}^3$ ячейками Вороного (ромбододекаэдры).}
+  \label{fig:carrier-voronoi-cell}
+\end{figure}
+
+Объём самой оболочки находится вычитанием.
+Многогранник с вершинами всех перестановок $(\pm 1,\pm 1,0)$ есть пересечение октаэдра $|x|+|y|+|z|\le 2$ и куба $|x|,|y|,|z|\le 1$.
+Объём октаэдра $|x|+|y|+|z|\le 1$ равен $4/3$, поэтому при правой части~$2$ объём равен $(4/3)\cdot 8=32/3$.
+Шесть шапок за гранями куба, по одной на полуось, имеют объём $2/3$ каждая: при $x$ от~$1$ до~$2$ сечение $|y|+|z|\le 2-x$ есть квадрат в повёрнутых осях площади $2(2-x)^2$, и
+\[
+  \int_1^2 2(2-x)^2\,\mathrm{d}x=\frac{2}{3}.
+\]
+Шесть шапок дают~$4$, остаётся $32/3-4=20/3$.
+Ребро этого многогранника равно $\sqrt{2}$.
+Масштаб к ребру~$a$ есть множитель $a/\sqrt{2}$, объём умножается на $(a/\sqrt{2})^3$:
+\[
+  V_{\mathrm{hull}}=\frac{20}{3}\cdot\frac{a^3}{2\sqrt{2}}=\frac{5\sqrt{2}}{3}\,a^3,
+  \qquad
+  \frac{V_{\mathrm{hull}}}{v_{\hv}}=\frac{5\sqrt{2}}{3}\cdot\sqrt{2}=\frac{10}{3}.
+\]
+Формула $(8\sqrt{2}/3)\,a^3$ с отношением $16/3$ --- объём другого тела.
+
+Макроскопическая скорость связана с тактовой тем же отношением радиусов оболочки:
+\begin{align}
+  c &= \caKappaGeom \caSignalSpeed, \\
+  \htick &= \caKappaGeom\, t_P, \\
+  \caSignalSpeed &= \sqrt{2}\,c,
+  \label{eq:hull-speed-bridge}
+\end{align}
+где $t_P=\caStepSpace/c$ --- учебниковая метка.
+Непрерывное определение $t_P=\caStepSpace/c$ предполагало бы $\caSignalSpeed=c$; на этой оболочке тактовая и макроскопическая скорости различаются множителем~$\sqrt{2}$.
+
+\section{Планковская решётка}
+\label{sec:planck-lattice}
+
+\begin{definition}[Планковская решётка]
+\label{def:planck-lattice}
+Носитель $\carrierLattice$ --- \latGCK\ $\mathbb{R}^3$
+(теорема~\ref{thm:fcc-choice}, \cref{def:packing-types}).
+Срез плоскостью $\{111\}$ даёт гексагональный слой $(2{+}1)$ (\cref{sec:hex-slice}, \cref{fig:carrier-fcc-111-slice}).
+Объём элементарной ячейки Вороного
+\[
+  v_{\hv}=\caStepSpace^3/\sqrt{2}.
+\]
+\end{definition}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, iso view, scale=1.0]
+  \def\r{0.28}
+  \IsoSphereInk{0}{0}{0}{\r}
+  \foreach \x/\y/\z in {
+    1,1,0/1,-1,0/-1,1,0/-1,-1,0,
+    1,0,1/1,0,-1/-1,0,1/-1,0,-1,
+    0,1,1/0,1,-1/0,-1,1/0,-1,-1
+  } {
+    \IsoSphereMuted{\x}{\y}{\z}{\r}
+  }
+  \draw[carrier muted, dashed, fill=gray!8, opacity=0.45]
+    (-1.2,-1.2,1.2) -- (1.2,-1.2,0) -- (1.2,1.2,-0.4) -- (-1.2,1.2,0.4) -- cycle;
+  \node[carrier muted, font=\scriptsize, anchor=south west] at (-1.0,0.5,0.5) {$\{111\}$};
+\end{tikzpicture}
+  \caption{Носитель \latGCKshort\ и срез плоскостью $\{111\}$: вложенный гексагональный слой.}
+  \label{fig:carrier-fcc-111-slice}
+\end{figure}
+
+Для этого носителя $\htick=\caKappaGeom\, t_P$ при $\caKappaGeom=1/\sqrt{2}$,
+где $t_P=\caStepSpace/c$ --- планковское время в учебниковой нормировке; тогда $\caSignalSpeed=\sqrt{2}\,c$.
+Это не подгонка задним числом: непрерывное определение $t_P=\caStepSpace/c$ предполагает $\caSignalSpeed=c$,
+тогда как на решётке с $\caKappaGeom=1/\sqrt{2}$ тактовая и макроскопическая скорости
+принципиально различаются.
+
+\section{Две скорости и мост $\speedC=\caKappaGeom \caSignalSpeed$}
+\label{sec:two-c}
+
+На гексагональном срезе $(2{+}1)$ коэффициент
+\[
+\caKappaGeom_{\mathrm{hex}}=\sqrt{3}/2
+\]
+(\cref{sec:hex-slice}); на \latGCK
+\[
+\caKappaGeom_{\mathrm{FCC}}=1/\sqrt{2}
+\]
+(\cref{sec:fcc-kappa}; индекс $\mathrm{FCC}$ --- тип Браве из \cref{def:packing-types}).
+Величина $\caKappaGeom$ --- отношение радиусов вписанной и описанной сфер однотактового тела.
+Тождество $\speedC=\caKappaGeom \caSignalSpeed$ служит проверкой согласованности макроописания
+после фиксации $\htick=\caKappaGeom t_P$ (\cref{fig:carrier-two-speeds-micro,fig:carrier-two-speeds-macro}).
+
+\begin{definition}[Две скорости и continuum-упаковка $t_P$]
+\label{def:two-speeds-formal}
+\begin{itemize}
+  \item \textbf{Скорость звена на $\Mlayer$:}
+  $\caSignalSpeed:=\caStepSpace/\htick$ (\cref{def:minkowski-carrier-split}).
+  \item \textbf{Макроскопическая скорость на $\Tlayer$:}
+  $\speedC:=\caKappaGeom\,\caSignalSpeed$ (с якорем CODATA после моста к СИ, \cref{def:si-bridge}).
+  \item \textbf{Continuum-упаковка:}
+  определение $t_P:=\ell_P/\speedC$ в рамке одной скорости $\speedC$ на всех масштабах
+  и подстановка $t_P$ вместо $\htick$ при чтении $\caSignalSpeed=\ell_P/t_P$.
+\end{itemize}
+\end{definition}
+
+\begin{proposition}[Каузальный предел одного такта на $\Mlayer$]
+\label{prop:m-one-tick-cone}
+За один такт $t\to t+1$ закон~$g$ не переносит информацию за пределы каузальной звезды $N(x)$
+(аксиома~$A_1$, \cref{ax:A1}): для дискретного фронта
+$\|\Delta x\|_\infty\le \caStepSpace$.
+Следовательно, максимальная скорость сигнала на $\Mlayer$ за такт равна $\caSignalSpeed$;
+превышение за один $\htick$ без нарушения $A_1$ невозможно.
+\end{proposition}
+
+\begin{proposition}[Отношение $\caSignalSpeed/\speedC$ при FCC]
+\label{prop:c0-over-c}
+При $\caKappaGeom_{\mathrm{FCC}}=1/\sqrt{2}$ и \cref{def:si-bridge}:
+\[
+  \htick=\caKappaGeom\, t_P,\qquad
+  \speedC=\caKappaGeom\,\caSignalSpeed,\qquad
+  \frac{\caSignalSpeed}{\speedC}=\frac{1}{\caKappaGeom}=\sqrt{2}.
+\]
+Величина $\caKappaGeom$ задаётся геометрией однотактового тела (\cref{sec:fcc-kappa}),
+не отношением $\speedC/\caSignalSpeed$ как свободным параметром.
+\end{proposition}
+
+\begin{proposition}[Предел скорости наблюдаемого фронта на $\Tlayer$]
+\label{prop:t-speed-limit}
+Скорость распространения EM-вакуумного фронта, извлекаемая прибором на $\Tlayer$
+после readout $\mathcal{B}$ на масштабах $\gg\caStepSpace$,
+согласована с $\speedC$ (\cref{sec:c-light-cone,ch:macro}; сверка --- CE-M-01).
+Утверждение $\caSignalSpeed>\speedC$ в SI \emph{не} определяет на $\Tlayer$
+состояние с групповой скоростью $v>\speedC$:
+$\caSignalSpeed$ относится к паре $(\caStepSpace,\htick)$ на $\Mlayer$,
+$\speedC$ --- к изотропному макро-якорю $\caKappaGeom\,\caSignalSpeed$.
+\end{proposition}
+
+\begin{corollary}[Нет кинематического доступа к $\Mlayer$]
+\label{cor:no-m-kinematic-access}
+По \cref{cor:no-continuum,sec:no-continuum-carrier} шаг $\caStepSpace=\ell_P$ не является
+пределом $h\to 0$ для масштаба тела или прибора на $\Tlayer$.
+Отображение «уменьшение линейного размера $\Rightarrow$ замена $\speedC$ на $\caSignalSpeed$''
+не входит в класс допустимых морфизмов модели: наблюдатель остаётся на $\Tlayer$
+с конусом $\speedC$; кинематика $\caSignalSpeed$ --- свойство обновления на $\carrierLattice\times\mathbb{Z}$.
+\end{corollary}
+
+\begin{theorem}[Операторный закон квантовой запутанности через отношение скоростей $\caSignalSpeed/\speedC$ и геометрическую лестницу Белла--Цирельсона]
+\label{thm:entanglement-c0-tsirelson}
+Для любого $d\in\mathbb{N}$ операторный закон Каталана $\mathrm{CatalanLaw}(P,d)$ (\texttt{quantum\_entanglement\_c0\_causal\_holonomy\_and\_tsirelson\_bound} в \texttt{lean/MtCarrier/UnifiedOperators.lean}) эквивалентен системе следующих точных операторных соотношений на оболочке кубооктаэдра $O_2(d)=\mathrm{cubicOrbit3D}(d-1)$:
+\begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
+\item \textbf{Оператор квадрата отношения тактовой скорости звена $\caSignalSpeed$ к скорости света $\speedC$:}
+  для каждого вектора смещения $e=(dz,dy,dx)\in O_2(d)$ квадрат евклидовой нормы ребра совпадает с оператором квадрата отношения скоростей $\mathrm{c0OverCSqOp}(d)$ и с отношением числа треугольных граней к числу вершин квадратной грани:
+  \begin{equation}
+  \label{eq:c0-over-c-sq-operator}
+    \forall e\in O_2(d),\qquad
+    \|e\|_2^2 \;=\; \mathrm{c0OverCSqOp}(d) \;=\; \caKappaGeom(d)^{-2} \;=\; \left(\frac{\caSignalSpeed}{\speedC}\right)^{\!2} \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}.
+  \end{equation}
+  Следовательно, фазовая связность вдоль звена кубооктаэдра на микроскопическом $\Mlayer$-слое распространяется со строго конечной тактовой скоростью $\caSignalSpeed = \caKappaGeom(d)^{-1}\speedC$, превышающей макроскопическую скорость электромагнитного фронта $\speedC = \caKappaGeom(d)\caSignalSpeed$ на $\Tlayer$-слое ровно в $\caKappaGeom(d)^{-1}$ раз --- без «мгновенного дальнодействия».
+\item \textbf{Операторная геометрическая прогрессия границ Белла--Цирельсона со знаменателем $(\caSignalSpeed/\speedC)^2 = \mathrm{c0OverCSqOp}(d)$:}
+  операторы квадратов максимальных корреляторов CHSH для сепарабельной пары $\mathrm{bellSeparableSqOp}(d)$, классического предела локальных скрытых параметров $\mathrm{bellLhvSqOp}(d)$ (ограниченного макроскопическим конусом скорости света $\speedC$ на $\Tlayer$) и квантового предела Цирельсона $\mathrm{tsirelsonQmSqOp}(d)$ (связанного тактовой голономией со скоростью $\caSignalSpeed$ на $\Mlayer$) связаны точными операторными тождествами:
+  \begin{equation}
+  \label{eq:bell-tsirelson-c0-ladder}
+    \mathrm{bellLhvSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellSeparableSqOp}(d) \;=\; d_{\mathrm{in}}(\square),
+    \qquad
+    \mathrm{tsirelsonQmSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellLhvSqOp}(d) \;=\; |{\triangle}(d)|.
+  \end{equation}
+  Тем самым отношение квантового оператора Цирельсона к классическому оператору Белла тождественно равно отношению тактовой скорости звена $\caSignalSpeed$ к скорости света $\speedC$:
+  \[
+    \frac{\mathrm{tsirelsonQmSqOp}(d)}{\mathrm{bellLhvSqOp}(d)}
+    \;=\; \frac{\mathrm{bellLhvSqOp}(d)}{\mathrm{bellSeparableSqOp}(d)}
+    \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}
+    \;=\; \mathrm{c0OverCSqOp}(d)
+    \;=\; \left(\frac{\caSignalSpeed}{\speedC}\right)^{\!2}.
+  \]
+\item \textbf{Антисимметричная синглетная корреляция Паули при строгом операторном запрете сверхсветовой сигнализации (\emph{no-signaling}):}
+  на операторе фазового полупериода противофазы $\Phi_{\mathrm{Pauli}}(d)$ чётный оператор голономии антисимметричен относительно вакуумного максимума, а нечётный оператор тока переноса энергии и подпороговый оператор пороговых ворот обращаются в нуль:
+  \[
+    \mathcal{C}_d\bigl(\Phi_{\mathrm{Pauli}}(d)\bigr) \;=\; -\mathcal{C}_d(0) \;=\; -Q_\square(d),
+    \qquad
+    \mathcal{S}_d\bigl(\Phi_{\mathrm{Pauli}}(d)\bigr) \;=\; 0,
+  \]
+  \[
+    |\Phi_{\mathrm{raw}}| < \Delta\varphi_{\mathrm{disc}}(d)
+    \;\Longrightarrow\;
+    \mathrm{heisenbergDeadbandOp}(d,\Phi_{\mathrm{raw}}) = 0
+    \;\wedge\;
+    \mathrm{energyQuantumOperator}(d,0) = 0.
+  \]
+  Поэтому по тактовому каналу со скоростью $\caSignalSpeed$ передаётся исключительно безэнергетическая спинорная голономия синглета (защищённая от вакуумной декогеренции мёртвой зоной затвора), тогда как любой перенос кванта энергии или сигнала ($\mathrm{energyQuantumOperator}(d,\Phi) \ge \mu_{\mathrm{vac}}(d)$) требует надпорогового пробоя $|\Phi|\ge\Delta\varphi_{\mathrm{disc}}(d)$ и ограничен на $\Tlayer$-слое скоростью света~$\speedC$.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Сверка]
+\label{rem:two-c-burden}
+\cref{prop:c0-over-c} --- CE-M-00 (\texttt{Kappa\_bottom\_up});
+\cref{prop:t-speed-limit} --- CE-M-01 (suite \texttt{t\_macro}).
+Ложное тождество «$\speedC$ на шаге $\ell_P$ при $t_P=\ell_P/\speedC$'' есть частный случай
+неверной continuum-упаковки из \cref{def:two-speeds-formal}.
+\end{remark}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=2.1cm, y=2.1cm]
+  \def\tlim{1.25}
+  \def\xlim{1.35}
+  \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+  \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+  \draw[carrier object] (0,0) -- (\xlim,0) node[midway, below, inner sep=1pt] {$\caStepSpace$};
+  \draw[carrier object] (0,0) -- (0,\tlim) node[midway, left, inner sep=1pt] {$\caStepTime$};
+  \foreach \i in {0,1,2,3} {
+    \filldraw[carrier object] ({0.33*\i}, {0.33*\i}) circle (1.6pt);
+  }
+\end{tikzpicture}
+  \caption{Микро: дискретный шаг по решётке, тактовая скорость $\caSignalSpeed$.}
+  \label{fig:carrier-two-speeds-micro}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=2.1cm, y=2.1cm]
+  \def\tlim{1.25}
+  \def\xlim{1.35}
+  \def\caSignalSpeed{1.08}
+  \def\kappa{0.7071}
+  \pgfmathsetmacro{\cmacro}{\caSignalSpeed*\kappa}
+  \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+  \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+  \draw[carrier muted, dashed, line width=0.7pt] (0,0) -- (\xlim,\xlim/\caSignalSpeed);
+  \draw[carrier object] (0,0) -- (\xlim,\xlim/\cmacro);
+  \node[anchor=west, carrier muted, inner sep=1pt] at (0.55,0.62) {$\caSignalSpeed$};
+  \node[anchor=west, inner sep=1pt] at (0.55,0.88) {$c=\symKappa \caSignalSpeed$};
+  \node[anchor=north west, carrier muted, font=\scriptsize, inner sep=1pt] at (0.05,0.95)
+    {$\symKappa=1/\sqrt{2}$};
+\end{tikzpicture}
+  \caption{Макро: осреднённый фронт, $\speedC=\caKappaGeom \caSignalSpeed$.}
+  \label{fig:carrier-two-speeds-macro}
+\end{figure}
+
+\section{Невозможность предельного перехода к континууму на микроуровне}
+\label{sec:no-continuum-carrier}
+
+В вычислительной математике дискретную сетку нередко вводят лишь как вспомогательный приём аппроксимации дифференциальных уравнений, предполагая в конце расчёта предельный переход $\caStepSpace\to 0,\ \htick\to 0$.
+На физическом микроуровне~$\Mlayer$ такой предельный переход принципиально невозможен по трём независимым причинам:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Информационный предел Бекенштейна (\cref{sec:bit-budget}):}
+  элементарный объём Вороного $\mathrm{d}V = \caKappaGeom\,\caStepSpace^3$ несёт конечную информационную ёмкость $\caBitBudget = 2\pi/\ln 2 \approx 9{,}065$ бита ($N_{\mathrm{ring}} = 2^{\lfloor\caBitBudget\rfloor} = 512$ уровней фазы).
+  Стягивание $\caStepSpace\to 0$ вкладывало бы бесконечное число независимых фазовых степеней свободы в конечный объём, разрушая конечность энтропии и приводя к ультрафиолетовой расходимости энергии вакуума.
+\item \textbf{Геометрический фактор кубооктаэдра $\caKappaGeom = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$ (\cref{sec:two-c}):}
+  отношение макроскопической скорости света~$c$ к тактовой скорости звена~$\caSignalSpeed = \caStepSpace/\htick$ фиксировано геометрией однотактового многогранника ($c = \caKappaGeom\,\caSignalSpeed$) и не зависит от численного значения~$\caStepSpace$; замена решётки непрерывным пространством~$\mathbb{R}^3$ равносильна подмене кубооктаэдра сферой ($\caKappaGeom\to 1$), что разрушает всю цепочку безразмерных инвариантов вплоть до постоянной тонкой структуры~$\alpha_{\mathrm{fs}}$ (\cref{ch:alpha}).
+\item \textbf{Дискретность кванта действия $\ladderAction = \planckHbar/2$ (\cref{ch:matter}):}
+  шаг пространства $\caStepSpace = \ell_P$ и такт времени $\htick = \caKappaGeom t_P$ являются физическими константами природы, задающими неразложимый масштаб инерции $m_{\arg} = 2\ladderAction\htick/\caStepSpace^2$ и упругости среды~$K_P$.
+\end{enumerate}
+
+Таким образом, непрерывные поля и уравнения в частных производных принадлежат исключительно макроуровню~$\Tlayer$, где они возникают в результате биномиального усреднения~$\mathcal{B}$ по областям $L \gg \caStepSpace$ на \emph{фиксированной} решётке без предельного перехода $\caStepSpace\to 0$.
+\section{Слой Минковского $(3{+}1)$ и дискретный носитель}
+\label{sec:minkowski-layer}
+
+Модель не строит пространство-время как четырёхмерную решётку $L^4$
+и не выводит размерность $(3{+}1)$ компактификацией дополнительных измерений.
+\textbf{Слой Минковского} --- тот же каркас, на котором уже записаны СИ и лабораторная физика:
+три пространственные оси, одна временная, световой конус и скорость~$c$.
+На этом слое дискретность вводится \emph{внутри} трёхмерного пространства, а не вместо него.
+
+\begin{definition}[Разделение $(3{+}1)$ и носителя на~$M$]
+\label{def:minkowski-carrier-split}
+\begin{itemize}
+  \item \textbf{Пространство} --- $\mathbb{R}^3$; носитель $\carrierLattice\subset\mathbb{R}^3$
+  (\latGCK, \cref{thm:fcc-choice}).
+  \item \textbf{Время} --- дискретные такты $t\in\mathbb{Z}$ с шагом~$\htick$; координата $t$ не четвёртая ось ячейки.
+  \item \textbf{Каузальность} --- за один такт сигнал не дальше одного шага~$\caStepSpace$ по рёбрам $N(x)$
+  (аксиома~$A_1$, \cref{ax:A1}); микроскопический конус задаётся $\caSignalSpeed=\caStepSpace/\htick$.
+  \item \textbf{Макроскопический $c$} --- осреднённый null на~$\layerMacro$,
+  $\speedC=\caKappaGeom \caSignalSpeed$ с якорем на полном $(3{+}1)$-носителе (\cref{sec:two-c,sec:c-light-cone}).
+\end{itemize}
+\end{definition}
+
+Отказ от непрерывного предела $\caStepSpace,\htick\to 0$ на~$\layerMicro$
+(\cref{sec:no-continuum-carrier}) не отменяет слой Минковского:
+он запрещает трактовать микромир как гладкое $\mathbb{R}^4$, а не отбрасывает $(3{+}1)$ как язык прибора.
+Непрерывные поля и дифференциальные уравнения остаются языком~$\layerMacro$ на \emph{фиксированной} решётке
+с тем же конусом и теми же размерностями SI.
+
+Гексагональный срез $(2{+}1)$ (\cref{sec:hex-slice,sec:31-21-slice})
+--- не альтернативная физика, а срез того же макроскопического $(3{+}1)$-bulk:
+мировые линии и поле могут быть ограничены плоскостью плотной упаковки,
+но якорь $\speedC$ и $|N|=12$ задаются полной \latGCKshort\ в объёме.
+
+\medskip
+\noindent
+Итог для читателя: \emph{стандартный} Минковский $(3{+}1)$ принят по построению;
+задача модели --- показать, какой обратимый закон~$g$ на $\carrierLattice\times\mathbb{Z}$
+воспроизводит на~$\layerMacro$ уже сверенную физику, а не «вырастить» пространство из абстрактного графа.
+\section{Каузальность и наблюдаемая скорость света}
+\label{sec:c-light-cone}
+
+По решётке сигнал проходит за такт не дальше~$\caSignalSpeed\htick=\caStepSpace$.
+На микроуровне мировая линия --- ломаная по рёбрам $N(x)$ со скоростью звена~$\caSignalSpeed$;
+массивная частица --- зигзаг внутри того же конуса (\cref{fig:carrier-worldlines-fcc,fig:carrier-worldlines-hex}).
+Макроскопический наблюдатель, осредняя поле на масштабах $\gg\caStepSpace$,
+восстанавливает null-линию со скоростью $\speedC=\caKappaGeom \caSignalSpeed$ на \latGCK.
+Локальная структура размера порядка~$\caStepSpace$ несёт конус~$\caSignalSpeed$;
+составная структура, простирающаяся на многие ячейки, усредняется до макроскопической~$c$.
+По \cref{prop:m-one-tick-cone,prop:t-speed-limit} на~$\Tlayer$ не возникает фронта
+с наблюдаемой скоростью $v>\speedC$; на~$\Mlayer$ сигнал не выходит за конус~$\caSignalSpeed$
+(одно ребро за $\htick$).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=2.05cm, y=2.05cm]
+  \def\tlim{1.2}
+  \def\xlim{1.25}
+  \def\kappa{0.7071}
+  \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+  \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+  \draw[carrier muted, line width=0.65pt]
+    (0,0) -- (0.22,0.18) -- (0.38,0.08) -- (0.55,0.22) -- (0.72,0.12);
+  \pgfmathsetmacro{\cmacro}{1.08/\kappa}
+  \draw[carrier object] (0,0) -- (\xlim,\xlim/\cmacro);
+  \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.35) {$\caSignalSpeed$};
+  \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.72) {$c=\symKappa \caSignalSpeed$};
+\end{tikzpicture}
+  \caption{Мировые линии на \latGCKshort\ ($\caKappaGeom=1/\sqrt{2}$): микро-null, зигзаг и макро-фотон $\speedC=\caKappaGeom \caSignalSpeed$.}
+  \label{fig:carrier-worldlines-fcc}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel, x=2.05cm, y=2.05cm]
+  \def\tlim{1.2}
+  \def\xlim{1.25}
+  \def\kappa{0.8660}
+  \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+  \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+  \draw[carrier muted, line width=0.65pt]
+    (0,0) -- (0.22,0.18) -- (0.38,0.08) -- (0.55,0.22) -- (0.72,0.12);
+  \pgfmathsetmacro{\cmacro}{1.08/\kappa}
+  \draw[carrier object] (0,0) -- (\xlim,\xlim/\cmacro);
+  \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.35) {$\caSignalSpeed$};
+  \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.72) {$c=\symKappa \caSignalSpeed$};
+\end{tikzpicture}
+  \caption{Мировые линии на гекс-срезе $(2{+}1)$ ($\caKappaGeom_{\mathrm{hex}}=\sqrt{3}/2$).}
+  \label{fig:carrier-worldlines-hex}
+\end{figure}
+
+\section{Иерархия вложенных кристаллов и соответствие с физикой твёрдого тела}
+
+В классической физике твёрдого тела атомы образуют пространственную решётку Браве с периодом~$A$,
+элементарная область вокруг узла задаётся многогранником Вигнера--Зейтца,
+а коллективные возбуждения описываются фононами с квазиимпульсом в первой зоне Бриллюэна~$|k|\le \pi/A$.
+В решёточной жидкости микроуровня~$\Mlayer$ эта же кристаллографическая структура лежит в самом основании пространства-времени,
+порождая иерархию вложенных кристаллов (\cref{ch:matter,ch:si-sm}):
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Первый (планковский) кристалл ($\Mlayer$, шаг $a = \caStepSpace = \ell_P$):}
+  узлы гранецентрированной кубической решётки несут элементарные ромбические додекаэдры Вороного объёма $\mathrm{d}V = \caKappaGeom\,a^3$,
+  заполненные кипящей спинорной жидкостью $z\in\mathbb{Z}_{N_{\mathrm{ring}}}[i]^2$ с бинарной плотностью занятости ядра $b_{\Mlayer}\in\{0,1\}$.
+  Первая зона Бриллюэна с границей $k_{\max} = \pi/a$ и потолком частот
+  $\omega_{\max} = \pi/\htick$ (край зоны дисперсии
+  $\cos(\omega\htick) = (dS-1)/(d-1)$, \cref{thm:fcc-dispersion-bose})
+  исключает существование волн короче~$a$.
+\item \textbf{Второй (атомный) кристалл ($\Tlayer$, шаг $A = K\cdot a$, $K\in\mathbb{N}$):}
+  устойчивые связанные состояния барионных треугольников~$K_3$ и электронных оболочек образуют макро-узлы с занятостью $b_{\mathrm{atom}}\in\{0,1\}$,
+  атомные ячейки Вигнера--Зейтца которых имеют ту же форму ромбического додекаэдра ГЦК и вмещают целое число $N_{\mathrm{pack}}(K) = V_{\mathrm{WS}}(K\cdot a)/\mathrm{d}V = K^3\in\mathbb{Z}$ планковских ячеек.
+\end{enumerate}
+
+Благодаря самоподобию ромбического додекаэдра ГЦК и сокращению масштаба~$K$ в кванте действия $s_{\mathrm{floor}}(K) = (p_0/K)(K\cdot a) = \ladderAction$,
+законы симметрии каналов кубооктаэдра $(V,E,\square,\triangle)$ переносятся с планковского кристалла на атомный и молекулярный кристаллы без введения новых параметров.
+\section{Геометрическая связь объёмного носителя $(3{+}1)$ и плоского среза $(2{+}1)$}
+\label{sec:31-21-slice}
+
+Гранецентрированная кубическая решётка в трёхмерном пространстве $(3{+}1)$ образуется плотнейшей упаковкой плоских треугольных слоёв чередования $ABCABC\ldots$ вдоль пространственных диагоналей куба $[111]$ (\cref{sec:hex-slice,sec:fcc-choice}).
+Сечение решётки~\latGCKshort\ любой из четырёх октаэдрических плоскостей семейства $\{111\}$ представляет собой правильную двумерную треугольную сетку центров с шестиугольными ячейками Вороного и координационным числом $|N_6| = 6$ (\cref{fig:carrier-slice-hex-layer,fig:carrier-slice-fcc-layer}).
+
+Сопоставление однотактового многоугольника в срезе $(2{+}1)$ и однотактового многогранника в объёме $(3{+}1)$ выявляет точное различие их геометрических проекций (\cref{sec:two-c}):
+\begin{itemize}[noitemsep]
+\item в плоском гексагональном срезе $\{111\}$ ($|N_6| = 6$) каузальная оболочка одного такта есть правильный шестиугольник с отношением радиусов вписанной и описанной окружностей $\caKappaGeom_{\mathrm{hex}} = \sqrt{3}/2 \approx 0{,}8660$ и весом связи $\kappa_{\mathrm{link}}^{(2\mathrm{D})} = 1/|N_6| = 1/6$;
+\item в полном трёхмерном объёме~\latGCKshort\ ($|\geomNeighborTwelve| = 12$) каузальная оболочка одного такта есть кубооктаэдр с отношением радиусов вписанной и описанной сфер $\caKappaGeom = \caKappaGeom_{\mathrm{FCC}} = 1/\sqrt{2} \approx 0{,}7071$ и весом связи $\kappa_{\mathrm{link}} = 1/\geomNeighborTwelve = 1/12$.
+\end{itemize}
+Фундаментальное соотношение скоростей $c = \caKappaGeom\,\caSignalSpeed$ определяется полным трёхмерным кубооктаэдром, тогда как коэффициент плоского среза $\caKappaGeom_{\mathrm{hex}} = \sqrt{3}/2$ управляет сжатием радиусов при переходе от трёхмерных тетраэдрических связей ($sp^3$) к плоским гексагональным связям ($sp^2$) в срезе $\{111\}$.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \CarrierHexRing{0.38}{0.65}
+  \filldraw[carrier object] (0,0) circle (2pt);
+\end{tikzpicture}
+  \caption{Гексагональный срез $(2{+}1)$ плоскости $\{111\}$: правильный шестиугольник с $\caKappaGeom_{\mathrm{hex}}=\sqrt{3}/2$ и $|N_6|=6$.}
+  \label{fig:carrier-slice-hex-layer}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[carrier panel]
+  \draw[carrier object] (0,0) circle (0.95);
+  \foreach \a in {0,72,...,288} {
+    \filldraw[carrier object, carrier fill] ({0.95*cos(\a)},{0.95*sin(\a)}) circle (2pt);
+  }
+  \filldraw[carrier object] (0,0) circle (2.5pt);
+  \draw[carrier muted, dashed, line width=0.7pt] (-1.15,-0.55) -- (1.15,0.55);
+  \node[anchor=south west, font=\scriptsize, carrier muted] at (-1.0,0.45) {$\{111\}$};
+\end{tikzpicture}
+  \caption{Трёхмерный носитель $(3{+}1)$ \latGCKshort\ и положение среза $\{111\}$ внутри кубооктаэдра: $\caKappaGeom=1/\sqrt{2}$, $|\geomNeighborTwelve|=12$.}
+  \label{fig:carrier-slice-fcc-layer}
+\end{figure}
+\section{Разложение двенадцатилучевой звезды кубооктаэдра по плоскому срезу $\{111\}$}
+
+Для любого выбранного плоского среза $\{111\}$ двенадцать ближайших соседей звезды~$N_{12}(x)$ гранецентрированной кубической решётки распадаются ровно на три параллельных слоя $(3 + 6 + 3 = 12)$:
+\begin{enumerate}[noitemsep]
+\item \textbf{Экваториальный слой в плоскости среза ($|N_6(x)| = 6$ узлов):}
+  шесть соседей, лежащих в той же плоскости $\{111\}$, что и центральный узел~$x$, образуют правильный плоский шестиугольник с угловым шагом $\pi/3 = 60^\circ$.
+\item \textbf{Верхний и нижний треугольные слои ($3 + 3 = 6$ узлов):}
+  три соседа в примыкающем слое~$B$ над плоскостью среза образуют правильный треугольник~$K_3$, а три соседа в примыкающем слое~$C$ под плоскостью среза образуют повёрнутый на~$\pi/3$ треугольник~$K_3$.
+\end{enumerate}
+
+Такое разложение звезды $\geomNeighborTwelve = 6_{\mathrm{in\text{-}plane}} + 3_{\mathrm{up}} + 3_{\mathrm{down}}$ обеспечивает строгую согласованность между двумерной динамикой в срезе $\{111\}$ (где циркуляция фазы по шестиугольнику~$N_6$ задаёт элементарный топологический контур вихря) и полным трёхмерным переносом по двенадцати связям кубооктаэдра~\latGCKshort.

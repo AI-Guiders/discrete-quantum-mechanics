@@ -1,0 +1,446 @@
+-- Pandoc AST Lua filter for MkDocs Material
+-- 1. Reads \newglossaryentry definitions from Pandoc AST (`glsdef:<id>` links) and resolves `\gls{<id>}` inside Math nodes.
+-- 2. Numbers equations, tables, sections, and theorems across the entire document AST (all chapters of a book or a paper).
+-- 3. Resolves cross-chapter and same-page references (`\ref`, `\eqref`, `\cref`) to `chXX.md#anchor` or `#anchor`.
+-- 4. Converts theorem/lemma/proposition/corollary/definition/remark/proof/abstract Divs into MkDocs Material admonitions.
+-- 5. When `split_out_dir` metadata is passed (`-M split_out_dir=...`), writes each top-level chapter (`Header(1, ...)`) to `ch01.md`, `ch02.md`, ...
+
+local gls_symbols = {}
+local current_ch = 0
+local current_sec = 0
+local eq_counter = 0
+local tab_counter = 0
+
+-- Global label registry across the entire document AST:
+-- labels[id] = { ch = int, text = string }
+local labels = {}
+
+local function register_label(id, text)
+  if id and id ~= "" then
+    labels[id] = {
+      ch = math.max(1, current_ch),
+      text = text,
+    }
+  end
+end
+
+local function collect_gls_link(el)
+  local id = el.target:match("^glsdef:(.+)$")
+  if id then
+    for _, inl in ipairs(el.content) do
+      if inl.t == "Math" then
+        gls_symbols[id] = inl.text
+      end
+    end
+    return {}
+  end
+  return nil
+end
+
+local function clean_para_if_empty(el)
+  for _, inl in ipairs(el.content) do
+    if inl.t ~= "SoftBreak" and inl.t ~= "Space" then
+      return nil
+    end
+  end
+  return {}
+end
+
+local function process_str(el)
+  el.text = el.text:gsub("%-%-%-", "—"):gsub("%-%-", "–")
+  return el
+end
+
+local function expand_gls_and_ensuremath(s)
+  s = s:gsub("{\\GLS{([^}]+)}}", function(id)
+    return (gls_symbols[id] or id) .. " "
+  end)
+  s = s:gsub("\\GLS{([^}]+)}", function(id)
+    return (gls_symbols[id] or id) .. " "
+  end)
+  local changed = true
+  while changed do
+    local next_s, n = s:gsub("\\ensuremath(%b{})", function(b)
+      return b:sub(2, -2)
+    end)
+    s = next_s
+    changed = (n > 0)
+  end
+  return s
+end
+
+local function pass1_header(el)
+  if el.level == 1 then
+    current_ch = current_ch + 1
+    current_sec = 0
+    register_label(el.identifier, "Гл. " .. tostring(current_ch))
+  else
+    if el.level == 2 then
+      current_sec = current_sec + 1
+    end
+    local sec_txt = current_ch > 0 and string.format("§%d.%d", current_ch, current_sec) or string.format("§%d", current_sec)
+    register_label(el.identifier, sec_txt)
+  end
+  return nil
+end
+
+local function pass1_div(el)
+  if el.identifier and el.identifier ~= "" then
+    local lbl_txt = el.identifier
+    if #el.content > 0 and (el.content[1].t == "Para" or el.content[1].t == "Plain") then
+      local first_inlines = el.content[1].content
+      if #first_inlines >= 1 and first_inlines[1].t == "Strong" then
+        local strong_txt = pandoc.utils.stringify(first_inlines[1])
+        if strong_txt ~= "" then
+          lbl_txt = strong_txt
+        end
+      end
+    end
+    register_label(el.identifier, lbl_txt)
+  end
+  return nil
+end
+
+local function pass1_table(el)
+  if el.identifier and el.identifier ~= "" then
+    tab_counter = tab_counter + 1
+    register_label(el.identifier, tostring(tab_counter))
+  end
+  return nil
+end
+
+local function pass1_span(el)
+  if el.identifier and el.identifier ~= "" and not labels[el.identifier] then
+    local lbl = el.attributes and el.attributes["label"]
+    register_label(el.identifier, (lbl and lbl ~= "") and lbl or "§")
+  end
+  return nil
+end
+
+local function pass2_span(el)
+  if el.identifier and el.identifier ~= "" then
+    return { pandoc.RawInline("html", string.format('<a id="%s"></a>', el.identifier)), el }
+  end
+  return nil
+end
+
+local function pass1_math(el)
+  el.text = expand_gls_and_ensuremath(el.text)
+  if el.mathtype == "DisplayMath" then
+    local clean = el.text:gsub("^\n+", ""):gsub("\n+$", "")
+    clean = clean:gsub("^\\begin{equation%*?}%s*", ""):gsub("%s*\\end{equation%*?}$", "")
+    clean = clean:gsub("^\\begin{align%*?}", "\\begin{aligned}"):gsub("\\end{align%*?}$", "\\end{aligned}")
+
+    local found_num = nil
+    local anchors = pandoc.List()
+    for lbl in clean:gmatch("\\label{([^}]+)}") do
+      if not found_num then
+        eq_counter = eq_counter + 1
+        found_num = eq_counter
+      end
+      register_label(lbl, string.format("(%d)", found_num))
+      anchors:insert(pandoc.RawInline("html", string.format('<a id="%s"></a>', lbl)))
+    end
+    clean = clean:gsub("\\label{[^}]+}%s*", "")
+    if found_num and not clean:find("\\tag{") then
+      clean = clean .. string.format(" \\tag{%d}", found_num)
+    end
+
+    local lines = {}
+    for line in (clean .. "\n"):gmatch("(.-)\n") do
+      if not line:match("^%s*$") then
+        table.insert(lines, line)
+      end
+    end
+    el.text = "\n" .. table.concat(lines, "\n") .. "\n"
+    if #anchors > 0 then
+      anchors:insert(el)
+      return anchors
+    end
+    return el
+  end
+  return el
+end
+
+local active_ch = 1
+local is_multi_chapter = false
+
+local function resolve_ref_id(ref_id)
+  local info = labels[ref_id]
+  if not info then
+    local ax_num = ref_id:match("^ax:A(%d+)$")
+    if ax_num then
+      return pandoc.Math("InlineMath", "A_{" .. ax_num .. "}")
+    end
+    return pandoc.Str("§")
+  end
+  local target_url = "#" .. ref_id
+  if is_multi_chapter and info.ch ~= active_ch then
+    target_url = string.format("ch%02d.md#%s", info.ch, ref_id)
+  end
+  return pandoc.Link({ pandoc.Str(info.text) }, target_url)
+end
+
+local function pass2_link(el)
+  local ref_id = el.attributes and el.attributes["reference"]
+  if ref_id and ref_id ~= "" then
+    if ref_id:find(",") then
+      local out = pandoc.List()
+      local first = true
+      for part in ref_id:gmatch("([^,%s]+)") do
+        if not first then
+          out:insert(pandoc.Str(", "))
+        end
+        out:insert(resolve_ref_id(part))
+        first = false
+      end
+      return out
+    end
+    return resolve_ref_id(ref_id)
+  end
+  return nil
+end
+
+local function pass2_table(el)
+  if el.identifier and el.identifier ~= "" then
+    local anchor = pandoc.RawBlock("markdown", string.format('<a id="%s"></a>', el.identifier))
+    return { anchor, el }
+  end
+  return nil
+end
+
+local function strip_outer_emph(blocks)
+  local out = pandoc.List()
+  for _, b in ipairs(blocks) do
+    if b.t == "Para" or b.t == "Plain" then
+      local new_inlines = pandoc.List()
+      for _, inl in ipairs(b.content) do
+        if inl.t == "Emph" then
+          new_inlines:extend(inl.content)
+        else
+          new_inlines:insert(inl)
+        end
+      end
+      b.content = new_inlines
+      out:insert(b)
+    elseif b.t == "OrderedList" or b.t == "BulletList" then
+      for i, item in ipairs(b.content) do
+        b.content[i] = strip_outer_emph(item)
+      end
+      out:insert(b)
+    else
+      out:insert(b)
+    end
+  end
+  return out
+end
+
+local function pass2_div(el)
+  local classes = el.classes
+  local adm_kind = nil
+  local marker = "!!!"
+  local default_title = "Теорема"
+
+  if classes:includes("theorem") then
+    adm_kind = "note"
+    default_title = "Теорема"
+  elseif classes:includes("lemma") then
+    adm_kind = "note"
+    default_title = "Лемма"
+  elseif classes:includes("proposition") then
+    adm_kind = "note"
+    default_title = "Предложение"
+  elseif classes:includes("corollary") then
+    adm_kind = "note"
+    default_title = "Следствие"
+  elseif classes:includes("definition") then
+    adm_kind = "info"
+    default_title = "Определение"
+  elseif classes:includes("axiom") then
+    adm_kind = "info"
+    default_title = "Условие"
+  elseif classes:includes("remark") then
+    adm_kind = "tip"
+    default_title = "Замечание"
+  elseif classes:includes("proof") then
+    adm_kind = "success"
+    marker = "???+"
+    default_title = "Доказательство"
+  elseif classes:includes("abstract") then
+    adm_kind = "abstract"
+    default_title = "Аннотация / Abstract"
+  end
+
+  if not adm_kind then
+    return nil
+  end
+
+  local clean_blocks = strip_outer_emph(el.content)
+  clean_blocks = pandoc.Pandoc(clean_blocks):walk({
+    Link = pass2_link,
+    Span = pass2_span,
+    Str = process_str,
+  }).blocks
+
+  local header_title = default_title
+  if #clean_blocks > 0 and (clean_blocks[1].t == "Para" or clean_blocks[1].t == "Plain") then
+    local first_inlines = clean_blocks[1].content
+    if #first_inlines >= 1 and first_inlines[1].t == "Strong" then
+      local strong_txt = pandoc.utils.stringify(first_inlines[1])
+      if strong_txt ~= "" then
+        header_title = strong_txt
+        table.remove(first_inlines, 1)
+        if #first_inlines >= 1 and first_inlines[1].t == "Space" then
+          table.remove(first_inlines, 1)
+        end
+      end
+    elseif classes:includes("proof") and #first_inlines >= 1 then
+      local first_txt = pandoc.utils.stringify(first_inlines[1])
+      if first_txt == "Proof." or first_txt == "Доказательство." then
+        table.remove(first_inlines, 1)
+        if #first_inlines >= 1 and first_inlines[1].t == "Space" then
+          table.remove(first_inlines, 1)
+        end
+      end
+    end
+  end
+
+  local id_anchor = ""
+  if el.identifier and el.identifier ~= "" then
+    id_anchor = string.format('<a id="%s"></a>\n', el.identifier)
+  end
+
+  local body_md = pandoc.write(pandoc.Pandoc(clean_blocks), "markdown-raw_attribute", { wrap_text = "wrap-none" })
+  local indented_lines = {}
+  for line in (body_md .. "\n"):gmatch("(.-)\n") do
+    if line:match("^%s*$") then
+      table.insert(indented_lines, "")
+    else
+      table.insert(indented_lines, "    " .. line)
+    end
+  end
+
+  local raw = string.format(
+    '%s%s %s "%s"\n\n%s\n',
+    id_anchor,
+    marker,
+    adm_kind,
+    header_title:gsub('"', "'"),
+    table.concat(indented_lines, "\n")
+  )
+  return pandoc.RawBlock("markdown", raw)
+end
+
+function Pandoc(doc)
+  -- Step 1: Collect \gls definitions from Pandoc AST links
+  doc = doc:walk({ Link = collect_gls_link })
+  doc = doc:walk({ Para = clean_para_if_empty })
+
+  -- Step 2: Traverse full book/paper AST to number equations/tables and collect all labels with their chapter index
+  current_ch = 0
+  current_sec = 0
+  for i = 1, #doc.blocks do
+    local blk = doc.blocks[i]
+    if blk.t == "Header" and blk.level == 1 then
+      current_ch = current_ch + 1
+      current_sec = 0
+      register_label(blk.identifier, "Гл. " .. tostring(current_ch))
+    elseif blk.t == "Header" then
+      if blk.level == 2 then
+        current_sec = current_sec + 1
+      end
+      local sec_txt = current_ch > 0 and string.format("§%d.%d", current_ch, current_sec) or string.format("§%d", current_sec)
+      register_label(blk.identifier, sec_txt)
+    elseif blk.t == "Div" then
+      pass1_div(blk)
+    elseif blk.t == "Table" then
+      pass1_table(blk)
+    end
+    doc.blocks[i] = blk:walk({
+      Div = pass1_div,
+      Table = pass1_table,
+      Span = pass1_span,
+      Math = pass1_math,
+      Str = process_str,
+    })
+  end
+
+  local split_out_dir = doc.meta.split_out_dir and pandoc.utils.stringify(doc.meta.split_out_dir) or nil
+  is_multi_chapter = (split_out_dir ~= nil and split_out_dir ~= "")
+
+  if is_multi_chapter then
+    -- Split book AST by top-level chapters (`Header(1, ...)`) and resolve links per chapter
+    local chapters = {}
+    local cur_blocks = nil
+    for _, blk in ipairs(doc.blocks) do
+      if blk.t == "Header" and blk.level == 1 then
+        cur_blocks = pandoc.List({ blk })
+        table.insert(chapters, cur_blocks)
+      else
+        if not cur_blocks then
+          cur_blocks = pandoc.List()
+          table.insert(chapters, cur_blocks)
+        end
+        cur_blocks:insert(blk)
+      end
+    end
+
+    for ch_idx, ch_blocks in ipairs(chapters) do
+      active_ch = ch_idx
+      local ch_doc = pandoc.Pandoc(ch_blocks):walk({
+        Link = pass2_link,
+        Span = pass2_span,
+        Table = pass2_table,
+        Div = pass2_div,
+      })
+      local ch_md = pandoc.write(ch_doc, "markdown-raw_attribute", { wrap_text = "wrap-none" })
+      local out_path = string.format("%s/ch%02d.md", split_out_dir, ch_idx)
+      local f = assert(io.open(out_path, "w"))
+      f:write(ch_md)
+      f:close()
+    end
+    return pandoc.Pandoc({})
+  else
+    active_ch = 1
+    doc = doc:walk({
+      Link = pass2_link,
+      Span = pass2_span,
+      Table = pass2_table,
+      Div = pass2_div,
+    })
+
+    local prefix_blocks = pandoc.List()
+    if doc.meta.title then
+      local title_doc = pandoc.Pandoc({ pandoc.Para(doc.meta.title) }):walk({ Str = process_str, Math = pass1_math })
+      local title_inlines = pandoc.utils.blocks_to_inlines(title_doc.blocks)
+      prefix_blocks:insert(pandoc.Header(1, title_inlines))
+    end
+    if doc.meta.abstract then
+      local abs_doc = pandoc.Pandoc(doc.meta.abstract):walk({ Str = process_str, Math = pass1_math, Link = pass2_link })
+      local abs_md = pandoc.write(abs_doc, "markdown-raw_attribute", { wrap_text = "wrap-none" })
+      local indented = {}
+      for line in (abs_md .. "\n"):gmatch("(.-)\n") do
+        if line:match("^%s*$") then
+          table.insert(indented, "")
+        else
+          table.insert(indented, "    " .. line)
+        end
+      end
+      local raw_abs = string.format('!!! abstract "Аннотация / Abstract"\n\n%s\n', table.concat(indented, "\n"))
+      prefix_blocks:insert(pandoc.RawBlock("markdown", raw_abs))
+    end
+
+    if #prefix_blocks > 0 then
+      doc.blocks = doc.blocks:walk({
+        Header = function(h)
+          h.level = math.min(6, h.level + 1)
+          return h
+        end,
+      })
+      prefix_blocks:extend(doc.blocks)
+      doc.blocks = prefix_blocks
+    end
+
+    return doc
+  end
+end

@@ -1,0 +1,300 @@
+\chapter{Девятибитный начальный вектор Вселенной (\texorpdfstring{$\mathrm{IV}\in\mathbb{Z}_{512}$}{IV in Z512}), механизм Киббла--Зурека и барионная асимметрия}
+
+\label{ch:cosmo-9bit-iv}
+
+Поскольку микроскопический шаг автомата~$g$ строго обратим ($A_{13}$), вся история нашего каузального пузыря однозначно кодируется его начальным состоянием в момент нуклеации $\tau = 0$.
+В силу неинъективности макроскопического усреднения~$\mathcal{B}$ ($A_6$) обратить полную микроскопическую волновую функцию $\Psi(\tau)$ по одной сегодняшней карте реликтового излучения невозможно (эффект информационной завесы).
+Однако конечность битового бюджета планковской ячейки Бекештейна позволяет поставить и решить обратную задачу для \emph{начального вектора зародыша пузыря} ($\mathrm{IV}$).
+
+\section{Четыре фазы информационного цикла океана}
+\label{sec:cosmo-four-phases}
+
+На тороидальной или неограниченной решётке~\latGCK\ с сохранением нормы~$A_3$ и ненулевым полом кипения~$A_5$ эволюция локальной области проходит четыре закономерные фазы без изменения шага решётки:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Фаза~I (Расширение и рождение вихрей --- наша эпоха):}
+  локальный фазовый сдвиг на фоне синхронного океана запускает каскад нелинейного затвора насыщающей фазы~$A_7$. Фронт возбуждения бежит по каузальной звезде~$\geomNeighborTwelve$ со скоростью света $c = \caKappaGeom\caSignalSpeed$, а на стыках фазовых доменов рождаются топологически защищённые вихревые солитоны ($b=1$, $n\in\mathbb{Z}$), формирующие барионы, лептоны, ядра и галактики.
+\item \textbf{Фаза~II (Макроскопическое затухание на уровне~$\Tlayer$):}
+  по мере рассеяния и аннигиляции встречных вихрей ($n=+1$ и $n=-1 \to 2\gamma$) макроскопический контраст плотности падает, а энергия макро-движения перекачивается через решёточную вязкость $\nu_{\mathrm{CA}} = \kappa_{\mathrm{link}}\caSignalSpeed\ell_P$ в мелкомасштабное фазовое кипение. При этом на микроуровне~$\Mlayer$ полная норма $\sum_x |z(x)|^2$ сохраняется тождественно (тепловая смерть существует только для грубого прибора на~$\Tlayer$).
+\item \textbf{Фаза~III (Синхронный «лёд»):}
+  область релаксирует к однородному синхронному вращению с минимальным квантом амплитуды $z_{\min} = 2^{-\mathrm{frac\_bits}}$ и нулевым относительным градиентом классов фазы между соседями ($\Delta\mathrm{class}_{N} = 0$). Для макроскопического прибора такое состояние неотличимо от абсолютной пустоты, тогда как на~$\Mlayer$ в каждой ячейке продолжается тактовое вращение.
+\item \textbf{Фаза~IV (Нуклеация нового пузыря):}
+  накопление детерминированной пороговой голономии ($\Delta\varphi_{\mathrm{disc}} = 41$ такт кольца) на границе синхронного домена создаёт локальный трёхгранный фазовый сдвиг, запускающий новый цикл Фазы~I.
+\end{enumerate}
+
+\section{Теорема о 9-битном начальном векторе зародыша (\texorpdfstring{$\mathrm{IV}=263$}{IV=263}) и барионной асимметрии \texorpdfstring{$\eta_B$}{eta\_B}}
+\label{sec:cosmo-9bit-theorem}
+
+Почему плоская доменная стенка или сферически-симметричный сдвиг общей фазы не рождают вещества ($b=0$), а наш каузальный пузырь заполнен барионной материей с преобладанием положительного топологического заряда ($n=+1$) и точным отношением числа барионов к числу фотонов $\eta_B = n_B/n_\gamma \approx 6{,}12\times 10^{-10}$?
+
+\begin{theorem}[Девятибитный сид Вселенной $\mathrm{IV}\in\mathbb{Z}_{512}$ и барионная асимметрия]
+\label{thm:cosmo-9bit-iv-baryon}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Точное совпадение размерности начального вектора с битовым бюджетом ячейки ($\dim_2(\mathrm{IV}) = \lfloor\caBitBudget\rfloor = 9\text{ бит}$):}
+  вокруг центрального узла нуклеации $(c_z, c_y, c_x)$ три взаимно ортогональные координатные плоскости ($x\ge c_x$, $y\ge c_y$, $z\ge c_z$), несущие три цветовых цикла барионного треугольника~$K_3$, делят трёхмерное пространство ровно на
+  \[
+    2^d = 2^3 = 8 = \vevHierarchySteps\text{ пространственных октантов.}
+  \]
+  Бинарная маска начального фазового сдвига Гейзенберга $\mathrm{mask}_8 \in \{0, 1, \ldots, 255\}$ на этих $\vevHierarchySteps = 8$ октантах в сочетании с одним старшим битом хиральности спинора $b_{\mathrm{chir}} \in \{0, 1\}$ (знак относительного фазового сдвига между компонентами $z_1$ и~$z_2$) образует \textbf{9-битный начальный вектор зародыша Вселенной}:
+  \begin{equation}
+  \label{eq:cosmo-9bit-iv-def}
+  \begin{aligned}
+    \mathrm{IV} &= (b_{\mathrm{chir}} \ll 8) \;\big|\; \mathrm{mask}_8 \;\in\; \bigl\{0, 1, \ldots, \phaseRingCount - 1\bigr\},\\
+    1_{\mathrm{chir}} + 2^d_{\mathrm{octants}} &= 1 + \vevHierarchySteps = \lfloor\caBitBudget\rfloor = 9\text{ бит}\quad(\phaseRingCount = 2^9 = 512).
+  \end{aligned}
+  \end{equation}
+\item \textbf{Трёхгранный узел Киббла--Зурека и канонический сид нашего пузыря ($\mathrm{IV}_{\mathrm{bubble}} = 263 = \texttt{0b1\_00000111}$):}
+  при однородной маске ($\mathrm{mask}_8 = 0$ или $255$) либо плоской одномерной стенке контурный интеграл фазы вокруг любой замкнутой петли равен нулю ($\oint\mathrm{d}\arg z = 0$), и вихри материи не рождаются ($b = 0$).
+  Нетривиальная топологическая голономия возникает тогда и только тогда, когда вокруг общей вершины сходятся три ортогональных октанта барионного угла~$K_3$ ($\mathrm{mask}_8 = \texttt{0b00000111} = 7 = d_{\mathrm{soft}}$) при положительном бите хиральности $b_{\mathrm{chir}} = 1$:
+  \begin{equation}
+  \label{eq:cosmo-canonical-seed-263}
+    \mathrm{IV}_{\mathrm{bubble}} = 2^{\vevHierarchySteps} + d_{\mathrm{soft}} = 256 + 7 = 263 = \texttt{0b1\_00000111}.
+  \end{equation}
+  Прямое численное интегрирование обратимого шага~$g$ на трёхмерной решётке~\latGCKshort\ с начальным вектором $\mathrm{IV} = 263$ из состояния без посаженных вихрей ($b(\tau=0) \equiv 0$) детерминированно рождает устойчивые вихревые солитоны материи ($b = 1$) с чистым положительным топологическим зарядом $\sum n > 0$, тогда как инверсия старшего бита ($\mathrm{IV} = 7$, $b_{\mathrm{chir}} = 0$) зеркально меняет знак рождающегося мира на антиматерию ($\sum n < 0$).
+\item \textbf{Количественный вывод барион-фотонного отношения $\eta_B = n_B / n_\gamma$:}
+  при прохождении фронта нуклеации через $\vevHierarchySteps = 8$ ступеней электрослабой башни доля выживших барионных узлов~$K_3$ по отношению к числу родившихся безмассовых квантов излучения ($n=0$, фотонов реликтовой ванны) определяется четвёртой степенью константы сцепления~$\alpha_{\mathrm{fs}}^4$, умноженной на CP-нечётную мнимую часть вершины треугольника унитарности $\bar\eta = \lfloor\caBitBudget\rfloor / (2N_\varphi) = 9/26$ и долю внешних рёберных каналов $d_{\mathrm{out}}(E)/\vevHierarchySteps = 5/8$:
+  \begin{equation}
+  \label{eq:cosmo-baryon-to-photon}
+    \eta_B := \frac{n_B}{n_\gamma}
+    = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{\vevHierarchySteps}\,\alpha_{\mathrm{fs}}^4
+    = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4
+    \approx 6{,}135\times 10^{-10}
+  \end{equation}
+  (наблюдение Planck~2018: $(6{,}12 \pm 0{,}04)\times 10^{-10}$, откл.~$0{,}24\%$).
+\end{enumerate}
+\end{theorem}
+
+\chapter{Структура космологического горизонта: \texorpdfstring{$\Lambda_{\mathrm{bubble}}$}{Lambda}, отношение тёмного ореола к барионам \texorpdfstring{$\Omega_{\mathrm{DM}}/\Omega_b = 16/3$}{16/3} и тепловой спектр пузыря}
+\label{ch:cosmo-horizon-dm-cmb}
+
+\section{Решение проблемы космологической постоянной: \texorpdfstring{$\Lambda_{\Mlayer} \equiv 0$}{Lambda\_M = 0} и кривизна горизонта \texorpdfstring{$\Lambda_{\mathrm{bubble}}$}{Lambda\_bubble}}
+\label{sec:cosmo-lambda-solution}
+
+В главе~\bref{ch:si-sm} тома «Построение» (\bcref{rem:channel-gr-open-in-book}) установлено, что макроскопическая гравитация представляет собой упругую деформацию Редже $\varepsilon_e = (\rho_e - \rho_{\mathrm{vac}})/\rho_{\mathrm{vac}}$ длин связей относительно однородного кипящего фона~$A_5$.
+Отсюда вытекают два фундаментальных космологических следствия:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Тождественное зануление вклада вакуумного океана ($\Lambda_{\Mlayer} \equiv 0$):}
+  в однородном кипящем океане $\rho_e \equiv \rho_{\mathrm{vac}} \implies \varepsilon_e \equiv 0 \implies \delta_e \equiv 0 \implies G_{\mu\nu}[\text{однородный океан}] \equiv 0$.
+  Фоновая плотность энергии кипения $\rho_{E,\mathrm{vac}} = 2z_{\min}^2 u_P$ является точкой отсчёта ненапряжённой решётки и не искривляет макроскопическую метрику, что полностью устраняет ошибку в $10^{122}$ раз континуальной квантовой теории поля.
+\item \textbf{Горизонтная кривизна конечного каузального пузыря $\Lambda_{\mathrm{bubble}}$ и сферический фактор проектора~$\mathcal{B}$:}
+  на такте $N_{\mathrm{today}} \approx 1{,}141\times 10^{61}$ от момента нуклеации свет со скоростью $c = \caKappaGeom\caSignalSpeed$ прошёл конечный каузальный радиус $R_H = \caKappaGeom N_{\mathrm{today}}\ell_P$.
+  Неизотропный кубический потолок по $|\square| = d/\caKappaGeom^2 = 6$ квадратным граням даёт $\Lambda_{\mathrm{raw}}\,\ell_P^2 = |\square|/N_{\mathrm{today}}^2 \approx 4{,}61\times 10^{-122}$.
+  При переходе через макропроектор~$\mathcal{B}$ от гранёного однотактового кубооктаэдра (полная площадь граней которого складывается из $|\square|=6$ квадратов площади~$a^2$ и $|\triangle|=8$ правильных треугольников площади $\frac{\sqrt{3}}{4}a^2$, то есть $A_{\mathrm{cuboct}} = (6 + 2\sqrt{3})a^2 = 2(d+\sqrt{d})a^2$) к изотропной сфере горизонта радиуса $R_{\mathrm{in}} = \caKappaGeom a = a/\sqrt{2}$ (площадь $A_{\mathrm{sphere}} = 4\pi R_{\mathrm{in}}^2 = 2\pi a^2$) действует точный геометрический коэффициент сферической проекции:
+  \[
+    \eta_{\mathrm{surf}} = \frac{A_{\mathrm{sphere}}}{A_{\mathrm{cuboct}}} = \frac{2\pi a^2}{2(d+\sqrt{d})a^2} = \frac{\pi}{d + \sqrt{d}} = \frac{\pi}{3 + \sqrt{3}} \approx 0{,}6639,
+  \]
+  откуда наблюдаемая горизонтная кривизна пузыря в планковских единицах равна:
+  \begin{equation}
+  \label{eq:cosmo-lambda-bubble}
+    \Lambda_{\mathrm{bubble}}\,\ell_P^2
+    = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2}
+    = \frac{3 - \sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2}
+    \approx 3{,}06\times 10^{-122}
+  \end{equation}
+  (наблюдаемое значение Planck~2018: $\Lambda_{\mathrm{obs}}\,\ell_P^2 \approx (2{,}89 \pm 0{,}09)\times 10^{-122}$, $E_n \approx 0{,}94 < 2$).
+\end{enumerate}
+
+\section{Запрет частиц «тёмной материи» (\texorpdfstring{$D_{\mathrm{dark}} \equiv 0$}{D\_dark = 0}) и вакуумно-голономный ореол \texorpdfstring{$\Omega_{\mathrm{halo}}/\Omega_b = 16/3$}{16/3}}
+\label{sec:cosmo-dark-matter-ratio}
+
+В астрофизических наблюдениях (плоские кривые вращения галактик $v(r)\to\mathrm{const}$, гравитационное линзирование скоплений и акустические пики реликтового излучения Planck~2018) полная гравитационная деформация вокруг барионных скоплений систематически превышает ньютоновский вклад локализованных светящихся барионов в $\Omega_{\mathrm{DM}}/\Omega_b = \Omega_c h^2 / \Omega_b h^2 = 0{,}1200 / 0{,}02237 \approx 5{,}364 \pm 0{,}06$ раза.
+В континуальной космологии~$\Lambda\mathrm{CDM}$ этот избыток приписывается гипотетическим калибровочно-стерильным частицам «тёмной материи» (WIMP, аксионам, скрытому сектору).
+На дискретном носителе, однозначно определяемом единственным корнем уравнения Каталана $1+2^d=d^2 \iff d=3$ (\texttt{catalan\_\allowbreak lock\_\allowbreak iff\_\allowbreak d3}), существование подобных частиц математически невозможно, а сам эффект гало и отношение $16/3$ выводятся как строгое целочисленное тождество:
+
+\begin{theorem}[Запрет частиц «тёмной материи» $D_{\mathrm{dark}}\equiv 0$, вакуумно-голономная природа гало на полу $A_5$ и отношение $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$]
+\label{thm:cosmo-no-dark-matter-and-halo-ratio}
+Пусть носитель фиксирован единственным решением уравнения Каталана $d=3$ ($9$-битное кольцо $\mathbb{Z}_{512}$, кубооктаэдр $O_2$, пол вакуума $\mu_{\mathrm{vac}}=1$, потолок $K_P=64$, $\varepsilon=8192$). Тогда выполняются четыре точных свойства (доказанных и машинно проверенных в Lean~4 как теорема \texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo} в модуле \texttt{UnifiedOperators.lean}):
+\label{prop:cosmo-dm-baryon-ratio}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Тождество полноты $4$-канальной ДКМ и отсутствие «тёмного остатка» ($D_{\mathrm{dark}}\equiv 0$):}
+  в силу тождества чётной голономии $C(d\varphi_{xy}) + |A_{xy}| = 128$ (\texttt{even\_\allowbreak holonomy\_\allowbreak bohm\_\allowbreak deficit\_\allowbreak eq\_\allowbreak abs\_\allowbreak connection}, где $A_{xy} = \mathrm{wrap}_{512}(\varphi_y - \varphi_x)$) для любых целочисленных амплитуд $\mu_x,\mu_y\in\mathbb{Z}$ и любых фаз гравитационный знаменатель преломления фазовых часов $D(x) = \zeta_{\mathrm{real}}(x) + 128\,\mu_x^2 + 8192$ раскладывается \emph{тождественно и без остатка} на чисто барионный член и наблюдаемый в дисперсионном канале дефицит Бома $\delta K_{xy} = \mu_x\mu_y|A_{xy}|$:
+  \begin{equation}
+  \label{eq:cosmo-zero-dark-residual}
+    D(x) \;-\; \Bigl(\underbrace{8192 + 128\,\mu_x^2 + 128\,\mu_x\sum_{y\in x+O_2}\mu_y}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{y\in x+O_2}\mu_x\mu_y\,|A_{xy}|}_{\delta K(x)}\Bigr) \;\equiv\; 0.
+  \end{equation}
+  В $9$-битном регистре Каталана $\mathbb{Z}_{512}$ не существует ни одного калибровочно-стерильного («тёмного») бита: остаток $D_{\mathrm{dark}}(x) \equiv 0$ на всех конфигурациях решётки.
+\item \textbf{Необходимость единичного пола вакуума~$A_5$ ($\mu_{\mathrm{vac}}=1$) и бесчастичная природа галактических гало:}
+  в гипотетическом классическом пустом вакууме ($\mu_x=\mu_y=0$) знаменатель $D(0,0,A) \equiv 8192$ вообще не зависит от фазовой связности~$A_{xy}$ ($\delta K_{xy}\equiv 0$).
+  Напротив, на доказанном в теореме \texttt{a5\_\allowbreak vacuum\_\allowbreak floor\_\allowbreak from\_\allowbreak ring\_\allowbreak visibility\_\allowbreak and\_\allowbreak iv263} единичном полу вакуума ($\mu_x=\mu_y=\mu_{\mathrm{vac}}=1$, отсутствие барионного вещества) знаменатель импеданса равен:
+  \begin{equation}
+  \label{eq:cosmo-vacuum-halo-impedance}
+    D_{\mathrm{vac}}(x) \;=\; 9856 \;-\; \sum_{y\in x+O_2} |A_{xy}|,
+    \qquad
+    D_{\mathrm{vac}}(x) \ne 9856 \;\Longleftrightarrow\; \sum_{y\in x+O_2} |A_{xy}| > 0.
+  \end{equation}
+  Таким образом, любое гравитационное линзирование и центростремительное преломление $\Delta_t A_e = (d_0\Phi)_e$ в безбарионном ореоле галактик ($\mu=1$) порождается не «облаком тёмных частиц», а чисто фазовым натяжением $|A_{xy}| > 0$ единичного вакуумного пола~$A_5$ вокруг барионного вихревого ядра (на пороге дискретности $|A_{xy}|=41$ тик дающим $D_{\mathrm{vac}}=9364$ и выход кривых вращения на плато $v^2(r)=\mathrm{const}$, а при столкновении скоплений типа Bullet Cluster проходящим сквозь заторможенный потолком $A_7/A_{16}$ горячий газ $\mu>1$ вместе с вихревыми ядрами галактик).
+\item \textbf{Точное отношение ёмкости кубооктаэдрального ореола к $3\mathrm{D}$-ядру Вороного $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$ из одного корня $d=3$:}
+  целочисленная голономная ёмкость $12$-лучевого кубооктаэдрального ореола деформации равна $W_{\mathrm{halo}} = 2\,|\triangle(3)|\,Q_\square(3) = 2\cdot 2^3\cdot 128 = 2048$ (чему в геометрической мере при ребре $a=\ell_P$ отвечает объём кубооктаэдра $V_{\mathrm{cuboct}} = \frac{8\sqrt{2}}{3}a^3 = \frac{2\vevHierarchySteps}{d}\caKappaGeom a^3$), тогда как ёмкость локализованного $3\mathrm{D}$-ядра Вороного равна $W_{\mathrm{core}} = d\,Q_\square(3) = 3\cdot 128 = 384$ (объём ячейки Вороного--Вигнера--Зейтца $dV_{\mathrm{Voronoi}} = a^3/\sqrt{2} = \caKappaGeom a^3$). Их отношение есть точная несократимая константа корня $d=3$:
+  \begin{equation}
+  \label{eq:cosmo-dm-baryon-16-over-3}
+    \frac{\Omega_{\mathrm{DM}}}{\Omega_b}
+    = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}}
+    = \frac{2048}{384}
+    = \frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}
+    = \frac{2\,\vevHierarchySteps}{d}
+    = \frac{16}{3} \approx 5{,}3333
+  \end{equation}
+  (Planck~2018: $5{,}364 \pm 0{,}06$, отклонение~$0{,}58\%$), а отношение полной гравитационной деформации (ядро $+$ ореол) к барионной равно $(W_{\mathrm{halo}}+W_{\mathrm{core}})/W_{\mathrm{core}} = 2432/384 = (2\vevHierarchySteps + d)/d = 19/3 \approx 6{,}333$ (Planck~2018: $6{,}364$, откл.~$0{,}48\%$).
+\item \textbf{Точный нулевой прогноз для детекторов частиц тёмной материи ($N_{\mathrm{DM\text{-}particles}} \equiv 0$):}
+  поскольку в ореоле галактик $\mu = \mu_{\mathrm{vac}} = 1$ и $D_{\mathrm{dark}} \equiv 0$, в природе не существует корпускулярных носителей тёмной материи ($\mu > 1$, $\delta K_{xy} = 0$), способных вызывать ядерную или электронную отдачу в подземных, коллайдерных и аксионных детекторах; прямое детектирование гало возможно исключительно через фазово-голономный канал Бома--Ааронова $\delta K_{\mathrm{vac}} = |A_{xy}| = 9856 - D_{\mathrm{vac}}$.
+\end{enumerate}
+\end{theorem}
+
+\section{Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без \texorpdfstring{$k_{\mathrm{B}}$}{k\_B})}
+\label{sec:cosmo-two-baths}
+
+Разделение уровней~$\Mlayer$ и~$\Tlayer$ устраняет смешение микроскопического кипения носителя с макроскопическим фотонным фоном пузыря и позволяет вычислить тепловой квант реликтового излучения непосредственно в безразмерной энергетической шкале лестницы (где постоянная Больцмана~$k_{\mathrm{B}}$ выступает исключительно коэффициентом перевода энергетических единиц в градусы Кельвина на приборном слое~$\Tlayer$):
+\begin{itemize}[leftmargin=*]
+\item \textbf{Микроскопический тепловой квант кипящего пола~$A_5$ в шкале ДКМ ($\Theta_{\Mlayer,\mathrm{vac}}/E_0$ без~$\pi$):}
+  при минимальном кванте амплитуды $z_{\min} = a_Q = 2^{-\mathrm{frac\_bits}}$ на каждой из $d-1$ компонент спинора фоновая плотность энергии океана равна $\rho_{E,\mathrm{vac}} = (d-1)a_Q^2 u_P = \frac{1}{d_{\mathrm{in}}(\square)\,\phaseRingCount}\,u_P$. Поскольку тактовый квант носителя равен $E_0 = s_0/\htick = \caKappaGeom E_P$ ($E_P^{d_{\mathrm{in}}(\square)} = d_{\mathrm{in}}(\square)\,E_0^{d_{\mathrm{in}}(\square)}$), в естественной шкале~$E_0$ множитель $d_{\mathrm{in}}(\square)$ сокращается нацело, давая чисто алгебраический инвариант кольца без~$\pi$:
+  \[
+    \frac{\rho_{E,\mathrm{vac}}}{E_0^{d_{\mathrm{in}}(\square)}/(\planckHbar c)^d} = \frac{1}{\phaseRingCount}
+    \quad\Longrightarrow\quad
+    \frac{\Theta_{\Mlayer,\mathrm{vac}}}{E_0} = \phaseRingCount^{-1/d_{\mathrm{in}}(\square)} \approx 0{,}2102
+  \]
+  (круговой множитель~$\pi^2$ возникает только при переходе к континуальному интегралу Стефана--Больцмана на~$\Tlayer$, где $T_{\Mlayer,\mathrm{bath}} \sim 10^{31}\ \mathrm{К}$). Эта энергия удерживается на собственной частоте носителя $\nu_0 = 1/\htick$ на границе зоны Бриллюэна.
+\item \textbf{Естественный тепловой квант рекомбинации ($\Theta_{\mathrm{rec}}$) и современного реликтового фона ($\Theta_{\mathrm{CMB}}$):}
+  длинноволновый бозевский газ свободных фотонов ($n=0$, $\omega = c|\mathbf{k}| \ll \omega_{\max}$) отделяется от барионной плазмы на такте рекомбинации~$N_{\mathrm{CMB}}$ и остывает при расширении каузального фронта пузыря до современного такта~$N_{\mathrm{today}}$.
+\end{itemize}
+
+\begin{theorem}[Алгебраический вывод тепловых квантов рекомбинации $\Theta_{\mathrm{rec}}$ и реликтового фона $\Theta_{\mathrm{CMB}}$ в шкале ДКМ без $\pi$, без $\ln$ и без $k_{\mathrm{B}}$]
+\label{thm:cosmo-cmb-natural-scale}
+В естественной энергетической шкале ДКМ $T_{P,\Mlayer} := E_0 = s_0/\htick$ (без переводного коэффициента~$k_{\mathrm{B}}$, без~$\pi$ и без голых численных констант) тепловой квант отцепления фотонов при рекомбинации водорода~$\Theta_{\mathrm{rec}}$ и современный тепловой квант реликтового излучения~$\Theta_{\mathrm{CMB}}$ однозначно определяются комбинаторикой кубооктаэдра и постоянной тонкой структуры~$\alpha_{\mathrm{fs}}$:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Алгебраический порог отцепления Лайман-$\alpha$ и квант рекомбинации $\Theta_{\mathrm{rec}}$:}
+  энергия главного дипольного перехода водорода равна $E_{\mathrm{Ly}\alpha} = \frac{d}{d_{\mathrm{in}}(\square)}\,E_{\mathrm{Ry}}$, где $E_{\mathrm{Ry}} = \frac{\alpha_{\mathrm{fs}}^{d-1}}{d-1}\,m_e c^2$.
+  На дискретном носителе отцепление фотонной бани от нейтрального водорода наступает тогда, когда квант Лайман-$\alpha$ распределяется по $d_{\mathrm{out}}(E)\,\vevHierarchySteps$ внешним иерархическим рёберным каналам кубооктаэдра ($E=(2,5,5)$, $d_{\mathrm{out}}(E)=5$):
+  \begin{equation}
+  \label{eq:cosmo-theta-rec-natural}
+    \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ly}\alpha}}
+    = \frac{1}{d_{\mathrm{out}}(E)\,\vevHierarchySteps}
+    \quad\Longleftrightarrow\quad
+    \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}}
+    = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps}
+    \approx 0{,}01875
+  \end{equation}
+  (в континуальном описании Саха на~$\Tlayer$ тому же отношению отвечает логарифм барион-фотонного отношения $\bigl[\frac{d_{\mathrm{out}}(E)}{d-1}\ln(1/\eta_B)\bigr]^{-1} \approx 0{,}018857$ при $\eta_B^{-1} = \frac{(d-1)N_\varphi\vevHierarchySteps}{\lfloor\caBitBudget\rfloor d_{\mathrm{out}}(E)}\,\alpha_{\mathrm{fs}}^{-d_{\mathrm{in}}(\square)}$, сходящийся с алгебраическим отношением ДКМ~\eqref{eq:cosmo-theta-rec-natural} с точностью~$0{,}57\%$).
+  При переводе в шкалу Кельвина на приборном слое~$\Tlayer$ через $T_{\mathrm{Ry}} = E_{\mathrm{Ry}}/k_{\mathrm{B}}$ алгебраическая формула~\eqref{eq:cosmo-theta-rec-natural} даёт $T_{\mathrm{rec}}^{\mathrm{alg}} = 2960{,}39\ \mathrm{К}$, а логарифмическая проекция Саха — $T_{\mathrm{rec}} = 2977{,}35\ \mathrm{К}$ (наблюдение Planck~2018: $T_* = 2972{,}98\ \mathrm{К}$, отклонение $0{,}42\%$ и~$0{,}15\%$).
+\item \textbf{Коэффициент космологического остывания $1 + z_{\mathrm{CMB}}$ и современный квант $\Theta_{\mathrm{CMB}}$:}
+  при расширении пузыря от такта~$N_{\mathrm{CMB}}$ до такта~$N_{\mathrm{today}}$ в размерности~$d$ тактовый фактор растяжения совпадает с отношением ступеней башни~$\vevHierarchySteps$ к~$\alpha_{\mathrm{fs}}$:
+  \begin{equation}
+  \label{eq:cosmo-redshift-dilation}
+    1 + z_{\mathrm{CMB}}
+    = \left(\frac{N_{\mathrm{today}}}{N_{\mathrm{CMB}}}\right)^{(d-1)/d}
+    \approx 1095{,}95
+    \;\longleftrightarrow\;
+    \frac{\vevHierarchySteps}{\alpha_{\mathrm{fs}}}
+    \approx 1096{,}29
+  \end{equation}
+  (совпадение с точностью~$0{,}031\%$; наблюдение Planck~2018: $1 + z_* = 1090{,}80 \pm 0{,}21$).
+  Отсюда современный тепловой квант реликтового излучения в единицах~$E_{\mathrm{Ry}}$, $m_e c^2$ и сверхтонкого кванта водорода~$E_{\mathrm{HI}}$ равен:
+  \begin{equation}
+  \label{eq:cosmo-theta-cmb-natural}
+  \begin{aligned}
+    \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{Ry}}}
+    &= \frac{d\,\alpha_{\mathrm{fs}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps^{d-1}},\\
+    \frac{\Theta_{\mathrm{CMB}}}{m_e c^2}
+    &= \frac{d\,\alpha_{\mathrm{fs}}^{d}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps^{d-1}},
+    \qquad
+    \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{HI}}}
+    \approx d_{\mathrm{out}}(E)\,\vevHierarchySteps.
+  \end{aligned}
+  \end{equation}
+\item \textbf{Запись в собственной единице такта носителя $T_{P,\Mlayer} := E_0 = s_0/\htick$ через чисто геометрический инвариант $r_{\mathrm{disc}} = \Delta\varphi_{\mathrm{disc}}/\phaseRingCount$ (без $\pi$ и без $\ln 2$):}
+  все целочисленные параметры регистра ячейки задаются непосредственно комбинаторикой граней и каналов однотактового кубооктаэдра ($|\square|=2d=6$, $|\triangle|=2^d=8$, $|\mathrm{N12}|=12$, $N_\varphi=1+|\mathrm{N12}|=13$, $d_{\mathrm{in}}(\square)=d+1=4$, $d_{\mathrm{out}}(E)=5$):
+  \[
+  \begin{aligned}
+    \mathrm{frac\_bits} &= |\square| = 6, &
+    \vevHierarchySteps &= |\triangle| = 8,\\
+    \mathrm{mod\_bits} &= 1 + |\triangle| = d^2 = 9, &
+    \phaseRingCount &= |\triangle|^d = 2^{1+|\triangle|} = 512,
+  \end{aligned}
+  \]
+  а порог дискретности $\Delta\varphi_{\mathrm{disc}} = 41$ определяется четырьмя тождественно совпадающими геометрическими соотношениями без участия~$\pi$:
+  \begin{equation}
+  \label{eq:cosmo-rdisc-geometric}
+  \begin{aligned}
+    \Delta\varphi_{\mathrm{disc}}
+    &= 1 + d_{\mathrm{out}}(E)\,|\triangle|
+    = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2
+    = N_{\mathrm{shell}}(2) - 1
+    = \frac{\phaseRingCount + N_\varphi + |\triangle|}{N_\varphi}
+    = 41,\\
+    r_{\mathrm{disc}}
+    &= \frac{\Delta\varphi_{\mathrm{disc}}}{\phaseRingCount}
+    = \frac{1 + d_{\mathrm{out}}(E)\,|\triangle|}{|\triangle|^d}
+    = \frac{41}{512} \approx 0{,}0800781
+  \end{aligned}
+  \end{equation}
+  (тогда как континуальная величина $1/(4\pi) \approx 0{,}0795775$, отличающаяся на фиксированный сдвиг $+0{,}63\%$, представляет собой лишь длинноволновое приближение~$r_{\mathrm{disc}}$ при сферическом усреднении на~$\Tlayer$).
+  Подстановка $r_{\mathrm{disc}}$ ($v/E_0 = \alpha_{\mathrm{fs}}^{\vevHierarchySteps}/\sqrt{r_{\mathrm{disc}}}$, $\lambda_H = 1/\vevHierarchySteps + \vevHierarchySteps r_{\mathrm{disc}}\alpha_{\mathrm{fs}}$, $m_H/E_0 = \sqrt{(d-1)\lambda_H}\,v/E_0$ и $E_{\mathrm{Ry}}/E_0 = \frac{\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)N_\varphi}\sqrt{(d-1)\lambda_H/r_{\mathrm{disc}}}$) выражает оба космологических тепловых кванта через точные структурные показатели $|\mathrm{N12}|$ и $N_\varphi = |\mathrm{N12}| + 1$:
+  \begin{equation}
+  \label{eq:cosmo-theta-cmb-in-e0}
+  \begin{aligned}
+    \frac{\Theta_{\mathrm{rec}}}{E_0}
+    &= \frac{d\,\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+    \approx 2{,}959\times 10^{-29},\\
+    \frac{\Theta_{\mathrm{CMB}}}{E_0}
+    &= \frac{d\,\alpha_{\mathrm{fs}}^{N_\varphi}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps^{d}\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+    \approx 2{,}699\times 10^{-32}.
+  \end{aligned}
+  \end{equation}
+  На приборном слое~$\Tlayer$ эти соотношения дают $T_{\mathrm{CMB}}^{\mathrm{alg}} = 2{,}7004\ \mathrm{К}$ и $T_{\mathrm{CMB}}^{\mathrm{Saha}} = 2{,}7158\ \mathrm{К}$ (эталон COBE/FIRAS: $2{,}72548 \pm 0{,}00057\ \mathrm{К}$, отклонение $0{,}35\%\text{--}0{,}92\%$).
+\end{enumerate}
+\end{theorem}
+
+\begin{lemma}[{О пятёрке расщепляющихся простых чисел $\{5, 13, 41, 97, 137\}\subset\mathbb{Z}$ как нормах гауссовых простых в $\mathbb{Z}[i]$}]
+\label{lem:cosmo-five-splitting-primes-zi}
+Поскольку спинорный регистр носителя~$\Mlayer$ построен над кольцом гауссовых целых чисел $\mathbb{Z}[i]$ ($\mathbb{Z}_{\phaseRingCount}[i]^2$), фундаментальные простые инварианты кубооктаэдра разделяются по закону взаимности Ферма--Эйлера: инертные простые вида $q \equiv 3 \pmod{d_{\mathrm{in}}(\square)}$ ($d = d_{\mathrm{in}}(\triangle) = 3$, $d_{\mathrm{out}}(V) = d_{\mathrm{soft}} = 7$, $|\mathrm{N12}| - 1 = 11$) сохраняют простоту в~$\mathbb{Z}[i]$, тогда как пятёрка ключевых простых знаменателей и порогов лестницы
+\[
+  \bigl\{d_{\mathrm{out}}(E),\; N_\varphi,\; \Delta\varphi_{\mathrm{disc}},\; \hat M,\; \alpha_{\mathrm{geom}}^{-1}\bigr\}
+  = \bigl\{5,\; 13,\; 41,\; 97,\; 137\bigr\} \subset \mathbb{Z}
+\]
+состоит из рациональных простых вида $p \equiv 1 \pmod{d_{\mathrm{in}}(\square)}$, каждое из которых расщепляется в~$\mathbb{Z}[i]$ в произведение пары сопряжённых гауссовых простых $p = \pi_p\bar\pi_p = N_{\mathbb{Z}[i]/\mathbb{Z}}(\pi_p)$, порождённых внутренними степенями четырёх каналов кубооктаэдра $d_{\mathrm{in}}(V,E,\triangle,\square) = (1,2,3,4)$:
+\begin{equation}
+\label{eq:cosmo-five-splitting-primes-zi}
+\begin{aligned}
+  d_{\mathrm{out}}(E) &= 5 = (1+2i)(1-2i) = d_{\mathrm{in}}(V)^2 + d_{\mathrm{in}}(E)^2,\\
+  N_\varphi &= 13 = (2+3i)(2-3i) = d_{\mathrm{in}}(E)^2 + d_{\mathrm{in}}(\triangle)^2,\\
+  \Delta\varphi_{\mathrm{disc}} &= 41 = (4+5i)(4-5i) = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2,\\
+  \hat M &= 97 = (4+9i)(4-9i) = d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}^2,\\
+  \alpha_{\mathrm{geom}}^{-1} &= 137 = (4+11i)(4-11i) = d_{\mathrm{in}}(\square)^2 + \bigl(|\mathrm{N12}| - 1\bigr)^2.
+\end{aligned}
+\end{equation}
+При этом два способа умножения первых двух гауссовых простых $\pi_5 = 1 + 2i$ и $\pi_{13} = 2 \pm 3i$ в~$\mathbb{Z}[i]$ ($\pi_5\pi_{13} = -4 + 7i$ и $\pi_5\bar\pi_{13} = 8 + i$) тождественно связывают знаменатель рекомбинации $d_{\mathrm{out}}(E)\,N_\varphi = 65$ с внешним вершинным каналом $d_{\mathrm{out}}(V) = 7$ и высотой башни $\vevHierarchySteps = |\triangle| = 8$:
+\begin{equation}
+\label{eq:cosmo-brahmagupta-65}
+  d_{\mathrm{out}}(E)\,N_\varphi
+  = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(V)^2
+  = \vevHierarchySteps^2 + d_{\mathrm{in}}(V)^2
+  = 65.
+\end{equation}
+\end{lemma}
+
+\section{Двухкаскадная эволюция сида \texorpdfstring{$\mathrm{IV}=263$}{IV=263} через полупериодное горлышко \texorpdfstring{$\tau_{\mathrm{neck}} = \phaseRingCount/2 = 256$}{t=256} и природа ранних ядер JWST}
+\label{sec:cosmo-two-epoch-bottleneck}
+
+Длинный побитово-точный прогон канонического 9-битного сида $\mathrm{IV} = 263$ на трёхмерной решётке~\latGCKshort\ (при фиксированном фазовом классе центра $\mathrm{center\_class} = 11$ траектория вплоть до $\tau = 512$ идентична на кубах $36^3$, $48^3$, $54^3$ и $60^3$ за счёт гашения подпороговой периферии затвором Гейзенберга $\Delta\varphi_{\mathrm{disc}} = 41$) выявляет двухкаскадную структуру рождения материи и излучения (CE-C-04):
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Первичный фотонный шар на внутреннем горлышке $\tau_1 = \vevHierarchySteps = 8$:}
+  на такте $\tau = 8$ число барионных вихрей обращается в ноль ($b_{\mathrm{hits}} = 0$), тогда как надпороговое фазовое поле содержит $1307$ фотонных пороговых квантов ($n_E = \lfloor|\Phi|/41\rfloor \ge 1$) при максимальном контрасте плотности $\rho_{\max}/\langle\rho\rangle = 256{,}8$. Из этого первичного фотонного шара на тактах $\tau = 16\ldots 64$ конденсируется первая волна из $b_{\mathrm{hits}} = 6$ единичных барионных вихрей ($w_{\max} = 1$).
+\item \textbf{Полупериодное горлышко отцепления $\tau_{\mathrm{neck}} = \phaseRingCount/2 = 256$ (срез реликтового излучения и одиночного зерна):}
+  к полупериоду фазового кольца $\tau = 256$ пять из шести вихрей первой волны сбрасывают фазу в излучение. Каузальный пузырь ($1047$ активных ячеек радиуса $R_{\mathrm{causal}} \approx 9{,}06$) заполняется однородной фотонной баней из $2733$ пороговых квантов (с отделившимся внешним фотонным гало из $65$ квантов в безбарионной оболочке $r \in [8, 14)$ и стабильностью средней плотности $\Delta\langle\rho\rangle/\langle\rho\rangle < 0{,}2\%$). Посреди этой фотонной бани выживает ровно один локализованный барионный реликт ($b_{\mathrm{hits}} = 1$, $w = -1$) со смещением $\Delta\mathbf{x}_{\mathrm{relic}} = (-2, -3, +2)$ от центра пузыря ($r = \sqrt{17} \approx 4{,}12$).
+\item \textbf{Рождение трёхквантового ядра ($w_{\max} = 3 = d$) на соседнем ребре~\latGCKshort\ во Второй Эпохе и следствие для JWST:}
+  после прохождения горлышка $\tau_{\mathrm{neck}} = 256$ выживший реликтовый узел служит готовым центром конденсации для окружающей фотонной бани. На такте $\tau = 336$ буквально в одном шаге ближайшего соседа решётки~$N_{12}$ от реликтового зерна — в узле со смещением $(-1, -3, +3) = \Delta\mathbf{x}_{\mathrm{relic}} + (+1, 0, +1)$ — формируется тяжёлое трёхквантовое ядро с индексом намотки $|w| = 3 = d$ (и парное двухквантовое ядро $|w| = 2$ на втором соседнем ребре $\Delta\mathbf{x}_{\mathrm{relic}} + (-1, +1, 0)$), после чего на такте $\tau = 352$ вспыхивает кластер из $b_{\mathrm{hits}} = 8 = \vevHierarchySteps$ барионных узлов.
+  В макроскопической космологии это объясняет одновременное выполнение трёх наблюдаемых фактов:
+  \begin{enumerate}[label=(\alph*),noitemsep]
+  \item отсутствие крупномасштабных анизотропных колец в карте Planck CMB (поскольку к моменту $\tau_{\mathrm{neck}}$ фотонная баня полностью термализована с вариацией $< 0{,}2\%$);
+  \item раннее появление зрелых массивных ядер и галактик, регистрируемых телескопом JWST на $z \sim 10\text{--}15$ (поскольку конденсация Второй Эпохи идёт непосредственно на соседних рёбрах~$N_{12}$ вокруг выживших с Первой Эпохи точечных топологических зёрен);
+  \item различие между видимым возрастом разлёта текущей барионной волны после горлышка ($\tau_{\mathrm{wave}} = \tau - \tau_{\mathrm{neck}} \leftrightarrow 13{,}77\text{--}13{,}79\ \mathrm{млрд\ лет}$) и полным двухэпоховым каузальным возрастом пузыря от момента нуклеации сида $\mathrm{IV}=263$ ($\tau_{\mathrm{total}} = \tau_{\mathrm{neck}} + \tau_{\mathrm{wave}} = (c_0/c)^2\tau_{\mathrm{wave}} \sim 26\text{--}27{,}54\ \mathrm{млрд\ лет}$), что естественным образом снимает космологический парадокс реликтовых малометалличных звёзд гало старше $13{,}8\ \mathrm{млрд\ лет}$ (таких как субгигант «Мафусаил» \texttt{HD~140283} с измеренным по параллаксу возрастом $14{,}46 \pm 0{,}8\ \mathrm{млрд\ лет}$), чьи ядра зародились на зёрнах Первой Эпохи до прохождения горлышка $\tau_{\mathrm{neck}} = 256$.
+  \end{enumerate}
+\item \textbf{Первичный нуклеосинтез (BBN: массовая доля гелия-4~$Y_p$ и отношение $n_{\mathrm{D}}/n_{\mathrm{H}}$) и перепись намоток $|w|\in\{1,2,3\}$ во Второй Эпохе:}
+  на пороге замораживания слабых переходов отношение числа нейтронов к протонам равно $n/p = 1/d_{\mathrm{soft}} = 1/d_{\mathrm{out}}(V)$ (один канал из $d_{\mathrm{soft}} = \vevHierarchySteps - 1 = 7$ вершинных каналов), откуда древесная массовая доля первичного гелия-4 составляет $Y_p^{(0)} = \frac{(d-1)(n/p)}{1 + n/p} = \frac{d-1}{\vevHierarchySteps} = \frac{1}{d_{\mathrm{in}}(\square)} = 0{,}25$, а с учётом распада свободных нейтронов на шве кластера $d_{\mathrm{in}}(\square)N_\varphi$ и квадратичного ветвления по $d_{\mathrm{out}}(E)=5$ внешним рёберным каналам:
+  \begin{equation}
+  \label{eq:cosmo-bbn-yp-dh}
+    Y_p = \frac{1}{d_{\mathrm{in}}(\square)}\!\left(1 - \frac{1}{d_{\mathrm{in}}(\square)\,N_\varphi}\right) \approx 0{,}24519,
+    \qquad
+    \frac{n_{\mathrm{D}}}{n_{\mathrm{H}}} = \frac{d_{\mathrm{out}}(E)^{d-1}}{d_{\mathrm{in}}(\square)\,N_\varphi}\,\alpha_{\mathrm{fs}}^{d-1} \approx 2{,}560\times 10^{-5}
+  \end{equation}
+  (наблюдения PDG / Planck~2018: $Y_p = 0{,}245 \pm 0{,}003$, откл.~$0{,}08\%$; $n_{\mathrm{D}}/n_{\mathrm{H}} = (2{,}547 \pm 0{,}025)\times 10^{-5}$, откл.~$0{,}52\%$).
+  Прямой подсчёт вихревых узлов по индексам намотки $|w|\in\{1,2,3\}$ во Второй Эпохе прогона $\mathrm{IV}=263$ ($\tau = 272\ldots 512$ с шагом $(d-1)\vevHierarchySteps = 16$) фиксирует $61$ одноквантовый узел $|w|=1$, $11$ двухквантовых узлов $|w|=2$ и $1$ трёхквантовый узел $|w|=d$. На этой конечной выборке доля суммарной массы намотки $\sum |w|\,N_{|w|}$, приходящаяся на двухквантовый гелиевый канал $|w|=2$, равна $22/86 \approx 0{,}2558$, что совпадает с древесным порогом $1/d_{\mathrm{in}}(\square) = 0{,}2500$ с точностью $|22/86 - 1/4| = 1/172 \approx 0{,}0058$, то есть глубоко внутри одного дискретного кванта вихревой массы $\Delta w / \sum |w|N_{|w|} = 2/86 \approx 0{,}0233$ (и пуассоновского сдвига $\pm 1$ узел $\approx \pm 0{,}017$).
+\end{enumerate}

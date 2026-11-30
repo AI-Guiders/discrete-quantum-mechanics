@@ -1,0 +1,161 @@
+\chapter{Дискретность микроуровня}
+
+\label{ch:foundations}
+
+\section{От постулата к теореме}
+
+Ранний постулат «решётка существует'' снят.
+При абсолютных условиях (гл.~\ref{ch:axioms}) и геометрии носителя (гл.~\ref{ch:carrier})
+дискретность~$\carrierLattice$, шаг~$\caStepSpace$ и такт~$\htick$ \emph{выводятся}.
+
+\begin{lemma}[Счётное пространство финитных конфигураций над вакуумным фоном]
+\label{lem:countable-config}
+В постановке поля и нормы (\cref{def:field-a3}) на любом конечном каузальном пузыре (или конечном торе $\carrierLattice_N$ из $N<\infty$ узлов) пространство микросостояний $\mathcal{C}_N = A^{\carrierLattice_N}$ с конечным алфавитом~$A$ конечно ($|\mathcal{C}_N| = |A|^N < \infty$), пространство всех финитных возмущений вакуумного фона $\mathcal{C}_{\mathrm{fin}} = \bigcup_{N\in\mathbb{N}}\mathcal{C}_N$ счётно, а эволюция $g:\mathcal{C}_N\to\mathcal{C}_N$ --- биекция.
+\end{lemma}
+
+\begin{proof}
+\pusing{определения поля (\cref{def:field-a3}) и бюджета (\cref{sec:bit-budget})}
+на каждом узле~$x$ состояние принадлежит конечному алфавиту~$A$ мощности $|A| = 2^{B_2} < \infty$.
+\phence на конечном объёме $\carrierLattice_N$ из $N$ узлов множество конфигураций конечно ($|\mathcal{C}_N| = |A|^N$), а счётное объединение конечных множеств $\mathcal{C}_{\mathrm{fin}} = \bigcup_{N\in\mathbb{N}}\mathcal{C}_N$ по всем конечным радиусам каузального пузыря счётно (тогда как полное бесконечное произведение $A^{\mathbb{Z}^d}$ без ограничения конечной энергии над фоном имеет мощность континуума~$2^{\aleph_0}$).
+\pfrom{сохранения нормы и обратимости шага (\Axref{ax:A13})}
+$g$ имеет явный локальный обратный оператор $g^{-1}$ и задаёт биекцию (перестановку) на~$\mathcal{C}_N$ и на~$\mathcal{C}_{\mathrm{fin}}$.
+\end{proof}
+
+\begin{lemma}[\latGCKshort: носитель и элементарная шкала]
+\label{lem:fcc-scale}
+Носитель --- \latGCK\ $\carrierLattice$ с $|N(x)|=12$ (\cref{thm:fcc-choice,def:packing-types}).
+Шаг~$\caStepSpace$ и такт~$\htick$ однозначно задаются однотактовым телом на \latGCKshort\ (\cref{sec:fcc-kappa});
+$\hv$ --- узел решётки (регистр поля и нормы (\cref{def:field-a3})).
+\end{lemma}
+
+\begin{proof}
+\pfrom{теоремы~\ref{thm:fcc-choice}}
+\[
+  \carrierLattice\ \text{--- \latGCK},\qquad |N(x)|=12.
+\]
+
+\smallskip
+\emph{Шаг~$\caStepSpace$.}
+\pusing{геометрии однотактового тела (\cref{sec:fcc-kappa})}
+пусть $a=\caStepSpace$ --- ребро кубооктаэдра.
+\pfollows
+объём ячейки Вороного
+\[
+  v_{\hv}=\frac{a^3}{\sqrt{2}}=\frac{\caStepSpace^3}{\sqrt{2}},
+\]
+минимальный регистр при плотнейшей упаковке.
+
+\smallskip
+\emph{Шаг~$\htick$.}
+Тот же раздел задаёт $\caKappaGeom=R_{\mathrm{in}}/R_{\mathrm{out}}=1/\sqrt{2}$ и
+$\caSignalSpeed=\caStepSpace/\htick$.
+\pfrom{планковской идентификации (\cref{def:si-bridge}) при $\ell_P:=\caStepSpace$}
+\begin{align}
+  \htick &= \caKappaGeom\,t_P, \\
+  \caSignalSpeed &= \sqrt{2}\,\speedC.
+\end{align}
+
+\smallskip
+\emph{Ячейка~$\hv$.}
+\puseref{определения поля и нормы}{def:field-a3}
+получаем: $\PlanckCell$ --- узел \latGCKshort\ (регистр~$z$); $dV$ --- объём Вороного ($V_P/\sqrt{2}$ при $a=\ell_P$).
+\end{proof}
+
+\begin{lemma}[Атомность регистра]
+\label{lem:register-atom}
+Элементарная ячейка~$\hv$ не дробится
+на под-решётку с шагом $\caStepSpace'<\caStepSpace$ без смены алфавита и закона~$g$.
+\end{lemma}
+
+\begin{proof}
+\pfrom{запрета двух совпадающих спиноров в одном~$\PlanckCell$}
+регистр на узле атомарен.
+\pusing{минимального фазового шага $\Delta\phi_{\min}=\tfrac12$}
+\begin{align}
+  \ladderAction &= \frac{\planckHbar}{2}, \\
+  \ladderMomentum &= \frac{\planckHbar}{2\caStepSpace}.
+\end{align}
+Топологический заряд $n\in\mathbb{Z}$ и полюс привязаны к границе одной ячейки~$\hv$;
+размазывание полюса по подузлам разнесло бы $n$.
+Потолок плотности и $|z|\ge z_{\min}>0$ фиксируют бюджет~$B_{\hv}$ на регистр.
+\phence формальное дробление~$\hv$ потребовало бы нескольких независимых алфавитов на месте одного узла \latGCKshort, то есть другого закона~$g$.
+\end{proof}
+
+\begin{theorem}[Дискретность и минимальная ячейка $\hv$]
+\label{thm:discreteness}
+Пусть $g$ --- допустимый локальный закон на~$\layerMicro$,
+удовлетворяющий абсолютным условиям~\cref{ch:axioms} на геометрии \latGCKgen~\cref{ch:carrier}.
+Тогда:
+\begin{enumerate}[label=(\roman*)]
+\item $g$ --- дискретная динамика на~$\carrierLattice$;
+\item существуют счётный носитель~\latGCK\ $\carrierLattice$, элементарная ячейка~$\hv$, шаг~$\caStepSpace$ и такт~$\htick$;
+\item дробление регистра «ниже~$\caStepSpace$'' меняет алфавит: под-решётка несёт другой закон.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{(i).}
+Предположим, $g$ --- «поле на континууме'': $z(x)$ при $x\in\mathbb{R}^3$ с несчётными степенями свободы в точке.
+\pfrom{леммы~\ref{lem:countable-config}}
+допустимый закон действует на счётном $\mathcal{C}$ с конечным алфавитом на узле.
+Биективная эволюция на $\mathcal{C}$ не воспроизводит континуальный поток на~$\mathbb{R}^3$.
+\phence $g$ --- дискретная динамика на~$\carrierLattice$.
+
+\smallskip
+\emph{(ii).}
+\pfrom{теоремы~\ref{thm:fcc-choice} и леммы~\ref{lem:fcc-scale}}
+существуют \latGCK\ $\carrierLattice$, $|N|=12$, шаг $\caStepSpace$, такт $\htick$ и ячейка~$\hv$.
+
+\smallskip
+\emph{(iii).}
+Если подрешётка с $\caStepSpace'<\caStepSpace$ несла тот же~$g$, на узле \latGCKshort\ было бы несколько регистров с общим топологическим зарядом.
+\pfrom{леммы~\ref{lem:register-atom}}
+это запрещено: заряд и полюс привязаны к одной~$\hv$, бюджет не делится без смены алфавита.
+\end{proof}
+
+\begin{corollary}[Дискретность как следствие]
+\label{cor:discreteness}
+Дискретность микроуровня есть содержание теоремы~\ref{thm:discreteness}.
+\end{corollary}
+
+\section{Состояние, континуум, вакуум}
+
+\begin{corollary}[Континуум на~$M$ отсутствует]
+\label{cor:no-continuum}
+Непрерывные поля и предел $\caStepSpace\to 0$ --- свойство макроуровня~$T$
+(гл.~\ref{sec:no-continuum-carrier}).
+\end{corollary}
+
+\begin{corollary}[Нижняя граница амплитуды]
+\label{cor:vacuum-floor}
+$|z(x)|\ge z_{\min}>0$ на~$M$.
+\end{corollary}
+
+\section{Замыкание закона, механика, кванты}
+
+\begin{corollary}[Замыкание $g$]
+\label{cor:g-closure}
+Допустимый закон~$g$ --- закон из теоремы о законе $g$ (\cref{thm:g-law}).
+\end{corollary}
+
+\begin{corollary}[Лестница Ландау]
+\label{cor:landau}
+представление Маделунга --- язык~$T$.
+\end{corollary}
+
+\begin{corollary}[Полное квантование на~$M$]
+\label{cor:full-quantization}
+На~$M$ нет фундаментальной «волны'' --- только занятость мод $n_k\in\mathbb{Z}$ и пакеты $n_E\ladderEnergy$;
+интерференция --- суперпозиция квантов; непрерывная волна --- язык~$T$ после $\mathcal{B}$.
+\end{corollary}
+
+\begin{remark}[Факт на~$M$, не лозунг; доказательство --- на нас]
+\label{rem:full-quant-proof}
+Следствие~\ref{cor:full-quantization} --- \textbf{буквальное} содержание теоремы о возбуждениях
+(гл.~\ref{ch:matter}, Thm~5.2) и реестра на~$\Lambda$, не риторическое смягчение для рецензента.
+Читатель не обязан соглашаться: он вправе потребовать цепочку посылок и сверку ---
+\textbf{CE-M-04} (\cref{lab:ce-m-04}), реестр \texttt{Excitations\_full\_quantization}
+(suite \texttt{carrier}), плюс \cref{sec:lab-burden-of-proof}.
+Отдельно от 0.9 идут \emph{экспорты} на~$T$ (массы, $\alpha_s$, $\tau$, Эйнштейн): у каждого свой CE-статус;
+«открыто'' на экспорте не отменяет полное квантование на~$M$.
+\end{remark}

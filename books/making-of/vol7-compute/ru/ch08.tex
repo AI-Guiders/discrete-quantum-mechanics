@@ -1,0 +1,235 @@
+\chapter{Критические тесты и верификация вычислительной архитектуры}
+
+\label{ch:compute-critical-experiments}
+
+\begin{labseries}{Серия CE-CP: побитовая обратимость в $\mathbb{Z}_{512}^4$ и детерминизм CPU/CUDA}{sec:lab-series-ce-cp}
+\begin{labrecord}{CE-CP-01 · Модулярный шаг «лягушка», сохранение пола $A_5$ и разделение $\mathrm{P}$/$\mathcal{B}$}{lab:ce-cp-01}
+\label{exp:cecp01}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Обеспечивает ли модулярная схема «лягушка» в целочисленном кольце $\mathbb{Z}_{512}^4$ (\cref{thm:compute-modular-leapfrog}) абсолютно точную побитовую обратимость ($g^{-1}\circ g = \mathrm{id}$ без дрейфа округления IEEE-754) и побитовый детерминизм между CPU и GPU на трёхмерном торе~\latGCKshort, при одновременной информационной необратимости макропроектора~$\mathcal{B}$ (\cref{thm:compute-p-np-separation})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Побитовое совпадение начального состояния $\bigl(Z(0), Z(-\htick)\bigr)$ и восстановленного состояния после $N$ прямых шагов~$g$ и $N$ обратных шагов~$g^{-1}$ (`T\_Reversibility`).
+\item Сохранение ненулевого пола кипения $\min_x \|Z(x)\|_2^2 \ge 2 z_{\min}^2 > 0$ на всём протяжении эволюции (`A5\_PlanckVacuumFloor`).
+\item Тождественное совпадение выходных тензоров $\mathbb{Z}_{512}^4$ при исполнении на CPU и на CUDA GPU.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Максимальная побитовая ошибка обращения после $N$ шагов вперед и назад тождественно равна нулю ($\Delta_{\max} \equiv 0$), а расхождение между CPU и CUDA отсутствует ($\Delta_{\mathrm{CPU-GPU}} \equiv 0$).
+
+\textbf{Наблюдаемые.}
+Максимальная ошибка восстановления $\Delta_{\max} = \max_x \|Z_{\mathrm{rec}}(x) - Z_0(x)\|_\infty$, число пустых ячеек $N_{\mathrm{zero}}$, расхождение $\Delta_{\mathrm{CPU-GPU}}$ и мощность ядра вырождения проектора $|\mathcal{B}^{-1}(Y)|$ (табл.~\ref{tab:exp-ce-cp-01}).
+
+\textbf{Критерий согласия с теорией.}
+Строгие целочисленные равенства $\Delta_{\max} \equiv 0$, $N_{\mathrm{zero}} \equiv 0$, $\Delta_{\mathrm{CPU-GPU}} \equiv 0$ (тип~B, нулевой допуск).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:compute-modular-leapfrog} прямое правило $Z(\tau+\htick) = \bigl(Z(\tau-\htick) + 2\lfloor\mathcal{N}(Z(\tau))\rfloor\bigr)\bmod 512$ обращается на кольце вычетов $\mathbb{Z}_{512}^4$ при любой целочисленной функции нелинейного поворота $\lfloor\mathcal{N}(Z)\rfloor$ за $O(1)$ операций на узел.
+Напротив, макропроектор~$\mathcal{B}$ обнуляет подпороговые импульсы $|\Phi_{\mathrm{raw}}| < \Delta\varphi_{\mathrm{disc}} = 41$ и усредняет фазы по окну~$R^3$, порождая вырождение $|\mathcal{B}^{-1}(Y)| \sim 512^{R^3}$ (\cref{thm:compute-p-np-separation}).
+
+\textbf{Проверка размерностей.}
+Все регистры состояния $Z \in \mathbb{Z}_{512}^4$, счётчики тактов $N = \tau/\htick$ и информационная ёмкость в битах безразмерны:
+\[
+  [Z(x)] = 1\quad(\mathbb{Z}_{512}^4),\qquad
+  [\Delta_{\max}] = 1,\qquad
+  \bigl[\log_2 |\mathcal{B}^{-1}(Y)|\bigr] = [\lfloor\caBitBudget\rfloor\,R^3] = 1\ (\mathrm{бит}),
+\]
+а физическая производительность ядра измеряется в $\mathrm{узлах\cdot с^{-1}} = \mathrm{T^{-1}}$.
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite m\_axioms} \texttt{--suite m\_evolution\_open} \texttt{--device cuda}.\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Инициализировать 3D-тор~\latGCKshort\ в режиме `VACUUM\_BOIL` с посаженным вихрем.
+\item Выполнить $N$ шагов прямого оператора~$g$, переставить слои $(Z(\tau), Z(\tau-\htick))$ и выполнить $N$ шагов обратного оператора~$g^{-1}$.
+\item Сравнить восстановленный тензор с исходным побитово, а также сверить результаты прогона на CPU и CUDA.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Аппаратно-программная верификация обратимого ядра $\mathbb{Z}_{512}[i]^2$ (CE-CP-01)}
+\label{tab:exp-ce-cp-01}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Гейт / Наблюдаемое & Теоретическое условие & Результат прогона & Допуск & Статус \\
+\midrule
+Побитовая обратимость $\Delta_{\max}$ ($A_{13}$) & $\max_x \|Z_{\mathrm{rec}} - Z_0\|_\infty = 0$ & $0$ (бит в бит) & $0$ & PASS \\
+Пол кипения $N_{\mathrm{zero}}$ ($A_5$) & $\#\{x : Z(x) = 0\} = 0$ & $0$ пустых ячеек & $0$ & PASS \\
+Устойчивость 3D~\latGCKshort\ (`FCC\_N12`) & отсутствие саморазгона рампа & стационарное кипение & PASS & PASS \\
+Детерминизм $\Delta_{\mathrm{CPU-GPU}}$ & $\|Z_{\mathrm{CPU}} - Z_{\mathrm{CUDA}}\|_\infty = 0$ & $0$ (тождественно) & $0$ & PASS \\
+Сложность шага на узел & $O(1)$ целочисленных операций & $12$ соседей + LUT & $O(1)\in\mathrm{P}$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+В отличие от схем с плавающей запятой IEEE-754, где ошибка округления $\sim 10^{-16}$ экспоненциально нарастает при обращении хаотической динамики, модулярная схема в $\mathbb{Z}_{512}^4$ имеет нулевую численную погрешность ($\Delta_{\max} = 0$, тип~B).
+
+\textbf{Вывод.}
+Целочисленная архитектура $\mathbb{Z}_{512}[i]^2$ на звезде~\latGCKshort\ побитово обратима, детерминирована между CPU и GPU и реализует все замкнутые физические процессы за линейное время $O(N\cdot T)\in\mathrm{P}$.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-cp-01}.
+\end{labrecord}
+
+\begin{labrecord}{CE-CP-02 · Четырёхканальный нильпотентный каскад \texorpdfstring{$M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$}{M\_chan} (\texorpdfstring{$N_{\mathrm{nil}}^3 \equiv 0$}{N\_nil\^3 = 0}), точное обращение и инварианты газовой динамики}{lab:ce-cp-02}
+\label{exp:cecp02}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Позволяют ли четыре канала кубооктаэдра $(V,E,\square,\triangle)$ и верхнетреугольная матрица однотактового ветвления $T_{\mathrm{cascade}}$ заменить бесконечные континуальные ряды сферических гармоник точным четырёхканальным нильпотентным каскадом $M_{\mathrm{chan}} = T_{\mathrm{cascade}} D_{\mathrm{in}}^{-1} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) с конечным трёхчленным обращением $M_{\mathrm{chan}}^{-m}$ и вывести без подгоночных параметров комбинаторные инварианты газовой динамики и турбулентности (\cref{sec:compute-cuboctahedral-aperture-and-gas-dynamics,thm:compute-cuboctahedral-19node-aperture-and-gas})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Равенство определителя $\det(T_{\mathrm{cascade}}) = 1\times 2\times 4\times 3 = 24 = \delta_{\mathrm{pack}}^{-1}$, совпадение диагонали $\mathrm{diag}(24\,T_{\mathrm{cascade}}^{-1}) = (24,12,6,8)$ с числами элементов кубооктаэдра $(|E|,|V|,|\square|,|\triangle|)$ и нильпотентность генератора $N_{\mathrm{nil}}^d = N_{\mathrm{nil}}^3 \equiv 0$.
+\item Точное воспроизведение вектора каналов сферы $S_k$ ($\mathbf{n}_k = \mathbf{n}_1 M_{\mathrm{chan}}^{k-1} = \bigl(12,\ 24m,\ 6m^2,\ 4m(m-1)\bigr)$ при $m = k - 1$, сумма $10(m+1)^2+2 = N_{\mathrm{shell}}(k)$) и безошибочное восстановление источника $\mathbf{n}_1 = \mathbf{n}_k M_{\mathrm{chan}}^{-(k-1)} \equiv (12,0,0,0)$ при $m = \vevHierarchySteps = 8$.
+\item Равенство двухшаговой амплитуды генерации вихря $(N_{\mathrm{nil}}^2)_{V\to\triangle} = 2\times\frac{1}{3} = \frac{2}{3} = \frac{d-1}{d}$, показателей Колмогорова $(2/3,\ -5/3)$, показателей адиабаты $\gamma \in \{5/3,\ 7/5,\ 4/3,\ 9/7\}$, чисел Прандтля $\mathrm{Pr}(\gamma) = \frac{4\gamma}{9\gamma-5} \in \{2/3,\ 14/19,\ 16/21\}$, критического числа Маха $\mathrm{Ma}_{\mathrm{crit}} = 1/\caKappaGeom = \sqrt{2}$ и фазового предела вязкости $r_{\mathrm{disc}} = 41/512$.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Все матричные тождества четырёхканального каскада выполняются точно ($N_{\mathrm{nil}}^3 \equiv 0$, ошибка обращения $0$), а газодинамические отношения согласуются со справочными данными (`check\_four\_channel\_nilpotent\_cascade`).
+
+\textbf{Наблюдаемые.}
+$\det(T_{\mathrm{cascade}})$, $\mathrm{diag}(24\,T_{\mathrm{cascade}}^{-1})$, $n_{\mathrm{ticks}}^{\max}(V,E,\square,\triangle)$, $\mathbf{n}_k M_{\mathrm{chan}}^{-(k-1)}$, $(N_{\mathrm{nil}}^2)_{V\to\triangle}$, $\mathrm{Pr}(\text{Ar, воздух, пар})$, $\mathrm{Ma}_{\mathrm{crit}}$ (табл.~\ref{tab:exp-ce-cp-02}).
+
+\textbf{Критерий согласия с теорией.}
+Точное выполнение алгебраических тождеств; согласие чисел Прандтля и показателя Колмогорова с экспериментом.
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:compute-cuboctahedral-19node-aperture-and-gas} нильпотентность $N_{\mathrm{nil}}^3 \equiv 0$ обрывает биномиальные ряды для $(I_4 + N_{\mathrm{nil}})^{\pm m}$ на квадратичном слагаемом при любом расстоянии $m = k - 1$.
+
+\textbf{Проверка размерностей.}
+Все элементы матриц $T_{\mathrm{cascade}}, M_{\mathrm{chan}}^{\pm m}$, показатели адиабаты~$\gamma$, числа Прандтля~$\mathrm{Pr}$, число Маха~$\mathrm{Ma}_{\mathrm{crit}}$ и фактор~$r_{\mathrm{disc}}$ безразмерны:
+\[
+  \bigl[M_{\mathrm{chan}}^{\pm m}\bigr] = [\gamma] = [\mathrm{Pr}] = [\mathrm{Ma}_{\mathrm{crit}}] = [r_{\mathrm{disc}}] = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm} (\texttt{Compute\_four\_channel\_cascade}).\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Вычислить $\det(T_{\mathrm{cascade}})$, диагональ $24\,T_{\mathrm{cascade}}^{-1}$, времена удержания $(11,15,19,25)$ тактов и проверить $N_{\mathrm{nil}}^3 \equiv 0$.
+\item Вычислить прямой вектор каналов $\mathbf{n}_k$ при $m = \vevHierarchySteps = 8$ ($k=9$, $N_{\mathrm{shell}}(9)=812$) и применить обратный трёхчлен $M_{\mathrm{chan}}^{-8}$.
+\item Вычислить газодинамические инварианты $\gamma$, $\mathrm{Pr}(\gamma)$, $\mathrm{Ma}_{\mathrm{crit}}$ и свести результаты в табл.~\ref{tab:exp-ce-cp-02}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Верификация 4-канального нильпотентного каскада $M_{\mathrm{chan}}$ и газодинамических инвариантов (CE-CP-02)}
+\label{tab:exp-ce-cp-02}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Инвариант / наблюдаемая & Формула ДКМ & Модель & Эталон / Опыт & Статус \\
+\midrule
+Определитель и $\mathrm{diag}(24\,T_{\mathrm{cascade}}^{-1})$ & $\prod d_{\mathrm{in}} = 24;\ 24/d_{\mathrm{in}}$ & $24;\ (24,12,6,8)$ & $(|E|,|V|,|\square|,|\triangle|)$ & PASS \\
+Окна стробирования $n_{\mathrm{ticks}}^{\max}$ & $\lceil(12/d_{\mathrm{out}})\cdot(256/41)\rceil$ & $(11,15,19,25)$ & Арифм.\ шаг $4$ и $6$ & PASS \\
+Прямой вектор $\mathbf{n}_9$ ($m=8$) & $(12,\ 24m,\ 6m^2,\ 4m(m-1))$ & $(12,192,384,224)$ & $\Sigma = 812 = N_{\mathrm{shell}}(9)$ & PASS \\
+Обращение источника $\mathbf{n}_9 M_{\mathrm{chan}}^{-8}$ & $\mathbf{n}_k(I_4 - m N_{\mathrm{nil}} + \binom{m+1}{2}N_{\mathrm{nil}}^2)$ & $(12,0,0,0)$ & $(12,0,0,0)$ (ошибка $0$) & PASS \\
+Двухшаговый вихрь $(N_{\mathrm{nil}}^2)_{V\to\triangle}$ & $N_{V\to E}\,N_{E\to\triangle} = 2\times(1/3)$ & $2/3 \approx 0{,}6667$ & $(d-1)/d = 2/3$ & PASS \\
+Показатель Колмогорова и $C_K$ & $-d_{\mathrm{out}}(E)/d;\ d_{\mathrm{out}}(E)/d$ & $-5/3;\ 1{,}667$ & $-5/3;\ 1{,}62 \pm 0{,}08$ & PASS \\
+Число Прандтля $\mathrm{Pr}$ (Ar / воздух) & $4\gamma/(9\gamma - 5)$ при $\gamma=5/3,\ 7/5$ & $2/3;\ 14/19 \approx 0{,}737$ & $0{,}667;\ 0{,}71\text{--}0{,}74$ & PASS \\
+Критическое число Маха $\mathrm{Ma}_{\mathrm{crit}}$ & $c_0/c_s = 1/\caKappaGeom$ & $\sqrt{2} \approx 1{,}4142$ & Уширение фронта $\sim 1{,}4$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Нильпотентность генератора меж-канального перетекания $N_{\mathrm{nil}}^3 \equiv 0$ позволяет четырёхканальному кубооктаэдрическому прибору точно обращать распространение сигнала за три сложения без разложения в бесконечные ряды сферических гармоник, а двухшаговый переход $V\to E\to\triangle$ и ранги каналов кубооктаэдра однозначно фиксируют показатели турбулентности Колмогорова и числа Прандтля реальных газов.
+
+\textbf{Вывод.}
+Четырёхканальный каскад кубооктаэдра~\latGCKshort\ даёт точный алгебраический фундамент для многоканальной метрологии и вычислительной газовой динамики.
+\textbf{Статус записи:} верифицировано автоматическим гейтом \texttt{Compute\_four\_channel\_cascade}.
+\end{labrecord}
+
+\begin{labrecord}{CE-CP-03 · Локальный пороговый затвор--Ньютона \texorpdfstring{$81 = 3^4$}{81 = 3\^4}, фазовое зеркало Паули \texorpdfstring{$256$}{256} тактов и задержка светового конуса на сфере \texorpdfstring{$S_1$}{S\_1}}{lab:ce-cp-03}
+\label{exp:cecp03}
+
+\subsubsection*{Постановка}
+{\sloppy\textbf{Физический вопрос.}
+Подтверждает ли прямая 3D-симуляция на каноническом сиде \texttt{universe\_iv\_9bit\_spinor\_3d} решётки~\latGCKshort, что: (а) локальный фазовый пороговый затвор ($|\Phi_{\mathrm{raw}}| < 41 \mapsto 0$) образует в кольце $\mathbb{Z}_{512}$ мёртвую зону ровно из $81 = 3^4 = d^4$ состояний, обеспечивая побитовую обратимость ($\max_x |g^{-t}(g^t(Z)) - Z| = 0$) и баллистическую прозрачность кипящего вакуума (первый закон Ньютона); (б) локальный противофазный импульс $\Phi_{\mathrm{Pauli}} = 256$ действует как зеркало обращения времени $Z_{\mathrm{next}} = -Z_{\mathrm{past}}$ с двухтактовой задержкой светового конуса ($\tau=0,1\colon 0$ срабатываний $\longrightarrow \tau=2\colon 5/13$ узлов) для двух параллельных спиноров, разнесённых по полусферам~$S_1$ (\cref{thm:compute-local-heisenberg-pauli-gates})?\par}
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Точное равенство числа подпороговых состояний $2\Delta\varphi_{\mathrm{disc}} - 1 = 81 = 3^4$, нулевую ошибку побитового обращения $g^{-8}(g^8(Z_0)) = Z_0$ и сохранение баллистического режима ($3922/4096$ ячеек при включённом пороге против $2/4096$ при $\Delta\varphi_{\mathrm{disc}}=0$).
+\item Двухтактовую задержку срабатывания локального затвора Паули в кластере~$\mathcal{C}_{13}$ ($0/13$ при $\tau=0,1$ и $5/13$ при $\tau=2$) для непересекающихся полусфер~$S_1$.
+\item Воспроизведение упругих инвариантов Коши ($\nu = 1/4,\ G/K = 3/5,\ E_Y/G = 5/2$) и плато Лафлина--Джейна $(1/3,\ 2/5,\ 3/7)$.
+\end{enumerate}
+
+{\sloppy\textbf{Рабочая гипотеза.}
+Все перечисленные свойства локальных затворов $\Mlayer$-слоя воспроизводятся в живой 3D-симуляции (\texttt{Local\_gates\_solid\_neuro\_photo}).\par}
+
+\textbf{Наблюдаемые.}
+$N_{\mathrm{deadband}}$, ошибка обращения $\max |Z_{\mathrm{rev}} - Z_0|$, число баллистических ячеек $N_{\mathrm{ballistic}}$, срабатывания Паули в $\mathcal{C}_{13}$ при $\tau=0,1,2$, отношения Коши и КЭХ (табл.~\ref{tab:exp-ce-cp-03}).
+
+\textbf{Критерий согласия с теорией.}
+Точное выполнение целочисленных тождеств и прохождение 3D-симуляционного гейта.
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:compute-local-heisenberg-pauli-gates} локальный затвор $|\Phi_{\mathrm{raw}}| < 41 \mapsto 0$ склеивает $81 = 3^4$ фазовых состояний в нулевой импульс рассеяния $\delta Z \equiv 0$, а импульс $\Phi_{\mathrm{Pauli}} = 256$ даёт $\delta Z = -2Z_{\mathrm{curr}} \implies Z_{\mathrm{next}} = -Z_{\mathrm{past}}$.
+
+\textbf{Проверка размерностей.}
+Все проверяемые величины (числа состояний кольца $\mathbb{Z}_{512}$, числа ячеек, такты задержки и упругие отношения) безразмерны:
+\[
+  [N_{\mathrm{deadband}}] = [\Phi_{\mathrm{Pauli}}] = [\nu_{\mathrm{Cauchy}}] = [\nu_{\mathrm{FQHE}}] = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm} (\texttt{Local\_gates\_solid\_neuro\_photo}).\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Проверить разбиение кольца $\mathbb{Z}_{512} = 81_{\mathrm{deadband}} + 431_{\mathrm{active}}$ и прогнать $8$ прямых и $8$ обратных шагов чехарды на 3D-сиде $16^3$.
+\item Сравнить число баллистических ячеек ($\delta Z = 0$) при $\Delta\varphi_{\mathrm{disc}} = 41$ и при $\Delta\varphi_{\mathrm{disc}} = 0$.
+\item Разместить два параллельных спинора на противоположных полусферах $S_1$ ($\tau=0$) и измерить число срабатываний $\Phi_{\mathrm{Pauli}}=256$ в $\mathcal{C}_{13}$ при $\tau=0,1,2,4$ (табл.~\ref{tab:exp-ce-cp-03}).
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Верификация локального порогового затвора--Ньютона $81=3^4$ и задержки Паули на $S_1$ (CE-CP-03)}
+\label{tab:exp-ce-cp-03}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Инвариант / наблюдаемая & Формула ДКМ & Симуляция $\Mlayer$ & Эталон / опыт & Статус \\
+\midrule
+Мёртвая зона $N_{\mathrm{deadband}}$ & $2\Delta\varphi_{\mathrm{disc}} - 1 = d^{\,d_{\mathrm{in}}(\square)}$ & $81$ сост. & $3^4 = 81$ (из $512$) & PASS \\
+Ошибка $g^{-8}(g^8(Z_0)) - Z_0$ & $\max_x |Z_{\mathrm{rev}} - Z_0|$ & $0$ бит & $0$ бит ($A_{13}$) & PASS \\
+Баллистика ($\tau=8$, ВКЛ/ВЫКЛ) & $\delta Z = 0$ при $|\Phi_{\mathrm{raw}}| < 41$ & $3922$ / $2$ & Прозрачный вакуум & PASS \\
+Зеркало Паули $\Phi_{\mathrm{Pauli}}$ & $\phaseRingCount / 2 \implies \delta Z = -2Z_{\mathrm{curr}}$ & $256$ тактов & $Z_{\mathrm{next}} = -Z_{\mathrm{past}}$ & PASS \\
+Задержка на $S_1$ ($\tau=0,1\to 2\to 4$) & Конус при $\tau = d-1 = 2$ & $0,0 \to 5 \to 11$ & Причинность $c_0$ & PASS \\
+Упругость Коши ($\nu;\ G/K;\ E_Y/G$) & $1/d_{\mathrm{in}}(\square);\ d/d_{\mathrm{out}}(E);\ d_{\mathrm{out}}(E)/2$ & $0{,}25;\ 0{,}6;\ 2{,}5$ & $0{,}25;\ 0{,}6;\ 2{,}5$ & PASS \\
+Плато КЭХ $\nu_{\mathrm{FQHE}}$ & $(1/d,\ 2/d_{\mathrm{out}}(E),\ d/d_{\mathrm{out}}(V))$ & $(1/3, 2/5, 3/7)$ & $(1/3, 2/5, 3/7)$ & PASS \\
+Коммутатор Вейля на $\mathbb{Z}_{64}$ & $\max|\hat{U}_Q\hat{V}_P - \omega_{64}^{-1}\hat{V}_P\hat{U}_Q|$ & $< 10^{-14}$ & $0$ ($K_P = 64$) & PASS \\
+Ёмкость ячейки ($B_1 / B_2$) & $|\square|^2 = d\,\geomNeighborTwelve\ /\ |\square|\cdot\geomNeighborTwelve$ & $36$ / $72$ бит & $\Delta_0\colon B_2\to B_1$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Результаты 3D-симуляции доказывают, что инерция первого закона Ньютона и квантовая неопределённость Гейзенберга порождены одним и тем же локальным порогом $|\Phi_{\mathrm{raw}}| < 41 \mapsto 0$ ($81 = 3^4$ состояний), а запрет Паули на атомной оболочке~$S_1$ вступает в силу ровно через $\Delta\tau = 2$ такта после пересечения световых конусов.
+
+\textbf{Вывод.}
+Законы квантовой механики получают на решётке~\latGCKshort\ строго локальный, детерминированный и причинно ограниченный (скоростью $c_0 = 1$ шаг за такт) фундамент внутри элементарной ячейки~$V_P$.
+\textbf{Статус записи:} верифицировано автоматическим гейтом \texttt{Local\_gates\_solid\_neuro\_photo}.
+\end{labrecord}
+\end{labseries}
+
+\section{Сводка аппаратно-программных гейтов}
+\label{sec:compute-gates-summary}
+
+Вычислительная реализация ядра~\latGCKshort\ считается корректной тогда и только тогда, когда она проходит четыре автоматических аппаратно-программных гейта (`verify\_principles.py`):
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Гейт побитовой обратимости (`T\_Reversibility` / $A_{13}$):}
+  после $N$ прямых шагов~\eqref{eq:compute-leapfrog-forward} и $N$ обратных шагов~\eqref{eq:compute-leapfrog-inverse} на трёхмерном торе~\latGCKshort\ целочисленный тензор состояния обязан совпасть с начальным бит в бит ($\max_x |Z_{\mathrm{recovered}}(x) - Z_0(x)| \equiv 0$).
+\item \textbf{Гейт сохранения нормы и пола кипения (`A3\_Unitarity`, `A5\_PlanckVacuumFloor`):}
+  ни одна ячейка тора не может перейти в нулевое состояние $Z = (0,0,0,0)$ ни на одном такте эволюции.
+\item \textbf{Гейт устойчивости трёхмерного кипящего океана (`FCC\_N12` / `FCC\_boil\_ramp`):}
+  одноосный пандус классов Гейзенберга на трёхмерной звезде~$\geomNeighborTwelve$ должен сохранять стабильное кипение без численного саморазгона.
+\item \textbf{Гейт детерминизма между устройствами (`CPU` $\leftrightarrow$ `CUDA`):}
+  целочисленный шаг в кольце $\mathbb{Z}_{512}^4$ обязан давать побитово тождественный результат на центральном процессоре и на графическом ускорителе независимо от порядка планирования потоков.
+\end{enumerate}

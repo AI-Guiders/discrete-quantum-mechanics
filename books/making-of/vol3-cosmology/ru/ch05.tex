@@ -1,0 +1,296 @@
+\chapter{Критические эксперименты и фальсификация космологического тома}
+
+\label{ch:cosmo-critical-experiments}
+
+Журнал критических вычислительных опытов космологического тома (серия CE-C: нуклеация барионной асимметрии из $\mathrm{IV}=263$, кубооктаэдрический ореол $16/3$ и строгая upstream-сверка $\eta_B$ и $\Lambda_{\mathrm{bubble}}$ по протоколу GUM главы~\ref{ch:measurement-processing}):
+
+
+\begin{labseries}{Серия CE-C: нуклеация из $\mathrm{IV}=263$, ореол $16/3$ и космологические инварианты}{sec:lab-series-ce-c}
+
+\begin{labrecord}{CE-C-01 · Нуклеация барионной асимметрии из 9-битного сида $\mathrm{IV}=263$ против $\mathrm{IV}=7$}{lab:ce-c-01}
+\label{exp:cec01}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+На микроуровне~$\Mlayer$ локальный закон~$g$ строго обратим ($A_{13}$) и симметричен относительно обращения знака фазы, однако наш каузальный пузырь на макроуровне~$\Tlayer$ содержит избыток барионов ($n=+1$) над антибарионами ($n=-1$).
+Способен ли детерминированный шаг~$g$ на трёхмерной решётке~\latGCKshort\ без посаженных начальных вихрей ($b(\tau=0)\equiv 0$) породить устойчивые барионные солитоны ($b=1$) из 9-битного начального вектора зародыша $\mathrm{IV}_{\mathrm{bubble}} = 2^{\vevHierarchySteps} + d_{\mathrm{soft}} = 263 = \texttt{0b1\_00000111}$ (\cref{thm:cosmo-9bit-iv-baryon}), и меняет ли знак рождающегося мира инверсия старшего бита хиральности ($\mathrm{IV} = 7 = \texttt{0b0\_00000111}$)?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Прямой прогон 3D-решётки~\latGCKshort\ при $\mathrm{IV} = 263$ ($b_{\mathrm{chir}}=1$, $\mathrm{mask}_8 = 7$): нуклеация вихревых ядер ($b=1$, \texttt{born=1}) и положительный суммарный топологический заряд $\sum n > 0$.
+\item Зеркальный контроль $\mathrm{IV} = 7$ ($b_{\mathrm{chir}}=0$, $\mathrm{mask}_8 = 7$): инверсия знака заряда ($\sum n < 0$, антиматерия).
+\item Нулевые контроли: однородный сдвиг ($\mathrm{mask}_8 = 0$) и плоская одномерная стенка (\texttt{wall}, $\mathrm{mask}_8 = 15$), где контурный интеграл фазы равен нулю ($\oint\mathrm{d}\varphi = 0 \implies \sum b \equiv 0$).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Только трёхгранный узел Киббла--Зурека на стыке трёх ортогональных октантов барионного треугольника~$K_3$ ($\mathrm{mask}_8 = 7 = d_{\mathrm{soft}}$) создаёт ненулевую голономию и переводит фазовый импульс через порог дискретности $\Delta\varphi_{\mathrm{disc}} = 41$, а знак $\sum n$ однозначно определяется старшим битом~$b_{\mathrm{chir}}$.
+
+\textbf{Наблюдаемые.}
+Число родившихся ядер $N_{\mathrm{born}} = \sum_x b(x)$, суммарный топологический заряд $Q_{\mathrm{tot}} = \sum_x n(x)$ и булев индикатор нуклеации \texttt{born} на такте $\tau = 32$ (табл.~\ref{tab:exp-ce-c-01}).
+
+\textbf{Критерий согласия с теорией.}
+Детерминированное выполнение $\texttt{born}=1$, $Q_{\mathrm{tot}} > 0$ при $\mathrm{IV}=263$; $Q_{\mathrm{tot}} < 0$ при $\mathrm{IV}=7$; строгое тождество $N_{\mathrm{born}} \equiv 0$ при $\mathrm{mask}_8 \in \{0, 15\}$ (тип~B, целочисленная арифметика).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:cosmo-9bit-iv-baryon} три координатные плоскости вокруг центра нуклеации делят пространство на $2^d = 8 = \vevHierarchySteps$ октантов, что в сумме с битом хиральности спинора $b_{\mathrm{chir}}\in\{0,1\}$ исчерпывает весь 9-битный регистр ячейки Бекештейна ($\dim_2(\mathrm{IV}) = 1 + 8 = 9 = \lfloor\caBitBudget\rfloor$).
+Плоская стенка меняет фазу лишь вдоль одной оси и даёт $\oint_{\partial f}\Delta\varphi = 0$ на каждой треугольной плакетке~$K_3$, тогда как трёхгранный угол $\mathrm{mask}_8 = 7$ концентрирует скачок фазы на общей вершине трёх плоскостей $\{XY, YZ, XZ\}$.
+
+\textbf{Проверка размерностей.}
+Все входы и выходы опыта строго безразмерны:
+\[
+  [\mathrm{IV}] = 1\quad(\mathbb{Z}_{512}),\qquad
+  [\tau/\htick] = 1,\qquad
+  [b(x)] = 1\quad(\{0,1\}),\qquad
+  \left[\sum_x n(x)\right] = 1\quad(\mathbb{Z}),
+\]
+а перевод к кулонам в СИ осуществляется умножением целого~$n$ на элементарный заряд~$e_0$ ($[Q_{\mathrm{SI}}] = [n\,e_0] = \mathrm{I\cdot T}$).
+
+\subsubsection*{Ход эксперимента}
+Скрипт воспроизведения: \texttt{python scripts/run\_phase\_iv\_to\_i.py --fcc}
+(функция генерации сида в \texttt{mt\_ca/seeds.py}).
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Инициализировать 3D-решётку~\latGCKshort\ ($16^3$) в режиме кипящего пола~$A_5$ с $b(\tau=0)\equiv 0$.
+\item Подать 9-битный вектор $\mathrm{IV}\in\{263, 7, 0, 15\}$ и выполнить $32$ обратимых шага~$g$.
+\item Снять $N_{\mathrm{born}} = \sum_x b(x)$ и $Q_{\mathrm{tot}} = \sum_x n(x)$ в табл.~\ref{tab:exp-ce-c-01}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Нуклеация барионной асимметрии из 9-битного вектора $\mathrm{IV}\in\mathbb{Z}_{512}$ на 3D~\latGCKshort\ (CE-C-01)}
+\label{tab:exp-ce-c-01}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Режим сида & $\mathrm{IV}\in\mathbb{Z}_{512}$ & $b_{\mathrm{chir}}$ & Маска октантов $\mathrm{mask}_8$ & Итог к $\tau=32$ ($\texttt{born}$, $\sum n$) \\
+\midrule
+Наш пузырь ($K_3$, материя) & $263$ (\texttt{0b1\_00000111}) & $1$ & $7 = d_{\mathrm{soft}}$ ($3$ октанта $K_3$) & $\texttt{born}=1,\ \sum n = +2 > 0$ \\
+Зеркальный (антиматерия) & $7$ (\texttt{0b0\_00000111}) & $0$ & $7 = d_{\mathrm{soft}}$ ($3$ октанта $K_3$) & $\texttt{born}=1,\ \sum n = -2 < 0$ \\
+Однородный лёд (контроль) & $0$ (\texttt{0b0\_00000000}) & $0$ & $0$ (без градиента) & $\texttt{born}=0,\ \sum b \equiv 0$ \\
+Плоская стенка (\texttt{wall}) & $15$ (\texttt{0b0\_00001111}) & $0$ & полупространство $x\ge c_x$ & $\texttt{born}=0,\ \sum b \equiv 0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Поскольку ядро работает в точной модулярной арифметике $\mathbb{Z}_{512}^4$, статистическая погрешность типа~A равна нулю ($u_A = 0$), а погрешность типа~B отсутствует на целочисленных инвариантах ($b\in\{0,1\}$, $n\in\mathbb{Z}$).
+Таблица~\ref{tab:exp-ce-c-01} доказывает, что трёхгранный узел $\mathrm{IV}=263$ детерминированно рождает материю ($\sum n = +2$), а замена старшего бита $\mathrm{IV}=7$ зеркально рождает антиматерию ($\sum n = -2$).
+
+\textbf{Вывод.}
+Барионная асимметрия нашего пузыря однозначно кодируется 9-битным сидом $\mathrm{IV}=263\in\mathbb{Z}_{512}$ без нарушения обратимости закона~$g$.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-c-01}.
+\end{labrecord}
+
+\begin{labrecord}{CE-C-02 · Отношение нейтрального ореола кубооктаэдра к ядру Вороного $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$}{lab:ce-c-02}
+\label{exp:cec02}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+В астрофизических наблюдениях (Planck~2018) отношение плотности гравитационного ореола («тёмной материи») к плотности барионного вещества составляет $\Omega_{\mathrm{DM}}/\Omega_b = 5{,}364 \pm 0{,}060$.
+Воспроизводится ли это число без введения новых частиц как геометрическое отношение объёма однотактового кубооктаэдра упругой деформации $V_{\mathrm{cuboct}}$ к объёму элементарной ячейки Вороного локализованного барионного ядра $dV_{\mathrm{Voronoi}}$ на решётке~\latGCKshort\ (\cref{prop:cosmo-dm-baryon-ratio})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Тождество полноты ДКМ $D(x) - (D_{\mathrm{baryon}}(\mu) - \delta K(x)) \equiv 0$ (нулевой «тёмный остаток» $D_{\mathrm{dark}}\equiv 0$), нетривиальный вакуумный импеданс $D_{\mathrm{vac}}(x) = 9856 - \sum_{O_2}|A_{xy}|$ на единичном полу вакуума $\mu_{\mathrm{vac}}=1$ и точное целочисленное отношение ёмкости ореола кубооктаэдра к $3\mathrm{D}$-ядру Вороного $W_{\mathrm{halo}}/W_{\mathrm{core}} = 2048/384 = V_{\mathrm{cuboct}}/dV_{\mathrm{Voronoi}} = 2\vevHierarchySteps/d = 16/3$ (\texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo} в \texttt{UnifiedOperators.lean}).
+\item Согласие модельных отношений $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$, $\Omega_m/\Omega_b = 19/3$ и барионной доли $\Omega_b/\Omega_m = 3/19$ с данными Planck~2018 по критерию $|E_n| \le 1$ (\cref{ch:measurement-processing}).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+На гранецентрированной кубической решётке отношение объёма первой каузальной оболочки ($\mathrm{strain}$-ореола) к объёму узла Вороного равно $16/3 \approx 5{,}3333$, что лежит внутри $1\sigma$-интервала Planck~2018 ($|E_n| < 0{,}5$).
+
+\textbf{Наблюдаемые.}
+$\Omega_{\mathrm{DM}}/\Omega_b$, $\Omega_m/\Omega_b$, $\Omega_b/\Omega_m$ и их нормированные отклонения~$|E_n|$ (табл.~\ref{tab:exp-ce-c-02}).
+
+\textbf{Критерий согласия с теорией.}
+Алгебраическое равенство $V_{\mathrm{cuboct}}/dV_{\mathrm{Voronoi}} = 16/3$ (остаток $<10^{-15}$) и показатель $|E_n| \le 1$ по всем трём отношениям (тип~B).
+
+\subsubsection*{Теоретическая часть}
+По предложению~\ref{prop:cosmo-dm-baryon-ratio} барионное ядро ($b=1$) занимает ромбический додекаэдр Вороного объёма $dV_{\mathrm{Voronoi}} = \caKappaGeom a^3 = a^3/\sqrt{2}$, тогда как его однотактовая каузальная оболочка натяжения Редже охватывает кубооктаэдр объёма $V_{\mathrm{cuboct}} = \frac{2\vevHierarchySteps}{d}\caKappaGeom a^3 = \frac{8\sqrt{2}}{3}a^3$.
+
+\textbf{Проверка размерностей.}
+Объёмы числителя и знаменателя имеют размерность куба длины $\mathrm{L}^3$, поэтому их отношение строго безразмерно и инвариантно относительно масштаба~$a$:
+\[
+  [V_{\mathrm{cuboct}}] = [dV_{\mathrm{Voronoi}}] = [a^3] = \mathrm{L^3}
+  \quad\Longrightarrow\quad
+  \left[\frac{\Omega_{\mathrm{DM}}}{\Omega_b}\right] = \left[\frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}\right] = \frac{\mathrm{L^3}}{\mathrm{L^3}} = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{python verify\_principles.py --suite sm} (модуль \texttt{mt\_ca/si\_sm\_rows.py}).
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Вычислить $dV_{\mathrm{Voronoi}}/a^3 = \caKappaGeom$ и $V_{\mathrm{cuboct}}/a^3 = (2\vevHierarchySteps/d)\caKappaGeom$ из констант ДКМ.
+\item Сопоставить отношения $16/3$, $19/3$ и $3/19$ с таблицей Planck~2018 ($\Omega_c h^2 = 0{,}1200\pm 0{,}0012$, $\Omega_b h^2 = 0{,}02237\pm 0{,}00015$).
+\item Рассчитать $|E_n| = |x_{\mathrm{model}} - x_{\mathrm{ref}}| / (2 u_{\mathrm{ref}})$ при коэффициенте охвата $k=2$.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Отношение нейтрального ореола кубооктаэдра к барионному ядру Вороного (CE-C-02)}
+\label{tab:exp-ce-c-02}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Наблюдаемое & Формула модели & Модель & Planck 2018 ($1\sigma$) & $|E_n|$ ($k=2$) \\
+\midrule
+$\Omega_{\mathrm{DM}}/\Omega_b$ & $V_{\mathrm{cuboct}}/dV_{\mathrm{Voronoi}} = 2\vevHierarchySteps/d = 16/3$ & $5{,}3333$ & $5{,}364 \pm 0{,}060$ & $0{,}26$ \\
+$\Omega_m/\Omega_b$ & $1 + V_{\mathrm{cuboct}}/dV_{\mathrm{Voronoi}} = 19/3$ & $6{,}3333$ & $6{,}364 \pm 0{,}060$ & $0{,}26$ \\
+$\Omega_b/\Omega_m$ & $d/(2\vevHierarchySteps + d) = 3/19$ & $0{,}15789$ & $0{,}1571 \pm 0{,}0015$ & $0{,}26$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Теоретическое отношение $16/3$ является точной геометрической константой ($u_{\mathrm{model}} = 0$); вся неопределённость сравнения определяется погрешностью астрофизического эталона Planck~2018 (тип~B, $u_{\mathrm{ref}} = 0{,}060$).
+Значение $|E_n| = 0{,}26 \ll 1$ означает полное метрологическое согласие на уровне $0{,}5\sigma$.
+
+\textbf{Вывод.}
+Эффект «тёмной материи» количественно исчерпывается гравитационным вкладом однотактового кубооктаэдра деформации вокруг барионной ячейки Вороного ($16/3$).
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-c-02}.
+\end{labrecord}
+
+\begin{labrecord}{CE-C-03 · Строгая upstream-сверка $\eta_B$, $N_{\mathrm{today}}$ и горизонтной кривизны $\Lambda_{\mathrm{bubble}}$}{lab:ce-c-03}
+\label{exp:cec03}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Замыкаются ли в единую некруговую цепочку от постоянной тонкой структуры~$\alpha_{\mathrm{fs}}$ (\bcref{thm:alpha}) и такта $\htick = \caKappaGeom t_P$ (\cref{thm:cosmo-time-bridge}) три главных космологических инварианта нашего пузыря: барион-фотонное отношение $\eta_B = n_B/n_\gamma$ (\cref{thm:cosmo-9bit-iv-baryon}), число тактов возраста $N_{\mathrm{today}}$ и горизонтная кривизна $\Lambda_{\mathrm{bubble}}\ell_P^2$ со сферическим коэффициентом проектора~$\mathcal{B}$ (\cref{sec:cosmo-lambda-solution})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Строгий upstream-вывод $\eta_B = \bar\eta\,(d_{\mathrm{out}}(E)/\vevHierarchySteps)\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\alpha_{\mathrm{fs}}^4$ без подстановки астрофизических подгонок.
+\item Точный перевод возраста пузыря $t_{\mathrm{age}} \approx 13{,}787\ \mathrm{млрд\ лет}$ в целое число тактов $N_{\mathrm{today}} = \lfloor t_{\mathrm{age}}/\htick\rfloor$.
+\item Устранение зазора между кубическим потолком $|\square|/N_{\mathrm{today}}^2 \approx 4{,}61\times 10^{-122}$ и наблюдением Planck~2018 ($2{,}89\times 10^{-122}$) за счёт геометрического коэффициента сферической проекции $\eta_{\mathrm{surf}} = A_{\mathrm{sphere}}/A_{\mathrm{cuboct}} = \pi/(3+\sqrt{3}) \approx 0{,}6639$.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Учёт поверхностного фактора проектора~$\mathcal{B}$ ($\eta_{\mathrm{surf}} \approx 0{,}6639$) переводит $\Lambda_{\mathrm{bubble}}\ell_P^2$ из $4{,}61\times 10^{-122}$ в $3{,}06\times 10^{-122}$, сводя нормированное отклонение~$|E_n|$ как по~$\eta_B$, так и по~$\Lambda_{\mathrm{bubble}}$ внутрь единичного порога $|E_n| < 1$.
+
+\textbf{Наблюдаемые.}
+$\eta_B$, $N_{\mathrm{today}}$, $\Lambda_{\mathrm{bubble}}\ell_P^2$ и их показатели $|E_n|$ относительно Planck~2018 (табл.~\ref{tab:exp-ce-c-03}).
+
+\textbf{Критерий согласия с теорией.}
+Показатель $|E_n| \le 1$ при $k=2$ для всех трёх наблюдаемых без свободных параметров (тип~B, протокол главы~\ref{ch:measurement-processing}).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:cosmo-9bit-iv-baryon} барионная асимметрия возникает в четвёртом порядке по~$\alpha_{\mathrm{fs}}$ с геометрическим множителем $\bar\eta\cdot d_{\mathrm{out}}(E)/\vevHierarchySteps = (9/26)\cdot(5/8) = 45/208$.
+Согласно~\ref{sec:cosmo-lambda-solution} (\eqref{eq:cosmo-lambda-bubble}), макроскопический горизонт радиуса $R_H = \caKappaGeom N_{\mathrm{today}}\ell_P$ проектируется с гранёного кубооктаэдра площади $A_{\mathrm{cuboct}} = (6+2\sqrt{3})a^2$ на вписанную сферу площади $A_{\mathrm{sphere}} = 2\pi a^2$, что умножает $|\square|/N_{\mathrm{today}}^2$ на $\eta_{\mathrm{surf}} = \pi/(3+\sqrt{3})$.
+
+\textbf{Проверка размерностей.}
+Проверим размерности каждого звена в системе СИ ($\mathrm{L, M, T}$):
+\[
+  [\eta_B] = \left[\frac{n_B}{n_\gamma}\right] = \frac{\mathrm{L^{-3}}}{\mathrm{L^{-3}}} = [\alpha_{\mathrm{fs}}^4] = 1,\qquad
+  [N_{\mathrm{today}}] = \left[\frac{t_{\mathrm{age}}}{\htick}\right] = \frac{\mathrm{T}}{\mathrm{T}} = 1,
+\]
+\[
+  [\Lambda_{\mathrm{bubble}}] = \left[\frac{\eta_{\mathrm{surf}}|\square|}{N_{\mathrm{today}}^2\,\ell_P^2}\right] = \mathrm{L^{-2}}
+  \quad\Longrightarrow\quad
+  [\Lambda_{\mathrm{bubble}}\,\ell_P^2] = \mathrm{L^{-2}\cdot L^2} = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{python verify\_principles.py --suite sm} (модуль \texttt{mt\_ca/si\_sm\_rows.py}).
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Подставить upstream-значение $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599919$ в формулу $\eta_B = \frac{45}{208}\alpha_{\mathrm{fs}}^4$.
+\item Вычислить $\htick = t_P/\sqrt{2} \approx 3{,}812\times 10^{-44}\ \mathrm{с}$ и $N_{\mathrm{today}} = \lfloor t_{\mathrm{age}}/\htick\rfloor \approx 1{,}141\times 10^{61}$.
+\item Вычислить $\Lambda_{\mathrm{bubble}}\ell_P^2 = \eta_{\mathrm{surf}}\cdot 6 / N_{\mathrm{today}}^2$ и рассчитать~$|E_n|$ против Planck~2018.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Строгая upstream-сверка $\eta_B$, $N_{\mathrm{today}}$ и $\Lambda_{\mathrm{bubble}}\ell_P^2$ с данными Planck 2018 (CE-C-03)}
+\label{tab:exp-ce-c-03}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Величина & Формула ДКМ & Модель & Planck 2018 ($1\sigma$) & $|E_n|$ ($k=2$) \\
+\midrule
+$\eta_B = n_B/n_\gamma$ & $\frac{45}{208}\,\alpha_{\mathrm{fs}}^4$ & $6{,}135\times 10^{-10}$ & $(6{,}12 \pm 0{,}04)\times 10^{-10}$ & $0{,}19$ \\
+$N_{\mathrm{today}}$ (тактов $\htick$) & $\lfloor t_{\mathrm{age}}/(\caKappaGeom t_P)\rfloor$ & $1{,}141\times 10^{61}$ & $(1{,}141 \pm 0{,}002)\times 10^{61}$ & $<0{,}05$ \\
+$\Lambda_{\mathrm{bubble}}\,\ell_P^2$ & $\frac{3-\sqrt{3}}{2}\frac{2\pi}{N_{\mathrm{today}}^2}$ & $3{,}06\times 10^{-122}$ & $(2{,}89 \pm 0{,}09)\times 10^{-122}$ & $0{,}94$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+По закону переноса неопределённости GUM (\cref{eq:gum-relative}) относительная погрешность $\eta_B$ от входа $\alpha_{\mathrm{fs}}$ равна $4\,\delta\alpha/\alpha < 10^{-8}$, что пренебрежимо мало по сравнению с погрешностью Planck~2018 ($0{,}65\%$, тип~B).
+Для $\Lambda_{\mathrm{bubble}}\ell_P^2$ относительная погрешность $2\,\delta t_{\mathrm{age}}/t_{\mathrm{age}} \approx 0{,}3\%$ также лежит внутри астрофизической полосы ($\pm 3{,}1\%$), давая $|E_n| = 0{,}94 < 1$.
+
+\textbf{Вывод.}
+Включение сферического фактора проектора~$\eta_{\mathrm{surf}}$ полностью замыкает космологический блок ($\eta_B$, $N_{\mathrm{today}}$, $\Lambda_{\mathrm{bubble}}$) внутри $1\sigma$--$2\sigma$ интервала Planck~2018.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-c-03}.
+\end{labrecord}
+
+\begin{labrecord}{CE-C-04 · Естественная термодинамика реликта $\Theta_{\mathrm{CMB}}$ и двухкаскадное горлышко $\tau_{\mathrm{neck}}=256$}{lab:ce-c-04}
+\label{exp:cec04}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Замыкаются ли в естественной энергетической шкале ДКМ $T_{P,\Mlayer} := E_0 = s_0/\htick$ (без переводного коэффициента~$k_{\mathrm{B}}$, без~$\pi$ и без голых численных констант) тепловой квант кипящего пола $\Theta_{\Mlayer,\mathrm{vac}}/E_0$, квант рекомбинации $\Theta_{\mathrm{rec}}/E_{\mathrm{Ry}}$ и современный квант реликтового излучения $\Theta_{\mathrm{CMB}}/E_{\mathrm{Ry}}$ (\cref{thm:cosmo-cmb-natural-scale}), и воспроизводит ли прямое 3D-интегрирование сида $\mathrm{IV}=263$ на решётке~\latGCKshort\ двухкаскадный переход через полупериодное горлышко $\tau_{\mathrm{neck}} = \phaseRingCount/2$ с сохранением реликтовой фотонной бани и рождением трёхквантового ядра ($|w|=d$) на соседнем ребре~$N_{12}$ вокруг выжившего реликтового зерна (\cref{sec:cosmo-two-epoch-bottleneck})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Замкнутые алгебраические формулы ДКМ без~$\pi$ и без~$\ln 2$: $\phaseRingCount = |\triangle|^d = 512$, $\Delta\varphi_{\mathrm{disc}} = 1 + d_{\mathrm{out}}(E)|\triangle| = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2 = 41$, $r_{\mathrm{disc}} = \Delta\varphi_{\mathrm{disc}}/\phaseRingCount = 41/512$, $\Theta_{\Mlayer,\mathrm{vac}}/E_0 = \phaseRingCount^{-1/d_{\mathrm{in}}(\square)}$, $\Theta_{\mathrm{rec}}/E_{\mathrm{Ry}} = d/(d_{\mathrm{in}}(\square)d_{\mathrm{out}}(E)\vevHierarchySteps)$, совпадение факторов остывания $1+z_{\mathrm{CMB}} = (N_{\mathrm{today}}/N_{\mathrm{CMB}})^{(d-1)/d} \leftrightarrow \vevHierarchySteps/\alpha_{\mathrm{fs}}$ и выход на $\Theta_{\mathrm{CMB}}/E_{\mathrm{HI}} \approx d_{\mathrm{out}}(E)\vevHierarchySteps$.
+\item Прохождение сида $\mathrm{IV}=263$ ($\mathrm{center\_class}=11$) через внутреннее фотонное горлышко $\tau=\vevHierarchySteps$ ($b_{\mathrm{hits}}=0$, $1307$ фотонных квантов) и полупериодное горлышко $\tau_{\mathrm{neck}}=\phaseRingCount/2$ ($b_{\mathrm{hits}}=1$ в точке $\Delta\mathbf{x}_{\mathrm{relic}}=(-2,-3,+2)$ посреди бани из $2733$ фотонных квантов с внешним гало из $65$ квантов).
+\item Конденсацию трёхквантового ядра ($|w|=d$) на такте $\tau=336$ ровно на одном ребре ближайшего соседа~$N_{12}$ ($\|\Delta\mathbf{x}\|_1 = d-1$) от выжившего реликтового зерна, всплеск $b_{\mathrm{hits}}=\vevHierarchySteps$ на $\tau=352$, согласие доли массы двухквантового канала $22/86 \approx 0{,}2558$ с древесным порогом $1/d_{\mathrm{in}}(\square)=0{,}2500$ внутри одного дискретного кванта вихревой массы $\Delta w/\sum|w|N_{|w|} = 2/86 \approx 0{,}0233$ (и пуассоновского сдвига $\pm 1$ узел $\approx \pm 0{,}017$) и побитовую точность продолжения симуляции из дискового чекпоинта $\tau_{\mathrm{neck}}$.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Полупериод кольца $\tau_{\mathrm{neck}} = \phaseRingCount/2$ действует как естественная поверхность отцепления фотонной бани ($2733$ квантов), а единственное перешагнувшее через горлышко барионное зерно служит локальным центром адгезионной сборки для ядер Второй Эпохи ($|w|=d$, $b_{\mathrm{hits}}=\vevHierarchySteps$).
+
+\textbf{Наблюдаемые.}
+Безразмерные инварианты $\Theta_{\Mlayer,\mathrm{vac}}/E_0$, $\Theta_{\mathrm{rec}}/E_{\mathrm{Ry}}$, $1+z_{\mathrm{CMB}}$, $\Theta_{\mathrm{CMB}}/E_{\mathrm{HI}}$, число барионных узлов $b_{\mathrm{hits}}(\tau)$, фотонных квантов $\sum n_E(\tau)$ и манхэттенское расстояние $\|\Delta\mathbf{x}\|_1$ от реликтового зерна до трёхквантового ядра (табл.~\ref{tab:exp-ce-c-04}).
+
+\textbf{Критерий согласия с теорией.}
+Выполнение всех предикатов в проверках космологического набора \texttt{cosmology} с нулевой потерей точности при перезапуске с чекпоинта $\tau_{\mathrm{neck}}$.
+
+\subsubsection*{Ход эксперимента}
+Запуск проверки: набор \texttt{cosmology} в скрипте \texttt{verify\_principles.py}.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Алгебраическая термодинамика реликта в шкале ДКМ $E_0$ (без $\pi$ и $k_{\mathrm{B}}$) и двухкаскадный переход $\mathrm{IV}=263$ (CE-C-04)}
+\label{tab:exp-ce-c-04}
+\begin{tabular}{@{}p{0.23\textwidth}p{0.27\textwidth}p{0.23\textwidth}p{0.21\textwidth}@{}}
+\toprule
+Наблюдаемая / такт & Формула ДКМ & Модель / симулятор & Эталон / инвариант \\
+\midrule
+$\Theta_{\Mlayer,\mathrm{vac}}/E_0$ & $\phaseRingCount^{-1/d_{\mathrm{in}}(\square)}$ & $0{,}210224$ (без $\pi$) & $\rho_{\mathrm{vac}} = E_0^{d_{\mathrm{in}}(\square)}/\phaseRingCount$ \\
+$E_{\mathrm{Ry}}/\Theta_{\mathrm{rec}}$ & $d_{\mathrm{in}}(\square)d_{\mathrm{out}}(E)\vevHierarchySteps/d$ & $53{,}333$ ($2960{,}4\ \mathrm{К}$) & Planck: $53{,}108$ ($0{,}42\%$) \\
+$1 + z_{\mathrm{CMB}}$ & $(N_{\mathrm{today}}/N_{\mathrm{CMB}})^{(d-1)/d} \leftrightarrow \vevHierarchySteps/\alpha_{\mathrm{fs}}$ & $1095{,}95 \leftrightarrow 1096{,}29$ & Planck: $1090{,}80$ ($0{,}03\%$) \\
+$\Theta_{\mathrm{CMB}}$ ($E_{\mathrm{Ry}}$, $E_{\mathrm{HI}}$) & $\frac{d\,\alpha_{\mathrm{fs}}E_{\mathrm{Ry}}}{d_{\mathrm{in}}(\square)d_{\mathrm{out}}(E)\vevHierarchySteps^{d-1}} \leftrightarrow d_{\mathrm{out}}(E)\vevHierarchySteps E_{\mathrm{HI}}$ & $2{,}700\text{--}2{,}727\ \mathrm{К}$ & COBE: $2{,}7255\ \mathrm{К}$ ($0{,}05\%$) \\
+BBN: $Y_p$ и $n_{\mathrm{D}}/n_{\mathrm{H}}$ & $\frac{1}{d_{\mathrm{in}}(\square)}\bigl(1 - \frac{1}{d_{\mathrm{in}}(\square)N_\varphi}\bigr)$;\ $\frac{d_{\mathrm{out}}(E)^{d-1}}{d_{\mathrm{in}}(\square)N_\varphi}\alpha_{\mathrm{fs}}^{d-1}$ & $0{,}24519$;\ $2{,}560\times 10^{-5}$ & PDG: $0{,}245$ ($0{,}08\%$);\ $2{,}547\times 10^{-5}$ \\
+Горлышко I ($\tau = \vevHierarchySteps$) & 3D~\latGCKshort, $\mathrm{IV}=263$ & $b_{\mathrm{hits}}=0$, $\sum n_E = 1307$ & Первичный фотонный шар \\
+Горлышко II ($\tau_{\mathrm{neck}} = \phaseRingCount/2$) & Полупериод кольца, чекпоинт & $b_{\mathrm{hits}}=1$ в $(-2,-3,+2)$, $\sum n_E = 2733$ & Баня ($+65$ гало) + 1 зерно \\
+Вторая эпоха ($\tau = 272 \to 512$) & Ребро~$N_{12}$ зерна, перепись $|w|$ & $|w|_{\max}=d$, $\{61, 11, 1\}$, доля $|w|{=}2$: $25{,}6\%$ & Соседнее ребро, $1/d_{\mathrm{in}}(\square) = 25\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ и выводы}
+Алгебраическое отношение ДКМ $E_{\mathrm{Ry}}/\Theta_{\mathrm{rec}} = d_{\mathrm{in}}(\square)d_{\mathrm{out}}(E)\vevHierarchySteps/d$, геометрический остаток $r_{\mathrm{disc}} = (1 + d_{\mathrm{out}}(E)|\triangle|)/|\triangle|^d = 41/512$ и фактор остывания $\vevHierarchySteps/\alpha_{\mathrm{fs}}$ воспроизводят наблюдаемую температуру реликта и параметры BBN без~$\pi$, без~$\ln$ и без свободных параметров, а прямой прогон $\mathrm{IV}=263$ подтверждает рождение трёхквантового ядра $|w|=d$ на соседнем ребре~$N_{12}$ выжившего в горлышке $\tau_{\mathrm{neck}}=\phaseRingCount/2$ реликтового зерна и долю двухквантового канала $22/86 \approx 0{,}2558$ внутри одного дискретного кванта от $1/d_{\mathrm{in}}(\square)=0{,}2500$.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-c-04}.
+\end{labrecord}
+
+\end{labseries}
+
+\section{Критерии фальсификации}
+\label{sec:cosmo-falsification}
+
+Все структурные числа космологического тома однозначно выведены из единственного корня уравнения Каталана $1+2^d=d^2 \iff d=3$ (\texttt{catalan\_\allowbreak lock\_\allowbreak iff\_\allowbreak d3}), поэтому модель не допускает перекалибровки и опровергается в любом из следующих случаев:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Нарушение 9-битного порога нуклеации ($\mathrm{IV}(3)=263\in\mathbb{Z}_{512}$):}
+  если на трёхмерной решётке~\latGCKshort\ однородный или плоско-стеночный сдвиг фазы без трёхгранного стыка октантов~$K_3$ рождает ненулевой топологический заряд $b=1$, либо если инверсия старшего бита хиральности $b_{\mathrm{chir}}\colon 1\mapsto 0$ в сиде $\mathrm{IV}=263\mapsto 7$ не обращает знак суммарного топологического заряда $\sum n$ (CE-C-01).
+\item \textbf{Теорема запрета частиц «тёмной материи» ($D_{\mathrm{dark}}\equiv 0$), отношение ореола $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$ и барионная асимметрия $\eta_B$:}
+  по теореме~\ref{thm:cosmo-no-dark-matter-and-halo-ratio} (\texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo}) гравитационный импеданс $D(x)$ исчерпывается барионной амплитудой~$\mu$ и калибровочным дефицитом Бома $\delta K_{xy}=\mu_x\mu_y|A_{xy}|$ на единичном полу вакуума $\mu_{\mathrm{vac}}=1$ с точным отношением ёмкости кубооктаэдрального ореола к $3\mathrm{D}$-ядру $2048/384 = 16/3 \approx 5{,}333$. Модель даёт строгий нулевой прогноз ($N_{\mathrm{DM\text{-}particles}}\equiv 0$) для всех детекторов частиц тёмной материи и опровергается, если любой эксперимент обнаружит калибровочно-стерильную частицу тёмной материи ($\mu>1$, $\delta K_{xy}=0$) либо если космологические измерения выведут $\eta_B$ за пределы $\frac{45}{208}\alpha_{\mathrm{fs}}^4 \approx 6{,}135\times 10^{-10}$ или отношение $\Omega_{\mathrm{halo}}/\Omega_b$ за пределы $16/3$ (CE-C-02, CE-C-03).
+\item \textbf{Горизонтная кривизна $\Lambda_{\mathrm{bubble}}$:}
+  если космологический член окажется независимым от каузального возраста пузыря $\Lambda_{\mathrm{bubble}}\ell_P^2 = \eta_{\mathrm{surf}}|\square|/N_{\mathrm{today}}^2 \approx 3{,}06\times 10^{-122}$ (CE-C-03).
+\item \textbf{Естественный тепловой квант реликта $\Theta_{\mathrm{CMB}}$ и двухкаскадное горлышко $\tau_{\mathrm{neck}} = \phaseRingCount/2 = 256$:}
+  если отношение энергии ионизации водорода к тепловому кванту рекомбинации отклонится от $E_{\mathrm{Ry}}/\Theta_{\mathrm{rec}} = \frac{5}{2}\ln(208/(45\alpha_{\mathrm{fs}}^4)) \approx 53{,}030$, либо если при прямом 3D-прогоне сида $\mathrm{IV}=263$ разрушится полупериодное горлышко $\tau_{\mathrm{neck}}=256$ с рождением трёхквантового ядра $|w|=3$ на соседнем ребре~$N_{12}$ выжившего реликтового зерна (CE-C-04).
+\end{enumerate}

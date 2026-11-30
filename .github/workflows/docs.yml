@@ -6,8 +6,9 @@ on:
       - main
     paths:
       - "book/sources/**"
-      - "tools/build_leanblueprint.py"
-      - "tools/export_books_to_mkdocs.py"
+      - "books/**"
+      - "papers/**"
+      - "tools/**"
       - "mkdocs.yml"
       - "docs/**"
       - ".github/workflows/docs.yml"
@@ -42,10 +43,6 @@ jobs:
       - name: Build official Lean 4 Blueprints & Dependency Graphs (Books I-V)
         run: |
           python tools/build_leanblueprint.py
-
-      - name: Export full 5 books (43 chapters) from book/sources/ SSOT to MkDocs
-        run: |
-          python tools/export_books_to_mkdocs.py
 
       - name: Verify strict MkDocs build
         run: |
