@@ -321,8 +321,10 @@ local function pass2_div(el)
       pandoc.Header(2, { pandoc.Str("Литература / References") }),
       pandoc.OrderedList(items),
     }
-  elseif classes:includes("center") or classes:includes("description") then
+  elseif classes:includes("center") or classes:includes("description") or classes:includes("minipage") then
     return el.content
+  elseif classes:includes("flushright") then
+    return pandoc.BlockQuote(el.content)
   elseif classes:includes("refsection") then
     return {}
   end
