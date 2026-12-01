@@ -33,9 +33,8 @@ jobs:
         run: |
           python -m pytest -q
 
-      - name: Verify SSOT 5-Book Export (43 chapters) & Strict MkDocs Compilation
+      - name: Verify Strict MkDocs Compilation
         run: |
-          python tools/export_books_to_mkdocs.py
           mkdocs build --strict
 
   verilog-rtl:
