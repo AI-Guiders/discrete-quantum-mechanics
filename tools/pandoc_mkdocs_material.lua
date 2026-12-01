@@ -19,7 +19,7 @@ local labels = {}
 local function register_label(id, text)
   if id and id ~= "" then
     labels[id] = {
-      ch = math.max(1, current_ch),
+      ch = current_ch,
       text = text,
     }
   end
@@ -436,7 +436,7 @@ function Pandoc(doc)
   doc = doc:walk({ Para = clean_para_if_empty })
 
   -- Step 2: Traverse full book/paper AST to number equations/tables and collect all labels with their chapter index
-  current_ch = 0
+  current_ch = (tonumber(doc.meta.start_ch_index and pandoc.utils.stringify(doc.meta.start_ch_index)) or 1) - 1
   current_sec = 0
   for i = 1, #doc.blocks do
     local blk = doc.blocks[i]
@@ -484,7 +484,9 @@ function Pandoc(doc)
       end
     end
 
-    for ch_idx, ch_blocks in ipairs(chapters) do
+    local start_idx = tonumber(doc.meta.start_ch_index and pandoc.utils.stringify(doc.meta.start_ch_index)) or 1
+    for idx, ch_blocks in ipairs(chapters) do
+      local ch_idx = start_idx + idx - 1
       active_ch = ch_idx
       local ch_doc = pandoc.Pandoc(ch_blocks):walk({
         Cite = pass2_cite,
