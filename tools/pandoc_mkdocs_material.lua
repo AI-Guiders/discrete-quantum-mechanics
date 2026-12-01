@@ -324,7 +324,12 @@ local function pass2_div(el)
   elseif classes:includes("center") or classes:includes("description") or classes:includes("minipage") then
     return el.content
   elseif classes:includes("flushright") then
-    return pandoc.BlockQuote(el.content)
+    local inner_html = pandoc.write(pandoc.Pandoc(el.content), "html")
+    local wrapped = string.format(
+      '<div style="text-align: right; margin: 1.5rem 0 2rem auto; max-width: 22rem; font-style: italic; line-height: 1.7;">\n%s\n</div>',
+      inner_html
+    )
+    return pandoc.RawBlock("markdown", wrapped)
   elseif classes:includes("refsection") then
     return {}
   end
