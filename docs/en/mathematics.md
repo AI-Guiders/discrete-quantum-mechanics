@@ -1,6 +1,6 @@
 # For Mathematicians & Lean 4 Verifiers
 
-This section presents the pure constructive mathematics of **Book V ([Projective Manifold Mathematics, PDF](https://github.com/AI-Guiders/discrete-quantum-mechanics/raw/main/book/out/pdf/projective-manifold-mathematics.pdf) · [Interactive Lean 4 Blueprint Dependency Graph](blueprint-book5/index.html))** and the **`81/81` Lean 4 formal verification architecture** in [`AI-Guiders/dqm-lean`](https://github.com/AI-Guiders/dqm-lean) (submodule `lean/`).
+This section presents the pure constructive mathematics of **Book V ([Projective Manifold Mathematics, PDF](https://github.com/AI-Guiders/discrete-quantum-mechanics/raw/main/book/out/pdf/projective-manifold-mathematics.pdf) · [Read in MkDocs](books/book5-mathematics/ch01.md) · [Formula Index](books/book5-mathematics/formulas.md) · [Interactive Lean 4 Blueprint Dependency Graph](https://ai-guiders.github.io/discrete-quantum-mechanics/blueprint-book5/))** and the **`81/81` Lean 4 formal verification architecture** in [`AI-Guiders/dqm-lean`](https://github.com/AI-Guiders/dqm-lean) (submodule `lean/`).
 
 ---
 

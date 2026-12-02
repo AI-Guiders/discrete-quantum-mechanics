@@ -1,6 +1,6 @@
 # Математикам и верификаторам Lean 4
 
-Этот раздел посвящён чистой конструктивной математике **Книги V ([Математика проективного многообразия, PDF](https://github.com/AI-Guiders/discrete-quantum-mechanics/raw/main/book/out/pdf/projective-manifold-mathematics.pdf) · [Интерактивный граф теорем Lean 4 Blueprint](blueprint-book5/index.html))** и архитектуре формальной верификации **`81/81` таргетов Lean 4** в репозитории [`AI-Guiders/dqm-lean`](https://github.com/AI-Guiders/dqm-lean) (сабмодуль `lean/`).
+Этот раздел посвящён чистой конструктивной математике **Книги V ([Математика проективного многообразия, PDF](https://github.com/AI-Guiders/discrete-quantum-mechanics/raw/main/book/out/pdf/projective-manifold-mathematics.pdf) · [Читать в MkDocs](books/book5-mathematics/ch01.md) · [Указатель формул](books/book5-mathematics/formulas.md) · [Интерактивный граф теорем Lean 4 Blueprint](https://ai-guiders.github.io/discrete-quantum-mechanics/blueprint-book5/))** и архитектуре формальной верификации **`81/81` таргетов Lean 4** в репозитории [`AI-Guiders/dqm-lean`](https://github.com/AI-Guiders/dqm-lean) (сабмодуль `lean/`).
 
 ---
 

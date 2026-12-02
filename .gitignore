@@ -63,3 +63,4 @@ hardware/*.db
 site/
 docs/books/
 docs/blueprint-book*/
+docs/*/blueprint-book*/

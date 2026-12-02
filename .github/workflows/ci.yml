@@ -33,6 +33,10 @@ jobs:
           python verify_principles.py --device cpu --suite gate --suite floor0 --suite alpha --suite units --suite carrier --suite qm
           python -m pytest -q
 
+      - name: Run Anti-Frankenstein Terminology & Prose Hygiene Gate
+        run: |
+          python tools/check_book_terminology.py books/book1-monograph/ru books/book2-laboratory/ru books/book3-engineering/ru books/book4-course/ru books/book5-mathematics/ru books/book5-mathematics/en books/making-of/vol1-construction/ru books/making-of/vol2-floors/ru books/making-of/vol3-cosmology/ru books/making-of/vol4-observer/ru books/making-of/vol5-chemistry/ru books/making-of/vol6-biology/ru books/making-of/vol7-compute/ru books/making-of/vol8-applied/ru
+
       - name: Verify Strict MkDocs Compilation
         run: |
           mkdocs build --strict
