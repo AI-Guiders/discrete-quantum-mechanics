@@ -59,7 +59,7 @@ def run_cli(argv: list[str] | None = None) -> int:
     parser.add_argument("paths", nargs="+", help="LaTeX files or directories to audit")
     parser.add_argument(
         "--cache",
-        default=str(Path(__file__).resolve().parent.parent.parent / ".cache" / "wikidata_terms.json"),
+        default=str(Path(__file__).resolve().parent / "wikidata_terms.json"),
         help="Path to local Wikidata/Wikipedia authority cache JSON",
     )
     args = parser.parse_args(argv)
