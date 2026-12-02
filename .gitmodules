@@ -16,3 +16,6 @@
 [submodule "wolfram-mathematics"]
 	path = wolfram-mathematics
 	url = https://github.com/AI-Guiders/wolfram-mathematics.git
+[submodule "python-physics"]
+	path = python-physics
+	url = https://github.com/AI-Guiders/python-physics.git
