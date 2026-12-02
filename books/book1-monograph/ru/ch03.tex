@@ -14,22 +14,23 @@
   \bigl(\mathcal{C}_3(\varphi),\ \mathcal{S}_3(\varphi)\bigr) &= (+m_7,\ -\overline{m}_7) \qquad \text{при } (b_8, b_7) = (1, 1) \text{ (квадрант IV, Грей } 10\text{)}. \nonumber
 \end{align}
 
-\begin{theorem}[Дискретные условия Коши--Римана, постоянный разностный вронскиан и замкнутые дискретные интегралы]
+\begin{theorem}[Условия Коши--Римана, постоянный вронскиан и замкнутые квадратуры]
 \label{thm:mono-wronskian-integrals}
-На всех $512$ состояниях кольца $\varphi \in \mathbb{Z}_{512}$ операторы~\eqref{eq:mono-rotator-def} удовлетворяют следующим точным тождествам:
+\lean{thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz, thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals}
+На всех $512$ состояниях кольца $\varphi \in \mathbb{Z}_{512}$ вектор состояния ротатора $\mathbf{u}_3(\varphi) = \bigl(\mathcal{C}_3(\varphi),\; \mathcal{S}_3(\varphi)\bigr)^{\mathsf{T}} \in [-128, +128]^2$~\eqref{eq:mono-rotator-def} удовлетворяют следующим точным тождествам:
 \begin{enumerate}[label=\textbf{\arabic*.},noitemsep]
-\item \textbf{$L^1$-норма грани кубооктаэдра, поворот на $i$ (четверть кольца $+Q_\square = +128$) и дискретные соотношения Коши--Римана:}
+\item \textbf{$L^1$-норма грани кубооктаэдра, матрица поворота $J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ (четверть кольца $+Q_\square = +128$) и условия Коши--Римана:}
   \begin{align}
-    |\mathcal{C}_3(\varphi)| + |\mathcal{S}_3(\varphi)| &\equiv Q_\square(3) \;=\; 128, \label{eq:mono-l1-norm} \\
+    \|\mathbf{u}_3(\varphi)\|_1 = |\mathcal{C}_3(\varphi)| + |\mathcal{S}_3(\varphi)| &\equiv Q_\square(3) \;=\; 128, \label{eq:mono-l1-norm} \\
     \mathcal{C}_3(\varphi + 128) &= -\mathcal{S}_3(\varphi), \label{eq:mono-rotator-shift-c} \\
     \mathcal{S}_3(\varphi + 128) &= +\mathcal{C}_3(\varphi), \label{eq:mono-rotator-shift-s}
   \end{align}
-  причём внутри каждого квадранта прямые разности вдоль кольца и по нормали к нему удовлетворяют сопряжённым дискретным условиям Коши--Римана $\Delta\mathcal{C}_3(\varphi) = -\mathrm{sgn}\bigl(\mathcal{S}_3(\varphi + 1/2)\bigr)$ и $\Delta\mathcal{S}_3(\varphi) = +\mathrm{sgn}\bigl(\mathcal{C}_3(\varphi + 1/2)\bigr)$ ($\Delta\mathcal{C}_3(\varphi + 128) = -\Delta\mathcal{S}_3(\varphi)$, $\Delta\mathcal{S}_3(\varphi + 128) = +\Delta\mathcal{C}_3(\varphi)$).
-\item \textbf{Тождественное постоянство разностного вронскиана (дискретная унитарность и отсутствие точек ветвления на всём кольце):}
-  для прямых разностей $\Delta\mathcal{C}_3(\varphi) = \mathcal{C}_3(\varphi+1) - \mathcal{C}_3(\varphi)$ и $\Delta\mathcal{S}_3(\varphi) = \mathcal{S}_3(\varphi+1) - \mathcal{S}_3(\varphi)$ дискретный вронскиан тождественно равен четверти кольца:
+  то есть $\mathbf{u}_3(\varphi + 128) = J\,\mathbf{u}_3(\varphi)$, причём внутри каждого квадранта прямые разности вдоль кольца и по нормали к нему удовлетворяют сопряжённым дискретным условиям Коши--Римана $\Delta\mathcal{C}_3(\varphi) = -\mathrm{sgn}\bigl(\mathcal{S}_3(\varphi + 1/2)\bigr)$ и $\Delta\mathcal{S}_3(\varphi) = +\mathrm{sgn}\bigl(\mathcal{C}_3(\varphi + 1/2)\bigr)$ ($\Delta\mathbf{u}_3(\varphi + 128) = J\,\Delta\mathbf{u}_3(\varphi)$).
+\item \textbf{Тождественное постоянство определителя вронскиана (дискретная унитарность на всём кольце):}
+  для приращения $\Delta\mathbf{u}_3(\varphi) = \mathbf{u}_3(\varphi+1) - \mathbf{u}_3(\varphi)$ определитель вронскиана тождественно равен четверти кольца:
   \begin{equation}
     \label{eq:mono-wronskian}
-    \mathcal{W}_3(\varphi) \;:=\; \mathcal{C}_3(\varphi)\,\Delta\mathcal{S}_3(\varphi) - \mathcal{S}_3(\varphi)\,\Delta\mathcal{C}_3(\varphi) \;\equiv\; 128 \;=\; Q_\square(3) \qquad \forall\,\varphi \in \mathbb{Z}_{512}.
+    \mathcal{W}_3(\varphi) \;:=\; \det\bigl[\mathbf{u}_3(\varphi),\; \mathbf{u}_3(\varphi+1)\bigr] \;=\; \mathbf{u}_3(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_3(\varphi) \;\equiv\; 128 \;=\; Q_\square(3) \qquad \forall\,\varphi \in \mathbb{Z}_{512}.
   \end{equation}
 \item \textbf{Замкнутая интегрируемость дискретных кольцевых сумм типа Френеля, Якоби, Дирихле, Парсеваля и Бесселя в~$\mathbb{Z}$:}
   на стационарной параболе Верле $\varphi(t) = t^2 \bmod 512$ (имеющей первый стационарный возврат на такте $T_{\mathrm{ret}} - 1 = 1023 = 2^{10}-1$ и полный двухвитковый спинорный период $2\phaseRingCount = 1024$) дискретные кольцевые суммы типа Френеля, эллиптические суммы типа Якоби на лемнискатном модуле $k^2 = 1/(c_0/c)^2 = 1/2$, сумма типа Дирихле, сумма энергии Парсеваля и сумма типа Бесселя нулевого порядка вычисляются точно в целых числах:
@@ -39,7 +40,6 @@
     \bigl(\mathcal{J}_0(0),\ \mathcal{J}_0(1),\ \mathcal{J}_0(4)\bigr) &= (65\,536,\ 32\,768,\ 0). \label{eq:mono-bessel-sum}
   \end{align}
 \end{enumerate}
-\emph{Формальная верификация:} теоремы \texttt{thm1\_\allowbreak constant\_\allowbreak wronskian\_\allowbreak weier\allowbreak strass\_\allowbreak lift\_\allowbreak and\_\allowbreak newton\_\allowbreak leibniz} и \texttt{thm2\_\allowbreak closed\_\allowbreak form\_\allowbreak fresnel\_\allowbreak jacobi\_\allowbreak dirichlet\_\allowbreak parseval\_\allowbreak bessel\_\allowbreak integrals} в модулях \texttt{papers/\allowbreak Rotator\allowbreak Quadrature.lean} и \texttt{papers/\allowbreak Logic\allowbreak Cohomology.lean}.
 \end{theorem}
 
 \begin{proof}
@@ -79,27 +79,28 @@
     \oint_{\mathbb{Z}_{512}} \Delta F(\varphi) &= 0. \label{eq:mono-newton-leibniz-loop}
   \end{align}
 \end{enumerate}
-\emph{Формальная верификация:} теоремы \texttt{thm3\_\allowbreak continuum\_\allowbreak integration\_\allowbreak from\_\allowbreak cuboctahedron\_\allowbreak archimedes\_\allowbreak layers} и \texttt{thm5\_\allowbreak constructive\_\allowbreak de\_\allowbreak rham\_\allowbreak cohomology\_\allowbreak nilpotent\_\allowbreak algebra\_\allowbreak and\_\allowbreak banach\_\allowbreak tarski\_\allowbreak free\_\allowbreak measure} в модулях \texttt{papers/\allowbreak Rotator\allowbreak Quadrature.lean} и \texttt{papers/\allowbreak Logic\allowbreak Cohomology.lean}.
+\lean{thm3_continuum_integration_from_cuboctahedron_archimedes_layers, thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure}
 \end{theorem}
 
 \begin{proof}
 Подставляя формулу суммы квадратов $6\sum_{k=1}^N k^2 = N(N+1)(2N+1) = 2N^3 + 3N^2 + N$ в определение $3 V_{O_2}(3, N) = 3 + 5\cdot 6\sum_{k=1}^N k^2 + 6N$, получаем $3 + 5(2N^3 + 3N^2 + N) + 6N = 10N^3 + 15N^2 + 11N + 3$, что доказывает~\eqref{eq:mono-ball-polynomial}. Деление $(V_{O_2}(3,N) - 1)$ на $10N^3$ даёт $\frac{1}{3} + \frac{1}{2N} + \frac{11}{30N^2} \to \frac{1}{3}$ при $N \to \infty$, доказывая~\eqref{eq:mono-archimedes-limit}. Равенство~\eqref{eq:mono-newton-leibniz} следует из телескопического сокращения последовательных разностей $\Delta F(\varphi) = F(\varphi+1) - F(\varphi)$.
 \end{proof}
 
-\section{Однородная проективная арифметика полей, башня производных отношения и многомерная кубатура Симпсона}
+\section{Матричная алгебра над полем \texorpdfstring{$\mathbb{Q}(i,\sqrt{d-1})$}{Q(i, sqrt(d-1))}, башня производных отношения и кубатура Симпсона}
 
-\begin{theorem}[Однородная проективная арифметика в $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt{d-1})$ и $\mathbb{Q}(i,\sqrt{2}) = \mathbb{Q}(\zeta_8)$, башня разностных производных всех порядков и многомерная кубатура Симпсона на $O_2(d)$]
+\begin{theorem}[Матричная алгебра над $\mathbb{Q}(i,\sqrt{d-1})$ и кубатура Симпсона]
 \label{thm:mono-projective-fields-c-infinity-simpson}
-В модуле \texttt{papers/RotatorQuadrature.lean} (\texttt{thm34}, \texttt{thm35}, \texttt{thm38}, \texttt{thm39}) установлены следующие алгебраические и аналитические законы:
+\lean{thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields, thm35_general_field_derivative_operator_quotient_wronskian_and_variational_euler_lagrange, thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients, thm39_multidimensional_cuboctahedron_simpson_cubature_and_riemann_convergence}
+На фазовом кольце $\mathbb{Z}_{4Q}$ и оболочке $O_2(d)$ выполняются следующие алгебраические и аналитические законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Отсутствие делителей нуля на $L^1$-алмазе и проективная обратимость в полях $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt{m})$ ($m = d - 1$) и $\mathbb{Q}(i,\sqrt{2}) = \mathbb{Q}(\zeta_8)$:}
-  на $L^1$-алмазе $|C| + |S| = Q \ge 1$ знаменатель Вейерштрасса $R_T = C^2 + S^2$ строго положителен, а однородные обратные в $\mathbb{Q}(i)$ и $\mathbb{Q}(\sqrt{m})$ задаются целочисленными тройками без деления:
+\item \textbf{Отсутствие делителей нуля на $L^1$-алмазе и матричное обращение в полях $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt{m})$ ($m = d - 1$) и $\mathbb{Q}(i,\sqrt{2}) = \mathbb{Q}(\zeta_8)$:}
+  на $L^1$-алмазе $|C| + |S| = Q \ge 1$ квадрат евклидовой нормы $R_T = C^2 + S^2$ строго положителен, а регулярные матрицы умножения $L_{a+b\sqrt{m}} = \begin{pmatrix} a & m b \\ b & a \end{pmatrix} \in M_2(\mathbb{Z})$ обращаются без деления через присоединённую матрицу $[L_z : D]^{-1} = [D\operatorname{adj}(L_z) : \det(L_z)]$:
   \begin{align}
     2(C^2 + S^2) &= (C + S)^2 + (C - S)^2 \;\ge\; Q^2 \;\ge\; 1, \label{eq:mono-diamond-no-zero-div} \\
     \operatorname{gaussFieldInv}(X, Y, R) &= (R X,\; -R Y,\; X^2 + Y^2), \label{eq:mono-gauss-inv} \\
     \operatorname{quadFieldInv}_m(a, b, D) &= (D a,\; -D b,\; a^2 - m b^2). \label{eq:mono-quad-inv}
   \end{align}
-  При $d = 3$ ($m = 2$) первообразный корень $8$-й степени из единицы $\zeta_8 = (\sqrt{2} + i\sqrt{2})/2 \leftrightarrow (0, 1, 0, 1, 2) \in \mathbb{Q}(i, \sqrt{2})$ совпадает с биссектрисой стационарной фазы Френеля $\psi = K_P(3) = 64$ и удовлетворяет $\zeta_8^2 \sim i$, $\zeta_8^4 \sim -1$, $\zeta_8^8 \sim +1$, $\zeta_8\bar{\zeta}_8 \sim +1$.
+  При $d = 3$ ($m = 2$) первообразный корень $8$-й степени из единицы $\zeta_8 = (\sqrt{2} + i\sqrt{2})/2 \in \mathbb{Q}(i, \sqrt{2})$ совпадает с биссектрисой стационарной фазы Френеля $\psi = K_P(3) = 64$ и удовлетворяет $\zeta_8^2 = i$, $\zeta_8^4 = -1$, $\zeta_8^8 = +1$, $\zeta_8\bar{\zeta}_8 = +1$.
 \item \textbf{Замкнутая башня производных отношения $D^n(f/g) = N_n(x)/G_n(x)$ во всех порядках $n \in \mathbb{N}$, безусловная обратимость знаменателя Вейерштрасса и вариационная производная Эйлера--Лагранжа:}
   для оператора $(Df)(x) = f(x+1) - f(x)$ и отношения $f / g$ индуктивный числитель $N_n(x)$ и знаменатель $G_n(x)$ задаются рекуррентными формулами, причём для однородного знаменателя Вейерштрасса $g(t) = R_3(t) = \mathcal{C}_3(t)^2 + \mathcal{S}_3(t)^2$ безусловно (при всех $n \in \mathbb{N}$ и всех $x \in \mathbb{Z}$) выполняется $G_n(x) \ge 1$:
   \begin{align}
@@ -127,11 +128,12 @@
 В пункте~(1) при $|C| + |S| = Q \ge 1$ одно из чисел $|C + S|$ или $|C - S|$ равно $Q$, откуда $(C + S)^2 + (C - S)^2 \ge Q^2 \ge 1$, а перемножение $(a, b, D)\otimes_{\sqrt{m}}(Da, -Db, a^2 - m b^2) = (D(a^2 - m b^2), 0, D(a^2 - m b^2)) \sim (1, 0, 1)$ проверяется раскрытием скобок. В пункте~(2) индукцией по $n \in \mathbb{N}$ доказывается $G_n(x+1)g(x) = g(x+n+1)G_n(x) = G_{n+1}(x)$, подстановка которого в левую часть~\eqref{eq:mono-quotient-deriv-step} выносит общий множитель $G_n(x)$. В пункте~(3) раскрытие $2(d-1)(d-2) + 2(d-1)(6-d) = 2(d-1)(d - 2 + 6 - d) = 8(d-1)$ доказывает~\eqref{eq:mono-simpson-weights-d} при любом $d \ge 2$.
 \end{proof}
 
-\section{Теорема о сокращении масштаба \texorpdfstring{$A = K\cdot dh$}{A = K dh}, размерность Хаусдорфа--Морана и проективные операторы логарифма и рациональной степени на \texorpdfstring{$\mathbb{Z}_{4Q}$}{Z4Q}}
+\section{Сокращение масштаба \texorpdfstring{$A = K\cdot dh$}{A = K dh}, размерность Хаусдорфа и проективные операторы логарифма и рациональной степени на \texorpdfstring{$\mathbb{Z}_{4Q}$}{Z4Q}}
 
-\begin{theorem}[Сокращение масштаба $A = K\cdot dh$, размерность Хаусдорфа--Морана $D_H = 3$ ячейки Вороного и проективные операторы логарифма $\log_a(b)$ и рациональной степени $a^{p/q}$ на $\mathbb{Z}_{4Q}$]
+\begin{theorem}[Сокращение масштаба $A = K\cdot dh$, размерность Хаусдорфа и проективный логарифм]
 \label{thm:mono-scale-hausdorff-log-pow}
-При переходе от элементарного шага решётки $dh = 1$ к любому когерентному макроэтажу с целочисленным шагом ребра $A = K\cdot dh$ ($K \in \mathbb{N}$, $K \ge 1$) в модулях \texttt{lean/MtCarrier/NuclearShells.lean} и \texttt{lean/MtCarrier/BioCosmology.lean} (\texttt{scale\_\allowbreak invariance\_\allowbreak of\_\allowbreak holonomy\_\allowbreak and\_\allowbreak gate\_\allowbreak operators}, \texttt{scale\_\allowbreak cancellation\_\allowbreak voronoi\_\allowbreak hausdorff\_\allowbreak and\_\allowbreak fractal\_\allowbreak subcascades}) установлены следующие законы:
+\lean{scale_invariance_of_holonomy_and_gate_operators, scale_cancellation_voronoi_hausdorff_and_fractal_subcascades, rotatorLog2HomogQOp, rotatorLogBaseRatQOp, rotatorPowRatQOp}
+При переходе от элементарного шага решётки $dh = 1$ к любому когерентному макроэтажу с целочисленным шагом ребра $A = K\cdot dh$ ($K \in \mathbb{N}$, $K \ge 1$) выполняются следующие законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Тождественное сокращение множителя $K^2$ в операторе ворот и инвариантность кванта действия:}
   при перемасштабировании $(\mu, \Sigma_\mu) \mapsto (K\mu, K\Sigma_\mu)$ и $(\mathcal{Z}_{\mathrm{real}}, \mathcal{Z}_{\mathrm{imag}}) \mapsto (K^2\mathcal{Z}_{\mathrm{real}}, K^2\mathcal{Z}_{\mathrm{imag}})$ числитель момента и знаменатель инерции однородны степени~$2$ по~$K$, а сопряжённый шаг импульса $\Delta p(K) = p_0 / K$ сохраняет квант действия этажа:
@@ -140,8 +142,8 @@
     s_{\mathrm{floor}}(K) &= \Delta p(K)\cdot (K\,dh) \;=\; p_0\,dh \;=\; s_0. \label{eq:mono-scale-action-inv}
   \end{align}
 \item \textbf{Сплошное самоподобие ячеек Вороного вакуума ($D_H = 3$) и подкубические фрактальные каскады ($D_H = \ln N_{\mathrm{sub}} / \ln K < 3$):}
-  макро-ячейка Вигнера--Зейтца (ромбический додекаэдр с ребром $A = K\cdot dh$) содержит $N_{\mathrm{pack}}(d, K) = K^d$ элементарных ячеек, удовлетворяя закону мультипликативного самоподобия $N_{\mathrm{pack}}(d, K_1 K_2) = N_{\mathrm{pack}}(d, K_1) N_{\mathrm{pack}}(d, K_2)$ с целой размерностью Хаусдорфа--Морана $D_H^{(\mathrm{bulk})} = \ln(K^3)/\ln K = 3$. Если же правила отбора автомата оставляют на шаге масштаба~$K$ активное подмножество $1 < N_{\mathrm{sub}} < K^3$, то $m$-кратная итерация порождает дискретный фрактал с размерностью Хаусдорфа--Морана $D_H = \ln N_{\mathrm{sub}} / \ln K < 3$: октантную губку Канала~2 ($K=2, N_{\mathrm{sub}}=7, D_H = \ln 7/\ln 2 \approx 2{,}807$), кубооктаэдрическую губку $\mathcal{C}_{13}$ в кубе Мура ($K=3, N_{\mathrm{sub}}=13, D_H = \ln 13/\ln 3 \approx 2{,}335$) и сосудистые деревья с ветвлением по квадратной грани $k = d_{\mathrm{in}}(\square) = 4$ и показателем аллометрии Клейбера $(k-1)/k = 3/4$.
-\item \textbf{Проективные операторы логарифма $\log_a(b)$ и рациональной степени $a^{p/q}$ на кольце $\mathbb{Z}_{4Q}$ (\texttt{rotatorLog2HomogQOp}, \texttt{rotatorLogBaseRatQOp}, \texttt{rotatorPowRatQOp}):}
+  макро-ячейка Вигнера--Зейтца (ромбический додекаэдр с ребром $A = K\cdot dh$) содержит $N_{\mathrm{pack}}(d, K) = K^d$ элементарных ячеек, удовлетворяя закону мультипликативного самоподобия $N_{\mathrm{pack}}(d, K_1 K_2) = N_{\mathrm{pack}}(d, K_1) N_{\mathrm{pack}}(d, K_2)$ с целой размерностью Хаусдорфа $D_H^{(\mathrm{bulk})} = \ln(K^3)/\ln K = 3$. Если же правила отбора автомата оставляют на шаге масштаба~$K$ активное подмножество $1 < N_{\mathrm{sub}} < K^3$, то $m$-кратная итерация порождает дискретный фрактал с размерностью Хаусдорфа $D_H = \ln N_{\mathrm{sub}} / \ln K < 3$: октантную губку Канала~2 ($K=2, N_{\mathrm{sub}}=7, D_H = \ln 7/\ln 2 \approx 2{,}807$), кубооктаэдрическую губку $\mathcal{C}_{13}$ в кубе Мура ($K=3, N_{\mathrm{sub}}=13, D_H = \ln 13/\ln 3 \approx 2{,}335$) и сосудистые деревья с ветвлением по квадратной грани $k = d_{\mathrm{in}}(\square) = 4$ и показателем аллометрии Клейбера $(k-1)/k = 3/4$.
+\item \textbf{Проективные операторы логарифма $\log_a(b)$ и рациональной степени $a^{p/q}$ на кольце $\mathbb{Z}_{4Q}$:}
   для любого четверть-периода $Q \ge 1$ разложение $x = 2^k + m$ на характеристику $k = \lfloor\log_2 x\rfloor$ и фазу мантиссы первого квадранта $\mu = \lfloor m Q / 2^k\rfloor \in [0, Q]$ ($\mathcal{C}_Q(\mu) = Q - \mu,\ \mathcal{S}_Q(\mu) = \mu$) определяет однородные кубические по~$Q$ операторы двоичного логарифма и мантиссы экспоненты:
   \begin{align}
     \operatorname{Log2}_{d,Q}(k,\mu) &:= d_{\mathrm{in}}(\square) |{\triangle}(d)|\,Q^2\bigl(k Q + \mathcal{S}_Q(\mu)\bigr) \nonumber \\
@@ -149,7 +151,7 @@
     \operatorname{Exp2Mant}_{d,Q}(r) &:= d_{\mathrm{in}}(\square) |{\triangle}(d)|\,Q^2\,\mathcal{S}_Q(r) \nonumber \\
       &\quad - \mathcal{C}_Q(r)\mathcal{S}_Q(r)\Bigl(\bigl(|O_2(d)| - \mu_{\mathrm{vac}}(d)\bigr)Q - d\bigl(\mathcal{C}_Q(r) - \mathcal{S}_Q(r)\bigr)\Bigr). \label{eq:mono-rotator-exp2-homog}
   \end{align}
-  Операторы~\eqref{eq:mono-rotator-log2-homog}--\eqref{eq:mono-rotator-exp2-homog} удовлетворяют кубической однородности $\operatorname{Log2}_{d,KQ}(k, K\mu) \equiv K^3\operatorname{Log2}_{d,Q}(k,\mu)$, сокращающей $Q^3$ в отношении $\log_a(b) = \operatorname{Log2}_{d,Q}(b)/\operatorname{Log2}_{d,Q}(a)$, и при $d = 3, Q = 128$ дают $\log_2(3) = 203/128$, $\log_2(7) = 359/128$, $\log_3(13) = 474/203$, $\sqrt{2} = 181/128$, $\sqrt{3} = 111/64$, $16^{3/4} = 8$ и точное обращение размерностей Хаусдорфа--Морана $2^{203/128} = 3$, $\operatorname{round}(2^{359/128}) = 7$, $3^{474/203} = 13$.
+  Операторы~\eqref{eq:mono-rotator-log2-homog}--\eqref{eq:mono-rotator-exp2-homog} удовлетворяют кубической однородности $\operatorname{Log2}_{d,KQ}(k, K\mu) \equiv K^3\operatorname{Log2}_{d,Q}(k,\mu)$, сокращающей $Q^3$ в отношении $\log_a(b) = \operatorname{Log2}_{d,Q}(b)/\operatorname{Log2}_{d,Q}(a)$, и при $d = 3, Q = 128$ дают $\log_2(3) = 203/128$, $\log_2(7) = 359/128$, $\log_3(13) = 474/203$, $\sqrt{2} = 181/128$, $\sqrt{3} = 111/64$, $16^{3/4} = 8$ и точное обращение размерностей Хаусдорфа $2^{203/128} = 3$, $\operatorname{round}(2^{359/128}) = 7$, $3^{474/203} = 13$.
 \end{enumerate}
 \end{theorem}
 

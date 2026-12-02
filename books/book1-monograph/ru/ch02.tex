@@ -6,15 +6,16 @@
 
 В классической теоретической физике пространственно-временной фон традиционно вводится как гладкий континуум~$\mathbb{R}^{d,1}$, в каждой точке которого поле задаётся вещественными числами бесконечной двоичной разрядности. Покажем, что такая континуальная запись неявно требует существования бесконечной внешней памяти за пределами физической среды, и строго докажем, почему у физической природы внешней памяти быть не может.
 
-\begin{theorem}[Отсутствие внешней памяти у физической природы и конечность регистра неделимой элементарной ячейки]
+\begin{theorem}[Отсутствие внешней памяти у природы и конечность регистра ячейки]
 \label{thm:mono-no-external-memory}
-Пусть $\mathfrak{U}$ --- совокупная физическая природа (множество всех физически взаимодействующих подсистем), и пусть элементарный объём ячейки физически неделим (частица занимает весь элементарный объём ячейки целиком и не может занимать его частично). Тогда (\texttt{internal\_\allowbreak observer\_\allowbreak no\_\allowbreak outside\_\allowbreak lattice\_\allowbreak and\_\allowbreak sat\_\allowbreak semantic\_\allowbreak isomorphism\_\allowbreak operator}, \texttt{thm17\_\allowbreak model\_\allowbreak theoretic\_\allowbreak termination\_\allowbreak kernel\_\allowbreak annihilation\_\allowbreak and\_\allowbreak godel\_\allowbreak tarski\_\allowbreak oracle\_\allowbreak necessity}):
+\lean{internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator, thm17_model_theoretic_termination_kernel_annihilation_and_godel_tarski_oracle_necessity}
+Пусть $\mathfrak{U}$ --- совокупная физическая природа (множество всех физически взаимодействующих подсистем), и пусть элементарный объём ячейки физически неделим (частица занимает весь элементарный объём ячейки целиком и не может занимать его частично). Тогда:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Отсутствие внешней памяти у природы:}
-  не существует никакого внешнего по отношению к $\mathfrak{U}$ запоминающего устройства $E_{\mathrm{ext}} \notin \mathfrak{U}$, способного записывать, хранить или передавать информацию о состоянии любой физической ячейки $S \in \mathfrak{U}$. Всякая степень свободы из гипотетического внешнего ядра $\ker\pi$ за пределами носителя тождественно аннигилирует во всех физических потоках и наблюдаемых:
+  не существует никакого внешнего по отношению к $\mathfrak{U}$ запоминающего устройства $E_{\mathrm{ext}} \notin \mathfrak{U}$, способного записывать, хранить или передавать информацию о состоянии любой физической ячейки $S \in \mathfrak{U}$. В силу матричных тождеств $D_1 D_0 = 0$ и $D_2 D_1 = 0$ всякая степень свободы из гипотетического внешнего ядра $\ker\pi$ за пределами носителя тождественно аннигилирует во всех физических потоках и наблюдаемых:
   \begin{align}
-    d_1\bigl(r + d_0(\delta\chi)\bigr) &\equiv d_1(r), \label{eq:mono-no-ext-memory-kernel} \\
-    d_2\bigl(n + d_1(\delta q)\bigr) &\equiv d_2(n). \label{eq:mono-no-ext-memory-kernel-d2}
+    D_1\bigl(\mathbf{r} + D_0(\delta\boldsymbol{\chi})\bigr) &\equiv D_1\mathbf{r}, \label{eq:mono-no-ext-memory-kernel} \\
+    D_2\bigl(\mathbf{n} + D_1(\delta\mathbf{q})\bigr) &\equiv D_2\mathbf{n}. \label{eq:mono-no-ext-memory-kernel-d2}
   \end{align}
 \item \textbf{Невозможность континуальной записи $\mathbb{R}$ и конечность локального регистра ячейки:}
   поскольку внутри неделимого элементарного объёма нет бесконечной последовательности независимых подъячеек, а внешней памяти вне среды не существует, состояние одного оборота каждой элементарной ячейки $\mathbf{x} \in \mathbb{Z}^d$ на такте $t \in \mathbb{Z}$ не может кодироваться вещественным числом бесконечной разрядности ($\aleph_0$ бит), а обязано кодироваться конечным двоичным словом фиксированной разрядности $\mathrm{mod\_bits}(d)$ на замкнутом циклическом кольце вычетов $\mathbb{Z}_{\phaseRingCount(d)}$:
@@ -34,7 +35,7 @@
 
 \emph{Пункт~(2).} Запись одного произвольного вещественного числа $x \in \mathbb{R}$ требует актуально бесконечной последовательности независимых двоичных разрядов $\{b_k\}_{k=1}^\infty$ ($\aleph_0$ бит). По условию физической неделимости элементарного объёма частица (возбуждение) занимает весь элементарный объём ячейки целиком и не может занимать его частично; это означает, что элементарный объём не содержит внутри себя бесконечного множества физически независимых подъячеек. Поскольку ни внутри самой ячейки, ни вне её (по пункту~1) нет бесконечного хранилища разрядов, состояние одного оборота ячейки обязано принадлежать конечному кольцу вычетов $\mathbb{Z}_{\phaseRingCount(d)}$ фиксированной битовой разрядности $\mathrm{mod\_bits}(d) < \infty$.
 
-\emph{Пункт~(3).} Поскольку любой макроскопический прибор сам состоит из конечного числа $N$ ячеек носителя~$\mathcal{M}$, его показания на континуальном сорте~$\mathcal{T}$ получаются рациональным проективным подъёмом Вейерштрасса $\pi_{M\to T}(C, S) = (C^2-S^2 : 2CS : C^2+S^2)$ со строго положительным знаменателем $C^2+S^2 \ge 1$ и линейной ретракцией $\iota_{T\to M}$, не требующими выхода за пределы целых регистров~$\mathcal{M}$.
+\emph{Пункт~(3).} Поскольку любой макроскопический прибор сам состоит из конечного числа $N$ ячеек носителя~$\mathcal{M}$, его показания на континуальном сорте~$\mathcal{T}$ получаются рациональной параметризацией Вейерштрасса $\pi_{M\to T}(C, S) = (C^2-S^2 : 2CS : C^2+S^2)$ со строго положительным знаменателем $C^2+S^2 \ge 1$ и линейной ретракцией $\iota_{T\to M}$, не требующими выхода за пределы целых регистров~$\mathcal{M}$.
 \end{proof}
 
 \section{Последовательный вывод размерности \texorpdfstring{$d=3$}{d=3}, кольца \texorpdfstring{$\mathbb{Z}_{512}$}{Z512}, кубооктаэдра \texorpdfstring{$O_2(3)$}{O2(3)} и шага Верле}
@@ -45,22 +46,22 @@
 \item \textbf{Почему пространство трёхмерно ($d = 3$) и откуда возникает 9-битный регистр $\mathbb{Z}_{512}$ (от неделимой занятости элементарного объёма и плотной упаковки без пустот к уравнению Каталана $1 + 2^d = d^2$):}
   рассмотрим элементарную ячейку решётки $\mathbf{x} \in \mathbb{Z}^d$.
   \begin{itemize}[noitemsep]
-  \item \emph{Неделимость элементарного объёма (происхождение бита собственной занятости $1$):} частица (возбуждение) занимает весь элементарный объём ячейки целиком и не может занимать его частично. Отсутствие частичной занятости означает, что у самого центра элементарного объёма существует ровно одно неделимое состояние собственной занятости $\mathbf{0} = (0, \dots, 0)$ (\texttt{centralOccupancyState d} в \texttt{lean/MtCarrier/Spec.lean}).
-  \item \emph{Плотное заполнение всех ячеек без пустот (происхождение $2^d$ сомкнутых октантов и $1 + 2^d$ состояний ветвления ячейки):} поскольку все элементарные ячейки пространства обязаны быть заполнены вплотную без зазоров, вдоль каждой из $d$~ортогональных осей существуют ровно два плотно сомкнутых противоположных направления $\{-1, +1\}$ (\texttt{elementaryAxisSigns}). Их прямое произведение по всем $d$~осям образует ровно $|\texttt{signedOctants}(d)| = 2^d$ сомкнутых знаковых октантов $\{-1, +1\}^d$, плотно окружающих центральную ячейку. Вместе с неделимым состоянием собственной занятости самой центральной ячейки $(0, \dots, 0)$ это даёт ровно
+  \item \emph{Неделимость элементарного объёма (происхождение бита собственной занятости $1$):} частица (возбуждение) занимает весь элементарный объём ячейки целиком и не может занимать его частично. Отсутствие частичной занятости означает, что у самого центра элементарного объёма существует ровно одно неделимое состояние собственной занятости $\mathbf{0} = (0, \dots, 0)^{\mathsf{T}}$.
+  \item \emph{Плотное заполнение всех ячеек без пустот (происхождение $2^d$ сомкнутых октантов и $1 + 2^d$ состояний ветвления ячейки):} поскольку все элементарные ячейки пространства обязаны быть заполнены вплотную без зазоров, вдоль каждой из $d$~ортогональных осей существуют ровно два плотно сомкнутых противоположных направления $\{-1, +1\}$. Их прямое произведение по всем $d$~осям образует ровно $2^d$ сомкнутых знаковых октантов $\{-1, +1\}^d$, плотно окружающих центральную ячейку. Вместе с неделимым состоянием собственной занятости самой центральной ячейки $(0, \dots, 0)^{\mathsf{T}}$ это даёт ровно
   \[
-    |\texttt{cellBranchingStates}(d)| \;=\; 1 + 2^d
+    |\mathcal{B}_{\mathrm{cell}}(d)| \;=\; 1 + 2^d
   \]
   неделимых состояний ветвления элементарного объёма.
-  \item \emph{Матрица осевых переходов внутри ячейки (происхождение $d \times d = d^2$):} передача состояния внутри элементарного объёма между $d$~ортогональными пространственными осями определяется множеством всех упорядоченных пар осей $(i, j) \in \{0, \dots, d-1\}^2$ (\texttt{axisTransitionPairs d}), число которых равно
+  \item \emph{Матрица осевых переходов внутри ячейки (происхождение $d \times d = d^2$):} передача состояния внутри элементарного объёма между $d$~ортогональными пространственными осями описывается базисом матричной алгебры $M_d(\mathbb{Q})$, то есть множеством всех упорядоченных пар осей $(i, j) \in \{0, \dots, d-1\}^2$, число которых равно
   \[
-    |\texttt{axisTransitionPairs}(d)| \;=\; d \times d \;=\; d^2
+    \dim M_d(\mathbb{Q}) \;=\; d \times d \;=\; d^2
   \]
-  (и раскладывается на $d$ продольных пар $i = j$ и $d(d - 1) = |N(d)|/2$ внедиагональных плоскостей вращения $i \ne j$, которые с выбором знаков порождают $2d(d - 1)$ диагональных рёберных вершин).
+  (и раскладывается на $d$ диагональных элементов $i = j$ и $d(d - 1) = |N(d)|/2$ внедиагональных плоскостей вращения $i \ne j$, которые с выбором знаков порождают $2d(d - 1)$ диагональных рёберных вершин).
   \end{itemize}
-  Для того чтобы элементарная ячейка кодировала свои состояния ветвления собственными осевыми переходами взаимно-однозначно --- без информационного дефицита (когда пар осевых переходов $d^2$ не хватает для кодирования всех $1 + 2^d$ состояний плотно заполненной ячейки) и без вырожденных висячих состояний --- мощности обоих конечных множеств обязаны совпадать (\texttt{catalan\_lock\_eq\_branching\_axis\_cardinalities}):
+  Для того чтобы элементарная ячейка кодировала свои состояния ветвления базисными элементами матрицы осевых переходов взаимно-однозначно --- без информационного дефицита и без вырожденных висячих состояний --- мощности обоих конечных множеств обязаны совпадать:
   \begin{equation}
     \label{eq:mono-catalan-lock}
-    |\texttt{cellBranchingStates}(d)| \;=\; |\texttt{axisTransitionPairs}(d)|
+    |\mathcal{B}_{\mathrm{cell}}(d)| \;=\; \dim M_d(\mathbb{Q})
     \qquad\Longleftrightarrow\qquad
     1 + 2^d \;=\; d^2.
   \end{equation}
@@ -74,7 +75,7 @@
       d &= 4: &\quad 1 + 2^4 &= 17 > 4^2 = 16.
     \end{aligned}
   \]
-  При $d = 1$ и $d = 2$ разрядности регистра $d^2$ недостаточно для кодирования $1 + 2^d$ направлений без внешней памяти. При $\mathbf{d = 3}$ достигается точное равенство $1 + 2^3 = 9 = 3^2$, тогда как для всех $d \ge 4$ по индукции выполняется строгое неравенство $2^d \ge d^2$ (база $d = 4$: $2^4 = 16 = 4^2$; индукционный шаг при $d \ge 4$: $2^{d+1} = 2\cdot 2^d \ge 2d^2 = d^2 + d\cdot d \ge d^2 + 4d > d^2 + 2d + 1 = (d+1)^2$), откуда $1 + 2^d > d^2$ для всех $d \ge 4$. Тем самым уравнение~\eqref{eq:mono-catalan-lock} ($d^2 - 2^d = 1$, частный случай уравнения Каталана--Михайлеску $x^a - y^b = 1$) имеет в натуральных числах единственное решение $\mathbf{d = 3}$. Подстановка $d = 3$ определяет разрядность регистра $\mathrm{mod\_bits}(3) = d^2 = 9\text{ бит}$, модуль фазового кольца $\phaseRingCount(3) = 2^9 = 8^3 = 512$ и фундаментальный вакуумный квант амплитуды (арифметическую единицу носителя) как разность Каталана:
+  При $d = 1$ и $d = 2$ разрядности регистра $d^2$ недостаточно для кодирования $1 + 2^d$ направлений без внешней памяти. При $\mathbf{d = 3}$ достигается точное равенство $1 + 2^3 = 9 = 3^2$, тогда как для всех $d \ge 4$ по индукции выполняется строгое неравенство $2^d \ge d^2$ (база $d = 4$: $2^4 = 16 = 4^2$; индукционный шаг при $d \ge 4$: $2^{d+1} = 2\cdot 2^d \ge 2d^2 = d^2 + d\cdot d \ge d^2 + 4d > d^2 + 2d + 1 = (d+1)^2$), откуда $1 + 2^d > d^2$ для всех $d \ge 4$. Тем самым диофантово уравнение~\eqref{eq:mono-catalan-lock} ($d^2 - 2^d = 1$, частный случай гипотезы Каталана $x^a - y^b = 1$) имеет в натуральных числах единственное решение $\mathbf{d = 3}$. Подстановка $d = 3$ определяет разрядность регистра $\mathrm{mod\_bits}(3) = d^2 = 9\text{ бит}$, модуль фазового кольца $\phaseRingCount(3) = 2^9 = 8^3 = 512$ и фундаментальный вакуумный квант амплитуды (арифметическую единицу носителя) как разность Каталана:
   \[
     \mu_{\mathrm{vac}}(3) \;=\; d^2 - 2^d \;=\; 9 - 8 \;=\; 1.
   \]
@@ -88,12 +89,12 @@
   \begin{itemize}[noitemsep]
   \item $O_1(3)$ ($|\mathbf{e}|^2 = 1$, $6$~центров квадратных граней куба~$\square$: $(\pm 1,0,0)$, $(0,\pm 1,0)$, $(0,0,\pm 1)$): имеет диагональный второй момент $\sum_{\mathbf{e}\in O_1} e_\alpha e_\beta = 2\delta_{\alpha\beta}$, но все смешанные четвёртые моменты на ней тождественно равны нулю ($\sum_{\mathbf{e}\in O_1} e_x^2 e_y^2 = 0$), вследствие чего осевые волны не сцепляются между различными координатными осями;
   \item $O_3(3)$ ($|\mathbf{e}|^2 = 3$, $8$~угловых вершин октантов~$\triangle$: $(\pm 1,\pm 1,\pm 1)$): имеет $e_x^2 = e_y^2 = e_z^2 = 1$ во всех $8$ вершинах ($\sum_{\mathbf{e}\in O_3} e_x^4 = \sum_{\mathbf{e}\in O_3} e_x^2 e_y^2 = 8$), не содержит ни одного вектора с нулевой координатой ($e_\alpha = 0$) и потому не образует планарных 4-циклов в координатных плоскостях $(xy, yz, zx)$;
-  \item $\mathbf{O_2(3)}$ ($|\mathbf{e}|^2 = d - 1 = 2$, $\mathbf{12}$~\textbf{рёберных диагональных соседей} $(\pm 1,\pm 1,0)$, $(\pm 1,0,\pm 1)$, $(0,\pm 1,\pm 1)$ --- архимедов \textbf{кубооктаэдр}): в каждой координатной плоскости содержит ровно $4$ вершины экваториального квадрата, а вдоль каждой оси $e_\alpha$ имеет $8$ вершин с $e_\alpha = \pm 1$ и $4$ вершины с $e_\alpha = 0$, что даёт изотропный тензор второго момента
+  \item $\mathbf{O_2(3)}$ ($\|\mathbf{e}\|_2^2 = d - 1 = 2$, $\mathbf{12}$~\textbf{рёберных диагональных соседей} $(\pm 1,\pm 1,0)^{\mathsf{T}}$, $(\pm 1,0,\pm 1)^{\mathsf{T}}$, $(0,\pm 1,\pm 1)^{\mathsf{T}}$ --- архимедов \textbf{кубооктаэдр}): $12$ векторов оболочки образуют матрицу инцидентности $E \in M_{12\times 3}(\mathbb{Z})$, для которой матрица вторых моментов скалярна и кратна единичной матрице $I_3$:
     \begin{equation}
       \label{eq:mono-isotropy-tensor}
-      M_{\alpha\beta} \;=\; \sum_{\mathbf{e} \in O_2(3)} e_\alpha e_\beta \;=\; (4 + 4)\,\delta_{\alpha\beta} \;=\; 8\,\delta_{\alpha\beta} \;=\; |{\triangle}(3)|\,\delta_{\alpha\beta}
+      M \;=\; E^{\mathsf{T}}E \;=\; 8\,I_3 \;=\; |{\triangle}(3)|\,I_3,
     \end{equation}
-    и ненулевое межосевое сцепление $\sum_{\mathbf{e}\in O_2(3)} e_x^2 e_y^2 = 4 = \frac{1}{2}\sum_{\mathbf{e}\in O_2(3)} e_x^4$, благодаря чему оператор $\frac{1}{4}\sum_{\mathbf{e}\in O_2(3)}(f(\mathbf{e}) - f(\mathbf{0}))$ точно равна непрерывному лапласиану $\Delta f(\mathbf{0})$ на всех квадратичных полиномах.
+    а ненулевое межосевое сцепление $\sum_{\mathbf{e}\in O_2(3)} e_x^2 e_y^2 = 4 = \frac{1}{2}\sum_{\mathbf{e}\in O_2(3)} e_x^4$ гарантирует, что разностный оператор $\frac{1}{4}\mathbf{1}_{12}^{\mathsf{T}}\bigl(\mathbf{f}_{O_2} - f(\mathbf{0})\mathbf{1}_{12}\bigr)$ точно равен непрерывному оператору Лапласа $\Delta f(\mathbf{0})$ на всех квадратичных полиномах.
   \end{itemize}
 
 \item \textbf{Почему закон эволюции во времени --- именно двухшаговая симплектическая схема Верле с коэффициентами $(2, -1)$:}
@@ -123,7 +124,7 @@
   \Phi_{\mathrm{Pauli}}(3) &= 2 Q_\square(3) = 256, \label{eq:mono-d3-pauli} \\
   K_P(3) &= 2^{2d} = 64. \label{eq:mono-d3-kp}
 \end{align}
-\emph{Формальная верификация:} теоремы \texttt{catalan\_\allowbreak lock\_\allowbreak eq\_\allowbreak branch\allowbreak ing\_\allowbreak axis\_\allowbreak cardi\allowbreak nalities}, \texttt{catalan\_\allowbreak lock\_\allowbreak iff\_\allowbreak d3} и \texttt{canonical\_\allowbreak d3\_\allowbreak constants} в модуле \texttt{lean/\allowbreak MtCarrier/\allowbreak Spec.lean}.
+\lean{catalan_lock_eq_branching_axis_cardinalities, catalan_lock_iff_d3, canonical_d3_constants}
 \end{theorem}
 
 \begin{proof}
@@ -155,7 +156,7 @@
   \label{eq:mono-verlet-reverse}
   \varphi(t-1) \;\equiv\; \bigl(2\varphi(t) - \varphi(t+1) + \Phi_{\mathrm{gate}}\bigr) \bmod 512.
 \end{equation}
-\emph{Формальная верификация:} теоремы \texttt{verlet\_\allowbreak coefficients\_\allowbreak uniqueness\_\allowbreak from\_\allowbreak a13}, \texttt{a13\_\allowbreak verlet\_\allowbreak from\_\allowbreak clock\_\allowbreak shift\_\allowbreak and\_\allowbreak unit\_\allowbreak symplectic\_\allowbreak det} и \texttt{polar\_\allowbreak step\_\allowbreak reverse\_\allowbreak exact} в модуле \texttt{lean/\allowbreak MtCarrier/\allowbreak WorldTrajectory.lean}.
+\lean{verlet_coefficients_uniqueness_from_a13, a13_verlet_from_clock_shift_and_unit_symplectic_det, polar_step_reverse_exact}
 \end{theorem}
 
 \begin{proof}
@@ -178,7 +179,7 @@
   S_k(3) &= 10k^2 + 2 \quad (k \ge 1), \label{eq:mono-cuboct-shells} \\
   (S_1, S_2, S_3, S_4) &= (12, 42, 92, 162). \label{eq:mono-cuboct-shells-1234}
 \end{align}
-\emph{Формальная верификация:} теоремы \texttt{cubic\_\allowbreak orbits\_\allowbreak partition\_\allowbreak 26}, \texttt{cuboctahedron\_\allowbreak unique\_\allowbreak isotropic\_\allowbreak shell\_\allowbreak d3}, \texttt{cuboctahedron\_\allowbreak second\_\allowbreak moment\_\allowbreak isotropy\_\allowbreak tensor} и \texttt{laplacian\_\allowbreak O2\_\allowbreak exact\_\allowbreak on\_\allowbreak quadratic\_\allowbreak polynomial} в модулях \texttt{lean/\allowbreak MtCarrier/\allowbreak Spec.lean} и \texttt{lean/\allowbreak MtCarrier/\allowbreak ContinuumPhysics.lean}.
+\lean{cubic_orbits_partition_26, cuboctahedron_unique_isotropic_shell_d3, cuboctahedron_second_moment_isotropy_tensor, laplacian_O2_exact_on_quadratic_polynomial}
 \end{theorem}
 
 \begin{proof}
@@ -233,13 +234,13 @@
     \varphi_c^{(0)}(\mathbf{x}) &= \bigl(\varphi_{\mathrm{bg}}(x) + 3 \times 41\,\mathrm{inBall}(\mathbf{x})\,b_c(\mathbf{x})\bigr) \bmod 512 \qquad (c \in \{0, 1\}). \label{eq:mono-iv263-phi0}
   \end{align}
 \item \textbf{Операторы чётной и нечётной голономии оболочки $O_2(3)$ и защищённого фазового импеданса ворот:}
-  для каждой спинорной дорожки $c \in \{0, 1\}$ сумма амплитуд соседей $\Sigma_\mu(\mathbf{x})$, чётная голономия $\mathcal{Z}_{\mathrm{real},c}(\mathbf{x})$ и нечётный ток голономии $\mathcal{Z}_{\mathrm{imag},c}(\mathbf{x})$ по $12$ векторам кубооктаэдра $\mathbf{e} \in O_2(3)$ равны:
+  для каждой спинорной дорожки $c \in \{0, 1\}$ обозначим через $\boldsymbol{\mu}(\mathbf{x}) \in \mathbb{Z}^{12}$ вектор амплитуд $12$ соседей $\mu(\mathbf{x} - \mathbf{e})$ ($\mathbf{e} \in O_2(3)$), а через $\boldsymbol{\mathcal{C}}_{3,c}(\mathbf{x}), \boldsymbol{\mathcal{S}}_{3,c}(\mathbf{x}) \in \mathbb{Z}^{12}$ --- векторы чётных и нечётных проекций разностей фаз $(\varphi_c(\mathbf{x} - \mathbf{e}) - \varphi_c(\mathbf{x})) \bmod 512$ на $12$ лучах кубооктаэдра. Тогда сумма амплитуд соседей $\Sigma_\mu(\mathbf{x})$, чётная голономия $\mathcal{Z}_{\mathrm{real},c}(\mathbf{x})$ и нечётный ток голономии $\mathcal{Z}_{\mathrm{imag},c}(\mathbf{x})$ записываются в векторной форме через скалярные произведения в $\mathbb{Z}^{12}$:
   \begin{align}
-    \Sigma_\mu(\mathbf{x}) &= \sum_{\mathbf{e} \in O_2(3)} \mu(\mathbf{x} - \mathbf{e}), \label{eq:mono-field-summu} \\
-    \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) &= \mu(\mathbf{x}) \sum_{\mathbf{e} \in O_2(3)} \mu(\mathbf{x} - \mathbf{e})\,\mathcal{C}_3\bigl((\varphi_c(\mathbf{x} - \mathbf{e}) - \varphi_c(\mathbf{x})) \bmod 512\bigr), \label{eq:mono-field-zr} \\
-    \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) &= \mu(\mathbf{x}) \sum_{\mathbf{e} \in O_2(3)} \mu(\mathbf{x} - \mathbf{e})\,\mathcal{S}_3\bigl((\varphi_c(\mathbf{x} - \mathbf{e}) - \varphi_c(\mathbf{x})) \bmod 512\bigr). \label{eq:mono-field-zi}
+    \Sigma_\mu(\mathbf{x}) &= \mathbf{1}_{12}^{\mathsf{T}}\boldsymbol{\mu}(\mathbf{x}), \label{eq:mono-field-summu} \\
+    \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) &= \mu(\mathbf{x})\,\boldsymbol{\mu}(\mathbf{x})^{\mathsf{T}}\boldsymbol{\mathcal{C}}_{3,c}(\mathbf{x}), \label{eq:mono-field-zr} \\
+    \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) &= \mu(\mathbf{x})\,\boldsymbol{\mu}(\mathbf{x})^{\mathsf{T}}\boldsymbol{\mathcal{S}}_{3,c}(\mathbf{x}). \label{eq:mono-field-zi}
   \end{align}
-  Дефицит чётной голономии $\delta\mathcal{Z}_{\mathrm{real},c}(\mathbf{x})$, ведущий числитель момента $z_{\mathrm{drive},c}(\mathbf{x})$ (где безветвевой знак $\mathrm{sgn}(u) = +1$ при $u \ge 0$ и $-1$ при $u < 0$), сырой знаменатель $D_{\mathrm{raw},c}(\mathbf{x})$ и защищённый вакуумным полом $\varepsilon(3) = 8\,192$ знаменатель импеданса $D_c(\mathbf{x})$ (\texttt{gateDenomOp 3}) имеют вид:
+  Дефицит чётной голономии $\delta\mathcal{Z}_{\mathrm{real},c}(\mathbf{x})$, ведущий числитель момента $z_{\mathrm{drive},c}(\mathbf{x})$ (где безветвевой знак $\mathrm{sgn}(u) = +1$ при $u \ge 0$ и $-1$ при $u < 0$), сырой знаменатель $D_{\mathrm{raw},c}(\mathbf{x})$ и защищённый вакуумным полом $\varepsilon(3) = 8\,192$ знаменатель импеданса $D_c(\mathbf{x})$ имеют вид:
   \begin{align}
     \delta\mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) &= 128\,\mu(\mathbf{x})\,\Sigma_\mu(\mathbf{x}) - \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}), \label{eq:mono-field-deficit} \\
     z_{\mathrm{drive},c}(\mathbf{x}) &= \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) + \mathrm{sgn}\bigl(\mathcal{Z}_{\mathrm{imag},c}(\mathbf{x})\bigr)\,\delta\mathcal{Z}_{\mathrm{real},c}(\mathbf{x}), \label{eq:mono-field-zdrive} \\
@@ -256,9 +257,10 @@
   \end{align}
 \end{enumerate}
 
-\begin{theorem}[Затравочное состояние Каталана $\mathrm{IV}(3) = 263$, первое рождение вихря на такте $t = 2$, три теоремы абляции, бариогенезис $\eta_B$ и первичный нуклеосинтез $Y_p = 45/182$]
+\begin{theorem}[Затравочное состояние $\mathrm{IV}(3) = 263$, первое рождение вихря и бариогенезис]
 \label{thm:mono-first-vortex-birth-iv263}
-На трёхмерной решётке $\mathbb{Z}^3$ под действием оператора эволюции поля $\mathcal{G}_3$~\eqref{eq:mono-iv263-inball}--\eqref{eq:mono-field-step-g3} (\texttt{fieldStepOp 3} в модуле \texttt{lean/MtCarrier/WorldTrajectory.lean}) выполняются следующие законы (\texttt{a15\_\allowbreak iv263\_\allowbreak unique\_\allowbreak 9bit\_\allowbreak catalan\_\allowbreak seed\_\allowbreak decomposition}, \texttt{iv263\_\allowbreak interior\_\allowbreak octant\_\allowbreak silence\_\allowbreak t0}, \texttt{iv263\_\allowbreak flat\_\allowbreak domain\_\allowbreak wall\_\allowbreak asymmetry\_\allowbreak t0}, \texttt{iv263\_\allowbreak central\_\allowbreak k3\_\allowbreak plaquette\_\allowbreak birth\_\allowbreak t0\_\allowbreak t1\_\allowbreak t2}, \texttt{iv263\_\allowbreak full\_\allowbreak 3d\_\allowbreak lattice\_\allowbreak t0\_\allowbreak t1\_\allowbreak t2\_\allowbreak census}, \texttt{t2\_\allowbreak vortex\_\allowbreak loop\_\allowbreak census\_\allowbreak and\_\allowbreak eta\_\allowbreak b\_\allowbreak rational}):
+\lean{a15_iv263_unique_9bit_catalan_seed_decomposition, iv263_interior_octant_silence_t0, iv263_flat_domain_wall_asymmetry_t0, iv263_central_k3_plaquette_birth_t0_t1_t2, iv263_full_3d_lattice_t0_t1_t2_census, t2_vortex_loop_census_and_eta_b_rational, ablation_heisenberg_threshold_15_breaks_octant_silence, ablation_tdiv_destroys_domain_wall_chiral_asymmetry, ablation_no_denom_guard_corrupts_t2_vortex_pair}
+На трёхмерной решётке $\mathbb{Z}^3$ под действием оператора эволюции поля $\mathcal{G}_3$~\eqref{eq:mono-iv263-inball}--\eqref{eq:mono-field-step-g3} выполняются следующие законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Единственное 9-битное затравочное число Каталана $\mathrm{IV}(3) = 263$ при $t = 0$:}
   сумма противофазного потолка $\Phi_{\mathrm{Pauli}}(3) = 256$ и числа октантов $|{\triangle}(3)| = 8$ за вычетом вакуумного кванта центра $\mu_{\mathrm{vac}}(3) = 1$ определяет простое 9-битное затравочное число
@@ -273,7 +275,7 @@
     \label{eq:mono-domain-wall-chiral}
     \Phi_{\mathrm{field}}^{(0)}(0, 2, 2) + \Phi_{\mathrm{field}}^{(0)}(-1, 2, 2) \;=\; 76 + (-77) \;=\; -1 \;\ne\; 0.
   \end{equation}
-  Три теоремы абляции (\texttt{ablation\_\allowbreak heisenberg\_\allowbreak threshold\_\allowbreak 15\_\allowbreak breaks\_\allowbreak octant\_\allowbreak silence}, \texttt{ablation\_\allowbreak tdiv\_\allowbreak destroys\_\allowbreak domain\_\allowbreak wall\_\allowbreak chiral\_\allowbreak asymmetry}, \texttt{ablation\_\allowbreak no\_\allowbreak denom\_\allowbreak guard\_\allowbreak corrupts\_\allowbreak t2\_\allowbreak vortex\_\allowbreak pair}) доказывают, что: (а)~снижение порога дискретности с $41$ до $15$ пропускает $\Phi_{\mathrm{raw},0}(2,2,2) = 15$ и разрушает тишину внутри октантов; (б)~замена \texttt{fdiv} на усечение к нулю \texttt{tdiv} заменяет $-77$ на $-76$, обнуляет сумму~\eqref{eq:mono-domain-wall-chiral} и уничтожает киральную асимметрию; (в)~удаление защиты вакуумного пола $\varepsilon(3) = 8\,192$ в~\eqref{eq:mono-field-dguard} приводит на такте $t = 1$ в узле $(-2, -1, -1)$ к делению на отрицательный сырой знаменатель $D_{\mathrm{raw},0}(-2,-1,-1) = -113\,826 < 0$ и разрушает рождение вихревой пары.
+  Три теоремы абляции доказывают, что: (а)~снижение порога дискретности с $41$ до $15$ пропускает $\Phi_{\mathrm{raw},0}(2,2,2) = 15$ и разрушает тишину внутри октантов; (б)~замена \texttt{fdiv} на усечение к нулю \texttt{tdiv} заменяет $-77$ на $-76$, обнуляет сумму~\eqref{eq:mono-domain-wall-chiral} и уничтожает киральную асимметрию; (в)~удаление защиты вакуумного пола $\varepsilon(3) = 8\,192$ в~\eqref{eq:mono-field-dguard} приводит на такте $t = 1$ в узле $(-2, -1, -1)$ к делению на отрицательный сырой знаменатель $D_{\mathrm{raw},0}(-2,-1,-1) = -113\,826 < 0$ и разрушает рождение вихревой пары.
 \item \textbf{Первое рождение вихревого плакета $K_3$ на такте $t = 2$, перепись $86$ вихревых плакетов, бариогенезис $\eta_B$ и первичный нуклеосинтез (BBN):}
   на центральном трёхоктантном плакете с вершинами $A=(-1,-1,0)$, $B=(-1,-1,1)$, $C=(-1,0,1)$, $D=(-1,0,0)$ вихревое число обмотки равно нулю на тактах $t = 0$ и $t = 1$, а на втором такте $\Psi^{(2)} = \mathcal{G}_3^{[2]}(\mathrm{IV}(3))$ скачок смены ветви рождает первый единичный квантовый вихрь:
   \begin{align}
@@ -282,7 +284,7 @@
     w_{xy}^{(2)}(-1,-1,0) &= +1, \qquad
     \mathcal{B}_{xy}^{(2)}(-1,-1,0) \;=\; 512. \label{eq:mono-first-vortex-t2}
   \end{align}
-  Полная трёхмерная перепись решётки на такте $t = 2$ (\texttt{runFull3DCensusIV263 3}) фиксирует рождение $2 N_\varphi(3) = 26$ вихревых плакетов в плоскости $xy$, $2 N_\varphi(3) = 26$ в плоскости $yz$ и $2 N_\varphi(3) + |{\triangle}(3)| = 26 + 8 = 34$ в плоскости $xz$ --- суммарно
+  Полная трёхмерная перепись решётки на такте $t = 2$ фиксирует рождение $2 N_\varphi(3) = 26$ вихревых плакетов в плоскости $xy$, $2 N_\varphi(3) = 26$ в плоскости $yz$ и $2 N_\varphi(3) + |{\triangle}(3)| = 26 + 8 = 34$ в плоскости $xz$ --- суммарно
   \begin{equation}
     \label{eq:mono-t2-86-plaquettes}
     N_{\mathrm{vortex}}^{(t=2)}(3) \;=\; 26 + 26 + 34 \;=\; 86 \;=\; |\square(3)|\,N_\varphi(3) + |{\triangle}(3)| \;=\; Z(\mathrm{Rn})
@@ -311,7 +313,7 @@
     D_0(2,2,2) \;=\; 204\,152 + 128\cdot 169 + 8\,192 \;=\; 233\,976, \\
     \Phi_{\mathrm{raw},0}(2,2,2) &= \left\lfloor \frac{64 \times 55\,432}{233\,976} \right\rfloor \;=\; \left\lfloor \frac{3\,547\,648}{233\,976} \right\rfloor \;=\; +15.
   \end{align*}
-  Поскольку абсолютная величина $|\Phi_{\mathrm{raw},0}(2,2,2)| = 15 < 41 = \Delta\varphi_{\mathrm{disc}}(3)$, пороговый фильтр~\eqref{eq:mono-field-philane} обращает шаг ворот в нуль: $\Phi_{\mathrm{field}}^{(0)}(2,2,2) = 0$. Если же снизить порог дискретности до $15 = N_\varphi(3) + 2$ (\texttt{ablation\_\allowbreak heisenberg\_\allowbreak threshold\_\allowbreak 15\_\allowbreak breaks\_\allowbreak octant\_\allowbreak silence}), то $15 \ge 15$ проходит фильтр и нарушает покой внутри октанта.
+  Поскольку абсолютная величина $|\Phi_{\mathrm{raw},0}(2,2,2)| = 15 < 41 = \Delta\varphi_{\mathrm{disc}}(3)$, пороговый фильтр~\eqref{eq:mono-field-philane} обращает шаг ворот в нуль: $\Phi_{\mathrm{field}}^{(0)}(2,2,2) = 0$. Если же снизить порог дискретности до $15 = N_\varphi(3) + 2$, то $15 \ge 15$ проходит фильтр и нарушает покой внутри октанта.
 \item \emph{Киральный храповик доменной стенки в паре $(0, 2, 2)$ и $(-1, 2, 2)$ на такте $t = 0$ и Абляция~2:}
   при переходе через плоскость $z = 0 \leftrightarrow z = -1$ знак координаты~$z$ меняется, переводя октант $\mathrm{oct}(0,2,2) = 7$ ($b_1 = 1$) в октант $\mathrm{oct}(-1,2,2) = 3$ ($b_1 = 0$):
   \begin{align*}
@@ -327,7 +329,7 @@
     \Phi_{\mathrm{field}}^{(0)}(0,2,2) &= \left\lfloor \frac{+12\,524\,928}{164\,686} \right\rfloor \;=\; +76, \\
     \Phi_{\mathrm{field}}^{(0)}(-1,2,2) &= \left\lfloor \frac{-12\,524\,928}{164\,686} \right\rfloor \;=\; -77,
   \end{align*}
-  откуда $\Phi_{\mathrm{field}}^{(0)}(0,2,2) + \Phi_{\mathrm{field}}^{(0)}(-1,2,2) = 76 - 77 = -1 \ne 0$. При замене \texttt{fdiv} на усечение к нулю \texttt{tdiv} (\texttt{ablation\_\allowbreak tdiv\_\allowbreak destroys\_\allowbreak domain\_\allowbreak wall\_\allowbreak chiral\_\allowbreak asymmetry}) отрицательное частное становится равным $-76$, и киральная сумма обращается в $76 + (-76) = 0$.
+  откуда $\Phi_{\mathrm{field}}^{(0)}(0,2,2) + \Phi_{\mathrm{field}}^{(0)}(-1,2,2) = 76 - 77 = -1 \ne 0$. При замене \texttt{fdiv} на усечение к нулю \texttt{tdiv} отрицательное частное становится равным $-76$, и киральная сумма обращается в $76 + (-76) = 0$.
 \item \emph{Защита знаменателя в узле $(-2, -1, -1)$ на такте $t = 1$ (Абляция~3):}
   на такте $t = 1$ в узле $(-2,-1,-1)$ ($\mu = 13$, $\varphi_0^{(1)} = 239$) противофазная интерференция даёт $\mathcal{Z}_{\mathrm{real},0} = -143\,650$ и $\mathcal{Z}_{\mathrm{imag},0} = -57\,460$, вследствие чего сырой знаменатель~\eqref{eq:mono-field-draw} становится отрицательным:
   \[
@@ -380,14 +382,14 @@ $(-2,-1,-1)$, $t=1$ (дор.\ 0) & $13,\ 239$ & $-143\,650$ & $-57\,460$ & $-460
 }
 \end{table}
 
-\section{Симплициальное разложение Пуанкаре--Хегора и структурные пороги носителя при \texorpdfstring{$d = 3$}{d = 3}}
+\section{Разложение Хегора и структурные пороги носителя при \texorpdfstring{$d = 3$}{d = 3}}
 
 В односвязном трёхмерном причинном ядре кубооктаэдра $\mathcal{C}_{13}$ внутренний объём ($k = 3$) ограничен двумерной сферой кубооктаэдра $O_2(3)$ ($k = 2$). Эйлерова характеристика гладкой плоской проективной кривой степени $k$ удовлетворяет тождеству
 \begin{equation}
   \label{eq:mono-euler-curve-k}
   \chi(\mathcal{C}_k) \;=\; 2 - 2g(k) \;=\; 2 - (k - 1)(k - 2) \;\equiv\; k(3 - k),
 \end{equation}
-обращаясь в нуль при $k = d = 3$ в точном соответствии с симплициальным разложением Пуанкаре--Хегора односвязной 3-сферы $S^3 = \mathcal{C}_{13}^{(+)}\cup_{O_2(3)}\mathcal{C}_{13}^{(-)}$ ($\chi(\mathcal{C}_{13}) = +1$, $\chi(O_2(3)) = +2 = \chi(\mathcal{C}_2)$, $\chi(S^3) = 1 + 1 - 2 = 0 = \chi(\mathcal{C}_3)$). Отдельное развитие чистой проективной математики, порождённой этим носителем (башни аппроксимантов Паде--$\mathrm{SL}_2(\mathbb{Z})$, трёхшахтные планетарные дифференциалы и многовинтовые каскады), вынесено в самостоятельную математическую монографию \textbf{Книга~5}.
+обращаясь в нуль при $k = d = 3$ в точном соответствии с разложением Хегора односвязной 3-сферы $S^3 = \mathcal{C}_{13}^{(+)}\cup_{O_2(3)}\mathcal{C}_{13}^{(-)}$ ($\chi(\mathcal{C}_{13}) = +1$, $\chi(O_2(3)) = +2 = \chi(\mathcal{C}_2)$, $\chi(S^3) = 1 + 1 - 2 = 0 = \chi(\mathcal{C}_3)$). Отдельное развитие чистой проективной математики, порождённой этим носителем (башни аппроксимантов Паде, трёхшахтные планетарные дифференциалы и многовинтовые каскады), вынесено в самостоятельную математическую монографию \textbf{Книга~V}.
 
 \section{Полевой Лагранжиан \texorpdfstring{$\mathcal{L}_{\mathrm{world}}$}{L\_world}, Гамильтониан \texorpdfstring{$\mathcal{H}_{\mathrm{world}}$}{H\_world}, 13-узловое разложение знаменателя \texorpdfstring{$\mathcal{C}_{13}$}{C13} и тетраэдральное действие Верле}
 \label{sec:mono-world-lagrangian-hamiltonian}
@@ -398,7 +400,7 @@ $(-2,-1,-1)$, $t=1$ (дор.\ 0) & $13,\ 239$ & $-143\,650$ & $-57\,460$ & $-460
   \mathcal{U}_{\mathrm{grad},c}(\Psi)(\mathbf{x}) &:= 128\,M(\mathbf{x})\,\Sigma_\mu(\mathbf{x}) - \mathcal{Z}_{\mathrm{real},c}(\Psi)(\mathbf{x}). \label{eq:mono-field-spatial-potential}
 \end{align}
 
-\begin{theorem}[Полевой Лагранжиан $\mathcal{L}_{\mathrm{world}}$, Гамильтониан $\mathcal{H}_{\mathrm{world}}$, 13-узловая звезда $\mathcal{C}_{13} = \{\mathbf{0}\}\cup O_2(3)$, баланс потенциала и знаменателя вдоль мировой линии и тетраэдральное действие Верле]
+\begin{theorem}[Полевые плотности Лагранжиана и Гамильтониана и тетраэдральное действие]
 \label{thm:mono-world-lagrangian-hamiltonian}
 \lean{tetrahedral_action_sum_exact, world_field_lagrangian_hamiltonian_and_worldline_denom_balance_operator}
 \leanok
