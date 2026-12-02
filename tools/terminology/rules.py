@@ -205,6 +205,27 @@ class GlossarySymbolExistenceRule:
         return []
 
 
+class InlineListReadabilityRule:
+    """Forbids inline numbered lists `(1)~..., (2)~...` packed into a paragraph instead of `\\begin{enumerate}`."""
+
+    def evaluate(
+        self,
+        candidate: TermCandidate,
+        resolver: WikidataAuthorityResolver,
+    ) -> list[LintIssue]:
+        del resolver
+        if candidate.kind != "inline_list":
+            return []
+        return [
+            LintIssue(
+                file=candidate.file,
+                line=candidate.line,
+                code="INLINE-LIST-FORBIDDEN",
+                message=f"Inline numbered list '{candidate.text}...' is forbidden in prose. Use a structured \\begin{{enumerate}}...\\end{{enumerate}} block.",
+            )
+        ]
+
+
 def default_rules() -> list[TerminologyRule]:
     return [
         HyphenatedEponymRule(),
@@ -212,5 +233,6 @@ def default_rules() -> list[TerminologyRule]:
         TheoremHeaderHygieneRule(),
         ProseCodeLeakRule(),
         InlineMathReadabilityRule(),
+        InlineListReadabilityRule(),
         GlossarySymbolExistenceRule(),
     ]

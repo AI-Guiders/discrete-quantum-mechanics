@@ -79,6 +79,9 @@ INLINE_MATH_RE = re.compile(r"(?<!\$)\$(?!\$)([^$\n]+)\$(?!\$)")
 # 6. Glossary symbol reference \gls{...}
 GLS_SYMBOL_RE = re.compile(r"\\gls\{([^}]+)\}")
 
+# 7. Inline communal-apartment numbered lists in prose: `(1)~... (2)~...` or lines starting with `(1)~`
+INLINE_LIST_RE = re.compile(r"(?:\(1\)\s*~.*?\(2\)\s*~)|(?:\(i\)\s*~.*?\(ii\)\s*~)|^\s*\([1-9ivx]+\)\s*~")
+
 SKIP_MATH_ENVS = {
     "equation",
     "equation*",
@@ -203,6 +206,16 @@ def extract_candidates(path: Path) -> list[TermCandidate]:
                             line=lineno,
                             kind="inline_math",
                             text=math_expr,
+                        )
+                    )
+                m_list = INLINE_LIST_RE.search(line)
+                if m_list:
+                    candidates.append(
+                        TermCandidate(
+                            file=path,
+                            line=lineno,
+                            kind="inline_list",
+                            text=m_list.group(0)[:60].strip(),
                         )
                     )
 
