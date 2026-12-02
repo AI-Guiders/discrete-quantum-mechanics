@@ -10,10 +10,28 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+import pymorphy3
+
 from .models import TermCandidate
+
+_MORPH = pymorphy3.MorphAnalyzer()
 
 # 1. Hyphenated multi-surname eponyms in LaTeX (e.g. Коши--Римана, Оккама--Мальцева)
 HYPHEN_EPONYM_RE = re.compile(r"\b([А-ЯЁA-Z][а-яёa-z]{2,}(?:--[А-ЯЁA-Z][а-яёa-z]{2,})+)\b")
+
+
+def is_russian_noun_headword(word: str) -> bool:
+    """Return True if `word` parses as a Russian common noun (NOUN) via `pymorphy3` (not a preposition/conjunction/pronoun)."""
+    low = word.lower().strip()
+    if len(low) < 3:
+        return False
+    parses = _MORPH.parse(low)
+    if not parses:
+        return False
+    top = parses[0]
+    if top.tag.POS in {"PREP", "CONJ", "PRCL", "NPRO", "VERB", "INFN", "GRND", "ADVB", "PRED"}:
+        return False
+    return any("NOUN" in p.tag and "Name" not in p.tag and "Surn" not in p.tag and "Geox" not in p.tag for p in parses[:2])
 
 # 2. Named scientific constructs: "<Headword> <CapitalizedName(--CapitalizedName)*>"
 NAMED_CONSTRUCT_RE = re.compile(
@@ -35,7 +53,17 @@ NAMED_CONSTRUCT_RE = re.compile(
     r"[Оо]пределител[ьяюем]?|"
     r"[Вв]ронскиан[ауеом]?|"
     r"[Пп]роектор[аыуом]?|"
-    r"[Аа]лгебр[аыуеой]"
+    r"[Аа]лгебр[аыуеой]|"
+    r"[Пп]редел[ауеом]?|"
+    r"[Гг]раниц[аыуеой]|"
+    r"[Ээ]ффект[ауеом]?|"
+    r"[Пп]остоянн(?:ая|ой|ую)|"
+    r"[Мм]ногообрази[еяюемй]|"
+    r"[Пп]редставлени[еяюемй]|"
+    r"[Пп]реобразовани[еяюемй]|"
+    r"[Ии]нтеграл[ауеом]?|"
+    r"[Оо]ператор[ауеом]?|"
+    r"[Мм]ер[аыуеой]"
     r")\s+((?:де\s+)?[А-ЯЁ][а-яё]{2,}(?:--[А-ЯЁ][а-яё]{2,})*)"
 )
 
@@ -104,6 +132,22 @@ def extract_candidates(path: Path) -> list[TermCandidate]:
                     eponym=eponym,
                 )
             )
+            # Also extract any preceding Russian common noun headword (<noun> <Surname1--Surname2>) via pymorphy3
+            prefix = line[: m.start()].rstrip()
+            m_head = re.search(r"([А-ЯЁа-яё]{3,})$", prefix)
+            if m_head:
+                hw = m_head.group(1)
+                if is_russian_noun_headword(hw):
+                    candidates.append(
+                        TermCandidate(
+                            file=path,
+                            line=lineno,
+                            kind="named_construct",
+                            text=f"{hw} {eponym}",
+                            headword=hw,
+                            eponym=eponym,
+                        )
+                    )
 
         for m in NAMED_CONSTRUCT_RE.finditer(line):
             headword, eponym = m.group(1), m.group(2)

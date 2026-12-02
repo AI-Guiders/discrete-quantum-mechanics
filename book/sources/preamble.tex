@@ -95,9 +95,17 @@
 
 \setotherlanguage{english}
 
-\setmainfont{Times New Roman}
+\IfFontExistsTF{Times New Roman}{%
+  \setmainfont{Times New Roman}%
+}{%
+  \setmainfont{Liberation Serif}%
+}
 
-\setmonofont{Consolas}[Scale=0.92]
+\IfFontExistsTF{Consolas}{%
+  \setmonofont{Consolas}[Scale=0.92]%
+}{%
+  \setmonofont{Liberation Mono}[Scale=0.92]%
+}
 
 \usepackage[
   backend=biber,
@@ -121,7 +129,7 @@
   linkcolor=blue,
   citecolor=blue,
   urlcolor=blue,
-  pdftitle={Дискретная квантовая механика в двух словах (Fields Not Included)},
+  pdftitle={Дискретная квантовая механика в двух словах (Fields not included)},
   pdfauthor={\bookauthorfullname},
 }
 

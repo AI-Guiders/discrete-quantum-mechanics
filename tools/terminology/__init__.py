@@ -1,5 +1,5 @@
 """
-Modular Anti-Frankenstein Scientific Terminology & Prose Hygiene Package (`tools/terminology/`).
+Modular Scientific Terminology & Prose Hygiene Package (`tools/terminology/`).
 """
 
 from .models import AuthorityMatch, LintIssue, TermCandidate

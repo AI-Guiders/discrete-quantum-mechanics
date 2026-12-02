@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-CLI entrypoint for the modular Anti-Frankenstein Terminology & Prose Hygiene Orchestrator.
+CLI entrypoint for the modular Scientific Terminology & Prose Hygiene Orchestrator.
 """
 
 from __future__ import annotations

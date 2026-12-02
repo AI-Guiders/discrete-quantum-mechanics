@@ -40,7 +40,7 @@ class HyphenatedEponymRule:
             LintIssue(
                 file=candidate.file,
                 line=candidate.line,
-                code="FRANKENSTEIN-EPONYM",
+                code="UNVERIFIED-EPONYM",
                 message=f"Hyphenated eponym '{candidate.text}' not found in Wikidata/Wikipedia.",
                 did_you_mean=tuple(match.did_you_mean),
             )

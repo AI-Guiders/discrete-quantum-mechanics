@@ -27,9 +27,9 @@ jobs:
         with:
           submodules: true
 
-      - name: Install Graphviz & TeX kpsewhich
+      - name: Install Graphviz & XeLaTeX
         run: |
-          sudo apt-get update && sudo apt-get install -y graphviz texlive-base
+          sudo apt-get update && sudo apt-get install -y graphviz texlive-base texlive-xetex texlive-lang-cyrillic texlive-latex-extra texlive-fonts-recommended texlive-pictures lmodern fonts-liberation
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -38,15 +38,15 @@ jobs:
 
       - name: Install leanblueprint & MkDocs Material
         run: |
-          pip install leanblueprint "mkdocs<2.0" "mkdocs-material>=9.5,<10.0" "mkdocs-static-i18n>=1.2,<2.0"
+          pip install pymorphy3 leanblueprint "mkdocs<2.0" "mkdocs-material>=9.5,<10.0" "mkdocs-static-i18n>=1.2,<2.0"
 
-      - name: Run Anti-Frankenstein Terminology & Prose Hygiene Gate
+      - name: Run Scientific Terminology & Prose Hygiene Gate
         run: |
           python tools/check_book_terminology.py books papers
 
-      - name: Build official Lean 4 Blueprints & Dependency Graphs (Books I-V)
+      - name: Build PDF Volumes & official Lean 4 Blueprints (Books I-V)
         run: |
-          python tools/build_leanblueprint.py
+          python tools/build_books.py
 
       - name: Verify strict MkDocs build & Rendered Math/Prose Integrity
         run: |

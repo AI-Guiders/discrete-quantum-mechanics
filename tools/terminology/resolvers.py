@@ -14,41 +14,37 @@ import re
 import time
 from pathlib import Path
 
+import pymorphy3
 import requests
 
 from .models import AuthorityMatch
 
 USER_AGENT = "GuidersOpenScience/1.0 (https://github.com/AI-Guiders/discrete-quantum-mechanics)"
 
-# Normalize inflected Russian headwords to nominative for Wikidata/Wikipedia lookup
-HEADWORD_NOMINATIVE: list[tuple[str, str]] = [
-    ("теорем", "теорема"),
-    ("лемм", "лемма"),
-    ("закон", "закон"),
-    ("уравнени", "уравнение"),
-    ("тождеств", "тождество"),
-    ("неравенств", "неравенство"),
-    ("парадокс", "парадокс"),
-    ("бритв", "бритва"),
-    ("подъём", "подъём"),
-    ("одеял", "одеяло"),
-    ("принцип", "принцип"),
-    ("услови", "условия"),
-    ("формул", "формула"),
-    ("матриц", "матрица"),
-    ("определител", "определитель"),
-    ("вронскиан", "вронскиан"),
-    ("проектор", "проектор"),
-    ("алгебр", "алгебра"),
-]
+_MORPH = pymorphy3.MorphAnalyzer()
 
 
+def normalize_phonetic_ru(text: str) -> str:
+    """Normalize standard Russian transliteration variants (ё->е, э->е, фф->ф, лл->л, тт->т, сс->с)."""
+    return (
+        text.lower()
+        .replace("ё", "е")
+        .replace("э", "е")
+        .replace("фф", "ф")
+        .replace("лл", "л")
+        .replace("тт", "т")
+        .replace("сс", "с")
+    )
 def normalize_headword(head: str) -> str:
-    low = head.lower()
-    for prefix, nom in HEADWORD_NOMINATIVE:
-        if low.startswith(prefix):
-            return nom
-    return low
+    """Normalize any Russian headword to its dictionary nominative lemma (`normal_form`) via `pymorphy3`."""
+    low = head.lower().strip()
+    if not low:
+        return low
+    parses = _MORPH.parse(low)
+    for p in parses:
+        if "NOUN" in p.tag or "ADJF" in p.tag or "PRTF" in p.tag:
+            return p.normal_form.replace("ё", "е") if "ё" not in low else p.normal_form
+    return parses[0].normal_form
 
 
 class WikidataAuthorityResolver:
@@ -128,20 +124,41 @@ class WikidataAuthorityResolver:
         val = items[0].get("mainsnak", {}).get("datavalue", {}).get("value")
         return str(val) if isinstance(val, str) else ""
 
-    def _wikipedia_exact_search(self, query: str, lang: str = "ru") -> list[str]:
+    def _wikipedia_exact_search(self, query: str, lang: str = "ru", require_exact_snippet: bool = True) -> list[str]:
         data = self._get_json(
             f"https://{lang}.wikipedia.org/w/api.php",
             {
                 "action": "query",
                 "list": "search",
                 "srsearch": f'"{query}"',
-                "srlimit": 4,
+                "srprop": "snippet",
+                "srlimit": 5,
                 "format": "json",
             },
         )
-        if isinstance(data, dict):
-            return [item["title"] for item in data.get("query", {}).get("search", [])]
-        return []
+        if not isinstance(data, dict):
+            return []
+        items = data.get("query", {}).get("search", [])
+        if not require_exact_snippet:
+            return [item["title"] for item in items]
+
+        # Normalize query words for exact adjacency check inside title or snippet
+        q_norm = re.sub(r"\s*(?:—|--|-)\s*", " ", normalize_phonetic_ru(query)).strip()
+        q_words = [w for w in q_norm.split() if w]
+        matched_titles: list[str] = []
+        for item in items:
+            title = item.get("title", "")
+            raw_snippet = re.sub(r"<[^>]+>", "", item.get("snippet", ""))
+            combined = re.sub(r"\s*(?:—|--|-)\s*", " ", normalize_phonetic_ru(f"{title} {raw_snippet}"))
+            # Require the exact consecutive word sequence (or inflected stem prefix of the headword + exact eponyms)
+            if len(q_words) >= 2:
+                head_stem = q_words[0][: max(4, len(q_words[0]) - 2)]
+                tail_pat = r"\s+".join(re.escape(w) for w in q_words[1:])
+                if re.search(rf"\b{re.escape(head_stem)}[а-яёa-z]*\s+{tail_pat}\b", combined):
+                    matched_titles.append(title)
+            elif q_norm in combined:
+                matched_titles.append(title)
+        return matched_titles
 
     def _wikipedia_opensearch(self, query: str, lang: str = "ru") -> list[str]:
         data = self._get_json(
@@ -177,6 +194,18 @@ class WikidataAuthorityResolver:
         wd_hits = self._wikidata_search(key, lang=lang)
         if not wd_hits and is_multi_surname:
             wd_hits = self._wikidata_search(key.replace(" — ", "-"), lang=lang)
+        if not wd_hits:
+            degem = key.replace("фф", "ф").replace("лл", "л").replace("тт", "т").replace("сс", "с")
+            if degem != key:
+                wd_hits = self._wikidata_search(degem, lang=lang)
+        if not wd_hits and headword and eponym:
+            # Russian encyclopedias (БРЭ / Математическая энциклопедия) and Wikidata aliases often use
+            # inverted encyclopedia word order: "<Фамилия> <головное слово>" (e.g. "Вудворда – Хофмана правила", "Шрёдингера уравнение")
+            ep_clean = eponym.replace("--", " — ")
+            for ep_var in {ep_clean, ep_clean.replace("фф", "ф").replace("лл", "л").replace("тт", "т").replace("сс", "с")}:
+                wd_hits.extend(self._wikidata_search(f"{ep_var} {normalize_headword(headword)}", lang=lang))
+                if not wd_hits:
+                    wd_hits.extend(self._wikidata_search(ep_var, lang=lang))
 
         for hit in wd_hits:
             qid = hit["id"]
@@ -186,13 +215,19 @@ class WikidataAuthorityResolver:
             aliases_en = [x["value"] for x in ent.get("aliases", {}).get("en", [])]
             all_names = " | ".join([labels.get("ru", ""), labels.get("en", "")] + aliases_ru + aliases_en).lower()
 
-            # Ensure all surname tokens of an eponym actually appear in the matched Wikidata entity
+            # Ensure the headword stem (if present) and all surname tokens of an eponym appear in the matched Wikidata entity
+            all_names_norm = all_names.replace("фф", "ф").replace("лл", "л").replace("тт", "т").replace("сс", "с")
             surname_tokens = [
-                t.lower()
+                t.lower().replace("фф", "ф").replace("лл", "л").replace("тт", "т").replace("сс", "с")
                 for t in re.split(r"--|—|-|\s+", eponym or raw_term)
                 if len(t) > 2 and t.lower() != "де"
             ]
-            if all(tok[:4] in all_names for tok in surname_tokens):
+            head_ok = True
+            if headword:
+                nh = normalize_headword(headword)
+                h_stem = nh[: max(4, len(nh) - 2)]
+                head_ok = h_stem in all_names_norm
+            if head_ok and all(tok[:4] in all_names_norm for tok in surname_tokens):
                 claims = ent.get("claims", {})
                 match = AuthorityMatch(
                     query=key,
@@ -213,13 +248,15 @@ class WikidataAuthorityResolver:
                 self.cache[key] = match
                 return match
 
-        # 2. Try Wikipedia exact phrase search (both " — " and "-")
-        wiki_titles = self._wikipedia_exact_search(key, lang=lang)
+        # 2. Try Wikipedia exact phrase search (both " — " and "-"), verifying exact phrase adjacency in title/snippet
+        wiki_titles = self._wikipedia_exact_search(key, lang=lang, require_exact_snippet=True)
         if not wiki_titles and " — " in key:
-            wiki_titles = self._wikipedia_exact_search(key.replace(" — ", "-"), lang=lang)
-        if not wiki_titles and not is_multi_surname:
-            # For single-surname constructs ("формуле Ньютона" -> "формула Ньютона"), also try opensearch
-            wiki_titles = self._wikipedia_opensearch(key, lang=lang)
+            wiki_titles = self._wikipedia_exact_search(key.replace(" — ", "-"), lang=lang, require_exact_snippet=True)
+        if not wiki_titles and headword and eponym:
+            # Also try the un-normalized inflected phrase from the text (e.g. "соотношения Коши — Римана", "функционала Эйнштейна — Гильберта")
+            raw_phrase = f"{headword.lower()} {eponym.replace('--', ' — ')}"
+            if raw_phrase != key.lower():
+                wiki_titles = self._wikipedia_exact_search(raw_phrase, lang=lang, require_exact_snippet=True)
 
         if wiki_titles:
             match = AuthorityMatch(

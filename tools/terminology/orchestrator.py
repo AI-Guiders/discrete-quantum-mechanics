@@ -57,7 +57,7 @@ class TerminologyOrchestrator:
 
 def run_cli(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Anti-Frankenstein scientific terminology & prose hygiene orchestrator (Wikidata + Wikipedia)."
+        description="Scientific terminology & prose hygiene orchestrator (Wikidata + Wikipedia)."
     )
     parser.add_argument(
         "paths",
@@ -80,9 +80,9 @@ def run_cli(argv: list[str] | None = None) -> int:
         for issue in issues:
             print(issue.format())
         print(
-            f"\n[ANTI-FRANKENSTEIN GATE FAILED] {len(issues)} issue(s) found across {len(files)} file(s)."
+            f"\n[TERMINOLOGY & PROSE GATE FAILED] {len(issues)} issue(s) found across {len(files)} file(s)."
         )
         return 1
 
-    print(f"[ANTI-FRANKENSTEIN GATE PASSED] 0 issues across {len(files)} file(s).")
+    print(f"[TERMINOLOGY & PROSE GATE PASSED] 0 issues across {len(files)} file(s).")
     return 0
