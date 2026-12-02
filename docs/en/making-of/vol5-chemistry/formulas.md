@@ -1,6 +1,6 @@
 # Указатель формул
 
-Полный указатель всех **29** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
+Полный указатель всех **31** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
 
 ## [От кубооктаэдра ГЦК к атому, экранированию и ковалентной связи](ch01.md)
 
@@ -41,7 +41,7 @@ $$
 **[(4)](ch01.md#eq:chem-island-of-stability-184)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-island-of-stability-184`
 
 $$
-N_{\mathrm{island}} = M_{\mathrm{magic}}^{(\mathrm{high})}(N_{\mathrm{hier}} ) = \frac{N_{\mathrm{hier}} \bigl(N_{\mathrm{hier}} ^2 + d_{\mathrm{out}}(E)\bigr)}{d} = \frac{8(64 + 5)}{3} = 184, \tag{4}
+N_{\mathrm{island}} = M_{\mathrm{magic}}^{(\mathrm{high})}( N_{\mathrm{hier}} ) = \frac{ N_{\mathrm{hier}} \bigl( N_{\mathrm{hier}} ^2 + d_{\mathrm{out}}(E)\bigr)}{d} = \frac{8(64 + 5)}{3} = 184, \tag{4}
 $$
 
 ---
@@ -52,7 +52,7 @@ $$
 \begin{aligned}
     Z_{\max}^{\mathrm{stable}} &= (d-1)\Delta\varphi_{\mathrm{disc}} = 82,\qquad
     N_{\max}^{\mathrm{stable}} = (d-1)N_{\mathrm{HB}} = 126,\\
-    A_{\max}^{\mathrm{stable}} &= Z_{\max}^{\mathrm{stable}} + N_{\max}^{\mathrm{stable}} = (d-1)N_{\mathrm{hier}} N_\varphi = 208
+    A_{\max}^{\mathrm{stable}} &= Z_{\max}^{\mathrm{stable}} + N_{\max}^{\mathrm{stable}} = (d-1) N_{\mathrm{hier}} N_\varphi = 208
   \end{aligned} \tag{5}
 $$
 
@@ -63,7 +63,7 @@ $$
 $$
 \begin{aligned}
     \Delta Z_{\mathrm{rem}} &= Z_{\mathrm{point}}^{\mathrm{EM}} - Z_{\mathrm{noble}}(7) = 137 - 118 = 19\\
-    &= N_\varphi + |\square| = N_{12} + d_{\mathrm{out}}(V) = \underbrace{2}_{C_0(V)} + \underbrace{14}_{C_3(\triangle)} + \underbrace{3}_{d(\square)}\ \text{элементов}:
+    &= N_\varphi + |\square| =  N_{12} + d_{\mathrm{out}}(V) = \underbrace{2}_{C_0(V)} + \underbrace{14}_{C_3(\triangle)} + \underbrace{3}_{d(\square)}\ \text{элементов}:
   \end{aligned} \tag{6}
 $$
 
@@ -81,8 +81,8 @@ $$
 
 $$
 \begin{aligned}
-    E(k-1 \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{in}}(x) = N_{12} \,\bigl(k^d - (k-1)^d\bigr) = 12(3k^2 - 3k + 1),\\
-    E(k \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{same}}(x) = d_{\mathrm{in}}(\square)\,N_{12} \,k^2 = 48k^2.
+    E(k-1 \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{in}}(x) =  N_{12} \,\bigl(k^d - (k-1)^d\bigr) = 12(3k^2 - 3k + 1),\\
+    E(k \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{same}}(x) = d_{\mathrm{in}}(\square)\, N_{12} \,k^2 = 48k^2.
   \end{aligned} \tag{8}
 $$
 
@@ -100,8 +100,8 @@ $$
 
 $$
 \begin{aligned}
-    D_{k,k} &= \sqrt{\frac{N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k)}},\qquad
-    D_{k,k-1} = -\sqrt{\frac{N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k-1)}},\\
+    D_{k,k} &= \sqrt{\frac{ N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k)}},\qquad
+    D_{k,k-1} = -\sqrt{\frac{ N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k-1)}},\\
     \mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(Z) &=
     \begin{pmatrix}
       I - Z\alpha_{\mathrm{fs}}\,G_{\mathrm{FCC}} & D^\dagger \\
@@ -128,8 +128,8 @@ $$
 
 $$
 r_{\mathrm{cov}}(Z)
-  = \left(d - \frac{2Z}{N_\varphi}\right)\kappa \,a_0
-  = \frac{39 - 2Z}{13}\,\kappa \,a_0,
+  = \left(d - \frac{2Z}{N_\varphi}\right) \kappa \,a_0
+  = \frac{39 - 2Z}{13}\, \kappa \,a_0,
   \qquad Z\in\{4,5,6,7,8,9\}. \tag{12}
 $$
 
@@ -138,7 +138,7 @@ $$
 **[(13)](ch02.md#eq:chem-multiple-bond-radius)** · §2.2 — *Линейный закон ковалентных радиусов второго периода и длина пептидной связи* · `eq:chem-multiple-bond-radius`
 
 $$
-r_{\mathrm{cov}}^{(b)}(Z) = \kappa _{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
+r_{\mathrm{cov}}^{(b)}(Z) =  \kappa _{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
   \qquad b\in\bigl\{1,\ \tfrac{3}{2},\ 2,\ 3\bigr\}. \tag{13}
 $$
 
@@ -148,8 +148,8 @@ $$
 
 $$
 r_{\mathrm{cov}}^{(n=3)}(Z_3)
-  = r_{\mathrm{cov}}^{(n=2)}(Z_3-N_{\mathrm{hier}} ) + \frac{N_{12} }{N_\varphi}\,\kappa \,a_0
-  = \frac{39 - 2(Z_3-N_{\mathrm{hier}} ) + N_{12} }{N_\varphi}\,\kappa \,a_0,
+  = r_{\mathrm{cov}}^{(n=2)}(Z_3- N_{\mathrm{hier}} ) + \frac{ N_{12} }{N_\varphi}\, \kappa \,a_0
+  = \frac{39 - 2(Z_3- N_{\mathrm{hier}} ) +  N_{12} }{N_\varphi}\, \kappa \,a_0,
   \qquad Z_3\in\{14,15,16\}. \tag{14}
 $$
 
@@ -185,8 +185,8 @@ $$
 
 $$
 E_{\mathrm{HB}}
-  = \frac{D_0(\text{H}_2)}{\kappa ^2 N_{\mathrm{shell}}(2)}
-  = \frac{BE_H}{d\,\kappa ^2 N_{\mathrm{shell}}(2)}
+  = \frac{D_0(\text{H}_2)}{ \kappa ^2 N_{\mathrm{shell}}(2)}
+  = \frac{BE_H}{d\, \kappa ^2 N_{\mathrm{shell}}(2)}
   = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
   \approx 0{,}2160\ \mathrm{эВ}
   \approx 20{,}84\ \frac{\mathrm{кДж}}{\mathrm{моль}} \tag{17}
@@ -197,7 +197,7 @@ $$
 **[(18)](ch03.md#eq:chem-hard-soft-hierarchy-12)** · §3.1 — *Изоэнергетический резонанс кислорода и водорода и квант водородной связи* · `eq:chem-hard-soft-hierarchy-12`
 
 $$
-\frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \;\ge\; N_{12} = 12. \tag{18}
+\frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \;\ge\;  N_{12} = 12. \tag{18}
 $$
 
 ---
@@ -205,7 +205,7 @@ $$
 **[(19)](ch03.md#eq:chem-universal-mobility-window)** · §3.1 — *Изоэнергетический резонанс кислорода и водорода и квант водородной связи* · `eq:chem-universal-mobility-window`
 
 $$
-\frac{1}{\lfloorB_V \rfloor} = \frac{1}{9}
+\frac{1}{\lfloor B_V \rfloor} = \frac{1}{9}
     \;\le\; \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}}
     \;\le\; \frac{d_{\mathrm{in}}(\square)}{d^3} = \frac{4}{27}. \tag{19}
 $$
@@ -248,67 +248,94 @@ $$
 **[(22)](ch05.md#eq:expanded-uncertainty)** · §5.2 — *Прямые измерения* · `eq:expanded-uncertainty`
 
 $$
-U(x) = k\,u(x),\qquad k\approx 2 \tag{22}
+U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{22}
 $$
 
 ---
 
-**[(23)](ch05.md#eq:gum-linear)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(23)](ch05.md#eq:indirect-func-def)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
 
 $$
-u^2(y) = \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{23}
+y \;=\; f(x_1, \dots, x_n) \tag{23}
 $$
 
 ---
 
-**[(24)](ch05.md#eq:gum-relative)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(24)](ch05.md#eq:gum-linear)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+
+$$
+u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
+  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{24}
+$$
+
+---
+
+**[(25)](ch05.md#eq:gum-relative)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \approx \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{24}
+  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{25}
 $$
 
 ---
 
-**[(25)](ch05.md#eq:para-ps-tau)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(26)](ch05.md#eq:para-ps-tau)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
 
 $$
-\tau = \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{25}
+\tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{26}
 $$
+
+*где:*
+
+- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+
+- $m_e$ — масса покоя электрона `[кг]`
+
+- $c$ — скорость света в вакууме `[м/с]`
+
+- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
-**[(26)](ch05.md#eq:tau-relative-unc)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(27)](ch05.md#eq:tau-relative-unc)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
-  \approx \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{26}
+  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{27}
 $$
 
 ---
 
-**[(27)](ch05.md#eq:student-ci)** · §5.4 — *Выборка, стандартная ошибка и Стьюдент* · `eq:student-ci`
+**[(28)](ch05.md#eq:student-ci)** · §5.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
 
 $$
-\bar x \pm t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}, \tag{27}
-$$
-
----
-
-**[(28)](ch05.md#eq:combined-unc)** · §5.5 — *Сравнение с эталоном* · `eq:combined-unc`
-
-$$
-u_{\mathrm{comb}} = \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{28}
+\bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{28}
 $$
 
 ---
 
-**[(29)](ch05.md#eq:en-score)** · §5.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(29)](ch05.md#eq:combined-unc)** · §5.5 — *Сравнение с эталоном* · `eq:combined-unc`
 
 $$
-E_n = \frac{|y_{\mathrm{mod}}-y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{29}
+u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{29}
+$$
+
+---
+
+**[(30)](ch05.md#eq:en-score)** · §5.5 — *Сравнение с эталоном* · `eq:en-score`
+
+$$
+E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{30}
+$$
+
+---
+
+**[(31)](ch05.md#eq:chi2-cov-metric)** · §5.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+
+$$
+\chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
+  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{31}
 $$
 
 ---

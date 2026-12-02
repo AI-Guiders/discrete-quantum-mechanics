@@ -2,12 +2,13 @@
 
 Complete index of all **38** numbered equations in this volume (`Index -> Context -> Formula`). Click any equation number to jump directly to its derivation in the text.
 
-## [Discrete Rotator $\mathbb{Z}_{4Q}$, Matrix Algebra $M_n(\mathbb{Q}(i,\sqrt{d-1}))$, and Division-Free Calculus](ch02.md)
+## [Discrete Rotator on $\mathbb{Z}_{4Q}$, Matrix Algebra over $\mathbb{Q}(i,\sqrt{d-1})$, and Division-Free Calculus](ch02.md)
 
 **[(1)](ch02.md#eq:math-rotator-quarter-shift)** · §2.1 — *Euler Character on the $L^1$-Diamond, Constant Wronskian, and Weierstrass Parameterization* · `eq:math-rotator-quarter-shift`
 
 $$
-\mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}. \tag{1}
+\mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}, \qquad
+  J \;=\; \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 \;=\; -I_2. \tag{1}
 $$
 
 ---
@@ -51,7 +52,7 @@ $$
 
 ---
 
-**[(6)](ch02.md#eq:math-quot-numer-tower)** · §2.2 — *Quotient Derivative Tower $D^n(f/g)$, Multidimensional Simpson Cubature, and de Rham Cohomology* · `eq:math-quot-numer-tower, eq:math-quot-denom-tower`
+**[(6)](ch02.md#eq:math-quot-numer-tower)** · §2.2 — *Quotient Derivative Tower, Multidimensional Simpson Cubature, and de Rham Cohomology* · `eq:math-quot-numer-tower, eq:math-quot-denom-tower`
 
 $$
 \begin{aligned}
@@ -62,7 +63,7 @@ $$
 
 ---
 
-**[(7)](ch02.md#eq:math-simpson-weights-d)** · §2.2 — *Quotient Derivative Tower $D^n(f/g)$, Multidimensional Simpson Cubature, and de Rham Cohomology* · `eq:math-simpson-weights-d`
+**[(7)](ch02.md#eq:math-simpson-weights-d)** · §2.2 — *Quotient Derivative Tower, Multidimensional Simpson Cubature, and de Rham Cohomology* · `eq:math-simpson-weights-d`
 
 $$
 \bigl(|Z_{-1}(d)|,\; |Z_0(d)| + w_0(d),\; |Z_{+1}(d)|\bigr) \;\equiv\; 2(d-1)\times(1,\; 4,\; 1), \tag{7}
@@ -70,17 +71,17 @@ $$
 
 ---
 
-**[(8)](ch02.md#eq:math-atan-acot-l1)** · §2.3 — *Polar-Cartesian Bijection $(M,\varphi)\leftrightarrow(X,Y)$ and Hyperbolic Parameterization* · `eq:math-atan-acot-l1`
+**[(8)](ch02.md#eq:math-atan-acot-l1)** · §2.3 — *Polar-Cartesian Bijection and Hyperbolic Parameterization* · `eq:math-atan-acot-l1`
 
 $$
 M \;=\; \frac{\|\mathbf{x}\|_1}{Q}, \qquad
     \operatorname{atan}_{L^1}(Y, X) \;:=\; \frac{Q\,Y}{\|\mathbf{x}\|_1} \;\equiv\; \varphi, \qquad
-    \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi, \tag{8}
+    \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi. \tag{8}
 $$
 
 ---
 
-**[(9)](ch02.md#eq:math-gudermann-hyperbolic-triple)** · §2.3 — *Polar-Cartesian Bijection $(M,\varphi)\leftrightarrow(X,Y)$ and Hyperbolic Parameterization* · `eq:math-gudermann-hyperbolic-triple`
+**[(9)](ch02.md#eq:math-gudermann-hyperbolic-triple)** · §2.3 — *Polar-Cartesian Bijection and Hyperbolic Parameterization* · `eq:math-gudermann-hyperbolic-triple`
 
 $$
 \mathcal{Ch}_Q(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 + \mathcal{S}_Q(\varphi)^2, \qquad
@@ -90,7 +91,7 @@ $$
 
 ---
 
-**[(10)](ch02.md#eq:math-minkowski-hyperbola-id)** · §2.3 — *Polar-Cartesian Bijection $(M,\varphi)\leftrightarrow(X,Y)$ and Hyperbolic Parameterization* · `eq:math-minkowski-hyperbola-id, eq:math-hyperbolic-lightcone-const`
+**[(10)](ch02.md#eq:math-minkowski-hyperbola-id)** · §2.3 — *Polar-Cartesian Bijection and Hyperbolic Parameterization* · `eq:math-minkowski-hyperbola-id, eq:math-hyperbolic-lightcone-const`
 
 $$
 \begin{aligned}
@@ -100,7 +101,7 @@ $$
 
 ---
 
-**[(11)](ch02.md#eq:math-invhyp-factorization)** · §2.3 — *Polar-Cartesian Bijection $(M,\varphi)\leftrightarrow(X,Y)$ and Hyperbolic Parameterization* · `eq:math-invhyp-factorization`
+**[(11)](ch02.md#eq:math-invhyp-factorization)** · §2.3 — *Polar-Cartesian Bijection and Hyperbolic Parameterization* · `eq:math-invhyp-factorization`
 
 $$
 \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \;\equiv\; 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr), \tag{11}
@@ -108,7 +109,7 @@ $$
 
 ---
 
-**[(12)](ch02.md#eq:math-invhyp-exact)** · §2.3 — *Polar-Cartesian Bijection $(M,\varphi)\leftrightarrow(X,Y)$ and Hyperbolic Parameterization* · `eq:math-invhyp-exact`
+**[(12)](ch02.md#eq:math-invhyp-exact)** · §2.3 — *Polar-Cartesian Bijection and Hyperbolic Parameterization* · `eq:math-invhyp-exact`
 
 $$
 \operatorname{invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi),\, \mathcal{Sh}_Q(\varphi),\, D_{\mathrm{hyp}}(\varphi)\bigr) \;:=\; \frac{\mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi)}{2\,Q} \;\equiv\; \varphi, \tag{12}
@@ -216,9 +217,9 @@ $$
 
 ---
 
-## [Three-Shaft Planetary Differentials $\mathcal{A} + \mathcal{B} = \mathcal{C}$, Mason–Stothers Theorem, and Lagrange Interpolation](ch04.md)
+## [Three-Shaft Planetary Differentials, Mason–Stothers Theorem, and Lagrange Interpolation](ch04.md)
 
-**[(23)](ch04.md#eq:math-frame-f3-lagrange)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix, and Mason–Stothers Theorem* · `eq:math-frame-f3-lagrange, eq:math-brahmagupta-shafts, eq:math-hankel-vandermonde-det`
+**[(23)](ch04.md#eq:math-frame-f3-lagrange)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix $\mathcal{H}_3$, and Mason–Stothers Theorem* · `eq:math-frame-f3-lagrange, eq:math-brahmagupta-shafts, eq:math-hankel-vandermonde-det`
 
 $$
 \begin{aligned}
@@ -229,7 +230,7 @@ $$
 
 ---
 
-**[(24)](ch04.md#eq:math-ms-minor-z2)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix, and Mason–Stothers Theorem* · `eq:math-ms-minor-z2, eq:math-ms-cubic-wronskian, eq:math-volume-wronskian-equiv, eq:math-ms-fourth-power-det`
+**[(24)](ch04.md#eq:math-ms-minor-z2)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix $\mathcal{H}_3$, and Mason–Stothers Theorem* · `eq:math-ms-minor-z2, eq:math-ms-cubic-wronskian, eq:math-volume-wronskian-equiv, eq:math-ms-fourth-power-det`
 
 $$
 \begin{aligned}
@@ -241,7 +242,7 @@ $$
 
 ---
 
-**[(25)](ch04.md#eq:math-vandermonde-proj-c)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix, and Mason–Stothers Theorem* · `eq:math-vandermonde-proj-c, eq:math-vandermonde-proj-a, eq:math-vandermonde-proj-b, eq:math-three-shaft-collapse-c, eq:math-three-shaft-collapse-b, eq:math-three-shaft-collapse-a`
+**[(25)](ch04.md#eq:math-vandermonde-proj-c)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix $\mathcal{H}_3$, and Mason–Stothers Theorem* · `eq:math-vandermonde-proj-c, eq:math-vandermonde-proj-a, eq:math-vandermonde-proj-b, eq:math-three-shaft-collapse-c, eq:math-three-shaft-collapse-b, eq:math-three-shaft-collapse-a`
 
 $$
 \begin{aligned}
@@ -255,13 +256,13 @@ $$
 
 ---
 
-**[(26)](ch04.md#eq:math-rotator-ab-split)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix, and Mason–Stothers Theorem* · `eq:math-rotator-ab-split, eq:math-rotator-bezout-det`
+**[(26)](ch04.md#eq:math-rotator-ab-split)** · §4.1 — *Orthogonal Frame of the Differential $\mathcal{F}_3$, Hankel Matrix $\mathcal{H}_3$, and Mason–Stothers Theorem* · `eq:math-rotator-ab-split, eq:math-rotator-bezout-det`
 
 $$
 \begin{aligned}
     Q\,\mathcal{A} &\equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
     Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \\
-    \mathcal{C}\,\Delta_{\mathrm{rot}} - w\,I_{\mathrm{rot}} &\equiv g\,Q, \end{aligned} \tag{26}
+    \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} &\equiv g\,Q, \end{aligned} \tag{26}
 $$
 
 ---
@@ -284,7 +285,7 @@ $$
     P_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_1)\,P_{\mathrm{tot}}(L_2), \qquad
     Q_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) \;=\; Q_{\mathrm{tot}}(L_1)\,Q_{\mathrm{tot}}(L_2), \\
     D_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= Q_{\mathrm{tot}}(L_2)\,D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\,D_{\mathrm{tot}}(L_2), \\
-    C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2). \end{aligned} \tag{28}
+    C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2), \end{aligned} \tag{28}
 $$
 
 ---
@@ -357,7 +358,7 @@ $$
 **[(36)](ch05.md#eq:math-sl2-interval-wronskian)** · §5.3 — *Constructive $\mathbb{R}$ and $\mathbb{C}$, Bijection with $S^1(\mathbb{C})$, and Mal’cev’s Theorem* · `eq:math-sl2-interval-wronskian`
 
 $$
-\Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R), \tag{36}
+\Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R). \tag{36}
 $$
 
 ---

@@ -6,7 +6,13 @@
 
 % Элемент экспликации («где:») с единицей измерения / размерностью
 \newcommand{\whereitem}[3]{%
-  \item $#1$ --- #2~\texttt{[#3]}%
+  \item \ensuremath{#1} --- #2~\texttt{[#3]}%
+}
+\newcommand{\wheresymb}[1]{%
+  \item \gls{#1} --- \glsentrydesc{#1}~\texttt{[\notationentryunit{#1}]}%
+}
+\newcommand{\wheresymbdesc}[2]{%
+  \item \gls{#1} --- #2~\texttt{[\notationentryunit{#1}]}%
 }
 
 % Блок экспликации под выключной формулой

@@ -78,20 +78,26 @@ local function process_str(el)
 end
 
 local function expand_gls_and_ensuremath(s)
-  s = s:gsub("{\\GLS{([^}]+)}}", function(id)
-    return (gls_symbols[id] or id) .. " "
-  end)
-  s = s:gsub("\\GLS{([^}]+)}", function(id)
-    return (gls_symbols[id] or id) .. " "
-  end)
   local changed = true
   while changed do
-    local next_s, n = s:gsub("\\ensuremath(%b{})", function(b)
-      return b:sub(2, -2)
+    changed = false
+    local next_s, n1 = s:gsub("{\\GLS{([^}]+)}}", function(id)
+      return " " .. (gls_symbols[id] or id) .. " "
     end)
     s = next_s
-    changed = (n > 0)
+    local next_s2, n2 = s:gsub("\\GLS{([^}]+)}", function(id)
+      return " " .. (gls_symbols[id] or id) .. " "
+    end)
+    s = next_s2
+    local next_s3, n3 = s:gsub("\\ensuremath(%b{})", function(b)
+      return b:sub(2, -2)
+    end)
+    s = next_s3
+    if (n1 + n2 + n3) > 0 then
+      changed = true
+    end
   end
+  s = s:gsub("^%s+", ""):gsub("%s+$", "")
   return s
 end
 
@@ -508,6 +514,11 @@ function Pandoc(doc)
   local function walk_blocks_in_order(blocks)
     for i = 1, #blocks do
       local blk = blocks[i]
+      if blk.t == "Header" then
+        if blk.identifier and not (blk.identifier:match("^ch:") or blk.identifier:match("^sec:") or blk.identifier:match("^subsec:")) then
+          blk.identifier = ""
+        end
+      end
       if blk.t == "Header" and blk.level == 1 then
         current_ch = current_ch + 1
         current_sec = 0
@@ -528,6 +539,7 @@ function Pandoc(doc)
         end
       elseif blk.t == "Div" then
         if blk.classes and blk.classes:includes("formulawhere") then
+          blk.content = strip_outer_emph(blk.content)
           blk = blk:walk({
             Span = pass1_span,
             Math = pass1_math,

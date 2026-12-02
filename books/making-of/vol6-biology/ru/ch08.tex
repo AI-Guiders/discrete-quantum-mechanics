@@ -2,35 +2,35 @@
 
 \label{ch:bio-critical-experiments}
 
-\begin{labseries}{Серия CE-B: геометрия B-ДНК, код Румера и \texorpdfstring{$O(1)$}{O(1)}-фолдинг белка}{sec:lab-series-ce-b}
-\begin{labrecord}{CE-B-01 · Нуклеосома \texorpdfstring{$147\ \mathrm{bp}$}{147 bp}, спираль \texorpdfstring{$3{,}6_{13}$}{3.6\_13} и линейная сложность \texorpdfstring{$O(L)\in\mathrm{P}$}{O(L) in P}}{lab:ce-b-01}
+\begin{labseries}{Серия CE-B: геометрия B-ДНК, код Румера и \gls{symb:auto:m6c69dc5b}-фолдинг белка}{sec:lab-series-ce-b}
+\begin{labrecord}{CE-B-01 · Нуклеосома \gls{symb:auto:mb555861a}, спираль \gls{symb:auto:m51a7c201} и линейная сложность \gls{symb:auto:m4b07d37b}}{lab:ce-b-01}
 \label{exp:ceb01}
 
 \subsubsection*{Постановка}
 \textbf{Физический вопрос.}
-Воспроизводят ли целочисленные инварианты кубооктаэдра~\latGCKshort\ ($N_{\mathrm{shell}}(k)=10k^2+2$, $\lfloor\caBitBudget\rfloor=9$, $N_\varphi=13$, $N_{\mathrm{HB}}=63$) структурные параметры молекулярной биологии (шаг стекинга B-ДНК, объём нуклеосомы $147\ \mathrm{bp}$, разбиение Румера $8+(12+1)=21$, спираль Полинга--Кори $3{,}6_{13}$ и замки \texttt{C2H2}/\texttt{Ig}), и укладывается ли полипептидная цепь длины~$L$ ко-трансляционно за линейное число операций $O(L) \le 36 L$ без экспоненциального перебора Левинталя?
+Воспроизводят ли целочисленные инварианты кубооктаэдра~\latGCKshort\ (\gls{symb:auto:m1d108fc8}, \gls{symb:auto:md9446a90}, \gls{symb:auto:m7cfdb483}, \gls{symb:auto:m06d280f2}) структурные параметры молекулярной биологии (шаг стекинга B-ДНК, объём нуклеосомы \gls{symb:auto:mb555861a}, разбиение Румера \gls{symb:auto:ma0de528e}, спираль Полинга--Кори \gls{symb:auto:m51a7c201} и замки \texttt{C2H2}/\texttt{Ig}), и укладывается ли полипептидная цепь длины~\gls{symb:L} ко-трансляционно за линейное число операций \gls{symb:auto:md70a9067} без экспоненциального перебора Левинталя?
 
 \textbf{Что проверяем.}
 \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
-\item Точное совпадение числа пар оснований нуклеосомного кора с кумулятивным шаром кубооктаэдра $N_{\mathrm{ball}}(3) = 1+12+42+92 = 147\ \mathrm{bp}$ и числа смысловых классов кода с полусферой $N_{\mathrm{shell}}(2)/2 = 21$.
-\item Геометрию правой $\alpha$-спирали $3{,}6_{13}$ ($n_\alpha = 18/5 = 3{,}6$, $h_\alpha = 4\caKappaGeom a_0 \approx 1{,}497\ \text{\normalfont\AA}$, трансмембранный стержень $L_{\mathrm{TM}} = 18 h_\alpha \approx 26{,}94\ \text{\normalfont\AA}$) и складчатого $\beta$-листа ($h_\beta = \frac{28}{3}\caKappaGeom a_0 \approx 3{,}492\ \text{\normalfont\AA}$).
-\item Линейную сложность $O(L) \le 36 L \in \mathrm{P}$ прямого ко-трансляционного фолдинга и конструктивного обратного синтеза гена и белка по заданной спецификации замков (\cref{thm:bio-constructive-inverse-folding}), а также топологическую самоклассификацию растущих 3D-тканей ($\chi_{\mathrm{2D}} \in \{2, 0, 41\}$, \cref{thm:bio-euler-betti-self-classification}).
+\item Точное совпадение числа пар оснований нуклеосомного кора с кумулятивным шаром кубооктаэдра \gls{symb:auto:m60304b7a} и числа смысловых классов кода с полусферой \gls{symb:auto:m696b8399}.
+\item Геометрию правой \gls{symb:auto:alpha}-спирали \gls{symb:auto:m51a7c201} (\gls{symb:auto:m059889cc}, \gls{symb:auto:md2939af3}, трансмембранный стержень \gls{symb:auto:m69d9ee94}) и складчатого \gls{symb:auto:beta}-листа (\gls{symb:auto:m69dac5be}).
+\item Линейную сложность \gls{symb:auto:m4b33c50c} прямого ко-трансляционного фолдинга и конструктивного обратного синтеза гена и белка по заданной спецификации замков (\cref{thm:bio-constructive-inverse-folding}), а также топологическую самоклассификацию растущих 3D-тканей (\gls{symb:auto:m2fb71990}, \cref{thm:bio-euler-betti-self-classification}).
 \end{enumerate}
 
 \textbf{Рабочая гипотеза.}
-Все кристаллографические эталоны B-ДНК, нуклеосомы (PDB \texttt{1AOI}) и вторичных структур Полинга--Кори воспроизводятся с точностью $<0{,}4\%$, а ко-трансляционный фолдинг на пазах~$K_4$ работает за строго линейное время $O(L)$.
+Все кристаллографические эталоны B-ДНК, нуклеосомы (PDB \texttt{1AOI}) и вторичных структур Полинга--Кори воспроизводятся с точностью \gls{symb:auto:m963e7099}, а ко-трансляционный фолдинг на пазах~\gls{symb:K4} работает за строго линейное время \gls{symb:auto:m2d1f3495}.
 
 \textbf{Наблюдаемые.}
-$h_{\mathrm{stack}}(\text{B-DNA})$, $N_{\mathrm{nuc}}$, $N_{\mathrm{classes}}$, $h_\alpha$, $P_\alpha$, $L_{\mathrm{TM}}$, $h_\beta$ и удельная трудоёмкость фолдинга $N_{\mathrm{ops}}/L$ (табл.~\ref{tab:exp-ce-b-01}).
+\gls{symb:auto:md1c9fc60}, \gls{symb:auto:me17af85c}, \gls{symb:auto:m80f4edf7}, \gls{symb:auto:ma2ffb09d}, \gls{symb:auto:me459f1e6}, \gls{symb:auto:m2e94ea2c}, \gls{symb:auto:mbbbcbe29} и удельная трудоёмкость фолдинга \gls{symb:auto:m16811c1c} (табл.~\ref{tab:exp-ce-b-01}).
 
 \textbf{Критерий согласия с теорией.}
-Точное совпадение дискретных инвариантов ($147$, $21$, $12$, $63$); отклонение линейных шагов спиралей от рентгеноструктурных эталонов $<0{,}5\%$; выполнение $N_{\mathrm{ops}}/L \le 36$ (тип~B).
+Точное совпадение дискретных инвариантов (147, 21, 12, 63); отклонение линейных шагов спиралей от рентгеноструктурных эталонов \gls{symb:auto:m0612cf44}; выполнение \gls{symb:auto:mc8d73375} (тип~B).
 
 \subsubsection*{Теоретическая часть}
-В главах~\ref{ch:bio-dna-barcode}--\ref{ch:bio-o1-folding} показано, что азотистые основания и пептидные звенья лежат в плоском гексагональном срезе $\{111\}$ ($120^\circ$), а каждый тетраэдрический узел~$\text{C}_\alpha$ ($K_4$, $\cos\theta=-1/3$) имеет ровно $d=3$ дискретных паза ($\alpha,\beta,\gamma$), выбираемых локально по числу замкнутых водородных мостов~$E_{\mathrm{HB}}$.
+В главах~\ref{ch:bio-dna-barcode}--\ref{ch:bio-o1-folding} показано, что азотистые основания и пептидные звенья лежат в плоском гексагональном срезе \gls{symb:auto:m1778cd99} (\gls{symb:auto:m54a57cdc}), а каждый тетраэдрический узел~\gls{symb:auto:m14040619} (\gls{symb:K4}, \gls{symb:auto:m3dc82033}) имеет ровно \gls{symb:auto:m6e65bd21} дискретных паза (\gls{symb:auto:m82f78762}), выбираемых локально по числу замкнутых водородных мостов~\gls{symb:auto:m4c4489bc}.
 
 \textbf{Проверка размерностей.}
-Все пространственные шаги спиралей выражаются через $\caKappaGeom a_0$ и имеют размерность длины~$\mathrm{L}$, а структурные счётчики и алгоритмическая удельная сложность безразмерны:
+Все пространственные шаги спиралей выражаются через \gls{symb:auto:me94cd11e} и имеют размерность длины~\gls{symb:auto:m6c52bedc}, а структурные счётчики и алгоритмическая удельная сложность безразмерны:
 \[
   [h_{\mathrm{stack}}] = [h_\alpha] = [P_\alpha] = [L_{\mathrm{TM}}] = [h_\beta] = [\caKappaGeom\,a_0] = \mathrm{L}\ (\text{\normalfont\AA}),
 \]
@@ -43,16 +43,16 @@ $h_{\mathrm{stack}}(\text{B-DNA})$, $N_{\mathrm{nuc}}$, $N_{\mathrm{classes}}$, 
 Воспроизведение: \texttt{python verify\_genome\_printer.py} (пакет \texttt{genome\_printer}: модули \texttt{m\_carrier}, \texttt{m\_chemistry}, \texttt{m\_nucleic}, \texttt{m\_polypeptide}, \texttt{m\_tissue}, \texttt{t\_readout}).
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
-\item Построить 3D-дуплекс B-ДНК длины $147\ \mathrm{bp}$, проверить штрихкод большой бороздки и побитовую инволюцию Румера $s\oplus\texttt{0xF}$ между Октетом~I ($8$) и Октетом~II ($8$).
-\item Выполнить ко-трансляционную укладку и обратный $O(L)$-синтез гена и белка по заданной спецификации замков (\texttt{C2H2}, \texttt{Trp-pin}, \texttt{CatalyticTriad}, \texttt{WalkerATP}, \texttt{TM18}, \texttt{Ig}) с прямой самопроверкой на~$\Mlayer$.
-\item Вырастить 3D-ткани ($S_1$, $\mathrm{Tube}_4$, $\mathrm{Col}_6$) единым локальным полем на решётке~\latGCKshort\ и сверить инварианты $(V, E, \chi_{\mathrm{2D}}) \in \{(12,24,2),\ (24,54,0),\ (42,147,41)\}$.
+\item Построить 3D-дуплекс B-ДНК длины \gls{symb:auto:mb555861a}, проверить штрихкод большой бороздки и побитовую инволюцию Румера \gls{symb:auto:m1decced7} между Октетом~I (8) и Октетом~II (8).
+\item Выполнить ко-трансляционную укладку и обратный \gls{symb:auto:m2d1f3495}-синтез гена и белка по заданной спецификации замков (\texttt{C2H2}, \texttt{Trp-pin}, \texttt{CatalyticTriad}, \texttt{WalkerATP}, \texttt{TM18}, \texttt{Ig}) с прямой самопроверкой на~\gls{symb:Mlayer}.
+\item Вырастить 3D-ткани (\gls{symb:S1}, \gls{symb:auto:m22c8f58a}, \gls{symb:auto:mc8930e72}) единым локальным полем на решётке~\latGCKshort\ и сверить инварианты \gls{symb:auto:m55b7df7f}.
 \end{enumerate}
 
 \begin{table}[htbp]
 \centering
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Сверка структурных инвариантов ДНК, хроматина и $O(1)$-фолдинга белка (CE-B-01)}
+\caption{Сверка структурных инвариантов ДНК, хроматина и \gls{symb:auto:m6c69dc5b}-фолдинга белка (CE-B-01)}
 \label{tab:exp-ce-b-01}
 \begin{tabular}{@{}llrrr@{}}
 \toprule
@@ -73,27 +73,27 @@ $h_{\mathrm{stack}}(\text{B-DNA})$, $N_{\mathrm{nuc}}$, $N_{\mathrm{classes}}$, 
 \end{table}
 
 \subsubsection*{Анализ, расчёт погрешности и выводы}
-Дискретные структурные числа ($147$, $21$, $3{,}6$) совпадают с природными эталонами тождественно ($u=0$), а линейные размеры спиралей отличаются от кристаллографических данных Полинга--Кори менее чем на $0{,}36\%$ (тип~B).
-Удельное число операций ко-трансляционного фолдера составляет $\approx 18{,}4 < 36$ на аминокислотный остаток.
+Дискретные структурные числа (147, 21, 3,6) совпадают с природными эталонами тождественно (\gls{symb:auto:m52ef7e7f}), а линейные размеры спиралей отличаются от кристаллографических данных Полинга--Кори менее чем на 0,36\% (тип~B).
+Удельное число операций ко-трансляционного фолдера составляет \gls{symb:auto:m0506fbcd} на аминокислотный остаток.
 
 \textbf{Вывод.}
-Молекулярная геометрия ДНК, генетического кода и белкового фолдинга полностью выводится из геометрии кубооктаэдра~\latGCKshort\ и лежит в классе сложности~$\mathrm{P}$.
+Молекулярная геометрия ДНК, генетического кода и белкового фолдинга полностью выводится из геометрии кубооктаэдра~\latGCKshort\ и лежит в классе сложности~\gls{symb:auto:m3067288d}.
 \textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-b-01}.
 \end{labrecord}
 
-\begin{labrecord}{CE-B-02 · Щель фрустрации \texorpdfstring{$7{,}36^\circ$}{7.36 deg}, масштаб \texorpdfstring{$5:6:7$}{5:6:7} трёх типов жизни и законы генетики на \texorpdfstring{$\mathbb{Z}_4$}{Z\_4}}{lab:ce-b-02}
+\begin{labrecord}{CE-B-02 · Щель фрустрации \gls{symb:auto:mccbf9b81}, масштаб \gls{symb:auto:m6a26421f} трёх типов жизни и законы генетики на \gls{symb:Z4}}{lab:ce-b-02}
 \label{exp:ceb02}
 
 \subsubsection*{Постановка}
 \textbf{Физический вопрос.}
-Позволяют ли дополнительность двугранных углов тетраэдра~$K_4$ и октаэдра $\arccos(+1/3)+\arccos(-1/3)=\pi$, диофантова соизмеримость ковалентных хребтов и двухбитный регистр основания $\mathbb{Z}_4$ вывести без свободных параметров угловую щель спиральной фрустрации $\Delta\theta_{\mathrm{frust}} \approx 7{,}36^\circ$, масштабный закон $5:6:7 = d_{\mathrm{out}}(E) : |\square| : d_{\mathrm{out}}(V)$ для трёх планетарных типов жизни ($m \in \{-1,0,+1\}$) и количественные законы генетики и мутаций (\cref{thm:bio-frustration-and-three-life-types,thm:bio-genetics-chargaff-mendel-mutations})?
+Позволяют ли дополнительность двугранных углов тетраэдра~\gls{symb:K4} и октаэдра \gls{symb:auto:mb7209e62}, диофантова соизмеримость ковалентных хребтов и двухбитный регистр основания \gls{symb:Z4} вывести без свободных параметров угловую щель спиральной фрустрации \gls{symb:auto:m9fe682e5}, масштабный закон \gls{symb:auto:md0fa6267} для трёх планетарных типов жизни (\gls{symb:auto:m4fa55426}) и количественные законы генетики и мутаций (\cref{thm:bio-frustration-and-three-life-types,thm:bio-genetics-chargaff-mendel-mutations})?
 
 \textbf{Что проверяем.}
 \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
-\item Выполнение тождества $\arccos(+1/d)+\arccos(-1/d) \equiv \pi$ ($70{,}53^\circ + 109{,}47^\circ = 180^\circ$) и положительность щели пяти тетраэдров вокруг ребра $\Delta\theta_{\mathrm{frust}} = 2\pi - 5\arccos(1/3) \approx 7{,}3561^\circ$.
-\item Выполнение масштабного закона $5:6:7$ для длин связей $R_{\mathrm{bond}}^{(m)} \in \{10/3,\ 4,\ 14/3\}\caKappaGeom a_0$ ($-\text{C{=}N}-$, $-\text{C--N}-$, $-\text{Si--N}-$ / $-\text{P--O}-$) и толщин 18-звенных трансмембранных стержней $L_{\mathrm{TM}}^{(m)} \in \{60,\ 72,\ 84\}\caKappaGeom a_0$ (азотосома Титана, бислой Земли и мембрана Венеры) по формулам~\eqref{eq:bio-three-life-5-6-7-law}.
-\item Точное совпадение долей синонимических транзиций 3-й позиции кодона ($14/16 = 7/8 = 87{,}5\%$ стеблей и $60/64 = 15/16 = 93{,}75\%$ кодонов), индекса эпигенетического стебля $s(\text{CG}) = 7 = d_{\mathrm{out}}(V) \to s(\text{TG}) = 3 = d$ и отношений расщепления Менделя $(1:2:1)$ и $(3:1) = (d:1)$.
-\item Воспроизведение универсального показателя метаболической аллометрии Клейбера $\alpha_{\mathrm{Kleiber}} = d/d_{\mathrm{in}}(\square) = 3/4$ ($\beta + \gamma = -1/4 + 1/4 = 0$), уставок клеточного гомеостаза трёх миров $T_{\mathrm{homeo}}^{(m)} = \frac{10}{81}T_{\mathrm{soft}}^{(m)}$~\eqref{eq:bio-homeothermy-setpoint}, квантов энерговалюты $|\Delta G_{\mathrm{vivo}}^{(m)}| = \frac{8}{3}E_{\mathrm{soft}}^{(m)}$ (с инвариантом $\frac{8/3}{10/81} = 21{,}6$, см.~\eqref{eq:bio-atp-synthase-stoichiometry-energy}), мембранных спайков $\Delta V_{\mathrm{spike}}^{(m)} = s_0 V_{\mathrm{soft}}^{(m)}$~\eqref{eq:bio-hodgkin-huxley-potentials}, спектральных окон фотосинтеза $\bigl[\lambda_{13}^{(m)},\, \lambda_8^{(m)}\bigr]$~\eqref{eq:bio-three-worlds-photosynthesis-windows} и капсидных сфер Каспара и Клуга $N_{\mathrm{shell}}(n) = 10n^2+2$ (\cref{thm:bio-allometry-atp-and-kinetics,thm:bio-neuro-photosynthesis-harmony}).
+\item Выполнение тождества \gls{symb:auto:m467f2c58} (\gls{symb:auto:mb3dbb888}) и положительность щели пяти тетраэдров вокруг ребра \gls{symb:auto:m4e7c5630}.
+\item Выполнение масштабного закона \gls{symb:auto:m6a26421f} для длин связей \gls{symb:auto:mb0abf96f} (\gls{symb:auto:m55b09afc}, \gls{symb:auto:m63521b52}, \gls{symb:auto:m758b1714} / \gls{symb:auto:m359f7ca0}) и толщин 18-звенных трансмембранных стержней \gls{symb:auto:me4c80817} (азотосома Титана, бислой Земли и мембрана Венеры) по формулам~\eqref{eq:bio-three-life-5-6-7-law}.
+\item Точное совпадение долей синонимических транзиций 3-й позиции кодона (\gls{symb:auto:md7285c2e} стеблей и \gls{symb:auto:mfe960418} кодонов), индекса эпигенетического стебля \gls{symb:auto:m86b4f538} и отношений расщепления Менделя \gls{symb:auto:m732f3fce} и \gls{symb:auto:m8bdc1b3f}.
+\item Воспроизведение универсального показателя метаболической аллометрии Клейбера \gls{symb:auto:mac6d6e77} (\gls{symb:auto:me91fb34b}), уставок клеточного гомеостаза трёх миров \gls{symb:auto:m404accc8}~\eqref{eq:bio-homeothermy-setpoint}, квантов энерговалюты \gls{symb:auto:m4b3a0e72} (с инвариантом \gls{symb:auto:m557bc986}, см.~\eqref{eq:bio-atp-synthase-stoichiometry-energy}), мембранных спайков \gls{symb:auto:mcf20c6b7}~\eqref{eq:bio-hodgkin-huxley-potentials}, спектральных окон фотосинтеза \gls{symb:auto:ma622b718}~\eqref{eq:bio-three-worlds-photosynthesis-windows} и капсидных сфер Каспара и Клуга \gls{symb:auto:m7a527734} (\cref{thm:bio-allometry-atp-and-kinetics,thm:bio-neuro-photosynthesis-harmony}).
 \end{enumerate}
 
 {\sloppy\textbf{Рабочая гипотеза.}
@@ -101,13 +101,13 @@ $h_{\mathrm{stack}}(\text{B-DNA})$, $N_{\mathrm{nuc}}$, $N_{\mathrm{classes}}$, 
 Все перечисленные структурные параметры трёх типов жизни и генетических законов воспроизводятся из констант ДКМ~\latGCKshort.\par}
 
 \textbf{Наблюдаемые.}
-$\theta_{\mathrm{tet}} + \theta_{\mathrm{oct}}$, $\Delta\theta_{\mathrm{frust}}$, $R_{\mathrm{bond}}^{(-1,0,+1)}$, $L_{\mathrm{TM}}^{(-1,0,+1)}$, $f_{\mathrm{stems}}(\mathrm{Ti}_3)$, $f_{\mathrm{codons}}(\mathrm{Ti}_3)$, $s(\text{CG})$, отношения Менделя (табл.~\ref{tab:exp-ce-b-02}).
+\gls{symb:auto:mac8a1369}, \gls{symb:auto:mb02a755a}, \gls{symb:auto:mb5376f7b}, \gls{symb:auto:mafdff8d8}, \gls{symb:auto:mf743d067}, \gls{symb:auto:m54ff967e}, \gls{symb:auto:m4afcbda1}, отношения Менделя (табл.~\ref{tab:exp-ce-b-02}).
 
 \textbf{Критерий согласия с теорией.}
 Точное выполнение угловых и комбинаторных тождеств; согласие длин связей и толщин мембран с экспериментальными и расчётными данными.
 
 \subsubsection*{Теоретическая часть}
-По теоремам~\ref{thm:bio-frustration-and-three-life-types} и~\ref{thm:bio-genetics-chargaff-mendel-mutations} геометрические размеры биополимеров в окне $m\in\{-1,0,+1\}$ определяются множителем $|\square|+m \in \{5,6,7\}$, а устойчивость кода к транзициям младшего бита $\mathrm{cod}\oplus 1$ — вырождением третьей позиции в $14$ из $16$ стеблей Румера.
+По теоремам~\ref{thm:bio-frustration-and-three-life-types} и~\ref{thm:bio-genetics-chargaff-mendel-mutations} геометрические размеры биополимеров в окне \gls{symb:auto:mfe0e9c0a} определяются множителем \gls{symb:auto:m87b6b4ed}, а устойчивость кода к транзициям младшего бита \gls{symb:auto:mc89eae6a} — вырождением третьей позиции в 14 из 16 стеблей Румера.
 
 \textbf{Проверка размерностей.}
 Углы, доли синонимичности и стеблевые индексы безразмерны; длины связей и толщины мембран имеют размерность длины:
@@ -120,16 +120,16 @@ $\theta_{\mathrm{tet}} + \theta_{\mathrm{oct}}$, $\Delta\theta_{\mathrm{frust}}$
 {\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
-\item Вычислить двугранные углы $\theta_{\mathrm{tet}}, \theta_{\mathrm{oct}}$ и щель фрустрации $\Delta\theta_{\mathrm{frust}}$.
-\item Вычислить $R_{\mathrm{bond}}^{(m)}$, $P_\alpha^{(m)}$, $L_{\mathrm{TM}}^{(m)}$ и $h_{\mathrm{stack}}^{(m)}$ для $m \in \{-1,0,+1\}$.
-\item Проверить доли синонимических транзиций $7/8$ и $15/16$, индекс $s(\text{CG})=7$ и свести результаты в табл.~\ref{tab:exp-ce-b-02}.
+\item Вычислить двугранные углы \gls{symb:auto:m198aa579} и щель фрустрации \gls{symb:auto:mb02a755a}.
+\item Вычислить \gls{symb:auto:m65d4d45b}, \gls{symb:auto:m73f96af5}, \gls{symb:auto:mb8d2ef20} и \gls{symb:auto:m64c8ee0f} для \gls{symb:auto:m4fa55426}.
+\item Проверить доли синонимических транзиций \gls{symb:auto:m3d1aecc8} и \gls{symb:auto:mad00deb6}, индекс \gls{symb:auto:mb6c3794f} и свести результаты в табл.~\ref{tab:exp-ce-b-02}.
 \end{enumerate}
 
 \begin{table}[htbp]
 \centering
 \scriptsize
 \setlength{\tabcolsep}{1.5pt}
-\caption{Верификация геометрической фрустрации, масштаба $5:6:7$ трёх типов жизни и законов генетики (CE-B-02)}
+\caption{Верификация геометрической фрустрации, масштаба \gls{symb:auto:m6a26421f} трёх типов жизни и законов генетики (CE-B-02)}
 \label{tab:exp-ce-b-02}
 \begin{tabular}{@{}llrrr@{}}
 \toprule
@@ -167,7 +167,7 @@ $\theta_{\mathrm{tet}} + \theta_{\mathrm{oct}}$, $\Delta\theta_{\mathrm{frust}}$
 \end{table}
 
 \subsubsection*{Анализ, расчёт погрешности и выводы}
-Неустранимая угловая щель пяти тетраэдров $\Delta\theta_{\mathrm{frust}} \approx 7{,}36^\circ$ объясняет принудительное скручивание биополимеров в апериодические спирали во всех трёх температурных окнах жизни ($m\in\{-1,0,+1\}$), а масштабный ряд $\{5,6,7\}\cdot 12\caKappaGeom a_0$ и двухбитный регистр~$\mathbb{Z}_4$ связывают в единую алгебру размеры мембран Титана, Земли и Венеры со спектром мутаций и законами Менделя.
+Неустранимая угловая щель пяти тетраэдров \gls{symb:auto:m9fe682e5} объясняет принудительное скручивание биополимеров в апериодические спирали во всех трёх температурных окнах жизни (\gls{symb:auto:mfe0e9c0a}), а масштабный ряд \gls{symb:auto:m187fa6e0} и двухбитный регистр~\gls{symb:Z4} связывают в единую алгебру размеры мембран Титана, Земли и Венеры со спектром мутаций и законами Менделя.
 
 \textbf{Вывод.}
 Законы генетики и архитектура трёх планетарных типов жизни однозначно вытекают из геометрии кубооктаэдра~\latGCKshort.

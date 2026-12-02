@@ -2,17 +2,18 @@
 
 Полный указатель всех **38** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
 
-## [Дискретный ротатор $\mathbb{Z}_{4Q}$, матричная алгебра $M_n(\mathbb{Q}(i,\sqrt{d-1}))$ и анализ без делений](ch02.md)
+## [Дискретный ротатор на $\mathbb{Z}_{4Q}$, матричная алгебра над $\mathbb{Q}(i,\sqrt{d-1})$ и анализ без делений](ch02.md)
 
-**[(1)](ch02.md#eq:math-rotator-quarter-shift)** · §2.1 — *Характер Эйлера на $L^1$-алмазе, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-rotator-quarter-shift`
+**[(1)](ch02.md#eq:math-rotator-quarter-shift)** · §2.1 — *Характер Эйлера на алмазе $L^1$, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-rotator-quarter-shift`
 
 $$
-\mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}. \tag{1}
+\mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}, \qquad
+  J \;=\; \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 \;=\; -I_2. \tag{1}
 $$
 
 ---
 
-**[(2)](ch02.md#eq:math-const-wronskian)** · §2.1 — *Характер Эйлера на $L^1$-алмазе, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-const-wronskian, eq:math-newton-leibniz`
+**[(2)](ch02.md#eq:math-const-wronskian)** · §2.1 — *Характер Эйлера на алмазе $L^1$, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-const-wronskian, eq:math-newton-leibniz`
 
 $$
 \begin{aligned}
@@ -20,9 +21,17 @@ $$
     \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) &\equiv F(a + N) - F(a). \end{aligned} \tag{2}
 $$
 
+*где:*
+
+- $Q_\square$ — четверть-период фазового кольца `[1, шаг фазы]`
+
+- $\mathbb{Z}_{4Q}$ — циклическое фазовое кольцо диаметра $4Q$ `[1, состояний]`
+
+- $N$ — число шагов суммирования `[1, шагов]`
+
 ---
 
-**[(3)](ch02.md#eq:math-weierstrass-circle)** · §2.1 — *Характер Эйлера на $L^1$-алмазе, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-weierstrass-circle, eq:math-no-zero-divisors`
+**[(3)](ch02.md#eq:math-weierstrass-circle)** · §2.1 — *Характер Эйлера на алмазе $L^1$, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-weierstrass-circle, eq:math-no-zero-divisors`
 
 $$
 \begin{aligned}
@@ -32,7 +41,7 @@ $$
 
 ---
 
-**[(4)](ch02.md#eq:math-gauss-inv)** · §2.1 — *Характер Эйлера на $L^1$-алмазе, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-gauss-inv`
+**[(4)](ch02.md#eq:math-gauss-inv)** · §2.1 — *Характер Эйлера на алмазе $L^1$, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-gauss-inv`
 
 $$
 [L_z : D]^{-1} \;=\; \bigl[D\,\operatorname{adj}(L_z) \;:\; \det(L_z)\bigr], \qquad
@@ -42,7 +51,7 @@ $$
 
 ---
 
-**[(5)](ch02.md#eq:math-quad-inv)** · §2.1 — *Характер Эйлера на $L^1$-алмазе, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-quad-inv`
+**[(5)](ch02.md#eq:math-quad-inv)** · §2.1 — *Характер Эйлера на алмазе $L^1$, постоянный вронскиан и параметризация Вейерштрасса* · `eq:math-quad-inv`
 
 $$
 \operatorname{gaussFieldInv}(X, Y, R) \;:=\; \bigl(R X,\; -R Y,\; X^2 + Y^2\bigr), \qquad
@@ -51,7 +60,7 @@ $$
 
 ---
 
-**[(6)](ch02.md#eq:math-quot-numer-tower)** · §2.2 — *Башня производных частного $D^n(f/g)$, многомерная кубатура Симпсона и когомологии де Рама* · `eq:math-quot-numer-tower, eq:math-quot-denom-tower`
+**[(6)](ch02.md#eq:math-quot-numer-tower)** · §2.2 — *Башня производных частного, многомерная кубатура Симпсона и когомологии де Рама* · `eq:math-quot-numer-tower, eq:math-quot-denom-tower`
 
 $$
 \begin{aligned}
@@ -62,7 +71,7 @@ $$
 
 ---
 
-**[(7)](ch02.md#eq:math-simpson-weights-d)** · §2.2 — *Башня производных частного $D^n(f/g)$, многомерная кубатура Симпсона и когомологии де Рама* · `eq:math-simpson-weights-d`
+**[(7)](ch02.md#eq:math-simpson-weights-d)** · §2.2 — *Башня производных частного, многомерная кубатура Симпсона и когомологии де Рама* · `eq:math-simpson-weights-d`
 
 $$
 \bigl(|Z_{-1}(d)|,\; |Z_0(d)| + w_0(d),\; |Z_{+1}(d)|\bigr) \;\equiv\; 2(d-1)\times(1,\; 4,\; 1), \tag{7}
@@ -70,17 +79,17 @@ $$
 
 ---
 
-**[(8)](ch02.md#eq:math-atan-acot-l1)** · §2.3 — *Биекция полярных и декартовых координат $(M,\varphi)\leftrightarrow(X,Y)$ и гиперболическая параметризация* · `eq:math-atan-acot-l1`
+**[(8)](ch02.md#eq:math-atan-acot-l1)** · §2.3 — *Биекция полярных и декартовых координат и гиперболическая параметризация* · `eq:math-atan-acot-l1`
 
 $$
 M \;=\; \frac{\|\mathbf{x}\|_1}{Q}, \qquad
     \operatorname{atan}_{L^1}(Y, X) \;:=\; \frac{Q\,Y}{\|\mathbf{x}\|_1} \;\equiv\; \varphi, \qquad
-    \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi, \tag{8}
+    \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi. \tag{8}
 $$
 
 ---
 
-**[(9)](ch02.md#eq:math-gudermann-hyperbolic-triple)** · §2.3 — *Биекция полярных и декартовых координат $(M,\varphi)\leftrightarrow(X,Y)$ и гиперболическая параметризация* · `eq:math-gudermann-hyperbolic-triple`
+**[(9)](ch02.md#eq:math-gudermann-hyperbolic-triple)** · §2.3 — *Биекция полярных и декартовых координат и гиперболическая параметризация* · `eq:math-gudermann-hyperbolic-triple`
 
 $$
 \mathcal{Ch}_Q(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 + \mathcal{S}_Q(\varphi)^2, \qquad
@@ -90,7 +99,7 @@ $$
 
 ---
 
-**[(10)](ch02.md#eq:math-minkowski-hyperbola-id)** · §2.3 — *Биекция полярных и декартовых координат $(M,\varphi)\leftrightarrow(X,Y)$ и гиперболическая параметризация* · `eq:math-minkowski-hyperbola-id, eq:math-hyperbolic-lightcone-const`
+**[(10)](ch02.md#eq:math-minkowski-hyperbola-id)** · §2.3 — *Биекция полярных и декартовых координат и гиперболическая параметризация* · `eq:math-minkowski-hyperbola-id, eq:math-hyperbolic-lightcone-const`
 
 $$
 \begin{aligned}
@@ -100,7 +109,7 @@ $$
 
 ---
 
-**[(11)](ch02.md#eq:math-invhyp-factorization)** · §2.3 — *Биекция полярных и декартовых координат $(M,\varphi)\leftrightarrow(X,Y)$ и гиперболическая параметризация* · `eq:math-invhyp-factorization`
+**[(11)](ch02.md#eq:math-invhyp-factorization)** · §2.3 — *Биекция полярных и декартовых координат и гиперболическая параметризация* · `eq:math-invhyp-factorization`
 
 $$
 \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \;\equiv\; 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr), \tag{11}
@@ -108,7 +117,7 @@ $$
 
 ---
 
-**[(12)](ch02.md#eq:math-invhyp-exact)** · §2.3 — *Биекция полярных и декартовых координат $(M,\varphi)\leftrightarrow(X,Y)$ и гиперболическая параметризация* · `eq:math-invhyp-exact`
+**[(12)](ch02.md#eq:math-invhyp-exact)** · §2.3 — *Биекция полярных и декартовых координат и гиперболическая параметризация* · `eq:math-invhyp-exact`
 
 $$
 \operatorname{invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi),\, \mathcal{Sh}_Q(\varphi),\, D_{\mathrm{hyp}}(\varphi)\bigr) \;:=\; \frac{\mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi)}{2\,Q} \;\equiv\; \varphi, \tag{12}
@@ -116,7 +125,7 @@ $$
 
 ---
 
-**[(13)](ch02.md#eq:math-fresnel-four-shells-zero)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-fresnel-four-shells-zero`
+**[(13)](ch02.md#eq:math-fresnel-four-shells-zero)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на полях $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-fresnel-four-shells-zero`
 
 $$
 \varphi(b, k)^2 - K_P(b) \;\equiv\; \Phi_{\mathrm{half}}(b)\,k(k+1), \tag{13}
@@ -124,7 +133,7 @@ $$
 
 ---
 
-**[(14)](ch02.md#eq:math-discrete-fresnel-even)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-discrete-fresnel-even, eq:math-discrete-fresnel-odd, eq:math-discrete-fresnel-symmetry`
+**[(14)](ch02.md#eq:math-discrete-fresnel-even)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на полях $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-discrete-fresnel-even, eq:math-discrete-fresnel-odd, eq:math-discrete-fresnel-symmetry`
 
 $$
 \begin{aligned}
@@ -135,7 +144,7 @@ $$
 
 ---
 
-**[(15)](ch02.md#eq:math-fresnel-halfperiod-norm)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-fresnel-halfperiod-norm, eq:math-fresnel-plancherel-norm`
+**[(15)](ch02.md#eq:math-fresnel-halfperiod-norm)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на полях $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-fresnel-halfperiod-norm, eq:math-fresnel-plancherel-norm`
 
 $$
 \begin{aligned}
@@ -145,7 +154,7 @@ $$
 
 ---
 
-**[(16)](ch02.md#eq:math-fresnel-pi-over-8)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-fresnel-pi-over-8`
+**[(16)](ch02.md#eq:math-fresnel-pi-over-8)** · §2.4 — *Квадратичные суммы Гаусса на кольце $\mathbb{Z}_{4Q}$ и интегралы Френеля на полях $\mathbb{R}$ и $\mathbb{C}$* · `eq:math-fresnel-pi-over-8`
 
 $$
 \left(\frac{\mathcal{C}_{\mathrm{Fresnel}}(b)}{4\,Q(b)}\,\Delta t\right)^2
@@ -216,9 +225,9 @@ $$
 
 ---
 
-## [Трёхшахтные планетарные дифференциалы $\mathcal{A} + \mathcal{B} = \mathcal{C}$, теорема Мейсона–Стотерса и интерполяция Лагранжа](ch04.md)
+## [Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа](ch04.md)
 
-**[(23)](ch04.md#eq:math-frame-f3-lagrange)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля и теорема Мейсона–Стотерса* · `eq:math-frame-f3-lagrange, eq:math-brahmagupta-shafts, eq:math-hankel-vandermonde-det`
+**[(23)](ch04.md#eq:math-frame-f3-lagrange)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля $\mathcal{H}_3$ и теорема Мейсона–Стотерса* · `eq:math-frame-f3-lagrange, eq:math-brahmagupta-shafts, eq:math-hankel-vandermonde-det`
 
 $$
 \begin{aligned}
@@ -227,9 +236,17 @@ $$
     -\det\mathcal{H}_3 = -\det(V^{\mathsf{T}} D V) &\equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(\det V)^2 \;=\; \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2. \end{aligned} \tag{23}
 $$
 
+*где:*
+
+- $\mathcal{F}_3$ — ортогональный трёхмерный репер планетарного дифференциала `[1, безразм.]`
+
+- $\mathcal{H}_3$ — матрица моментов Ганкеля третьего порядка `[1, безразм.]`
+
+- $M_3(\mathbb{Z})$ — кольцо целочисленных матриц третьего порядка `[1, безразм.]`
+
 ---
 
-**[(24)](ch04.md#eq:math-ms-minor-z2)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля и теорема Мейсона–Стотерса* · `eq:math-ms-minor-z2, eq:math-ms-cubic-wronskian, eq:math-volume-wronskian-equiv, eq:math-ms-fourth-power-det`
+**[(24)](ch04.md#eq:math-ms-minor-z2)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля $\mathcal{H}_3$ и теорема Мейсона–Стотерса* · `eq:math-ms-minor-z2, eq:math-ms-cubic-wronskian, eq:math-volume-wronskian-equiv, eq:math-ms-fourth-power-det`
 
 $$
 \begin{aligned}
@@ -241,7 +258,7 @@ $$
 
 ---
 
-**[(25)](ch04.md#eq:math-vandermonde-proj-c)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля и теорема Мейсона–Стотерса* · `eq:math-vandermonde-proj-c, eq:math-vandermonde-proj-a, eq:math-vandermonde-proj-b, eq:math-three-shaft-collapse-c, eq:math-three-shaft-collapse-b, eq:math-three-shaft-collapse-a`
+**[(25)](ch04.md#eq:math-vandermonde-proj-c)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля $\mathcal{H}_3$ и теорема Мейсона–Стотерса* · `eq:math-vandermonde-proj-c, eq:math-vandermonde-proj-a, eq:math-vandermonde-proj-b, eq:math-three-shaft-collapse-c, eq:math-three-shaft-collapse-b, eq:math-three-shaft-collapse-a`
 
 $$
 \begin{aligned}
@@ -255,18 +272,18 @@ $$
 
 ---
 
-**[(26)](ch04.md#eq:math-rotator-ab-split)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля и теорема Мейсона–Стотерса* · `eq:math-rotator-ab-split, eq:math-rotator-bezout-det`
+**[(26)](ch04.md#eq:math-rotator-ab-split)** · §4.1 — *Ортогональный репер дифференциала $\mathcal{F}_3$, матрица Ганкеля $\mathcal{H}_3$ и теорема Мейсона–Стотерса* · `eq:math-rotator-ab-split, eq:math-rotator-bezout-det`
 
 $$
 \begin{aligned}
     Q\,\mathcal{A} &\equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
     Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \\
-    \mathcal{C}\,\Delta_{\mathrm{rot}} - w\,I_{\mathrm{rot}} &\equiv g\,Q, \end{aligned} \tag{26}
+    \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} &\equiv g\,Q, \end{aligned} \tag{26}
 $$
 
 ---
 
-## [Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение $\mathbb{R}$ и $\mathbb{C}$](ch05.md)
+## [Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей $\mathbb{R}$ и $\mathbb{C}$](ch05.md)
 
 **[(27)](ch05.md#eq:math-multiscrew-d-rec)** · §5.1 — *Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа* · `eq:math-multiscrew-d-rec`
 
@@ -284,7 +301,7 @@ $$
     P_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_1)\,P_{\mathrm{tot}}(L_2), \qquad
     Q_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) \;=\; Q_{\mathrm{tot}}(L_1)\,Q_{\mathrm{tot}}(L_2), \\
     D_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= Q_{\mathrm{tot}}(L_2)\,D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\,D_{\mathrm{tot}}(L_2), \\
-    C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2). \end{aligned} \tag{28}
+    C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2), \end{aligned} \tag{28}
 $$
 
 ---
@@ -346,7 +363,7 @@ $$
 
 ---
 
-**[(35)](ch05.md#eq:math-stern-brocot-wronskian)** · §5.3 — *Конструктивное построение $\mathbb{R}$ и $\mathbb{C}$, биекция с $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-stern-brocot-wronskian`
+**[(35)](ch05.md#eq:math-stern-brocot-wronskian)** · §5.3 — *Конструктивное построение полей $\mathbb{R}$ и $\mathbb{C}$, биекция с окружностью $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-stern-brocot-wronskian`
 
 $$
 \Delta(p_L, q_L, p_M, q_M) \;=\; \Delta(p_M, q_M, p_R, q_R) \;\equiv\; \Delta(p_L, q_L, p_R, q_R), \tag{35}
@@ -354,15 +371,15 @@ $$
 
 ---
 
-**[(36)](ch05.md#eq:math-sl2-interval-wronskian)** · §5.3 — *Конструктивное построение $\mathbb{R}$ и $\mathbb{C}$, биекция с $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-sl2-interval-wronskian`
+**[(36)](ch05.md#eq:math-sl2-interval-wronskian)** · §5.3 — *Конструктивное построение полей $\mathbb{R}$ и $\mathbb{C}$, биекция с окружностью $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-sl2-interval-wronskian`
 
 $$
-\Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R), \tag{36}
+\Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R). \tag{36}
 $$
 
 ---
 
-**[(37)](ch05.md#eq:math-weierstrass-bijection-inverse)** · §5.3 — *Конструктивное построение $\mathbb{R}$ и $\mathbb{C}$, биекция с $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-weierstrass-bijection-inverse`
+**[(37)](ch05.md#eq:math-weierstrass-bijection-inverse)** · §5.3 — *Конструктивное построение полей $\mathbb{R}$ и $\mathbb{C}$, биекция с окружностью $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-weierstrass-bijection-inverse`
 
 $$
 \begin{pmatrix} Q^2 + X \\ Q^2 - X \end{pmatrix} \;\equiv\; 2\,Q \begin{pmatrix} C \\ S \end{pmatrix}. \tag{37}
@@ -370,7 +387,7 @@ $$
 
 ---
 
-**[(38)](ch05.md#eq:math-malcev-elementary-equivalence)** · §5.3 — *Конструктивное построение $\mathbb{R}$ и $\mathbb{C}$, биекция с $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-malcev-elementary-equivalence`
+**[(38)](ch05.md#eq:math-malcev-elementary-equivalence)** · §5.3 — *Конструктивное построение полей $\mathbb{R}$ и $\mathbb{C}$, биекция с окружностью $S^1(\mathbb{C})$ и теорема Мальцева* · `eq:math-malcev-elementary-equivalence`
 
 $$
 \forall\,\phi \in \mathrm{Formula}, \qquad

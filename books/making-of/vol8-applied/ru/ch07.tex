@@ -1,39 +1,45 @@
-\chapter{Генеративное материаловедение, куперовский возврат \texorpdfstring{$2e$}{2e} на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников}
+\chapter{Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников}
 
 \label{ch:applied-materials-cad-superconductivity}
 
-\section{Квантование потока в эффекте Ааронова--Бома для пар Купера и генеративный синтез сплавов по замкнутым оболочкам кубооктаэдра}
+\section{Квантование потока в эффекте Ааронова--Бома для пар Купера и генеративный синтез сплавов по замкнутым оболочкам кубооктаэдра \gls{symb:O2_3}}
 \label{sec:applied-cooper-and-alloys}
 
-\begin{theorem}[Куперовский возврат $2e$ на полупериоде $\Phi_{\mathrm{Pauli}}(d)$ и синтез сплавов]
+\begin{theorem}[Куперовский возврат на полупериоде \gls{symb:PhiPauli} и синтез сплавов]
 \label{thm:applied-materials-and-superconductors}
 \lean{generative_materials_cooper_pairing_and_superconductor_shells_operator}
-Для любого $d\in\mathbb{N}$ условие $1+2^d=d^2$ ($\mathrm{CatalanLaw}(P,d)$) эквивалентно системе следующих операторных тождеств:
+Для трёхмерного носителя~\gls{symb:Mcal} при выполнении уравнения самозамкнутости регистра Каталана выполняются следующие операторные тождества:
 \begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
-\item \textbf{Удвоение фазового отклика куперовской пары ($2e = \mathrm{c0OverCSqOp}(d)\cdot e$):}
-  операторы чётной и нечётной голономии спин-синглетной пары $\mathrm{cooperPairProjCOp}(d,\Delta\varphi) = \mathcal{C}_d(\mathrm{c0OverCSqOp}(d)\cdot\Delta\varphi)$ и $\mathrm{cooperPairProjSOp}(d,\Delta\varphi) = \mathcal{S}_d(\mathrm{c0OverCSqOp}(d)\cdot\Delta\varphi)$ достигают деструктивного минимума уже на четверть-периодном седле $Q_\square(d)$ и полного конструктивного возврата Ааронова--Бома на полупериоде противофазы $\Phi_{\mathrm{Pauli}}(d)$:
+\item \textbf{Удвоение фазового отклика куперовской пары:}
+  операторы чётной~\gls{symb:C3} и нечётной~\gls{symb:S3} голономии спин-синглетной пары Купера с удвоенным зарядом достигают деструктивного минимума уже на четверть-периодном седле~\gls{symb:Qsquare} (128) и полного конструктивного возврата Ааронова--Бома на полупериоде противофазы~\gls{symb:PhiPauli} (256):
   \[
-    \mathrm{cooperPairProjCOp}\bigl(d,Q_\square(d)\bigr) = -Q_\square(d),\qquad
-    \mathrm{cooperPairProjSOp}\bigl(d,Q_\square(d)\bigr) = 0,
+    \mathcal{C}_3\bigl(2\,Q_\square(3)\bigr) \;=\; -Q_\square(3), \qquad
+    \mathcal{S}_3\bigl(2\,Q_\square(3)\bigr) \;=\; 0,
   \]
   \[
-    \mathrm{cooperPairProjCOp}\bigl(d,\Phi_{\mathrm{Pauli}}(d)\bigr) = +Q_\square(d) = \mathrm{cooperPairProjCOp}(d,0),\qquad
-    \mathrm{cooperPairProjSOp}\bigl(d,\Phi_{\mathrm{Pauli}}(d)\bigr) = 0.
+    \mathcal{C}_3\bigl(2\,\Phi_{\mathrm{Pauli}}(3)\bigr) \;=\; +Q_\square(3) \;=\; \mathcal{C}_3(0), \qquad
+    \mathcal{S}_3\bigl(2\,\Phi_{\mathrm{Pauli}}(3)\bigr) \;=\; 0.
   \]
 \item \textbf{Генеративное замыкание оболочек функциональных сплавов и сверхпроводящих фаз:}
-  реакционный оператор $\mathrm{isClosedDifferentiationReactionOp}$ и генератор бинарных пар $\mathrm{discoverBinaryShellPairsOp}$ без перебора выделяют:
+  условие оболочечной замкнутости формульных единиц выделяет без перебора:
   \begin{itemize}[noitemsep]
-  \item интерметаллид с памятью формы нитинол ($\mathrm{TiNi}$), замыкающий вторую высшую ядерную магическую оболочку перовскита и корунда:
+  \item интерметаллид с памятью формы нитинол (титан--никель), замыкающий магическую оболочку 50 (перовскита и корунда):
     \[
-      \mathrm{zNitinolShapeMemoryOp}(d) \;=\; \mathrm{zTitaniumBeamOp}(d) + \mathrm{zNickelOp}(d) \;=\; \mathrm{nuclearMagicHighOp}\bigl(d,d_{\mathrm{out}}(E)(d)\bigr);
+      Z(\mathrm{TiNi}) \;=\; Z(\mathrm{Ti}) + Z(\mathrm{Ni}) \;=\; 22 + 28 \;=\; 50;
     \]
-  \item сверхпроводящий диборид магния ($\mathrm{MgB_2}$), изозарядный титановому снаряду: $\mathrm{zMagnesiumDiborideOp}(d) = \mathrm{zTitaniumBeamOp}(d)$;
-  \item купратную сверхпроводящую плоскость ($\mathrm{CuO_2}$) и бесконечнослоевую родительскую фазу ВТСП ($\mathrm{CaCuO_2}$):
+  \item сверхпроводящий диборид магния, сумма атомных номеров которого равна атомному номеру титана (22):
     \[
-      \mathrm{zCupratePlaneOp}(d) \;=\; \mathrm{modBits}(d)\cdot d_{\mathrm{out}}(E)(d),\qquad
-      \mathrm{zInfiniteLayerCuprateOp}(d) \;=\; K_P(d) + \mu_{\mathrm{vac}}(d);
+      Z(\mathrm{MgB_2}) \;=\; 12 + 2\times 5 \;=\; 22 \;=\; Z(\mathrm{Ti});
     \]
-  \item халькогенидный сверхпроводящий слой ($\mathrm{FeS}$), замыкающий вторую координационную сферу кубооктаэдра: $\mathrm{zIronSulfideCoreOp}(d) = \mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))$.
+  \item купратную сверхпроводящую плоскость (45 электронов) и бесконечнослоевую родительскую фазу высокотемпературных сверхпроводников (65 электронов):
+    \[
+      Z(\mathrm{CuO_2}) \;=\; \mathrm{mod\_bits}(3)\cdot d_{\mathrm{out}}(E) \;=\; 9\times 5 \;=\; 45, \qquad
+      Z(\mathrm{CaCuO_2}) \;=\; K_P(3) + \mu_{\mathrm{vac}}(3) \;=\; 65;
+    \]
+  \item халькогенидный сверхпроводящий слой сульфида железа, замыкающий вторую координационную сферу кубооктаэдра~\gls{symb:S2_3} (42):
+    \[
+      Z(\mathrm{FeS}) \;=\; 26 + 16 \;=\; 42 \;=\; S_2(3).
+    \]
   \end{itemize}
 \end{enumerate}
 \end{theorem}

@@ -4,7 +4,7 @@
 
 \section{Общая структура}
 
-Дискретность~$\carrierLattice$ и пара $(\caStepSpace,\htick)$ установлены теоремой~\ref{thm:discreteness}
+Дискретность~\gls{symb:Lambda} и пара \gls{symb:auto:m4e574875} установлены теоремой~\ref{thm:discreteness}
 и гл.~\ref{ch:carrier}.
 Глобальное состояние эволюционирует по закону
 \[
@@ -13,11 +13,11 @@
 \[
   \symCapitalPsi^{t+1}=g(\symCapitalPsi^t),\qquad g=g_{\mathrm{nl}}\circ g_{\mathrm{lin}},
 \]
-где $g_{\mathrm{lin}}$ --- линейное смешивание по соседям~$N(x)$,
-$g_{\mathrm{nl}}$ --- умножение на фазу $e^{i\Phi(z)}$.
+где \gls{symb:auto:md3bc7d71} --- линейное смешивание по соседям~\gls{symb:auto:m41d5b68c},
+\gls{symb:auto:mfd6cbd0b} --- умножение на фазу \gls{symb:auto:m0e188717}.
 
 \begin{definition}[Дискретный лапласиан]
-$(\Delta_4 z)(x)=\sum_{y\in N(x)}(z(y)-z(x))$.
+\gls{symb:auto:m52e16c8d}.
 \end{definition}
 
 \section{Ограничения шага}
@@ -26,99 +26,99 @@ $(\Delta_4 z)(x)=\sum_{y\in N(x)}(z(y)-z(x))$.
 \[
   \sum_x|z|^2=\mathrm{const}.
 \]
-Допустимы локальные унитарные преобразования на связях и действительная фаза~$\Phi$.
-Нелинейность --- множитель $e^{i\Phi}$.
-При $|z|\to 0$ фазовый отклик~$\Phi$ неограниченно возрастает.
+Допустимы локальные унитарные преобразования на связях и действительная фаза~\gls{symb:auto:Phi}.
+Нелинейность --- множитель \gls{symb:auto:m6bb4c284}.
+При \gls{symb:auto:m442bd4cb} фазовый отклик~\gls{symb:auto:Phi} неограниченно возрастает.
 При фиксированной норме меняется аргумент.
-Знаменатель импульса насыщается добавкой~$+\varepsilon$.
-При больших $|z|$ нелинейность затухает.
-Фаза шага есть инвариант~$\zeta$.
+Знаменатель импульса насыщается добавкой~\gls{symb:auto:m04843066}.
+При больших \gls{symb:auto:m0d4ebef3} нелинейность затухает.
+Фаза шага есть инвариант~\gls{symb:auto:zeta}.
 
-Линейное выражение $z+\gamma\Delta_4 z$ не унитарно;
+Линейное выражение \gls{symb:auto:mbdbfd82f} не унитарно;
 допустимо произведение локальных унитарных преобразований.
 
-\section{Фазовый инвариант \texorpdfstring{$\zeta$}{zeta}}
+\section{Фазовый инвариант \gls{symb:auto:zeta}}
 
-Разность $\Arg(\sum z/z)$ и функция $\atan$ дают на решётке ложный скачок $2\pi$.
+Разность \gls{symb:auto:m2082d7ea} и функция \gls{symb:auto:mba074085} дают на решётке ложный скачок \gls{symb:auto:m0833718c}.
 Физически значим величина
 \[
   \zeta=(\textstyle\sum_N z)\cdot z^*,\qquad \Delta\phi=\wrap(\Arg\zeta),
 \]
 служащая входом насыщающего фазового импульса.
 
-\section{Спин и группа \texorpdfstring{$SU(2)$}{SU(2)}}
+\section{Спин и группа \gls{symb:auto:m41c0c82e}}
 
 \begin{definition}[Спинорное поле]
-$z(x,t)=(z_1,z_2)^\top\in\mathbb{C}^2$, $|z|^2=z^\dagger z$.
+\gls{symb:auto:m39f06bab}, \gls{symb:auto:m5809647b}.
 \end{definition}
 
-Глобальная $U(1)$-фаза $z\to z e^{i\Phi}$ описывает сохранение заряда,
-но недостаточна для фермиона: оборот на $2\pi$ должен менять знак состояния,
-на $4\pi$ --- возвращать его.
+Глобальная \gls{symb:auto:mff28a2b9}-фаза \gls{symb:auto:m6af7b542} описывает сохранение заряда,
+но недостаточна для фермиона: оборот на \gls{symb:auto:m0833718c} должен менять знак состояния,
+на \gls{symb:auto:m63f4e299} --- возвращать его.
 
 \begin{definition}[Дискретный вращатель]
 \label{def:discrete-rotator}
-$N_{\mathrm{ring}}=512$, $\omega=e^{i2\pi/N_{\mathrm{ring}}}$, $\Phi\in\mathbb{Z}_{N_{\mathrm{ring}}}$:
+\gls{symb:auto:mb86d9c83}, \gls{symb:auto:m53bc616e}, \gls{symb:auto:mad9e5060}:
 \[
   R(\Phi):\ (U,V)\mapsto (U c_\Phi - V s_\Phi,\ U s_\Phi + V c_\Phi)\pmod N,
 \]
-где $(c_\Phi,s_\Phi)$ --- дискретные cos/sin угла по модулю~$N_{\mathrm{ring}}$.
+где \gls{symb:auto:m8d55cec0} --- дискретные cos/sin угла по модулю~\gls{symb:Nring}.
 \end{definition}
 
-\begin{corollary}[Спин $1/2$]
-$R(N_{\mathrm{ring}}/2)\mapsto -z$ на первичном вихре $\Rightarrow$
-$U(2\pi)=-\mathbb{1}$, $U(4\pi)=+\mathbb{1}$.
+\begin{corollary}[Спин \gls{symb:auto:mee2caa07}]
+\gls{symb:auto:mdc1c5439} на первичном вихре \gls{symb:auto:m4d97e684}
+\gls{symb:auto:m415dd332}, \gls{symb:auto:mf886f56c}.
 \end{corollary}
 
 \begin{proof}
 \pfromref{определения дискретного вращателя}{def:discrete-rotator}
-угол $\Phi=N_{\mathrm{ring}}/2$ --- поворот на~$\pi$ в дискретном $SU(2)$.
+угол \gls{symb:auto:m28a740e2} --- поворот на~\gls{symb:auto:pi} в дискретном \gls{symb:auto:m41c0c82e}.
 \pfollows
-на спиноре $(z_1,z_2)$
+на спиноре \gls{symb:auto:m99f95a97}
 \[
   U(2\pi)=-\mathbb{1},\qquad U(4\pi)=+\mathbb{1}.
 \]
 \end{proof}
 
-Запрет Паули: два параллельных спинора в одной ячейке~$\PlanckCell$
-приводят к $z_A+z_B\to 0$; коэффициент~$K_P$ задаёт отталкивание при $d\le\caStepSpace$.
+Запрет Паули: два параллельных спинора в одной ячейке~\gls{symb:Vp}
+приводят к \gls{symb:auto:ma5ed9334}; коэффициент~\gls{symb:KP} задаёт отталкивание при \gls{symb:auto:me5549383}.
 
-\section{$U(1)_{\mathrm{vac}}$ и хиральность}
+\section{\gls{symb:auto:me9796d38} и хиральность}
 
-Глобальная фаза $z\to z e^{i\theta}$; инварианты --- голономия~$\zeta$
+Глобальная фаза \gls{symb:auto:m9b53da7e}; инварианты --- голономия~\gls{symb:auto:zeta}
 и ось Блоха.
 \[
 n=z^\dagger\sigma z/|z|^2
 \]
-Проекторы $P_L z=(z_1,0)^\top$, $P_R z=(0,z_2)^\top$
+Проекторы \gls{symb:auto:mcaac66a0}, \gls{symb:auto:m4946622f}
 независимы в фазе свободного течения и смешиваются при столкновении
-через~$K_P$ и аргумент~$\Arg$.
+через~\gls{symb:KP} и аргумент~\gls{symb:auto:mfdf2b9c4}.
 
-\section{Замыкание \texorpdfstring{$g$}{g} на \texorpdfstring{$\mathbb{Z}_N[i]$}{Z\_N[i]}}
+\section{Замыкание \gls{symb:auto:m54fd1711} на \gls{symb:auto:me0ef04bc}}
 \label{sec:g-law}
 
 \begin{theorem}[Замыкание закона эволюции]
 \label{thm:g-law}
-Закон~$g$ на $Z_{N_{\mathrm{ring}}}[i]$:
+Закон~\gls{symb:auto:m54fd1711} на \gls{symb:auto:m04a6f103}:
 \begin{enumerate}
 \item схема «лягушка'' второго порядка
 \[
   Z(x,t+\Delta t)+Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}\rfloor;
 \]
-\item действительная и мнимая части голономия из суммы соседей без $\atan$;
+\item действительная и мнимая части голономия из суммы соседей без \gls{symb:auto:mba074085};
 \item насыщающий фазовый импульс
 \[
   \Phi=\Bigl\lfloor\frac{K_P\zeta_{\mathrm{imag}}}{\zeta_{\mathrm{real}}+|Z|^2+K_P}\Bigr\rfloor,\quad
   |\Phi|\ge\Delta\phi_{\mathrm{disc}}\ \text{или}\ \Phi=0;
 \]
-\item $\lfloor\mathcal{N}\rfloor=R(\Phi)-Z$ на обеих компонентах.
+\item \gls{symb:auto:m73a175c5} на обеих компонентах.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \emph{Схема «лягушка''.}
-\pusing{инварианта $\sum_x|z|^2$}
-обновление первого порядка $z'=z+\gamma\Delta z$ не сохраняет норму тождественно:
+\pusing{инварианта \gls{symb:auto:m7fd6712d}}
+обновление первого порядка \gls{symb:auto:m4a2fef49} не сохраняет норму тождественно:
 \[
   |z'|^2-|z|^2=2\gamma\,\Re(z^*\Delta z)+\gamma^2|\Delta z|^2.
 \]
@@ -127,26 +127,26 @@ n=z^\dagger\sigma z/|z|^2
 \[
   Z(x,t+\Delta t)+Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}(x,t)\rfloor.
 \]
-\ptransform{выражением $Z(x,t-\Delta t)$}
+\ptransform{выражением \gls{symb:auto:mbbf3e73c}}
 \[
   Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}\rfloor-Z(x,t+\Delta t),
 \]
-то есть $g^{-1}$.
-Округление $\lfloor\cdot\rfloor$ --- работа в $\mathbb{Z}_{N_{\mathrm{ring}}}[i]$.
+то есть \gls{symb:auto:m975dd5c3}.
+Округление \gls{symb:auto:mef79ff8b} --- работа в \gls{symb:auto:mf13fd84c}.
 
 \smallskip
 \emph{Голономия.}
-Разность $\Arg(z(y)/z(x))$ на решётке скачет на $2\pi$.
+Разность \gls{symb:auto:m0c7ea9d8} на решётке скачет на \gls{symb:auto:m0833718c}.
 Фаза шага есть
 \[
   \zeta=\Bigl(\sum_{y\in N(x)} z(y)\Bigr)\cdot z(x)^*.
 \]
-В удар входят $\zeta_{\mathrm{real}}$ и $\zeta_{\mathrm{imag}}$.
+В удар входят \gls{symb:auto:m93065591} и \gls{symb:auto:m51795385}.
 
 \smallskip
 \emph{Насыщающий импульс.}
-При $|z|\to 0$ знаменатель обращается в нуль, и фазовый отклик $\Phi$ неограничен.
-При больших $|z|$ рост ограничен добавкой $|Z|^2+K_P$ в знаменателе:
+При \gls{symb:auto:m442bd4cb} знаменатель обращается в нуль, и фазовый отклик \gls{symb:auto:Phi} неограничен.
+При больших \gls{symb:auto:m0d4ebef3} рост ограничен добавкой \gls{symb:auto:mbf84ef9e} в знаменателе:
 \[
   \Phi=\Bigl\lfloor\frac{K_P\,\zeta_{\mathrm{imag}}}{\zeta_{\mathrm{real}}+|Z|^2+K_P}\Bigr\rfloor,
 \]
@@ -156,7 +156,7 @@ n=z^\dagger\sigma z/|z|^2
 
 \smallskip
 \emph{Вращатель.}
-Нелинейность шага есть унитарная фаза на~$\mathbb{C}^2$:
+Нелинейность шага есть унитарная фаза на~\gls{symb:auto:m34d374f6}:
 \[
   \lfloor\mathcal{N}\rfloor=R(\Phi)-Z
 \]
@@ -166,7 +166,7 @@ n=z^\dagger\sigma z/|z|^2
 \subsection{Информационный бюджет ячейки}
 \label{sec:bit-budget}
 
-Нативная запись бюджета и координат $\caCoordsDhDt$, $(k_\phi,\varphi_{\mathrm{f}},\mu)$
+Нативная запись бюджета и координат \gls{symb:auto:mdf10e512}, \gls{symb:auto:m1b6dc3b4}
 --- спуск, \cref{thm:cell-bit-budget,sec:descent-phase-disc,sec:coords-dh-dt,rem:phi-omega-Phi}.
 
 \[
@@ -180,7 +180,7 @@ n=z^\dagger\sigma z/|z|^2
 \label{sec:congruence}
 
 \begin{proposition}[CL-1 -- CL-8]
-По модулю $N_{\mathrm{ring}}=512$ шаг обратим, половина кольца меняет знак спинора, энергия и импульс кратны кванту, а $41$ и $13$ порождают кольцо.
+По модулю \gls{symb:auto:mb86d9c83} шаг обратим, половина кольца меняет знак спинора, энергия и импульс кратны кванту, а 41 и 13 порождают кольцо.
 \end{proposition}
 
 \begin{proof}
@@ -195,8 +195,8 @@ n=z^\dagger\sigma z/|z|^2
 \]
 
 \emph{CL-2.}
-\pusing{шага кольца $2\pi/N_{\mathrm{ring}}$}
-половина кольца --- угол $\pi$:
+\pusing{шага кольца \gls{symb:auto:m5ce97d45}}
+половина кольца --- угол \gls{symb:auto:pi}:
 \[
   \frac{2\pi}{N_{\mathrm{ring}}}\cdot\frac{N_{\mathrm{ring}}}{2}=\pi,
   \qquad
@@ -226,8 +226,8 @@ n=z^\dagger\sigma z/|z|^2
   \qquad
   \gcd(13,512)=1.
 \]
-\pfrom{$\gcd(41,512)=\gcd(13,512)=1$}
-кратности $41$ пробегают $\mathbb{Z}/512\mathbb{Z}$; умножение на $13$ обратимо.
+\pfrom{\gls{symb:auto:m2f6e3168}}
+кратности 41 пробегают \gls{symb:auto:m83a1c7d0}; умножение на 13 обратимо.
 
 \emph{CL-7, CL-8.}
 \pfrom{CL-4 и дискретности импульса}
@@ -244,4 +244,4 @@ n=z^\dagger\sigma z/|z|^2
 \]
 \end{proof}
 
-Топологический заряд $n\in\mathbb{Z}$. Регистр фазы --- вычет по модулю~$N_{\mathrm{ring}}$.
+Топологический заряд \gls{symb:auto:m3d000ca5}. Регистр фазы --- вычет по модулю~\gls{symb:Nring}.

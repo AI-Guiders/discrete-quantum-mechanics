@@ -1,6 +1,6 @@
 # Указатель формул
 
-Полный указатель всех **49** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
+Полный указатель всех **51** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
 
 ## [Цифровая геометрия ДНК/РНК, замок Уотсона–Крика и штрихкод большой бороздки](ch01.md)
 
@@ -8,8 +8,8 @@
 
 $$
 E_{\mathrm{HB}}
-    = \frac{D_0(\text{H}_2)}{\kappa ^2 N_{\mathrm{shell}}(2)}
-    = \frac{BE_H}{d\,\kappa ^2 N_{\mathrm{shell}}(2)}
+    = \frac{D_0(\text{H}_2)}{ \kappa ^2 N_{\mathrm{shell}}(2)}
+    = \frac{BE_H}{d\, \kappa ^2 N_{\mathrm{shell}}(2)}
     = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
     \approx 0{,}2160\ \mathrm{эВ}
     \approx 20{,}84\ \frac{\mathrm{кДж}}{\mathrm{моль}} \tag{1}
@@ -22,9 +22,9 @@ $$
 $$
 R(\text{C--N})
     = r_{\mathrm{cov}}(6) + r_{\mathrm{cov}}(7)
-    = \frac{27 + 25}{13}\,\kappa \,a_0
-    = \frac{52}{13}\,\kappa \,a_0
-    = 4\kappa \,a_0
+    = \frac{27 + 25}{13}\, \kappa \,a_0
+    = \frac{52}{13}\, \kappa \,a_0
+    = 4 \kappa \,a_0
     = 2 R_e(\text{H}_2)
     \approx 1{,}497\ \text{\normalfont\AA}. \tag{2}
 $$
@@ -35,8 +35,8 @@ $$
 
 $$
 h_{\mathrm{stack}}(\text{B-DNA})
-  = \lfloorB_V \rfloor\,\kappa \,a_0
-  = 9\kappa \,a_0
+  = \lfloor B_V \rfloor\, \kappa \,a_0
+  = 9 \kappa \,a_0
   \approx 3{,}368\ \text{\normalfont\AA} \tag{3}
 $$
 
@@ -55,13 +55,13 @@ $$
 
 ---
 
-**[(5)](ch01.md#eq:bio-nucleosome-147)** · §1.5 — *Почему основание — жёсткая плитка, а хромосома квантуется катушками по $N_{\mathrm{ball}}(d)=147$ пар оснований на $N_{\mathrm{hier}} =8$ гистонах* · `eq:bio-nucleosome-147`
+**[(5)](ch01.md#eq:bio-nucleosome-147)** · §1.5 — *Почему основание — жёсткая плитка, а хромосома квантуется катушками по $N_{\mathrm{ball}}(d)=147$ пар оснований на $N_{\mathrm{hier}}=8$ гистонах* · `eq:bio-nucleosome-147`
 
 $$
 N_{\mathrm{nuc}}
     = N_{\mathrm{ball}}(d)
     = \sum_{k=0}^{d} N_{\mathrm{shell}}(k)
-    = 1 + N_{12} + N_{\mathrm{shell}}(2) + N_{\mathrm{shell}}(3)
+    = 1 +  N_{12} + N_{\mathrm{shell}}(2) + N_{\mathrm{shell}}(3)
     = 147\text{ пар оснований} \tag{5}
 $$
 
@@ -83,8 +83,8 @@ $$
 **[(7)](ch02.md#eq:bio-rumer-identity)** · §2.2 — *Симметрия Румера и тождество $N_{\mathrm{hier}} + N_\varphi = 8 + (12+1) = 21$* · `eq:bio-rumer-identity`
 
 $$
-\underbrace{N_{\mathrm{hier}} }_{\text{8 семейных АК}}
-  + \underbrace{\bigl(N_{12} + 1\bigr)}_{N_\varphi\,=\,12\text{ расщеплённых АК}\,+\,1\text{ Stop}}
+\underbrace{ N_{\mathrm{hier}} }_{\text{8 семейных АК}}
+  + \underbrace{\bigl( N_{12} + 1\bigr)}_{N_\varphi\,=\,12\text{ расщеплённых АК}\,+\,1\text{ Stop}}
   = 8 + (12 + 1)
   = 20 + 1
   = 21
@@ -136,7 +136,7 @@ $$
 **[(12)](ch04.md#eq:bio-vesicle-24-contacts)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-vesicle-24-contacts`
 
 $$
-N_{\mathrm{contacts}}(S_1) = \frac{1}{2}\,N_{12} \,d_{\mathrm{lat}}(V) = \frac{12\times 4}{2} = 24 = |E_{\mathrm{cuboct}}| \tag{12}
+N_{\mathrm{contacts}}(S_1) = \frac{1}{2}\, N_{12} \,d_{\mathrm{lat}}(V) = \frac{12\times 4}{2} = 24 = |E_{\mathrm{cuboct}}| \tag{12}
 $$
 
 ---
@@ -161,7 +161,7 @@ $$
 
 $$
 N_{\mathrm{contacts}}(\text{col})
-    = |\square|\cdotN_{12} + \bigl(|\square| - 1\bigr)\cdot d\,d_{\mathrm{out}}(E)
+    = |\square|\cdot N_{12} + \bigl(|\square| - 1\bigr)\cdot d\,d_{\mathrm{out}}(E)
     = 6\times 12 + 5\times 15
     = 72 + 75
     = 147
@@ -288,15 +288,15 @@ $$
 
 $$
 \begin{aligned}
-    R_{\mathrm{bond}}^{(m)} &= \left(d_{\mathrm{in}}(\square) + m\,\frac{d-1}{d}\right)\kappa a_0
-    = \frac{2\bigl(|\square| + m\bigr)}{d}\,\kappa a_0
-    \in \left\{\frac{10}{3},\; 4,\; \frac{14}{3}\right\}\kappa a_0,\\
-    L_{\mathrm{TM}}^{(m)} &= \bigl(N_{12} + |\square|\bigr) R_{\mathrm{bond}}^{(m)}
-    = \bigl(|\square| + m\bigr)\,N_{12} \,\kappa a_0
-    \in \bigl\{5,\; 6,\; 7\bigr\}\cdot 12\kappa a_0 = \bigl\{60,\; 72,\; 84\bigr\}\kappa a_0,\\
+    R_{\mathrm{bond}}^{(m)} &= \left(d_{\mathrm{in}}(\square) + m\,\frac{d-1}{d}\right) \kappa a_0
+    = \frac{2\bigl(|\square| + m\bigr)}{d}\, \kappa a_0
+    \in \left\{\frac{10}{3},\; 4,\; \frac{14}{3}\right\} \kappa a_0,\\
+    L_{\mathrm{TM}}^{(m)} &= \bigl( N_{12} + |\square|\bigr) R_{\mathrm{bond}}^{(m)}
+    = \bigl(|\square| + m\bigr)\, N_{12} \, \kappa a_0
+    \in \bigl\{5,\; 6,\; 7\bigr\}\cdot 12 \kappa a_0 = \bigl\{60,\; 72,\; 84\bigr\} \kappa a_0,\\
     h_{\mathrm{stack}}^{(m)} &= \frac{\mathrm{mod\_bits}}{d_{\mathrm{in}}(\square)}\,R_{\mathrm{bond}}^{(m)}
-    = \frac{3\bigl(|\square| + m\bigr)}{2}\,\kappa a_0
-    \in \bigl\{7{,}5,\; 9{,}0,\; 10{,}5\bigr\}\kappa a_0,
+    = \frac{3\bigl(|\square| + m\bigr)}{2}\, \kappa a_0
+    \in \bigl\{7{,}5,\; 9{,}0,\; 10{,}5\bigr\} \kappa a_0,
   \end{aligned} \tag{25}
 $$
 
@@ -306,8 +306,8 @@ $$
 
 $$
 \begin{aligned}
-    f_{\mathrm{stems}}(\mathrm{Ti}_3) &= \frac{2d_{\mathrm{out}}(V)}{2N_{\mathrm{hier}} } = \frac{14}{16} = \frac{7}{8} = 87{,}5\%,\\
-    f_{\mathrm{codons}}(\mathrm{Ti}_3) &= \frac{d_{\mathrm{out}}(E)N_{12} }{2^{\mathrm{frac\_bits}}} = \frac{60}{64} = \frac{15}{16} = 93{,}75\%.
+    f_{\mathrm{stems}}(\mathrm{Ti}_3) &= \frac{2d_{\mathrm{out}}(V)}{2 N_{\mathrm{hier}} } = \frac{14}{16} = \frac{7}{8} = 87{,}5\%,\\
+    f_{\mathrm{codons}}(\mathrm{Ti}_3) &= \frac{d_{\mathrm{out}}(E) N_{12} }{2^{\mathrm{frac\_bits}}} = \frac{60}{64} = \frac{15}{16} = 93{,}75\%.
   \end{aligned} \tag{26}
 $$
 
@@ -331,7 +331,7 @@ $$
 $$
 \begin{aligned}
     T_{\mathrm{homeo}}^{(m)} &= T_{\mathrm{melt}}^{(m)} + \frac{T_{\mathrm{boil}}^{(m)} - T_{\mathrm{melt}}^{(m)}}{d}
-    = \frac{N_{12} - 2}{d^4}\,T_{\mathrm{soft}}^{(m)}
+    = \frac{ N_{12} - 2}{d^4}\,T_{\mathrm{soft}}^{(m)}
     = \frac{10}{81}\,T_{\mathrm{soft}}^{(m)}\\[0.3em]
     &\approx \begin{cases}
       88{,}40\ \text{К}\ (-184{,}8\,^\circ\text{C}), & m = -1\ (\text{Титан: моря } \mathrm{CH_4}\text{--}\mathrm{C_2H_6},\ 90{,}6\text{--}93{,}7\ \text{К}),\\
@@ -348,9 +348,9 @@ $$
 $$
 \begin{aligned}
     \bigl|\Delta G_{0}^{(m)}\bigr| &= d\,s_0\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{3}{2}E_{\mathrm{soft}}^{(m)} \;\approx\; \{8{,}93,\ 31{,}26,\ 62{,}51\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
-    \bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr| &= \frac{N_{\mathrm{hier}} }{d}\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{8}{3}E_{\mathrm{soft}}^{(m)} \;\approx\; \{15{,}88,\ 55{,}57,\ 111{,}13\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
+    \bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr| &= \frac{ N_{\mathrm{hier}} }{d}\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{8}{3}E_{\mathrm{soft}}^{(m)} \;\approx\; \{15{,}88,\ 55{,}57,\ 111{,}13\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
     \frac{\bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr|}{\Theta_{\mathrm{homeo}}^{(m)}}
-    &= \frac{N_{\mathrm{hier}} / d}{(N_{12} - 2)/d^4}
+    &= \frac{ N_{\mathrm{hier}} / d}{( N_{12} - 2)/d^4}
     = \frac{8/3}{10/81}
     \equiv \frac{108}{5} = 21{,}6.
   \end{aligned} \tag{29}
@@ -362,7 +362,7 @@ $$
 
 $$
 \begin{aligned}
-    V_{\mathrm{rest}}^{(m)} &= -\frac{d^3}{N_{12} - 2}\,V_T^{(m)}
+    V_{\mathrm{rest}}^{(m)} &= -\frac{d^3}{ N_{12} - 2}\,V_T^{(m)}
     = -\frac{27}{10}\cdot\frac{10}{81}\,V_{\mathrm{soft}}^{(m)}
     \equiv -\frac{V_{\mathrm{soft}}^{(m)}}{d}
     \approx \bigl\{-20{,}6,\ -72{,}0,\ -144{,}0\bigr\}\ \text{мВ},\\
@@ -391,7 +391,7 @@ $$
 
 $$
 \begin{aligned}
-    N_{\mathrm{capsomers}}(T) &= (N_{12} - 2)T + 2 = 10T + 2,\\
+    N_{\mathrm{capsomers}}(T) &= ( N_{12} - 2)T + 2 = 10T + 2,\\
     N_{\mathrm{capsomers}}(n^2) &\equiv N_{\mathrm{shell}}(n) = 10n^2 + 2 \in \{12,\ 42,\ 92,\ 162,\ 252\}\quad (n=1\ldots 5)
   \end{aligned} \tag{32}
 $$
@@ -410,9 +410,9 @@ $$
 
 $$
 \begin{aligned}
-    E_a^{(0\text{ замков})} &= N_{\mathrm{hier}} E_{\mathrm{soft}}^{(m)} = \mathbf{8\,E_{\mathrm{soft}}^{(m)}}
+    E_a^{(0\text{ замков})} &=  N_{\mathrm{hier}} E_{\mathrm{soft}}^{(m)} = \mathbf{8\,E_{\mathrm{soft}}^{(m)}}
     \approx \bigl\{47{,}6,\ \mathbf{166{,}7},\ 333{,}4\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{без фермента}),\\
-    E_a^{(1\text{ замок})} &= (N_{\mathrm{hier}} - d)E_{\mathrm{soft}}^{(m)} = \mathbf{5\,E_{\mathrm{soft}}^{(m)}}
+    E_a^{(1\text{ замок})} &= ( N_{\mathrm{hier}} - d)E_{\mathrm{soft}}^{(m)} = \mathbf{5\,E_{\mathrm{soft}}^{(m)}}
     \approx \bigl\{29{,}8,\ \mathbf{104{,}2},\ 208{,}4\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{одна триада}),\\
     E_a^{(2\text{ замка})} &= d\,E_{\mathrm{soft}}^{(m)} = \mathbf{3\,E_{\mathrm{soft}}^{(m)}}
     \approx \bigl\{17{,}9,\ \mathbf{62{,}5},\ 125{,}0\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{протеазы и рибосома}),\\
@@ -445,7 +445,7 @@ $$
 
 $$
 \frac{\theta_{\mathrm{lock}}^{(2)}}{\theta_{\mathrm{crit}}} = \mathbf{\frac{31}{54} \approx 0{,}574},\qquad
-      Z_c \in \left\{\frac{d}{N_{\mathrm{hier}} },\; \frac{d_{\mathrm{out}}(V)}{2N_{12} },\; \frac{d}{N_\varphi}\right\}
+      Z_c \in \left\{\frac{d}{ N_{\mathrm{hier}} },\; \frac{d_{\mathrm{out}}(V)}{2 N_{12} },\; \frac{d}{N_\varphi}\right\}
       = \left\{\mathbf{\frac{3}{8}},\; \mathbf{\frac{7}{24} \approx 0{,}2917},\; \mathbf{\frac{3}{13} \approx 0{,}2308}\right\} \tag{37}
 $$
 
@@ -458,7 +458,7 @@ $$
       \omega(k_{\mathrm{open}}) &= \frac{k_{\mathrm{open}}}{2\,N_\varphi} = \frac{k_{\mathrm{open}}}{26},\quad
       \omega(\mathrm{H_2O}) = \frac{\mathrm{mod\_bits}}{2\,N_\varphi} = \mathbf{\frac{9}{26} \approx 0{,}3462},\quad
       \frac{Z_c(\mathrm{H_2O})}{\omega(\mathrm{H_2O})} \equiv \mathbf{\frac{2}{3}},\\
-      Z_c(\omega) &= \frac{d_{\mathrm{out}}(V)}{2N_{12} } - \frac{1}{N_{12} }\,\omega
+      Z_c(\omega) &= \frac{d_{\mathrm{out}}(V)}{2 N_{12} } - \frac{1}{ N_{12} }\,\omega
       = \mathbf{\frac{7}{24} - \frac{1}{12}\,\omega} \approx 0{,}2917 - 0{,}0833\,\omega
     \end{aligned} \tag{38}
 $$
@@ -509,67 +509,94 @@ $$
 **[(42)](ch07.md#eq:expanded-uncertainty)** · §7.2 — *Прямые измерения* · `eq:expanded-uncertainty`
 
 $$
-U(x) = k\,u(x),\qquad k\approx 2 \tag{42}
+U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{42}
 $$
 
 ---
 
-**[(43)](ch07.md#eq:gum-linear)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(43)](ch07.md#eq:indirect-func-def)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
 
 $$
-u^2(y) = \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{43}
+y \;=\; f(x_1, \dots, x_n) \tag{43}
 $$
 
 ---
 
-**[(44)](ch07.md#eq:gum-relative)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(44)](ch07.md#eq:gum-linear)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+
+$$
+u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
+  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{44}
+$$
+
+---
+
+**[(45)](ch07.md#eq:gum-relative)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \approx \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{44}
+  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{45}
 $$
 
 ---
 
-**[(45)](ch07.md#eq:para-ps-tau)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(46)](ch07.md#eq:para-ps-tau)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
 
 $$
-\tau = \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{45}
+\tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{46}
 $$
+
+*где:*
+
+- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+
+- $m_e$ — масса покоя электрона `[кг]`
+
+- $c$ — скорость света в вакууме `[м/с]`
+
+- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
-**[(46)](ch07.md#eq:tau-relative-unc)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(47)](ch07.md#eq:tau-relative-unc)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
-  \approx \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{46}
+  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{47}
 $$
 
 ---
 
-**[(47)](ch07.md#eq:student-ci)** · §7.4 — *Выборка, стандартная ошибка и Стьюдент* · `eq:student-ci`
+**[(48)](ch07.md#eq:student-ci)** · §7.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
 
 $$
-\bar x \pm t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}, \tag{47}
-$$
-
----
-
-**[(48)](ch07.md#eq:combined-unc)** · §7.5 — *Сравнение с эталоном* · `eq:combined-unc`
-
-$$
-u_{\mathrm{comb}} = \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{48}
+\bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{48}
 $$
 
 ---
 
-**[(49)](ch07.md#eq:en-score)** · §7.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(49)](ch07.md#eq:combined-unc)** · §7.5 — *Сравнение с эталоном* · `eq:combined-unc`
 
 $$
-E_n = \frac{|y_{\mathrm{mod}}-y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{49}
+u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{49}
+$$
+
+---
+
+**[(50)](ch07.md#eq:en-score)** · §7.5 — *Сравнение с эталоном* · `eq:en-score`
+
+$$
+E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{50}
+$$
+
+---
+
+**[(51)](ch07.md#eq:chi2-cov-metric)** · §7.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+
+$$
+\chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
+  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{51}
 $$
 
 ---

@@ -4,41 +4,41 @@
 
 \section{Необходимость перехода}
 
-Планковские $\caStepSpace$ и ячейка~$\PlanckCell$ определены через $\planckHbar$, $\constGrav$, $\speedC$,
+Планковские \gls{symb:a} и ячейка~\gls{symb:Vp} определены через \gls{symb:hbar}, \gls{symb:Ggrav}, \gls{symb:clight},
 но принципиально недоступны непосредственному измерению: слишком малы масштаб и объём.
-Классическая физика часто берёт предел $c\to\infty$ или $\caStepSpace\to 0$;
-на микроуровне~$M$ такой предел отвергнут (\cref{sec:no-continuum-carrier}).
+Классическая физика часто берёт предел \gls{symb:auto:m1d4bbba1} или \gls{symb:auto:m011c5425};
+на микроуровне~\gls{symb:Mlayer} такой предел отвергнут (\cref{sec:no-continuum-carrier}).
 
-Макроскопический мир~$T$ --- единственный слой прямого доступа наблюдателя.
-Из~$M$ \emph{обязано} следовать~$T$: осреднение поля, дискретный анализ, статистика измерений.
-Согласование модели с экспериментом проверяется на~$T$ (дисперсия, массы, Стандартная модель);
+Макроскопический мир~\gls{symb:Ttemp} --- единственный слой прямого доступа наблюдателя.
+Из~\gls{symb:Mlayer} \emph{обязано} следовать~\gls{symb:Ttemp}: осреднение поля, дискретный анализ, статистика измерений.
+Согласование модели с экспериментом проверяется на~\gls{symb:Ttemp} (дисперсия, массы, Стандартная модель);
 микроуровень подтверждается косвенно: если макроинварианты сходятся,
 каркас не опровергнут.
 
 \section{Электрон как составная структура}
 
-Центральный вопрос перехода $M\to T$: из чего на микроуровне состоит
-макроскопический электрон с известными массой~$\massElectron$ и зарядом~$\chargeE$?
-Предел масштаба --- ячейка~$\PlanckCell$.
-Проверка теории --- способность комбинаций ячеек и закона~$g$
+Центральный вопрос перехода \gls{symb:auto:m16eb9e93}: из чего на микроуровне состоит
+макроскопический электрон с известными массой~\gls{symb:me} и зарядом~\gls{symb:echar}?
+Предел масштаба --- ячейка~\gls{symb:Vp}.
+Проверка теории --- способность комбинаций ячеек и закона~\gls{symb:auto:m54fd1711}
 воспроизвести электрон без новых подгоняемых параметров.
 
-\section{Оператор осреднения \texorpdfstring{$\mathcal{B}$}{B}}
+\section{Оператор осреднения \gls{symb:auto:calB}}
 \label{sec:readout}
 
 Вопрос не в «вкусе сглаживания'', а в том, какой ответ даёт прибор,
 если микрошаг ограничен световым конусом (\cref{ax:A1}) и одна планковская ячейка
 не является наблюдаемой (\cref{ch:foundations}).
-Фиксируем четыре посылки прибора на~$\Tlayer$:
+Фиксируем четыре посылки прибора на~\gls{symb:Ttemp}:
 \begin{enumerate}[label=\textbf{C\arabic*:},leftmargin=*]
 \item \label{cond:C0}
-  прибор не разрешает одну ячейку~$\PlanckCell$ --- только поле на многих узлах;
+  прибор не разрешает одну ячейку~\gls{symb:Vp} --- только поле на многих узлах;
 \item \label{cond:C1}
-  до статистики $|\Phi|^2$ осреднение линейно по~$z$ (макро-линейность, \cref{ax:A8});
+  до статистики \gls{symb:auto:meba1c310} осреднение линейно по~\gls{symb:auto:m395df8f7} (макро-линейность, \cref{ax:A8});
 \item \label{cond:C2}
-  веса ядра неотрицательны и нормированы: $W\ge 0$, $\sum W=1$;
+  веса ядра неотрицательны и нормированы: \gls{symb:auto:ma23dad9c}, \gls{symb:auto:mebbec1ce};
 \item \label{cond:C3}
-  за один такт~$\htick$ сигнал идёт только по светоподобным рёбрам длины~$\caStepSpace$;
+  за один такт~\gls{symb:dt} сигнал идёт только по светоподобным рёбрам длины~\gls{symb:a};
   центральный узел за один такт в апертуру не попадает;
 \item \label{cond:C4}
   вес узла в мягком поле пропорционален числу допустимых null-путей,
@@ -51,38 +51,38 @@
 \[
   \Phi(X,t)=\bigl(\tfrac14[1,2,1]\bigr)^{\otimes 2R} * z(x,t).
 \]
-Эквивалентно одному проходу свёртки $3\times 3$ с ядром $[1,2,1;2,4,2;1,2,1]/16$.
-Параметр $R\ge 1$ --- число проходов (ширина прибора), не планковский предел.
+Эквивалентно одному проходу свёртки \gls{symb:auto:m455948a7} с ядром \gls{symb:auto:m36b56e4d}.
+Параметр \gls{symb:auto:md58fad03} --- число проходов (ширина прибора), не планковский предел.
 \end{definition}
 
-\begin{proposition}[Вывод \texorpdfstring{$[1,2,1]/4$}{(1-2-1)} на цепи]
+\begin{proposition}[Вывод \gls{symb:auto:m0828722d} на цепи]
 \label{prop:kernel-121}
-Пусть на одномерной цепи~$\mathbb{Z}$ выполнены \ref{cond:C3}--\ref{cond:C4}
+Пусть на одномерной цепи~\gls{symb:auto:Z} выполнены \ref{cond:C3}--\ref{cond:C4}
 и глубина апертуры минимальна: ровно два такта (туда и обратно).
 Тогда линейное осреднение (\ref{cond:C1}) с весами по числу путей даёт ядро
-$W=\tfrac14[1,2,1]$ на соседях $\{-1,0,+1\}$.
+\gls{symb:auto:mea2d4641} на соседях \gls{symb:auto:m59af3d81}.
 \end{proposition}
 
 \begin{proof}
 \pusing{\ref{cond:C3}}
-за один такт из $x$ достижимы только $x\pm\caStepSpace$; центр $x$ не входит в однотактовую апертуру.
-\pusing{\ref{cond:C4} и минимальной глубины~$2$}
-учитываем все пути длины~$2$ с возвратом в окрестность $x$.
-Один light-like шаг вдоль оси --- равновероятный выбор $\pm 1$:
-атом $w_1=\tfrac12[1,1]$.
-Два независимых шага дают смещения $-2,0,+2$ с кратностями $1,2,1$.
-После переноса весов на support $\{-1,0,+1\}$ относительно центра и нормировки (\ref{cond:C2})
-получаем $w_1*w_1=\tfrac14[1,2,1]$.
+за один такт из \gls{symb:auto:m11f6ad8e} достижимы только \gls{symb:auto:m5addc9ad}; центр \gls{symb:auto:m11f6ad8e} не входит в однотактовую апертуру.
+\pusing{\ref{cond:C4} и минимальной глубины~2}
+учитываем все пути длины~2 с возвратом в окрестность \gls{symb:auto:m11f6ad8e}.
+Один light-like шаг вдоль оси --- равновероятный выбор \gls{symb:auto:mb2e77e0a}:
+атом \gls{symb:auto:m15acf1a2}.
+Два независимых шага дают смещения \gls{symb:auto:m5baf84aa} с кратностями \gls{symb:auto:m01a8e1c7}.
+После переноса весов на support \gls{symb:auto:m59af3d81} относительно центра и нормировки (\ref{cond:C2})
+получаем \gls{symb:auto:m6845ee6d}.
 \end{proof}
 
 \begin{remark}[Ортогональный срез и \latGCKshort]
 На product-срезе (независимые null-шаги по осям) тот же аргумент по каждой оси
-и \ref{cond:C1} дают $\mathcal{B}$ из \cref{def:soft-readout}.
-На полном носителе \latGCKshort\ соседство~$N_{12}$ не является кубом $(1{:}2{:}1)^{\otimes 3}$:
-нативное ядро глубины~$2$ --- сумма по путям на графе~$N_{12}$
-(в \cref{thm:t-cr}: $w(0)=1/12$, изотропный второй момент $\tfrac43\delta_{ij}$).
+и \ref{cond:C1} дают \gls{symb:auto:calB} из \cref{def:soft-readout}.
+На полном носителе \latGCKshort\ соседство~\gls{symb:N12} не является кубом \gls{symb:auto:m5f279bd7}:
+нативное ядро глубины~2 --- сумма по путям на графе~\gls{symb:N12}
+(в \cref{thm:t-cr}: \gls{symb:auto:m696d71e9}, изотропный второй момент \gls{symb:auto:m6c7daafc}).
 Сепарабельная формула в \cref{def:soft-readout} --- удобная запись на срезе;
-спектральные оценки T-CR переносятся на ядро Грина по $N_{12}$ с той же шкалой~$\sigma_R$.
+спектральные оценки T-CR переносятся на ядро Грина по \gls{symb:N12} с той же шкалой~\gls{symb:auto:m9e11e36d}.
 \end{remark}
 
 \begin{remark}[Что не следует]
@@ -90,8 +90,8 @@ $W=\tfrac14[1,2,1]$ на соседях $\{-1,0,+1\}$.
 \item \textbf{Не} утверждается единственность среди всех положительных ядер с тем же support:
   выбран класс C0--C4 (Green путей), а не block-mean и не равномерный шар в решётке ---
   они дают ложные края и не совпадают со счётом null-путей.
-\item При фиксированном $R\ge 1$ оператор $\mathcal{B}$ не инъективен
-  (лемма «$\mathcal{B}$ необратима'', \cref{lem:236}): разные $z$ могут давать одно~$\Phi$.
+\item При фиксированном \gls{symb:auto:md58fad03} оператор \gls{symb:auto:calB} не инъективен
+  (лемма «\gls{symb:auto:calB} необратима'', \cref{lem:236}): разные \gls{symb:auto:m395df8f7} могут давать одно~\gls{symb:auto:Phi}.
 \end{itemize}
 \end{remark}
 
@@ -100,33 +100,33 @@ $W=\tfrac14[1,2,1]$ на соседях $\{-1,0,+1\}$.
 
 \begin{theorem}[T-CR]
 \label{thm:t-cr}
-Континуум не постулат микроуровня~$M$.
-При фиксированной $\ell_P$ и радиусе осреднения $R\ge 1$
-любой прибор с ядром~$\mathcal{B}$ (условия C0--C4) видит поле,
-неотличимое от непрерывного на шкалах $\lambda\gg\sigma_R\ell_P$,
-с относительной ошибкой $O((\sigma_R\ell_P/\lambda)^4)$.
+Континуум не постулат микроуровня~\gls{symb:Mlayer}.
+При фиксированной \gls{symb:ellP} и радиусе осреднения \gls{symb:auto:md58fad03}
+любой прибор с ядром~\gls{symb:auto:calB} (условия C0--C4) видит поле,
+неотличимое от непрерывного на шкалах \gls{symb:auto:m904c8cf1},
+с относительной ошибкой \gls{symb:auto:mb32627f1}.
 \end{theorem}
 
 \begin{proof}
 \puseref{осреднения с биномиальным ядром (C0--C4)}{def:soft-readout}
-ядро $\mathcal{B}$ --- $R$-кратная свёртка с $W=\tfrac14[1,2,1]^{\otimes 2R}$ на ортогональном срезе.
+ядро \gls{symb:auto:calB} --- \gls{symb:auto:m06576556}-кратная свёртка с \gls{symb:auto:mba365b87} на ортогональном срезе.
 
 \smallskip
 \emph{Одномерная цепь.}
-\pfrom{одного прохода $W=[1,2,1]/4$}
+\pfrom{одного прохода \gls{symb:auto:m871b0c86}}
 символ Фурье
-$\widehat W(k)=\tfrac12+\tfrac12\cos k=\cos^2(k/2)$.
-После $R$ проходов $\widehat W_R(k)=\cos^{2R}(k/2)$.
-Один проход сдвигает узел на $-1,0,+1$ с вероятностями $1/4$, $1/2$, $1/4$,
-поэтому дисперсия равна $1/4+1/4=1/2$.
-$R$ проходов складывают дисперсии: $\sigma_R^2=R/2$.
-Гауссово ядро с той же дисперсией имеет символ $G_R(k)=\exp(-\sigma_R^2 k^2/2)=\exp(-Rk^2/4)$.
+\gls{symb:auto:m836e529d}.
+После \gls{symb:auto:m06576556} проходов \gls{symb:auto:m9d056c0a}.
+Один проход сдвигает узел на \gls{symb:auto:m0de61a04} с вероятностями \gls{symb:auto:mf9d40614}, \gls{symb:auto:mee2caa07}, \gls{symb:auto:mf9d40614},
+поэтому дисперсия равна \gls{symb:auto:m190cf88a}.
+\gls{symb:auto:m06576556} проходов складывают дисперсии: \gls{symb:auto:me54e80af}.
+Гауссово ядро с той же дисперсией имеет символ \gls{symb:auto:me1d00074}.
 
-\ptransform{разложения $\ln\cos u=-u^2/2-u^4/12+O(u^6)$ при $u=k/2$}
+\ptransform{разложения \gls{symb:auto:m8fc859c6} при \gls{symb:auto:m5b8cfaa1}}
 \[
   \ln\cos(k/2)=-\frac{k^2}{8}-\frac{k^4}{192}+O(k^6).
 \]
-Умножение на $2R$ даёт логарифм символа:
+Умножение на \gls{symb:auto:mf51a431e} даёт логарифм символа:
 \[
   \ln\widehat W_R(k)=-\frac{Rk^2}{4}-\frac{Rk^4}{96}+O(Rk^6),
 \]
@@ -134,22 +134,22 @@ $R$ проходов складывают дисперсии: $\sigma_R^2=R/2$.
 \[
   \frac{\widehat W_R(k)}{G_R(k)}=\exp\Bigl(-\frac{Rk^4}{96}+O(Rk^6)\Bigr).
 \]
-При фиксированном~$R$ и $k\sigma_R\ll 1$ отклонение отношения от единицы есть $O(k^4)$,
-то есть $O((k\sigma_R)^4)$.
-Длина волны $\lambda=2\pi/k$ при $\ell_P=\caStepSpace$ переводит ту же оценку в $O((\sigma_R\ell_P/\lambda)^4)$.
+При фиксированном~\gls{symb:auto:m06576556} и \gls{symb:auto:m94acc829} отклонение отношения от единицы есть \gls{symb:auto:m27052460},
+то есть \gls{symb:auto:m8074f842}.
+Длина волны \gls{symb:auto:mb72913f1} при \gls{symb:auto:m0018a522} переводит ту же оценку в \gls{symb:auto:mb32627f1}.
 
 \smallskip
-\emph{Ультрафиолет и отсутствие $\caStepSpace\to 0$.}
-При $k\sim 1$ (масштаб $\ell_P$) имеем $\widehat W_R(k)\le e^{-cR}$: осреднение подавляет
-УФ-моды без предела $\caStepSpace\to 0$; континуум --- свойство осреднения на~$T$, не аксиома~$M$.
+\emph{Ультрафиолет и отсутствие \gls{symb:auto:m011c5425}.}
+При \gls{symb:auto:m6d00d61c} (масштаб \gls{symb:ellP}) имеем \gls{symb:auto:m2c476834}: осреднение подавляет
+УФ-моды без предела \gls{symb:auto:m011c5425}; континуум --- свойство осреднения на~\gls{symb:Ttemp}, не аксиома~\gls{symb:Mlayer}.
 
 \smallskip
-\emph{\latGCKshort\ в $(3{+}1)$.}
-На \latGCK\ ядро глубины~$2$ по путям (\cref{def:soft-readout}, гл.~\ref{ch:macro})
-даёт $w(0)=1/12$ и изотropный второй момент $M_{ij}=\tfrac43\delta_{ij}$
-(полное перечисление двухшаговых путей на~$N_{12}$).
-Separable накопление $W^{\otimes 2R}$ переносит одномерную оценку $O(k^4)$
-на каждую ось product-среза; изотropия $M$ обеспечивает одну шкалу $\sigma_R$ во всех
+\emph{\latGCKshort\ в \gls{symb:auto:m42ba13be}.}
+На \latGCK\ ядро глубины~2 по путям (\cref{def:soft-readout}, гл.~\ref{ch:macro})
+даёт \gls{symb:auto:m696d71e9} и изотropный второй момент \gls{symb:auto:mc7e56894}
+(полное перечисление двухшаговых путей на~\gls{symb:N12}).
+Separable накопление \gls{symb:auto:md5d4240a} переносит одномерную оценку \gls{symb:auto:m27052460}
+на каждую ось product-среза; изотropия \gls{symb:Mlayer} обеспечивает одну шкалу \gls{symb:auto:m9e11e36d} во всех
 направлениях осреднения.
 \end{proof}
 
@@ -158,71 +158,71 @@ Separable накопление $W^{\otimes 2R}$ переносит одноме�
 
 \begin{theorem}[T-CL]
 \label{thm:t-cl}
-На слое~$\Tlayer$ при фиксированных $\caStepSpace$, $\htick$ на~$\Mlayer$
-«классика'' --- предел по масштабу наблюдателя, не по $\caStepSpace\to 0$.
-Пусть $R$ --- радиус осреднения (\cref{def:soft-readout}),
-$\sigma_R^2=R/2$ на product-срезе,
-$\lambda$ --- длина волны наблюдаемой моды,
+На слое~\gls{symb:Ttemp} при фиксированных \gls{symb:a}, \gls{symb:dt} на~\gls{symb:Mlayer}
+«классика'' --- предел по масштабу наблюдателя, не по \gls{symb:auto:m011c5425}.
+Пусть \gls{symb:auto:m06576556} --- радиус осреднения (\cref{def:soft-readout}),
+\gls{symb:auto:me54e80af} на product-срезе,
+\gls{symb:lambda} --- длина волны наблюдаемой моды,
 \[
   \varepsilon=\frac{\sigma_R\caStepSpace}{\lambda},\qquad
   \chi=\Bigl(\frac{\caStepSpace}{\lambda}\Bigr)^2.
 \]
-При $\varepsilon\ll 1$, $\chi\ll 1$ и посылках \cref{thm:t-cr} и гидропредела
-(изотропное ядро глубины~$2$ на \latGCKshort):
+При \gls{symb:auto:mee36eece}, \gls{symb:auto:meacd573a} и посылках \cref{thm:t-cr} и гидропредела
+(изотропное ядро глубины~2 на \latGCKshort):
 \begin{enumerate}[label=(\roman*)]
-\item \textbf{Спектр.} $|\widehat W_R(k)-G_R(k)|/G_R(k)=O(\varepsilon^4)$ при $k\sim 2\pi\caStepSpace/\lambda$.
-\item \textbf{Лапласиан.} $(K^{*R}-I)\Phi=\tfrac{2R}{3}\caStepSpace^2\nabla^2\Phi+O(\varepsilon^4|\Phi|)$ в IR.
-\item \textbf{Динамика.} Эффективное уравнение NLSE/GL с вязкостью $\nu$ и остатком $O(\varepsilon^4)$
-  (разложение насыщающей фазы на медленном $\Phi$, \cref{sec:gl-free-energy}).
+\item \textbf{Спектр.} \gls{symb:auto:m093ca09f} при \gls{symb:auto:ma6cb6d63}.
+\item \textbf{Лапласиан.} \gls{symb:auto:mdb24015f} в IR.
+\item \textbf{Динамика.} Эффективное уравнение NLSE/GL с вязкостью \gls{symb:auto:nu} и остатком \gls{symb:auto:m2a6dbd0b}
+  (разложение насыщающей фазы на медленном \gls{symb:auto:Phi}, \cref{sec:gl-free-energy}).
 \item \textbf{Гидро.} Madelung-разложение даёт continuity+Euler/NS;
-  квантовое давление Бома $Q_{\mathrm{Bohm}}=O(\chi)$ на гладких модах;
-  при доминировании инерции и $\nu\nabla^2\mathbf v$ над $Q_{\mathrm{Bohm}}$ ---
+  квантовое давление Бома \gls{symb:auto:mc80f005a} на гладких модах;
+  при доминировании инерции и \gls{symb:auto:mdd932203} над \gls{symb:auto:m02e6a184} ---
   классическая гидродинамика.
 \end{enumerate}
 \end{theorem}
 
-\begin{remark}[Про $\caStepSpace\to\infty$ и $t_P\to\infty$]
-Увеличение $\caStepSpace$ при фиксированном метре эквивалентно $\varepsilon,\chi\to 0$
-(больше ячеек на длину волны), а не деформации планковской ячейки на~$\Mlayer$.
-Один лишь рост $t_P$ при фиксированном $\caStepSpace$ разрывает связку $\caSignalSpeed=\caStepSpace/\htick$
-(\cref{ch:carrier}); временная «классика'' --- это много тактов~$g$ на один макро-такт прибора.
+\begin{remark}[Про \gls{symb:auto:m9d583e5d} и \gls{symb:auto:mf49a5601}]
+Увеличение \gls{symb:a} при фиксированном метре эквивалентно \gls{symb:auto:m2f0204ac}
+(больше ячеек на длину волны), а не деформации планковской ячейки на~\gls{symb:Mlayer}.
+Один лишь рост \gls{symb:tP} при фиксированном \gls{symb:a} разрывает связку \gls{symb:auto:m72c98599}
+(\cref{ch:carrier}); временная «классика'' --- это много тактов~\gls{symb:auto:m54fd1711} на один макро-такт прибора.
 \end{remark}
 
-\begin{definition}[Квантовое давление Бома на~$\Tlayer$]
+\begin{definition}[Квантовое давление Бома на~\gls{symb:Ttemp}]
 \label{def:bohm-pressure}
-Для плотности $\rho>0$ на макроскопическом слое положим $u=\sqrt{\rho}$.
-В координатах прибора (единицы длины --- $\caStepSpace$ на~$\Mlayer$, см.~\cref{ch:carrier})
+Для плотности \gls{symb:auto:ma6f07ec0} на макроскопическом слое положим \gls{symb:auto:md690f240}.
+В координатах прибора (единицы длины --- \gls{symb:a} на~\gls{symb:Mlayer}, см.~\cref{ch:carrier})
 \[
   Q_{\mathrm{Bohm}}(x)\;:=\;-\frac{\planckHbar^2}{2m_{\mathrm{eff}}}\,
   \frac{\partial_x^2 u(x)}{u(x)},
 \]
-где $m_{\mathrm{eff}}$ --- эффективная масса пакета на~$\Tlayer$ из разложения насыщающей фазы
-(\cref{sec:gl-free-energy}); $\partial_x$ --- производная по координате прибора.
-В силовом уравнении Madelung на~$\Tlayer$ входит $-\partial_x Q_{\mathrm{Bohm}}$.
+где \gls{symb:auto:mcb77d319} --- эффективная масса пакета на~\gls{symb:Ttemp} из разложения насыщающей фазы
+(\cref{sec:gl-free-energy}); \gls{symb:auto:m498df6d1} --- производная по координате прибора.
+В силовом уравнении Madelung на~\gls{symb:Ttemp} входит \gls{symb:auto:m50ae88f7}.
 \end{definition}
 
-\begin{lemma}[Оценка $Q_{\mathrm{Bohm}}$ на гладкой модуляции]
+\begin{lemma}[Оценка \gls{symb:auto:m02e6a184} на гладкой модуляции]
 \label{lem:bohm-chi}
-Пусть $\rho(x)=\rho_0\bigl(1+\eta\cos(2\pi x/\lambda)\bigr)$ с $0\le\eta<1$,
-$\lambda\gg\caStepSpace$, $\chi=(\caStepSpace/\lambda)^2$.
-Тогда при $\chi\ll 1$
+Пусть \gls{symb:auto:m1d2916e1} с \gls{symb:auto:ma3b16099},
+\gls{symb:auto:m191b9b53}, \gls{symb:auto:mfd0fdb1e}.
+Тогда при \gls{symb:auto:meacd573a}
 \[
   \sup_x |Q_{\mathrm{Bohm}}(x)|
   \;\le\;
   \frac{\planckHbar^2}{m_{\mathrm{eff}}}\,
   \eta\,\chi\,\pi^2\,\bigl(1+O(\eta+\chi)\bigr).
 \]
-В частности $\sup|Q_{\mathrm{Bohm}}|=O(\eta\chi)=O(\chi)$ при фиксированной амплитуде $\eta$.
+В частности \gls{symb:auto:meb3dc705} при фиксированной амплитуде \gls{symb:auto:m2899aeb8}.
 \end{lemma}
 
 \begin{proof}
-Безразмеризуем $s=x/\lambda$, $k=2\pi/\lambda$; положим $\rho/\rho_0=1+\eta\cos\theta$, $\theta=ks$,
-$u(s)=\sqrt{1+\eta\cos\theta}$.
-\phence $\partial_x=k\partial_\theta$, $\partial_x^2=k^2\partial_\theta^2$.
+Безразмеризуем \gls{symb:auto:m1956c250}, \gls{symb:auto:m6a7a7ff8}; положим \gls{symb:auto:mbe22a510}, \gls{symb:auto:mc9e019f5},
+\gls{symb:auto:mdb0bc87d}.
+\phence \gls{symb:auto:mf8a17b74}, \gls{symb:auto:m0d22b939}.
 
 \smallskip
-\emph{Разложение по $\eta$.}
-При $|\eta|<1$ разложим $(1+\eta\cos\theta)^{1/2}$:
+\emph{Разложение по \gls{symb:auto:m2899aeb8}.}
+При \gls{symb:auto:m13b56110} разложим \gls{symb:auto:m392786a4}:
 \[
   (1+\eta\cos\theta)^{1/2}
   =1+\tfrac{\eta}{2}\cos\theta-\tfrac{\eta^2}{8}\cos^2\theta+O(\eta^3),
@@ -244,73 +244,73 @@ $u(s)=\sqrt{1+\eta\cos\theta}$.
   \Bigl|\frac{\partial_x^2 u}{u}\Bigr|
   \le\frac{k^2\eta}{2}+O(\eta^2 k^2).
 \]
-Подставляя $k=2\pi/\lambda$ и $\chi=(\caStepSpace/\lambda)^2$ при $\caStepSpace=1$ в решёточных единицах,
-$k^2=4\pi^2\chi$, получаем
-$\bigl|\partial_x^2 u/u\bigr|\le 2\pi^2\eta\chi+O(\eta^2\chi)$.
-Умножение на $\planckHbar^2/(2m_{\mathrm{eff}})$ даёт заявленную границу с $O(\eta+\chi)$ в скобке.
+Подставляя \gls{symb:auto:m6a7a7ff8} и \gls{symb:auto:mfd0fdb1e} при \gls{symb:auto:m86eda770} в решёточных единицах,
+\gls{symb:auto:m5c707d7b}, получаем
+\gls{symb:auto:ma6f5f2db}.
+Умножение на \gls{symb:auto:m014f7fae} даёт заявленную границу с \gls{symb:auto:mc52c56c3} в скобке.
 
 \smallskip
 \emph{Замечание о дискретной сетке.}
-На конечной решётке $\partial_x$ в~\cref{def:bohm-pressure} можно понимать как центральную разность
-шага $\caStepSpace$; при $\lambda\gg\caStepSpace$ замена $\partial_x^2\to\Delta^{(2)}_{\caStepSpace}$
-меняет правую часть на ту же ведущую $O(\eta\chi)$ с иной константой
-(ошибка дискретизации $O(\chi)$).
+На конечной решётке \gls{symb:auto:m498df6d1} в~\cref{def:bohm-pressure} можно понимать как центральную разность
+шага \gls{symb:a}; при \gls{symb:auto:m191b9b53} замена \gls{symb:auto:m5ec23305}
+меняет правую часть на ту же ведущую \gls{symb:auto:m534d6736} с иной константой
+(ошибка дискретизации \gls{symb:auto:m2d60fedb}).
 \end{proof}
 
 \begin{proof}[Доказательство пункта~\emph{(iv)} теоремы~\ref{thm:t-cl}]
-\pfrom{разложения Маделунга $\Phi=\sqrt\rho\,e^{iS/\planckHbar}$ на~$\Tlayer$}
-получаем уравнение непрерывности для $\rho$ и уравнение импульса для $v=\partial_x S/m_{\mathrm{eff}}$
-с силой $-\partial_x Q_{\mathrm{Bohm}}$ плюс градиенты давления от нелинейности насыщающей фазы и вязкости $\nu$
+\pfrom{разложения Маделунга \gls{symb:auto:m99bc8818} на~\gls{symb:Ttemp}}
+получаем уравнение непрерывности для \gls{symb:auto:rho} и уравнение импульса для \gls{symb:auto:m794d5d22}
+с силой \gls{symb:auto:m50ae88f7} плюс градиенты давления от нелинейности насыщающей фазы и вязкости \gls{symb:auto:nu}
 (модель, \S4.1.1-HL).
 
-\pusing{моды $\rho=\rho_0(1+\eta\cos(2\pi x/\lambda))$ и леммы~\ref{lem:bohm-chi}}
+\pusing{моды \gls{symb:auto:mcb2d364a} и леммы~\ref{lem:bohm-chi}}
 \[
   \sup_x|\partial_x Q_{\mathrm{Bohm}}(x)|=O\!\left(\frac{\eta\chi}{\lambda}\right)=O\!\left(\frac{\chi}{\lambda}\right).
 \]
-Инерционный член $\rho(\partial_t v+v\partial_x v)$ и вязкий $\nu\rho\partial_x^2 v$ на том же масштабе
-задаются макроскопической скоростью и $\nu$.
-\phence при $\chi\to 0$ и фиксированных $\rho_0$, $|v|$ доминируют $\nu\partial_x^2 v$ и $\rho v\partial_x v$
-над $-\partial_x Q_{\mathrm{Bohm}}$, и ведущим описанием пакета становится классическая гидродинамика (Навье--Стокс/Euler).
+Инерционный член \gls{symb:auto:m618f9a76} и вязкий \gls{symb:auto:mff23b363} на том же масштабе
+задаются макроскопической скоростью и \gls{symb:auto:nu}.
+\phence при \gls{symb:auto:m880872df} и фиксированных \gls{symb:auto:m3cbc5f36}, \gls{symb:auto:m05884f09} доминируют \gls{symb:auto:m8035c8ac} и \gls{symb:auto:m90450f3c}
+над \gls{symb:auto:m50ae88f7}, и ведущим описанием пакета становится классическая гидродинамика (Навье--Стокс/Euler).
 \end{proof}
 
 \begin{corollary}[Природа вихревой сингулярности уравнений Навье--Стокса и её снятие на решётке]
 \label{cor:navier-stokes-regularization}
-Классические уравнения Навье--Стокса на непрерывном пространстве~$\mathbb{R}^3$ являются асимптотическим приближением закона~$g$ лишь в длинноволновой области $\chi = (\caStepSpace/\lambda_\perp)^2 \ll 1$, где отброшено квантовое давление Бома $-\nabla Q_{\mathrm{Bohm}} = O(\chi/\lambda_\perp)$ и сняты ограничения дискретной ячейки.
-Когда трёхмерный вихревой шнур закручивается внутрь и растягивается вдоль оси, его поперечный радиус~$\lambda_\perp$ сжимается:
+Классические уравнения Навье--Стокса на непрерывном пространстве~\gls{symb:auto:Rthree} являются асимптотическим приближением закона~\gls{symb:auto:m54fd1711} лишь в длинноволновой области \gls{symb:auto:m167eb32c}, где отброшено квантовое давление Бома \gls{symb:auto:me36da5f0} и сняты ограничения дискретной ячейки.
+Когда трёхмерный вихревой шнур закручивается внутрь и растягивается вдоль оси, его поперечный радиус~\gls{symb:auto:m96c1eeec} сжимается:
 \begin{enumerate}[noitemsep]
-\item в формальной континуальной модели ($\caStepSpace = 0$, $\caSignalSpeed = \infty$) отсутствие минимального масштаба длины позволяет шнуру неограниченно утончаться ($\lambda_\perp\to 0$), вследствие чего градиенты скорости и давления при взаимном сокращении порождают нефизическую сингулярность $|v|\to\infty$ за конечное время при конечной полной энергии;
-\item на физическом носителе~\latGCKshort\ при сжатии вихря к масштабу решётки ($\lambda_\perp\to\caStepSpace$, $\chi\to 1$) условие $\chi\ll 1$ нарушается, и вступают в действие четыре барьера микроуровня~$\Mlayer$: возвращающая сила квантового давления Бома $-\nabla Q_{\mathrm{Bohm}}\propto \chi/\lambda_\perp$, минимальный радиус одевания топологического ядра $R_{\mathrm{dress}} = \caStepSpace$ (\fvolrefs{ch:floor1}), каузальный предел скорости $|v|\le\caSignalSpeed = \caStepSpace/\htick$ ($A_1$) и потолок насыщения фазового импульса и плотности~$K_P$ ($A_7$: $\rho\le\rho_P$).
+\item в формальной континуальной модели (\gls{symb:auto:m5ae340c1}, \gls{symb:auto:md3cf18a5}) отсутствие минимального масштаба длины позволяет шнуру неограниченно утончаться (\gls{symb:auto:mf613cfc2}), вследствие чего градиенты скорости и давления при взаимном сокращении порождают нефизическую сингулярность \gls{symb:auto:m857375e4} за конечное время при конечной полной энергии;
+\item на физическом носителе~\latGCKshort\ при сжатии вихря к масштабу решётки (\gls{symb:auto:m53337eba}, \gls{symb:auto:m734adc7b}) условие \gls{symb:auto:meacd573a} нарушается, и вступают в действие четыре барьера микроуровня~\gls{symb:Mlayer}: возвращающая сила квантового давления Бома \gls{symb:auto:m1701dfb6}, минимальный радиус одевания топологического ядра \gls{symb:auto:mdb69f1d2} (\fvolrefs{ch:floor1}), каузальный предел скорости \gls{symb:auto:mda4fd634} (\gls{symb:auto:m86684571}) и потолок насыщения фазового импульса и плотности~\gls{symb:KP} (\gls{symb:auto:mcaf110c2}: \gls{symb:auto:m5e5e0d19}).
 \end{enumerate}
-Поэтому в реальной жидкости сжимающийся вихревой шнур никогда не достигает бесконечной скорости, а стабилизируется на радиусе $R_{\min}\ge\caStepSpace$ в виде квантованной вихревой нити с целым инвариантом обмотки $n\in\mathbb{Z}$.
+Поэтому в реальной жидкости сжимающийся вихревой шнур никогда не достигает бесконечной скорости, а стабилизируется на радиусе \gls{symb:auto:m853fe8c0} в виде квантованной вихревой нити с целым инвариантом обмотки \gls{symb:auto:m3d000ca5}.
 \end{corollary}
 
 \section{Свободная энергия Ginzburg--Landau}
 \label{sec:gl-free-energy}
 
-Полная микродинамика~$g$ на~$\Mlayer$ слишком детальна для макроскопического прибора.
-Ситуация упрощается на шкалах $\lambda\gg\sigma_R\ell_P$ (\cref{thm:t-cr}): осреднение с биномиальным ядром (\cref{def:soft-readout})
-оставляет медленное поле $\Phi=\mathcal{B}z$, которое меняется от узла к узлу слабо по сравнению
-с фазовой структурой внутри~$\mathcal{B}$.
+Полная микродинамика~\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer} слишком детальна для макроскопического прибора.
+Ситуация упрощается на шкалах \gls{symb:auto:m904c8cf1} (\cref{thm:t-cr}): осреднение с биномиальным ядром (\cref{def:soft-readout})
+оставляет медленное поле \gls{symb:auto:m348bf992}, которое меняется от узла к узлу слабо по сравнению
+с фазовой структурой внутри~\gls{symb:auto:calB}.
 
 Различие структурированного и размазанного осреднённого поля удобно описывают параметром порядка.
-Естественным выбором служит та же $\Phi$ (аналог $\psi$ в теории Гинзбурга--Ландау, см.~Landau--Lifshitz, т.~IX, \S45):
-амплитуда и фаза на~$\Tlayer$.
+Естественным выбором служит та же \gls{symb:auto:Phi} (аналог \gls{symb:Psi} в теории Гинзбурга--Ландау, см.~Landau--Lifshitz, т.~IX, \S45):
+амплитуда и фаза на~\gls{symb:Ttemp}.
 
-\emph{Отправным пунктом} служит свободная энергия на объёме прибора~$V\subset\Tlayer$
-как функционал от~$\Phi(\mathbf{x})$.
+\emph{Отправным пунктом} служит свободная энергия на объёме прибора~\gls{symb:auto:m859f2a7d}
+как функционал от~\gls{symb:auto:me114b3c9}.
 По общим соображениям теории Ландау о фазовых переходах второго рода
 (там же, \S45; общая схема --- т.~V, \S146) плотность свободной энергии разлагается
-по степеням малого $\Phi$ и его \emph{первых} производных.
-Члены с $\nabla^2\Phi$, $\nabla^4\Phi$, \ldots{} отбрасываются: после~$\mathcal{B}$ поле достаточно
+по степеням малого \gls{symb:auto:Phi} и его \emph{первых} производных.
+Члены с \gls{symb:auto:mcdbb11f6}, \gls{symb:auto:me7d48fd9}, \ldots{} отбрасываются: после~\gls{symb:auto:calB} поле достаточно
 медленно в пространстве (аналог «фигурируют лишь первые производные'' в \S45).
 
-Глобальная фаза $U(1)_{\mathrm{vac}}$ переводит $\Phi\mapsto\Phi\,e^{i\theta}$.
-Физические величины на~$\Tlayer$ не должны зависеть от этой фазы с~$M$;
-поэтому в разложении допустимы инварианты $|\Phi|^2$, $|\Phi|^4$, $|\nabla\Phi|^2$.
+Глобальная фаза \gls{symb:auto:me9796d38} переводит \gls{symb:auto:m7bb59ac0}.
+Физические величины на~\gls{symb:Ttemp} не должны зависеть от этой фазы с~\gls{symb:Mlayer};
+поэтому в разложении допустимы инварианты \gls{symb:auto:meba1c310}, \gls{symb:auto:mbac53648}, \gls{symb:auto:md28d96d7}.
 
-Нелинейность насыщающей фазы при $\rho_E\ll K_P$ (\cref{def:kp}, гл.~\ref{ch:evolution})
-даёт ведущий член насыщения $\sim|\Phi|^4$; разложение вращателя по градиентам фазы
-после~$\mathcal{B}$ --- член $\sim|\nabla\Phi|^2$.
+Нелинейность насыщающей фазы при \gls{symb:auto:m55b47166} (\cref{def:kp}, гл.~\ref{ch:evolution})
+даёт ведущий член насыщения \gls{symb:auto:m59bba694}; разложение вращателя по градиентам фазы
+после~\gls{symb:auto:calB} --- член \gls{symb:auto:m9d9ebf0e}.
 Не повторяя полностью рассуждений гл.~\ref{ch:evolution}, запишем полную свободную энергию:
 \begin{equation}
 \label{eq:gl-free-energy}
@@ -322,17 +322,17 @@ $\bigl|\partial_x^2 u/u\bigr|\le 2\pi^2\eta\chi+O(\eta^2\chi)$.
       + \frac{\planckHbar^2}{2m}\,|\nabla\Phi|^2
     \Bigr)\,\mathrm{d}^3x.
 \end{equation}
-Здесь $\mathcal{F}_0$ --- свободная энергия однородного фона (при $\Phi\equiv 0$ на выбранном вакууме);
-$\alpha$ --- квадратичный коэффициент (положение «дна'' потенциала на~$\Tlayer$);
-$\beta>0$ --- коэффициент насыщения, в замыкании модели $\beta\equiv\omega_{\mathrm{macro}}$ из насыщающей фазы;
-множитель $\planckHbar^2/(2m)$ связывает градиентную энергию с механической лестницей ---
-по той же логике, что в \S4 т.~I выбор $L\propto mv^2$ фиксируется симметрией.
+Здесь \gls{symb:auto:m49ac8f57} --- свободная энергия однородного фона (при \gls{symb:auto:m81abdcce} на выбранном вакууме);
+\gls{symb:auto:alpha} --- квадратичный коэффициент (положение «дна'' потенциала на~\gls{symb:Ttemp});
+\gls{symb:auto:m8d36bfef} --- коэффициент насыщения, в замыкании модели \gls{symb:auto:m31008fe7} из насыщающей фазы;
+множитель \gls{symb:auto:m7f77e7ed} связывает градиентную энергию с механической лестницей ---
+по той же логике, что в \S4 т.~I выбор \gls{symb:auto:m2d2d406e} фиксируется симметрией.
 
-В однородном случае ($\Phi=\mathrm{const}$) минимизация~\eqref{eq:gl-free-energy} по $|\Phi|^2$
-при $\alpha<0$ даёт ненулевое равновесное $|\Phi|^2=-\alpha/\beta$;
-на фоне осциллирующего вакуума коэффициент~$\alpha$ фиксирован.
+В однородном случае (\gls{symb:auto:mb9948c2a}) минимизация~\eqref{eq:gl-free-energy} по \gls{symb:auto:meba1c310}
+при \gls{symb:auto:md7481f83} даёт ненулевое равновесное \gls{symb:auto:mf87ac42a};
+на фоне осциллирующего вакуума коэффициент~\gls{symb:auto:alpha} фиксирован.
 
-Варьируя~\eqref{eq:gl-free-energy} по $\Phi^*$ при фиксированных данных на $\partial V$:
+Варьируя~\eqref{eq:gl-free-energy} по \gls{symb:auto:m7aa12753} при фиксированных данных на \gls{symb:auto:m8d3398d3}:
 \begin{equation}
 \label{eq:gl-variation}
   \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}
@@ -340,16 +340,16 @@ $\beta>0$ --- коэффициент насыщения, в замыкании �
   - \frac{\planckHbar^2}{2m}\,\nabla^2\Phi
   + \beta\,|\Phi|^2\Phi.
 \end{equation}
-Условие $\delta\mathcal{F}_{\mathrm{GL}}=0$ --- статика медленного поля на~$\Tlayer$.
+Условие \gls{symb:auto:m8f038116} --- статика медленного поля на~\gls{symb:Ttemp}.
 
-Для \emph{медленной} эволюции $\Phi(t)$ динамика на~$\Tlayer$ задаётся тем же функционалом:
+Для \emph{медленной} эволюции \gls{symb:auto:mc4988def} динамика на~\gls{symb:Ttemp} задаётся тем же функционалом:
 \begin{equation}
 \label{eq:gl-dynamics}
   i\planckHbar\,\frac{\partial\Phi}{\partial t}
   = \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}.
 \end{equation}
-Это не новый постулат на~$\Mlayer$ (там действует только~$g$ из \cref{sec:g-law}),
-а макроскопическое уравнение, аналогичное переходу от $L$ к уравнениям Лагранжа
+Это не новый постулат на~\gls{symb:Mlayer} (там действует только~\gls{symb:auto:m54fd1711} из \cref{sec:g-law}),
+а макроскопическое уравнение, аналогичное переходу от \gls{symb:L} к уравнениям Лагранжа
 (т.~I, \S2) и от свободной энергии --- к уравнениям Гинзбурга--Ландау (т.~IX, \S45).
 
 \section{Нелинейное уравнение Шрёдингера и гидродинамика}
@@ -364,7 +364,7 @@ $\beta>0$ --- коэффициент насыщения, в замыкании �
   - \frac{\planckHbar^2}{2m}\,\nabla^2\Phi
   + \beta\,|\Phi|^2\Phi.
 \end{equation}
-В координатах плотности $|\Phi|^2$, при $\alpha=0$ на выбранном фоне, оно эквивалентно записи
+В координатах плотности \gls{symb:auto:meba1c310}, при \gls{symb:auto:mf5d63e32} на выбранном фоне, оно эквивалентно записи
 \begin{equation}
 \label{eq:nlse-gl-real}
   \frac{\partial\Phi}{\partial t}
@@ -373,25 +373,25 @@ $\beta>0$ --- коэффициент насыщения, в замыкании �
 \end{equation}
 
 \paragraph{Диссипация осреднения.}
-Член $\nu_{\mathrm{CA}}\nabla^2\Phi$ \emph{не} следует из~\eqref{eq:gl-free-energy}:
-он появляется только после учёта необратимости~$\mathcal{B}$ на~$\Tlayer$
+Член \gls{symb:auto:m5f4b3c69} \emph{не} следует из~\eqref{eq:gl-free-energy}:
+он появляется только после учёта необратимости~\gls{symb:auto:calB} на~\gls{symb:Ttemp}
 (\cref{lem:236}, \cref{prop:237}) и дискретного coarse-graining (\cref{sec:t-cr}).
-$\mathcal{F}_{\mathrm{GL}}$ задаёт \emph{обратимую} часть; $\nu_{\mathrm{CA}}$ --- кинематическая вязкость
+\gls{symb:auto:mc5d7c41e} задаёт \emph{обратимую} часть; \gls{symb:auto:maea4dde8} --- кинематическая вязкость
 макроуровня (ср.~диффузионное дополнение к волновому уравнению в курсе полей).
-Полное уравнение на~$\Tlayer$:
+Полное уравнение на~\gls{symb:Ttemp}:
 \[
   \frac{\partial\Phi}{\partial t}
   = \frac{i\planckHbar}{2m}\,\nabla^2\Phi
   - \frac{i\,\beta}{\planckHbar}\,|\Phi|^2\Phi
   + \nu_{\mathrm{CA}}\,\nabla^2\Phi,
 \]
-новый оператор на~$M$ при этом не вводится.
+новый оператор на~\gls{symb:Mlayer} при этом не вводится.
 
 \section{Туннелирование на решётке и правило Борна}
 \label{sec:macro-tunneling-born}
 
-Туннелирование на~$\Tlayer$ есть макроскопическое описание детерминированного затухания эванесцентной моды внутри классически запрещённой области $B\subset\Lambda$ ($V > E$), а правило Борна $|\Psi|^2$ --- статистика биномиального макрофильтра (\cref{prop:determinism}).
-Внутри барьера решёточное соотношение дисперсии первой зоны Бриллюэна переходит с вещественного волнового числа на мнимое $k = i\kappa_{\mathrm{tun}}$ ($\cos(i\kappa_{\mathrm{tun}}h_L) = \cosh(\kappa_{\mathrm{tun}}h_L)$):
+Туннелирование на~\gls{symb:Ttemp} есть макроскопическое описание детерминированного затухания эванесцентной моды внутри классически запрещённой области \gls{symb:auto:m61e0cad7} (\gls{symb:auto:mc016e3e9}), а правило Борна \gls{symb:auto:m1f18fb8b} --- статистика биномиального макрофильтра (\cref{prop:determinism}).
+Внутри барьера решёточное соотношение дисперсии первой зоны Бриллюэна переходит с вещественного волнового числа на мнимое \gls{symb:auto:m5211d026} (\gls{symb:auto:mddfdd22b}):
 \begin{gather}
 \label{eq:macro-lattice-tunneling-cosh}
   \cosh\bigl(\kappa_{\mathrm{tun}}h_L(K)\bigr) - 1
@@ -399,30 +399,30 @@ $\mathcal{F}_{\mathrm{GL}}$ задаёт \emph{обратимую} часть; $
   := \frac{m_{\mathrm{floor}}(K)\,\bigl(V(K)-E(K)\bigr)\,h_L(K)^2}{\hbar^2},\\
   \tau = \mathrm{e}^{-\kappa_{\mathrm{tun}}h_L(K)} = 1 + u - \sqrt{(1+u)^2 - 1} \in (0,1),\nonumber
 \end{gather}
-причём при переходе на любой когерентный этаж $h_L(K) = K\ell_P$ ($m_{\mathrm{floor}}(K)=m_{\mathrm{arg}}/K$, $V(K)-E(K)\propto E_0/K$) масштабный множитель $K^{-1}\cdot K^{-1}\cdot K^2 = 1$ в~$u(K)$ тождественно сокращается.
-При $u \ll 1$ ($\kappa_{\mathrm{tun}}h_L \simeq \sqrt{2u}$) на цепочке из $N$ рёбер толщины $L = Nh_L(K)$ формула~\eqref{eq:macro-lattice-tunneling-cosh} воспроизводит квазиклассический интеграл ВКБ:
+причём при переходе на любой когерентный этаж \gls{symb:auto:m3b8445d0} (\gls{symb:auto:mc3fbb38c}, \gls{symb:auto:m9bf3d8ee}) масштабный множитель \gls{symb:auto:mc58b57d2} в~\gls{symb:auto:m37b419c6} тождественно сокращается.
+При \gls{symb:auto:m52bfd8c4} (\gls{symb:auto:mdfd73414}) на цепочке из \gls{symb:Nscale} рёбер толщины \gls{symb:auto:md6eefbe8} формула~\eqref{eq:macro-lattice-tunneling-cosh} воспроизводит квазиклассический интеграл ВКБ:
 \[
   \frac{\mathcal{A}_{\mathrm{out}}}{\mathcal{A}_{\mathrm{in}}} \;=\; \tau^N \;\simeq\; \exp\!\left(-\frac{1}{\hbar}\int_B\sqrt{2m(V-E)}\,\mathrm{d}x\right).
 \]
-При высоких барьерах $u \gg 1$ декремент затухания \emph{на один элементарный шаг сетки} равен $\kappa_{\mathrm{tun}}h_L = \operatorname{arccosh}(1+u) \simeq \ln(2u)$ (устраняя градиентную сингулярность $\sqrt{2u}$ на масштабе одного ребра), тогда как \emph{на всей толщине макроскопического барьера} $L = Nh_L$ полная вероятность прохождения жёстко подавляется по степенному закону:
+При высоких барьерах \gls{symb:auto:m37ae6afb} декремент затухания \emph{на один элементарный шаг сетки} равен \gls{symb:auto:m8d89de0c} (устраняя градиентную сингулярность \gls{symb:auto:mf06531d2} на масштабе одного ребра), тогда как \emph{на всей толщине макроскопического барьера} \gls{symb:auto:m8add7f2f} полная вероятность прохождения жёстко подавляется по степенному закону:
 \[
   \left|\frac{\mathcal{A}_{\mathrm{out}}}{\mathcal{A}_{\mathrm{in}}}\right|^2 \;=\; \tau^{2N} \;=\; \mathrm{e}^{-2N\operatorname{arccosh}(1+u)} \;\simeq\; (2u)^{-2N} \;\longrightarrow\; 0.
 \]
 
-Одиночный отсчёт многопиксельного детектора и правило Борна $|\Psi(x)|^2$ следуют из той же локальной динамики: на фоне кипящего вакуума \texttt{VACUUM\_BOIL} ($N_\varphi = 13$ фазовых классов Гейзенберга с подпороговым преднатягом $|\Phi_0| < \Delta\varphi_{\mathrm{disc}} = 41$ тик) при подлёте одноквантового ($n_E = 1$) волнового пакета порог $|\Phi(x_*,t_*)| \ge 41$ тик в такт~$t_*$ первым преодолевает один резонансный узел~$x_*$. Волна разрядки от узла~$x_*$ распространяется по детектору со скоростью~$c_0$ и снимает заряд с соседних узлов до достижения ими порога; при многоквантовом фронте ($n_E \ge 2$) порог в такт~$t_*$ проходят сразу несколько узлов, давая многофотонное совпадение. Усреднение по такту прихода волны относительно $N_\varphi = 13$ фазовых классов вакуума воспроизводит распределение $|\Psi(x)|^2$.
+Одиночный отсчёт многопиксельного детектора и правило Борна \gls{symb:auto:m66cf201d} следуют из той же локальной динамики: на фоне кипящего вакуума \texttt{VACUUM\_BOIL} (\gls{symb:auto:mcc9da46f} фазовых классов Гейзенберга с подпороговым преднатягом \gls{symb:auto:m1d85f21a} тик) при подлёте одноквантового (\gls{symb:auto:md3411761}) волнового пакета порог \gls{symb:auto:m0a59ef84} тик в такт~\gls{symb:auto:mda153078} первым преодолевает один резонансный узел~\gls{symb:auto:mb8202da0}. Волна разрядки от узла~\gls{symb:auto:mb8202da0} распространяется по детектору со скоростью~\gls{symb:c0} и снимает заряд с соседних узлов до достижения ими порога; при многоквантовом фронте (\gls{symb:auto:m40efc0dd}) порог в такт~\gls{symb:auto:mda153078} проходят сразу несколько узлов, давая многофотонное совпадение. Усреднение по такту прихода волны относительно \gls{symb:auto:mcc9da46f} фазовых классов вакуума воспроизводит распределение \gls{symb:auto:m66cf201d}.
 
-\section{Отличие дискретной квантовой механики (ДКМ на \texorpdfstring{$\Mlayer$}{M}) от интерпретаций непрерывной квантовой механики (НКМ)}
+\section{Отличие дискретной квантовой механики (ДКМ на \gls{symb:Mlayer}) от интерпретаций непрерывной квантовой механики (НКМ)}
 \label{sec:macro-qm-mechanics-vs-interpretations}
 
 Стандартные интерпретации квантовой механики (копенгагенская, многомировая, бомовская, реляционная) принимают континуальное уравнение Шрёдингера и правило Борна в качестве исходных постулатов и полностью совпадают друг с другом во всех численных предсказаниях.
-Построенная выше схема $\Mlayer\to\Tlayer$ решает другую задачу: подобно тому как молекулярно-кинетическая теория выводит макроскопическую термодинамику из дискретной кинетики столкновений, обратимый клеточный автомат~$g$ на кольце $\mathbb{Z}_{512}[i]^2$ и решётке~\latGCKshort\ выводит квантовомеханическое поведение на любом когерентном этаже $h_L(K) = K\ell_P$ (где $s_{\mathrm{floor}}(K) = p_{\mathrm{floor}}(K)h_L(K) \equiv \ladderAction = \planckHbar/2$) и формулирует четыре проверяемых расхождения с линейным континуальным формализмом на границах регистра ячейки (\cref{lab:ce-m-05}):
+Построенная выше схема \gls{symb:auto:m16eb9e93} решает другую задачу: подобно тому как молекулярно-кинетическая теория выводит макроскопическую термодинамику из дискретной кинетики столкновений, обратимый клеточный автомат~\gls{symb:auto:m54fd1711} на кольце \gls{symb:auto:m47b3f7b7} и решётке~\latGCKshort\ выводит квантовомеханическое поведение на любом когерентном этаже \gls{symb:auto:m3b8445d0} (где \gls{symb:auto:mc2fc149e}) и формулирует четыре проверяемых расхождения с линейным континуальным формализмом на границах регистра ячейки (\cref{lab:ce-m-05}):
 \begin{enumerate}[leftmargin=*,noitemsep]
-\item \textbf{Конечный фазовый порог дискретности ($\Delta\varphi_{\mathrm{disc}} = 41$ тик из $N_{\mathrm{ring}} = 512$):}
-  возмущения с набегом голономии $|\Phi| \le 40$ тиков дают $n_E = \lfloor|\Phi|/41\rfloor = 0$ и проходят сквозь среду без диссипации и без срабатывания детектора (жёсткий порог квантового эффекта Зенона и сохранения видности интерференционных полос).
+\item \textbf{Конечный фазовый порог дискретности (\gls{symb:auto:md56d7e14} тик из \gls{symb:auto:mc1444f7b}):}
+  возмущения с набегом голономии \gls{symb:auto:ma58ec138} тиков дают \gls{symb:auto:m27faf58a} и проходят сквозь среду без диссипации и без срабатывания детектора (жёсткий порог квантового эффекта Зенона и сохранения видности интерференционных полос).
 \item \textbf{Пороговая активация ячейки и восстановление параболы Борна на макрошкале:}
-  на уровне одиночной суперъячейки вероятность переключения по $N_\varphi = 13$ фазовым классам вакуума \texttt{VACUUM\_BOIL} имеет порог отсечки~$A_0$ и верхнее насыщение Бекенштейна, сходясь к квадратичной зависимости $(A - A_0)^2$ ($R^2 \approx 0{,}98$) на рабочем участке детектора.
+  на уровне одиночной суперъячейки вероятность переключения по \gls{symb:auto:mcc9da46f} фазовым классам вакуума \texttt{VACUUM\_BOIL} имеет порог отсечки~\gls{symb:auto:mb09bb11b} и верхнее насыщение Бекенштейна, сходясь к квадратичной зависимости \gls{symb:auto:mf21e46e1} (\gls{symb:auto:m06d0b10e}) на рабочем участке детектора.
 \item \textbf{Решёточная регулярность шага туннелирования:}
-  при высоких барьерах $u \gg 1$ декремент затухания на один шаг решётки растёт логарифмически как $\operatorname{arccosh}(1+u) \simeq \ln(2u)$ при степенном подавлении полного прохождения $\tau^{2N} \simeq (2u)^{-2N}$ на толщине $L = Nh_L(K)$.
-\item \textbf{Геометрическая лестница корреляций на кубооктаэдре ($\caKappaGeom = 1/\sqrt{2}$):}
-  проекция диагональных вершин кубооктаэдра~$V_{12}$ на оси квадратных граней~$\square_6$ задаёт множитель $\caKappaGeom^{-1} = \sqrt{2}$, связывающий максимум сепарабельного состояния ($S_{\mathrm{prod}} = \sqrt{2}$), границу локальных скрытых переменных ($S_{\mathrm{LHV}} = d-1 = 2$) и предел Цирельсона двухчастичного противофазного синглета ($S_{\mathrm{QM}} = (d-1)/\caKappaGeom = 4\caKappaGeom = 2\sqrt{2}$).
+  при высоких барьерах \gls{symb:auto:m37ae6afb} декремент затухания на один шаг решётки растёт логарифмически как \gls{symb:auto:ma1eb9d00} при степенном подавлении полного прохождения \gls{symb:auto:m98d16640} на толщине \gls{symb:auto:md6eefbe8}.
+\item \textbf{Геометрическая лестница корреляций на кубооктаэдре (\gls{symb:auto:m6f66e0ef}):}
+  проекция диагональных вершин кубооктаэдра~\gls{symb:auto:m8c63eb33} на оси квадратных граней~\gls{symb:auto:md22be66d} задаёт множитель \gls{symb:auto:mb792d0d3}, связывающий максимум сепарабельного состояния (\gls{symb:auto:m41ed1e20}), границу локальных скрытых переменных (\gls{symb:auto:mdd845047}) и предел Цирельсона двухчастичного противофазного синглета (\gls{symb:auto:m30a7bf94}).
 \end{enumerate}

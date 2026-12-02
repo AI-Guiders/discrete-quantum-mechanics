@@ -41,7 +41,9 @@
 \newcommand{\PlanckCell}{\caPlanckCell}
 
 % Поддержка единого каталога формул и экспликации величин («где: ... [размерность]»)
-\newcommand{\whereitem}[3]{\item $#1$ --- #2~\texttt{[#3]}}
+\newcommand{\whereitem}[3]{\item \ensuremath{#1} --- #2~\texttt{[#3]}}
+\newcommand{\wheresymb}[1]{\item \gls{#1} --- \glsentrydesc{#1}~\texttt{[\notationentryunit{#1}]}}
+\newcommand{\wheresymbdesc}[2]{\item \gls{#1} --- #2~\texttt{[\notationentryunit{#1}]}}
 \newcommand{\wherelegend}[1]{\begin{formulawhere}\begin{itemize}#1\end{itemize}\end{formulawhere}}
 \newcommand{\newformulaentry}[5]{}
 \newcommand{\useformula}[1]{}

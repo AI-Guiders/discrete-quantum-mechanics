@@ -7,6 +7,8 @@ using the `WikidataAuthorityResolver` and emits `LintIssue` records.
 
 from __future__ import annotations
 
+from pathlib import Path
+import re
 from typing import Protocol
 
 from .models import LintIssue, TermCandidate
@@ -89,13 +91,14 @@ class TheoremHeaderHygieneRule:
             return []
         issues: list[LintIssue] = []
         header = candidate.text
-        if len(header) > self.max_len:
+        visible_header = re.sub(r"\\gls\{[^}]+\}", "X", header)
+        if len(visible_header) > self.max_len:
             issues.append(
                 LintIssue(
                     file=candidate.file,
                     line=candidate.line,
                     code="LONG-THEOREM-TITLE",
-                    message=f"Theorem title is {len(header)} chars (> {self.max_len}): '{header[:75]}...'. Keep theorem titles concise.",
+                    message=f"Theorem title is {len(visible_header)} chars (> {self.max_len}): '{header[:75]}...'. Keep theorem titles concise.",
                 )
             )
         if "\\texttt" in header:
@@ -147,10 +150,7 @@ class ProseCodeLeakRule:
 
 
 class InlineMathReadabilityRule:
-    """Forbids overly long inline math expressions $...$ in prose; derivations belong in display equations or \\eqref{...}."""
-
-    def __init__(self, max_math_len: int = 135) -> None:
-        self.max_math_len = max_math_len
+    """Forbids inline math $...$ in prose: formulas belong in display equations and symbols belong in the glossary (\\gls{symb:...})."""
 
     def evaluate(
         self,
@@ -161,13 +161,45 @@ class InlineMathReadabilityRule:
         if candidate.kind != "inline_math":
             return []
         expr = candidate.text
-        if len(expr) > self.max_math_len:
+        return [
+            LintIssue(
+                file=candidate.file,
+                line=candidate.line,
+                code="INLINE-MATH-FORBIDDEN",
+                message=f"Inline math '${expr}$' is forbidden in prose. Move equations/conditions to structured display blocks or use glossary symbol \\gls{{symb:...}}.",
+            )
+        ]
+
+
+class GlossarySymbolExistenceRule:
+    """Ensures every \\gls{symb:...} reference in chapters is registered in books/shared/glossary/notation-entries*.tex."""
+
+    def __init__(self, glossary_dir: Path | None = None) -> None:
+        g_dir = glossary_dir or (Path(__file__).resolve().parents[2] / "books" / "shared" / "glossary")
+        self.registered: set[str] = set()
+        entry_re = re.compile(r"\\newnotationentry[MT]?\{([^}]+)\}")
+        for gname in ("notation-entries.tex", "notation-entries-physics.tex", "notation-entries-autogen.tex"):
+            p = g_dir / gname
+            if p.exists():
+                for m in entry_re.finditer(p.read_text(encoding="utf-8")):
+                    self.registered.add(m.group(1).strip())
+
+    def evaluate(
+        self,
+        candidate: TermCandidate,
+        resolver: WikidataAuthorityResolver,
+    ) -> list[LintIssue]:
+        del resolver
+        if candidate.kind != "gls_symbol":
+            return []
+        sid = candidate.text
+        if sid not in self.registered:
             return [
                 LintIssue(
                     file=candidate.file,
                     line=candidate.line,
-                    code="LONG-INLINE-MATH",
-                    message=f"Inline formula is {len(expr)} chars (> {self.max_math_len}): '${expr[:65]}...$'. Move derivation to a display equation or cite via \\eqref{{...}}.",
+                    code="UNKNOWN-GLS-SYMBOL",
+                    message=f"Glossary symbol '\\gls{{{sid}}}' is not registered in books/shared/glossary/notation-entries*.tex.",
                 )
             ]
         return []
@@ -180,4 +212,5 @@ def default_rules() -> list[TerminologyRule]:
         TheoremHeaderHygieneRule(),
         ProseCodeLeakRule(),
         InlineMathReadabilityRule(),
+        GlossarySymbolExistenceRule(),
     ]

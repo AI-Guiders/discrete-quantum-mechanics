@@ -48,15 +48,49 @@ INLINE_CODE_RE = re.compile(r"\\texttt\{([a-zA-Z0-9_\\/.]+)\}")
 # 5. Inline math $...$ (single dollar, not $$...$$)
 INLINE_MATH_RE = re.compile(r"(?<!\$)\$(?!\$)([^$\n]+)\$(?!\$)")
 
+# 6. Glossary symbol reference \gls{...}
+GLS_SYMBOL_RE = re.compile(r"\\gls\{([^}]+)\}")
+
+SKIP_MATH_ENVS = {
+    "equation",
+    "equation*",
+    "align",
+    "align*",
+    "gather",
+    "gather*",
+    "multline",
+    "multline*",
+    "tabular",
+    "longtable",
+    "tikzpicture",
+    "lstlisting",
+    "verbatim",
+}
+
 
 def extract_candidates(path: Path) -> list[TermCandidate]:
     """Extract all terminology and prose candidates from a LaTeX file."""
     candidates: list[TermCandidate] = []
     lines = path.read_text(encoding="utf-8").splitlines()
+    env_stack: list[str] = []
+    in_display_bracket = False
 
     for lineno, line in enumerate(lines, start=1):
         stripped = line.strip()
         if not stripped or stripped.startswith("%"):
+            continue
+
+        for m_env in re.finditer(r"\\(begin|end)\{([^}]+)\}", stripped):
+            kind, ename = m_env.group(1), m_env.group(2)
+            if ename in SKIP_MATH_ENVS:
+                if kind == "begin":
+                    env_stack.append(ename)
+                elif env_stack and env_stack[-1] == ename:
+                    env_stack.pop()
+        if re.search(r"(?<!\\)\\\[", stripped):
+            in_display_bracket = True
+        if re.search(r"(?<!\\)\\\]", stripped):
+            in_display_bracket = False
             continue
 
         for m in HYPHEN_EPONYM_RE.finditer(line):
@@ -106,8 +140,17 @@ def extract_candidates(path: Path) -> list[TermCandidate]:
                     )
                 )
 
-            # Skip table rows (contain '&') and headers when checking inline math length in prose
-            if "&" not in line and not stripped.startswith(("\\chapter", "\\section", "\\subsection", "\\caption", "\\begin{theorem}", "\\begin{lemma}", "\\begin{proposition}", "\\begin{corollary}")):
+            for m in GLS_SYMBOL_RE.finditer(line):
+                candidates.append(
+                    TermCandidate(
+                        file=path,
+                        line=lineno,
+                        kind="gls_symbol",
+                        text=m.group(1).strip(),
+                    )
+                )
+
+            if not env_stack and not in_display_bracket and "&" not in line and not stripped.startswith("\\whereitem{"):
                 for m in INLINE_MATH_RE.finditer(line):
                     math_expr = m.group(1).strip()
                     candidates.append(
