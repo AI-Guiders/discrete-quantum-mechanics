@@ -6,44 +6,44 @@
 \begin{equation}
 \label{eq:compute-bv-budget}
 \begin{aligned}
-  \caBitBudget &= \frac{2\pi}{\ln 2} \approx 9{,}06472\ \mathrm{бит}
-  \quad\Longrightarrow\quad
-  \mathrm{mod\_bits} = \lfloor\caBitBudget\rfloor = 9\ \mathrm{бит},\\
-  \phaseRingCount &= 2^{\mathrm{mod\_bits}} = 512.
+ \caBitBudget &= \frac{2\pi}{\ln 2} \approx 9{,}06472\ \mathrm{бит}
+ \quad\Longrightarrow\quad
+ \mathrm{mod\_bits} = \lfloor\caBitBudget\rfloor = 9\ \mathrm{бит},\\
+ \phaseRingCount &= 2^{\mathrm{mod\_bits}} = 512.
 \end{aligned}
 \end{equation}
 
 \section{Разбиение 9-битного регистра и 16-битное слово полуспинора}
 \label{sec:compute-register-layout}
 
-Все структурные числа вычислительного ядра выводятся из пары \gls{symb:auto:m32833c71} без свободных констант (`mt\_ca.si\_constants.PLANCK\_CELL`):
+Все структурные числа вычислительного ядра выводятся из пары \gls{symb:auto:m32833c71} без свободных констант :
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Биты дробной части амплитуды (\gls{symb:auto:mc0f5e0a1}) и квант пола \gls{symb:auto:me9a00bdc}:}
-  вычитание числа пространственных измерений \gls{symb:auto:m92d322b1} из полного битового бюджета ячейки \gls{symb:auto:mf9000027} фиксирует число бит амплитудной сетки:
-  \[
-    \mathrm{frac\_bits} = \lfloor\caBitBudget\rfloor - d = 9 - 3 = 6\ \mathrm{бит},
-    \qquad
-    z_{\min} = 2^{-\mathrm{frac\_bits}} = \frac{1}{64},
-    \qquad
-    N_{\mathrm{HB}} = 2^{\mathrm{frac\_bits}} - 1 = 63.
-  \]
+ вычитание числа пространственных измерений \gls{symb:auto:m92d322b1} из полного битового бюджета ячейки \gls{symb:auto:mf9000027} фиксирует число бит амплитудной сетки:
+ \[
+ \mathrm{frac\_bits} = \lfloor\caBitBudget\rfloor - d = 9 - 3 = 6\ \mathrm{бит},
+ \qquad
+ z_{\min} = 2^{-\mathrm{frac\_bits}} = \frac{1}{64},
+ \qquad
+ N_{\mathrm{HB}} = 2^{\mathrm{frac\_bits}} - 1 = 63.
+ \]
 \item \textbf{Иерархический бюджет башни (\gls{symb:auto:m711f6a0b}) и бит занятости \gls{symb:auto:m122436cf}:}
-  резервирование одного бита под булеву занятость ячейки веществом (\gls{symb:auto:m0434f649} для ядра планкона, \gls{symb:auto:maefd60eb} для кипящего вакуума) оставляет ровно
-  \[
-    \vevHierarchySteps = \lfloor\caBitBudget\rfloor - 1_{\mathrm{occupancy}} = 9 - 1 = 8\ \mathrm{бит},
-  \]
-  причём сумма 9 бит фазового кольца, 6 бит амплитудной сетки и 1 бита занятости составляет ровно одно 16-битное машинное полуслово на каждую компоненту спинора:
-  \begin{equation}
-  \label{eq:compute-16bit-word}
-    \mathrm{mod\_bits} + \mathrm{frac\_bits} + 1_{\mathrm{occupancy}} = 9 + 6 + 1 = 16\ \mathrm{бит} = 2\,\vevHierarchySteps.
-  \end{equation}
+ резервирование одного бита под булеву занятость ячейки веществом (\gls{symb:auto:m0434f649} для ядра планкона, \gls{symb:auto:maefd60eb} для кипящего вакуума) оставляет ровно
+ \[
+ \vevHierarchySteps = \lfloor\caBitBudget\rfloor - 1_{\mathrm{occupancy}} = 9 - 1 = 8\ \mathrm{бит},
+ \]
+ причём сумма 9 бит фазового кольца, 6 бит амплитудной сетки и 1 бита занятости составляет ровно одно 16-битное машинное полуслово на каждую компоненту спинора:
+ \begin{equation}
+ \label{eq:compute-16bit-word}
+ \mathrm{mod\_bits} + \mathrm{frac\_bits} + 1_{\mathrm{occupancy}} = 9 + 6 + 1 = 16\ \mathrm{бит} = 2\,\vevHierarchySteps.
+ \end{equation}
 \item \textbf{Дискретный порог дискретности (\gls{symb:auto:md56d7e14} такт) и противофазный импульс (256 тактов):}
-  минимальный фазовый шаг \gls{symb:auto:m3b68be1b} и фермионный обменный сдвиг \gls{symb:auto:m5aa2cda7} представлены на кольце \gls{symb:Z512} точными целыми числами тактов:
-  \begin{align*}
-    \Delta\varphi_{\mathrm{disc}} &= \mathrm{round}\!\left(\phaseRingCount\,\frac{\Delta\varphi_{\min}}{2\pi}\right) = 41\ \mathrm{такт},\qquad
-    \Phi_{\mathrm{Pauli}} = \frac{\phaseRingCount}{2} = 256\ \mathrm{тактов},\\
-    N_\varphi &= \left\lceil\frac{\phaseRingCount}{\Delta\varphi_{\mathrm{disc}}}\right\rceil = 13 = 1 + \geomNeighborTwelve.
-  \end{align*}
+ минимальный фазовый шаг \gls{symb:auto:m3b68be1b} и фермионный обменный сдвиг \gls{symb:auto:m5aa2cda7} представлены на кольце \gls{symb:Z512} точными целыми числами тактов:
+ \begin{align*}
+ \Delta\varphi_{\mathrm{disc}} &= \mathrm{round}\!\left(\phaseRingCount\,\frac{\Delta\varphi_{\min}}{2\pi}\right) = 41\ \mathrm{такт},\qquad
+ \Phi_{\mathrm{Pauli}} = \frac{\phaseRingCount}{2} = 256\ \mathrm{тактов},\\
+ N_\varphi &= \left\lceil\frac{\phaseRingCount}{\Delta\varphi_{\mathrm{disc}}}\right\rceil = 13 = 1 + \geomNeighborTwelve.
+ \end{align*}
 \end{enumerate}
 
 \begin{table}[htbp]

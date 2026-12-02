@@ -38,7 +38,10 @@ class TerminologyOrchestrator:
         files: list[Path] = []
         for p in paths:
             if p.is_dir():
-                files.extend(sorted(p.rglob("*.tex")))
+                for f in sorted(p.rglob("*.tex")):
+                    if "glossary" in f.parts or "preamble" in f.name or (f.name == "main.tex" and "books" in f.parts):
+                        continue
+                    files.append(f)
             elif p.is_file():
                 files.append(p)
 
@@ -56,7 +59,12 @@ def run_cli(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Anti-Frankenstein scientific terminology & prose hygiene orchestrator (Wikidata + Wikipedia)."
     )
-    parser.add_argument("paths", nargs="+", help="LaTeX files or directories to audit")
+    parser.add_argument(
+        "paths",
+        nargs="*",
+        default=["books", "papers"],
+        help="LaTeX files or directories to audit (defaults to 'books' and 'papers')",
+    )
     parser.add_argument(
         "--cache",
         default=str(Path(__file__).resolve().parent / "wikidata_terms.json"),

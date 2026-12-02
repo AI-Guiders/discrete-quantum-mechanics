@@ -8,8 +8,8 @@
 
 $$
 t_{\mathrm{SI}}(\tau) = \tau\, \Delta t = \tau\, \kappa \,t_P,
-    \qquad
-     \Delta t = \frac{ a }{ c_0 } = \frac{t_P}{\sqrt{2}} \approx 3{,}812\times 10^{-44}\ \mathrm{с}. \tag{1}
+ \qquad
+  \Delta t = \frac{ a }{ c_0 } = \frac{t_P}{\sqrt{2}} \approx 3{,}812\times 10^{-44}\ \mathrm{с}. \tag{1}
 $$
 
 ---
@@ -20,9 +20,9 @@ $$
 
 $$
 \begin{aligned}
-    \mathrm{IV} &= (b_{\mathrm{chir}} \ll 8) \;\big|\; \mathrm{mask}_8 \;\in\; \bigl\{0, 1, \ldots,  N_{\mathrm{ring}} - 1\bigr\},\\
-    1_{\mathrm{chir}} + 2^d_{\mathrm{octants}} &= 1 +  N_{\mathrm{hier}} = \lfloor B_V \rfloor = 9\text{ бит}\quad( N_{\mathrm{ring}} = 2^9 = 512).
-  \end{aligned} \tag{2}
+ \mathrm{IV} &= (b_{\mathrm{chir}} \ll 8) \;\big|\; \mathrm{mask}_8 \;\in\; \bigl\{0, 1, \ldots,  N_{\mathrm{ring}} - 1\bigr\},\\
+ 1_{\mathrm{chir}} + 2^d_{\mathrm{octants}} &= 1 +  N_{\mathrm{hier}} = \lfloor B_V \rfloor = 9\text{ бит}\quad( N_{\mathrm{ring}} = 2^9 = 512).
+ \end{aligned} \tag{2}
 $$
 
 ---
@@ -38,10 +38,10 @@ $$
 **[(4)](ch02.md#eq:cosmo-baryon-to-photon)** · §2.2 — *Теорема о 9-битном начальном векторе зародыша ($\mathrm{IV}=263$) и барионной асимметрии $\eta_B$* · `eq:cosmo-baryon-to-photon`
 
 $$
-\eta_B := \frac{n_B}{n_\gamma}
-    = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{ N_{\mathrm{hier}} }\,\alpha_{\mathrm{fs}}^4
-    = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4
-    \approx 6{,}135\times 10^{-10} \tag{4}
+\eta_B:= \frac{n_B}{n_\gamma}
+ = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{ N_{\mathrm{hier}} }\,\alpha_{\mathrm{fs}}^4
+ = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4
+ \approx 6{,}135\times 10^{-10} \tag{4}
 $$
 
 ---
@@ -52,9 +52,9 @@ $$
 
 $$
 \Lambda_{\mathrm{bubble}}\,\ell_P^2
-    = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2}
-    = \frac{3 - \sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2}
-    \approx 3{,}06\times 10^{-122} \tag{5}
+ = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2}
+ = \frac{3 - \sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2}
+ \approx 3{,}06\times 10^{-122} \tag{5}
 $$
 
 ---
@@ -71,8 +71,8 @@ $$
 
 $$
 D_{\mathrm{vac}}(x) \;=\; 9856 \;-\; \sum_{y\in x+O_2} |A_{xy}|,
-    \qquad
-    D_{\mathrm{vac}}(x) \ne 9856 \;\Longleftrightarrow\; \sum_{y\in x+O_2} |A_{xy}| > 0. \tag{7}
+ \qquad
+ D_{\mathrm{vac}}(x) \ne 9856 \;\Longleftrightarrow\; \sum_{y\in x+O_2} |A_{xy}| > 0. \tag{7}
 $$
 
 ---
@@ -81,11 +81,11 @@ $$
 
 $$
 \frac{\Omega_{\mathrm{DM}}}{\Omega_b}
-    = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}}
-    = \frac{2048}{384}
-    = \frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}
-    = \frac{2\, N_{\mathrm{hier}} }{d}
-    = \frac{16}{3} \approx 5{,}3333 \tag{8}
+ = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}}
+ = \frac{2048}{384}
+ = \frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}
+ = \frac{2\, N_{\mathrm{hier}} }{d}
+ = \frac{16}{3} \approx 5{,}3333 \tag{8}
 $$
 
 ---
@@ -94,11 +94,11 @@ $$
 
 $$
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ly}\alpha}}
-    = \frac{1}{d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} }
-    \quad\Longleftrightarrow\quad
-    \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}}
-    = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} }
-    \approx 0{,}01875 \tag{9}
+ = \frac{1}{d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} }
+ \quad\Longleftrightarrow\quad
+ \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}}
+ = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} }
+ \approx 0{,}01875 \tag{9}
 $$
 
 ---
@@ -107,11 +107,11 @@ $$
 
 $$
 1 + z_{\mathrm{CMB}}
-    = \left(\frac{N_{\mathrm{today}}}{N_{\mathrm{CMB}}}\right)^{(d-1)/d}
-    \approx 1095{,}95
-    \;\longleftrightarrow\;
-    \frac{ N_{\mathrm{hier}} }{\alpha_{\mathrm{fs}}}
-    \approx 1096{,}29 \tag{10}
+ = \left(\frac{N_{\mathrm{today}}}{N_{\mathrm{CMB}}}\right)^{(d-1)/d}
+ \approx 1095{,}95
+ \;\longleftrightarrow\;
+ \frac{ N_{\mathrm{hier}} }{\alpha_{\mathrm{fs}}}
+ \approx 1096{,}29 \tag{10}
 $$
 
 ---
@@ -120,14 +120,14 @@ $$
 
 $$
 \begin{aligned}
-    \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{Ry}}}
-    &= \frac{d\,\alpha_{\mathrm{fs}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d-1}},\\
-    \frac{\Theta_{\mathrm{CMB}}}{m_e c^2}
-    &= \frac{d\,\alpha_{\mathrm{fs}}^{d}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d-1}},
-    \qquad
-    \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{HI}}}
-    \approx d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} .
-  \end{aligned} \tag{11}
+ \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{Ry}}}
+ &= \frac{d\,\alpha_{\mathrm{fs}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d-1}},\\
+ \frac{\Theta_{\mathrm{CMB}}}{m_e c^2}
+ &= \frac{d\,\alpha_{\mathrm{fs}}^{d}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d-1}},
+ \qquad
+ \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{HI}}}
+ \approx d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} .
+ \end{aligned} \tag{11}
 $$
 
 ---
@@ -136,17 +136,17 @@ $$
 
 $$
 \begin{aligned}
-    \Delta\varphi_{\mathrm{disc}}
-    &= 1 + d_{\mathrm{out}}(E)\,|\triangle|
-    = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2
-    = N_{\mathrm{shell}}(2) - 1
-    = \frac{ N_{\mathrm{ring}} + N_\varphi + |\triangle|}{N_\varphi}
-    = 41,\\
-    r_{\mathrm{disc}}
-    &= \frac{\Delta\varphi_{\mathrm{disc}}}{ N_{\mathrm{ring}} }
-    = \frac{1 + d_{\mathrm{out}}(E)\,|\triangle|}{|\triangle|^d}
-    = \frac{41}{512} \approx 0{,}0800781
-  \end{aligned} \tag{12}
+ \Delta\varphi_{\mathrm{disc}}
+ &= 1 + d_{\mathrm{out}}(E)\,|\triangle|
+ = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2
+ = N_{\mathrm{shell}}(2) - 1
+ = \frac{ N_{\mathrm{ring}} + N_\varphi + |\triangle|}{N_\varphi}
+ = 41,\\
+ r_{\mathrm{disc}}
+ &= \frac{\Delta\varphi_{\mathrm{disc}}}{ N_{\mathrm{ring}} }
+ = \frac{1 + d_{\mathrm{out}}(E)\,|\triangle|}{|\triangle|^d}
+ = \frac{41}{512} \approx 0{,}0800781
+ \end{aligned} \tag{12}
 $$
 
 ---
@@ -155,13 +155,13 @@ $$
 
 $$
 \begin{aligned}
-    \frac{\Theta_{\mathrm{rec}}}{E_0}
-    &= \frac{d\,\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} \,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
-    \approx 2{,}959\times 10^{-29},\\
-    \frac{\Theta_{\mathrm{CMB}}}{E_0}
-    &= \frac{d\,\alpha_{\mathrm{fs}}^{N_\varphi}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d}\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
-    \approx 2{,}699\times 10^{-32}.
-  \end{aligned} \tag{13}
+ \frac{\Theta_{\mathrm{rec}}}{E_0}
+ &= \frac{d\,\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} \,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+ \approx 2{,}959\times 10^{-29},\\
+ \frac{\Theta_{\mathrm{CMB}}}{E_0}
+ &= \frac{d\,\alpha_{\mathrm{fs}}^{N_\varphi}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d}\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+ \approx 2{,}699\times 10^{-32}.
+ \end{aligned} \tag{13}
 $$
 
 ---
@@ -170,11 +170,11 @@ $$
 
 $$
 \begin{aligned}
-  d_{\mathrm{out}}(E) &= 5 = (1+2i)(1-2i) = d_{\mathrm{in}}(V)^2 + d_{\mathrm{in}}(E)^2,\\
-  N_\varphi &= 13 = (2+3i)(2-3i) = d_{\mathrm{in}}(E)^2 + d_{\mathrm{in}}(\triangle)^2,\\
-  \Delta\varphi_{\mathrm{disc}} &= 41 = (4+5i)(4-5i) = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2,\\
-  \hat M &= 97 = (4+9i)(4-9i) = d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}^2,\\
-  \alpha_{\mathrm{geom}}^{-1} &= 137 = (4+11i)(4-11i) = d_{\mathrm{in}}(\square)^2 + \bigl(|\mathrm{N12}| - 1\bigr)^2.
+ d_{\mathrm{out}}(E) &= 5 = (1+2i)(1-2i) = d_{\mathrm{in}}(V)^2 + d_{\mathrm{in}}(E)^2,\\
+ N_\varphi &= 13 = (2+3i)(2-3i) = d_{\mathrm{in}}(E)^2 + d_{\mathrm{in}}(\triangle)^2,\\
+ \Delta\varphi_{\mathrm{disc}} &= 41 = (4+5i)(4-5i) = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2,\\
+ \hat M &= 97 = (4+9i)(4-9i) = d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}^2,\\
+ \alpha_{\mathrm{geom}}^{-1} &= 137 = (4+11i)(4-11i) = d_{\mathrm{in}}(\square)^2 + \bigl(|\mathrm{N12}| - 1\bigr)^2.
 \end{aligned} \tag{14}
 $$
 
@@ -184,9 +184,9 @@ $$
 
 $$
 d_{\mathrm{out}}(E)\,N_\varphi
-  = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(V)^2
-  =  N_{\mathrm{hier}} ^2 + d_{\mathrm{in}}(V)^2
-  = 65. \tag{15}
+ = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(V)^2
+ =  N_{\mathrm{hier}} ^2 + d_{\mathrm{in}}(V)^2
+ = 65. \tag{15}
 $$
 
 ---
@@ -195,8 +195,8 @@ $$
 
 $$
 Y_p = \frac{1}{d_{\mathrm{in}}(\square)}\!\left(1 - \frac{1}{d_{\mathrm{in}}(\square)\,N_\varphi}\right) \approx 0{,}24519,
-    \qquad
-    \frac{n_{\mathrm{D}}}{n_{\mathrm{H}}} = \frac{d_{\mathrm{out}}(E)^{d-1}}{d_{\mathrm{in}}(\square)\,N_\varphi}\,\alpha_{\mathrm{fs}}^{d-1} \approx 2{,}560\times 10^{-5} \tag{16}
+ \qquad
+ \frac{n_{\mathrm{D}}}{n_{\mathrm{H}}} = \frac{d_{\mathrm{out}}(E)^{d-1}}{d_{\mathrm{in}}(\square)\,N_\varphi}\,\alpha_{\mathrm{fs}}^{d-1} \approx 2{,}560\times 10^{-5} \tag{16}
 $$
 
 ---
@@ -223,7 +223,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{19}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{19}
 $$
 
 ---
@@ -232,8 +232,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{20}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{20}
 $$
 
 ---
@@ -246,13 +246,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -260,7 +260,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{22}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{22}
 $$
 
 ---
@@ -293,7 +293,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{26}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{26}
 $$
 
 ---

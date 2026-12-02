@@ -6,41 +6,41 @@
 
 На антиподальной подгруппе полюсов фазового кольца~\gls{symb:Z512} чётная проекция~\gls{symb:C3} принимает противоположные граничные значения:
 \begin{equation}
-  \label{eq:mono-boolean-poles}
-  \mathcal{C}_3(0) \;=\; +128 \quad (\text{булева истина } 1), \qquad
-  \mathcal{C}_3(256) \;=\; -128 \quad (\text{булева ложь } 0).
+ \label{eq:mono-boolean-poles}
+ \mathcal{C}_3(0) \;=\; +128 \quad (\text{булева истина } 1), \qquad
+ \mathcal{C}_3(256) \;=\; -128 \quad (\text{булева ложь } 0).
 \end{equation}
 \wherelegend{
-  \whereitem{\gls{symb:C3}}{чётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
-  \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (амплитуда полюса 128)}{1, шаг фазы}
+ \whereitem{\gls{symb:C3}}{чётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
+ \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (амплитуда полюса 128)}{1, шаг фазы}
 }
 На треугольных гранях кубооктаэдра девятибитный сумматор разделяет вычисления на два ортогональных алгебраических канала:
 \begin{enumerate}[leftmargin=*,noitemsep]
 \item \textbf{Канал~1 (аффинный линейный класс Поста --- сложение фаз до оператора~\gls{symb:C3}):}
-  полупериодный сдвиг фазы на потолок Паули~\gls{symb:PhiPauli} меняет знак проекции~\gls{symb:C3}, задавая логическое отрицание:
-  \[
-    \mathrm{NOT}(\psi) \;=\; (\psi + 256) \bmod 512, \qquad
-    \mathcal{C}_3(\psi + 256) \;=\; -\mathcal{C}_3(\psi),
-  \]
-  а сложение фаз по модулю 512 задаёт трёхаргументную чётность по мультипликативному тождеству:
-  \begin{equation}
-    \label{eq:mono-pre-rotator-xor}
-    Q_\square(3)^2\,\mathcal{C}_3(\psi_1 + \psi_2 + \psi_3) \;\equiv\; \mathcal{C}_3(\psi_1)\,\mathcal{C}_3(\psi_2)\,\mathcal{C}_3(\psi_3).
-  \end{equation}
+ полупериодный сдвиг фазы на потолок Паули~\gls{symb:PhiPauli} меняет знак проекции~\gls{symb:C3}, задавая логическое отрицание:
+ \[
+ \mathrm{NOT}(\psi) \;=\; (\psi + 256) \bmod 512, \qquad
+ \mathcal{C}_3(\psi + 256) \;=\; -\mathcal{C}_3(\psi),
+ \]
+ а сложение фаз по модулю 512 задаёт трёхаргументную чётность по мультипликативному тождеству:
+ \begin{equation}
+ \label{eq:mono-pre-rotator-xor}
+ Q_\square(3)^2\,\mathcal{C}_3(\psi_1 + \psi_2 + \psi_3) \;\equiv\; \mathcal{C}_3(\psi_1)\,\mathcal{C}_3(\psi_2)\,\mathcal{C}_3(\psi_3).
+ \end{equation}
 \item \textbf{Канал~2 (нелинейный пороговый класс --- сложение проекций после оператора~\gls{symb:C3} с целочисленным делением на период кольца~\gls{symb:Nring}):}
-  для дефекта треугольной грани вида:
-  \[
-    \Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3) \;:=\; Q_\square(3) - \bigl(\mathcal{C}_3(\psi_1) + \mathcal{C}_3(\psi_2) + \mathcal{C}_3(\psi_3)\bigr)
-  \]
-  в силу четырёхкратного соотношения между четверть-периодом~\gls{symb:Qsquare} и полным периодом~\gls{symb:Nring}:
-  \[
-    (1 + d)\,Q_\square(3) \;=\; 4 \times 128 \;=\; 512 \;=\; \phaseRingCount(3)
-  \]
-  неполные частные целочисленного деления на 512 с усечением к нулю задают безветвевые операторы дизъюнкции и конъюнкции:
-  \begin{align}
-    q_{\mathrm{OR}}(\psi_1, \psi_2, \psi_3) &:= \mathrm{tdiv}\bigl(\Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3),\,512\bigr) \in \{0, 1\}, \label{eq:mono-post-rotator-or-and} \\
-    q_{\mathrm{AND}}(\psi_1, \psi_2, \psi_3) &:= \mathrm{tdiv}\Bigl(128 + \sum_{k=1}^3 \mathcal{C}_3(\psi_k),\,512\Bigr) \in \{0, 1\}. \label{eq:mono-post-rotator-and}
-  \end{align}
+ для дефекта треугольной грани вида:
+ \[
+ \Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3) \;:=\; Q_\square(3) - \bigl(\mathcal{C}_3(\psi_1) + \mathcal{C}_3(\psi_2) + \mathcal{C}_3(\psi_3)\bigr)
+ \]
+ в силу четырёхкратного соотношения между четверть-периодом~\gls{symb:Qsquare} и полным периодом~\gls{symb:Nring}:
+ \[
+ (1 + d)\,Q_\square(3) \;=\; 4 \times 128 \;=\; 512 \;=\; \phaseRingCount(3)
+ \]
+ неполные частные целочисленного деления на 512 с усечением к нулю задают безветвевые операторы дизъюнкции и конъюнкции:
+ \begin{align}
+ q_{\mathrm{OR}}(\psi_1, \psi_2, \psi_3) &:= \mathrm{tdiv}\bigl(\Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3),\,512\bigr) \in \{0, 1\}, \label{eq:mono-post-rotator-or-and} \\
+ q_{\mathrm{AND}}(\psi_1, \psi_2, \psi_3) &:= \mathrm{tdiv}\Bigl(128 + \sum_{k=1}^3 \mathcal{C}_3(\psi_k),\,512\Bigr) \in \{0, 1\}. \label{eq:mono-post-rotator-and}
+ \end{align}
 \end{enumerate}
 
 \begin{theorem}[Функциональная полнота Поста, редукция 3-SAT и склейка остатка]
@@ -49,29 +49,29 @@
 В трёхмерном пространстве на булевых полюсах кольца~\gls{symb:Z512} для операторов~\eqref{eq:mono-pre-rotator-xor}--\eqref{eq:mono-post-rotator-and} выполняются следующие точные соотношения:
 \begin{enumerate}[label=\textbf{\arabic*.},noitemsep]
 \item Во всех 8 булевых состояниях тройки полюсов частное конъюнкции~\eqref{eq:mono-post-rotator-and} равно 1 исключительно на нулевой тройке и равно 0 на остальных 7 октантах, а частное дефекта дизъюнкции~\eqref{eq:mono-post-rotator-or-and} равно 0 на всех 7 выполняющих октантах трёжлитерального дизъюнкта и равно 1 исключительно на запрещённом антиподальном октанте. По теореме Поста совокупность Канала~1 и Канала~2 функционально полна (выходит из всех пяти предполных классов Поста), а выполнимость любой булевой формулы 3-SAT эквивалентна равенству нулю суммы дефектов по всем дизъюнктам:
-  \begin{equation}
-    \label{eq:mono-3sat-sum-zero}
-    \sum_{m=1}^M q_{\mathrm{OR}}(\psi_{m,1}, \psi_{m,2}, \psi_{m,3}) \;=\; 0.
-  \end{equation}
+ \begin{equation}
+ \label{eq:mono-3sat-sum-zero}
+ \sum_{m=1}^M q_{\mathrm{OR}}(\psi_{m,1}, \psi_{m,2}, \psi_{m,3}) \;=\; 0.
+ \end{equation}
 \item Прямое вычисление частного дизъюнкции~\eqref{eq:mono-post-rotator-or-and} отбрасывает трёхзначный остаток и склеивает 7 различных выполняющих октантов в один нулевой выход, порождая на обратном причинном конусе глубины~\gls{symb:Nscale} шагов экспоненциальное ветвление неразличимых прообразов вдоль каждого луча:
-  \begin{equation}
-    \label{eq:mono-3sat-7t-branching}
-    r(\Delta_{\mathrm{3SAT}}) \in \{-256,\ 0,\ +256\}, \qquad
-    N_{\mathrm{branch}}(T) \;=\; (2^3 - 1)^T \;=\; 7^T \quad \bigl(7^3 = 343 \text{ при } T = 3\bigr).
-  \end{equation}
+ \begin{equation}
+ \label{eq:mono-3sat-7t-branching}
+ r(\Delta_{\mathrm{3SAT}}) \in \{-256,\ 0,\ +256\}, \qquad
+ N_{\mathrm{branch}}(T) \;=\; (2^3 - 1)^T \;=\; 7^T \quad \bigl(7^3 = 343 \text{ при } T = 3\bigr).
+ \end{equation}
 \item Для четвёрки дизъюнктов 3-SAT, кодирующей одно линейное уравнение чётности Канала~1:
-  \[
-    x_1 \oplus x_2 \oplus x_3 \;=\; 0,
-  \]
-  сумма линейных проекций~\gls{symb:C3} по всем четырём дизъюнктам тождественно равна нулю во всех 8 октантах, образуя замкнутые ядра чётности с нулевым линейным откликом.
+ \[
+ x_1 \oplus x_2 \oplus x_3 \;=\; 0,
+ \]
+ сумма линейных проекций~\gls{symb:C3} по всем четырём дизъюнктам тождественно равна нулю во всех 8 октантах, образуя замкнутые ядра чётности с нулевым линейным откликом.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 В пункте~(1) на булевых полюсах~\eqref{eq:mono-boolean-poles} проекции~\gls{symb:C3} принимают значения +128 и -128. На нулевой тройке числитель конъюнкции~\eqref{eq:mono-post-rotator-and} равен 512, что при целочисленном делении на 512 даёт частное 1, тогда как на остальных семи наборах числитель принадлежит множеству остатков строго внутри интервала от -512 до 512, давая частное 0:
 \[
-  128 + 3 \times 128 \;=\; 512 \quad\Longrightarrow\quad q_{\mathrm{AND}}(0,0,0) \;=\; 1, \qquad
-  128 + \sum_{k=1}^3 \mathcal{C}_3(\psi_k) \in \{-256, 0, +256\} \quad\Longrightarrow\quad q_{\mathrm{AND}} \;=\; 0.
+ 128 + 3 \times 128 \;=\; 512 \quad\Longrightarrow\quad q_{\mathrm{AND}}(0,0,0) \;=\; 1, \qquad
+ 128 + \sum_{k=1}^3 \mathcal{C}_3(\psi_k) \in \{-256, 0, +256\} \quad\Longrightarrow\quad q_{\mathrm{AND}} \;=\; 0.
 \]
 Двойственным образом дефект дизъюнкции равен 512 только на антиподальной тройке (частное 1) и принадлежит множеству остатков на всех семи выполняющих наборах (частное 0).
 
@@ -90,25 +90,25 @@
 Для любого внутреннего вычислителя, погружённого в трёхмерную решётку носителя~\gls{symb:Mcal}, выполняются следующие строгие ограничения:
 \begin{enumerate}[label=\textbf{\arabic*.},noitemsep]
 \item \textbf{Четыре физических барьера обращения причинного конуса:}
-  \begin{align}
-    B_2(3)\,V_{\mathrm{adv}} &= 72\,V_{\mathrm{adv}} \;<\; 72\,V_{O_2}(3, T) \qquad (\text{I. барьер ёмкости Дирихле}), \label{eq:mono-barrier-dirichlet} \\
-    K_P(3)\cdot |\mathcal{E}_{\mathrm{Heis}}(3)| &= 64 \times 81 \;=\; 5\,184 \;=\; 72^2 \qquad (\text{II. проекционная слепота } T\text{-слоя}), \label{eq:mono-barrier-blindness} \\
-    R_{\mathrm{cone}}(T + \Delta t) &= T + \Delta t \;\ge\; 2T \;>\; T \qquad (\text{III. горизонт скорости связи } c_0), \label{eq:mono-barrier-horizon} \\
-    \delta(d_1 r)_f &= 512\,\delta w_f \;\ne\; 0 \qquad (\text{IV. обратное действие при записи}). \label{eq:mono-barrier-backaction}
-  \end{align}
-  \wherelegend{
-    \whereitem{\gls{symb:B2_3}}{двухтактовый битовый бюджет ячейки Верле (72 бита)}{1, бит}
-    \whereitem{\gls{symb:KP}}{число подуровней мантиссы амплитуды (64)}{1, состояний}
-    \whereitem{\gls{symb:c0}}{предельная тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
-  }
+ \begin{align}
+ B_2(3)\,V_{\mathrm{adv}} &= 72\,V_{\mathrm{adv}} \;<\; 72\,V_{O_2}(3, T) \qquad (\text{I. барьер ёмкости Дирихле}), \label{eq:mono-barrier-dirichlet} \\
+ K_P(3)\cdot |\mathcal{E}_{\mathrm{Heis}}(3)| &= 64 \times 81 \;=\; 5\,184 \;=\; 72^2 \qquad (\text{II. проекционная слепота } T\text{-слоя}), \label{eq:mono-barrier-blindness} \\
+ R_{\mathrm{cone}}(T + \Delta t) &= T + \Delta t \;\ge\; 2T \;>\; T \qquad (\text{III. горизонт скорости связи } c_0), \label{eq:mono-barrier-horizon} \\
+ \delta(d_1 r)_f &= 512\,\delta w_f \;\ne\; 0 \qquad (\text{IV. обратное действие при записи}). \label{eq:mono-barrier-backaction}
+ \end{align}
+ \wherelegend{
+ \whereitem{\gls{symb:B2_3}}{двухтактовый битовый бюджет ячейки Верле (72 бита)}{1, бит}
+ \whereitem{\gls{symb:KP}}{число подуровней мантиссы амплитуды (64)}{1, состояний}
+ \whereitem{\gls{symb:c0}}{предельная тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
+ }
 \item \textbf{Встроенный одноразовый блокнот Вернама Шеннона:}
-  поскольку внешнее наблюдение в пороговом канале слоя~\gls{symb:Tcal} извлекает лишь 1 бит знака из 72-битного двухтактового регистра ячейки Верле~\gls{symb:B2_3}, тогда как остальные 71 бит внутренней фазы на дискретном носителе~\gls{symb:Mcal} в кольце~\gls{symb:Z512} остаются алгебраически ортогональными макропроекции и топологически защищёнными вихревым потоком Черна, фазово-когерентный канал на носителе~\gls{symb:Mcal} реализует одноразовый блокнот Вернама:
-  \begin{equation}
-    \label{eq:mono-vernam-entropy}
-    \Phi_f \;=\; (d_1 r)_f \;=\; 512\,w_f, \qquad
-    H(M \mid T) \;=\; H(M),
-  \end{equation}
-  информационно-теоретическая стойкость которого по теореме Шеннона не зависит от предположений о вычислительной сложности на внешних лентах Тьюринга.
+ поскольку внешнее наблюдение в пороговом канале слоя~\gls{symb:Tcal} извлекает лишь 1 бит знака из 72-битного двухтактового регистра ячейки Верле~\gls{symb:B2_3}, тогда как остальные 71 бит внутренней фазы на дискретном носителе~\gls{symb:Mcal} в кольце~\gls{symb:Z512} остаются алгебраически ортогональными макропроекции и топологически защищёнными вихревым потоком Черна, фазово-когерентный канал на носителе~\gls{symb:Mcal} реализует одноразовый блокнот Вернама:
+ \begin{equation}
+ \label{eq:mono-vernam-entropy}
+ \Phi_f \;=\; (d_1 r)_f \;=\; 512\,w_f, \qquad
+ H(M \mid T) \;=\; H(M),
+ \end{equation}
+ информационно-теоретическая стойкость которого по теореме Шеннона не зависит от предположений о вычислительной сложности на внешних лентах Тьюринга.
 \end{enumerate}
 \end{theorem}
 
@@ -117,7 +117,7 @@
 
 В пункте~(2) для любого сообщения и шифртекста на кольце~\gls{symb:Z512} модульное уравнение шифрования имеет единственный равновероятный ключ:
 \[
-  c \;\equiv\; m + k \pmod{512} \qquad\Longleftrightarrow\qquad k \;=\; (c - m) \bmod 512 \in \mathbb{Z}_{512},
+ c \;\equiv\; m + k \pmod{512} \qquad\Longleftrightarrow\qquad k \;=\; (c - m) \bmod 512 \in \mathbb{Z}_{512},
 \]
 что по теореме Шеннона обеспечивает равенство условной и безусловной энтропий~\eqref{eq:mono-vernam-entropy}.
 \end{proof}
@@ -130,37 +130,37 @@
 В трёхмерном пространстве на кольце~\gls{symb:Z512} и клеточном комплексе кубооктаэдра~\gls{symb:O2_3} граничные матрицы инцидентности~\gls{symb:D0} (на рёбрах), \gls{symb:D1} (на гранях) и~\gls{symb:D2} (на трёхмерных ячейках) удовлетворяют следующим точным матричным тождествам:
 \begin{enumerate}[label=\textbf{\arabic*.},noitemsep]
 \item Для любого вектора фаз в четырёх вершинах замкнутой четырёхугольной грани матричное тождество нильпотентности~\eqref{eq:mono-nilpotency-d1d0-d2d1} обращает кограницу градиента в нуль, а при делении разностей фаз с остатком на период кольца 512:
-  \[
-    D_0\boldsymbol{\varphi} \;=\; 512\,\mathbf{q} + \mathbf{r}, \qquad r_e \in (-256, 256]
-  \]
-  циркуляция главных остатков строго квантована периодом кольца (дискретная теорема Стокса и первый класс Черна):
-  \begin{align}
-    (D_1 D_0\boldsymbol{\varphi})_f &\equiv 0, \label{eq:mono-stokes-d1d0} \\
-    (D_1 \mathbf{r})_f &= -512\,(D_1\mathbf{q})_f \;=\; 512\,n_f \in 512\mathbb{Z}. \label{eq:mono-chern-flux-512}
-  \end{align}
-  \wherelegend{
-    \whereitem{\gls{symb:D0}}{матрица кограничного оператора градиента}{1, безразм.}
-    \whereitem{\gls{symb:D1}}{матрица кограничного оператора ротора}{1, безразм.}
-    \whereitem{\gls{symb:D2}}{матрица кограничного оператора дивергенции}{1, безразм.}
-  }
+ \[
+ D_0\boldsymbol{\varphi} \;=\; 512\,\mathbf{q} + \mathbf{r}, \qquad r_e \in (-256, 256]
+ \]
+ циркуляция главных остатков строго квантована периодом кольца (дискретная теорема Стокса и первый класс Черна):
+ \begin{align}
+ (D_1 D_0\boldsymbol{\varphi})_f &\equiv 0, \label{eq:mono-stokes-d1d0} \\
+ (D_1 \mathbf{r})_f &= -512\,(D_1\mathbf{q})_f \;=\; 512\,n_f \in 512\mathbb{Z}. \label{eq:mono-chern-flux-512}
+ \end{align}
+ \wherelegend{
+ \whereitem{\gls{symb:D0}}{матрица кограничного оператора градиента}{1, безразм.}
+ \whereitem{\gls{symb:D1}}{матрица кограничного оператора ротора}{1, безразм.}
+ \whereitem{\gls{symb:D2}}{матрица кограничного оператора дивергенции}{1, безразм.}
+ }
 \item Для любого рёберного вектора из модуля~\gls{symb:Z12} на двенадцати рёбрах куба матричное произведение дивергенции и ротора обращает сумму вихревых потоков по всем 6 граням замкнутой поверхности куба в тождественный нуль (дискретная формула Гаусса--Остроградского):
-  \begin{equation}
-    \label{eq:mono-gauss-d2d1}
-    (D_2 D_1 \mathbf{e})_{\square^3} \;\equiv\; 0.
-  \end{equation}
+ \begin{equation}
+ \label{eq:mono-gauss-d2d1}
+ (D_2 D_1 \mathbf{e})_{\square^3} \;\equiv\; 0.
+ \end{equation}
 \item Симплектическая матрица шага Верле и унипотентная матрица четвёртого порядка с нильпотентной добавкой третьей степени обращаются в целочисленных матрицах без деления, а разбиение шара кубооктаэдра~\gls{symb:O2_3} на центральный узел и непересекающиеся координационные сферы строго сохраняет целочисленный объём без привлечения аксиомы выбора:
-  \begin{align}
-    \mathcal{M}^{-1} &= (I_4 + N_{\mathrm{nil}})^{-1} \;=\; I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \qquad (N_{\mathrm{nil}}^3 = 0), \label{eq:mono-nilpotent-inv} \\
-    V_{O_2}(3, T) &= 1 + \sum_{k=1}^T (10k^2 + 2). \label{eq:mono-measure-additivity}
-  \end{align}
+ \begin{align}
+ \mathcal{M}^{-1} &= (I_4 + N_{\mathrm{nil}})^{-1} \;=\; I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \qquad (N_{\mathrm{nil}}^3 = 0), \label{eq:mono-nilpotent-inv} \\
+ V_{O_2}(3, T) &= 1 + \sum_{k=1}^T (10k^2 + 2). \label{eq:mono-measure-additivity}
+ \end{align}
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 В пункте~(1) обход замкнутой границы четырёхугольной грани телескопически сокращает вершинные фазы, а подстановка разложения деления с остатком:
 \[
-  (\varphi_1 - \varphi_0) + (\varphi_2 - \varphi_1) + (\varphi_3 - \varphi_2) + (\varphi_0 - \varphi_3) \;\equiv\; 0, \qquad
-  \mathbf{r} \;=\; D_0\boldsymbol{\varphi} - 512\,\mathbf{q}
+ (\varphi_1 - \varphi_0) + (\varphi_2 - \varphi_1) + (\varphi_3 - \varphi_2) + (\varphi_0 - \varphi_3) \;\equiv\; 0, \qquad
+ \mathbf{r} \;=\; D_0\boldsymbol{\varphi} - 512\,\mathbf{q}
 \]
 даёт квантованный поток Черна~\eqref{eq:mono-chern-flux-512}.
 
@@ -168,7 +168,7 @@
 
 В пункте~(3) прямое матричное перемножение конечного геометрического ряда:
 \[
-  (I_4 + N_{\mathrm{nil}})\bigl(I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2\bigr) \;=\; I_4 + N_{\mathrm{nil}}^3 \;=\; I_4
+ (I_4 + N_{\mathrm{nil}})\bigl(I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2\bigr) \;=\; I_4 + N_{\mathrm{nil}}^3 \;=\; I_4
 \]
 даёт обратную матрицу~\eqref{eq:mono-nilpotent-inv} в целых числах без деления, а конечная аддитивность счётной меры~\eqref{eq:mono-measure-additivity} на разрешимых конечных оболочках следует по индукции по радиусу шара.
 \end{proof}

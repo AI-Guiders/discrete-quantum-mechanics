@@ -32,11 +32,17 @@ $$(C(\varphi))^2 + (S(\varphi))^2 \equiv (256 - |2\,|\varphi - 256| - 256|)^2 + 
 
 Classical continuum mechanics stitches together incompatible empirical formulas: linear Hooke's law ($F = k\,\Delta x$), plastic hardening curves, Wöhler ($S\text{--}N$) fatigue charts, and von Kármán's critical impact velocity integral.
 
-On the 12-ray cuboctahedral lattice (`lean/MtCarrier/MechanicsElasticity.lean`), all four structural deformation regimes emerge from a **single integer restoring force operator**
-$$F_{\mathrm{spring}}(k_{\mathrm{mat}}, \Delta\varphi) \;=\; k_{\mathrm{mat}} \cdot \mathcal{S}_3(\Delta\varphi),$$
+On the 12-ray cuboctahedral lattice (`lean/MtCarrier/MechanicsElasticity.lean`), all four structural deformation regimes emerge from a **single integer restoring force operator**:
+
+$$
+F_{\mathrm{spring}}(k_{\mathrm{mat}}, \Delta\varphi) \;=\; k_{\mathrm{mat}} \cdot \mathcal{S}_3(\Delta\varphi),
+$$
+
 parameterized by the inter-node phase strain $\Delta\varphi \in [0, 512]$ relative to the internal-friction onset threshold ($41$ ticks), quarter-period peak ($128$ ticks), and half-period bond-rupture ceiling ($256$ ticks):
 
-$$F_{\mathrm{restore}}(3, \Delta\varphi) = \begin{cases} \Delta\varphi, & 0 \le \Delta\varphi \le 128, \\ 256 - \Delta\varphi, & 128 < \Delta\varphi \le 256, \\ 0, & \Delta\varphi > 256. \end{cases}$$
+$$
+F_{\mathrm{restore}}(3, \Delta\varphi) = \begin{cases} \Delta\varphi, & 0 \le \Delta\varphi \le 128, \\ 256 - \Delta\varphi, & 128 < \Delta\varphi \le 256, \\ 0, & \Delta\varphi > 256. \end{cases}
+$$
 
 | Regime | Phase Strain $\Delta\varphi$ | Physical / Structural Behavior | Internal Lattice Friction $F_{\mathrm{diss}}$ | Cyclic Fatigue Damage $D_{\mathrm{fatigue}}(N)$ |
 | :--- | :---: | :--- | :---: | :---: |
@@ -49,12 +55,23 @@ $$F_{\mathrm{restore}}(3, \Delta\varphi) = \begin{cases} \Delta\varphi, & 0 \le 
 
 Normalized by the full 2D phase-space volume of the oscillatory cell $\mathcal{K}_{\mathrm{ell}}(1,1) = 512 \times 128 = \mathbf{65\,536}$, the macroscopic strain is $\varepsilon(\Delta\varphi) = \dfrac{\Delta\varphi}{65\,536}$, the stress is $\sigma(\Delta\varphi) = E \cdot \varepsilon(\Delta\varphi)$, and the dynamic wave impact velocity is $v(\Delta\varphi) = c_s \cdot \varepsilon(\Delta\varphi)$ (where $c_s = \sqrt{E/\rho}$ is the longitudinal speed of sound in the metal):
 
-1. **Fatigue Endurance Limit & Dynamic Elastic Impact Limit ($\Delta\varphi = 40$):**
-   $$\varepsilon_{-1} = \frac{40}{65\,536} = \frac{5}{8\,192} \approx 0.061\%, \qquad \sigma_{-1} = \frac{5\,E}{8\,192}, \qquad v_{-1} = \frac{5\,c_s}{8\,192}.$$
-2. **Ultimate Tensile Strength of Pure Polycrystalline Metals (Ashby's Rule) & Necking Wave Velocity ($\Delta\varphi = 128$):**
-   $$\varepsilon_{\mathrm{UTS}} = \frac{128}{65\,536} = \frac{1}{512} \approx 0.195\%, \qquad \sigma_{\mathrm{UTS}} = \frac{E}{512}, \qquad v_{128} = \frac{c_s}{512}, \qquad \frac{\sigma_{-1}}{\sigma_{\mathrm{UTS}}} = \frac{40}{128} = \frac{5}{16} = 0.3125.$$
-3. **von Kármán Critical Impact Rupture Velocity ($\Delta\varphi = 256$):**
-   $$\varepsilon_{\mathrm{rupture}} = \frac{256}{65\,536} = \frac{1}{256} \approx 0.391\%, \qquad v_{\mathrm{Karman}} = \frac{c_s}{256}.$$
+1.  **Fatigue Endurance Limit & Dynamic Elastic Impact Limit ($\Delta\varphi = 40$):**
+
+    $$
+    \varepsilon_{-1} = \frac{40}{65\,536} = \frac{5}{8\,192} \approx 0.061\%, \qquad \sigma_{-1} = \frac{5\,E}{8\,192}, \qquad v_{-1} = \frac{5\,c_s}{8\,192}.
+    $$
+
+2.  **Ultimate Tensile Strength of Pure Polycrystalline Metals (Ashby's Rule) & Necking Wave Velocity ($\Delta\varphi = 128$):**
+
+    $$
+    \varepsilon_{\mathrm{UTS}} = \frac{128}{65\,536} = \frac{1}{512} \approx 0.195\%, \qquad \sigma_{\mathrm{UTS}} = \frac{E}{512}, \qquad v_{128} = \frac{c_s}{512}, \qquad \frac{\sigma_{-1}}{\sigma_{\mathrm{UTS}}} = \frac{40}{128} = \frac{5}{16} = 0.3125.
+    $$
+
+3.  **von Kármán Critical Impact Rupture Velocity ($\Delta\varphi = 256$):**
+
+    $$
+    \varepsilon_{\mathrm{rupture}} = \frac{256}{65\,536} = \frac{1}{256} \approx 0.391\%, \qquad v_{\mathrm{Karman}} = \frac{c_s}{256}.
+    $$
 
 | Metal (Annealed) | $E$ (GPa) | $c_s$ (m/s) | $\sigma_{-1} = \frac{5E}{8192}$ (Model) | $\sigma_{-1}$ (Exp.) | $\sigma_{\mathrm{UTS}} = \frac{E}{512}$ (Model) | $\sigma_{\mathrm{UTS}}$ (Exp.) | $v_{-1} = \frac{5c_s}{8192}$ (Elastic Impact) | $v_{\mathrm{Karman}} = \frac{c_s}{256}$ (Model) | $v_{\mathrm{Karman}}$ (Exp. von Kármán) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

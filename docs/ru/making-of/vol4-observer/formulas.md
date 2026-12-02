@@ -7,24 +7,24 @@
 **[(1)](ch01.md#eq:observer-fractal-quanta)** · Ch. 1 · `eq:observer-fractal-quanta`
 
 $$
-\Delta x_{\mathrm{sys}} := \frac{ \hbar }{M c} = \frac{m_P}{M}\,\ell_P = \varepsilon\,\ell_P,
-    \qquad
-    \Delta t_{\mathrm{sys}} := \frac{\Delta x_{\mathrm{sys}}}{ c_0 } = \frac{ \hbar }{M c_0 c} = \frac{m_P}{M}\, \Delta t = \varepsilon\, \Delta t . \tag{1}
+\Delta x_{\mathrm{sys}}:= \frac{ \hbar }{M c} = \frac{m_P}{M}\,\ell_P = \varepsilon\,\ell_P,
+ \qquad
+ \Delta t_{\mathrm{sys}}:= \frac{\Delta x_{\mathrm{sys}}}{ c_0 } = \frac{ \hbar }{M c_0 c} = \frac{m_P}{M}\, \Delta t = \varepsilon\, \Delta t . \tag{1}
 $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m$ — масса когерентного макроскопического узла `[кг]`
+-   $m$ — масса когерентного макроскопического узла `[кг]`
 
-- $c$ — скорость света `[м/с]`
+-   $c$ — скорость света `[м/с]`
 
-- $c_0$ — тактовая скорость связи вдоль ребра кубооктаэдра `[м/с]`
+-   $c_0$ — тактовая скорость связи вдоль ребра кубооктаэдра `[м/с]`
 
-- $\ell_P$ — планковская длина (элементарный шаг решётки) `[м]`
+-   $\ell_P$ — планковская длина (элементарный шаг решётки) `[м]`
 
-- $\Delta t$ — длительность одного такта `[с]`
+-   $\Delta t$ — длительность одного такта `[с]`
 
 ---
 
@@ -39,10 +39,10 @@ $$
 **[(3)](ch01.md#eq:observer-tau-frame)** · Ch. 1 · `eq:observer-tau-frame`
 
 $$
-\tau_{\mathrm{frame}} := I_{\max}\,\Delta t_{\mathrm{sys}}
-    =  B_V \,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{ c_0 }
-    =  B_V \, \kappa \,\frac{R_{\mathrm{eff}}}{c}
-    = \frac{2\pi\, \kappa }{\ln 2}\,\frac{R_{\mathrm{eff}}}{c}. \tag{3}
+\tau_{\mathrm{frame}}:= I_{\max}\,\Delta t_{\mathrm{sys}}
+ =  B_V \,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{ c_0 }
+ =  B_V \, \kappa \,\frac{R_{\mathrm{eff}}}{c}
+ = \frac{2\pi\, \kappa }{\ln 2}\,\frac{R_{\mathrm{eff}}}{c}. \tag{3}
 $$
 
 ---
@@ -53,10 +53,10 @@ $$
 
 $$
 \frac{\tau_{\mathrm{frame}}^{(1)}}{\tau_{\mathrm{frame}}^{(2)}}
-  = \frac{N_{\mathrm{hops}}^{(1)}\,\tau_{\mathrm{syn}}^{(1)}}{N_{\mathrm{hops}}^{(2)}\,\tau_{\mathrm{syn}}^{(2)}}
-  \approx \frac{R_{\mathrm{eff}}^{(1)}}{R_{\mathrm{eff}}^{(2)}},
-  \qquad
-  f_{\mathrm{CFF}} \propto \frac{1}{\tau_{\mathrm{frame}}} \sim \frac{1}{R_{\mathrm{eff}}}. \tag{4}
+ = \frac{N_{\mathrm{hops}}^{(1)}\,\tau_{\mathrm{syn}}^{(1)}}{N_{\mathrm{hops}}^{(2)}\,\tau_{\mathrm{syn}}^{(2)}}
+ \approx \frac{R_{\mathrm{eff}}^{(1)}}{R_{\mathrm{eff}}^{(2)}},
+ \qquad
+ f_{\mathrm{CFF}} \propto \frac{1}{\tau_{\mathrm{frame}}} \sim \frac{1}{R_{\mathrm{eff}}}. \tag{4}
 $$
 
 ---
@@ -93,7 +93,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{8}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{8}
 $$
 
 ---
@@ -102,8 +102,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{9}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{9}
 $$
 
 ---
@@ -116,13 +116,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -130,7 +130,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{11}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{11}
 $$
 
 ---
@@ -163,7 +163,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{15}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{15}
 $$
 
 ---

@@ -23,7 +23,7 @@ import tempfile
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-BOOK_SOURCES = REPO_ROOT / "book" / "sources"
+BOOKS_ROOT = REPO_ROOT / "books"
 LEAN_ROOT = REPO_ROOT / "lean"
 DOCS_ROOT = REPO_ROOT / "docs"
 
@@ -32,35 +32,35 @@ BRACE4 = r"(?:[^{}]|\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\})*"
 BOOKS = [
     {
         "id": "blueprint-book1",
-        "entry": "volumes/vol-formal-foundations-monograph.tex",
+        "dir": "book1-monograph/ru",
         "pdf": "formal-foundations-monograph.pdf",
         "title_ru": "Книга I. Формальные основания ДКМ (Lean 4 Blueprint)",
         "title_en": "Book I. Formal Foundations Monograph (Lean 4 Blueprint)",
     },
     {
         "id": "blueprint-book2",
-        "entry": "volumes/vol-laboratory-manual.tex",
+        "dir": "book2-laboratory/ru",
         "pdf": "dqm-laboratory-manual.pdf",
         "title_ru": "Книга II. Лабораторный практикум (Lean 4 Blueprint)",
         "title_en": "Book II. Laboratory Manual (Lean 4 Blueprint)",
     },
     {
         "id": "blueprint-book3",
-        "entry": "volumes/vol-engineering-handbook.tex",
+        "dir": "book3-engineering/ru",
         "pdf": "dqm-engineering-handbook.pdf",
         "title_ru": "Книга III. Инженерный справочник (Lean 4 Blueprint)",
         "title_en": "Book III. Engineering Handbook (Lean 4 Blueprint)",
     },
     {
         "id": "blueprint-book4",
-        "entry": "volumes/vol-natural-sciences-course.tex",
+        "dir": "book4-course/ru",
         "pdf": "natural-sciences-course.pdf",
         "title_ru": "Книга IV. Курс единого естествознания (Lean 4 Blueprint)",
         "title_en": "Book IV. Unified Natural Sciences Course (Lean 4 Blueprint)",
     },
     {
         "id": "blueprint-book5",
-        "entry": "volumes/vol-projective-manifold-mathematics.tex",
+        "dir": "book5-mathematics/ru",
         "pdf": "projective-manifold-mathematics.pdf",
         "title_ru": "Книга V. Математика проективного многообразия (Lean 4 Blueprint)",
         "title_en": "Book V. Projective Manifold Mathematics (Lean 4 Blueprint)",
@@ -90,22 +90,21 @@ def build_lean_decl_index() -> dict[str, str]:
     return index
 
 
-def expand_inputs(rel_path: str) -> str:
-    clean_rel = rel_path.strip()
-    p = BOOK_SOURCES / clean_rel
-    if not p.exists() and not clean_rel.endswith(".tex"):
-        p = BOOK_SOURCES / (clean_rel + ".tex")
-    if not p.exists():
+def expand_inputs(book_dir: str) -> str:
+    d = BOOKS_ROOT / book_dir
+    if not d.exists():
         return ""
-    text = p.read_text(encoding="utf-8")
-    lines = []
-    for line in text.splitlines():
-        if line.lstrip().startswith("%"):
-            continue
-        line = re.sub(r"(?<!\\)%.*$", "", line)
-        lines.append(line)
-    joined = "\n".join(lines)
-    return re.sub(r"\\input\{([^}]+)\}", lambda m: expand_inputs(m.group(1)), joined)
+    chapters = []
+    for p in sorted(d.glob("ch*.tex")):
+        text = p.read_text(encoding="utf-8")
+        lines = []
+        for line in text.splitlines():
+            if line.lstrip().startswith("%"):
+                continue
+            line = re.sub(r"(?<!\\)%.*$", "", line)
+            lines.append(line)
+        chapters.append("\n".join(lines))
+    return "\n\n".join(chapters)
 
 
 def unwrap_texorpdfstring(text: str) -> str:
@@ -117,7 +116,23 @@ def unwrap_texorpdfstring(text: str) -> str:
     return text
 
 
-def prepare_blueprint_latex(raw_tex: str, lean_index: dict[str, str]) -> str:
+def load_gls_map() -> dict[str, str]:
+    gls_map: dict[str, str] = {}
+    gdir = BOOKS_ROOT / "shared" / "glossary"
+    for gname in ("notation-entries.tex", "notation-entries-physics.tex", "notation-entries-autogen.tex"):
+        p = gdir / gname
+        if not p.exists():
+            continue
+        txt = p.read_text(encoding="utf-8")
+        for m in re.finditer(
+            r"\\newnotationentry[MT]?\{([^}]+)\}\{[^}]+\}\{\\ensuremath\{(.+?)\}\}\{",
+            txt,
+        ):
+            gls_map[m.group(1).strip()] = m.group(2).strip()
+    return gls_map
+
+
+def prepare_blueprint_latex(raw_tex: str, lean_index: dict[str, str], gls_map: dict[str, str]) -> str:
     """
     Transform raw volume LaTeX into clean `leanblueprint` LaTeX:
     - Extracts any inline `\\texttt{...}` Lean declarations inside each `\\begin{theorem|definition|lemma}`
@@ -136,7 +151,23 @@ def prepare_blueprint_latex(raw_tex: str, lean_index: dict[str, str]) -> str:
     text = text.replace(r"\~{}", "~")
     text = unwrap_texorpdfstring(text)
 
-    # 2. Expand custom notation macros to standard LaTeX math for plasTeX + MathJax
+    # 2. Expand custom notation macros and \gls{symb:...} to standard LaTeX math for plasTeX + MathJax
+    def expand_gls(m: re.Match) -> str:
+        key = m.group(1).strip()
+        expr = gls_map.get(key, key)
+        return f"${expr}$"
+
+    text = re.sub(r"\\gls\{([^}]+)\}", expand_gls, text)
+    text = re.sub(
+        r"\\whereitem\{(" + BRACE4 + r")\}\{(" + BRACE4 + r")\}\{(" + BRACE4 + r")\}",
+        r"\\item $\1$ --- \2 (\3);",
+        text,
+    )
+    text = re.sub(
+        r"\\wherelegend\{(" + BRACE4 + r")\}",
+        r"\n\\par\\noindent\\textbf{Где:}\\begin{itemize}\1\\end{itemize}\n",
+        text,
+    )
     text = text.replace(r"\caSignalSpeed", "c_0")
     text = text.replace(r"\speedC", "c")
     text = text.replace(r"\geomNeighborTwelve", "N_{12}")
@@ -347,14 +378,16 @@ def patch_lean_urls_in_html(out_dir: Path, lean_index: dict[str, str]) -> None:
             html_file.write_text(new_txt, encoding="utf-8", newline="\n")
 
 
-def build_volume_blueprint(book: dict[str, str], lean_index: dict[str, str], env: dict[str, str]) -> None:
+def build_volume_blueprint(
+    book: dict[str, str], lean_index: dict[str, str], gls_map: dict[str, str], env: dict[str, str]
+) -> None:
     out_dir = DOCS_ROOT / book["id"]
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    raw_tex = expand_inputs(book["entry"])
-    blueprint_body = prepare_blueprint_latex(raw_tex, lean_index)
+    raw_tex = expand_inputs(book["dir"])
+    blueprint_body = prepare_blueprint_latex(raw_tex, lean_index, gls_map)
 
     with tempfile.TemporaryDirectory() as tmpdir:
         tmp = Path(tmpdir)
@@ -435,10 +468,13 @@ def main() -> None:
     env["PATH"] = os.pathsep.join(extra_paths + [env.get("PATH", "")])
 
     lean_index = build_lean_decl_index()
-    print(f"Indexed {len(lean_index)} Lean 4 declarations & modules from {LEAN_ROOT}.")
+    gls_map = load_gls_map()
+    print(
+        f"Indexed {len(lean_index)} Lean 4 declarations & modules from {LEAN_ROOT} and {len(gls_map)} glossary symbols."
+    )
 
     for book in BOOKS:
-        build_volume_blueprint(book, lean_index, env)
+        build_volume_blueprint(book, lean_index, gls_map, env)
 
 
 if __name__ == "__main__":

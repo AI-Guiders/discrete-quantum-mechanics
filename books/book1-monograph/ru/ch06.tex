@@ -10,73 +10,73 @@
 На тринадцатиузловом причинном ядре кубооктаэдра~\gls{symb:B1_3} выполняются следующие точные структурные законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Перепись клик комплекса~\gls{symb:C13} и единичная эйлерова характеристика:}
-  числа полных подграфов (клик~\gls{symb:K1}, \gls{symb:K2}, \gls{symb:K3}, \gls{symb:K4}) в причинном ядре~\gls{symb:B1_3} и знакопеременная эйлерова характеристика комплекса~\gls{symb:C13} равны:
-  \begin{align}
-    \bigl(K_1(3),\ K_2(3),\ K_3(3),\ K_4(3),\ K_{\ge 5}(3)\bigr) &= (13,\ 36,\ 32,\ 8,\ 0), \label{eq:mono-c13-cliques} \\
-    \chi(\mathcal{C}_{13}) \;=\; K_1 - K_2 + K_3 - K_4 &= 13 - 36 + 32 - 8 \;=\; 1 \;=\; \mu_{\mathrm{vac}}(3). \label{eq:mono-c13-euler}
-  \end{align}
-  \wherelegend{
-    \whereitem{\gls{symb:C13}}{тринадцатиузловой кликовый комплекс причинного ядра}{1, безразм.}
-    \whereitem{\gls{symb:K1}}{число вершинных 1-клик ядра (13)}{1, вершин}
-    \whereitem{\gls{symb:K2}}{число рёберных 2-клик ядра (36)}{1, рёбер}
-    \whereitem{\gls{symb:K3}}{число треугольных 3-клик ядра (32)}{1, граней}
-    \whereitem{\gls{symb:K4}}{число тетраэдральных 4-клик ядра (8)}{1, тетраэдров}
-  }
+ числа полных подграфов (клик~\gls{symb:K1}, \gls{symb:K2}, \gls{symb:K3}, \gls{symb:K4}) в причинном ядре~\gls{symb:B1_3} и знакопеременная эйлерова характеристика комплекса~\gls{symb:C13} равны:
+ \begin{align}
+ \bigl(K_1(3),\ K_2(3),\ K_3(3),\ K_4(3),\ K_{\ge 5}(3)\bigr) &= (13,\ 36,\ 32,\ 8,\ 0), \label{eq:mono-c13-cliques} \\
+ \chi(\mathcal{C}_{13}) \;=\; K_1 - K_2 + K_3 - K_4 &= 13 - 36 + 32 - 8 \;=\; 1 \;=\; \mu_{\mathrm{vac}}(3). \label{eq:mono-c13-euler}
+ \end{align}
+ \wherelegend{
+ \whereitem{\gls{symb:C13}}{тринадцатиузловой кликовый комплекс причинного ядра}{1, безразм.}
+ \whereitem{\gls{symb:K1}}{число вершинных 1-клик ядра (13)}{1, вершин}
+ \whereitem{\gls{symb:K2}}{число рёберных 2-клик ядра (36)}{1, рёбер}
+ \whereitem{\gls{symb:K3}}{число треугольных 3-клик ядра (32)}{1, граней}
+ \whereitem{\gls{symb:K4}}{число тетраэдральных 4-клик ядра (8)}{1, тетраэдров}
+ }
 \item \textbf{Явные целочисленные матричные коммутаторы алгебры Ли~\gls{symb:gSM}:}
-  пространство независимых циклов голономии расщепляется в прямую сумму размерности 12 (по числу вершин кубооктаэдра~\gls{symb:O2_3}):
-  \begin{equation}
-    \label{eq:mono-sm-gauge}
-    \dim\bigl(\mathfrak{u}(1) \oplus \mathfrak{su}(2) \oplus \mathfrak{su}(3)\bigr) \;=\; 1 + 3 + 8 \;=\; 12 \;=\; |N(3)|,
-  \end{equation}
-  состоящую из трёх ортогональных секторов:
-  \begin{itemize}[noitemsep]
-  \item один центральный фазовый генератор (единичная матрица~\gls{symb:I3} на кольце~\gls{symb:Z512}) коммутирует со всеми генераторами и порождает абелеву подалгебру~\gls{symb:u1};
-  \item три антисимметричные матрицы инфинитезимальных поворотов в трёх координатных плоскостях~\gls{symb:yz}, \gls{symb:zx} и~\gls{symb:xy}, пересекающихся исключительно в центральном узле, удовлетворяют коммутационным соотношениям подалгебры~\gls{symb:su2}:
-    \begin{equation}
-      \label{eq:mono-su2-comm}
-      [L_1, L_2] \;=\; L_3, \qquad
-      [L_2, L_3] \;=\; L_1, \qquad
-      [L_3, L_1] \;=\; L_2;
-    \end{equation}
-  \item на восьми тетраэдрических кликах~\gls{symb:K4} три цветовые плоскости каждого радиального треугольника~\gls{symb:K3} порождают 8 бесследовых матричных генераторов подалгебры~\gls{symb:su3} (6 корневых переходов и 2 диагональных генератора Картана), удовлетворяющих соотношениям Серра в базисе Шевалле:
-    \begin{align}
-      [E_{12}, E_{23}] &= E_{13}, \qquad
-      [E_{12}, E_{21}] \;=\; H_1, \qquad
-      [E_{23}, E_{32}] \;=\; H_2, \label{eq:mono-su3-comm} \\
-      [H_1, H_2] &= 0, \qquad
-      \operatorname{Tr}(H_1) \;=\; \operatorname{Tr}(H_2) \;=\; 0. \label{eq:mono-su3-cartan}
-    \end{align}
-  \end{itemize}
+ пространство независимых циклов голономии расщепляется в прямую сумму размерности 12 (по числу вершин кубооктаэдра~\gls{symb:O2_3}):
+ \begin{equation}
+ \label{eq:mono-sm-gauge}
+ \dim\bigl(\mathfrak{u}(1) \oplus \mathfrak{su}(2) \oplus \mathfrak{su}(3)\bigr) \;=\; 1 + 3 + 8 \;=\; 12 \;=\; |N(3)|,
+ \end{equation}
+ состоящую из трёх ортогональных секторов:
+ \begin{itemize}[noitemsep]
+ \item один центральный фазовый генератор (единичная матрица~\gls{symb:I3} на кольце~\gls{symb:Z512}) коммутирует со всеми генераторами и порождает абелеву подалгебру~\gls{symb:u1};
+ \item три антисимметричные матрицы инфинитезимальных поворотов в трёх координатных плоскостях~\gls{symb:yz}, \gls{symb:zx} и~\gls{symb:xy}, пересекающихся исключительно в центральном узле, удовлетворяют коммутационным соотношениям подалгебры~\gls{symb:su2}:
+ \begin{equation}
+ \label{eq:mono-su2-comm}
+ [L_1, L_2] \;=\; L_3, \qquad
+ [L_2, L_3] \;=\; L_1, \qquad
+ [L_3, L_1] \;=\; L_2;
+ \end{equation}
+ \item на восьми тетраэдрических кликах~\gls{symb:K4} три цветовые плоскости каждого радиального треугольника~\gls{symb:K3} порождают 8 бесследовых матричных генераторов подалгебры~\gls{symb:su3} (6 корневых переходов и 2 диагональных генератора Картана), удовлетворяющих соотношениям Серра в базисе Шевалле:
+ \begin{align}
+ [E_{12}, E_{23}] &= E_{13}, \qquad
+ [E_{12}, E_{21}] \;=\; H_1, \qquad
+ [E_{23}, E_{32}] \;=\; H_2, \label{eq:mono-su3-comm} \\
+ [H_1, H_2] &= 0, \qquad
+ \operatorname{Tr}(H_1) \;=\; \operatorname{Tr}(H_2) \;=\; 0. \label{eq:mono-su3-cartan}
+ \end{align}
+ \end{itemize}
 \item \textbf{Единственность гауссова кулоновского модуля~\gls{symb:Mhat}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}:}
-  полное число направленных вершин-октантов причинного ядра совпадает с суммой квадратов числа вершин квадратной грани и битовой разрядности регистра исключительно в трёхмерном пространстве, определяя простой гауссов кулоновский модуль~\gls{symb:Mhat} (равный 97) и целую часть обратной постоянной тонкой структуры:
-  \begin{align}
-    \widehat{M}(3) &= 1 + |O_2(3)|\cdot|{\triangle}(3)| \;=\; d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}(3)^2 \;=\; 4^2 + 9^2 \;=\; 97, \label{eq:mono-mhat-97} \\
-    \bigl\lfloor \alpha_{\mathrm{fs}}^{-1}(3) \bigr\rfloor &= \widehat{M}(3) + \bigl(\Delta\varphi_{\mathrm{disc}}(3) - 1\bigr) \;=\; 97 + 40 \;=\; 137 \;=\; Q_\square(3) + \mathrm{mod\_bits}(3). \label{eq:mono-alpha-fs}
-  \end{align}
-  Поскольку по пункту~(1)~\eqref{eq:mono-c13-cliques} кликовый комплекс~\gls{symb:C13} исчерпывается симплексами первых четырёх порядков (\gls{symb:K1}, \gls{symb:K2}, \gls{symb:K3}, \gls{symb:K4}) и не содержит симплексов пятого и более высоких порядков, разложение статического кулоновского пропагатора по невырожденным симплициальным путям внутри~\gls{symb:C13} \textbf{обрывается строго на четвёртом порядке}. На четырёх этажах симплициальной фильтрации вдоль диагонального ребра кубооктаэдра с проекционным фактором~\gls{symb:kgeom} знаменатель прямой проводимости звена (порядки 1 и 2) и числитель вакуумной экранировки (порядки 3 и 4) имеют вид:
-  \begin{align}
-    \mathcal{D}_\alpha(d) &= \underbrace{\frac{\kappa_{\mathrm{geom}}}{\widehat{M}(d)}}_{k=1\ (K_2\text{-ребро})} \;+\; \underbrace{\frac{\kappa_{\mathrm{geom}}^2}{d_{\mathrm{out}}(V)\,\widehat{M}(d)^2}}_{k=2\ (K_3\text{-возвратный клин})} \;=\; \frac{\sqrt{2}}{2\,\widehat{M}(d)} + \frac{1}{2\bigl(|{\triangle}(d)|-1\bigr)\widehat{M}(d)^2}, \label{eq:mono-alpha-4loop-den} \\
-    \mathcal{N}_\alpha(d) &= 1 \;-\; \underbrace{\frac{2\kappa_{\mathrm{geom}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(V)\,\widehat{M}(d)^3}}_{k=3\ (\square\to K_4\text{ экранировка грани})} \;-\; \underbrace{\frac{|K_4(d)|}{d_{\mathrm{out}}(V)^2\,\widehat{M}(d)^4}}_{k=4\ (\text{замыкание }K_4)} \nonumber \\
-    &= 1 - \frac{\sqrt{2}}{d_{\mathrm{in}}(\square)\bigl(|{\triangle}(d)|-1\bigr)\widehat{M}(d)^3} - \frac{|{\triangle}(d)|}{\bigl(|{\triangle}(d)|-1\bigr)^2\widehat{M}(d)^4}, \label{eq:mono-alpha-4loop-num} \\
-    \alpha_{\mathrm{fs}}^{-1}(d) &= \frac{\mathcal{N}_\alpha(d)}{\mathcal{D}_\alpha(d)}. \label{eq:mono-alpha-4loop-fraction}
-  \end{align}
-  Приведение системы~\eqref{eq:mono-alpha-4loop-den}--\eqref{eq:mono-alpha-4loop-fraction} к общему целому знаменателю определяет целочисленные коэффициенты:
-  \begin{align}
-    A_{\mathrm{num}}(3) &= \tfrac{1}{2}d_{\mathrm{in}}(\square)\bigl(|{\triangle}(3)|-1\bigr)\widehat{M}(3)^2 \;=\; 131\,726, \label{eq:mono-alpha-zsqrt2-coeffs} \\
-    B_{\mathrm{num}}(3) &= \tfrac{1}{2}d_{\mathrm{in}}(\square)\bigl(|{\triangle}(3)|-1\bigr)^2\widehat{M}(3)^3 \;=\; 89\,441\,954, \label{eq:mono-alpha-bnum} \\
-    A_{\mathrm{den}}(3) &= d_{\mathrm{in}}(\square)\Bigl(\bigl(|{\triangle}(3)|-1\bigr)^2\widehat{M}(3)^4 - |{\triangle}(3)|\Bigr) \;=\; 17\,351\,739\,044, \label{eq:mono-alpha-aden} \\
-    B_{\mathrm{den}}(3) &= -\bigl(|{\triangle}(3)|-1\bigr)\widehat{M}(3) \;=\; -679, \label{eq:mono-alpha-bden}
-  \end{align}
-  и замкнутую алгебраическую формулу обратной постоянной тонкой структуры в квадратичном поле~\gls{symb:Qsqrt2} без участия трансцендентного числа~\gls{symb:auto:pi}:
-  \begin{equation}
-    \label{eq:mono-alpha-codata}
-    \alpha_{\mathrm{fs}}^{-1}(3) \;=\; \frac{A_{\mathrm{den}}(3) + B_{\mathrm{den}}(3)\sqrt{2}}{A_{\mathrm{num}}(3) + B_{\mathrm{num}}(3)\sqrt{2}} \;=\; \frac{17\,351\,739\,044 - 679\sqrt{2}}{131\,726 + 89\,441\,954\sqrt{2}} \;=\; 137{,}035\,999\,187\dots
-  \end{equation}
-  \wherelegend{
-    \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры электромагнитного взаимодействия}{1, безразм.}
-    \whereitem{\gls{symb:Mhat}}{гауссов кулоновский модуль причинного ядра (97)}{1, состояний}
-    \whereitem{\gls{symb:kgeom}}{геометрический фактор проекции диагонального ребра}{1, безразм.}
-  }
+ полное число направленных вершин-октантов причинного ядра совпадает с суммой квадратов числа вершин квадратной грани и битовой разрядности регистра исключительно в трёхмерном пространстве, определяя простой гауссов кулоновский модуль~\gls{symb:Mhat} (равный 97) и целую часть обратной постоянной тонкой структуры:
+ \begin{align}
+ \widehat{M}(3) &= 1 + |O_2(3)|\cdot|{\triangle}(3)| \;=\; d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}(3)^2 \;=\; 4^2 + 9^2 \;=\; 97, \label{eq:mono-mhat-97} \\
+ \bigl\lfloor \alpha_{\mathrm{fs}}^{-1}(3) \bigr\rfloor &= \widehat{M}(3) + \bigl(\Delta\varphi_{\mathrm{disc}}(3) - 1\bigr) \;=\; 97 + 40 \;=\; 137 \;=\; Q_\square(3) + \mathrm{mod\_bits}(3). \label{eq:mono-alpha-fs}
+ \end{align}
+ Поскольку по пункту~(1)~\eqref{eq:mono-c13-cliques} кликовый комплекс~\gls{symb:C13} исчерпывается симплексами первых четырёх порядков (\gls{symb:K1}, \gls{symb:K2}, \gls{symb:K3}, \gls{symb:K4}) и не содержит симплексов пятого и более высоких порядков, разложение статического кулоновского пропагатора по невырожденным симплициальным путям внутри~\gls{symb:C13} \textbf{обрывается строго на четвёртом порядке}. На четырёх этажах симплициальной фильтрации вдоль диагонального ребра кубооктаэдра с проекционным фактором~\gls{symb:kgeom} знаменатель прямой проводимости звена (порядки 1 и 2) и числитель вакуумной экранировки (порядки 3 и 4) имеют вид:
+ \begin{align}
+ \mathcal{D}_\alpha(d) &= \underbrace{\frac{\kappa_{\mathrm{geom}}}{\widehat{M}(d)}}_{k=1\ (K_2\text{-ребро})} \;+\; \underbrace{\frac{\kappa_{\mathrm{geom}}^2}{d_{\mathrm{out}}(V)\,\widehat{M}(d)^2}}_{k=2\ (K_3\text{-возвратный клин})} \;=\; \frac{\sqrt{2}}{2\,\widehat{M}(d)} + \frac{1}{2\bigl(|{\triangle}(d)|-1\bigr)\widehat{M}(d)^2}, \label{eq:mono-alpha-4loop-den} \\
+ \mathcal{N}_\alpha(d) &= 1 \;-\; \underbrace{\frac{2\kappa_{\mathrm{geom}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(V)\,\widehat{M}(d)^3}}_{k=3\ (\square\to K_4\text{ экранировка грани})} \;-\; \underbrace{\frac{|K_4(d)|}{d_{\mathrm{out}}(V)^2\,\widehat{M}(d)^4}}_{k=4\ (\text{замыкание }K_4)} \nonumber \\
+ &= 1 - \frac{\sqrt{2}}{d_{\mathrm{in}}(\square)\bigl(|{\triangle}(d)|-1\bigr)\widehat{M}(d)^3} - \frac{|{\triangle}(d)|}{\bigl(|{\triangle}(d)|-1\bigr)^2\widehat{M}(d)^4}, \label{eq:mono-alpha-4loop-num} \\
+ \alpha_{\mathrm{fs}}^{-1}(d) &= \frac{\mathcal{N}_\alpha(d)}{\mathcal{D}_\alpha(d)}. \label{eq:mono-alpha-4loop-fraction}
+ \end{align}
+ Приведение системы~\eqref{eq:mono-alpha-4loop-den}--\eqref{eq:mono-alpha-4loop-fraction} к общему целому знаменателю определяет целочисленные коэффициенты:
+ \begin{align}
+ A_{\mathrm{num}}(3) &= \tfrac{1}{2}d_{\mathrm{in}}(\square)\bigl(|{\triangle}(3)|-1\bigr)\widehat{M}(3)^2 \;=\; 131\,726, \label{eq:mono-alpha-zsqrt2-coeffs} \\
+ B_{\mathrm{num}}(3) &= \tfrac{1}{2}d_{\mathrm{in}}(\square)\bigl(|{\triangle}(3)|-1\bigr)^2\widehat{M}(3)^3 \;=\; 89\,441\,954, \label{eq:mono-alpha-bnum} \\
+ A_{\mathrm{den}}(3) &= d_{\mathrm{in}}(\square)\Bigl(\bigl(|{\triangle}(3)|-1\bigr)^2\widehat{M}(3)^4 - |{\triangle}(3)|\Bigr) \;=\; 17\,351\,739\,044, \label{eq:mono-alpha-aden} \\
+ B_{\mathrm{den}}(3) &= -\bigl(|{\triangle}(3)|-1\bigr)\widehat{M}(3) \;=\; -679, \label{eq:mono-alpha-bden}
+ \end{align}
+ и замкнутую алгебраическую формулу обратной постоянной тонкой структуры в квадратичном поле~\gls{symb:Qsqrt2} без участия трансцендентного числа~\gls{symb:auto:pi}:
+ \begin{equation}
+ \label{eq:mono-alpha-codata}
+ \alpha_{\mathrm{fs}}^{-1}(3) \;=\; \frac{A_{\mathrm{den}}(3) + B_{\mathrm{den}}(3)\sqrt{2}}{A_{\mathrm{num}}(3) + B_{\mathrm{num}}(3)\sqrt{2}} \;=\; \frac{17\,351\,739\,044 - 679\sqrt{2}}{131\,726 + 89\,441\,954\sqrt{2}} \;=\; 137{,}035\,999\,187\dots
+ \end{equation}
+ \wherelegend{
+ \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры электромагнитного взаимодействия}{1, безразм.}
+ \whereitem{\gls{symb:Mhat}}{гауссов кулоновский модуль причинного ядра (97)}{1, состояний}
+ \whereitem{\gls{symb:kgeom}}{геометрический фактор проекции диагонального ребра}{1, безразм.}
+ }
 \end{enumerate}
 \end{theorem}
 
@@ -87,7 +87,7 @@
 
 В пункте~(3) диофантово равенство для гауссова модуля:
 \[
-  1 + 2d(d-1)\cdot 2^d \;=\; \bigl(2(d-1)\bigr)^2 + (d^2)^2
+ 1 + 2d(d-1)\cdot 2^d \;=\; \bigl(2(d-1)\bigr)^2 + (d^2)^2
 \]
 выполняется исключительно в трёхмерном пространстве, давая~\eqref{eq:mono-mhat-97}. Так как в комплексе~\gls{symb:C13} отсутствуют клики порядка 5 и выше, ряд кулоновского пропагатора по цепочкам вложенных симплексов содержит ровно четыре ненулевых этажа:
 \begin{itemize}[leftmargin=*,noitemsep]
@@ -107,30 +107,30 @@
 На причинном ядре~\gls{symb:B1_3} с однотактовым спинорным бюджетом ячейки 36 бит и двухтактовым динамическим бюджетом фазового пространства~\gls{symb:B2_3} (72 бита) выполняются следующие законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Минимальный радиус одетого ореола и разбиение тринадцатиузлового ротора электрона:}
-  поскольку средний фазовый шаг полного оборота по 12 соседям первой сферы равен 42 и превышает порог дискретности~\gls{symb:dphiDisc} (41), элементарный единичный заряд не может быть локализован в одной изолированной вершине и неизбежно возбуждает всю первую координационную сферу~\gls{symb:O2_3} из 12 соседей. Относительно любой опорной вершины оболочки~\gls{symb:O2_3} все 13 узлов одетого кластера электрона~\gls{symb:B1_3} разбиваются по квадрату евклидова расстояния на четыре слоя:
-  \begin{equation}
-    \label{eq:mono-electron-13-partition}
-    N_\varphi(3) \;=\; 1_{\mathrm{core}} \;+\; d_{\mathrm{in}}(V) \;+\; d_{\mathrm{same}}(V) \;+\; d_{\mathrm{out}}(V) \;=\; 1 + 1 + 4 + 7 \;=\; 13,
-  \end{equation}
-  состоящие из 1 центрального узла, 1 самой опорной вершины, 4 смежных вершин оболочки и 7 несмежных внешних вершин оболочки.
+ поскольку средний фазовый шаг полного оборота по 12 соседям первой сферы равен 42 и превышает порог дискретности~\gls{symb:dphiDisc} (41), элементарный единичный заряд не может быть локализован в одной изолированной вершине и неизбежно возбуждает всю первую координационную сферу~\gls{symb:O2_3} из 12 соседей. Относительно любой опорной вершины оболочки~\gls{symb:O2_3} все 13 узлов одетого кластера электрона~\gls{symb:B1_3} разбиваются по квадрату евклидова расстояния на четыре слоя:
+ \begin{equation}
+ \label{eq:mono-electron-13-partition}
+ N_\varphi(3) \;=\; 1_{\mathrm{core}} \;+\; d_{\mathrm{in}}(V) \;+\; d_{\mathrm{same}}(V) \;+\; d_{\mathrm{out}}(V) \;=\; 1 + 1 + 4 + 7 \;=\; 13,
+ \end{equation}
+ состоящие из 1 центрального узла, 1 самой опорной вершины, 4 смежных вершин оболочки и 7 несмежных внешних вершин оболочки.
 \item \textbf{Октантное расслоение кольца~\gls{symb:Z512} и полное квантование восьми физических наблюдаемых:}
-  каждая фаза кольца~\gls{symb:Z512} взаимно-однозначно раскладывается в прямое произведение кольца октантных уровней~\gls{symb:Z8} и кольца мантиссы~\gls{symb:Z64}:
-  \[
-    \varphi \;=\; 64\,R + q, \qquad R \in \mathbb{Z}_8, \qquad q \in \mathbb{Z}_{64}, \qquad
-    \mathbb{Z}_{512} \;\cong\; \mathbb{Z}_8 \times \mathbb{Z}_{64},
-  \]
-  причём на дискретном носителе~\gls{symb:Mcal} все восемь фундаментальных физических наблюдаемых строго квантованы:
-  \begin{align}
-    \bigl(B_1(3),\ B_2(3)\bigr) &= \bigl(36 = K_2(\mathcal{C}_{13}),\ 72\bigr), \qquad
-    \bigl(\mu_{\mathrm{vac}}(3),\ K_P(3)^2\bigr) \;=\; (1,\ 4\,096), \label{eq:mono-quant-obs-12} \\
-    \hat{n}_E(\Phi) &= \lfloor|\Phi|/41\rfloor \in \{0,\dots,6\}, \qquad
-    q_e \in \{-1, 0, +1\}, \label{eq:mono-quant-obs-34} \\
-    (d_1 r)_f &= 512\,w_f, \qquad
-    T_{\mathrm{spinor}} \;=\; 2\,\phaseRingCount(3) \;=\; 1\,024 \leftrightarrow 4\pi, \label{eq:mono-quant-obs-56} \\
-    (q_u,\ q_d) &= \left(+\frac{2}{3},\ -\frac{1}{3}\right), \qquad
-    D(\mathbf{x}) \in [8\,192,\ 833\times 8\,192], \qquad
-    N_{\mathrm{pack}}(K) = K^3. \label{eq:mono-quant-obs-78}
-  \end{align}
+ каждая фаза кольца~\gls{symb:Z512} взаимно-однозначно раскладывается в прямое произведение кольца октантных уровней~\gls{symb:Z8} и кольца мантиссы~\gls{symb:Z64}:
+ \[
+ \varphi \;=\; 64\,R + q, \qquad R \in \mathbb{Z}_8, \qquad q \in \mathbb{Z}_{64}, \qquad
+ \mathbb{Z}_{512} \;\cong\; \mathbb{Z}_8 \times \mathbb{Z}_{64},
+ \]
+ причём на дискретном носителе~\gls{symb:Mcal} все восемь фундаментальных физических наблюдаемых строго квантованы:
+ \begin{align}
+ \bigl(B_1(3),\ B_2(3)\bigr) &= \bigl(36 = K_2(\mathcal{C}_{13}),\ 72\bigr), \qquad
+ \bigl(\mu_{\mathrm{vac}}(3),\ K_P(3)^2\bigr) \;=\; (1,\ 4\,096), \label{eq:mono-quant-obs-12} \\
+ \hat{n}_E(\Phi) &= \lfloor|\Phi|/41\rfloor \in \{0,\dots,6\}, \qquad
+ q_e \in \{-1, 0, +1\}, \label{eq:mono-quant-obs-34} \\
+ (d_1 r)_f &= 512\,w_f, \qquad
+ T_{\mathrm{spinor}} \;=\; 2\,\phaseRingCount(3) \;=\; 1\,024 \leftrightarrow 4\pi, \label{eq:mono-quant-obs-56} \\
+ (q_u,\ q_d) &= \left(+\frac{2}{3},\ -\frac{1}{3}\right), \qquad
+ D(\mathbf{x}) \in [8\,192,\ 833\times 8\,192], \qquad
+ N_{\mathrm{pack}}(K) = K^3. \label{eq:mono-quant-obs-78}
+ \end{align}
 \end{enumerate}
 \end{theorem}
 
@@ -139,10 +139,10 @@
 
 В пункте~(2) деление с остатком на мантиссу~\gls{symb:KP} (64) задаёт биекцию между~\gls{symb:Z512} и прямым произведением~\gls{symb:Z8} на~\gls{symb:Z64}. Для спинорного периода~\eqref{eq:mono-quant-obs-56} сдвиг на полуоборот Паули~\gls{symb:PhiPauli} (256) инвертирует знак дискретной экспоненты~\gls{symb:E3}, а повторный сдвиг возвращает исходное состояние, поэтому полный двулистный спинорный цикл на двухтактовой ячейке Верле составляет 1024 такта. Наконец, на барионном треугольнике~\gls{symb:K3} из трёх вершин распределение целочисленного числа обмотки по трём вершинам в спиновой пропорции два к минус одному определяет дробные партонные доли~\eqref{eq:mono-quant-obs-78}, которые на любом замкнутом барионном треугольнике суммируются в строго целые электрические заряды:
 \begin{align*}
-  Q(p = uud) &= \frac{2}{3} + \frac{2}{3} - \frac{1}{3} \;=\; +1, \qquad
-  Q(n = udd) \;=\; \frac{2}{3} - \frac{1}{3} - \frac{1}{3} \;=\; 0, \\
-  Q(\Delta^{++} = uuu) &= +2, \qquad
-  Q(\Delta^- = ddd) \;=\; -1.
+ Q(p = uud) &= \frac{2}{3} + \frac{2}{3} - \frac{1}{3} \;=\; +1, \qquad
+ Q(n = udd) \;=\; \frac{2}{3} - \frac{1}{3} - \frac{1}{3} \;=\; 0, \\
+ Q(\Delta^{++} = uuu) &= +2, \qquad
+ Q(\Delta^- = ddd) \;=\; -1.
 \end{align*}
 \end{proof}
 
@@ -151,62 +151,62 @@
 \lean{elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator, complete_particle_spectrum_quarks_bosons_hadrons_and_cosmology_operator}
 В естественной механической шкале ячейки~\eqref{eq:mono-natural-scale-ladder} на тринадцатиузловом кликовом комплексе~\gls{symb:C13} при следующих геометрических инвариантах кубооктаэдра~\gls{symb:O2_3}:
 \begin{equation}
-  \label{eq:mono-sm-atlas-preconditions}
-  \kappa_{\mathrm{geom}}^2 \;=\; \frac{1}{2}, \qquad
-  \delta_{\mathrm{pack}} \;=\; \frac{\kappa_{\mathrm{geom}}^2}{|O_2(3)|} \;=\; \frac{1}{24}, \qquad
-  r_{\mathcal{M}} \;=\; \frac{\Delta\varphi_{\mathrm{disc}}(3)}{\phaseRingCount(3)} \;=\; \frac{41}{512}, \qquad
-  \frac{v}{E_0} \;=\; r_{\mathcal{M}}^{-1/2}\,\alpha_{\mathrm{fs}}^{|{\triangle}(3)|},
+ \label{eq:mono-sm-atlas-preconditions}
+ \kappa_{\mathrm{geom}}^2 \;=\; \frac{1}{2}, \qquad
+ \delta_{\mathrm{pack}} \;=\; \frac{\kappa_{\mathrm{geom}}^2}{|O_2(3)|} \;=\; \frac{1}{24}, \qquad
+ r_{\mathcal{M}} \;=\; \frac{\Delta\varphi_{\mathrm{disc}}(3)}{\phaseRingCount(3)} \;=\; \frac{41}{512}, \qquad
+ \frac{v}{E_0} \;=\; r_{\mathcal{M}}^{-1/2}\,\alpha_{\mathrm{fs}}^{|{\triangle}(3)|},
 \end{equation}
 выполняются следующие точные соотношения спектра элементарных частиц:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Три поколения заряженных лептонов, точный инвариант Койде и матрица смешивания нейтрино:}
-  на трёх пространственных стеках поколений с начальным спинорным сдвигом две девятых амплитуды масс заряженных лептонов тождественно удовлетворяют инварианту Койде (две трети):
-  \[
-    \frac{m_e}{m_H} \;=\; \frac{\alpha_{\mathrm{fs}}^2}{N_\varphi(3)} \;=\; \frac{\alpha_{\mathrm{fs}}^2}{13}, \qquad
-    \sqrt{m_g} \;\propto\; 1 + \sqrt{2}\cos\!\left(\frac{2\pi g}{3} + \frac{2}{9}\right) \quad\Longrightarrow\quad
-    Q_{\mathrm{Koide}}(3) \;=\; \frac{d - 1}{d} \;=\; \frac{2}{3},
-  \]
-  а доли слоёв разбиения ротора электрона~\eqref{eq:mono-electron-13-partition} в причинном ядре~\gls{symb:B1_3} (13 узлов) и в третьей координационной сфере~\gls{symb:S3_3} (92 узла) определяют три угла смешивания нейтрино:
-  \begin{align}
-    \sin^2\theta_{12}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{same}}(V)}{N_\varphi(3)} \;=\; \frac{4}{13}, \label{eq:mono-pmns-angles} \\
-    \sin^2\theta_{23}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{out}}(V)}{N_\varphi(3)} \;=\; \frac{7}{13}, \label{eq:mono-pmns-23} \\
-    \sin^2\theta_{13}^{\mathrm{PMNS}} &= \frac{1_{\mathrm{core}} + d_{\mathrm{in}}(V)}{S_3(3)} \;=\; \frac{2}{92} \;=\; \frac{1}{46}. \label{eq:mono-pmns-13}
-  \end{align}
+ на трёх пространственных стеках поколений с начальным спинорным сдвигом две девятых амплитуды масс заряженных лептонов тождественно удовлетворяют инварианту Койде (две трети):
+ \[
+ \frac{m_e}{m_H} \;=\; \frac{\alpha_{\mathrm{fs}}^2}{N_\varphi(3)} \;=\; \frac{\alpha_{\mathrm{fs}}^2}{13}, \qquad
+ \sqrt{m_g} \;\propto\; 1 + \sqrt{2}\cos\!\left(\frac{2\pi g}{3} + \frac{2}{9}\right) \quad\Longrightarrow\quad
+ Q_{\mathrm{Koide}}(3) \;=\; \frac{d - 1}{d} \;=\; \frac{2}{3},
+ \]
+ а доли слоёв разбиения ротора электрона~\eqref{eq:mono-electron-13-partition} в причинном ядре~\gls{symb:B1_3} (13 узлов) и в третьей координационной сфере~\gls{symb:S3_3} (92 узла) определяют три угла смешивания нейтрино:
+ \begin{align}
+ \sin^2\theta_{12}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{same}}(V)}{N_\varphi(3)} \;=\; \frac{4}{13}, \label{eq:mono-pmns-angles} \\
+ \sin^2\theta_{23}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{out}}(V)}{N_\varphi(3)} \;=\; \frac{7}{13}, \label{eq:mono-pmns-23} \\
+ \sin^2\theta_{13}^{\mathrm{PMNS}} &= \frac{1_{\mathrm{core}} + d_{\mathrm{in}}(V)}{S_3(3)} \;=\; \frac{2}{92} \;=\; \frac{1}{46}. \label{eq:mono-pmns-13}
+ \end{align}
 \item \textbf{Три ортогональные плоскости цвета на клике~\gls{symb:K3}, шесть кварковых ступеней масс и матрица смешивания кварков из разложения гауссова модуля~\gls{symb:Mhat}:}
-  в каждом радиальном барионном треугольнике~\gls{symb:K3} три его ребра лежат в трёх взаимно перпендикулярных координатных плоскостях~\gls{symb:yz}, \gls{symb:xz} и~\gls{symb:xy}, образуя три цветовых канала~\gls{symb:Nc}. Безразмерные отношения масс кварков к массе электрона~\gls{symb:me} и параметры Вольфенштейна матрицы смешивания кварков равны:
-  \begin{align}
-    \frac{m_u}{m_e} &= d_{\mathrm{in}}(\square) = 4, \qquad
-    \frac{m_d}{m_e} = \mathrm{mod\_bits}(3) = 9, \qquad
-    \left(\frac{m_u}{m_e}\right)^2 + \left(\frac{m_d}{m_e}\right)^2 = 97 = \widehat{M}(3), \label{eq:mono-quarks-ud} \\
-    \frac{m_p}{m_s} &= S_1(3) - 2 = 10, \qquad
-    \frac{m_c}{m_p} = \frac{d_{\mathrm{in}}(\square)}{d} = \frac{4}{3}, \label{eq:mono-quarks-sc} \\
-    \frac{m_b}{\alpha_{\mathrm{fs}}\,v} &= \frac{d_{\mathrm{out}}(V)}{d} = \frac{7}{3}, \qquad
-    \left(\frac{m_t^{(\mathrm{bare})}}{v}\right)^2 = \frac{1}{2}, \label{eq:mono-quarks-scbt} \\
-    \lambda_{\mathrm{CKM}} &= \frac{d_{\mathrm{out}}(E)\,d_{\mathrm{out}}(V)}{|O_2(3)|\,N_\varphi(3)} = \frac{35}{156}, \qquad
-    A_{\mathrm{CKM}} = \frac{10}{12} = \frac{5}{6}, \qquad
-    \bar{\rho} + i\bar{\eta} = \frac{4 + 9i}{26}. \label{eq:mono-ckm-params}
-  \end{align}
+ в каждом радиальном барионном треугольнике~\gls{symb:K3} три его ребра лежат в трёх взаимно перпендикулярных координатных плоскостях~\gls{symb:yz}, \gls{symb:xz} и~\gls{symb:xy}, образуя три цветовых канала~\gls{symb:Nc}. Безразмерные отношения масс кварков к массе электрона~\gls{symb:me} и параметры Вольфенштейна матрицы смешивания кварков равны:
+ \begin{align}
+ \frac{m_u}{m_e} &= d_{\mathrm{in}}(\square) = 4, \qquad
+ \frac{m_d}{m_e} = \mathrm{mod\_bits}(3) = 9, \qquad
+ \left(\frac{m_u}{m_e}\right)^2 + \left(\frac{m_d}{m_e}\right)^2 = 97 = \widehat{M}(3), \label{eq:mono-quarks-ud} \\
+ \frac{m_p}{m_s} &= S_1(3) - 2 = 10, \qquad
+ \frac{m_c}{m_p} = \frac{d_{\mathrm{in}}(\square)}{d} = \frac{4}{3}, \label{eq:mono-quarks-sc} \\
+ \frac{m_b}{\alpha_{\mathrm{fs}}\,v} &= \frac{d_{\mathrm{out}}(V)}{d} = \frac{7}{3}, \qquad
+ \left(\frac{m_t^{(\mathrm{bare})}}{v}\right)^2 = \frac{1}{2}, \label{eq:mono-quarks-scbt} \\
+ \lambda_{\mathrm{CKM}} &= \frac{d_{\mathrm{out}}(E)\,d_{\mathrm{out}}(V)}{|O_2(3)|\,N_\varphi(3)} = \frac{35}{156}, \qquad
+ A_{\mathrm{CKM}} = \frac{10}{12} = \frac{5}{6}, \qquad
+ \bar{\rho} + i\bar{\eta} = \frac{4 + 9i}{26}. \label{eq:mono-ckm-params}
+ \end{align}
 \item \textbf{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, каналы слабых распадов и энергия связи атома водорода:}
-  потеря одного кванта упаковки ребра~\eqref{eq:mono-sm-atlas-preconditions} на каждой из трёх вершин треугольника~\gls{symb:K3} определяет магнитные моменты протона и нейтрона, отношение разности масс нейтрона и протона к массе электрона~\gls{symb:me}, аксиальную константу слабого тока, числа открытых каналов распада мюона и нейтрона, древесный и однопетлевой угол Вайнберга и безразмерную энергию связи атома водорода:
-  \begin{align}
-    \frac{\mu_p}{\mu_N} &= 3 - 5\delta_{\mathrm{pack}} = \frac{67}{24}, \qquad
-    \frac{\mu_n}{\mu_N} = -2 + 2\delta_{\mathrm{pack}} = -\frac{23}{12}, \qquad
-    \frac{\mu_p + \mu_n}{\mu_N} = 1 - 3\delta_{\mathrm{pack}} = \frac{7}{8}, \label{eq:mono-nucleon-moments} \\
-    \frac{m_n - m_p}{m_e} &= \frac{2\,|\mathcal{E}_{\mathrm{Heis}}(3)|}{K_P(3)} = \frac{81}{32} = 2{,}53125, \qquad
-    g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi(3)} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156}, \label{eq:mono-weak-decays} \\
-    N_{\mathrm{open}}(\mu) &= |O_2(3)|\cdot\bigl(\phaseRingCount(3) - N_\varphi(3)\bigr) = 12 \times 499 = 5\,988, \label{eq:mono-muon-channels} \\
-    N_{\mathrm{open}}^{(\mathrm{tot})}(n) &= N_{\mathrm{HB}}(3)\cdot\bigl(|O_2(3)| - 1\bigr) = 63 \times 11 = 693, \qquad
-    w_{\mathrm{ray}}(n) = \frac{N_{\mathrm{open}}^{(\mathrm{tot})}(n)}{|O_2(3)|} = \frac{693}{12} = \frac{231}{4}, \label{eq:mono-neutron-channels} \\
-    \sin^2\theta_W^{(0)} &= \frac{d}{N_\varphi(3)} = \frac{3}{13}, \qquad
-    \sin^2\theta_W(M_Z) = \frac{d}{N_\varphi(3)} + \frac{\kappa_{\mathrm{geom}}^2\,\alpha_{\mathrm{fs}}}{|{\triangle}(3)|} = \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16}, \label{eq:mono-weinberg-dressed} \\
-    \frac{m_H^{(\mathrm{bare})}}{v} &= \frac{1}{2}, \qquad
-    \frac{\mathrm{BE}_{\mathrm{H}}}{E_0} = \frac{\alpha_{\mathrm{fs}}^2}{2}\,\frac{m_e}{E_0} = \frac{\alpha_{\mathrm{fs}}^{11}}{4\,N_\varphi(3)\,r_{\mathcal{M}}^{1/2}}. \label{eq:mono-bosons-hydrogen}
-  \end{align}
-  \wherelegend{
-    \whereitem{\gls{symb:me}}{масса покоя одетого электрона}{кг}
-    \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры}{1, безразм.}
-    \whereitem{\gls{symb:E0}}{элементарный энергетический квант лестницы}{Дж}
-  }
+ потеря одного кванта упаковки ребра~\eqref{eq:mono-sm-atlas-preconditions} на каждой из трёх вершин треугольника~\gls{symb:K3} определяет магнитные моменты протона и нейтрона, отношение разности масс нейтрона и протона к массе электрона~\gls{symb:me}, аксиальную константу слабого тока, числа открытых каналов распада мюона и нейтрона, древесный и однопетлевой угол Вайнберга и безразмерную энергию связи атома водорода:
+ \begin{align}
+ \frac{\mu_p}{\mu_N} &= 3 - 5\delta_{\mathrm{pack}} = \frac{67}{24}, \qquad
+ \frac{\mu_n}{\mu_N} = -2 + 2\delta_{\mathrm{pack}} = -\frac{23}{12}, \qquad
+ \frac{\mu_p + \mu_n}{\mu_N} = 1 - 3\delta_{\mathrm{pack}} = \frac{7}{8}, \label{eq:mono-nucleon-moments} \\
+ \frac{m_n - m_p}{m_e} &= \frac{2\,|\mathcal{E}_{\mathrm{Heis}}(3)|}{K_P(3)} = \frac{81}{32} = 2{,}53125, \qquad
+ g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi(3)} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156}, \label{eq:mono-weak-decays} \\
+ N_{\mathrm{open}}(\mu) &= |O_2(3)|\cdot\bigl(\phaseRingCount(3) - N_\varphi(3)\bigr) = 12 \times 499 = 5\,988, \label{eq:mono-muon-channels} \\
+ N_{\mathrm{open}}^{(\mathrm{tot})}(n) &= N_{\mathrm{HB}}(3)\cdot\bigl(|O_2(3)| - 1\bigr) = 63 \times 11 = 693, \qquad
+ w_{\mathrm{ray}}(n) = \frac{N_{\mathrm{open}}^{(\mathrm{tot})}(n)}{|O_2(3)|} = \frac{693}{12} = \frac{231}{4}, \label{eq:mono-neutron-channels} \\
+ \sin^2\theta_W^{(0)} &= \frac{d}{N_\varphi(3)} = \frac{3}{13}, \qquad
+ \sin^2\theta_W(M_Z) = \frac{d}{N_\varphi(3)} + \frac{\kappa_{\mathrm{geom}}^2\,\alpha_{\mathrm{fs}}}{|{\triangle}(3)|} = \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16}, \label{eq:mono-weinberg-dressed} \\
+ \frac{m_H^{(\mathrm{bare})}}{v} &= \frac{1}{2}, \qquad
+ \frac{\mathrm{BE}_{\mathrm{H}}}{E_0} = \frac{\alpha_{\mathrm{fs}}^2}{2}\,\frac{m_e}{E_0} = \frac{\alpha_{\mathrm{fs}}^{11}}{4\,N_\varphi(3)\,r_{\mathcal{M}}^{1/2}}. \label{eq:mono-bosons-hydrogen}
+ \end{align}
+ \wherelegend{
+ \whereitem{\gls{symb:me}}{масса покоя одетого электрона}{кг}
+ \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры}{1, безразм.}
+ \whereitem{\gls{symb:E0}}{элементарный энергетический квант лестницы}{Дж}
+ }
 \end{enumerate}
 \end{theorem}
 
@@ -214,13 +214,13 @@
 Проведём вывод каждого из пунктов~(1)--(3):
 \begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*]
 \item Для трёх поколений лептонов тригонометрические суммы по корням третьей степени из единицы:
-  \[
-    f(g) \;=\; 1 + \sqrt{2}\cos\!\left(\frac{2\pi g}{3} + \delta_0\right), \qquad
-    \sum_{g=0}^2 f(g) \;=\; 3, \qquad
-    \sum_{g=0}^2 f(g)^2 \;=\; 6, \qquad
-    Q_{\mathrm{Koide}}(3) \;=\; \frac{6}{3^2} \;=\; \frac{2}{3}
-  \]
-  дают отношение Койде две трети тождественно при любом начальном сдвиге фазы. В разбиении тринадцатиузлового ротора электрона~\eqref{eq:mono-electron-13-partition} доля 4 смежных вершин квадратной грани даёт солнечный угол~\eqref{eq:mono-pmns-angles}, доля 7 внешних несмежных вершин --- атмосферный угол~\eqref{eq:mono-pmns-23}, а отношение 2 осевых узлов к мощности третьей сферы~\gls{symb:S3_3} (92) --- реакторный угол~\eqref{eq:mono-pmns-13}.
+ \[
+ f(g) \;=\; 1 + \sqrt{2}\cos\!\left(\frac{2\pi g}{3} + \delta_0\right), \qquad
+ \sum_{g=0}^2 f(g) \;=\; 3, \qquad
+ \sum_{g=0}^2 f(g)^2 \;=\; 6, \qquad
+ Q_{\mathrm{Koide}}(3) \;=\; \frac{6}{3^2} \;=\; \frac{2}{3}
+ \]
+ дают отношение Койде две трети тождественно при любом начальном сдвиге фазы. В разбиении тринадцатиузлового ротора электрона~\eqref{eq:mono-electron-13-partition} доля 4 смежных вершин квадратной грани даёт солнечный угол~\eqref{eq:mono-pmns-angles}, доля 7 внешних несмежных вершин --- атмосферный угол~\eqref{eq:mono-pmns-23}, а отношение 2 осевых узлов к мощности третьей сферы~\gls{symb:S3_3} (92) --- реакторный угол~\eqref{eq:mono-pmns-13}.
 \item Для кварков первого поколения гауссов кулоновский модуль~\eqref{eq:mono-mhat-97} однозначно раскладывается в сумму двух квадратов (16 и 81), определяя отношения масс верхнего и нижнего кварков к массе электрона~\eqref{eq:mono-quarks-ud}. На следующих ступенях отношения масс и углы смешивания~\eqref{eq:mono-quarks-sc}--\eqref{eq:mono-ckm-params} определяются отношениями комбинаторных индексов граней и вершин кубооктаэдра~\gls{symb:O2_3} к мощности ядра~\gls{symb:B1_3}.
 \item На барионном треугольнике~\gls{symb:K3} вычет одного кванта упаковки ребра~\eqref{eq:mono-sm-atlas-preconditions} на каждой из трёх вершин даёт магнитные моменты нуклонов~\eqref{eq:mono-nucleon-moments}. Отношение удвоенного числа состояний беспотерьного коридора (162) к мантиссе~\gls{symb:KP} (64) даёт отношение разности масс нуклонов к массе электрона в~\eqref{eq:mono-weak-decays}. В распаде мюона каждый из 12 выходных лучей кубооктаэдра~\gls{symb:O2_3} располагает 499 свободными состояниями кольца~\gls{symb:Z512} вне 13-узлового ядра~\gls{symb:B1_3}, давая~\eqref{eq:mono-muon-channels}, а в распаде нейтрона 63 ненулевых подуровня мантиссы по 11 свободным лучам оболочки дают~\eqref{eq:mono-neutron-channels}. Наконец, отношение числа пространственных осей (3) к числу узлов причинного ядра (13) с однопетлевой поправкой диагонального ребра по восьми октантам даёт электрослабый угол Вайнберга~\eqref{eq:mono-weinberg-dressed} и энергию связи водорода~\eqref{eq:mono-bosons-hydrogen}.
 \end{enumerate}
@@ -262,58 +262,58 @@
 На трёхмерной решётке носителя~\gls{symb:Mcal} локальный фазовый импеданс ячейки удовлетворяет следующим законам:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Отсутствие сингулярности деления на нуль во всех конфигурациях поля и потолок противофазного стазиса:}
-  для сырого знаменателя ворот с вакуумным полом~\gls{symb:epsFloor} (равным 8192):
-  \begin{equation}
-    \label{eq:mono-gravity-denom-raw}
-    D_{\mathrm{raw}}(\mathbf{x}) \;=\; \varepsilon(3) + Q_\square(3)\,\mu(\mathbf{x})^2 + \mu(\mathbf{x})\,\boldsymbol{\mu}(\mathbf{x})^{\mathsf{T}}\boldsymbol{\mathcal{C}}_3(\mathbf{x})
-  \end{equation}
-  защищённый оператор фазового импеданса ворот:
-  \begin{equation}
-    \label{eq:mono-gravity-denom}
-    D(\mathbf{x}) \;=\; \mathbf{1}_{\{D_{\mathrm{raw}}(\mathbf{x}) \ge 1\}}\,D_{\mathrm{raw}}(\mathbf{x}) + \mathbf{1}_{\{D_{\mathrm{raw}}(\mathbf{x}) \le 0\}}\,\varepsilon(3) \;\ge\; 1
-  \end{equation}
-  строго положителен при любых целочисленных значениях амплитуд и голономий, а на горизонте противофазного запирания Паули принимает точное значение вакуумного пола~\gls{symb:epsFloor}. В однородном кластере максимальной плотности~\gls{symb:KP} (64) при синфазном насыщении по всем 12 лучам кубооктаэдра~\gls{symb:O2_3} импеданс достигает конечного целочисленного потолка противофазного стазиса:
-  \begin{equation}
-    \label{eq:mono-stasis-833}
-    D_{\max}(3) \;=\; \bigl(1 + N_\varphi(3)\cdot K_P(3)\bigr)\,\varepsilon(3) \;=\; (1 + 13\times 64)\times 8\,192 \;=\; 833 \times 8\,192 \;=\; 6\,823\,936,
-  \end{equation}
-  где радиальный ток на противофазном горизонте обращается в нуль, а побитовая обратимость шага Верле~\eqref{eq:mono-verlet-reverse} сохраняет всю информацию без потерь (устраняя гравитационную сингулярность и информационный парадокс чёрных дыр).
+ для сырого знаменателя ворот с вакуумным полом~\gls{symb:epsFloor} (равным 8192):
+ \begin{equation}
+ \label{eq:mono-gravity-denom-raw}
+ D_{\mathrm{raw}}(\mathbf{x}) \;=\; \varepsilon(3) + Q_\square(3)\,\mu(\mathbf{x})^2 + \mu(\mathbf{x})\,\boldsymbol{\mu}(\mathbf{x})^{\mathsf{T}}\boldsymbol{\mathcal{C}}_3(\mathbf{x})
+ \end{equation}
+ защищённый оператор фазового импеданса ворот:
+ \begin{equation}
+ \label{eq:mono-gravity-denom}
+ D(\mathbf{x}) \;=\; \mathbf{1}_{\{D_{\mathrm{raw}}(\mathbf{x}) \ge 1\}}\,D_{\mathrm{raw}}(\mathbf{x}) + \mathbf{1}_{\{D_{\mathrm{raw}}(\mathbf{x}) \le 0\}}\,\varepsilon(3) \;\ge\; 1
+ \end{equation}
+ строго положителен при любых целочисленных значениях амплитуд и голономий, а на горизонте противофазного запирания Паули принимает точное значение вакуумного пола~\gls{symb:epsFloor}. В однородном кластере максимальной плотности~\gls{symb:KP} (64) при синфазном насыщении по всем 12 лучам кубооктаэдра~\gls{symb:O2_3} импеданс достигает конечного целочисленного потолка противофазного стазиса:
+ \begin{equation}
+ \label{eq:mono-stasis-833}
+ D_{\max}(3) \;=\; \bigl(1 + N_\varphi(3)\cdot K_P(3)\bigr)\,\varepsilon(3) \;=\; (1 + 13\times 64)\times 8\,192 \;=\; 833 \times 8\,192 \;=\; 6\,823\,936,
+ \end{equation}
+ где радиальный ток на противофазном горизонте обращается в нуль, а побитовая обратимость шага Верле~\eqref{eq:mono-verlet-reverse} сохраняет всю информацию без потерь (устраняя гравитационную сингулярность и информационный парадокс чёрных дыр).
 \item \textbf{Ряд сферического сжатия по теореме Гаусса--Остроградского, кавитированные гиперъядра и три топологические фазы коры нейтронных звёзд:}
-  число межсферных рёбер между соседними координационными сферами кубооктаэдра порождает семь канонических знаменателей ряда сферического сжатия:
-  \[
-    E(k-1 \leftrightarrow k) \;=\; 12\bigl(k^3 - (k-1)^3\bigr), \qquad
-    \bigl\{m^3 - (m-1)^3\bigr\}_{m=1}^7 \;=\; \{1,\; 7,\; 19,\; 37,\; 61,\; 91,\; 127\}.
-  \]
-  Выше порога кавитации центрального узла (при заряде ядра 123) полая первая сфера~\gls{symb:S1} устойчива вплоть до заряда 270, а под внешним гравитационным давлением кора нейтронной звезды проходит три топологические фазы ядерной материи (сферические кластеры с эйлеровой характеристикой 2, цилиндрические нити с эйлеровой характеристикой 0 и шестислойные планарные пластины с индексом 41).
+ число межсферных рёбер между соседними координационными сферами кубооктаэдра порождает семь канонических знаменателей ряда сферического сжатия:
+ \[
+ E(k-1 \leftrightarrow k) \;=\; 12\bigl(k^3 - (k-1)^3\bigr), \qquad
+ \bigl\{m^3 - (m-1)^3\bigr\}_{m=1}^7 \;=\; \{1,\; 7,\; 19,\; 37,\; 61,\; 91,\; 127\}.
+ \]
+ Выше порога кавитации центрального узла (при заряде ядра 123) полая первая сфера~\gls{symb:S1} устойчива вплоть до заряда 270, а под внешним гравитационным давлением кора нейтронной звезды проходит три топологические фазы ядерной материи (сферические кластеры с эйлеровой характеристикой 2, цилиндрические нити с эйлеровой характеристикой 0 и шестислойные планарные пластины с индексом 41).
 \item \textbf{Вакуумное гало голономии без частиц тёмной материи и единое объяснение плоских кривых вращения, гравитационного линзирования скоплений и акустических пиков реликтового излучения:}
-  в силу тождества чётной голономии гравитационный знаменатель ворот~\eqref{eq:mono-gravity-denom-raw} раскладывается тождественно и без остатка на локализованный барионный вклад и голономный дефицит Бома:
-  \begin{equation}
-    \label{eq:mono-zero-dark-residual}
-    D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + Q_\square(3)\,\mu(\mathbf{x})^2 + Q_\square(3)\,\mu(\mathbf{x})\sum_{\mathbf{e}\in O_2(3)}\mu(\mathbf{x}-\mathbf{e})}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{e}\in O_2(3)}\mu(\mathbf{x})\mu(\mathbf{x}-\mathbf{e})\,|A_{\mathbf{x},\mathbf{x}-\mathbf{e}}|}_{\delta K(\mathbf{x})}.
-  \end{equation}
-  На доказанном единичном полу вакуумной амплитуды~\gls{symb:muVac} (равном 1) даже в чистом вакууме без барионных частиц вокруг галактического ядра действует нетривиальный фазовый импеданс:
-  \begin{equation}
-    \label{eq:mono-vacuum-halo-impedance}
-    D_{\mathrm{vac}}(\mathbf{x}) \;=\; 9\,856 \;-\; \sum_{\mathbf{e}\in O_2(3)} |A_{\mathbf{x},\mathbf{x}-\mathbf{e}}|,
-  \end{equation}
-  из которого одновременно и без подгоночных параметров следуют все три класса астрофизических и космологических наблюдений:
-  \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*]
-  \item \emph{Плоские кривые вращения галактик:} на периферии галактики при единичной вакуумной амплитуде~\gls{symb:muVac}, когда радиальный фазовый уклон вокруг барионного вихревого ядра выходит на решёточный порог дискретности~\gls{symb:dphiDisc} (41 шаг фазы кольца~\gls{symb:Z512}), голономный дефицит Бома поддерживает постоянное центростремительное преломление фазы, выводя орбитальную скорость на плоское плато без гало из тёмных частиц.
-  \item \emph{Гравитационное линзирование в скоплениях галактик и столкновения скоплений:} фотоны преломляются на том же градиенте фазового импеданса~\eqref{eq:mono-vacuum-halo-impedance}, что и массивные тела на орбитах. Поскольку вакуумно-голономный ореол представляет собой геометрическую фазовую связность вокруг топологических вихревых ядер галактик и не состоит из корпускулярных частиц, при лобовом столкновении скоплений центры гравитационного линзирования беспрепятственно проходят сквозь заторможенный горячий межгалактический газ вместе с галактиками.
-  \item \emph{Соотношение акустических пиков реликтового излучения и глобальная доля гало к барионам:} отношение голономной ёмкости двенадцатилучевого кубооктаэдрального ореола деформации (2048) к голономной ёмкости локализованного трёхмерного барионного ядра Вороного (384) в трёхмерном пространстве является точной геометрической константой:
-  \begin{align}
-    \frac{\Omega_{\mathrm{halo}}}{\Omega_b} &= \frac{W_{\mathrm{halo}}(3)}{W_{\mathrm{core}}(3)} \;=\; \frac{2\,|{\triangle}(3)|}{d} \;=\; \frac{2^{d_{\mathrm{in}}(\square)}}{d} \;=\; \frac{16}{3} \;\approx\; 5{,}3333, \label{eq:mono-voronoi-halo-16-3} \\
-    \frac{\Omega_{\mathrm{halo}} + \Omega_b}{\Omega_b} &= \frac{W_{\mathrm{halo}}(3) + W_{\mathrm{core}}(3)}{W_{\mathrm{core}}(3)} \;=\; \frac{16 + 3}{3} \;=\; \frac{19}{3} \;=\; \frac{N_\varphi(3) + |\square(3)|}{d} \;\approx\; 6{,}3333, \label{eq:mono-voronoi-halo-19-3}
-  \end{align}
-  что в сочетании с барион-фотонным отношением~\gls{symb:etaB} из~\eqref{eq:mono-eta-b} полностью фиксирует профиль акустических пиков реликтового излучения без подгоночных космологических параметров.
-  \end{enumerate}
+ в силу тождества чётной голономии гравитационный знаменатель ворот~\eqref{eq:mono-gravity-denom-raw} раскладывается тождественно и без остатка на локализованный барионный вклад и голономный дефицит Бома:
+ \begin{equation}
+ \label{eq:mono-zero-dark-residual}
+ D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + Q_\square(3)\,\mu(\mathbf{x})^2 + Q_\square(3)\,\mu(\mathbf{x})\sum_{\mathbf{e}\in O_2(3)}\mu(\mathbf{x}-\mathbf{e})}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{e}\in O_2(3)}\mu(\mathbf{x})\mu(\mathbf{x}-\mathbf{e})\,|A_{\mathbf{x},\mathbf{x}-\mathbf{e}}|}_{\delta K(\mathbf{x})}.
+ \end{equation}
+ На доказанном единичном полу вакуумной амплитуды~\gls{symb:muVac} (равном 1) даже в чистом вакууме без барионных частиц вокруг галактического ядра действует нетривиальный фазовый импеданс:
+ \begin{equation}
+ \label{eq:mono-vacuum-halo-impedance}
+ D_{\mathrm{vac}}(\mathbf{x}) \;=\; 9\,856 \;-\; \sum_{\mathbf{e}\in O_2(3)} |A_{\mathbf{x},\mathbf{x}-\mathbf{e}}|,
+ \end{equation}
+ из которого одновременно и без подгоночных параметров следуют все три класса астрофизических и космологических наблюдений:
+ \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*]
+ \item \emph{Плоские кривые вращения галактик:} на периферии галактики при единичной вакуумной амплитуде~\gls{symb:muVac}, когда радиальный фазовый уклон вокруг барионного вихревого ядра выходит на решёточный порог дискретности~\gls{symb:dphiDisc} (41 шаг фазы кольца~\gls{symb:Z512}), голономный дефицит Бома поддерживает постоянное центростремительное преломление фазы, выводя орбитальную скорость на плоское плато без гало из тёмных частиц.
+ \item \emph{Гравитационное линзирование в скоплениях галактик и столкновения скоплений:} фотоны преломляются на том же градиенте фазового импеданса~\eqref{eq:mono-vacuum-halo-impedance}, что и массивные тела на орбитах. Поскольку вакуумно-голономный ореол представляет собой геометрическую фазовую связность вокруг топологических вихревых ядер галактик и не состоит из корпускулярных частиц, при лобовом столкновении скоплений центры гравитационного линзирования беспрепятственно проходят сквозь заторможенный горячий межгалактический газ вместе с галактиками.
+ \item \emph{Соотношение акустических пиков реликтового излучения и глобальная доля гало к барионам:} отношение голономной ёмкости двенадцатилучевого кубооктаэдрального ореола деформации (2048) к голономной ёмкости локализованного трёхмерного барионного ядра Вороного (384) в трёхмерном пространстве является точной геометрической константой:
+ \begin{align}
+ \frac{\Omega_{\mathrm{halo}}}{\Omega_b} &= \frac{W_{\mathrm{halo}}(3)}{W_{\mathrm{core}}(3)} \;=\; \frac{2\,|{\triangle}(3)|}{d} \;=\; \frac{2^{d_{\mathrm{in}}(\square)}}{d} \;=\; \frac{16}{3} \;\approx\; 5{,}3333, \label{eq:mono-voronoi-halo-16-3} \\
+ \frac{\Omega_{\mathrm{halo}} + \Omega_b}{\Omega_b} &= \frac{W_{\mathrm{halo}}(3) + W_{\mathrm{core}}(3)}{W_{\mathrm{core}}(3)} \;=\; \frac{16 + 3}{3} \;=\; \frac{19}{3} \;=\; \frac{N_\varphi(3) + |\square(3)|}{d} \;\approx\; 6{,}3333, \label{eq:mono-voronoi-halo-19-3}
+ \end{align}
+ что в сочетании с барион-фотонным отношением~\gls{symb:etaB} из~\eqref{eq:mono-eta-b} полностью фиксирует профиль акустических пиков реликтового излучения без подгоночных космологических параметров.
+ \end{enumerate}
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 В пункте~(1) при противофазных разностях фаз сырой знаменатель~\eqref{eq:mono-gravity-denom-raw} может принимать неположительные значения, при которых индикаторный оператор~\eqref{eq:mono-gravity-denom} выбирает положительную ветвь вакуумного пола~\gls{symb:epsFloor} (8192). При синфазном же насыщении однородного кластера максимальной амплитуды~\gls{symb:KP} (64) все 13 узлов причинного ядра~\gls{symb:B1_3} дают одинаковый положительный вклад:
 \[
-  D_{\max}(3) \;=\; \varepsilon(3) + 64\,\varepsilon(3) + 12 \times 64\,\varepsilon(3) \;=\; (1 + 13 \times 64)\,\varepsilon(3) \;=\; 833\,\varepsilon(3) \;=\; 6\,823\,936,
+ D_{\max}(3) \;=\; \varepsilon(3) + 64\,\varepsilon(3) + 12 \times 64\,\varepsilon(3) \;=\; (1 + 13 \times 64)\,\varepsilon(3) \;=\; 833\,\varepsilon(3) \;=\; 6\,823\,936,
 \]
 доказывая~\eqref{eq:mono-stasis-833}.
 
@@ -321,7 +321,7 @@
 
 В пункте~(3) подстановка тождества первой четверти кольца:
 \[
-  \mathcal{C}_3(\Delta\varphi_{xy}) \;=\; Q_\square(3) - |A_{xy}| \;=\; 128 - |A_{xy}|
+ \mathcal{C}_3(\Delta\varphi_{xy}) \;=\; Q_\square(3) - |A_{xy}| \;=\; 128 - |A_{xy}|
 \]
 в~\eqref{eq:mono-gravity-denom-raw} даёт разложение~\eqref{eq:mono-zero-dark-residual}--~\eqref{eq:mono-vacuum-halo-impedance}, а отношение ёмкости октантного ореола к ёмкости трёхмерной ячейки Вороного даёт~\eqref{eq:mono-voronoi-halo-16-3}--\eqref{eq:mono-voronoi-halo-19-3}.
 \end{proof}

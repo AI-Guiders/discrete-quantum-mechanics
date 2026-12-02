@@ -6,15 +6,15 @@
 
 Рассмотрим двумерную целочисленную решётку ступеней, порождённую двумерным вектором степенных величин с фиксированной разностью. Для любой внутренней ступени матрица ступени в кольце~\gls{symb:M2Z}:
 \begin{equation}
-  \label{eq:math-stage-matrix}
-  M_{a,b} \;=\; \begin{pmatrix} A\,x^{m-a} & B\,y^{n-b} \\ y^b & x^a \end{pmatrix} \in M_2(\mathbb{Z}),
-  \qquad \det M_{a,b} \;=\; A\,x^m - B\,y^n \;=\; C
+ \label{eq:math-stage-matrix}
+ M_{a,b} \;=\; \begin{pmatrix} A\,x^{m-a} & B\,y^{n-b} \\ y^b & x^a \end{pmatrix} \in M_2(\mathbb{Z}),
+ \qquad \det M_{a,b} \;=\; A\,x^m - B\,y^n \;=\; C
 \end{equation}
 определяет матрицу межступенчатого перехода через присоединённую матрицу и нормированную унимодулярную матрицу:
 \[
-  P \;=\; \operatorname{adj}(M_{a,b})\,M_{a',b'} \in M_2(\mathbb{Z}), \qquad
-  \det P \;=\; C^2, \qquad
-  \widetilde{P} \;=\; \frac{1}{C}\,P, \qquad \det\widetilde{P} \;=\; 1.
+ P \;=\; \operatorname{adj}(M_{a,b})\,M_{a',b'} \in M_2(\mathbb{Z}), \qquad
+ \det P \;=\; C^2, \qquad
+ \widetilde{P} \;=\; \frac{1}{C}\,P, \qquad \det\widetilde{P} \;=\; 1.
 \]
 
 \begin{theorem}[Изотропный конус в \gls{symb:SL2Z} и спектральное разложение башни Паде]
@@ -24,69 +24,69 @@
 \leanok
 Для любого начального двумерного целочисленного вектора и произвольного списка этажей башни аппроксимантов Паде, где каждый этаж действует симметричной матрицей перехода в кольце~\gls{symb:M2Z} вида:
 \[
-  \mathbf{w}_0 \;=\; (U, V)^{\mathsf{T}}, \qquad C \;=\; U - V, \qquad
-  T_r \;=\; \begin{pmatrix} 1 & r - 1 \\ r - 1 & 1 \end{pmatrix} \in M_2(\mathbb{Z}), \qquad
-  \begin{pmatrix} P_{\mathcal{R}}(U, V) \\ Q_{\mathcal{R}}(U, V) \end{pmatrix} \;=\; T_{\mathcal{R}}\begin{pmatrix} U \\ V \end{pmatrix} \;:=\; T_{r_M}\cdots T_{r_1}\begin{pmatrix} U \\ V \end{pmatrix},
+ \mathbf{w}_0 \;=\; (U, V)^{\mathsf{T}}, \qquad C \;=\; U - V, \qquad
+ T_r \;=\; \begin{pmatrix} 1 & r - 1 \\ r - 1 & 1 \end{pmatrix} \in M_2(\mathbb{Z}), \qquad
+ \begin{pmatrix} P_{\mathcal{R}}(U, V) \\ Q_{\mathcal{R}}(U, V) \end{pmatrix} \;=\; T_{\mathcal{R}}\begin{pmatrix} U \\ V \end{pmatrix} \;:=\; T_{r_M}\cdots T_{r_1}\begin{pmatrix} U \\ V \end{pmatrix},
 \]
 выполняются следующие безусловные тождества:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Изотропный дискриминантный конус и нильпотентные жордановы образующие в группе~\gls{symb:SL2Z}:}
-  в полусуммах и полуразностях матричных элементов:
-  \[
-    X \;=\; \frac{\widetilde{P}_{11} - \widetilde{P}_{22}}{2}, \qquad
-    Y \;=\; \frac{\widetilde{P}_{12} + \widetilde{P}_{21}}{2}, \qquad
-    T \;=\; \frac{\widetilde{P}_{12} - \widetilde{P}_{21}}{2}
-  \]
-  условие единичного определителя тождественно эквивалентно уравнению изотропного конуса:
-  \begin{equation}
-    \label{eq:math-sl2-isotropic-cone}
-    \frac{1}{4}\Bigl((\operatorname{Tr}\widetilde{P})^2 - 4\Bigr) \;=\; X^2 + Y^2 - T^2,
-  \end{equation}
-  а вдоль параболической образующей конуса семейство жордановых матриц с нильпотентной образующей второго порядка принадлежит группе~\gls{symb:SL2Z} при всех целых индексах:
-  \[
-    \widetilde{P}_k \;=\; \mp I_2 + k\,N_0 \in \mathrm{SL}_2(\mathbb{Z}), \qquad
-    N_0 \;=\; \begin{pmatrix} -1 & -1 \\ 1 & 1 \end{pmatrix}, \qquad N_0^2 \;=\; 0.
-  \]
+ в полусуммах и полуразностях матричных элементов:
+ \[
+ X \;=\; \frac{\widetilde{P}_{11} - \widetilde{P}_{22}}{2}, \qquad
+ Y \;=\; \frac{\widetilde{P}_{12} + \widetilde{P}_{21}}{2}, \qquad
+ T \;=\; \frac{\widetilde{P}_{12} - \widetilde{P}_{21}}{2}
+ \]
+ условие единичного определителя тождественно эквивалентно уравнению изотропного конуса:
+ \begin{equation}
+ \label{eq:math-sl2-isotropic-cone}
+ \frac{1}{4}\Bigl((\operatorname{Tr}\widetilde{P})^2 - 4\Bigr) \;=\; X^2 + Y^2 - T^2,
+ \end{equation}
+ а вдоль параболической образующей конуса семейство жордановых матриц с нильпотентной образующей второго порядка принадлежит группе~\gls{symb:SL2Z} при всех целых индексах:
+ \[
+ \widetilde{P}_k \;=\; \mp I_2 + k\,N_0 \in \mathrm{SL}_2(\mathbb{Z}), \qquad
+ N_0 \;=\; \begin{pmatrix} -1 & -1 \\ 1 & 1 \end{pmatrix}, \qquad N_0^2 \;=\; 0.
+ \]
 \item \textbf{Матричное представление моноида башни Паде и одновременная диагонализация в базисе Адамара:}
-  для любых двух списков этажей композиция матриц башни Паде в~\gls{symb:M2Z} является гомоморфизмом моноидов:
-  \begin{align}
-    T_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2} &= T_{\mathcal{R}_2}\,T_{\mathcal{R}_1}, \label{eq:math-pade-monoid-p} \\
-    \begin{pmatrix} P_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2}(U, V) \\ Q_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2}(U, V) \end{pmatrix} &= T_{\mathcal{R}_2}\begin{pmatrix} P_{\mathcal{R}_1}(U, V) \\ Q_{\mathcal{R}_1}(U, V) \end{pmatrix}. \label{eq:math-pade-monoid-q}
-  \end{align}
-  Все матрицы этажей коммутируют и имеют общий собственный базис Адамара:
-  \[
-    \mathbf{e}_+ \;=\; (1, 1)^{\mathsf{T}}, \qquad \mathbf{e}_- \;=\; (1, -1)^{\mathsf{T}}, \qquad
-    T_r\mathbf{e}_+ \;=\; r\,\mathbf{e}_+, \qquad T_r\mathbf{e}_- \;=\; (2 - r)\,\mathbf{e}_-,
-  \]
-  откуда сумма и разность числителя и знаменателя на любом этаже являются собственными проекциями с мультипликативными собственными числами:
-  \begin{align}
-    \mathbf{e}_+^{\mathsf{T}} \begin{pmatrix} P_{\mathcal{R}} \\ Q_{\mathcal{R}} \end{pmatrix} = P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) &\equiv \Pi_+(\mathcal{R})\,(U + V), \label{eq:math-pade-sum-factor} \\
-    \mathbf{e}_-^{\mathsf{T}} \begin{pmatrix} P_{\mathcal{R}} \\ Q_{\mathcal{R}} \end{pmatrix} = P_{\mathcal{R}}(U, V) - Q_{\mathcal{R}}(U, V) &\equiv \Pi_-(\mathcal{R})\,(U - V) \;=\; \Pi_-(\mathcal{R})\,C. \label{eq:math-pade-diff-factor}
-  \end{align}
+ для любых двух списков этажей композиция матриц башни Паде в~\gls{symb:M2Z} является гомоморфизмом моноидов:
+ \begin{align}
+ T_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2} &= T_{\mathcal{R}_2}\,T_{\mathcal{R}_1}, \label{eq:math-pade-monoid-p} \\
+ \begin{pmatrix} P_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2}(U, V) \\ Q_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2}(U, V) \end{pmatrix} &= T_{\mathcal{R}_2}\begin{pmatrix} P_{\mathcal{R}_1}(U, V) \\ Q_{\mathcal{R}_1}(U, V) \end{pmatrix}. \label{eq:math-pade-monoid-q}
+ \end{align}
+ Все матрицы этажей коммутируют и имеют общий собственный базис Адамара:
+ \[
+ \mathbf{e}_+ \;=\; (1, 1)^{\mathsf{T}}, \qquad \mathbf{e}_- \;=\; (1, -1)^{\mathsf{T}}, \qquad
+ T_r\mathbf{e}_+ \;=\; r\,\mathbf{e}_+, \qquad T_r\mathbf{e}_- \;=\; (2 - r)\,\mathbf{e}_-,
+ \]
+ откуда сумма и разность числителя и знаменателя на любом этаже являются собственными проекциями с мультипликативными собственными числами:
+ \begin{align}
+ \mathbf{e}_+^{\mathsf{T}} \begin{pmatrix} P_{\mathcal{R}} \\ Q_{\mathcal{R}} \end{pmatrix} = P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) &\equiv \Pi_+(\mathcal{R})\,(U + V), \label{eq:math-pade-sum-factor} \\
+ \mathbf{e}_-^{\mathsf{T}} \begin{pmatrix} P_{\mathcal{R}} \\ Q_{\mathcal{R}} \end{pmatrix} = P_{\mathcal{R}}(U, V) - Q_{\mathcal{R}}(U, V) &\equiv \Pi_-(\mathcal{R})\,(U - V) \;=\; \Pi_-(\mathcal{R})\,C. \label{eq:math-pade-diff-factor}
+ \end{align}
 \item \textbf{Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж:}
-  для двух пар кубов, перекрёстных произведений, линейной формы этажа и положительно определённой квадратичной формы неполного квадрата:
-  \[
-    (U, V) \;=\; (\widetilde{A}X^3, \widetilde{B}Y^3), \qquad
-    (U', V') \;=\; (\widetilde{A}X'^3, \widetilde{B}Y'^3), \qquad
-    a \;=\; Y'X, \qquad b \;=\; X'Y,
-  \]
-  \[
-    I_{\mathcal{R}} \;=\; a P_{\mathcal{R}} - b Q_{\mathcal{R}}, \qquad
-    \Phi_3(u, v) \;=\; u^2 + u v + v^2,
-  \]
-  на каждом этаже башни выполняются тождество кубического сжатия и тождество точного сокращения куба:
-  \begin{align}
-    U\,I_{\mathcal{R}}\,\Phi_3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) &\equiv a^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - (U b^3 - V a^3)\,Q_{\mathcal{R}}^3, \label{eq:math-arbitrary-floor-cubic-pade} \\
-    \widetilde{A}\,I_{\mathcal{R}}\,\Phi_3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) &\equiv Y'^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - C'\,Y^3\,Q_{\mathcal{R}}^3 \qquad (X^3 \ge 1), \label{eq:math-arbitrary-floor-x3-cancel} \\
-    U P_{[3]}^3 - V Q_{[3]}^3 &\equiv C^3\,(U + V), \label{eq:math-base-floor3-collapse} \\
-    \det\mathcal{W}_{2,3}(U, V) &:= \widehat{P}_1\widehat{Q}_2 - \widehat{Q}_1\widehat{P}_2 \;\equiv\; (U - V)^3\bigl(U^2 + 3UV + V^2\bigr). \label{eq:math-cross-floor-wronskian23}
-  \end{align}
-  При переходе на соседний этаж башни умножением на матрицу сдвига линейная форма удовлетворяет разностному закону:
-  \begin{equation}
-    \label{eq:math-adjacent-floor-escape}
-    I_{\mathcal{R}'} - (k_{\mathrm{shift}} + 1)\,I_{\mathcal{R}} \;\equiv\; -k_{\mathrm{shift}}\,(a + b)\,\Pi_-(\mathcal{R})\,C,
-  \end{equation}
-  вследствие чего при ненулевой правой части~\eqref{eq:math-adjacent-floor-escape} линейные формы двух соседних этажей не могут обратиться в нуль одновременно.
+ для двух пар кубов, перекрёстных произведений, линейной формы этажа и положительно определённой квадратичной формы неполного квадрата:
+ \[
+ (U, V) \;=\; (\widetilde{A}X^3, \widetilde{B}Y^3), \qquad
+ (U', V') \;=\; (\widetilde{A}X'^3, \widetilde{B}Y'^3), \qquad
+ a \;=\; Y'X, \qquad b \;=\; X'Y,
+ \]
+ \[
+ I_{\mathcal{R}} \;=\; a P_{\mathcal{R}} - b Q_{\mathcal{R}}, \qquad
+ \Phi_3(u, v) \;=\; u^2 + u v + v^2,
+ \]
+ на каждом этаже башни выполняются тождество кубического сжатия и тождество точного сокращения куба:
+ \begin{align}
+ U\,I_{\mathcal{R}}\,\Phi_3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) &\equiv a^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - (U b^3 - V a^3)\,Q_{\mathcal{R}}^3, \label{eq:math-arbitrary-floor-cubic-pade} \\
+ \widetilde{A}\,I_{\mathcal{R}}\,\Phi_3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) &\equiv Y'^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - C'\,Y^3\,Q_{\mathcal{R}}^3 \qquad (X^3 \ge 1), \label{eq:math-arbitrary-floor-x3-cancel} \\
+ U P_{[3]}^3 - V Q_{[3]}^3 &\equiv C^3\,(U + V), \label{eq:math-base-floor3-collapse} \\
+ \det\mathcal{W}_{2,3}(U, V) &:= \widehat{P}_1\widehat{Q}_2 - \widehat{Q}_1\widehat{P}_2 \;\equiv\; (U - V)^3\bigl(U^2 + 3UV + V^2\bigr). \label{eq:math-cross-floor-wronskian23}
+ \end{align}
+ При переходе на соседний этаж башни умножением на матрицу сдвига линейная форма удовлетворяет разностному закону:
+ \begin{equation}
+ \label{eq:math-adjacent-floor-escape}
+ I_{\mathcal{R}'} - (k_{\mathrm{shift}} + 1)\,I_{\mathcal{R}} \;\equiv\; -k_{\mathrm{shift}}\,(a + b)\,\Pi_-(\mathcal{R})\,C,
+ \end{equation}
+ вследствие чего при ненулевой правой части~\eqref{eq:math-adjacent-floor-escape} линейные формы двух соседних этажей не могут обратиться в нуль одновременно.
 \end{enumerate}
 \end{theorem}
 
@@ -94,7 +94,7 @@
 \leanok
 Уравнение конуса~\eqref{eq:math-sl2-isotropic-cone} следует из разложения определителя матрицы второго порядка через полуслед и координаты конуса:
 \[
-  \det\widetilde{P} \;=\; \left(\frac{\operatorname{Tr}\widetilde{P}}{2}\right)^2 - X^2 - Y^2 + T^2 \;=\; 1.
+ \det\widetilde{P} \;=\; \left(\frac{\operatorname{Tr}\widetilde{P}}{2}\right)^2 - X^2 - Y^2 + T^2 \;=\; 1.
 \]
 Ассоциативность~\eqref{eq:math-pade-monoid-p}--\eqref{eq:math-pade-monoid-q} следует из ассоциативности умножения матриц в кольце~\gls{symb:M2Z}, а факторизации~\eqref{eq:math-pade-sum-factor}--\eqref{eq:math-pade-diff-factor} следуют из собственных уравнений базиса Адамара. В пункте~(3) разложение разности кубов даёт~\eqref{eq:math-arbitrary-floor-cubic-pade}, сокращение общего множителя куба даёт~\eqref{eq:math-arbitrary-floor-x3-cancel}, а действие матрицы соседнего этажа доказывает~\eqref{eq:math-adjacent-floor-escape}.
 \end{proof}

@@ -19,22 +19,22 @@
 конечный набор состояний (бит-бюджет \gls{symb:BV}, \bcref{ch:evolution}).
 
 \begin{table}[htbp]
-  \centering
-  \caption{Аналогия: атом / ядро на~\gls{symb:Ttemp} и планкон на~\gls{symb:Mlayer} (этаж~0).}
-  \label{tab:floor0-analogy}
-  \footnotesize
-  \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{@{}ll@{}}
-    \toprule
-    Атом, ядро ($\layerMacro$) & Планкон ($\layerMicro$) \\
-    \midrule
-    уровни $E_n$ & $E=n_E \ladderEnergy$, $n_E\in\mathbb{Z}$; фаза $\Phi$ на кольце \\
-    орбитали $(n,\ell,m)$ & внутренние: кольцо + $SU(2)$; внешние: оболочки соседей (\cref{ch:floor1}) \\
-    запрет Паули & A16: два совпадающих спинора в одном $\hv$ запрещены; $b\in\{0,1\}$ \\
-    запрещённый переход & скачок не кратен $\ladderEnergy$, $\Delta\varphi_{\min}$ или ломает $n$ без партнёра \\
-    запрещённая зона (кристалл) & щели $\omega(k)$ на зоне Бриллюэна вакуума (\bcref{ch:matter}) \\
-    \bottomrule
-  \end{tabular}
+ \centering
+ \caption{Аналогия: атом / ядро на~\gls{symb:Ttemp} и планкон на~\gls{symb:Mlayer} (этаж~0).}
+ \label{tab:floor0-analogy}
+ \footnotesize
+ \setlength{\tabcolsep}{4pt}
+ \begin{tabular}{@{}ll@{}}
+ \toprule
+ Атом, ядро ($\layerMacro$) & Планкон ($\layerMicro$) \\
+ \midrule
+ уровни $E_n$ & $E=n_E \ladderEnergy$, $n_E\in\mathbb{Z}$; фаза $\Phi$ на кольце \\
+ орбитали $(n,\ell,m)$ & внутренние: кольцо + $SU(2)$; внешние: оболочки соседей (\cref{ch:floor1}) \\
+ запрет Паули & A16: два совпадающих спинора в одном $\hv$ запрещены; $b\in\{0,1\}$ \\
+ запрещённый переход & скачок не кратен $\ladderEnergy$, $\Delta\varphi_{\min}$ или ломает $n$ без партнёра \\
+ запрещённая зона (кристалл) & щели $\omega(k)$ на зоне Бриллюэна вакуума (\bcref{ch:matter}) \\
+ \bottomrule
+ \end{tabular}
 \end{table}
 
 \section{Два внутренних регистра}
@@ -50,9 +50,9 @@
 Минимальный разрешённый скачок \gls{symb:auto:mbee9b281} рад.
 Из леммы~\bref{lem:51a} следует
 \[
-  \Delta\varphi_{\mathrm{disc}}
-  = \left\lfloor \phaseRingCount\,\frac{\Delta\varphi_{\min}}{2\pi}\right\rfloor
-  = 41
+ \Delta\varphi_{\mathrm{disc}}
+ = \left\lfloor \phaseRingCount\,\frac{\Delta\varphi_{\min}}{2\pi}\right\rfloor
+ = 41
 \]
 тик на \gls{symb:auto:m93d3f1a7}.
 Один такой скачок --- один квант энергии \gls{symb:E0} лестницы (\bcref{thm:51}, \bcref{lem:51e}).
@@ -73,25 +73,25 @@
 Энергия события на~\gls{symb:Mlayer} квантуется лестницей \gls{symb:auto:m7a2c28c4} (\bcref{lem:51e}).
 Число \gls{symb:auto:m680291a9} считается по накопленным тикам фазы на кольце:
 \[
-  n_E = \left\lfloor \frac{|\Phi|}{\Delta\varphi_{\mathrm{disc}}}\right\rfloor,
-  \qquad
-  \Delta\varphi_{\mathrm{disc}} = 41.
+ n_E = \left\lfloor \frac{|\Phi|}{\Delta\varphi_{\mathrm{disc}}}\right\rfloor,
+ \qquad
+ \Delta\varphi_{\mathrm{disc}} = 41.
 \]
 
 \begin{table}[htbp]
-  \centering
-  \caption{Вехи внутреннего спектра на \gls{symb:auto:m93d3f1a7}.}
-  \label{tab:floor0-landmarks}
-  \begin{tabular}{@{}rlcl@{}}
-    \toprule
-    веха & тики $\Phi$ & $n_E$ & смысл \\
-    \midrule
-    первый квант & $41$ & $1$ & минимальный разрешённый скачок ($\Delta\varphi_{\min}$) \\
-    второй квант & $82$ & $2$ & второй уровень лестницы \\
-    полуоборот Паули & $256$ & $6$ & импульс $\phaseRingCount/2$ (поворот на $\pi$) \\
-    полный оборот кольца & $512$ & $12$ & цикл $U(1)$ на $\mathbb{Z}_{\phaseRingCount}$ \\
-    \bottomrule
-  \end{tabular}
+ \centering
+ \caption{Вехи внутреннего спектра на \gls{symb:auto:m93d3f1a7}.}
+ \label{tab:floor0-landmarks}
+ \begin{tabular}{@{}rlcl@{}}
+ \toprule
+ веха & тики $\Phi$ & $n_E$ & смысл \\
+ \midrule
+ первый квант & $41$ & $1$ & минимальный разрешённый скачок ($\Delta\varphi_{\min}$) \\
+ второй квант & $82$ & $2$ & второй уровень лестницы \\
+ полуоборот Паули & $256$ & $6$ & импульс $\phaseRingCount/2$ (поворот на $\pi$) \\
+ полный оборот кольца & $512$ & $12$ & цикл $U(1)$ на $\mathbb{Z}_{\phaseRingCount}$ \\
+ \bottomrule
+ \end{tabular}
 \end{table}
 
 Связь с запретом Паули: импульс \gls{symb:auto:pi} на половине кольца (256 тиков) --- та же дискретная
@@ -102,9 +102,9 @@
 \label{prop:floor0-ne-ladder}
 Для \gls{symb:auto:mb86d9c83} и \gls{symb:auto:m5661cf93}:
 \[
-  n_E(\Phi) = \lfloor |\Phi| / 41\rfloor,\quad
-  \Phi_{\pi} = \phaseRingCount/2 = 256,\quad
-  \Phi_{2\pi} = \phaseRingCount = 512.
+ n_E(\Phi) = \lfloor |\Phi| / 41\rfloor,\quad
+ \Phi_{\pi} = \phaseRingCount/2 = 256,\quad
+ \Phi_{2\pi} = \phaseRingCount = 512.
 \]
 \end{proposition}
 
@@ -127,11 +127,11 @@
 \item \gls{symb:auto:m7157b39a} --- ячейка занята планконом, не планковской дыркой;
 \item на контуре устойчивый вихревой паттерн с \gls{symb:auto:mf4a5798b} не ниже порога автоматической оценки топозаряда;
 \item \gls{symb:auto:m86e87b8c} --- фазовый дефект сидит
-  в дне Гейзенберга, без острого скачка аргумента;
+ в дне Гейзенберга, без острого скачка аргумента;
 \item \gls{symb:auto:mff3a11de} в реестре энергии: за время релаксации не накопилось
-  \gls{symb:auto:m4e797233} тиков насыщающей фазы на ядре;
+ \gls{symb:auto:m4e797233} тиков насыщающей фазы на ядре;
 \item вектор Блоха на ядре устойчив под повторным применением~\gls{symb:auto:m54fd1711}
-  (внутренняя ось \gls{symb:auto:m41c0c82e} не дрейфует).
+ (внутренняя ось \gls{symb:auto:m41c0c82e} не дрейфует).
 \end{itemize}
 
 \begin{proposition}[Основное состояние планкона]
@@ -161,9 +161,9 @@
 Топологический \gls{symb:auto:md1854cae} отвечает за обход контура; спин --- за поведение спинора \emph{на ядре}.
 Вращение \gls{symb:auto:mdbc48447} вокруг оси Блоха ядра даёт скалярное произведение
 \[
-  \langle z,\, R_{2\pi} z\rangle \approx -1,
-  \qquad
-  \langle z,\, R_{4\pi} z\rangle \approx +1.
+ \langle z,\, R_{2\pi} z\rangle \approx -1,
+ \qquad
+ \langle z,\, R_{4\pi} z\rangle \approx +1.
 \]
 Первое --- знак минус при одном обороте (фермионная монодромия);
 второе --- возврат после двух оборотов.
@@ -190,13 +190,13 @@
 
 \begin{itemize}[noitemsep]
 \item \textbf{кольцо} --- 512 положений \gls{symb:auto:m600cdc34} на \gls{symb:auto:m93d3f1a7};
-  канонически это пара \gls{symb:auto:m954de8ad} с \gls{symb:auto:mc3971aab},
-  \gls{symb:auto:m19f305e4} и швом в 21 тик
-  (\gls{symb:auto:m744c8513}, \bcref{ch:evolution});
+ канонически это пара \gls{symb:auto:m954de8ad} с \gls{symb:auto:mc3971aab},
+ \gls{symb:auto:m19f305e4} и швом в 21 тик
+ (\gls{symb:auto:m744c8513}, \bcref{ch:evolution});
 \item \textbf{лестница \gls{symb:auto:m680291a9}} --- 13 классов \gls{symb:auto:m90a79419}
-  (\gls{symb:auto:m2913585b}, полный оборот кольца даёт \gls{symb:auto:ma0f8131f});
+ (\gls{symb:auto:m2913585b}, полный оборот кольца даёт \gls{symb:auto:ma0f8131f});
 \item \textbf{ориентация \gls{symb:auto:m41c0c82e}} --- точка на сфере Блоха;
-  на дискретной сетке амплитуд с шагом \gls{symb:auto:m20728014} различных направлений порядка \gls{symb:auto:m9a5b5cba}.
+ на дискретной сетке амплитуд с шагом \gls{symb:auto:m20728014} различных направлений порядка \gls{symb:auto:m9a5b5cba}.
 \end{itemize}
 
 Наивное произведение этих чисел даёт миллиарды комбинаций.
@@ -220,9 +220,9 @@
 
 \begin{itemize}[noitemsep]
 \item \textbf{координаты \gls{symb:auto:m22ea1c64}:} положение на кольце \gls{symb:auto:mdcf77ec4},
-  каноническая пара \gls{symb:auto:m954de8ad}, ориентация спинора на сфере Блоха, плотность \gls{symb:auto:m360ebdab};
+ каноническая пара \gls{symb:auto:m954de8ad}, ориентация спинора на сфере Блоха, плотность \gls{symb:auto:m360ebdab};
 \item \textbf{импульс \gls{symb:Pfld}:} импульс \gls{symb:auto:Phi} за один такт (тики на \gls{symb:auto:m93d3f1a7}, с полом Гейзенберга),
-  число \gls{symb:auto:m680291a9} в реестре энергии, дискретный \gls{symb:auto:m60d21283} на узле планкона.
+ число \gls{symb:auto:m680291a9} в реестре энергии, дискретный \gls{symb:auto:m60d21283} на узле планкона.
 \end{itemize}
 
 Наивное произведение размерностей \gls{symb:auto:m22ea1c64} и \gls{symb:Pfld} на порядки больше потолка
@@ -260,25 +260,25 @@
 а правила отбора между уровнями \gls{symb:auto:m680291a9} из \bcref{ch:evolution} не нарушаются.
 
 \begin{table}[htbp]
-  \centering
-  \caption{Закрытые вопросы этажа~0 (один планкон, один \gls{symb:Vp}, кипящий океан).}
-  \label{tab:floor0-closed}
-  \begin{tabular}{@{}p{0.38\linewidth}p{0.52\linewidth}@{}}
-    \toprule
-    вопрос & итог \\
-    \midrule
-    лестница $n_E$, вехи $41,82,256,512$ &
-    \cref{prop:floor0-ne-ladder}, \cref{tab:floor0-landmarks} \\
-    основное состояние после релаксации &
-    $n_E=0$ при $b=1$, $|n|$ на контуре (\cref{prop:floor0-vortex-ground}) \\
-    возбуждения $n_E\ge 1$ при свободной эволюции &
-    после релаксации в ходе эволюции; не в основном срезе \\
-    орбиты $\Gamma_{\hv}$, основная и возбуждённые ветки &
-    десятки различимых $(q,p)$ при сохранении $n=\pm1$ \\
-    отбор между уровнями $n_E$ &
-    правила согласованности \bcref{ch:evolution}; проверено на ядре \\
-    \bottomrule
-  \end{tabular}
+ \centering
+ \caption{Закрытые вопросы этажа~0 (один планкон, один \gls{symb:Vp}, кипящий океан).}
+ \label{tab:floor0-closed}
+ \begin{tabular}{@{}p{0.38\linewidth}p{0.52\linewidth}@{}}
+ \toprule
+ вопрос & итог \\
+ \midrule
+ лестница $n_E$, вехи $41,82,256,512$ &
+ \cref{prop:floor0-ne-ladder}, \cref{tab:floor0-landmarks} \\
+ основное состояние после релаксации &
+ $n_E=0$ при $b=1$, $|n|$ на контуре (\cref{prop:floor0-vortex-ground}) \\
+ возбуждения $n_E\ge 1$ при свободной эволюции &
+ после релаксации в ходе эволюции; не в основном срезе \\
+ орбиты $\Gamma_{\hv}$, основная и возбуждённые ветки &
+ десятки различимых $(q,p)$ при сохранении $n=\pm1$ \\
+ отбор между уровнями $n_E$ &
+ правила согласованности \bcref{ch:evolution}; проверено на ядре \\
+ \bottomrule
+ \end{tabular}
 \end{table}
 
 \paragraph{Два разных «периода» и теорема о возврате Пуанкаре на торе.}
@@ -300,23 +300,23 @@
 \end{proposition}
 
 \begin{table}[htbp]
-  \centering
-  \caption{Сводка граничных вопросов этажа~0 и перехода к этажу~1.}
-  \label{tab:floor0-open}
-  \footnotesize
-  \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{@{}p{0.38\linewidth}p{0.52\linewidth}@{}}
-    \toprule
-    вопрос & итог \\
-    \midrule
-    глобальный период автомата на всей решётке $\Lambda$ &
-    \textbf{закрыто}: строго конечен ($T_{\mathrm{Poincare}} \le 512^{4|\Lambda|}$ в силу биективности~$g$), но экспоненциально превышает возраст пузыря $N_{\mathrm{today}}\sim 10^{61}$ (\cref{prop:floor0-global-poincare-period,para:floor0-two-periods}) \\
-    полный перечень $2^{B_{\hv}}$ классов &
-    не требуется; достаточно орбит на одном узле \\
-    внешние моды на $\varepsilon$-оболочке (1-я сфера соседей) &
-    \cref{ch:floor1} \\
-    \bottomrule
-  \end{tabular}
+ \centering
+ \caption{Сводка граничных вопросов этажа~0 и перехода к этажу~1.}
+ \label{tab:floor0-open}
+ \footnotesize
+ \setlength{\tabcolsep}{4pt}
+ \begin{tabular}{@{}p{0.38\linewidth}p{0.52\linewidth}@{}}
+ \toprule
+ вопрос & итог \\
+ \midrule
+ глобальный период автомата на всей решётке $\Lambda$ &
+ \textbf{закрыто}: строго конечен ($T_{\mathrm{Poincare}} \le 512^{4|\Lambda|}$ в силу биективности~$g$), но экспоненциально превышает возраст пузыря $N_{\mathrm{today}}\sim 10^{61}$ (\cref{prop:floor0-global-poincare-period,para:floor0-two-periods}) \\
+ полный перечень $2^{B_{\hv}}$ классов &
+ не требуется; достаточно орбит на одном узле \\
+ внешние моды на $\varepsilon$-оболочке (1-я сфера соседей) &
+ \cref{ch:floor1} \\
+ \bottomrule
+ \end{tabular}
 \end{table}
 
 \paragraph{Связь с электроном.}

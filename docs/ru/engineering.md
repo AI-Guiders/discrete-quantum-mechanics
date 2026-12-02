@@ -32,11 +32,17 @@ $$(C(\varphi))^2 + (S(\varphi))^2 \equiv (256 - |2\,|\varphi - 256| - 256|)^2 + 
 
 В классическом сопромате линейный закон Гука ($F = k\,\Delta x$), пластическое упрочнение, образование шейки, кривые усталости Вёлера ($S\text{--}N$) и критическая скорость ударного откола фон Кармана описываются разными эмпирическими формулами.
 
-На 12-лучевой кубооктаэдрической решётке (`lean/MtCarrier/MechanicsElasticity.lean`) все 4 режима деформации выводятся из **единого целочисленного оператора возвращающей силы**
-$$F_{\mathrm{spring}}(k_{\mathrm{mat}}, \Delta\varphi) \;=\; k_{\mathrm{mat}} \cdot \mathcal{S}_3(\Delta\varphi),$$
+На 12-лучевой кубооктаэдрической решётке (`lean/MtCarrier/MechanicsElasticity.lean`) все 4 режима деформации выводятся из **единого целочисленного оператора возвращающей силы**:
+
+$$
+F_{\mathrm{spring}}(k_{\mathrm{mat}}, \Delta\varphi) \;=\; k_{\mathrm{mat}} \cdot \mathcal{S}_3(\Delta\varphi),
+$$
+
 зависящего от межузлового фазового сдвига $\Delta\varphi \in [0, 512]$ относительно порога начала внутреннего трения решётки ($41$ тик), вершины четверти периода ($128$ тиков) и полупериода разрыва связи ($256$ тиков):
 
-$$F_{\mathrm{restore}}(3, \Delta\varphi) = \begin{cases} \Delta\varphi, & 0 \le \Delta\varphi \le 128, \\ 256 - \Delta\varphi, & 128 < \Delta\varphi \le 256, \\ 0, & \Delta\varphi > 256. \end{cases}$$
+$$
+F_{\mathrm{restore}}(3, \Delta\varphi) = \begin{cases} \Delta\varphi, & 0 \le \Delta\varphi \le 128, \\ 256 - \Delta\varphi, & 128 < \Delta\varphi \le 256, \\ 0, & \Delta\varphi > 256. \end{cases}
+$$
 
 | Режим деформации | Фазовый сдвиг $\Delta\varphi$ | Поведение материала / конструкции | Внутреннее трение решётки $F_{\mathrm{diss}}$ | Усталостное повреждение за $N$ циклов $D_{\mathrm{fatigue}}(N)$ |
 | :--- | :---: | :--- | :---: | :---: |
@@ -49,12 +55,23 @@ $$F_{\mathrm{restore}}(3, \Delta\varphi) = \begin{cases} \Delta\varphi, & 0 \le 
 
 При нормировке на полный двумерный фазовый объём колебательной ячейки $\mathcal{K}_{\mathrm{ell}}(1,1) = 512 \times 128 = \mathbf{65\,536}$ макроскопическая деформация равна $\varepsilon(\Delta\varphi) = \dfrac{\Delta\varphi}{65\,536}$, напряжение $\sigma(\Delta\varphi) = E \cdot \varepsilon(\Delta\varphi)$, а скорость волнового удара $v(\Delta\varphi) = c_s \cdot \varepsilon(\Delta\varphi)$ (где $c_s = \sqrt{E/\rho}$ — продольная скорость звука в металле):
 
-1. **Предел усталостной выносливости и динамический предел упругого удара ($\Delta\varphi = 40$):**
-   $$\varepsilon_{-1} = \frac{40}{65\,536} = \frac{5}{8\,192} \approx 0{,}061\%, \qquad \sigma_{-1} = \frac{5\,E}{8\,192}, \qquad v_{-1} = \frac{5\,c_s}{8\,192}.$$
-2. **Предел прочности чистого поликристаллического металла (правило Эшби) и скорость волны шейки ($\Delta\varphi = 128$):**
-   $$\varepsilon_{\mathrm{в}} = \frac{128}{65\,536} = \frac{1}{512} \approx 0{,}195\%, \qquad \sigma_{\mathrm{в}} = \frac{E}{512}, \qquad v_{128} = \frac{c_s}{512}, \qquad \frac{\sigma_{-1}}{\sigma_{\mathrm{в}}} = \frac{40}{128} = \frac{5}{16} = 0{,}3125.$$
-3. **Критическая скорость мгновенного ударного разрыва фон Кармана ($\Delta\varphi = 256$):**
-   $$\varepsilon_{\mathrm{разр}} = \frac{256}{65\,536} = \frac{1}{256} \approx 0{,}391\%, \qquad v_{\mathrm{Karman}} = \frac{c_s}{256}.$$
+1.  **Предел усталостной выносливости и динамический предел упругого удара ($\Delta\varphi = 40$):**
+
+    $$
+    \varepsilon_{-1} = \frac{40}{65\,536} = \frac{5}{8\,192} \approx 0{,}061\%, \qquad \sigma_{-1} = \frac{5\,E}{8\,192}, \qquad v_{-1} = \frac{5\,c_s}{8\,192}.
+    $$
+
+2.  **Предел прочности чистого поликристаллического металла (правило Эшби) и скорость волны шейки ($\Delta\varphi = 128$):**
+
+    $$
+    \varepsilon_{\mathrm{в}} = \frac{128}{65\,536} = \frac{1}{512} \approx 0{,}195\%, \qquad \sigma_{\mathrm{в}} = \frac{E}{512}, \qquad v_{128} = \frac{c_s}{512}, \qquad \frac{\sigma_{-1}}{\sigma_{\mathrm{в}}} = \frac{40}{128} = \frac{5}{16} = 0{,}3125.
+    $$
+
+3.  **Критическая скорость мгновенного ударного разрыва фон Кармана ($\Delta\varphi = 256$):**
+
+    $$
+    \varepsilon_{\mathrm{разр}} = \frac{256}{65\,536} = \frac{1}{256} \approx 0{,}391\%, \qquad v_{\mathrm{Karman}} = \frac{c_s}{256}.
+    $$
 
 | Металл (отожжённый) | $E$ (ГПа) | $c_s$ (м/с) | $\sigma_{-1} = \frac{5E}{8192}$ (модель) | $\sigma_{-1}$ (эксп.) | $\sigma_{\mathrm{в}} = \frac{E}{512}$ (модель) | $\sigma_{\mathrm{в}}$ (эксп.) | $v_{-1} = \frac{5c_s}{8192}$ (упругий удар) | $v_{\mathrm{Karman}} = \frac{c_s}{256}$ (модель) | $v_{\mathrm{Karman}}$ (эксп. фон Кармана) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

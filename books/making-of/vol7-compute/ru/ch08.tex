@@ -13,7 +13,7 @@
 \textbf{Что проверяем.}
 \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
 \item Побитовое совпадение начального состояния \gls{symb:auto:m0a1d23b4} и восстановленного состояния после \gls{symb:Nscale} прямых шагов~\gls{symb:auto:m54fd1711} и \gls{symb:Nscale} обратных шагов~\gls{symb:auto:m975dd5c3} (`T\_Reversibility`).
-\item Сохранение ненулевого пола кипения \gls{symb:auto:m9ef9ca1f} на всём протяжении эволюции (`A5\_PlanckVacuumFloor`).
+\item Сохранение ненулевого пола кипения \gls{symb:auto:m9ef9ca1f} на всём протяжении эволюции .
 \item Тождественное совпадение выходных тензоров \gls{symb:auto:ma767ee94} при исполнении на CPU и на CUDA GPU.
 \end{enumerate}
 
@@ -33,14 +33,14 @@
 \textbf{Проверка размерностей.}
 Все регистры состояния \gls{symb:auto:meb829460}, счётчики тактов \gls{symb:auto:mee692be6} и информационная ёмкость в битах безразмерны:
 \[
-  [Z(x)] = 1\quad(\mathbb{Z}_{512}^4),\qquad
-  [\Delta_{\max}] = 1,\qquad
-  \bigl[\log_2 |\mathcal{B}^{-1}(Y)|\bigr] = [\lfloor\caBitBudget\rfloor\,R^3] = 1\ (\mathrm{бит}),
+ [Z(x)] = 1\quad(\mathbb{Z}_{512}^4),\qquad
+ [\Delta_{\max}] = 1,\qquad
+ \bigl[\log_2 |\mathcal{B}^{-1}(Y)|\bigr] = [\lfloor\caBitBudget\rfloor\,R^3] = 1\ (\mathrm{бит}),
 \]
 а физическая производительность ядра измеряется в \gls{symb:auto:m390aed18}.
 
 \subsubsection*{Ход эксперимента}
-{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite m\_axioms} \texttt{--suite m\_evolution\_open} \texttt{--device cuda}.\par}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite m\_axioms} \texttt{--device cuda}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Инициализировать 3D-тор~\latGCKshort\ в режиме `VACUUM\_BOIL` с посаженным вихрем.
@@ -59,7 +59,7 @@
 Гейт / Наблюдаемое & Теоретическое условие & Результат прогона & Допуск & Статус \\
 \midrule
 Побитовая обратимость $\Delta_{\max}$ ($A_{13}$) & $\max_x \|Z_{\mathrm{rec}} - Z_0\|_\infty = 0$ & $0$ (бит в бит) & $0$ & PASS \\
-Пол кипения $N_{\mathrm{zero}}$ ($A_5$) & $\#\{x : Z(x) = 0\} = 0$ & $0$ пустых ячеек & $0$ & PASS \\
+Пол кипения $N_{\mathrm{zero}}$ ($A_5$) & $\#\{x: Z(x) = 0\} = 0$ & $0$ пустых ячеек & $0$ & PASS \\
 Устойчивость 3D~\latGCKshort\ (`FCC\_N12`) & отсутствие саморазгона рампа & стационарное кипение & PASS & PASS \\
 Детерминизм $\Delta_{\mathrm{CPU-GPU}}$ & $\|Z_{\mathrm{CPU}} - Z_{\mathrm{CUDA}}\|_\infty = 0$ & $0$ (тождественно) & $0$ & PASS \\
 Сложность шага на узел & $O(1)$ целочисленных операций & $12$ соседей + LUT & $O(1)\in\mathrm{P}$ & PASS \\
@@ -90,7 +90,7 @@
 \end{enumerate}
 
 \textbf{Рабочая гипотеза.}
-Все матричные тождества четырёхканального каскада выполняются точно (\gls{symb:auto:m0030e9cd}, ошибка обращения 0), а газодинамические отношения согласуются со справочными данными (`check\_four\_channel\_nilpotent\_cascade`).
+Все матричные тождества четырёхканального каскада выполняются точно (\gls{symb:auto:m0030e9cd}, ошибка обращения 0), а газодинамические отношения согласуются со справочными данными .
 
 \textbf{Наблюдаемые.}
 \gls{symb:auto:md068b626}, \gls{symb:auto:md3bc8c59}, \gls{symb:auto:mf30e54d2}, \gls{symb:auto:m9d703629}, \gls{symb:auto:m76df64e7}, \gls{symb:auto:m2d562587}, \gls{symb:auto:m85fd6d6b} (табл.~\ref{tab:exp-ce-cp-02}).
@@ -104,7 +104,7 @@
 \textbf{Проверка размерностей.}
 Все элементы матриц \gls{symb:auto:m9ea60fed}, показатели адиабаты~\gls{symb:auto:gamma}, числа Прандтля~\gls{symb:auto:m5c14ee0e}, число Маха~\gls{symb:auto:m85fd6d6b} и фактор~\gls{symb:auto:m7632f6ed} безразмерны:
 \[
-  \bigl[M_{\mathrm{chan}}^{\pm m}\bigr] = [\gamma] = [\mathrm{Pr}] = [\mathrm{Ma}_{\mathrm{crit}}] = [r_{\mathrm{disc}}] = 1.
+ \bigl[M_{\mathrm{chan}}^{\pm m}\bigr] = [\gamma] = [\mathrm{Pr}] = [\mathrm{Ma}_{\mathrm{crit}}] = [r_{\mathrm{disc}}] = 1.
 \]
 
 \subsubsection*{Ход эксперимента}
@@ -176,7 +176,7 @@
 \textbf{Проверка размерностей.}
 Все проверяемые величины (числа состояний кольца \gls{symb:Z512}, числа ячеек, такты задержки и упругие отношения) безразмерны:
 \[
-  [N_{\mathrm{deadband}}] = [\Phi_{\mathrm{Pauli}}] = [\nu_{\mathrm{Cauchy}}] = [\nu_{\mathrm{FQHE}}] = 1.
+ [N_{\mathrm{deadband}}] = [\Phi_{\mathrm{Pauli}}] = [\nu_{\mathrm{Cauchy}}] = [\nu_{\mathrm{FQHE}}] = 1.
 \]
 
 \subsubsection*{Ход эксперимента}
@@ -223,14 +223,14 @@
 \section{Сводка аппаратно-программных гейтов}
 \label{sec:compute-gates-summary}
 
-Вычислительная реализация ядра~\latGCKshort\ считается корректной тогда и только тогда, когда она проходит четыре автоматических аппаратно-программных гейта (`verify\_principles.py`):
+Вычислительная реализация ядра~\latGCKshort\ считается корректной тогда и только тогда, когда она проходит четыре автоматических аппаратно-программных гейта :
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Гейт побитовой обратимости (`T\_Reversibility` / \gls{symb:auto:m754e6342}):}
-  после \gls{symb:Nscale} прямых шагов~\eqref{eq:compute-leapfrog-forward} и \gls{symb:Nscale} обратных шагов~\eqref{eq:compute-leapfrog-inverse} на трёхмерном торе~\latGCKshort\ целочисленный тензор состояния обязан совпасть с начальным бит в бит (\gls{symb:auto:m4da063d5}).
-\item \textbf{Гейт сохранения нормы и пола кипения (`A3\_Unitarity`, `A5\_PlanckVacuumFloor`):}
-  ни одна ячейка тора не может перейти в нулевое состояние \gls{symb:auto:m76e7a8b5} ни на одном такте эволюции.
+ после \gls{symb:Nscale} прямых шагов~\eqref{eq:compute-leapfrog-forward} и \gls{symb:Nscale} обратных шагов~\eqref{eq:compute-leapfrog-inverse} на трёхмерном торе~\latGCKshort\ целочисленный тензор состояния обязан совпасть с начальным бит в бит (\gls{symb:auto:m4da063d5}).
+\item \textbf{Гейт сохранения нормы и пола кипения (`A3\_Unitarity`, ):}
+ ни одна ячейка тора не может перейти в нулевое состояние \gls{symb:auto:m76e7a8b5} ни на одном такте эволюции.
 \item \textbf{Гейт устойчивости трёхмерного кипящего океана (`FCC\_N12` / `FCC\_boil\_ramp`):}
-  одноосный пандус классов Гейзенберга на трёхмерной звезде~\gls{symb:N12} должен сохранять стабильное кипение без численного саморазгона.
+ одноосный пандус классов Гейзенберга на трёхмерной звезде~\gls{symb:N12} должен сохранять стабильное кипение без численного саморазгона.
 \item \textbf{Гейт детерминизма между устройствами (`CPU` \gls{symb:auto:meb753a72} `CUDA`):}
-  целочисленный шаг в кольце \gls{symb:auto:ma767ee94} обязан давать побитово тождественный результат на центральном процессоре и на графическом ускорителе независимо от порядка планирования потоков.
+ целочисленный шаг в кольце \gls{symb:auto:ma767ee94} обязан давать побитово тождественный результат на центральном процессоре и на графическом ускорителе независимо от порядка планирования потоков.
 \end{enumerate}

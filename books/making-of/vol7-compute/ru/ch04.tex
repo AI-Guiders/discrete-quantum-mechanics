@@ -2,7 +2,7 @@
 
 \label{ch:compute-reversible-leapfrog}
 
-Чтобы обеспечить строгую побитовую обратимость эволюции (\gls{symb:auto:m754e6342}) без потери младших разрядов при нелинейном взаимодействии, динамическое ядро автомата (`mt\_ca/z\_ring.py`, `mt\_ca/projected\_collision.py`) построено как симметричная модулярная схема второго порядка по времени («лягушка» / \emph{leapfrog}):
+Чтобы обеспечить строгую побитовую обратимость эволюции (\gls{symb:auto:m754e6342}) без потери младших разрядов при нелинейном взаимодействии, динамическое ядро автомата (`mt\_ca/z\_ring.py`, ) построено как симметричная модулярная схема второго порядка по времени («лягушка» / \emph{leapfrog}):
 
 \begin{theorem}[Точная побитовая обратимость модулярного шага «лягушка» на \gls{symb:auto:ma767ee94}]
 \label{thm:compute-modular-leapfrog}
@@ -10,19 +10,19 @@
 Тогда прямое правило обновления
 \begin{equation}
 \label{eq:compute-leapfrog-forward}
-  Z(\tau + \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau - \htick)\bigr) \pmod{\phaseRingCount}
+ Z(\tau + \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau - \htick)\bigr) \pmod{\phaseRingCount}
 \end{equation}
 обладает точным побитовым обратным оператором \gls{symb:auto:m975dd5c3}, восстанавливающим прошлое состояние \gls{symb:auto:m948afa0b} по паре \gls{symb:auto:ma04d076b} без какой-либо потери информации:
 \begin{equation}
 \label{eq:compute-leapfrog-inverse}
-  Z(\tau - \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau + \htick)\bigr) \pmod{\phaseRingCount}.
+ Z(\tau - \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau + \htick)\bigr) \pmod{\phaseRingCount}.
 \end{equation}
 \end{theorem}
 
 \begin{proof}
 Складывая сравнения~\eqref{eq:compute-leapfrog-forward} и~\eqref{eq:compute-leapfrog-inverse} в кольце вычетов \gls{symb:auto:me026fc50}, получаем тождество
 \[
-  Z(\tau + \htick) + Z(\tau - \htick) \;\equiv\; 2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor \pmod{\phaseRingCount}.
+ Z(\tau + \htick) + Z(\tau - \htick) \;\equiv\; 2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor \pmod{\phaseRingCount}.
 \]
 Поскольку нелинейный импульс столкновения \gls{symb:auto:mca6ed1f2} вычисляется детерминированно по центральному срезу \gls{symb:auto:m9752af40}, который одинаково известен и при шаге вперёд \gls{symb:auto:mfd296d58}, и при шаге назад \gls{symb:auto:mcb10d6d0}, любое округление внутри~\gls{symb:auto:mca6ed1f2} вычитается при обратном ходе бит в бит.
 \end{proof}
@@ -30,37 +30,37 @@
 \section{Целочисленный конвейер одного такта на звезде кубооктаэдра \gls{symb:N12}}
 \label{sec:compute-pipeline-tick}
 
-Один полный такт автомата на узле \gls{symb:auto:m60484fda} выполняется за пять элементарных целочисленных операций без единого обращения к числам с плавающей запятой (`projected\_step\_fixed`):
+Один полный такт автомата на узле \gls{symb:auto:m60484fda} выполняется за пять элементарных целочисленных операций без единого обращения к числам с плавающей запятой :
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Сумма по 12 соседям кубооктаэдра (\gls{symb:auto:me241084b}):}
-  для каждой из четырёх дорожек \gls{symb:auto:m613b505c} суммируются знаковые значения по 12 смещениям \gls{symb:auto:mc5ac5a53}, \gls{symb:auto:m89f0fc39}, \gls{symb:auto:m0e2b54b2}:
-  \[
-    S_U(x) = \sum_{\mathbf{e}\in\geomNeighborTwelve} U(x + \mathbf{e}),
-    \qquad
-    S_V(x) = \sum_{\mathbf{e}\in\geomNeighborTwelve} V(x + \mathbf{e}).
-  \]
+ для каждой из четырёх дорожек \gls{symb:auto:m613b505c} суммируются знаковые значения по 12 смещениям \gls{symb:auto:mc5ac5a53}, \gls{symb:auto:m89f0fc39}, \gls{symb:auto:m0e2b54b2}:
+ \[
+ S_U(x) = \sum_{\mathbf{e}\in\geomNeighborTwelve} U(x + \mathbf{e}),
+ \qquad
+ S_V(x) = \sum_{\mathbf{e}\in\geomNeighborTwelve} V(x + \mathbf{e}).
+ \]
 \item \textbf{Целочисленная голономия~\gls{symb:auto:zeta} со сдвигом на \gls{symb:auto:mc0f5e0a1}:}
-  вычисляются продольная и поперечная компоненты взаимной корреляции узла со звездой:
-  \[
-    \zeta_r = (S_U U + S_V V) \gg 6,
-    \qquad
-    \zeta_i = (S_V U - S_U V) \gg 6,
-    \qquad
-    \rho_2 = (U^2 + V^2) \gg 6.
-  \]
+ вычисляются продольная и поперечная компоненты взаимной корреляции узла со звездой:
+ \[
+ \zeta_r = (S_U U + S_V V) \gg 6,
+ \qquad
+ \zeta_i = (S_V U - S_U V) \gg 6,
+ \qquad
+ \rho_2 = (U^2 + V^2) \gg 6.
+ \]
 \item \textbf{Насыщающий фазовый импульс~\gls{symb:auto:Phi} и порог дискретности (\gls{symb:auto:md56d7e14}):}
-  целочисленное деление с планковским потолком жёсткости \gls{symb:KP} и обнулением подпорогового шума:
-  \[
-    \Phi_{\mathrm{raw}} = \left\lfloor\frac{K_P\,\zeta_i}{\zeta_r + \rho_2 + K_P}\right\rfloor,
-    \qquad
-    \Phi = \begin{cases}
-      0, & \text{если } |\Phi_{\mathrm{raw}}| < \Delta\varphi_{\mathrm{disc}} = 41,\\
-      \Phi_{\mathrm{raw}} \pmod{512}, & \text{иначе,}
-    \end{cases}
-  \]
-  плюс добавка противофазного импульса \gls{symb:auto:m59cb1192} при перекрытии двух параллельных фермионных спиноров в одной ячейке (\gls{symb:auto:m142d4e64}).
+ целочисленное деление с планковским потолком жёсткости \gls{symb:KP} и обнулением подпорогового шума:
+ \[
+ \Phi_{\mathrm{raw}} = \left\lfloor\frac{K_P\,\zeta_i}{\zeta_r + \rho_2 + K_P}\right\rfloor,
+ \qquad
+ \Phi = \begin{cases}
+ 0, & \text{если } |\Phi_{\mathrm{raw}}| < \Delta\varphi_{\mathrm{disc}} = 41,\\
+ \Phi_{\mathrm{raw}} \pmod{512}, & \text{иначе,}
+ \end{cases}
+ \]
+ плюс добавка противофазного импульса \gls{symb:auto:m59cb1192} при перекрытии двух параллельных фермионных спиноров в одной ячейке (\gls{symb:auto:m142d4e64}).
 \item \textbf{Табличный поворот спинора (`Rot\_LUT`):}
-  по индексу фазы~\gls{symb:auto:Phi} из фиксированной целочисленной таблицы синусов и косинусов (сдвиг \gls{symb:auto:m34d3a854}) вычисляется приращение \gls{symb:auto:m25bba449}.
+ по индексу фазы~\gls{symb:auto:Phi} из фиксированной целочисленной таблицы синусов и косинусов (сдвиг \gls{symb:auto:m34d3a854}) вычисляется приращение \gls{symb:auto:m25bba449}.
 \item \textbf{Модулярный шаг «лягушка» и контроль планковского потолка плотности Бекенштейна (\gls{symb:auto:mcaf110c2}) и пола (\gls{symb:auto:m24390d79}):}
-  применяется формула~\eqref{eq:compute-leapfrog-forward}, после чего проверяется условие отсутствия пустых ячеек (\gls{symb:auto:m774c2b42}) и потолок плотности \gls{symb:auto:mdb593588}.
+ применяется формула~\eqref{eq:compute-leapfrog-forward}, после чего проверяется условие отсутствия пустых ячеек (\gls{symb:auto:m774c2b42}) и потолок плотности \gls{symb:auto:mdb593588}.
 \end{enumerate}

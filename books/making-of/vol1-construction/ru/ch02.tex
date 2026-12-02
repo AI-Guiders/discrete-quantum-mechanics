@@ -17,28 +17,28 @@ c\neq\infty &\longrightarrow& \text{релятивистская механик�
 \end{array}
 \end{equation}
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel, x=1cm, y=0.72cm]
-  \def\xL{1.2}
-  \def\xR{8.4}
-  \def\LadderStep#1#2#3{
-    \draw[carrier object] (\xL,#1) -- (\xR,#1);
-    \node[anchor=east] at (\xL-0.15,#1) {#2};
-    \node[anchor=west] at (\xR+0.15,#1) {#3};
-  }
-  \LadderStep{9}{$c=\infty$}{классическая механика}
-  \LadderStep{7.4}{$c\neq\infty$}{СТО}
-  \LadderStep{5.8}{$\planckHbar\neq 0$}{квантовая механика}
-  \LadderStep{4.2}{рождение частиц}{теория поля}
-  \LadderStep{2.6}{$\planckHbar,\,G,\,c$}{узлы на решётке}
-  \foreach \yA/\yB in {9/7.4, 7.4/5.8, 5.8/4.2, 4.2/2.6} {
-    \draw[carrier arrow, carrier muted] (4.9,\yB+0.15) -- (4.9,\yA-0.15);
-  }
-  \node[carrier muted, anchor=north, font=\footnotesize] at (4.9,1.6)
-    {спуск: снимается одна идеализация};
+ \centering
+ \begin{tikzpicture}[carrier panel, x=1cm, y=0.72cm]
+ \def\xL{1.2}
+ \def\xR{8.4}
+ \def\LadderStep#1#2#3{
+ \draw[carrier object] (\xL,#1) -- (\xR,#1);
+ \node[anchor=east] at (\xL-0.15,#1) {#2};
+ \node[anchor=west] at (\xR+0.15,#1) {#3};
+ }
+ \LadderStep{9}{$c=\infty$}{классическая механика}
+ \LadderStep{7.4}{$c\neq\infty$}{СТО}
+ \LadderStep{5.8}{$\planckHbar\neq 0$}{квантовая механика}
+ \LadderStep{4.2}{рождение частиц}{теория поля}
+ \LadderStep{2.6}{$\planckHbar,\,G,\,c$}{узлы на решётке}
+ \foreach \yA/\yB in {9/7.4, 7.4/5.8, 5.8/4.2, 4.2/2.6} {
+ \draw[carrier arrow, carrier muted] (4.9,\yB+0.15) -- (4.9,\yA-0.15);
+ }
+ \node[carrier muted, anchor=north, font=\footnotesize] at (4.9,1.6)
+ {спуск: снимается одна идеализация};
 \end{tikzpicture}
-  \caption{Лестница физических идеализаций: на каждой ступени снимается одно упрощение.}
-  \label{fig:axiom-ladder}
+ \caption{Лестница физических идеализаций: на каждой ступени снимается одно упрощение.}
+ \label{fig:axiom-ladder}
 \end{figure}
 На нижней ступени существенны \gls{symb:hbar}, \gls{symb:Ggrav} и~\gls{symb:clight} сразу.
 Счёт \eqref{eq:state-count} оставляет поле \gls{symb:auto:me3a301f1}
@@ -97,12 +97,12 @@ N(t)=\sum_x z^\dagger z
 Теорема Нернста: при \gls{symb:auto:m4b9df12b} энтропия равновесной системы имеет конечный предел
 \gls{symb:auto:mbb379c9d}, то есть
 \[
-  \lim_{T\to 0}\bigl[S(T,x_2)-S(T,x_1)\bigr]=0
+ \lim_{T\to 0}\bigl[S(T,x_2)-S(T,x_1)\bigr]=0
 \]
 для любых равновесных параметров~\gls{symb:auto:m11f6ad8e}.
 В 1911 году \emph{Макс Планк} зафиксировал шкалу абсолютной энтропии условием
 \[
-  \lim_{T\to 0} S = 0.
+ \lim_{T\to 0} S = 0.
 \]
 Термодинамические потенциалы с этой шкалой задаются однозначно.
 В статистической физике \gls{symb:auto:m1b09cd1f}, где \gls{symb:auto:me2415cb7} --- \emph{термодинамическая вероятность},
@@ -132,7 +132,7 @@ N(t)=\sum_x z^\dagger z
 Условие~\gls{symb:auto:mfe56c173}.
 
 Совместность \gls{symb:auto:m3b6e2b65}, \gls{symb:auto:m24390d79}, \gls{symb:auto:m09077560} и~\gls{symb:auto:m754e6342} влечёт, что микроуровень~\gls{symb:Mlayer} не «умирает''
-в смысле обнуления нормы или остановки эволюции .
+в смысле обнуления нормы или остановки эволюции.
 «Тепловая смерть'' наблюдаемой Вселенной --- возможное явление макроуровня~\gls{symb:Ttemp},
 когда осреднённое поле теряет контраст при сохранении микроскопической нормы.
 

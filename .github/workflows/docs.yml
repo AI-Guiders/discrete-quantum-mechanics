@@ -40,13 +40,18 @@ jobs:
         run: |
           pip install leanblueprint "mkdocs<2.0" "mkdocs-material>=9.5,<10.0" "mkdocs-static-i18n>=1.2,<2.0"
 
+      - name: Run Anti-Frankenstein Terminology & Prose Hygiene Gate
+        run: |
+          python tools/check_book_terminology.py books papers
+
       - name: Build official Lean 4 Blueprints & Dependency Graphs (Books I-V)
         run: |
           python tools/build_leanblueprint.py
 
-      - name: Verify strict MkDocs build
+      - name: Verify strict MkDocs build & Rendered Math/Prose Integrity
         run: |
           mkdocs build --strict
+          python tools/check_rendered_math.py site
 
       - name: Deploy to gh-pages branch
         run: |

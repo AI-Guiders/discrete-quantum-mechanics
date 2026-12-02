@@ -30,41 +30,41 @@
 \label{ax:A2}
 Закон \gls{symb:auto:m54fd1711} локален: новое значение \gls{symb:auto:m7372c42d} зависит только от поля в \gls{symb:auto:varepsilon}-окрестности \gls{symb:auto:m11f6ad8e}:
 \[
-  z(x,t+1)=g\bigl(\{z(y,t)\}_{y\in N(x)}\bigr).
+ z(x,t+1)=g\bigl(\{z(y,t)\}_{y\in N(x)}\bigr).
 \]
 \end{axiom}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \CarrierHexRing{0.38}{0.65}
-  \node[carrier site] at (0,0) {};
-  \node[anchor=west, inner sep=2pt] at (0.06,0) {$x$};
-  \node[anchor=south, inner sep=2pt] at (0,0.95) {$N(x)$};
-  \draw[carrier arrow, carrier muted] (0.38,0) -- (0.65,0);
-  \node[carrier muted, font=\scriptsize, anchor=south] at (0.52,-0.1) {$\caStepSpace$};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \CarrierHexRing{0.38}{0.65}
+ \node[carrier site] at (0,0) {};
+ \node[anchor=west, inner sep=2pt] at (0.06,0) {$x$};
+ \node[anchor=south, inner sep=2pt] at (0,0.95) {$N(x)$};
+ \draw[carrier arrow, carrier muted] (0.38,0) -- (0.65,0);
+ \node[carrier muted, font=\scriptsize, anchor=south] at (0.52,-0.1) {$\caStepSpace$};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m86684571}: световая окрестность \gls{symb:auto:m41d5b68c}, \gls{symb:auto:m1e6a1517}.}
-  \label{fig:axiom-a1-neighborhood}
+ \caption{\gls{symb:auto:m86684571}: световая окрестность \gls{symb:auto:m41d5b68c}, \gls{symb:auto:m1e6a1517}.}
+ \label{fig:axiom-a1-neighborhood}
 \end{figure}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel, x=0.75cm, y=0.75cm]
-  \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z1) at (0,0) {$z_1$};
-  \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z2) at (0,2) {$z_2$};
-  \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z3) at (1,1) {$z_3$};
-  \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z4) at (2,0) {$z_4$};
-  \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z5) at (2,2) {$z_5$};
-  \node[draw, carrier object, carrier fill, minimum size=0.85cm] (g) at (3.4,1) {$g$};
-  \node[draw, carrier object, circle, minimum size=0.9cm, font=\scriptsize] (zx) at (4.9,1) {$z(x)$};
-  \foreach \zi in {z1,z2,z3,z4,z5} {
-    \draw[carrier arrow, carrier muted] (\zi) -- (g.west);
-  }
-  \draw[carrier arrow] (g.east) -- (zx.west);
+ \centering
+ \begin{tikzpicture}[carrier panel, x=0.75cm, y=0.75cm]
+ \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z1) at (0,0) {$z_1$};
+ \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z2) at (0,2) {$z_2$};
+ \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z3) at (1,1) {$z_3$};
+ \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z4) at (2,0) {$z_4$};
+ \node[draw, carrier object, carrier fill, circle, minimum size=0.65cm, font=\scriptsize] (z5) at (2,2) {$z_5$};
+ \node[draw, carrier object, carrier fill, minimum size=0.85cm] (g) at (3.4,1) {$g$};
+ \node[draw, carrier object, circle, minimum size=0.9cm, font=\scriptsize] (zx) at (4.9,1) {$z(x)$};
+ \foreach \zi in {z1,z2,z3,z4,z5} {
+ \draw[carrier arrow, carrier muted] (\zi) -- (g.west);
+ }
+ \draw[carrier arrow] (g.east) -- (zx.west);
 \end{tikzpicture}
-  \caption{\gls{symb:auto:mdfcd56bc}: локальный закон \gls{symb:auto:m1616d338}.}
-  \label{fig:axiom-a2-local-law}
+ \caption{\gls{symb:auto:mdfcd56bc}: локальный закон \gls{symb:auto:m1616d338}.}
+ \label{fig:axiom-a2-local-law}
 \end{figure}
 
 \begin{axiom}[A3 · Унитарность / сохранение информации]
@@ -85,38 +85,38 @@ N(t+1)=N(t)\quad\text{для всех }t.
 \end{axiom}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \draw[carrier muted, dashed] (0,0) circle (1);
-  \draw[carrier arrow] (0,0) -- (35:1);
-  \node at (35:1.15) {$z$};
-  \draw[carrier arrow, carrier muted, dashed] (0,0) -- (95:1);
-  \node[carrier muted] at (95:1.2) {$z\,e^{i\symCapitalPhi}$};
-  \draw[carrier object] (35:0.38) arc (35:95:0.38);
-  \node at (65:0.55) {$\symCapitalPhi$};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier muted, dashed] (0,0) circle (1);
+ \draw[carrier arrow] (0,0) -- (35:1);
+ \node at (35:1.15) {$z$};
+ \draw[carrier arrow, carrier muted, dashed] (0,0) -- (95:1);
+ \node[carrier muted] at (95:1.2) {$z\,e^{i\symCapitalPhi}$};
+ \draw[carrier object] (35:0.38) arc (35:95:0.38);
+ \node at (65:0.55) {$\symCapitalPhi$};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m3b6e2b65}: сохранение нормы \gls{symb:auto:m0d4ebef3}, меняется только фаза.}
-  \label{fig:axiom-a3-phase}
+ \caption{\gls{symb:auto:m3b6e2b65}: сохранение нормы \gls{symb:auto:m0d4ebef3}, меняется только фаза.}
+ \label{fig:axiom-a3-phase}
 \end{figure}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \draw[carrier muted, dashed] (-1.1,0) circle (0.5);
-  \draw[carrier muted, dashed] (1.1,0) circle (0.5);
-  \draw[carrier arrow] (-1.1,0) -- (-35:0.42);
-  \node at (-35:0.58) {$z_1$};
-  \draw[carrier arrow] (-1.1,0) -- (112:0.33);
-  \node at (112:0.48) {$z_2$};
-  \draw[carrier arrow, carrier muted, dashed] (1.1,0) -- (-11:0.42);
-  \node[carrier muted] at (-11:0.58) {$z'_1$};
-  \draw[carrier arrow, carrier muted, dashed] (1.1,0) -- (136:0.33);
-  \node[carrier muted] at (136:0.48) {$z'_2$};
-  \draw[carrier arrow] (-0.55,0) -- (0.55,0);
-  \node[anchor=south] at (0,0.12) {$R(\symCapitalPhi)$};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier muted, dashed] (-1.1,0) circle (0.5);
+ \draw[carrier muted, dashed] (1.1,0) circle (0.5);
+ \draw[carrier arrow] (-1.1,0) -- (-35:0.42);
+ \node at (-35:0.58) {$z_1$};
+ \draw[carrier arrow] (-1.1,0) -- (112:0.33);
+ \node at (112:0.48) {$z_2$};
+ \draw[carrier arrow, carrier muted, dashed] (1.1,0) -- (-11:0.42);
+ \node[carrier muted] at (-11:0.58) {$z'_1$};
+ \draw[carrier arrow, carrier muted, dashed] (1.1,0) -- (136:0.33);
+ \node[carrier muted] at (136:0.48) {$z'_2$};
+ \draw[carrier arrow] (-0.55,0) -- (0.55,0);
+ \node[anchor=south] at (0,0.12) {$R(\symCapitalPhi)$};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m502c4707}: \gls{symb:auto:m41c0c82e}-вращатель \gls{symb:auto:m0bb7f94d} на \gls{symb:auto:m34d374f6}.}
-  \label{fig:axiom-a4-su2}
+ \caption{\gls{symb:auto:m502c4707}: \gls{symb:auto:m41c0c82e}-вращатель \gls{symb:auto:m0bb7f94d} на \gls{symb:auto:m34d374f6}.}
+ \label{fig:axiom-a4-su2}
 \end{figure}
 
 \section{Термодинамика микроуровня}
@@ -126,7 +126,7 @@ N(t+1)=N(t)\quad\text{для всех }t.
 Третье начало термодинамики: при \gls{symb:auto:m4b9df12b} энтропия равновесной системы стремится к конечному
 пределу (Нернст); в соглашении Планка
 \[
-  S \xrightarrow[T\to 0]{} 0.
+ S \xrightarrow[T\to 0]{} 0.
 \]
 На~\gls{symb:Mlayer} при \gls{symb:auto:mf44367dd} фазовый поворот \gls{symb:auto:m96696c2f} обнуляет поле
 и останавливает эволюцию.
@@ -145,9 +145,9 @@ N(t+1)=N(t)\quad\text{для всех }t.
 \label{ax:A7}
 Энергетическая плотность ограничена планковским потолком \gls{symb:auto:mca2d0664}:
 \[
-  \rho_E(x,t)=\mu_P c^2 |z(x,t)|^2 \le u_P
-  \quad\Leftrightarrow\quad
-  |z|^2 \le 1 \ \text{(natural)}.
+ \rho_E(x,t)=\mu_P c^2 |z(x,t)|^2 \le u_P
+ \quad\Leftrightarrow\quad
+ |z|^2 \le 1 \ \text{(natural)}.
 \]
 Насыщающий вращатель использует знаменатель \gls{symb:auto:m04843066}, \gls{symb:auto:mc681940b}.
 \end{axiom}
@@ -159,36 +159,36 @@ N(t+1)=N(t)\quad\text{для всех }t.
 \end{axiom}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \draw[carrier object, domain=0:1.15, samples=60] plot (\x, {(\x-0.35)^2+0.05});
-  \draw[carrier muted, dashed] (0.35,0) -- (0.35,1.0);
-  \node at (0,1.05) {$\times$};
-  \node[anchor=west, font=\scriptsize] at (0.05,0.85) {deadlock};
-  \fill[carrier object] (0.35,0.05) circle (1.5pt);
-  \node[anchor=west, font=\scriptsize] at (0.48,0.18) {вакуум $z_{\min}>0$};
-  \node[carrier muted, font=\scriptsize] at (0.55,-0.45) {$|z|$};
-  \node[carrier muted, font=\scriptsize, rotate=90] at (-0.25,0.55) {отклик $\symCapitalPhi$};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier object, domain=0:1.15, samples=60] plot (\x, {(\x-0.35)^2+0.05});
+ \draw[carrier muted, dashed] (0.35,0) -- (0.35,1.0);
+ \node at (0,1.05) {$\times$};
+ \node[anchor=west, font=\scriptsize] at (0.05,0.85) {deadlock};
+ \fill[carrier object] (0.35,0.05) circle (1.5pt);
+ \node[anchor=west, font=\scriptsize] at (0.48,0.18) {вакуум $z_{\min}>0$};
+ \node[carrier muted, font=\scriptsize] at (0.55,-0.45) {$|z|$};
+ \node[carrier muted, font=\scriptsize, rotate=90] at (-0.25,0.55) {отклик $\symCapitalPhi$};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m24390d79}: недостижимый ноль амплитуды, осциллирующий вакуум \gls{symb:auto:mc0080284}.}
-  \label{fig:axiom-a5-vacuum}
+ \caption{\gls{symb:auto:m24390d79}: недостижимый ноль амплитуды, осциллирующий вакуум \gls{symb:auto:mc0080284}.}
+ \label{fig:axiom-a5-vacuum}
 \end{figure}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \foreach \i in {0,...,11} {
-    \pgfmathsetmacro{\ph}{30*\i}
-    \pgfmathsetmacro{\x}{1.05*cos(\ph)}
-    \pgfmathsetmacro{\y}{1.05*sin(\ph)}
-    \draw[carrier object, carrier fill]
-      (\x-0.08,\y-0.22) rectangle (\x+0.08,\y+0.22);
-  }
-  \draw[carrier object, dashed] (-1.1,0) -- (1.1,0);
-  \node[carrier muted, font=\scriptsize] at (0.55,0.75) {$N=\sum|z|^2$};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \foreach \i in {0,...,11} {
+ \pgfmathsetmacro{\ph}{30*\i}
+ \pgfmathsetmacro{\x}{1.05*cos(\ph)}
+ \pgfmathsetmacro{\y}{1.05*sin(\ph)}
+ \draw[carrier object, carrier fill]
+ (\x-0.08,\y-0.22) rectangle (\x+0.08,\y+0.22);
+ }
+ \draw[carrier object, dashed] (-1.1,0) -- (1.1,0);
+ \node[carrier muted, font=\scriptsize] at (0.55,0.75) {$N=\sum|z|^2$};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m09077560}: рост фазовой энтропии при фиксированном \gls{symb:Nscale}.}
-  \label{fig:axiom-a6-entropy}
+ \caption{\gls{symb:auto:m09077560}: рост фазовой энтропии при фиксированном \gls{symb:Nscale}.}
+ \label{fig:axiom-a6-entropy}
 \end{figure}
 
 \section{Аналитичность и топология}
@@ -204,7 +204,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \label{ax:A10}
 Устойчивый дефект --- полюс на \gls{symb:auto:mcdbf7cb8}. Топологический заряд
 \[
-  n=\frac{1}{2\pi}\oint_{\partial(\hv)} d\arg z \in \mathbb{Z}.
+ n=\frac{1}{2\pi}\oint_{\partial(\hv)} d\arg z \in \mathbb{Z}.
 \]
 \end{axiom}
 
@@ -215,40 +215,40 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \end{axiom}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \draw[carrier object] (0,0) rectangle (1,1);
-  \foreach \x/\y in {0.15/0.15,0.85/0.15,0.85/0.85,0.15/0.85} {
-    \draw[carrier arrow, carrier muted] (\x,\y) -- ++(0.12,0.12);
-  }
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier object] (0,0) rectangle (1,1);
+ \foreach \x/\y in {0.15/0.15,0.85/0.15,0.85/0.85,0.15/0.85} {
+ \draw[carrier arrow, carrier muted] (\x,\y) -- ++(0.12,0.12);
+ }
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m39a38ef8}: дискретная голономия \gls{symb:auto:zeta}.}
-  \label{fig:axiom-a9-holonomy}
+ \caption{\gls{symb:auto:m39a38ef8}: дискретная голономия \gls{symb:auto:zeta}.}
+ \label{fig:axiom-a9-holonomy}
 \end{figure}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \draw[carrier muted] (0,0) circle (0.9);
-  \draw[carrier arrow] (0,0) -- (0.9,0);
-  \draw[carrier object] (0.9,0) arc (0:300:0.9);
-  \node[carrier site] at (0,0) {};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier muted] (0,0) circle (0.9);
+ \draw[carrier arrow] (0,0) -- (0.9,0);
+ \draw[carrier object] (0.9,0) arc (0:300:0.9);
+ \node[carrier site] at (0,0) {};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m0b8f9ce1}: квантование намотки \gls{symb:auto:m323ba81c}.}
-  \label{fig:axiom-a10-winding}
+ \caption{\gls{symb:auto:m0b8f9ce1}: квантование намотки \gls{symb:auto:m323ba81c}.}
+ \label{fig:axiom-a10-winding}
 \end{figure}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel]
-  \draw[carrier muted, dashed, domain=0.05:1.2, samples=50] plot (\x, {exp(-((\x-0.7)^2)/0.25)});
-  \draw[carrier object, domain=0.05:1.2, samples=50] plot (\x, {exp(-(\x*\x)/0.03)});
-  \node[carrier muted, font=\scriptsize] at (0.55,0.72) {размазано};
-  \node[font=\scriptsize] at (0.15,0.88) {полюс};
-  \node[carrier muted, font=\scriptsize] at (0.6,-0.4) {$r$};
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier muted, dashed, domain=0.05:1.2, samples=50] plot (\x, {exp(-((\x-0.7)^2)/0.25)});
+ \draw[carrier object, domain=0.05:1.2, samples=50] plot (\x, {exp(-(\x*\x)/0.03)});
+ \node[carrier muted, font=\scriptsize] at (0.55,0.72) {размазано};
+ \node[font=\scriptsize] at (0.15,0.88) {полюс};
+ \node[carrier muted, font=\scriptsize] at (0.6,-0.4) {$r$};
 \end{tikzpicture}
-  \caption{\gls{symb:auto:m63d21f47}: устойчивый полюс (anti-smear), не размазанное состояние.}
-  \label{fig:axiom-a11-vortex}
+ \caption{\gls{symb:auto:m63d21f47}: устойчивый полюс (anti-smear), не размазанное состояние.}
+ \label{fig:axiom-a11-vortex}
 \end{figure}
 
 \section{Изотропия, обратимость, симметрии}
@@ -271,20 +271,20 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 заданы преобразования:
 \begin{itemize}[nosep]
 \item \textbf{\gls{symb:auto:me9796d38}:} \gls{symb:auto:m5951d6b2} для всех \gls{symb:auto:m60484fda}
-      (\gls{symb:auto:theta} --- одна глобальная фаза);
+ (\gls{symb:auto:theta} --- одна глобальная фаза);
 \item \textbf{\gls{symb:auto:m511993d3} (parity):} пространственная инверсия \gls{symb:auto:ma371dfa4} на~\gls{symb:Lambda},
-      \gls{symb:auto:m95472aed};
+ \gls{symb:auto:m95472aed};
 \item \textbf{\gls{symb:auto:m32096c2e} (charge conjugation):} комплексное сопряжение \gls{symb:auto:m7035fe93}
-      на~\gls{symb:auto:mf13fd84c};
+ на~\gls{symb:auto:mf13fd84c};
 \item \textbf{\gls{symb:Ttemp} (time reversal):} обращение хода «лягушки'' и сопряжение истории,
-      \gls{symb:auto:mf401ef8d}.
+ \gls{symb:auto:mf401ef8d}.
 \end{itemize}
 Локальный закон~\gls{symb:auto:m54fd1711} \emph{согласован} с ними:
 \begin{align}
-  g(U(1)_\theta\symCapitalPsi) &= U(1)_\theta\,g(\symCapitalPsi), \label{eq:A14-U1}\\
-  g(P\symCapitalPsi) &= P\,g(\symCapitalPsi), \label{eq:A14-P}\\
-  g(C\symCapitalPsi) &= C\,g(\symCapitalPsi), \label{eq:A14-C}\\
-  g(T\symCapitalPsi) &= T\,g^{-1}(\symCapitalPsi) \label{eq:A14-T}
+ g(U(1)_\theta\symCapitalPsi) &= U(1)_\theta\,g(\symCapitalPsi), \label{eq:A14-U1}\\
+ g(P\symCapitalPsi) &= P\,g(\symCapitalPsi), \label{eq:A14-P}\\
+ g(C\symCapitalPsi) &= C\,g(\symCapitalPsi), \label{eq:A14-C}\\
+ g(T\symCapitalPsi) &= T\,g^{-1}(\symCapitalPsi) \label{eq:A14-T}
 \end{align}
 при том же \gls{symb:auto:m39bfbda4}, где \gls{symb:auto:m975dd5c3} --- из \Axref{ax:A13}.
 Уравнения~\eqref{eq:A14-U1}--\eqref{eq:A14-T} --- точные условия симметрии~\gls{symb:auto:m54fd1711}.
@@ -311,7 +311,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \label{prop:determinism}
 Поскольку новое состояние есть функция предыдущего,
 \[
-  \symCapitalPsi^{t+1}=g(\symCapitalPsi^t),
+ \symCapitalPsi^{t+1}=g(\symCapitalPsi^t),
 \]
 на каждом такте значение одно, и траектория \gls{symb:auto:m0c132069} восстанавливается из \gls{symb:auto:m8524743d}.
 \end{proposition}
@@ -326,33 +326,33 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 она возникает из динамического хаоса фаз и грубости прибора (\cref{fig:axiom-layer-m,fig:axiom-layer-t}).
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel, x=0.32cm, y=0.32cm]
-  \foreach \r in {0,...,15} {
-    \foreach \c in {0,...,15} {
-      \pgfmathsetmacro{\v}{cos(12*\r + 7*\c)}
-      \pgfmathsetmacro{\g}{int(50 + 40*\v)}
-      \fill[gray!\g] (\c,15-\r) rectangle ++(1,1);
-    }
-  }
+ \centering
+ \begin{tikzpicture}[carrier panel, x=0.32cm, y=0.32cm]
+ \foreach \r in {0,...,15} {
+ \foreach \c in {0,...,15} {
+ \pgfmathsetmacro{\v}{cos(12*\r + 7*\c)}
+ \pgfmathsetmacro{\g}{int(50 + 40*\v)}
+ \fill[gray!\g] (\c,15-\r) rectangle ++(1,1);
+ }
+ }
 \end{tikzpicture}
-  \caption{\gls{symb:Mcal}: детерминированное микрополе \gls{symb:auto:m9ed26004}.}
-  \label{fig:axiom-layer-m}
+ \caption{\gls{symb:Mcal}: детерминированное микрополе \gls{symb:auto:m9ed26004}.}
+ \label{fig:axiom-layer-m}
 \end{figure}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel, x=0.32cm, y=0.32cm]
-  \foreach \r in {0,...,15} {
-    \foreach \c in {0,...,15} {
-      \pgfmathsetmacro{\v}{0.6*cos(12*\r + 7*\c) + 0.25*cos(3*\r) + 0.2*cos(3*\c)}
-      \pgfmathsetmacro{\g}{int(50 + 35*\v)}
-      \fill[gray!\g] (\c,15-\r) rectangle ++(1,1);
-    }
-  }
+ \centering
+ \begin{tikzpicture}[carrier panel, x=0.32cm, y=0.32cm]
+ \foreach \r in {0,...,15} {
+ \foreach \c in {0,...,15} {
+ \pgfmathsetmacro{\v}{0.6*cos(12*\r + 7*\c) + 0.25*cos(3*\r) + 0.2*cos(3*\c)}
+ \pgfmathsetmacro{\g}{int(50 + 35*\v)}
+ \fill[gray!\g] (\c,15-\r) rectangle ++(1,1);
+ }
+ }
 \end{tikzpicture}
-  \caption{\gls{symb:Tcal}: грубый макро-readout \gls{symb:auto:m348bf992}.}
-  \label{fig:axiom-layer-t}
+ \caption{\gls{symb:Tcal}: грубый макро-readout \gls{symb:auto:m348bf992}.}
+ \label{fig:axiom-layer-t}
 \end{figure}
 
 \section{Теорема о невозможности тепловой смерти \gls{symb:Mlayer}}
@@ -386,7 +386,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \begin{proof}
 \pusing{определения~\ref{def:state-evolution}}
 \[
-  \symCapitalPsi^{t+1}=g(\symCapitalPsi^t)\quad\text{для всех }t\in\mathbb{Z},
+ \symCapitalPsi^{t+1}=g(\symCapitalPsi^t)\quad\text{для всех }t\in\mathbb{Z},
 \]
 при постоянных \gls{symb:dt} и~\gls{symb:auto:m54fd1711}.
 \pfrom{определения D1 (\ref{def:D1})}
@@ -402,7 +402,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \begin{proof}
 \pusing{определения поля (\cref{def:field-a3})}
 \[
-  N(t)=\sum_x z^\dagger(x,t)z(x,t).
+ N(t)=\sum_x z^\dagger(x,t)z(x,t).
 \]
 Линейная часть~\gls{symb:auto:m54fd1711} --- произведение локальных унитарных операторов на рёбрах~\gls{symb:auto:m41d5b68c};
 каждый фактор сохраняет \gls{symb:auto:m405002a1} на затронутых узлах.
@@ -419,7 +419,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \begin{proof}
 \pfrom{леммы~\ref{lem:232} при \gls{symb:auto:mcc4c6f5d}}
 \[
-  N(t)=N(0)>0\qquad\text{для всех }t\in\mathbb{Z}.
+ N(t)=N(0)>0\qquad\text{для всех }t\in\mathbb{Z}.
 \]
 \phence предел \gls{symb:auto:md3136165} недостижим.
 \end{proof}
@@ -460,7 +460,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 существует \gls{symb:auto:m975dd5c3} с \gls{symb:auto:md17db6ba} на \gls{symb:auto:mf13fd84c}.
 \pusing{схемы «лягушка'' (\cref{sec:congruence}, CL-1)}
 \[
-  Z^+(x,t)+Z^-(x,t)=2Z(x,t)+\lfloor\mathcal{N}(x,t)\rfloor,
+ Z^+(x,t)+Z^-(x,t)=2Z(x,t)+\lfloor\mathcal{N}(x,t)\rfloor,
 \]
 откуда явно восстанавливается \gls{symb:auto:mf3396eb7} при учёте фазовых импульсов~\gls{symb:auto:Phi}.
 \pfollows
@@ -475,7 +475,7 @@ CR-единственность на связном \gls{symb:Lambda} задаё
 \begin{proof}
 \puseref{осреднения с биномиальным ядром}{def:soft-readout}
 \[
-  \Phi=\mathcal{B}z,\qquad W=\tfrac14[1,2,1]^{\otimes 2R}
+ \Phi=\mathcal{B}z,\qquad W=\tfrac14[1,2,1]^{\otimes 2R}
 \]
 (на срезе) или эквивалентное \gls{symb:auto:m455948a7}-ядро.
 \pfrom{\gls{symb:auto:ma330c253} и конечности \gls{symb:Lambda}}
@@ -532,7 +532,7 @@ D5 \gls{symb:auto:m8774ca35} \gls{symb:auto:ma9e03548} на торе \gls{symb:L
 \pfollows
 \gls{symb:auto:m1d9fbd3b} на столкновениях; по \Axref{ax:A9} и связности~\gls{symb:Nscale}
 \[
-  z(x)\equiv c\in Z_N[i].
+ z(x)\equiv c\in Z_N[i].
 \]
 
 \smallskip
@@ -570,20 +570,20 @@ D5 \gls{symb:auto:m8774ca35} \gls{symb:auto:ma9e03548} на торе \gls{symb:L
 \end{proof}
 
 \begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[carrier panel, x=0.95cm, y=2.2cm]
-  \draw[carrier object, domain=0:10, samples=80] plot (\x, {1});
-  \draw[carrier muted, dashed, domain=0:10, samples=80]
-    plot (\x, {0.8*exp(-0.25*\x) + 0.05*sin(deg(2.5*\x)) + 0.08});
-  \node[anchor=west, font=\scriptsize] at (0.2,1.05) {$N(t)$ на $\mathcal{M}$};
-  \node[anchor=west, carrier muted, font=\scriptsize] at (6.5,0.35) {$\mathrm{Var}(\symCapitalPhi)$ на $\mathcal{T}$};
-  \node[carrier muted, font=\scriptsize, rotate=90] at (-0.55,0.55) {нормированная величина};
-  \node[carrier muted, font=\scriptsize] at (5,-0.25) {время $t$};
-  \node[anchor=north, font=\footnotesize] at (5,-0.55)
-    {$g^{-1}$ существует; $\opBoundary$ необратима};
+ \centering
+ \begin{tikzpicture}[carrier panel, x=0.95cm, y=2.2cm]
+ \draw[carrier object, domain=0:10, samples=80] plot (\x, {1});
+ \draw[carrier muted, dashed, domain=0:10, samples=80]
+ plot (\x, {0.8*exp(-0.25*\x) + 0.05*sin(deg(2.5*\x)) + 0.08});
+ \node[anchor=west, font=\scriptsize] at (0.2,1.05) {$N(t)$ на $\mathcal{M}$};
+ \node[anchor=west, carrier muted, font=\scriptsize] at (6.5,0.35) {$\mathrm{Var}(\symCapitalPhi)$ на $\mathcal{T}$};
+ \node[carrier muted, font=\scriptsize, rotate=90] at (-0.55,0.55) {нормированная величина};
+ \node[carrier muted, font=\scriptsize] at (5,-0.25) {время $t$};
+ \node[anchor=north, font=\footnotesize] at (5,-0.55)
+ {$g^{-1}$ существует; $\opBoundary$ необратима};
 \end{tikzpicture}
-  \caption{Инвариант \gls{symb:auto:m85882210} на \gls{symb:Mlayer} и возможное затухание контраста \gls{symb:auto:m6037e6d0} на \gls{symb:Ttemp}.}
-  \label{fig:axiom-heat-death}
+ \caption{Инвариант \gls{symb:auto:m85882210} на \gls{symb:Mlayer} и возможное затухание контраста \gls{symb:auto:m6037e6d0} на \gls{symb:Ttemp}.}
+ \label{fig:axiom-heat-death}
 \end{figure}
 
 \begin{theorem}[Тепловая смерть \gls{symb:Mlayer} невозможна]
@@ -594,12 +594,12 @@ D5 \gls{symb:auto:m8774ca35} \gls{symb:auto:ma9e03548} на торе \gls{symb:L
 \begin{enumerate}[label=(\roman*)]
 \item \emph{Нет останов} (D1): \gls{symb:auto:m68871289} на каждом такте при постоянных \gls{symb:dt} и~\gls{symb:auto:m54fd1711}.
 \item \emph{Нет тепловой смерти на~\gls{symb:Mlayer}} (D2): не выполняется ни \gls{symb:auto:md3136165},
-      ни глобально устойчивое \gls{symb:auto:mce4a2bbc},
-      ни «мёртвая'' неподвижная точка \gls{symb:auto:m941816cc} без микро-кипения.
+ ни глобально устойчивое \gls{symb:auto:mce4a2bbc},
+ ни «мёртвая'' неподвижная точка \gls{symb:auto:m941816cc} без микро-кипения.
 \item \emph{Фазовая энтропия и норма}: рост фазовой энтропии не даёт \gls{symb:auto:md3136165}.
 \item \emph{Микрообратимость, макронеобратимость}: \gls{symb:auto:m54fd1711} обратим на решётке;
-      осреднение~\gls{symb:auto:calB} необратимо; кинематическая вязкость на~\gls{symb:Ttemp} не входит в~\gls{symb:auto:m54fd1711}
-      и не обнуляет~\gls{symb:Nscale} на~\gls{symb:Mlayer}.
+ осреднение~\gls{symb:auto:calB} необратимо; кинематическая вязкость на~\gls{symb:Ttemp} не входит в~\gls{symb:auto:m54fd1711}
+ и не обнуляет~\gls{symb:Nscale} на~\gls{symb:Mlayer}.
 \item \emph{Нет A5-физических D5}: глобальные неподвижные точки «лягушки'' не физичны.
 \end{enumerate}
 \end{theorem}

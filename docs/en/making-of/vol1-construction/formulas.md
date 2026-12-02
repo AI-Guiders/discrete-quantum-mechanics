@@ -8,7 +8,7 @@
 
 $$
 | \Delta  \mathbf{x} | \le  c \, \Delta t .
-   \tag{1}
+  \tag{1}
 $$
 
 ---
@@ -17,11 +17,11 @@ $$
 
 $$
 \begin{aligned}
-   \nabla \times \mathbf{E} &= - \partial_t  \mathbf{B} , &
-   \nabla \cdot \mathbf{B} &= 0, \\
-   \nabla \times \mathbf{B} 
-    &=  \mu_0  \mathbf{j} +  \mu_0  \varepsilon_0 \, \partial_t  \mathbf{E} , &
-   \nabla \cdot \mathbf{E} &=  \rho / \varepsilon_0 . \end{aligned} \tag{2}
+  \nabla \times \mathbf{E} &= - \partial_t  \mathbf{B} , &
+  \nabla \cdot \mathbf{B} &= 0, \\
+  \nabla \times \mathbf{B} 
+ &=  \mu_0  \mathbf{j} +  \mu_0  \varepsilon_0 \, \partial_t  \mathbf{E} , &
+  \nabla \cdot \mathbf{E} &=  \rho / \varepsilon_0 . \end{aligned} \tag{2}
 $$
 
 ---
@@ -30,8 +30,8 @@ $$
 
 $$
 \partial_t  \mathbf{v} + ( \mathbf{v} \cdot \nabla ) \mathbf{v} 
-  = -\frac{1}{ \rho } \nabla  p .
-   \tag{3}
+ = -\frac{1}{ \rho } \nabla  p .
+  \tag{3}
 $$
 
 ---
@@ -40,7 +40,7 @@ $$
 
 $$
 \mathbf{v} = \dot{ \mathbf{r} }.
-   \tag{4}
+  \tag{4}
 $$
 
 ---
@@ -49,7 +49,7 @@ $$
 
 $$
 m \ddot{ \mathbf{r} } =  \mathbf{F} ( \mathbf{r} ,\dot{ \mathbf{r} }).
-   \tag{5}
+  \tag{5}
 $$
 
 ---
@@ -58,7 +58,7 @@ $$
 
 $$
 \mathrm{d} S \ge 0.
-   \tag{6}
+  \tag{6}
 $$
 
 ---
@@ -67,10 +67,10 @@ $$
 
 $$
 \Bigl(\frac{\partial  S }{\partial  \ell }\Bigr)_{ T }
-    \xrightarrow[ T \to 0]{} 0,
-  \qquad
-   S \xrightarrow[ T \to 0]{} 0.
-   \tag{7}
+ \xrightarrow[ T \to 0]{} 0,
+ \qquad
+  S \xrightarrow[ T \to 0]{} 0.
+  \tag{7}
 $$
 
 ---
@@ -79,7 +79,7 @@ $$
 
 $$
 \mathrm{d}s^2 =  c ^2\,\mathrm{d}t^2 - \mathrm{d} \mathbf{x} ^2,
-   \tag{8}
+  \tag{8}
 $$
 
 ---
@@ -88,7 +88,7 @@ $$
 
 $$
 \partial_t  \rho +  \nabla \cdot \mathbf{j} = 0,
-   \tag{9}
+  \tag{9}
 $$
 
 ---
@@ -97,7 +97,7 @@ $$
 
 $$
 T = \Bigl(\frac{\partial  E }{\partial  S }\Bigr)_{V,N},
-   \tag{10}
+  \tag{10}
 $$
 
 ---
@@ -106,7 +106,7 @@ $$
 
 $$
 p^{\mu} = ( E / c ,\, \mathbf{p} ).
-   \tag{11}
+  \tag{11}
 $$
 
 ---
@@ -115,7 +115,7 @@ $$
 
 $$
 \alpha_{\mathrm{fs}} = \frac{ e ^2}{4 \pi  \varepsilon_0  \hbar  c }.
-   \tag{12}
+  \tag{12}
 $$
 
 ---
@@ -124,13 +124,13 @@ $$
 
 $$
 \begin{aligned}
-  [ \alpha_{\mathrm{fs}} ]
-  &= \left[\frac{ e ^2}{4 \pi  \varepsilon_0  \hbar  c }\right]
-  = \frac{\mathrm{Кл}^2}{\bigl(\frac{\mathrm{Ф}}{\mathrm{м}}\bigr)\,(\mathrm{Дж\cdot с})\,\bigl(\frac{\mathrm{м}}{\mathrm{с}}\bigr)}
-  \notag\\
-  &= \frac{\mathrm{Кл}^2}{\bigl(\frac{\mathrm{Кл}}{\mathrm{В}}\bigr)\,(\mathrm{В\cdot Кл})}
-  = 1.
-  \end{aligned} \tag{13}
+ [ \alpha_{\mathrm{fs}} ]
+ &= \left[\frac{ e ^2}{4 \pi  \varepsilon_0  \hbar  c }\right]
+ = \frac{\mathrm{Кл}^2}{\bigl(\frac{\mathrm{Ф}}{\mathrm{м}}\bigr)\,(\mathrm{Дж\cdot с})\,\bigl(\frac{\mathrm{м}}{\mathrm{с}}\bigr)}
+ \notag\\
+ &= \frac{\mathrm{Кл}^2}{\bigl(\frac{\mathrm{Кл}}{\mathrm{В}}\bigr)\,(\mathrm{В\cdot Кл})}
+ = 1.
+ \end{aligned} \tag{13}
 $$
 
 ---
@@ -139,13 +139,13 @@ $$
 
 $$
 \begin{aligned}
-   S &\le \frac{2 \pi \, k_B \, R\, E }{ \hbar \, c },
-  \\
-  B &\le \frac{2 \pi \, R\, E }{ \hbar \, c \,\ln 2},
-  \\
-  \ln \mathcal{N} &\le \frac{ S }{ k_B }
-  \le \frac{A}{4 \ell_P ^2}.
-  \end{aligned} \tag{14}
+  S &\le \frac{2 \pi \, k_B \, R\, E }{ \hbar \, c },
+ \\
+ B &\le \frac{2 \pi \, R\, E }{ \hbar \, c \,\ln 2},
+ \\
+ \ln \mathcal{N} &\le \frac{ S }{ k_B }
+ \le \frac{A}{4 \ell_P ^2}.
+ \end{aligned} \tag{14}
 $$
 
 ---
@@ -154,7 +154,7 @@ $$
 
 $$
 S = \frac{ k_B A}{4 \ell_P ^2}.
-   \tag{15}
+  \tag{15}
 $$
 
 ---
@@ -163,9 +163,9 @@ $$
 
 $$
 \left[\frac{ k_B A}{4 \ell_P ^2}\right]
-  = \frac{\mathrm{Дж}}{\mathrm{К}}
-  = [ S ].
-   \tag{16}
+ = \frac{\mathrm{Дж}}{\mathrm{К}}
+ = [ S ].
+  \tag{16}
 $$
 
 ---
@@ -174,9 +174,9 @@ $$
 
 $$
 E \le \frac{R\, c ^4}{2 G },
-  \qquad
-  R_s=\frac{2 G \, E }{ c ^4}.
-   \tag{17}
+ \qquad
+ R_s=\frac{2 G \, E }{ c ^4}.
+  \tag{17}
 $$
 
 ---
@@ -185,7 +185,7 @@ $$
 
 $$
 \Bigl(-\frac{ \hbar ^2}{2 m_e } \nabla ^2 - \frac{ e ^2}{4 \pi  \varepsilon_0 r}\Bigr) \psi =  E  \psi ,
-   \tag{18}
+  \tag{18}
 $$
 
 ---
@@ -194,8 +194,8 @@ $$
 
 $$
 E_n = -\frac{ m_e  c ^2 \alpha_{\mathrm{fs}} ^2}{2n^2},
-  \qquad n=1,2,\ldots
-   \tag{19}
+ \qquad n=1,2,\ldots
+  \tag{19}
 $$
 
 ---
@@ -204,7 +204,7 @@ $$
 
 $$
 w \propto | \psi _1+ \psi _2|^2,
-   \tag{20}
+  \tag{20}
 $$
 
 ---
@@ -213,7 +213,7 @@ $$
 
 $$
 w(a) = |\langle a| \psi \rangle|^2.
-   \tag{21}
+  \tag{21}
 $$
 
 ---
@@ -222,8 +222,8 @@ $$
 
 $$
 i \hbar \, \partial_t  \psi =  H  \psi ,
-  \qquad  H ^\dagger =  H ,
-   \tag{22}
+ \qquad  H ^\dagger =  H ,
+  \tag{22}
 $$
 
 ---
@@ -232,7 +232,7 @@ $$
 
 $$
 \langle \psi | \psi \rangle = \mathrm{const}
-   \tag{23}
+  \tag{23}
 $$
 
 ---
@@ -241,7 +241,7 @@ $$
 
 $$
 s_z = \pm\frac{ \hbar }{2},
-   \tag{24}
+  \tag{24}
 $$
 
 ---
@@ -250,8 +250,8 @@ $$
 
 $$
 U(\mathbf{n}, \theta )
-  = \exp\bigl(-i \theta \,\mathbf{n}\cdot\boldsymbol{\sigma}/2\bigr).
-   \tag{25}
+ = \exp\bigl(-i \theta \,\mathbf{n}\cdot\mathbf{\sigma}/2\bigr).
+  \tag{25}
 $$
 
 ---
@@ -260,9 +260,9 @@ $$
 
 $$
 U(2 \pi )=-\mathbb{1},
-  \qquad
-  U(4 \pi )=+\mathbb{1}.
-   \tag{26}
+ \qquad
+ U(4 \pi )=+\mathbb{1}.
+  \tag{26}
 $$
 
 ---
@@ -271,7 +271,7 @@ $$
 
 $$
 \langle \psi |O| \psi \rangle.
-   \tag{27}
+  \tag{27}
 $$
 
 ---
@@ -280,7 +280,7 @@ $$
 
 $$
 Q = n  e , \qquad n\in \mathbb{Z} .
-   \tag{28}
+  \tag{28}
 $$
 
 ---
@@ -289,7 +289,7 @@ $$
 
 $$
 (\mathrm{CPT})\,\mathcal{L}\,(\mathrm{CPT})^{-1} = \mathcal{L};
-   \tag{29}
+  \tag{29}
 $$
 
 ---
@@ -298,7 +298,7 @@ $$
 
 $$
 E_P = \sqrt{\frac{ \hbar  c ^5}{ G }}
-   \tag{30}
+  \tag{30}
 $$
 
 ---
@@ -325,10 +325,10 @@ $$
 
 $$
 \begin{aligned}
-  g(U(1)_\theta \Psi ) &= U(1)_\theta\,g( \Psi ), \\
-  g(P \Psi ) &= P\,g( \Psi ), \\
-  g(C \Psi ) &= C\,g( \Psi ), \\
-  g(T \Psi ) &= T\,g^{-1}( \Psi ) \end{aligned} \tag{32}
+ g(U(1)_\theta \Psi ) &= U(1)_\theta\,g( \Psi ), \\
+ g(P \Psi ) &= P\,g( \Psi ), \\
+ g(C \Psi ) &= C\,g( \Psi ), \\
+ g(T \Psi ) &= T\,g^{-1}( \Psi ) \end{aligned} \tag{32}
 $$
 
 ---
@@ -339,10 +339,10 @@ $$
 
 $$
 \begin{aligned}
-   \Delta t &=  \kappa _{\mathrm{hex}}\,t_P, \\
-   c_0 &= \frac{2}{\sqrt{3}}\,c, \\
-  \kappa_{\mathrm{link}} &= \frac{1}{|N|} = \frac{1}{6}.
-  \end{aligned} \tag{33}
+  \Delta t &=  \kappa _{\mathrm{hex}}\,t_P, \\
+  c_0 &= \frac{2}{\sqrt{3}}\,c, \\
+ \kappa_{\mathrm{link}} &= \frac{1}{|N|} = \frac{1}{6}.
+ \end{aligned} \tag{33}
 $$
 
 ---
@@ -367,7 +367,7 @@ $$
 
 $$
 \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^2 \;=\; 8\,|\mathbf{k}|^2,\qquad
-    \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^4 \;=\; 12\,|\mathbf{k}|^4 - 4\sum_{i=1}^3 k_i^4, \tag{36}
+ \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^4 \;=\; 12\,|\mathbf{k}|^4 - 4\sum_{i=1}^3 k_i^4, \tag{36}
 $$
 
 ---
@@ -376,9 +376,9 @@ $$
 
 $$
 \sum_{j=1}^{12}\bigl(1 - \cos(\mathbf{k}\cdot e_j)\bigr)
-    \;=\; \underbrace{4\,|\mathbf{k}|^2}_{\text{сферический фронт }O(|\mathbf{k}|^2)}
-    \;-\; \underbrace{\left(\frac{1}{2}\,|\mathbf{k}|^4 - \frac{1}{6}\sum_{i=1}^3 k_i^4\right)}_{\text{кубическая анизотропия }O(|\mathbf{k}|^4)}
-    \;+\; O(|\mathbf{k}|^6) \tag{37}
+ \;=\; \underbrace{4\,|\mathbf{k}|^2}_{\text{сферический фронт }O(|\mathbf{k}|^2)}
+ \;-\; \underbrace{\left(\frac{1}{2}\,|\mathbf{k}|^4 - \frac{1}{6}\sum_{i=1}^3 k_i^4\right)}_{\text{кубическая анизотропия }O(|\mathbf{k}|^4)}
+ \;+\; O(|\mathbf{k}|^6) \tag{37}
 $$
 
 ---
@@ -387,10 +387,10 @@ $$
 
 $$
 \begin{aligned}
-  c &=  \kappa  c_0 , \\
-   \Delta t &=  \kappa \, t_P, \\
-   c_0 &= \sqrt{2}\,c,
-  \end{aligned} \tag{38}
+ c &=  \kappa  c_0 , \\
+  \Delta t &=  \kappa \, t_P, \\
+  c_0 &= \sqrt{2}\,c,
+ \end{aligned} \tag{38}
 $$
 
 ---
@@ -399,7 +399,7 @@ $$
 
 $$
 \forall e\in O_2(d),\qquad
-    \|e\|_2^2 \;=\; \mathrm{c0OverCSqOp}(d) \;=\;  \kappa (d)^{-2} \;=\; \left(\frac{ c_0 }{ c }\right)^{\!2} \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}. \tag{39}
+ \|e\|_2^2 \;=\; \mathrm{c0OverCSqOp}(d) \;=\;  \kappa (d)^{-2} \;=\; \left(\frac{ c_0 }{ c }\right)^{\!2} \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}. \tag{39}
 $$
 
 ---
@@ -408,8 +408,8 @@ $$
 
 $$
 \mathrm{bellLhvSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellSeparableSqOp}(d) \;=\; d_{\mathrm{in}}(\square),
-    \qquad
-    \mathrm{tsirelsonQmSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellLhvSqOp}(d) \;=\; |{\triangle}(d)|. \tag{40}
+ \qquad
+ \mathrm{tsirelsonQmSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellLhvSqOp}(d) \;=\; |{\triangle}(d)|. \tag{40}
 $$
 
 ---
@@ -420,12 +420,12 @@ $$
 
 $$
 \mathcal{F}_{\mathrm{GL}}[\Phi]
-  = \mathcal{F}_0
-  + \int_V \Bigl(
-      \alpha\,|\Phi|^2
-      + \frac{\beta}{2}\,|\Phi|^4
-      + \frac{ \hbar ^2}{2m}\,|\nabla\Phi|^2
-    \Bigr)\,\mathrm{d}^3x. \tag{41}
+ = \mathcal{F}_0
+ + \int_V \Bigl(
+ \alpha\,|\Phi|^2
+ + \frac{\beta}{2}\,|\Phi|^4
+ + \frac{ \hbar ^2}{2m}\,|\nabla\Phi|^2
+ \Bigr)\,\mathrm{d}^3x. \tag{41}
 $$
 
 ---
@@ -434,9 +434,9 @@ $$
 
 $$
 \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}
-  = \alpha\,\Phi
-  - \frac{ \hbar ^2}{2m}\,\nabla^2\Phi
-  + \beta\,|\Phi|^2\Phi. \tag{42}
+ = \alpha\,\Phi
+ - \frac{ \hbar ^2}{2m}\,\nabla^2\Phi
+ + \beta\,|\Phi|^2\Phi. \tag{42}
 $$
 
 ---
@@ -445,7 +445,7 @@ $$
 
 $$
 i \hbar \,\frac{\partial\Phi}{\partial t}
-  = \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}. \tag{43}
+ = \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}. \tag{43}
 $$
 
 ---
@@ -454,9 +454,9 @@ $$
 
 $$
 i \hbar \,\frac{\partial\Phi}{\partial t}
-  = \alpha\,\Phi
-  - \frac{ \hbar ^2}{2m}\,\nabla^2\Phi
-  + \beta\,|\Phi|^2\Phi. \tag{44}
+ = \alpha\,\Phi
+ - \frac{ \hbar ^2}{2m}\,\nabla^2\Phi
+ + \beta\,|\Phi|^2\Phi. \tag{44}
 $$
 
 ---
@@ -465,8 +465,8 @@ $$
 
 $$
 \frac{\partial\Phi}{\partial t}
-  = \frac{i \hbar }{2m}\,\nabla^2\Phi
-  - \frac{i\,\beta}{ \hbar }\,|\Phi|^2\Phi. \tag{45}
+ = \frac{i \hbar }{2m}\,\nabla^2\Phi
+ - \frac{i\,\beta}{ \hbar }\,|\Phi|^2\Phi. \tag{45}
 $$
 
 ---
@@ -476,9 +476,9 @@ $$
 $$
 \begin{gather}
 \cosh\bigl(\kappa_{\mathrm{tun}}h_L(K)\bigr) - 1
-  = u(K)
-  := \frac{m_{\mathrm{floor}}(K)\,\bigl(V(K)-E(K)\bigr)\,h_L(K)^2}{\hbar^2},\\
-  \tau = \mathrm{e}^{-\kappa_{\mathrm{tun}}h_L(K)} = 1 + u - \sqrt{(1+u)^2 - 1} \in (0,1),\nonumber
+ = u(K)
+:= \frac{m_{\mathrm{floor}}(K)\,\bigl(V(K)-E(K)\bigr)\,h_L(K)^2}{\hbar^2},\\
+ \tau = \mathrm{e}^{-\kappa_{\mathrm{tun}}h_L(K)} = 1 + u - \sqrt{(1+u)^2 - 1} \in (0,1),\nonumber
 \end{gather} \tag{46}
 $$
 
@@ -490,8 +490,8 @@ $$
 
 $$
 U(V)=\int_V \mathscr{n}_E(X)\, E_0 \,\mathrm{d}^3X
-  = \int_V u(X)\,\mathrm{d}^3X,
-  \qquad u=\mathscr{n}_E  E_0 . \tag{47}
+ = \int_V u(X)\,\mathrm{d}^3X,
+ \qquad u=\mathscr{n}_E  E_0 . \tag{47}
 $$
 
 ---
@@ -500,9 +500,9 @@ $$
 
 $$
 P \;\approx\; K_P\,\frac{\delta\rho}{K_P} = \delta\rho,
-  \qquad
-  \left.\frac{\partial P}{\partial V}\right|_{T}
-  \sim -\frac{K_P}{V}\quad\text{при фиксированной массе.} \tag{48}
+ \qquad
+ \left.\frac{\partial P}{\partial V}\right|_{T}
+ \sim -\frac{K_P}{V}\quad\text{при фиксированной массе.} \tag{48}
 $$
 
 ---
@@ -527,12 +527,12 @@ $$
 
 $$
 \begin{gathered}
-    \cos\!\bigl(\omega(\mathbf{k})\, \Delta t \bigr) = \frac{d\,S(\mathbf{k}) - 1}{d - 1},
-    \qquad
-    \sin^2\!\left(\frac{\omega(\mathbf{k})\, \Delta t }{2}\right) = \frac{d}{2(d-1)}\bigl(1 - S(\mathbf{k})\bigr),\\
-    \xrightarrow{|\mathbf{k}|a\ll 1}\quad
-    \omega(\mathbf{k}) =  \kappa \, c_0 \,|\mathbf{k}| = c\,|\mathbf{k}|,
-  \end{gathered} \tag{51}
+ \cos\!\bigl(\omega(\mathbf{k})\, \Delta t \bigr) = \frac{d\,S(\mathbf{k}) - 1}{d - 1},
+ \qquad
+ \sin^2\!\left(\frac{\omega(\mathbf{k})\, \Delta t }{2}\right) = \frac{d}{2(d-1)}\bigl(1 - S(\mathbf{k})\bigr),\\
+ \xrightarrow{|\mathbf{k}|a\ll 1}\quad
+ \omega(\mathbf{k}) =  \kappa \, c_0 \,|\mathbf{k}| = c\,|\mathbf{k}|,
+ \end{gathered} \tag{51}
 $$
 
 ---
@@ -543,10 +543,10 @@ $$
 
 $$
 \lambda_{k+1} = \frac{\lambda_k}{\alpha_{\mathrm{fs}}},\qquad
-  \lambda_{-1} = \alpha_{\mathrm{fs}}\,\lambda_C\quad(r_e),\quad
-  \lambda_0 = \lambda_C,\quad
-  \lambda_1 = \frac{\lambda_C}{\alpha_{\mathrm{fs}}}\quad(a_0),\quad
-  \lambda_k = \frac{\lambda_C}{\alpha_{\mathrm{fs}}^{k}}\ \ (k\ge 0). \tag{52}
+ \lambda_{-1} = \alpha_{\mathrm{fs}}\,\lambda_C\quad(r_e),\quad
+ \lambda_0 = \lambda_C,\quad
+ \lambda_1 = \frac{\lambda_C}{\alpha_{\mathrm{fs}}}\quad(a_0),\quad
+ \lambda_k = \frac{\lambda_C}{\alpha_{\mathrm{fs}}^{k}}\ \ (k\ge 0). \tag{52}
 $$
 
 ---
@@ -555,10 +555,10 @@ $$
 
 $$
 \begin{aligned}
-  [t_P] &= \mathrm{T}, &
-  [\ell_P] &= [c\,t_P] = \mathrm{L}, \\
-  [m_P] &= \left[\frac{ \hbar }{c^{2}t_P}\right] = \mathrm{M}.
-  \end{aligned} \tag{53}
+ [t_P] &= \mathrm{T}, &
+ [\ell_P] &= [c\,t_P] = \mathrm{L}, \\
+ [m_P] &= \left[\frac{ \hbar }{c^{2}t_P}\right] = \mathrm{M}.
+ \end{aligned} \tag{53}
 $$
 
 ---
@@ -567,10 +567,10 @@ $$
 
 $$
 \begin{aligned}
-  [ \Delta t ] &= \mathrm{T}, &
-  [ c_0 ] &= \frac{\ell_P}{ \Delta t } = \mathrm{L\,T^{-1}}, \\
-  [c] &= [ \kappa \, c_0 ] = \mathrm{L\,T^{-1}}.
-  \end{aligned} \tag{54}
+ [ \Delta t ] &= \mathrm{T}, &
+ [ c_0 ] &= \frac{\ell_P}{ \Delta t } = \mathrm{L\,T^{-1}}, \\
+ [c] &= [ \kappa \, c_0 ] = \mathrm{L\,T^{-1}}.
+ \end{aligned} \tag{54}
 $$
 
 ---
@@ -579,13 +579,13 @@ $$
 
 $$
 \begin{aligned}
-  [ s_0 ] &= [ \hbar ] = \mathrm{M\,L^{2}T^{-1}}, \\
-  [ E_0 ] &= \left[\frac{ s_0 }{ \Delta t }\right] = \mathrm{M\,L^{2}T^{-2}}, \\
-  [ p_0 ] &= \left[\frac{ s_0 }{\ell_P}\right] = \mathrm{M\,L\,T^{-1}}, \\
-  [ F_0 ] &= \left[\frac{ p_0 }{ \Delta t }\right] = \mathrm{M\,L\,T^{-2}}, \\
-  [u_P] &= \left[\frac{m_P c^{2}}{\ell_P^{3}}\right] = \mathrm{M\,L^{-1}T^{-2}}
-  \quad\text{($\frac{\mathrm{Дж}}{\mathrm{м^3}}$, планковская плотность энергии).}
-  \end{aligned} \tag{55}
+ [ s_0 ] &= [ \hbar ] = \mathrm{M\,L^{2}T^{-1}}, \\
+ [ E_0 ] &= \left[\frac{ s_0 }{ \Delta t }\right] = \mathrm{M\,L^{2}T^{-2}}, \\
+ [ p_0 ] &= \left[\frac{ s_0 }{\ell_P}\right] = \mathrm{M\,L\,T^{-1}}, \\
+ [ F_0 ] &= \left[\frac{ p_0 }{ \Delta t }\right] = \mathrm{M\,L\,T^{-2}}, \\
+ [u_P] &= \left[\frac{m_P c^{2}}{\ell_P^{3}}\right] = \mathrm{M\,L^{-1}T^{-2}}
+ \quad\text{($\frac{\mathrm{Дж}}{\mathrm{м^3}}$, планковская плотность энергии).}
+ \end{aligned} \tag{55}
 $$
 
 ---
@@ -594,9 +594,9 @@ $$
 
 $$
 \sin^2\theta_W^{(\mathrm{bare})}
-  = \frac{d}{ N_{12} + 1}
-  = \frac{d}{N_\varphi}
-  = \frac{3}{13} \approx 0{,}23077. \tag{56}
+ = \frac{d}{ N_{12} + 1}
+ = \frac{d}{N_\varphi}
+ = \frac{3}{13} \approx 0{,}23077. \tag{56}
 $$
 
 ---
@@ -605,9 +605,9 @@ $$
 
 $$
 \alpha_s^{(0)} = \frac{d}{ N_{\mathrm{hier}} \,\pi} = \frac{3}{8\pi} \approx 0{,}119366,
-  \qquad
-  \alpha_s(M_Z) = \frac{d}{ N_{\mathrm{hier}} \,\pi}\!\left(1 - \frac{1}{ N_{\mathrm{hier}} \,N_\varphi}\right)
-  = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218, \tag{57}
+ \qquad
+ \alpha_s(M_Z) = \frac{d}{ N_{\mathrm{hier}} \,\pi}\!\left(1 - \frac{1}{ N_{\mathrm{hier}} \,N_\varphi}\right)
+ = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218, \tag{57}
 $$
 
 ---
@@ -618,12 +618,12 @@ $$
 
 $$
 i\,(\partial_t z)\,z^*
-  \;=\;
-  \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
-  \;+\;
-  i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
-  \;=\;
-  -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr). \tag{58}
+ \;=\;
+ \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
+ \;+\;
+ i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
+ \;=\;
+ -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr). \tag{58}
 $$
 
 ---
@@ -632,17 +632,17 @@ $$
 
 $$
 \begin{aligned}
-    -\mu^2\,\partial_t\varphi
-    &\;=\;
-    \mu^2\,\omega(x)
-    \;=\;
-    \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
-    \delta\zeta_{\mathrm{real}}(x)
-    &\;:=\;
-    |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
-    \;=\;
-    \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
-  \end{aligned} \tag{59}
+ -\mu^2\,\partial_t\varphi
+ &\;=\;
+ \mu^2\,\omega(x)
+ \;=\;
+ \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
+ \delta\zeta_{\mathrm{real}}(x)
+ &\;:=\;
+ |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
+ \;=\;
+ \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
+ \end{aligned} \tag{59}
 $$
 
 ---
@@ -651,12 +651,12 @@ $$
 
 $$
 \frac{1}{2}\,\partial_t\bigl(\mu^2(x)\bigr)
-    \;=\;
-    -\gamma\,\zeta_{\mathrm{imag}}(x)
-    \;=\;
-    -\sum_{y\in N(x)} J(x\to y)
-    \;=\;
-    -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x), \tag{60}
+ \;=\;
+ -\gamma\,\zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\sum_{y\in N(x)} J(x\to y)
+ \;=\;
+ -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x), \tag{60}
 $$
 
 ---
@@ -673,9 +673,9 @@ $$
 
 $$
 \sum_{x\in \Lambda } \zeta_{\mathrm{imag}}(x)
-    \;=\;
-    -\frac{1}{\gamma}\sum_{x\in \Lambda }\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
-    \;\equiv\; 0. \tag{62}
+ \;=\;
+ -\frac{1}{\gamma}\sum_{x\in \Lambda }\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
+ \;\equiv\; 0. \tag{62}
 $$
 
 ---
@@ -684,8 +684,8 @@ $$
 
 $$
 q(x,t+1) \;=\; q(x,t) \;-\; \sum_{y\in N(x)} J_{\mathrm{disc}}(x\to y),
-    \qquad
-    J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y), \tag{63}
+ \qquad
+ J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y), \tag{63}
 $$
 
 ---
@@ -694,9 +694,9 @@ $$
 
 $$
 A_{xy} \;:=\; \mathrm{wrap}\bigl(\varphi(y)-\varphi(x)\bigr)
-  \;=\; \bigl(\varphi(y)-\varphi(x)\bigr) -  N_{\mathrm{ring}} \,k_{xy},
-  \qquad
-  k_{xy}\in\{-1,0,+1\}, \tag{64}
+ \;=\; \bigl(\varphi(y)-\varphi(x)\bigr) -  N_{\mathrm{ring}} \,k_{xy},
+ \qquad
+ k_{xy}\in\{-1,0,+1\}, \tag{64}
 $$
 
 ---
@@ -705,8 +705,8 @@ $$
 
 $$
 B_f \;:=\; (d_1 A)_f \;=\; \sum_{e\in\partial f} A_e \;=\; - N_{\mathrm{ring}} \,(d_1 k)_f \;=\;  N_{\mathrm{ring}} \,n_f,
-  \qquad
-  n_f \;:=\; -(d_1 k)_f \in \mathbb{Z}. \tag{65}
+ \qquad
+ n_f \;:=\; -(d_1 k)_f \in \mathbb{Z}. \tag{65}
 $$
 
 ---
@@ -723,9 +723,9 @@ $$
 
 $$
 (d_2 B)_{ V_P } \;=\; \sum_{f\in\partial V_P } B_f \;=\; (d_2 d_1 A)_{ V_P } \;\equiv\; 0,
-    \qquad
-    \sum_{f\in 8\triangle\cup 6\square} n_f \;\equiv\; 0
-    \qquad (d_2\circ d_1 \equiv 0). \tag{67}
+ \qquad
+ \sum_{f\in 8\triangle\cup 6\square} n_f \;\equiv\; 0
+ \qquad (d_2\circ d_1 \equiv 0). \tag{67}
 $$
 
 ---
@@ -734,10 +734,10 @@ $$
 
 $$
 (d_0^\dagger E)_x \;=\; -(d_0^\dagger d_0\,\Delta_t\varphi)_x +  N_{\mathrm{ring}} \,\Delta_t(d_0^\dagger k)_x,
-    \qquad
-    (d_1^\dagger B - \Delta_t E)_{xy}
-    \;=\;
-     N_{\mathrm{ring}} \,(d_1^\dagger n)_{xy} + (\Delta_t^2 A)_{xy}. \tag{68}
+ \qquad
+ (d_1^\dagger B - \Delta_t E)_{xy}
+ \;=\;
+  N_{\mathrm{ring}} \,(d_1^\dagger n)_{xy} + (\Delta_t^2 A)_{xy}. \tag{68}
 $$
 
 ---
@@ -754,10 +754,10 @@ $$
 
 $$
 \begin{aligned}
-  (d_0\varphi)_{xy} &\;=\; 512\,k_{xy} + A_{xy},\\
-  k_{xy} &\;=\; \left\lfloor \frac{(d_0\varphi)_{xy} + 255}{512} \right\rfloor \in \{-1,0,+1\},
-  \qquad
-  A_{xy} \;=\; (d_0\varphi)_{xy} - 512\,k_{xy} \in (-256,+256],
+ (d_0\varphi)_{xy} &\;=\; 512\,k_{xy} + A_{xy},\\
+ k_{xy} &\;=\; \left\lfloor \frac{(d_0\varphi)_{xy} + 255}{512} \right\rfloor \in \{-1,0,+1\},
+ \qquad
+ A_{xy} \;=\; (d_0\varphi)_{xy} - 512\,k_{xy} \in (-256,+256],
 \end{aligned} \tag{70}
 $$
 
@@ -767,12 +767,12 @@ $$
 
 $$
 \Phi_{\mathrm{raw}}(x)
-    \;=\;
-    \left\lfloor
-      \frac{K_P\cdot\bigl(\zeta_{\mathrm{imag}} + \mathrm{sgn}(\zeta_{\mathrm{imag}})\,\delta\zeta_{\mathrm{real}}\bigr)}{\zeta_{\mathrm{real}} + R^2 + \varepsilon}
-    \right\rfloor,
-    \qquad
-    K_P = 64,\quad Q_\square = 128,\quad \mathrm{sgn}(0) := +1, \tag{71}
+ \;=\;
+ \left\lfloor
+ \frac{K_P\cdot\bigl(\zeta_{\mathrm{imag}} + \mathrm{sgn}(\zeta_{\mathrm{imag}})\,\delta\zeta_{\mathrm{real}}\bigr)}{\zeta_{\mathrm{real}} + R^2 + \varepsilon}
+ \right\rfloor,
+ \qquad
+ K_P = 64,\quad Q_\square = 128,\quad \mathrm{sgn}(0):= +1, \tag{71}
 $$
 
 ---
@@ -781,10 +781,10 @@ $$
 
 $$
 \begin{aligned}
-    \sum_{f\in\square_{xy}}|n_f(2)| &= \sum_{f\in\square_{yz}}|n_f(2)| = 2N_\varphi = 26,\qquad
-    \sum_{f\in\square_{xz}}|n_f(2)| = 2N_\varphi + |\triangle| = 34,\\
-    \sum_{f\in\square_{\mathrm{all}}}|n_f(2)| &= 6N_\varphi + |\triangle| = 86.
-  \end{aligned} \tag{72}
+ \sum_{f\in\square_{xy}}|n_f(2)| &= \sum_{f\in\square_{yz}}|n_f(2)| = 2N_\varphi = 26,\qquad
+ \sum_{f\in\square_{xz}}|n_f(2)| = 2N_\varphi + |\triangle| = 34,\\
+ \sum_{f\in\square_{\mathrm{all}}}|n_f(2)| &= 6N_\varphi + |\triangle| = 86.
+ \end{aligned} \tag{72}
 $$
 
 ---
@@ -793,12 +793,12 @@ $$
 
 $$
 n_f(t)
-    \;=\;
-    -\sum_{e\in\partial f}
-    \left\lfloor
-      \frac{(d_0\varphi)_e(0) + \sum_{\tau=0}^{t-1}(t-\tau)\bigl(d_0\Phi(\tau)\bigr)_e + \Phi_{\mathrm{Pauli}} - 1}{ N_{\mathrm{ring}} }
-    \right\rfloor
-    \;\in\; \mathbb{Z}. \tag{73}
+ \;=\;
+ -\sum_{e\in\partial f}
+ \left\lfloor
+ \frac{(d_0\varphi)_e(0) + \sum_{\tau=0}^{t-1}(t-\tau)\bigl(d_0\Phi(\tau)\bigr)_e + \Phi_{\mathrm{Pauli}} - 1}{ N_{\mathrm{ring}} }
+ \right\rfloor
+ \;\in\; \mathbb{Z}. \tag{73}
 $$
 
 ---
@@ -807,8 +807,8 @@ $$
 
 $$
 \eta_B \;=\; \frac{\mathrm{mod\_bits}}{2\,N_\varphi}\cdot\frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^{d_{\mathrm{in}}(\square)}
-    \;=\; \frac{9}{26}\cdot\frac{5}{8}\,\alpha_{\mathrm{fs}}^4
-    \;=\; \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}135\times 10^{-10}. \tag{74}
+ \;=\; \frac{9}{26}\cdot\frac{5}{8}\,\alpha_{\mathrm{fs}}^4
+ \;=\; \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}135\times 10^{-10}. \tag{74}
 $$
 
 ---
@@ -817,11 +817,11 @@ $$
 
 $$
 \Delta_t A_\perp(x_{\mathrm{out}}\to x_{\mathrm{in}})
-    \;=\;
-    (d_0\Phi)_{x_{\mathrm{out}}\to x_{\mathrm{in}}}
-    \;=\;
-    \Phi(x_{\mathrm{in}}) - \Phi(x_{\mathrm{out}})
-    \;<\; 0. \tag{75}
+ \;=\;
+ (d_0\Phi)_{x_{\mathrm{out}}\to x_{\mathrm{in}}}
+ \;=\;
+ \Phi(x_{\mathrm{in}}) - \Phi(x_{\mathrm{out}})
+ \;<\; 0. \tag{75}
 $$
 
 ---
@@ -830,9 +830,9 @@ $$
 
 $$
 |N_{12}| = 2d(d-1) = 12,\quad
-  |\triangle| = 2^d = 8,\quad
-  |\square| = 2d = 6,\quad
-  d_{\mathrm{in}}(\square) = \frac{|N_{12}|}{d} = 2(d-1) = 4. \tag{76}
+ |\triangle| = 2^d = 8,\quad
+ |\square| = 2d = 6,\quad
+ d_{\mathrm{in}}(\square) = \frac{|N_{12}|}{d} = 2(d-1) = 4. \tag{76}
 $$
 
 ---
@@ -841,8 +841,8 @@ $$
 
 $$
 \begin{aligned}
-  Q_\square &\;:=\; \frac{ N_{\mathrm{ring}} }{d_{\mathrm{in}}(\square)} \;=\; 2^{|\triangle|-1} \;=\; 2\,K_P \;=\; 128,\\
-  \Phi_{\mathrm{Pauli}} &\;=\; \frac{ N_{\mathrm{ring}} }{2} \;=\; 2\,Q_\square \;=\; 2^{|\triangle|} \;=\; d_{\mathrm{in}}(\square)\,K_P \;=\; 256.
+ Q_\square &\;:=\; \frac{ N_{\mathrm{ring}} }{d_{\mathrm{in}}(\square)} \;=\; 2^{|\triangle|-1} \;=\; 2\,K_P \;=\; 128,\\
+ \Phi_{\mathrm{Pauli}} &\;=\; \frac{ N_{\mathrm{ring}} }{2} \;=\; 2\,Q_\square \;=\; 2^{|\triangle|} \;=\; d_{\mathrm{in}}(\square)\,K_P \;=\; 256.
 \end{aligned} \tag{77}
 $$
 
@@ -852,9 +852,9 @@ $$
 
 $$
 \begin{aligned}
-    C(A_{xy}) &\;:=\; Q_\square - |A_{xy}| \;=\; \frac{ N_{\mathrm{ring}} }{d_{\mathrm{in}}(\square)} - |A_{xy}| \;\in\; [-Q_\square,\,+Q_\square],\\
-    T(A_{xy}) &\;:=\; Q_\square - C(A_{xy}) \;=\; |A_{xy}| \;\ge\; 0.
-  \end{aligned} \tag{78}
+ C(A_{xy}) &\;:=\; Q_\square - |A_{xy}| \;=\; \frac{ N_{\mathrm{ring}} }{d_{\mathrm{in}}(\square)} - |A_{xy}| \;\in\; [-Q_\square,\,+Q_\square],\\
+ T(A_{xy}) &\;:=\; Q_\square - C(A_{xy}) \;=\; |A_{xy}| \;\ge\; 0.
+ \end{aligned} \tag{78}
 $$
 
 ---
@@ -863,10 +863,10 @@ $$
 
 $$
 \begin{aligned}
-    S(A_{xy}) &\;:=\; C\bigl(\mathrm{wrap}(A_{xy} - Q_\square)\bigr)
-    \;=\; \operatorname{sgn}(A_{xy})\cdot\Bigl(Q_\square - \bigl||A_{xy}| - Q_\square\bigr|\Bigr)\\
-    &\;=\; -S(A_{yx}) \;\in\; [-Q_\square,\,+Q_\square].
-  \end{aligned} \tag{79}
+ S(A_{xy}) &\;:=\; C\bigl(\mathrm{wrap}(A_{xy} - Q_\square)\bigr)
+ \;=\; \operatorname{sgn}(A_{xy})\cdot\Bigl(Q_\square - \bigl||A_{xy}| - Q_\square\bigr|\Bigr)\\
+ &\;=\; -S(A_{yx}) \;\in\; [-Q_\square,\,+Q_\square].
+ \end{aligned} \tag{79}
 $$
 
 ---
@@ -882,9 +882,9 @@ $$
 **[(81)](ch11.md#eq:pythagorean-rotator-int)** · §11.6 — *Дискретные уравнения Максвелла на комплексе кубооктаэдра и единство взаимодействий без внешних источников* · `eq:pythagorean-rotator-int`
 
 $$
-P_x(A) := \operatorname{sgn}(C(A))\bigl(Q_\square^2 - S(A)^2\bigr),\quad
-    P_y(A) := 2\,Q_\square\,S(A),\quad
-    P_r(A) := Q_\square^2 + S(A)^2 \tag{81}
+P_x(A):= \operatorname{sgn}(C(A))\bigl(Q_\square^2 - S(A)^2\bigr),\quad
+ P_y(A):= 2\,Q_\square\,S(A),\quad
+ P_r(A):= Q_\square^2 + S(A)^2 \tag{81}
 $$
 
 ---
@@ -893,9 +893,9 @@ $$
 
 $$
 P_x(A)^2 + P_y(A)^2 \;\equiv\; P_r(A)^2
-    \quad\Longleftrightarrow\quad
-    \left(\frac{Q_\square^2 - S^2}{Q_\square^2 + S^2}\right)^{\!2} + \left(\frac{2\,Q_\square\,S}{Q_\square^2 + S^2}\right)^{\!2} \;\equiv\; 1
-    \quad\forall\,A\in\mathbb{Z}_{ N_{\mathrm{ring}} }. \tag{82}
+ \quad\Longleftrightarrow\quad
+ \left(\frac{Q_\square^2 - S^2}{Q_\square^2 + S^2}\right)^{\!2} + \left(\frac{2\,Q_\square\,S}{Q_\square^2 + S^2}\right)^{\!2} \;\equiv\; 1
+ \quad\forall\,A\in\mathbb{Z}_{ N_{\mathrm{ring}} }. \tag{82}
 $$
 
 ---
@@ -928,8 +928,8 @@ $$
 
 $$
 2\,|\square(d)| = 4d = 2d(d-1) = |N(d)|
-    \iff
-    K_P(d)^2 = 2^{2|\square(d)|} = 2^{|N(d)|} = 2^{12} = 4096. \tag{86}
+ \iff
+ K_P(d)^2 = 2^{2|\square(d)|} = 2^{|N(d)|} = 2^{12} = 4096. \tag{86}
 $$
 
 ---
@@ -946,8 +946,8 @@ $$
 
 $$
 \Psi ^{t} \;=\; g^{t}\bigl(\mathrm{IV}(3)\bigr),
-  \qquad
-  d = 3,\quad \mathrm{IV}(3) = 263,\quad t\in\mathbb{Z}. \tag{88}
+ \qquad
+ d = 3,\quad \mathrm{IV}(3) = 263,\quad t\in\mathbb{Z}. \tag{88}
 $$
 
 ---
@@ -956,8 +956,8 @@ $$
 
 $$
 \varphi_c(x,t)
-      \;=\;
-      \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512. \tag{89}
+ \;=\;
+ \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512. \tag{89}
 $$
 
 ---
@@ -966,8 +966,8 @@ $$
 
 $$
 \varphi_c(x,t)
-      \;=\;
-      \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512. \tag{90}
+ \;=\;
+ \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512. \tag{90}
 $$
 
 ---
@@ -976,18 +976,18 @@ $$
 
 $$
 \begin{aligned}
-    U(1)\colon\;\;
-    B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
-    \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
-    SU(2)\colon\;\;
-    J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
-    \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
-    SU(3)\colon\;\;
-    \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
-    \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
-    g_{00}\colon\;\;
-    g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
-  \end{aligned} \tag{91}
+ U(1)\colon\;\;
+ B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
+ \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
+ SU(2)\colon\;\;
+ J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
+ \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
+ SU(3)\colon\;\;
+ \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
+ \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
+ g_{00}\colon\;\;
+ g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
+ \end{aligned} \tag{91}
 $$
 
 ---
@@ -996,10 +996,10 @@ $$
 
 $$
 \omega_{\max}\cdot dh = c_0
-    \iff
-    \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
-    \quad
-    \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1. \tag{92}
+ \iff
+ \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
+ \quad
+ \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1. \tag{92}
 $$
 
 ---
@@ -1008,10 +1008,10 @@ $$
 
 $$
 1_{\mathrm{core}} = 1 = \dim U(1),
-      \quad
-      \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
-      \quad
-      |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3). \tag{93}
+ \quad
+ \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
+ \quad
+ |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3). \tag{93}
 $$
 
 ---
@@ -1020,8 +1020,8 @@ $$
 
 $$
 \frac{\partial g_{\mathrm{eff}}(N)}{\partial\ln N} \;\ne\; 0
-      \quad\Longrightarrow\quad
-      \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0, \tag{94}
+ \quad\Longrightarrow\quad
+ \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0, \tag{94}
 $$
 
 ---
@@ -1048,7 +1048,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{97}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{97}
 $$
 
 ---
@@ -1057,8 +1057,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{98}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{98}
 $$
 
 ---
@@ -1071,13 +1071,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -1085,7 +1085,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{100}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{100}
 $$
 
 ---
@@ -1118,7 +1118,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{104}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{104}
 $$
 
 ---

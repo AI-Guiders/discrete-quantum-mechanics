@@ -42,8 +42,8 @@ NAMED_CONSTRUCT_RE = re.compile(
 # 3. Theorem / lemma / proposition / corollary optional title `[...]`
 THEOREM_HEADER_RE = re.compile(r"\\begin\{(?:theorem|lemma|proposition|corollary)\}\[([^\]]+)\]")
 
-# 4. Inline \texttt{...} identifiers and .lean file paths
-INLINE_CODE_RE = re.compile(r"\\texttt\{([a-zA-Z0-9_\\/.]+)\}")
+# 4. Inline \texttt{...} identifiers and .lean file paths (including those split with \allowbreak)
+INLINE_CODE_RE = re.compile(r"\\texttt\{([a-zA-Z0-9_\\/. \t]+)\}")
 
 # 5. Inline math $...$ (single dollar, not $$...$$)
 INLINE_MATH_RE = re.compile(r"(?<!\$)\$(?!\$)([^$\n]+)\$(?!\$)")

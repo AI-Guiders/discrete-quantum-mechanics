@@ -12,9 +12,9 @@ $$
 
 *где:*
 
-- $d$ — пространственная размерность решётки (3) `[1, безразм.]`
+-   $d$ — пространственная размерность решётки (3) `[1, безразм.]`
 
-- $\Delta\varphi_{\mathrm{disc}}$ — целочисленный порог квантования (41) `[1, шаг фазы]`
+-   $\Delta\varphi_{\mathrm{disc}}$ — целочисленный порог квантования (41) `[1, шаг фазы]`
 
 ---
 
@@ -34,9 +34,9 @@ $$
 
 *где:*
 
-- $c_0$ — тактовая скорость связи вдоль диагонального ребра кубооктаэдра `[м/с]`
+-   $c_0$ — тактовая скорость связи вдоль диагонального ребра кубооктаэдра `[м/с]`
 
-- $c$ — скорость света вдоль координатных осей `[м/с]`
+-   $c$ — скорость света вдоль координатных осей `[м/с]`
 
 ---
 
@@ -70,7 +70,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{7}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{7}
 $$
 
 ---
@@ -79,8 +79,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{8}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{8}
 $$
 
 ---
@@ -93,13 +93,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -107,7 +107,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{10}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{10}
 $$
 
 ---
@@ -140,7 +140,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{14}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{14}
 $$
 
 ---

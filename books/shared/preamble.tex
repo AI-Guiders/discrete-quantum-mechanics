@@ -155,8 +155,14 @@
 
 \renewcommand{\proofname}{Доказательство}
 
-% --- Leanblueprint macros (silent in PDF print mode; active in plasTeX web blueprint) ---
-\providecommand{\lean}[1]{}
+% --- Leanblueprint macros (formatted as a neat footnote in PDF print mode; active in plasTeX web blueprint) ---
+\newcommand{\lean}[1]{%
+  \begingroup
+  \StrSubstitute{#1}{_}{\_\allowbreak}[\leanpretty]%
+  \StrSubstitute{\leanpretty}{,}{, \allowbreak}[\leanpretty]%
+  \footnote{\scriptsize\textbf{Формальная верификация в Lean~4:} \texttt{\leanpretty}.}%
+  \endgroup
+}
 \providecommand{\discussion}[1]{}
 \providecommand{\leanok}{}
 \providecommand{\mathlibok}{}
@@ -179,6 +185,7 @@
 }
 
 \usepackage[nomain]{glossaries-extra}
+\glsnoexpandfields
 
 \newglossary{notationM}{nmm}{ntm}{}
 \newglossary{notationT}{ntt}{ntt}{}
@@ -186,6 +193,12 @@
 
 \input{glossary/notation-setup.tex}
 \input{glossary/formula-setup.tex}
+\input{glossary/notation-macros.tex}
+
+\DeclareRobustCommand{\PlanckCell}{\caPlanckCell}
+\DeclareMathOperator{\Arg}{Arg}
+\DeclareMathOperator{\atan}{atan}
+\DeclareMathOperator{\wrap}{wrap}
 
 \input{glossary/notation-entries.tex}
 \input{glossary/formula-entries.tex}
@@ -193,16 +206,6 @@
 \makenoidxglossaries
 
 \input{glossary/notation-tooltips.tex}
-
-\input{glossary/notation-macros.tex}
-
-\DeclareRobustCommand{\PlanckCell}{\caPlanckCell}
-
-\DeclareMathOperator{\Arg}{Arg}
-
-\DeclareMathOperator{\atan}{atan}
-
-\DeclareMathOperator{\wrap}{wrap}
 
 % Тупик — врезка для показанного провала: что предполагали → что сломалось →
 % чем проверили → что осталось. Правило книги: провал приводится с числом и следом;

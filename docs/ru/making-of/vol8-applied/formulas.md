@@ -7,8 +7,8 @@
 **[(1)](ch01.md#eq:applied-cuboctahedron-shell)** · Ch. 1 · `eq:applied-cuboctahedron-shell`
 
 $$
-O_2(3) \;=\; \bigl\{\mathbf{e} = (e_z, e_y, e_x)\in\{-1,0,+1\}^3 : |e_z| + |e_y| + |e_x| = 2\bigr\},
-  \qquad |O_2(3)| = 12,\quad -O_2(3) = O_2(3). \tag{1}
+O_2(3) \;=\; \bigl\{\mathbf{e} = (e_z, e_y, e_x)\in\{-1,0,+1\}^3: |e_z| + |e_y| + |e_x| = 2\bigr\},
+ \qquad |O_2(3)| = 12,\quad -O_2(3) = O_2(3). \tag{1}
 $$
 
 ---
@@ -17,8 +17,8 @@ $$
 
 $$
 E_L^{\mathsf{T}}E_L \;=\; \sum_{\mathbf{e}\in O_2(L)} \mathbf{e}\,\mathbf{e}^{\mathsf{T}} \;=\; 8L^2\,I_3 \;=\; |\triangle(3)|\,L^2\,I_3,
-    \qquad
-    \sum_{\mathbf{e}\in O_2(L)} \frac{\mathbf{e}\,\mathbf{e}^{\mathsf{T}}}{\|\mathbf{e}\|_2^2} \;=\; 4\,I_3 \;=\; d_{\mathrm{in}}(\square)\,I_3, \tag{2}
+ \qquad
+ \sum_{\mathbf{e}\in O_2(L)} \frac{\mathbf{e}\,\mathbf{e}^{\mathsf{T}}}{\|\mathbf{e}\|_2^2} \;=\; 4\,I_3 \;=\; d_{\mathrm{in}}(\square)\,I_3, \tag{2}
 $$
 
 ---
@@ -37,18 +37,18 @@ $$
 
 $$
 D_{\mathrm{raw}}(\mathbf{x}) \;=\; \zeta_{\mathrm{real}}(\mathbf{x}) + 128\,\mu(\mathbf{x})^2 + \varepsilon(3),
-  \qquad
-  D(\mathbf{x}) \;=\; \begin{cases}
-    D_{\mathrm{raw}}(\mathbf{x}), & \text{если } D_{\mathrm{raw}}(\mathbf{x}) > 0,\\
-    \varepsilon(3) = 8\,192, & \text{если } D_{\mathrm{raw}}(\mathbf{x}) \le 0,
-  \end{cases} \tag{4}
+ \qquad
+ D(\mathbf{x}) \;=\; \begin{cases}
+ D_{\mathrm{raw}}(\mathbf{x}), & \text{если } D_{\mathrm{raw}}(\mathbf{x}) > 0,\\
+ \varepsilon(3) = 8\,192, & \text{если } D_{\mathrm{raw}}(\mathbf{x}) \le 0,
+ \end{cases} \tag{4}
 $$
 
 *где:*
 
-- $\varepsilon(3)$ — защитный вакуумный пол знаменателя импеданса (8192) `[1, безразм.]`
+-   $\varepsilon(3)$ — защитный вакуумный пол знаменателя импеданса (8192) `[1, безразм.]`
 
-- $Q_\square$ — четверть-период фазового кольца (128) `[1, шаг фазы]`
+-   $Q_\square$ — четверть-период фазового кольца (128) `[1, шаг фазы]`
 
 ---
 
@@ -72,11 +72,11 @@ $$
 
 $$
 \begin{aligned}
-    \left\lfloor\frac{D_{\mathrm{thermal}}(13)}{\varepsilon(3)}\right\rfloor &= \left\lfloor\frac{206\,260}{8\,192}\right\rfloor = 25, \\
-    \frac{D_{\mathrm{thermal}}(64)}{\varepsilon(3)} &= \frac{4\,808\,704}{8\,192} = 587,
-    \qquad
-    \frac{D_{\max}(64)}{\varepsilon(3)} = \frac{6\,823\,936}{8\,192} = 833.
-  \end{aligned} \tag{7}
+ \left\lfloor\frac{D_{\mathrm{thermal}}(13)}{\varepsilon(3)}\right\rfloor &= \left\lfloor\frac{206\,260}{8\,192}\right\rfloor = 25, \\
+ \frac{D_{\mathrm{thermal}}(64)}{\varepsilon(3)} &= \frac{4\,808\,704}{8\,192} = 587,
+ \qquad
+ \frac{D_{\max}(64)}{\varepsilon(3)} = \frac{6\,823\,936}{8\,192} = 833.
+ \end{aligned} \tag{7}
 $$
 
 ---
@@ -99,9 +99,9 @@ $$
 
 *где:*
 
-- $D_1$ — матричный кограничный оператор ротора на четырёхугольной грани `[1, безразм.]`
+-   $D_1$ — матричный кограничный оператор ротора на четырёхугольной грани `[1, безразм.]`
 
-- $N_{\mathrm{ring}}$ — полный период фазового кольца (квант потока 512) `[1, шаг фазы]`
+-   $N_{\mathrm{ring}}$ — полный период фазового кольца (квант потока 512) `[1, шаг фазы]`
 
 ---
 
@@ -127,8 +127,8 @@ $$
 
 $$
 D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + 128\,\mu_{\mathbf{x}}^2 + 128\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}|}_{\delta K(\mathbf{x})},
-  \qquad
-  D_{\mathrm{dark}}(\mathbf{x}) \;\equiv\; 0. \tag{12}
+ \qquad
+ D_{\mathrm{dark}}(\mathbf{x}) \;\equiv\; 0. \tag{12}
 $$
 
 ---
@@ -140,9 +140,9 @@ $$
 $$
 \begin{aligned}
 \mathcal{E}_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,\mathcal{C}_3(d\varphi), &
-  \delta K_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,|\mathrm{wrap}_{512}(d\varphi)|, \\
+ \delta K_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,|\mathrm{wrap}_{512}(d\varphi)|, \\
 \mathcal{J}_{\mathrm{rxn}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,\mathcal{S}_3(d\varphi), &
-  \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) &\;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}.
+ \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) &\;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}.
 \end{aligned} \tag{13}
 $$
 
@@ -152,8 +152,8 @@ $$
 
 $$
 \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \;=\; 128\,b\,\mu_x\mu_y,
-    \qquad
-    |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi)| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi)| \;=\; 128. \tag{14}
+ \qquad
+ |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi)| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi)| \;=\; 128. \tag{14}
 $$
 
 ---
@@ -180,7 +180,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{17}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{17}
 $$
 
 ---
@@ -189,8 +189,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{18}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{18}
 $$
 
 ---
@@ -203,13 +203,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -217,7 +217,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{20}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{20}
 $$
 
 ---
@@ -250,7 +250,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{24}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{24}
 $$
 
 ---

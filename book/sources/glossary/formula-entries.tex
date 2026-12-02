@@ -1,0 +1,69 @@
+% Единый SSOT-реестр фундаментальных формул серии с экспликацией величин и размерностями.
+% Используется через \useformula{<id>} (уравнение + блок «где:») или \wherelegend{...} под уравнением.
+
+\newformulaentry{catalan-self-closure}{f-01}{Уравнение самозамкнутости носителя и размерность пространства}{
+  1 + 2^d \;=\; d^2 \;=\; \dim_{\mathbb{Q}} M_d(\mathbb{Q}) \qquad\Longleftrightarrow\qquad d \;=\; 3
+}{
+  \whereitem{d \in \mathbb{N}}{пространственная размерность решётки}{1, безразм.}
+  \whereitem{1}{состояние собственной занятости центра неделимой ячейки}{1, бит}
+  \whereitem{2^d}{число знаковых комбинаций ветвления по $d$ пространственным осям}{1, состояний}
+  \whereitem{M_d(\mathbb{Q})}{полная матричная алгебра операторов перехода порядка $d\times d$}{1, безразм.}
+}
+
+\newformulaentry{cuboctahedron-isotropy-matrix}{f-02}{Матричное тождество сферической изотропии кубооктаэдра}{
+  E^{\mathsf{T}}E \;=\; \sum_{\mathbf{e}\in O_2(3)} \mathbf{e}\,\mathbf{e}^{\mathsf{T}} \;=\; 8\,I_3 \;=\; |{\triangle}(3)|\,I_3
+}{
+  \whereitem{E \in M_{12\times 3}(\mathbb{Z})}{матрица двенадцати направляющих векторов кубооктаэдра $O_2(3)$}{1, шаг решётки}
+  \whereitem{\mathbf{e} \in O_2(3)}{единичный диагональный вектор смещения ($\|\mathbf{e}\|_2 = \sqrt{2}$)}{1, шаг решётки}
+  \whereitem{I_3 \in M_3(\mathbb{Z})}{единичная матрица порядка $3\times 3$}{1, безразм.}
+  \whereitem{|{\triangle}(3)| = 8}{число треугольных граней кубооктаэдра}{1, граней}
+}
+
+\newformulaentry{verlet-symplectic-step}{f-03}{Симплектический двухтактовый закон эволюции фазы Верле}{
+  \begin{pmatrix} \varphi(t+1) \\ \varphi(t) \end{pmatrix}
+  \;\equiv\;
+  \begin{pmatrix} 2 & -1 \\ 1 & 0 \end{pmatrix}
+  \begin{pmatrix} \varphi(t) \\ \varphi(t-1) \end{pmatrix}
+  +
+  \begin{pmatrix} \Phi_{\mathrm{gate}}(\mathbf{x},t) \\ 0 \end{pmatrix}
+  \pmod{512}
+}{
+  \whereitem{\varphi(t) \in \mathbb{Z}_{512}}{дискретная фаза ячейки на такте $t$}{1, тик кольца}
+  \whereitem{\Phi_{\mathrm{gate}}(\mathbf{x},t) \in [-256, 256]}{результирующий фазовый импульс порогового затвора за такт}{1, тик кольца}
+  \whereitem{512 = 2^9}{полный период однооборотного 9-битного фазового кольца $\mathbb{Z}_{512}$}{1, тиков}
+}
+
+\newformulaentry{rotator-wronskian-matrix}{f-04}{Матричный разностный вронскиан кусочно-линейного ротатора}{
+  \mathcal{W}_3(\varphi)
+  \;=\; \det\bigl[\mathbf{u}_3(\varphi),\,\mathbf{u}_3(\varphi+1)\bigr]
+  \;=\; \mathbf{u}_3(\varphi)^{\mathsf{T}} J\,\Delta\mathbf{u}_3(\varphi)
+  \;\equiv\; 128 \;=\; Q_\square(3)
+}{
+  \whereitem{\mathbf{u}_3(\varphi) = (\mathcal{C}_3(\varphi), \mathcal{S}_3(\varphi))^{\mathsf{T}}}{двумерный целочисленный вектор проекций ротатора на $\mathbb{Z}_{512}$}{1, тик}
+  \whereitem{J = \begin{psmallmatrix} 0 & 1 \\ -1 & 0 \end{psmallmatrix}}{симплектическая матрица поворота на четверть периода в $\mathrm{SL}_2(\mathbb{Z})$}{1, безразм.}
+  \whereitem{\Delta\mathbf{u}_3(\varphi) = \mathbf{u}_3(\varphi+1) - \mathbf{u}_3(\varphi)}{первая разность вектора состояния за один фазовый шаг}{1, тик}
+  \whereitem{Q_\square(3) = 128}{четверть периода кольца $\mathbb{Z}_{512}$ (сторона $L^1$-квадранта)}{1, тиков}
+}
+
+\newformulaentry{discrete-maxwell-cohomology}{f-05}{Матричные уравнения Максвелла и квантование вихревого потока Черна}{
+  D_0\boldsymbol{\varphi} \;=\; 512\,\mathbf{q} + \mathbf{r},
+  \qquad
+  D_1\mathbf{r} \;=\; -512\,D_1\mathbf{q} \;=\; -512\,\mathbf{w},
+  \qquad
+  D_2\mathbf{w} \;=\; \mathbf{0}
+}{
+  \whereitem{\boldsymbol{\varphi} \in \mathbb{Z}_{512}^V}{вектор узловых фаз на вершинах клеточного комплекса}{1, тик}
+  \whereitem{D_0, D_1, D_2}{матрицы инцидентности кограничных операторов ($D_1 D_0 = 0,\ D_2 D_1 = 0$)}{1, безразм.}
+  \whereitem{\mathbf{r} \in (-256, 256]^E}{вектор главных остатков разности фаз на рёбрах (волновая связность)}{1, тик}
+  \whereitem{\mathbf{q} \in \mathbb{Z}^E}{вектор неполных частных переброса ветви Паули через $\pm 256$}{1, витков}
+  \whereitem{\mathbf{w} = D_1\mathbf{q} \in \mathbb{Z}^F}{вектор целочисленных вихревых зарядов Черна на плакетах}{1, квантов потока}
+}
+
+\newformulaentry{alpha-fine-structure-qsqrt2}{f-06}{Замкнутая алгебраическая формула постоянной тонкой структуры в $\mathbb{Q}(\sqrt{2})$}{
+  \alpha_{\mathrm{fs}}^{-1}(3)
+  \;=\; \frac{17\,351\,739\,044 - 679\sqrt{2}}{131\,726 + 89\,441\,954\sqrt{2}}
+  \;=\; 137{,}035\,999\,187\dots
+}{
+  \whereitem{\alpha_{\mathrm{fs}}^{-1}(3)}{обратная постоянная тонкой структуры электромагнитного взаимодействия}{1, безразм.}
+  \whereitem{\sqrt{2} = c_0 / c}{евклидова длина ребра кубооктаэдра $O_2(3)$ и отношение скоростей}{1, безразм.}
+}

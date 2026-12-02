@@ -1,0 +1,156 @@
+\chapter{Критические эксперименты и фальсификация химического тома}
+
+\label{ch:chem-critical-experiments}
+
+\begin{labseries}{Серия CE-CH: оболочки \gls{symb:auto:md867a26c}, ковалентные радиусы и фазовые переходы воды}{sec:lab-series-ce-ch}
+\begin{labrecord}{CE-CH-01 · Потенциалы ионизации, шаг \gls{symb:auto:mb4720cfb} и термодинамика воды из \gls{symb:auto:m4c4489bc}}{lab:ce-ch-01}
+\label{exp:cech01}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Позволяют ли четыре геометрических канала однотактового кубооктаэдра (\gls{symb:auto:m7b82a620}) и кластерное число \gls{symb:auto:mcc9da46f} вывести без вариационных интегралов Хартри--Фока и эмпирических правил Слейтера первые потенциалы ионизации \gls{symb:auto:m3c249cb3} элементов \gls{symb:auto:md867a26c} (\cref{sec:chem-second-period-screening}), ковалентные радиусы \gls{symb:auto:mac73222d} (\cref{sec:chem-covalent-radii}), валентные углы гидридов (\gls{symb:auto:m491a2a25}) и точки фазовых переходов воды из единого кванта водородной связи \gls{symb:auto:m41d0f4f4} (\cref{sec:chem-hbond-quantum})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Точность воспроизведения \gls{symb:auto:m3c249cb3} для всех 10 элементов первых двух периодов относительно справочника NIST, включая изоэнергетический резонанс \gls{symb:auto:m995e76b1} при \gls{symb:auto:m83a9f91a}.
+\item Точную соизмеримость длины пептидной связи \gls{symb:auto:mb1178717}, дискретный сдвиг косинуса тетраэдрического угла \gls{symb:auto:mb042aaed} (\gls{symb:auto:meecf08d0}) и совпадение кумулятивных объёмов шаров кубооктаэдра \gls{symb:auto:me7d2293d} с магическими числами свободных кластеров \gls{symb:auto:mb98bb66d} и \gls{symb:auto:m21d4a442} в вакууме (\cref{cor:chem-so3-vs-oh-bound}).
+\item Согласие теплоты плавления льда \gls{symb:auto:m1be02e89}, температур \gls{symb:auto:mae64ef24}, \gls{symb:auto:m23962311}, \gls{symb:auto:ma7e84dc9} и отношения БКШ \gls{symb:auto:md3c38869} со справочными данными.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Все перечисленные атомные и термодинамические величины определяются безразмерными отношениями кубооктаэдра поверх пары \gls{symb:auto:m6fc48d1e} с относительным расхождением \gls{symb:auto:m109389de} и показателем \gls{symb:auto:m9af686e4}.
+
+\textbf{Наблюдаемые.}
+\gls{symb:auto:m838ce852}, \gls{symb:auto:m8ffc727e}, \gls{symb:auto:mb4720cfb}, \gls{symb:auto:ma904bca3}, \gls{symb:auto:m4c4489bc}, \gls{symb:auto:m7367068c}, \gls{symb:auto:m1a4c3659} и \gls{symb:auto:m12ae5aa8} (табл.~\ref{tab:exp-ce-ch-01}).
+
+\textbf{Критерий согласия с теорией.}
+Максимальная относительная погрешность по ряду \gls{symb:auto:md867a26c} ниже 1\%; \gls{symb:auto:m9af686e4} для параметров воды и водородной связи (тип~B).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:chem-scale-cancellation} при переходе от планковской ячейки к атомному этажу \gls{symb:auto:m9942cd25} шаг~\gls{symb:ellP} сокращается во всех геометрических и угловых отношениях.
+Делитель водородной связи равен \gls{symb:auto:m7662cb35}, откуда \gls{symb:auto:m41d0f4f4} и \gls{symb:auto:mc4f7fb46}.
+
+\textbf{Проверка размерностей.}
+Проверим размерности всех проверяемых формул в системе СИ (\gls{symb:auto:m23c7c029}):
+\begin{align*}
+ [IE_1(Z)] &= [E_{\mathrm{HB}}] = [BE_H] = \mathrm{M\,L^2\,T^{-2}}\ (\mathrm{Дж}),\qquad
+ [\Delta H_{\mathrm{fus}}] = [N_A\,E_{\mathrm{HB}}] = \mathrm{M\,L^2\,T^{-2}\,mol^{-1}},\\
+ [r_{\mathrm{cov}}(Z)] &= [\caKappaGeom\,a_0] = \mathrm{L}\ (\text{\normalfont\AA}),\qquad
+ [\cos\theta] = 1,\qquad
+ [T_{\mathrm{melt,boil,crit}}] = \left[\frac{E_{\mathrm{HB}}}{k_{\mathrm{B}}}\right] = \mathrm{K}.
+\end{align*}
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{python verify\_genome\_printer.py} (модуль \texttt{chemistry.py} в репозитории \texttt{genome-printer}) и \texttt{python verify\_principles.py --suite sm}.
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Вычислить \gls{symb:auto:m3c249cb3} для \gls{symb:auto:md867a26c} и сравнить с таблицей NIST (\cref{tab:chem-ie-z1-10}).
+\item Вычислить \gls{symb:auto:mb4720cfb}, \gls{symb:auto:ma904bca3} и термодинамические точки воды из \gls{symb:auto:m41d0f4f4}.
+\item Свести контрольные наблюдаемые и их показатели~\gls{symb:auto:m6236e45d} в табл.~\ref{tab:exp-ce-ch-01}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Сверка атомно-молекулярных инвариантов, кластеров и фазовых переходов воды с данными NIST (CE-CH-01)}
+\label{tab:exp-ce-ch-01}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Величина & Формула ДКМ & Модель & Справочник / опыт & Откл. \\
+\midrule
+$IE_1(\text{C})$, эВ ($Z=6$) & $\frac{1}{4}(25/16 + 10/39)^2 BE_H$ & $11{,}253$ & $11{,}260$ & $-0{,}06\%$ \\
+$IE_1(\text{O})$, эВ ($Z=8$) & $\frac{1}{4}(8 - |\square|)^2 BE_H = BE_H$ & $13{,}606$ & $13{,}618$ & $-0{,}09\%$ \\
+$R(\text{C--N})$, \text{\normalfont\AA} & $r_{\mathrm{cov}}(6)+r_{\mathrm{cov}}(7) = 4\caKappaGeom a_0$ & $1{,}497$ & $1{,}471 \pm 0{,}015$ & $+1{,}7\%$ \\
+$\theta(\text{H}_2\text{O})$, град ($\cos\theta$) & $\arccos(-1/d_{\mathrm{in}}(\square)) = \arccos(-1/4)$ & $104{,}48^\circ$ & $104{,}45^\circ \pm 0{,}05^\circ$ & $+0{,}03^\circ$ \\
+Пики кластеров $\text{Xe}_N, \text{Au}_N$ & $N_{\mathrm{ball}}(1,2,3) = \sum_{m=0}^k(10m^2+2)$ & $13,\ 55,\ 147$ & $13,\ 55,\ 147$ (масс-спектр) & $0$ \\
+Правило $18e$ комплексов $3d$ & $\geomNeighborTwelve + |\square| = 12 + 6$ & $18$ & $18$ (\texttt{Cr(CO)6, Fe(CO)5}) & $0$ \\
+$E_{\mathrm{HB}}$, $\SiFrac{кДж}{моль}$ & $N_A BE_H / (2^{\mathrm{frac\_bits}}-1) = N_A BE_H/63$ & $20{,}84$ & $20{,}7 \pm 0{,}3$ & $+0{,}68\%$ \\
+$\Delta H_{\mathrm{fus}}(\text{H}_2\text{O})$, $\SiFrac{кДж}{моль}$ & $\frac{d-1}{d_{\mathrm{soft}}}N_A E_{\mathrm{HB}} = \frac{2}{7}N_A E_{\mathrm{HB}}$ & $5{,}954$ & $6{,}009$ & $-0{,}92\%$ \\
+$T_{\mathrm{boil}}(\text{H}_2\text{O})$, К & $\frac{d_{\mathrm{in}}(\square)}{d^3}T_{\mathrm{HB}} = \frac{4}{27}T_{\mathrm{HB}}$ & $371{,}3$ & $373{,}15$ & $-0{,}50\%$ \\
+$T_{\mathrm{crit}}(\text{H}_2\text{O})$, К & $\frac{\vevHierarchySteps}{d_{\mathrm{in}}(\square)\vevHierarchySteps-1}T_{\mathrm{HB}} = \frac{8}{31}T_{\mathrm{HB}}$ & $646{,}7$ & $647{,}10$ & $-0{,}06\%$ \\
+Щель БКШ $2\Delta_0/(k_{\mathrm{B}}T_c)$ & $\frac{d_{\mathrm{soft}}}{2}\frac{\hat M}{\hat M-1} = \frac{7}{2}\cdot\frac{97}{96}$ & $3{,}536$ & $3{,}528$ & $+0{,}24\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Все независимые проверки (от электронных оболочек углерода и кислорода, магических чисел кластеров \gls{symb:auto:m2cfbfd4f} --- инвариантных относительно изометрической деформации кубооктаэдра в икосаэдр Маккея --- и 18-электронного правила \gls{symb:auto:m230ac78a} до критической точки воды и куперовской щели) укладываются в полосу \gls{symb:auto:m109389de} без единого подгоночного коэффициента (тип~B).
+
+\textbf{Вывод.}
+Химическая связь, геометрия гибридизации \gls{symb:auto:m57424368} и термодинамика водородной сетки воды однозначно продиктованы геометрией кубооктаэдра~\latGCKshort.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-ch-01}.
+\end{labrecord}
+
+\begin{labrecord}{CE-CH-02 · Периодическая система до \gls{symb:auto:m62d3b46f} и \gls{symb:auto:m76ada1fa}, дискретный закон Гаусса и графовый оператор Дирака без сингулярности при \gls{symb:auto:m6decd06b}}{lab:ce-ch-02}
+\label{exp:cech02}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Позволяют ли четыре канала кубооктаэдра \gls{symb:auto:m332a26ca}, дискретная теорема Гаусса \gls{symb:auto:m1ae0a703} и целочисленные инварианты регистра ячейки (\gls{symb:auto:m5661cf93}, \gls{symb:auto:m06d280f2}, \gls{symb:auto:m7081b70e}, \gls{symb:auto:m7cfdb483}) вывести длины всех семи периодов таблицы Менделеева, все семь ядерных магических чисел \gls{symb:auto:ma43059e1}, тождество терминального стабильного ядра \gls{symb:auto:m62d3b46f}, нейтронный центр острова стабильности \gls{symb:auto:mf158c4c7} и регулярность \gls{symb:auto:m0d3af63f}-оболочки при \gls{symb:auto:m6decd06b} в дискретном графовом операторе Дирака \gls{symb:auto:mcf7c4549} (\cref{thm:chem-electron-and-periodic-table,cor:chem-period8-and-supercritical-limits,thm:chem-fcc-graph-dirac-operator})?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Совпадение длин периодов \gls{symb:auto:mef10ba46}, атомных номеров благородных газов \gls{symb:auto:m2d2d7a49}, ядерных магических полиномов \gls{symb:auto:m63c910d4}, \gls{symb:auto:m72b4227e}, тождества \gls{symb:auto:m80bf87c1} (\gls{symb:auto:m62d3b46f}) и \gls{symb:auto:m9fa9dbee}.
+\item Выполнение дискретной теоремы Гаусса для межсферных рёбер \gls{symb:auto:m6624e73d} при всех \gls{symb:auto:mb75119e7} и конечность решёточной гармонической функции Грина в центре: \gls{symb:auto:m2d9e2825} (\gls{symb:auto:mffd429cd}).
+\item Положительность энергии моды первой сферы \gls{symb:auto:m6fbe44d8} в графовом операторе Дирака \gls{symb:auto:mcf7c4549} при пробое центральной моды ядра (\gls{symb:auto:m02f5d048}) через \gls{symb:auto:m0cc17fb0} при \gls{symb:auto:m9b1332ca} и через \gls{symb:auto:m950dc6a1} при переходе \gls{symb:auto:m33333c3f}.
+\end{enumerate}
+
+{\sloppy\textbf{Рабочая гипотеза.}
+\lean{Chem_periodic_and_fcc_dirac}
+Все перечисленные структурные числа периодической системы, ядерных оболочек и графового спектра Дирака воспроизводятся без свободных параметров.\par}
+
+\textbf{Наблюдаемые.}
+\gls{symb:auto:m2f991a2b}, \gls{symb:auto:m08e7ea9c}, \gls{symb:auto:m09d86c57} для \gls{symb:auto:m62d3b46f}, \gls{symb:auto:m6e65e135}, \gls{symb:auto:m1c9da01c}, \gls{symb:auto:m938f29bb}, \gls{symb:auto:m524bb76c} (табл.~\ref{tab:exp-ce-ch-02}).
+
+\textbf{Критерий согласия с теорией.}
+Точное совпадение всех целочисленных инвариантов; отсутствие комплексного ветвления при \gls{symb:auto:m6decd06b} (\gls{symb:auto:m06786f2b}).
+
+\subsubsection*{Теоретическая часть}
+По теореме~\ref{thm:chem-fcc-graph-dirac-operator} исключение нижней компоненты переноса~\gls{symb:auto:maaa910c8} из уравнения \gls{symb:auto:m8c765fce} сводит задачу на собственные значения в щели \gls{symb:auto:m37d11852} к невырожденной трёхчленной последовательности Штурма по координационным сферам \gls{symb:auto:mbc00df5f}.
+
+\textbf{Проверка размерностей.}
+Все атомные и магические числа, решёточная функция Грина \gls{symb:auto:mbc17af3c} и отношения энергий \gls{symb:auto:m6b4c8dee} безразмерны:
+\[
+ \bigl[Z_{\mathrm{noble}}\bigr] = \bigl[M_{\mathrm{magic}}\bigr] = \bigl[G_{\mathrm{FCC}}(k)\bigr] = \left[\frac{E}{m_e c^2}\right] = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm}.\par}
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Вычислить длины периодов, благородные газы, ядерные магические числа \gls{symb:auto:m1f337853} и параметры \gls{symb:auto:m62d3b46f}.
+\item Проверить тождество рёбер Гаусса на сферах~\gls{symb:auto:m8d6b9a82}, вычислить \gls{symb:auto:mbc17af3c} и решить задачу Штурма для \gls{symb:auto:mcf7c4549}.
+\item Свести результаты в табл.~\ref{tab:exp-ce-ch-02}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Верификация периодической системы, ядерных магических оболочек и графового оператора Дирака на \latGCKshort\ (CE-CH-02)}
+\label{tab:exp-ce-ch-02}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Инвариант / наблюдаемая & Формула ДКМ & Модель & Опыт / эталон & Статус \\
+\midrule
+Замыкания $Z_{\mathrm{noble}}(1\ldots 7)$ & $\sum_{m=1}^p 2\lfloor(m+2)/2\rfloor^2$ & $(2,10,18,36,54,86,118)$ & $(2,10,18,36,54,86,118)$ & PASS \\
+Магические числа $k=1\ldots 7$ & $\frac{k(k+1)(k+2)}{3};\ \frac{k(k^2+5)}{3}$ & $(2,8,20,28,50,82,126)$ & $(2,8,20,28,50,82,126)$ & PASS \\
+Ядро $^{208}_{82}\text{Pb}_{126}$ & $2\Delta\varphi_{\mathrm{disc}} + 2N_{\mathrm{HB}} = 2\vevHierarchySteps N_\varphi$ & $82 + 126 = 208$ & $^{208}_{82}\text{Pb}_{126}$ ($T_{1/2}=\infty$) & PASS \\
+Остров стабильности ($k=8$) & $M_{\mathrm{magic}}^{(\mathrm{high})}(8) = 8(64+5)/3$ & $N=184,\ Z\in[114,120]$ & $N=184,\ Z\in[114,120]$ & PASS \\
+Скачок $G_{\mathrm{FCC}}(0)-G_{\mathrm{FCC}}(1)$ & $d / (1^d - 0^d)$ & $3{,}000000$ & $d = 3$ & PASS \\
+Переход $k=0$ через $E=0$ & $E_{\mathrm{core}}^{(k=0)}(81\to 82) < 0$ & $Z=81$ ($E_{82}=-0{,}0455$) & Рубеж $\alpha$-распада $Z>82$ & PASS \\
+Пробой $k=0$ в $E=-1$ & $E_{\mathrm{core}}^{(k=0)}(122\to 123) = -1$ & $Z = 122 \to 123$ & Деление $Z\in[120,126]$ & PASS \\
+Оболочка $1s$ ($k=1$) при $Z=137$ & Собств.\ значение $\mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(137)$ & $+0{,}6331\,m_e c^2$ & Вещественна ($>0$) & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Дискретный графовый оператор Дирака на координационных сферах кубооктаэдра полностью свободен от континуальной сингулярности \gls{symb:auto:mf9bdb832} при \gls{symb:auto:m6decd06b}: электронная \gls{symb:auto:m0d3af63f}-оболочка на первой сфере~\gls{symb:S1} (\gls{symb:auto:mbffe2afa}) сохраняет положительную энергию \gls{symb:auto:m6ffcda7e}, тогда как физический предел таблицы Менделеева определяется пробоем центральной моды самого ядра (\gls{symb:auto:m02f5d048}) при \gls{symb:auto:m9b1332ca} (\gls{symb:auto:m0cc17fb0}, рубеж свинца \gls{symb:auto:m62d3b46f}) и \gls{symb:auto:ma9f4c55c} (\gls{symb:auto:m950dc6a1}, порог спонтанного деления).
+
+\textbf{Вывод.}
+Вся периодическая таблица элементов и границы ядерной устойчивости вытекают из геометрии координационных сфер~\latGCKshort.
+\textbf{Статус записи:} верифицировано автоматическим гейтом.
+\end{labrecord}
+\end{labseries}

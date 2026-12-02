@@ -11,7 +11,7 @@
 \symCapitalPsi^t=\{z(x,t)\}_{x\in\carrierLattice}
 \]
 \[
-  \symCapitalPsi^{t+1}=g(\symCapitalPsi^t),\qquad g=g_{\mathrm{nl}}\circ g_{\mathrm{lin}},
+ \symCapitalPsi^{t+1}=g(\symCapitalPsi^t),\qquad g=g_{\mathrm{nl}}\circ g_{\mathrm{lin}},
 \]
 где \gls{symb:auto:md3bc7d71} --- линейное смешивание по соседям~\gls{symb:auto:m41d5b68c},
 \gls{symb:auto:mfd6cbd0b} --- умножение на фазу \gls{symb:auto:m0e188717}.
@@ -24,7 +24,7 @@
 
 Норма за такт сохраняется,
 \[
-  \sum_x|z|^2=\mathrm{const}.
+ \sum_x|z|^2=\mathrm{const}.
 \]
 Допустимы локальные унитарные преобразования на связях и действительная фаза~\gls{symb:auto:Phi}.
 Нелинейность --- множитель \gls{symb:auto:m6bb4c284}.
@@ -42,7 +42,7 @@
 Разность \gls{symb:auto:m2082d7ea} и функция \gls{symb:auto:mba074085} дают на решётке ложный скачок \gls{symb:auto:m0833718c}.
 Физически значим величина
 \[
-  \zeta=(\textstyle\sum_N z)\cdot z^*,\qquad \Delta\phi=\wrap(\Arg\zeta),
+ \zeta=(\textstyle\sum_N z)\cdot z^*,\qquad \Delta\phi=\wrap(\Arg\zeta),
 \]
 служащая входом насыщающего фазового импульса.
 
@@ -60,7 +60,7 @@
 \label{def:discrete-rotator}
 \gls{symb:auto:mb86d9c83}, \gls{symb:auto:m53bc616e}, \gls{symb:auto:mad9e5060}:
 \[
-  R(\Phi):\ (U,V)\mapsto (U c_\Phi - V s_\Phi,\ U s_\Phi + V c_\Phi)\pmod N,
+ R(\Phi):\ (U,V)\mapsto (U c_\Phi - V s_\Phi,\ U s_\Phi + V c_\Phi)\pmod N,
 \]
 где \gls{symb:auto:m8d55cec0} --- дискретные cos/sin угла по модулю~\gls{symb:Nring}.
 \end{definition}
@@ -76,7 +76,7 @@
 \pfollows
 на спиноре \gls{symb:auto:m99f95a97}
 \[
-  U(2\pi)=-\mathbb{1},\qquad U(4\pi)=+\mathbb{1}.
+ U(2\pi)=-\mathbb{1},\qquad U(4\pi)=+\mathbb{1}.
 \]
 \end{proof}
 
@@ -103,13 +103,13 @@ n=z^\dagger\sigma z/|z|^2
 \begin{enumerate}
 \item схема «лягушка'' второго порядка
 \[
-  Z(x,t+\Delta t)+Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}\rfloor;
+ Z(x,t+\Delta t)+Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}\rfloor;
 \]
 \item действительная и мнимая части голономия из суммы соседей без \gls{symb:auto:mba074085};
 \item насыщающий фазовый импульс
 \[
-  \Phi=\Bigl\lfloor\frac{K_P\zeta_{\mathrm{imag}}}{\zeta_{\mathrm{real}}+|Z|^2+K_P}\Bigr\rfloor,\quad
-  |\Phi|\ge\Delta\phi_{\mathrm{disc}}\ \text{или}\ \Phi=0;
+ \Phi=\Bigl\lfloor\frac{K_P\zeta_{\mathrm{imag}}}{\zeta_{\mathrm{real}}+|Z|^2+K_P}\Bigr\rfloor,\quad
+ |\Phi|\ge\Delta\phi_{\mathrm{disc}}\ \text{или}\ \Phi=0;
 \]
 \item \gls{symb:auto:m73a175c5} на обеих компонентах.
 \end{enumerate}
@@ -120,16 +120,16 @@ n=z^\dagger\sigma z/|z|^2
 \pusing{инварианта \gls{symb:auto:m7fd6712d}}
 обновление первого порядка \gls{symb:auto:m4a2fef49} не сохраняет норму тождественно:
 \[
-  |z'|^2-|z|^2=2\gamma\,\Re(z^*\Delta z)+\gamma^2|\Delta z|^2.
+ |z'|^2-|z|^2=2\gamma\,\Re(z^*\Delta z)+\gamma^2|\Delta z|^2.
 \]
 \pfollows
 нужна схема второго порядка:
 \[
-  Z(x,t+\Delta t)+Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}(x,t)\rfloor.
+ Z(x,t+\Delta t)+Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}(x,t)\rfloor.
 \]
 \ptransform{выражением \gls{symb:auto:mbbf3e73c}}
 \[
-  Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}\rfloor-Z(x,t+\Delta t),
+ Z(x,t-\Delta t)=2Z(x,t)+\lfloor\mathcal{N}\rfloor-Z(x,t+\Delta t),
 \]
 то есть \gls{symb:auto:m975dd5c3}.
 Округление \gls{symb:auto:mef79ff8b} --- работа в \gls{symb:auto:mf13fd84c}.
@@ -139,7 +139,7 @@ n=z^\dagger\sigma z/|z|^2
 Разность \gls{symb:auto:m0c7ea9d8} на решётке скачет на \gls{symb:auto:m0833718c}.
 Фаза шага есть
 \[
-  \zeta=\Bigl(\sum_{y\in N(x)} z(y)\Bigr)\cdot z(x)^*.
+ \zeta=\Bigl(\sum_{y\in N(x)} z(y)\Bigr)\cdot z(x)^*.
 \]
 В удар входят \gls{symb:auto:m93065591} и \gls{symb:auto:m51795385}.
 
@@ -148,17 +148,17 @@ n=z^\dagger\sigma z/|z|^2
 При \gls{symb:auto:m442bd4cb} знаменатель обращается в нуль, и фазовый отклик \gls{symb:auto:Phi} неограничен.
 При больших \gls{symb:auto:m0d4ebef3} рост ограничен добавкой \gls{symb:auto:mbf84ef9e} в знаменателе:
 \[
-  \Phi=\Bigl\lfloor\frac{K_P\,\zeta_{\mathrm{imag}}}{\zeta_{\mathrm{real}}+|Z|^2+K_P}\Bigr\rfloor,
+ \Phi=\Bigl\lfloor\frac{K_P\,\zeta_{\mathrm{imag}}}{\zeta_{\mathrm{real}}+|Z|^2+K_P}\Bigr\rfloor,
 \]
 \[
-  \Phi=0\quad\text{или}\quad |\Phi|\ge\Delta\phi_{\mathrm{disc}}.
+ \Phi=0\quad\text{или}\quad |\Phi|\ge\Delta\phi_{\mathrm{disc}}.
 \]
 
 \smallskip
 \emph{Вращатель.}
 Нелинейность шага есть унитарная фаза на~\gls{symb:auto:m34d374f6}:
 \[
-  \lfloor\mathcal{N}\rfloor=R(\Phi)-Z
+ \lfloor\mathcal{N}\rfloor=R(\Phi)-Z
 \]
 на обеих компонентах (дискретный вращатель, \cref{def:discrete-rotator}).
 \end{proof}
@@ -170,10 +170,10 @@ n=z^\dagger\sigma z/|z|^2
 --- спуск, \cref{thm:cell-bit-budget,sec:descent-phase-disc,sec:coords-dh-dt,rem:phi-omega-Phi}.
 
 \[
-  B_{\hv}=\frac{2\pi}{\ln 2}\approx 9{,}065\ \text{бит},\quad
-  N_{\mathrm{ring}}=2^{\lfloor B_{\hv}\rfloor}=2^{9}=512,\quad
-  N_\phi=\lceil 4\pi\rceil=13,\quad
-  \Delta\phi_{\mathrm{disc}}=41.
+ B_{\hv}=\frac{2\pi}{\ln 2}\approx 9{,}065\ \text{бит},\quad
+ N_{\mathrm{ring}}=2^{\lfloor B_{\hv}\rfloor}=2^{9}=512,\quad
+ N_\phi=\lceil 4\pi\rceil=13,\quad
+ \Delta\phi_{\mathrm{disc}}=41.
 \]
 
 \subsection{Лестница согласованности}
@@ -187,44 +187,44 @@ n=z^\dagger\sigma z/|z|^2
 \emph{CL-1.}
 \pfrom{схемы второго порядка}
 \[
-  Z^++Z^-=2Z+\lfloor\mathcal{N}\rfloor
+ Z^++Z^-=2Z+\lfloor\mathcal{N}\rfloor
 \]
 \pfollows
 \[
-  Z^-=2Z+\lfloor\mathcal{N}\rfloor-Z^+.
+ Z^-=2Z+\lfloor\mathcal{N}\rfloor-Z^+.
 \]
 
 \emph{CL-2.}
 \pusing{шага кольца \gls{symb:auto:m5ce97d45}}
 половина кольца --- угол \gls{symb:auto:pi}:
 \[
-  \frac{2\pi}{N_{\mathrm{ring}}}\cdot\frac{N_{\mathrm{ring}}}{2}=\pi,
-  \qquad
-  R(N_{\mathrm{ring}}/2)\,z=-z.
+ \frac{2\pi}{N_{\mathrm{ring}}}\cdot\frac{N_{\mathrm{ring}}}{2}=\pi,
+ \qquad
+ R(N_{\mathrm{ring}}/2)\,z=-z.
 \]
 
 \emph{CL-3.}
 \[
-  \Phi=0\quad\text{или}\quad |\Phi|\ge\Delta\phi_{\mathrm{disc}}.
+ \Phi=0\quad\text{или}\quad |\Phi|\ge\Delta\phi_{\mathrm{disc}}.
 \]
 
 \emph{CL-4.}
 \[
-  n_E=\Bigl\lfloor\frac{|\Phi|}{\Delta\phi_{\mathrm{disc}}}\Bigr\rfloor,
-  \qquad
-  E=n_E \ladderEnergy.
+ n_E=\Bigl\lfloor\frac{|\Phi|}{\Delta\phi_{\mathrm{disc}}}\Bigr\rfloor,
+ \qquad
+ E=n_E \ladderEnergy.
 \]
 
 \emph{CL-5, CL-6.}
 \begin{align}
-  N_{\mathrm{ring}} &= 2^9=512, \\
-  \Delta\phi_{\mathrm{disc}} &= 41, \\
-  N_\phi &= 13.
+ N_{\mathrm{ring}} &= 2^9=512, \\
+ \Delta\phi_{\mathrm{disc}} &= 41, \\
+ N_\phi &= 13.
 \end{align}
 \[
-  \gcd(41,512)=1,
-  \qquad
-  \gcd(13,512)=1.
+ \gcd(41,512)=1,
+ \qquad
+ \gcd(13,512)=1.
 \]
 \pfrom{\gls{symb:auto:m2f6e3168}}
 кратности 41 пробегают \gls{symb:auto:m83a1c7d0}; умножение на 13 обратимо.
@@ -232,15 +232,15 @@ n=z^\dagger\sigma z/|z|^2
 \emph{CL-7, CL-8.}
 \pfrom{CL-4 и дискретности импульса}
 \begin{align}
-  \Delta E &= n_E \ladderEnergy, \\
-  \Delta p &= n_p \ladderMomentum, \\
-  n_E,n_p &\in \mathbb{Z}.
+ \Delta E &= n_E \ladderEnergy, \\
+ \Delta p &= n_p \ladderMomentum, \\
+ n_E,n_p &\in \mathbb{Z}.
 \end{align}
 На замкнутом шаге
 \[
-  \sum\Delta E=\ladderEnergy\sum n_E,
-  \qquad
-  \sum\Delta p=\ladderMomentum\sum n_p.
+ \sum\Delta E=\ladderEnergy\sum n_E,
+ \qquad
+ \sum\Delta p=\ladderMomentum\sum n_p.
 \]
 \end{proof}
 

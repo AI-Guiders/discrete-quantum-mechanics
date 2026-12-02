@@ -8,15 +8,15 @@
 
 $$
 n_{\mathrm{ticks}}^{\max}(d_{\mathrm{out}})
-  = \left\lceil\frac{ N_{12} }{d_{\mathrm{out}}}\cdot\frac{N_{\mathrm{ring}}/2}{\Delta\varphi_{\mathrm{disc}}}\right\rceil
-  = \left\lceil\frac{12}{d_{\mathrm{out}}}\cdot\frac{256}{41}\right\rceil
-  =
-  \begin{cases}
-    11, & V\ (d_{\mathrm{out}}=7),\\
-    15, & E\ (d_{\mathrm{out}}=5),\\
-    19, & \square\ (d_{\mathrm{out}}=4),\\
-    25, & \triangle\ (d_{\mathrm{out}}=3).
-  \end{cases} \tag{1}
+ = \left\lceil\frac{ N_{12} }{d_{\mathrm{out}}}\cdot\frac{N_{\mathrm{ring}}/2}{\Delta\varphi_{\mathrm{disc}}}\right\rceil
+ = \left\lceil\frac{12}{d_{\mathrm{out}}}\cdot\frac{256}{41}\right\rceil
+ =
+ \begin{cases}
+ 11, & V\ (d_{\mathrm{out}}=7),\\
+ 15, & E\ (d_{\mathrm{out}}=5),\\
+ 19, & \square\ (d_{\mathrm{out}}=4),\\
+ 25, & \triangle\ (d_{\mathrm{out}}=3).
+ \end{cases} \tag{1}
 $$
 
 ---
@@ -27,10 +27,10 @@ $$
 
 $$
 \begin{aligned}
-    \sin^2\theta_{12}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{same}}(V)}{N_\varphi} = \frac{4}{13},\qquad
-    \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi} = \frac{7}{13},\\
-    \sin^2\theta_{13}^{\mathrm{PMNS}} &= \frac{1 + d_{\mathrm{in}}(V)}{N_{\mathrm{shell}}(3)} = \frac{2}{92} = \frac{1}{46}.
-  \end{aligned} \tag{2}
+ \sin^2\theta_{12}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{same}}(V)}{N_\varphi} = \frac{4}{13},\qquad
+ \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi} = \frac{7}{13},\\
+ \sin^2\theta_{13}^{\mathrm{PMNS}} &= \frac{1 + d_{\mathrm{in}}(V)}{N_{\mathrm{shell}}(3)} = \frac{2}{92} = \frac{1}{46}.
+ \end{aligned} \tag{2}
 $$
 
 ---
@@ -39,11 +39,11 @@ $$
 
 $$
 \begin{aligned}
-    \lambda &= \frac{d}{N_\varphi}\!\left(1 - \frac{d-1}{d}\delta_{\mathrm{pack}}\right) = \frac{35}{156},\qquad
-    A = \frac{ N_{12} - 2}{ N_{12} } = \frac{5}{6},\\
-    \bar\rho + i\bar\eta &= \frac{d_{\mathrm{in}}(\square) + i\,\mathrm{mod\_bits}}{2N_\varphi} = \frac{4 + 9i}{26},\qquad
-    \eta_B = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{ N_{\mathrm{hier}} }\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4.
-  \end{aligned} \tag{3}
+ \lambda &= \frac{d}{N_\varphi}\!\left(1 - \frac{d-1}{d}\delta_{\mathrm{pack}}\right) = \frac{35}{156},\qquad
+ A = \frac{ N_{12} - 2}{ N_{12} } = \frac{5}{6},\\
+ \bar\rho + i\bar\eta &= \frac{d_{\mathrm{in}}(\square) + i\,\mathrm{mod\_bits}}{2N_\varphi} = \frac{4 + 9i}{26},\qquad
+ \eta_B = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{ N_{\mathrm{hier}} }\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4.
+ \end{aligned} \tag{3}
 $$
 
 ---
@@ -70,7 +70,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{6}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{6}
 $$
 
 ---
@@ -79,8 +79,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{7}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{7}
 $$
 
 ---
@@ -93,13 +93,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -107,7 +107,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{9}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{9}
 $$
 
 ---
@@ -140,7 +140,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{13}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{13}
 $$
 
 ---

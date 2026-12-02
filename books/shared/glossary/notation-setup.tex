@@ -2,14 +2,30 @@
 
 \input{glossary/notation-units.tex}
 
-\newcommand{\notationentryunit}[1]{\glsentryuseri{#1}}
+\newcommand{\notationentryunit}[1]{%
+  \ifcsdef{NotationAutoUnit@#1}{%
+    \csuse{NotationAutoUnit@#1}%
+  }{%
+    \glsentryuseri{#1}%
+  }%
+}
+
+\newcommand{\newnotationentryAuto}[5]{%
+  \csgdef{NotationAutoName@#1}{#3}%
+  \csgdef{NotationAutoDesc@#1}{#4}%
+  \csgdef{NotationAutoUnit@#1}{#5}%
+}
 
 \newcommand{\newnotationentryM}[5]{%
-  \newglossaryentry{#1}{%
-    type=notationM, sort={#2},
-    name={#3},
-    description={#4},
-    user1={#5}%
+  \IfBeginWith{#1}{symb:auto:}{%
+    \newnotationentryAuto{#1}{#2}{#3}{#4}{#5}%
+  }{%
+    \newglossaryentry{#1}{%
+      type=notationM, sort={#2},
+      name={#3},
+      description={#4},
+      user1={#5}%
+    }%
   }%
 }
 

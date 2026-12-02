@@ -6,18 +6,18 @@
 
 Any three-shaft additive balance under shaft factorization into radii and angular velocities (and cube extraction with three-floor defects):
 \[
-  A \;=\; a_1 a_2 \;=\; \widetilde{A}X^3, \qquad
-  B \;=\; b_1 b_2 \;=\; \widetilde{B}Y^3, \qquad
-  C \;=\; c_1 c_2 \;=\; \widetilde{C}Z^3,
+ A \;=\; a_1 a_2 \;=\; \widetilde{A}X^3, \qquad
+ B \;=\; b_1 b_2 \;=\; \widetilde{B}Y^3, \qquad
+ C \;=\; c_1 c_2 \;=\; \widetilde{C}Z^3,
 \]
 \[
-  S_k \;=\; \widetilde{A}X^k + \widetilde{B}Y^k - \widetilde{C}Z^k \qquad (k \in \{1, 2, 3\})
+ S_k \;=\; \widetilde{A}X^k + \widetilde{B}Y^k - \widetilde{C}Z^k \qquad (k \in \{1, 2, 3\})
 \]
 defines the kinematic orthogonality condition of the radius vector and angular velocity vector:
 \[
-  \mathbf{r} \;=\; (a_1, b_1, c_1)^{\mathsf{T}}, \qquad
-  \boldsymbol{\omega} \;=\; (a_2, b_2, -c_2)^{\mathsf{T}}, \qquad
-  \mathbf{r}^{\mathsf{T}}\boldsymbol{\omega} \;=\; A + B - C \;=\; S_3.
+ \mathbf{r} \;=\; (a_1, b_1, c_1)^{\mathsf{T}}, \qquad
+ \boldsymbol{\omega} \;=\; (a_2, b_2, -c_2)^{\mathsf{T}}, \qquad
+ \mathbf{r}^{\mathsf{T}}\boldsymbol{\omega} \;=\; A + B - C \;=\; S_3.
 \]
 
 \begin{theorem}[Orthogonal Frame \gls{symb:F3frame}, Hankel Matrix \gls{symb:H3hankel}, and Lagrange Interpolation]
@@ -27,71 +27,71 @@ defines the kinematic orthogonality condition of the radius vector and angular v
 \leanok
 For arbitrary integer shaft parameters with shaft weights, full radical skeleton, and B\'ezout linear form given by:
 \[
-  w_x \;=\; \widetilde{A}X, \qquad
-  w_y \;=\; \widetilde{B}Y, \qquad
-  w_z \;=\; \widetilde{C}Z, \qquad
-  R_{\mathrm{full}} \;=\; (\widetilde{A}\widetilde{B}\widetilde{C})(X Y Z), \qquad
-  d_{\mathrm{Bez}} \;=\; w_x v_0 - w_y u_0,
+ w_x \;=\; \widetilde{A}X, \qquad
+ w_y \;=\; \widetilde{B}Y, \qquad
+ w_z \;=\; \widetilde{C}Z, \qquad
+ R_{\mathrm{full}} \;=\; (\widetilde{A}\widetilde{B}\widetilde{C})(X Y Z), \qquad
+ d_{\mathrm{Bez}} \;=\; w_x v_0 - w_y u_0,
 \]
 the following unconditional identities hold:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Lagrange's Identity for the Frame~\gls{symb:F3frame} and Matrix Factorization of the Hankel Matrix~\gls{symb:H3hankel} via the Vandermonde Determinant:}
-  for the pairwise frame minors and the Hankel moment matrix~\gls{symb:H3hankel} in~\gls{symb:M3Z}, which factors as a congruent product with the three-node Vandermonde matrix:
-  \[
-    \mathcal{H}_3 \;=\; \bigl(S_{i+j-1}\bigr)_{i,j=0}^2 \;=\; V^{\mathsf{T}}\operatorname{diag}(\widetilde{A}, \widetilde{B}, -\widetilde{C})\,V \in M_3(\mathbb{Z}),
-  \]
-  we have:
-  \begin{align}
-    M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega})^2 &\equiv \|\mathbf{r}\|_2^2\,\|\boldsymbol{\omega}\|_2^2, \label{eq:math-frame-f3-lagrange} \\
-    (A + B)^2 + S_{AB}^2 &\equiv (A - B)^2 + M_{AB}^2 \;=\; (a_1^2 + b_1^2)(a_2^2 + b_2^2), \label{eq:math-brahmagupta-shafts} \\
-    -\det\mathcal{H}_3 = -\det(V^{\mathsf{T}} D V) &\equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(\det V)^2 \;=\; \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2. \label{eq:math-hankel-vandermonde-det}
-  \end{align}
+ for the pairwise frame minors and the Hankel moment matrix~\gls{symb:H3hankel} in~\gls{symb:M3Z}, which factors as a congruent product with the three-node Vandermonde matrix:
+ \[
+ \mathcal{H}_3 \;=\; \bigl(S_{i+j-1}\bigr)_{i,j=0}^2 \;=\; V^{\mathsf{T}}\operatorname{diag}(\widetilde{A}, \widetilde{B}, -\widetilde{C})\,V \in M_3(\mathbb{Z}),
+ \]
+ we have:
+ \begin{align}
+ M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega})^2 &\equiv \|\mathbf{r}\|_2^2\,\|\boldsymbol{\omega}\|_2^2, \label{eq:math-frame-f3-lagrange} \\
+ (A + B)^2 + S_{AB}^2 &\equiv (A - B)^2 + M_{AB}^2 \;=\; (a_1^2 + b_1^2)(a_2^2 + b_2^2), \label{eq:math-brahmagupta-shafts} \\
+ -\det\mathcal{H}_3 = -\det(V^{\mathsf{T}} D V) &\equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(\det V)^2 \;=\; \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2. \label{eq:math-hankel-vandermonde-det}
+ \end{align}
 \item \textbf{Gauge-Invariant Cubic Wronskian in the Mason--Stothers Theorem and Fourth-Power Determinant:}
-  for the gauge-shifted coefficient family and conjugate quadratic shafts:
-  \[
-    \alpha(t) \;=\; u_0 Z^2 + t w_x, \qquad
-    \beta(t) \;=\; v_0 Z^2 + t w_y, \qquad
-    A^*(t) \;=\; \alpha(t) X^2, \qquad
-    B^*(t) \;=\; \beta(t) Y^2,
-  \]
-  the cubic Wronskian is independent of the gauge parameter and satisfies:
-  \begin{align}
-    w_x\,\beta(t) - w_y\,\alpha(t) &\equiv d_{\mathrm{Bez}}\,Z^2, \label{eq:math-ms-minor-z2} \\
-    W^*(t) := A\,B^*(t) - B\,A^*(t) &\equiv d_{\mathrm{Bez}}\,(X^2 Y^2 Z^2), \label{eq:math-ms-cubic-wronskian} \\
-    d_{\mathrm{Bez}}\,(A B C) &\equiv R_{\mathrm{full}}\,W^*(t), \label{eq:math-volume-wronskian-equiv} \\
-    -\det\mathcal{W}_{\mathrm{MS}} &\equiv d_{\mathrm{Bez}}\,\bigl(X^4 + Y^4 + Z^4\bigr) + \bigl(Y^2 u_0 - X^2 v_0\bigr)\,S_3. \label{eq:math-ms-fourth-power-det}
-  \end{align}
+ for the gauge-shifted coefficient family and conjugate quadratic shafts:
+ \[
+ \alpha(t) \;=\; u_0 Z^2 + t w_x, \qquad
+ \beta(t) \;=\; v_0 Z^2 + t w_y, \qquad
+ A^*(t) \;=\; \alpha(t) X^2, \qquad
+ B^*(t) \;=\; \beta(t) Y^2,
+ \]
+ the cubic Wronskian is independent of the gauge parameter and satisfies:
+ \begin{align}
+ w_x\,\beta(t) - w_y\,\alpha(t) &\equiv d_{\mathrm{Bez}}\,Z^2, \label{eq:math-ms-minor-z2} \\
+ W^*(t):= A\,B^*(t) - B\,A^*(t) &\equiv d_{\mathrm{Bez}}\,(X^2 Y^2 Z^2), \label{eq:math-ms-cubic-wronskian} \\
+ d_{\mathrm{Bez}}\,(A B C) &\equiv R_{\mathrm{full}}\,W^*(t), \label{eq:math-volume-wronskian-equiv} \\
+ -\det\mathcal{W}_{\mathrm{MS}} &\equiv d_{\mathrm{Bez}}\,\bigl(X^4 + Y^4 + Z^4\bigr) + \bigl(Y^2 u_0 - X^2 v_0\bigr)\,S_3. \label{eq:math-ms-fourth-power-det}
+ \end{align}
 \item \textbf{Interpolation Projectors for Inverting the Vandermonde Matrix over the Floor-Defect Vector:}
-  inverting the Vandermonde matrix via Lagrange interpolation expresses all three shafts in terms of the three floor defects and B\'ezout minor defects:
-  \begin{align}
-    C\,(Z - X)(Z - Y) &\equiv Z^2\,\bigl(S_2(X + Y) - S_1 X Y - S_3\bigr), \label{eq:math-vandermonde-proj-c} \\
-    A\,(X - Y)(X - Z) &\equiv X^2\,\bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr), \label{eq:math-vandermonde-proj-a} \\
-    B\,(Y - X)(Y - Z) &\equiv Y^2\,\bigl(S_1 Z X - S_2(Z + X) + S_3\bigr), \label{eq:math-vandermonde-proj-b} \\
-    w_y\,C + (\widetilde{B}^2\widetilde{C})(Y^2 Z)\,\alpha - R_{\mathrm{full}}\,\beta &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Z}, \label{eq:math-three-shaft-collapse-c} \\
-    w_z\,B + (\widetilde{B}\widetilde{C}^2)(Y Z^2)\,\alpha - R_{\mathrm{full}}\,\gamma &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Y}, \label{eq:math-three-shaft-collapse-b} \\
-    w_y w_z\,A - R_{\mathrm{full}}(w_z\beta - w_y\gamma) &\equiv R_{\mathrm{full}}\,d_{\mathrm{Min},X}. \label{eq:math-three-shaft-collapse-a}
-  \end{align}
+ inverting the Vandermonde matrix via Lagrange interpolation expresses all three shafts in terms of the three floor defects and B\'ezout minor defects:
+ \begin{align}
+ C\,(Z - X)(Z - Y) &\equiv Z^2\,\bigl(S_2(X + Y) - S_1 X Y - S_3\bigr), \label{eq:math-vandermonde-proj-c} \\
+ A\,(X - Y)(X - Z) &\equiv X^2\,\bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr), \label{eq:math-vandermonde-proj-a} \\
+ B\,(Y - X)(Y - Z) &\equiv Y^2\,\bigl(S_1 Z X - S_2(Z + X) + S_3\bigr), \label{eq:math-vandermonde-proj-b} \\
+ w_y\,C + (\widetilde{B}^2\widetilde{C})(Y^2 Z)\,\alpha - R_{\mathrm{full}}\,\beta &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Z}, \label{eq:math-three-shaft-collapse-c} \\
+ w_z\,B + (\widetilde{B}\widetilde{C}^2)(Y Z^2)\,\alpha - R_{\mathrm{full}}\,\gamma &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Y}, \label{eq:math-three-shaft-collapse-b} \\
+ w_y w_z\,A - R_{\mathrm{full}}(w_z\beta - w_y\gamma) &\equiv R_{\mathrm{full}}\,d_{\mathrm{Min},X}. \label{eq:math-three-shaft-collapse-a}
+ \end{align}
 \item \textbf{Stereographic Embedding of the Three-Shaft Differential into the Rotator on~\gls{symb:Z4Q}:}
-  for any quarter-period~\gls{symb:Qsquare}, first-quadrant phase angle, mismatch determinant, and B\'ezout linear form:
-  \[
-    \mathcal{C} \;:=\; \mathcal{A} + \mathcal{B}, \qquad
-    I_{\mathrm{rot}} \;=\; \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}, \qquad
-    g \;=\; \mathcal{A}v - \mathcal{B}u, \qquad
-    \Delta_{\mathrm{rot}} \;=\; \mathcal{C}_{\mathrm{rot}}v - \mathcal{S}_{\mathrm{rot}}u,
-  \]
-  the following exact projective decompositions hold:
-  \begin{align}
-    Q\,\mathcal{A} &\equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
-    Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \label{eq:math-rotator-ab-split} \\
-    \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} &\equiv g\,Q, \label{eq:math-rotator-bezout-det}
-  \end{align}
-  and in the principal capture cell the scaled shafts are bracketed in a two-sided integer interval of width equal to the total shaft:
-  \[
-    0 \;\le\; I_{\mathrm{rot}} \;<\; \mathcal{C}
-    \quad\Longrightarrow\quad
-    \mathcal{C}\mathcal{C}_{\mathrm{rot}} - \mathcal{C} \;<\; Q\mathcal{A} \;\le\; \mathcal{C}\mathcal{C}_{\mathrm{rot}}, \qquad
-    \mathcal{C}\mathcal{S}_{\mathrm{rot}} \;\le\; Q\mathcal{B} \;<\; \mathcal{C}\mathcal{S}_{\mathrm{rot}} + \mathcal{C}.
-  \]
+ for any quarter-period~\gls{symb:Qsquare}, first-quadrant phase angle, mismatch determinant, and B\'ezout linear form:
+ \[
+ \mathcal{C} \;:=\; \mathcal{A} + \mathcal{B}, \qquad
+ I_{\mathrm{rot}} \;=\; \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}, \qquad
+ g \;=\; \mathcal{A}v - \mathcal{B}u, \qquad
+ \Delta_{\mathrm{rot}} \;=\; \mathcal{C}_{\mathrm{rot}}v - \mathcal{S}_{\mathrm{rot}}u,
+ \]
+ the following exact projective decompositions hold:
+ \begin{align}
+ Q\,\mathcal{A} &\equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
+ Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \label{eq:math-rotator-ab-split} \\
+ \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} &\equiv g\,Q, \label{eq:math-rotator-bezout-det}
+ \end{align}
+ and in the principal capture cell the scaled shafts are bracketed in a two-sided integer interval of width equal to the total shaft:
+ \[
+ 0 \;\le\; I_{\mathrm{rot}} \;<\; \mathcal{C}
+ \quad\Longrightarrow\quad
+ \mathcal{C}\mathcal{C}_{\mathrm{rot}} - \mathcal{C} \;<\; Q\mathcal{A} \;\le\; \mathcal{C}\mathcal{C}_{\mathrm{rot}}, \qquad
+ \mathcal{C}\mathcal{S}_{\mathrm{rot}} \;\le\; Q\mathcal{B} \;<\; \mathcal{C}\mathcal{S}_{\mathrm{rot}} + \mathcal{C}.
+ \]
 \end{enumerate}
 \end{theorem}
 
@@ -99,7 +99,7 @@ the following unconditional identities hold:
 \leanok
 Identity~\eqref{eq:math-hankel-vandermonde-det} follows from the determinant product theorem in~\gls{symb:M3Z}:
 \[
-  \det\bigl(V^{\mathsf{T}} D V\bigr) \;=\; (\det D)(\det V)^2,
+ \det\bigl(V^{\mathsf{T}} D V\bigr) \;=\; (\det D)(\det V)^2,
 \]
 while the remaining matrix and polynomial identities~\eqref{eq:math-frame-f3-lagrange}--\eqref{eq:math-rotator-bezout-det} follow by direct expansion in the ring of integers~\gls{symb:auto:Z}.
 \end{proof}

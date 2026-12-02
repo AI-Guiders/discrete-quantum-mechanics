@@ -54,12 +54,12 @@
 Тогда:
 \begin{enumerate}[label=(\roman*)]
 \item никакая информация о начальном состоянии не теряется: \gls{symb:auto:m54fd1711} --- биекция,
-      и \gls{symb:auto:md5dba43b} однозначно восстанавливается из \gls{symb:auto:m99c755d1};
+ и \gls{symb:auto:md5dba43b} однозначно восстанавливается из \gls{symb:auto:m99c755d1};
 \item траектория строго периодична: период не превосходит \gls{symb:auto:mfb0f05fb},
-      и возврат Пуанкаре существует для любой начальной конфигурации;
+ и возврат Пуанкаре существует для любой начальной конфигурации;
 \item ни одна величина вида \gls{symb:auto:m33f708ce} не обязана сохраняться:
-      у биекции на конечном множестве нет нетривиальных первых интегралов,
-      кроме метки орбиты.
+ у биекции на конечном множестве нет нетривиальных первых интегралов,
+ кроме метки орбиты.
 \end{enumerate}
 \end{theorem}
 
@@ -135,7 +135,7 @@
 \label{def:ring-square}
 Для дорожек \gls{symb:auto:m5583ab5a} компоненты спинора положим
 \[
-  q(z) := (u^2+v^2)\ \mathrm{mod}\ 2^{b}.
+ q(z):= (u^2+v^2)\ \mathrm{mod}\ 2^{b}.
 \]
 \end{definition}
 
@@ -177,61 +177,61 @@
 расщепляются на действительную (чётную по \gls{symb:auto:m35147183}) и мнимую (нечётную по \gls{symb:auto:m35147183}) части:
 \begin{equation}
 \label{eq:holonomy-split}
-  i\,(\partial_t z)\,z^*
-  \;=\;
-  \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
-  \;+\;
-  i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
-  \;=\;
-  -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr).
+ i\,(\partial_t z)\,z^*
+ \;=\;
+ \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
+ \;+\;
+ i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
+ \;=\;
+ -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr).
 \end{equation}
 Отсюда следуют два ортогональных закона --- для фазы \gls{symb:varphi} и для амплитуды \gls{symb:auto:mu}:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Чётный дефицит голономии задаёт положительную угловую частоту фазы \gls{symb:auto:m318bafff} при фиксированном \gls{symb:auto:mu}:}
-  \begin{equation}
-  \label{eq:even-holonomy-phase}
-  \begin{aligned}
-    -\mu^2\,\partial_t\varphi
-    &\;=\;
-    \mu^2\,\omega(x)
-    \;=\;
-    \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
-    \delta\zeta_{\mathrm{real}}(x)
-    &\;:=\;
-    |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
-    \;=\;
-    \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
-  \end{aligned}
-  \end{equation}
-  Слагаемые противоположных связей \gls{symb:auto:m7d0881d2} и \gls{symb:auto:m007782f8} в \gls{symb:auto:m9e0a2d54}
-  имеют одинаковый знак (\gls{symb:auto:m441212e0}) и не сокращаются
-  на симметричной звезде: именно \gls{symb:auto:m9e0a2d54} задаёт частоту плоской волны,
-  равномерный ход фазы кипящего океана и одевающий ореол вихря на первой координационной сфере \gls{symb:S1}.
+ \begin{equation}
+ \label{eq:even-holonomy-phase}
+ \begin{aligned}
+ -\mu^2\,\partial_t\varphi
+ &\;=\;
+ \mu^2\,\omega(x)
+ \;=\;
+ \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
+ \delta\zeta_{\mathrm{real}}(x)
+ &\;:=\;
+ |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
+ \;=\;
+ \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
+ \end{aligned}
+ \end{equation}
+ Слагаемые противоположных связей \gls{symb:auto:m7d0881d2} и \gls{symb:auto:m007782f8} в \gls{symb:auto:m9e0a2d54}
+ имеют одинаковый знак (\gls{symb:auto:m441212e0}) и не сокращаются
+ на симметричной звезде: именно \gls{symb:auto:m9e0a2d54} задаёт частоту плоской волны,
+ равномерный ход фазы кипящего океана и одевающий ореол вихря на первой координационной сфере \gls{symb:S1}.
 \item \textbf{Нечётная голономия \gls{symb:auto:m51795385} есть дивергенция антисимметричного реберного потока и переносит вес \gls{symb:auto:mf4112594} между соседями:}
-  \begin{equation}
-  \label{eq:odd-holonomy-continuity}
-    \frac{1}{2}\,\partial_t\bigl(\mu^2(x)\bigr)
-    \;=\;
-    -\gamma\,\zeta_{\mathrm{imag}}(x)
-    \;=\;
-    -\sum_{y\in N(x)} J(x\to y)
-    \;=\;
-    -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x),
-  \end{equation}
-  где поток по направленному ребру \gls{symb:auto:m7fdf83ac} равен
-  \begin{equation}
-  \label{eq:edge-flux}
-    J(x\to y) \;:=\; \gamma\,\mu(x)\mu(y)\sin\bigl(\varphi(x)-\varphi(y)\bigr) \;=\; -J(y\to x).
-  \end{equation}
+ \begin{equation}
+ \label{eq:odd-holonomy-continuity}
+ \frac{1}{2}\,\partial_t\bigl(\mu^2(x)\bigr)
+ \;=\;
+ -\gamma\,\zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\sum_{y\in N(x)} J(x\to y)
+ \;=\;
+ -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x),
+ \end{equation}
+ где поток по направленному ребру \gls{symb:auto:m7fdf83ac} равен
+ \begin{equation}
+ \label{eq:edge-flux}
+ J(x\to y) \;:=\; \gamma\,\mu(x)\mu(y)\sin\bigl(\varphi(x)-\varphi(y)\bigr) \;=\; -J(y\to x).
+ \end{equation}
 \item \textbf{Источник тождественно равен нулю:} в силу антисимметрии \gls{symb:auto:m34bd9ba9}
-  на каждом ребре решётки сумма дивергенций по всем узлам равна нулю для любой конфигурации:
-  \begin{equation}
-  \label{eq:zero-global-source}
-    \sum_{x\in\carrierLattice} \zeta_{\mathrm{imag}}(x)
-    \;=\;
-    -\frac{1}{\gamma}\sum_{x\in\carrierLattice}\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
-    \;\equiv\; 0.
-  \end{equation}
+ на каждом ребре решётки сумма дивергенций по всем узлам равна нулю для любой конфигурации:
+ \begin{equation}
+ \label{eq:zero-global-source}
+ \sum_{x\in\carrierLattice} \zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\frac{1}{\gamma}\sum_{x\in\carrierLattice}\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
+ \;\equiv\; 0.
+ \end{equation}
 \end{enumerate}
 \end{theorem}
 
@@ -252,33 +252,33 @@
 выполняет три согласованные функции:
 \begin{enumerate}[label=(\arabic*)]
 \item \textbf{Инерция фазы (почему ядро возбуждается выше порога дискретности, а массивная оболочка преломляет внешние волны):}
-  приращение фазы \gls{symb:auto:Phi} определяется отношением \gls{symb:auto:m5f55ae8d}, где
-  в числителе стоит фазовое натяжение \gls{symb:auto:mfb52bece},
-  а в знаменателе --- полный вес ворот \gls{symb:auto:ma985dcb5}.
-  Для \emph{собственной} фазы вихря на ядре и первой сфере \gls{symb:S1} противоположные соседи находятся
-  в противофазе (\gls{symb:auto:m1b941e14}), поэтому дефицит \gls{symb:auto:m9e0a2d54} максимален
-  (\gls{symb:auto:m8e46f12d} в ядре и \gls{symb:auto:m2ebf329e} на \gls{symb:S1} против \gls{symb:auto:m2a6c95f4} в далёком вакууме)
-  и открывает пороговый затвор (\gls{symb:auto:m0c9671fa} тик, \gls{symb:auto:mf66b12b8}).
-  Напротив, для \emph{внешней пробной волны} с малым градиентом \gls{symb:auto:ma0d9db28},
-  проходящей сквозь одетую оболочку массивного дефекта, знаменатель \gls{symb:auto:m884b2d4d}
-  монотонно растёт при приближении к центру (\gls{symb:auto:m565796bb}),
-  уменьшая угловую скорость набега фазы пробной волны (\gls{symb:auto:m3fd2c878}).
+ приращение фазы \gls{symb:auto:Phi} определяется отношением \gls{symb:auto:m5f55ae8d}, где
+ в числителе стоит фазовое натяжение \gls{symb:auto:mfb52bece},
+ а в знаменателе --- полный вес ворот \gls{symb:auto:ma985dcb5}.
+ Для \emph{собственной} фазы вихря на ядре и первой сфере \gls{symb:S1} противоположные соседи находятся
+ в противофазе (\gls{symb:auto:m1b941e14}), поэтому дефицит \gls{symb:auto:m9e0a2d54} максимален
+ (\gls{symb:auto:m8e46f12d} в ядре и \gls{symb:auto:m2ebf329e} на \gls{symb:S1} против \gls{symb:auto:m2a6c95f4} в далёком вакууме)
+ и открывает пороговый затвор (\gls{symb:auto:m0c9671fa} тик, \gls{symb:auto:mf66b12b8}).
+ Напротив, для \emph{внешней пробной волны} с малым градиентом \gls{symb:auto:ma0d9db28},
+ проходящей сквозь одетую оболочку массивного дефекта, знаменатель \gls{symb:auto:m884b2d4d}
+ монотонно растёт при приближении к центру (\gls{symb:auto:m565796bb}),
+ уменьшая угловую скорость набега фазы пробной волны (\gls{symb:auto:m3fd2c878}).
 \item \textbf{Проводимость связи:} и фазовое натяжение~\eqref{eq:even-holonomy-phase},
-  и реберный поток~\eqref{eq:edge-flux} пропорциональны произведению \gls{symb:auto:mbe510b5d} на концах связи.
+ и реберный поток~\eqref{eq:edge-flux} пропорциональны произведению \gls{symb:auto:mbe510b5d} на концах связи.
 \item \textbf{Перенос веса при столкновениях и стационарность уединённых структур:}
-  на стационарных гармонических конфигурациях (\gls{symb:auto:mb6e601ab}: плоская волна,
-  линейный рамп кипящего океана, радиально-симметричный уединённый вихрь)
-  поток через звезду уравновешен (\gls{symb:auto:m079edace}), поэтому профиль амплитуды \gls{symb:auto:mf1349acf}
-  стоит на месте, пока фаза вращается со скоростью \gls{symb:auto:m16f132cd}.
-  При наложении и столкновении волновых пакетов или вихревых пар (\gls{symb:auto:mbb052f2e}) гармоничность фазы
-  нарушается (\gls{symb:auto:m60a7c799}), и вес \gls{symb:auto:mf4112594} перетекает по рёбрам по закону
-  \begin{equation}
-  \label{eq:discrete-mu-step}
-    q(x,t+1) \;=\; q(x,t) \;-\; \sum_{y\in N(x)} J_{\mathrm{disc}}(x\to y),
-    \qquad
-    J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y),
-  \end{equation}
-  между полом~\Axref{ax:A5} (\gls{symb:auto:m8783be0c}) и потолком~\Axref{ax:A7} (\gls{symb:auto:m6e051e06}) без рождения из вакуума.
+ на стационарных гармонических конфигурациях (\gls{symb:auto:mb6e601ab}: плоская волна,
+ линейный рамп кипящего океана, радиально-симметричный уединённый вихрь)
+ поток через звезду уравновешен (\gls{symb:auto:m079edace}), поэтому профиль амплитуды \gls{symb:auto:mf1349acf}
+ стоит на месте, пока фаза вращается со скоростью \gls{symb:auto:m16f132cd}.
+ При наложении и столкновении волновых пакетов или вихревых пар (\gls{symb:auto:mbb052f2e}) гармоничность фазы
+ нарушается (\gls{symb:auto:m60a7c799}), и вес \gls{symb:auto:mf4112594} перетекает по рёбрам по закону
+ \begin{equation}
+ \label{eq:discrete-mu-step}
+ q(x,t+1) \;=\; q(x,t) \;-\; \sum_{y\in N(x)} J_{\mathrm{disc}}(x\to y),
+ \qquad
+ J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y),
+ \end{equation}
+ между полом~\Axref{ax:A5} (\gls{symb:auto:m8783be0c}) и потолком~\Axref{ax:A7} (\gls{symb:auto:m6e051e06}) без рождения из вакуума.
 \end{enumerate}
 \end{corollary}
 
@@ -312,59 +312,59 @@
 Определим на направленном ребре \gls{symb:auto:m52aa6dfc} свёрнутую фазовую связность в главном интервале \gls{symb:auto:m184ad2bd}:
 \begin{equation}
 \label{eq:discrete-edge-connection}
-  A_{xy} \;:=\; \mathrm{wrap}\bigl(\varphi(y)-\varphi(x)\bigr)
-  \;=\; \bigl(\varphi(y)-\varphi(x)\bigr) - \phaseRingCount\,k_{xy},
-  \qquad
-  k_{xy}\in\{-1,0,+1\},
+ A_{xy} \;:=\; \mathrm{wrap}\bigl(\varphi(y)-\varphi(x)\bigr)
+ \;=\; \bigl(\varphi(y)-\varphi(x)\bigr) - \phaseRingCount\,k_{xy},
+ \qquad
+ k_{xy}\in\{-1,0,+1\},
 \end{equation}
 дискретное электрическое поле на ребре \gls{symb:auto:m32e66014}
 и дискретный магнитный поток через ориентированную грань \gls{symb:auto:mde6de8bf}:
 \begin{equation}
 \label{eq:discrete-plaquette-flux}
-  B_f \;:=\; (d_1 A)_f \;=\; \sum_{e\in\partial f} A_e \;=\; -\phaseRingCount\,(d_1 k)_f \;=\; \phaseRingCount\,n_f,
-  \qquad
-  n_f \;:=\; -(d_1 k)_f \in \mathbb{Z}.
+ B_f \;:=\; (d_1 A)_f \;=\; \sum_{e\in\partial f} A_e \;=\; -\phaseRingCount\,(d_1 k)_f \;=\; \phaseRingCount\,n_f,
+ \qquad
+ n_f \;:=\; -(d_1 k)_f \in \mathbb{Z}.
 \end{equation}
 Тогда на каждой клетке комплекса выполняются четыре точных дискретных уравнения:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Дискретный закон Фарадея на каждой грани \gls{symb:auto:mde6de8bf}:}
-  \begin{equation}
-  \label{eq:discrete-faraday}
-    \Delta_t B_f + (d_1 E)_f \;=\; \Delta_t(d_1 A)_f - (d_1\,\Delta_t A)_f \;\equiv\; 0.
-  \end{equation}
+ \begin{equation}
+ \label{eq:discrete-faraday}
+ \Delta_t B_f + (d_1 E)_f \;=\; \Delta_t(d_1 A)_f - (d_1\,\Delta_t A)_f \;\equiv\; 0.
+ \end{equation}
 \item \textbf{Дискретный закон Гаусса для магнитного потока на замкнутой оболочке \gls{symb:auto:m985f59ce}:}
-  \begin{equation}
-  \label{eq:discrete-gauss-b}
-    (d_2 B)_{\PlanckCell} \;=\; \sum_{f\in\partial\PlanckCell} B_f \;=\; (d_2 d_1 A)_{\PlanckCell} \;\equiv\; 0,
-    \qquad
-    \sum_{f\in 8\triangle\cup 6\square} n_f \;\equiv\; 0
-    \qquad (d_2\circ d_1 \equiv 0).
-  \end{equation}
-  Вихревая нить (\gls{symb:auto:m1b249c2a}) не может оборваться внутри ячейки~\gls{symb:Vp}: число входящих и выходящих
-  квантов потока через 14 граней кубооктаэдра совпадает тождественно.
+ \begin{equation}
+ \label{eq:discrete-gauss-b}
+ (d_2 B)_{\PlanckCell} \;=\; \sum_{f\in\partial\PlanckCell} B_f \;=\; (d_2 d_1 A)_{\PlanckCell} \;\equiv\; 0,
+ \qquad
+ \sum_{f\in 8\triangle\cup 6\square} n_f \;\equiv\; 0
+ \qquad (d_2\circ d_1 \equiv 0).
+ \end{equation}
+ Вихревая нить (\gls{symb:auto:m1b249c2a}) не может оборваться внутри ячейки~\gls{symb:Vp}: число входящих и выходящих
+ квантов потока через 14 граней кубооктаэдра совпадает тождественно.
 \item \textbf{Вторая пара Максвелла как тождество скачков ветви \gls{symb:auto:m9f3432de}:}
-  при сопряжённых операторах \gls{symb:auto:m910d4a8a} (сумма по звезде узла \gls{symb:auto:m6804cdc6})
-  и \gls{symb:auto:m186d95d4} (сумма по граням, примыкающим к ребру)
-  кограница поля раскладывается на гладкую волновую часть и целочисленные дефекты ветви \gls{symb:auto:m9f3432de} и \gls{symb:auto:m73f91b9a}:
-  \begin{equation}
-  \label{eq:discrete-ampere-gauss}
-    (d_0^\dagger E)_x \;=\; -(d_0^\dagger d_0\,\Delta_t\varphi)_x + \phaseRingCount\,\Delta_t(d_0^\dagger k)_x,
-    \qquad
-    (d_1^\dagger B - \Delta_t E)_{xy}
-    \;=\;
-    \phaseRingCount\,(d_1^\dagger n)_{xy} + (\Delta_t^2 A)_{xy}.
-  \end{equation}
-  Там, где топологических дефектов нет (\gls{symb:auto:m94d60f2d}, занятость \gls{symb:auto:me3b36ada}), правая часть равна нулю и по решётке
-  распространяются свободные фазовые волны; там, где \gls{symb:auto:m723cdeaa} (\gls{symb:auto:m7157b39a}, планкон), ненулевой ротор
-  \gls{symb:auto:m38027ec5} вокруг вихревого ядра и есть то, что на~\gls{symb:Ttemp} считывается
-  как калибровочный ток и заряд источника.
+ при сопряжённых операторах \gls{symb:auto:m910d4a8a} (сумма по звезде узла \gls{symb:auto:m6804cdc6})
+ и \gls{symb:auto:m186d95d4} (сумма по граням, примыкающим к ребру)
+ кограница поля раскладывается на гладкую волновую часть и целочисленные дефекты ветви \gls{symb:auto:m9f3432de} и \gls{symb:auto:m73f91b9a}:
+ \begin{equation}
+ \label{eq:discrete-ampere-gauss}
+ (d_0^\dagger E)_x \;=\; -(d_0^\dagger d_0\,\Delta_t\varphi)_x + \phaseRingCount\,\Delta_t(d_0^\dagger k)_x,
+ \qquad
+ (d_1^\dagger B - \Delta_t E)_{xy}
+ \;=\;
+ \phaseRingCount\,(d_1^\dagger n)_{xy} + (\Delta_t^2 A)_{xy}.
+ \end{equation}
+ Там, где топологических дефектов нет (\gls{symb:auto:m94d60f2d}, занятость \gls{symb:auto:me3b36ada}), правая часть равна нулю и по решётке
+ распространяются свободные фазовые волны; там, где \gls{symb:auto:m723cdeaa} (\gls{symb:auto:m7157b39a}, планкон), ненулевой ротор
+ \gls{symb:auto:m38027ec5} вокруг вихревого ядра и есть то, что на~\gls{symb:Ttemp} считывается
+ как калибровочный ток и заряд источника.
 \item \textbf{Тождественное сохранение заряда без внешних источников:}
-  поскольку \gls{symb:auto:m7989fcbe}, дивергенция вихревого тока
-  тождественно равна нулю на любой конфигурации:
-  \begin{equation}
-  \label{eq:discrete-charge-conservation}
-    d_0^\dagger\bigl(d_1^\dagger B\bigr) \;=\; \phaseRingCount\,(d_0^\dagger d_1^\dagger n) \;\equiv\; 0.
-  \end{equation}
+ поскольку \gls{symb:auto:m7989fcbe}, дивергенция вихревого тока
+ тождественно равна нулю на любой конфигурации:
+ \begin{equation}
+ \label{eq:discrete-charge-conservation}
+ d_0^\dagger\bigl(d_1^\dagger B\bigr) \;=\; \phaseRingCount\,(d_0^\dagger d_1^\dagger n) \;\equiv\; 0.
+ \end{equation}
 \end{enumerate}
 \end{theorem}
 
@@ -387,17 +387,17 @@
 Пусть в двух соседних узлах \gls{symb:auto:m11f6ad8e} и \gls{symb:auto:m95cb0bfd} стрелки часов показывают целые числа \gls{symb:auto:maacfaa39}.
 Их прямая разность на ребре \gls{symb:auto:m7fdf83ac} есть целое число
 \[
-  (d_0\varphi)_{xy} \;:=\; \varphi(y) - \varphi(x) \;\in\; \{-511,\dots,+511\}.
+ (d_0\varphi)_{xy} \;:=\; \varphi(y) - \varphi(x) \;\in\; \{-511,\dots,+511\}.
 \]
 Если эта разность по модулю превышает полкруга (256 тиков), то кратчайший путь по циферблату от \gls{symb:auto:m10a60b2b} к \gls{symb:auto:mee9e333f} идёт в обратную сторону через отметку~0.
 По теореме об евклидовом делении с остатком со сдвигом на \gls{symb:auto:m2a844065} любое целое число \gls{symb:auto:mf09949ce} единственным образом раскладывается в сумму целого числа полных оборотов \gls{symb:auto:m4e96e585} и кратчайшей дуги \gls{symb:auto:mb8758323}~\eqref{eq:discrete-edge-connection}:
 \begin{equation}
 \label{eq:quotient-remainder-512}
 \begin{aligned}
-  (d_0\varphi)_{xy} &\;=\; 512\,k_{xy} + A_{xy},\\
-  k_{xy} &\;=\; \left\lfloor \frac{(d_0\varphi)_{xy} + 255}{512} \right\rfloor \in \{-1,0,+1\},
-  \qquad
-  A_{xy} \;=\; (d_0\varphi)_{xy} - 512\,k_{xy} \in (-256,+256],
+ (d_0\varphi)_{xy} &\;=\; 512\,k_{xy} + A_{xy},\\
+ k_{xy} &\;=\; \left\lfloor \frac{(d_0\varphi)_{xy} + 255}{512} \right\rfloor \in \{-1,0,+1\},
+ \qquad
+ A_{xy} \;=\; (d_0\varphi)_{xy} - 512\,k_{xy} \in (-256,+256],
 \end{aligned}
 \end{equation}
 где \gls{symb:auto:md8f24214} обозначает наибольшее целое число, не превосходящее~\gls{symb:auto:m51e69892} (для положительных дробей \gls{symb:auto:m5fe9982f}, а для отрицательных округление всегда идёт \emph{вниз} к меньшему целому: \gls{symb:auto:m5c788bf0}).
@@ -413,248 +413,248 @@
 (В трёхмерном клеточном комплексе решётки каждому геометрическому ребру назначается фиксированная положительная ориентация вдоль координатных осей \gls{symb:auto:m5708f78a}, на которой один раз вычисляются 1-коцепи \gls{symb:auto:ma18d04da} и \gls{symb:auto:m67c3ce8c} по~\eqref{eq:quotient-remainder-512}, а при обходе ребра в обратную сторону берутся \gls{symb:auto:m9a2b28b8} и \gls{symb:auto:m43581436}; это обеспечивает строгую антисимметрию на общем ребре соседних граней даже в граничной точке полуоткрытого интервала \gls{symb:auto:mc68bc6ad}.)
 Поскольку в каждой вершине фаза \gls{symb:auto:m68fb7ba8} одна и та же при входе и при выходе, сумма четырёх прямых разностей \gls{symb:auto:m42a0c256} вдоль замкнутого квадрата тождественно сокращается в ноль (свойство \gls{symb:auto:m667cbbe5}):
 \[
-  \bigl(\varphi(V_1)-\varphi(V_0)\bigr)
-  + \bigl(\varphi(V_2)-\varphi(V_1)\bigr)
-  + \bigl(\varphi(V_3)-\varphi(V_2)\bigr)
-  + \bigl(\varphi(V_0)-\varphi(V_3)\bigr)
-  \;=\; 0.
+ \bigl(\varphi(V_1)-\varphi(V_0)\bigr)
+ + \bigl(\varphi(V_2)-\varphi(V_1)\bigr)
+ + \bigl(\varphi(V_3)-\varphi(V_2)\bigr)
+ + \bigl(\varphi(V_0)-\varphi(V_3)\bigr)
+ \;=\; 0.
 \]
 Подставляя в каждое из четырёх рёбер разложение \gls{symb:auto:m978dc5cf}~\eqref{eq:quotient-remainder-512}, получаем:
 \[
 \begin{aligned}
-  0 \;=\; \sum_{e\in\partial f} (d_0\varphi)_e
-  &\;=\; 512\sum_{e\in\partial f} k_e + \sum_{e\in\partial f} A_e\\
-  \Longleftrightarrow\quad
-  (d_1 A)_f \;:=\; \sum_{e\in\partial f} A_e
-  &\;=\; -512\sum_{e\in\partial f} k_e \;=\; 512\,n_f,
-  \qquad
-  n_f \;:=\; -\sum_{e\in\partial f} k_e \in \mathbb{Z}.
+ 0 \;=\; \sum_{e\in\partial f} (d_0\varphi)_e
+ &\;=\; 512\sum_{e\in\partial f} k_e + \sum_{e\in\partial f} A_e\\
+ \Longleftrightarrow\quad
+ (d_1 A)_f \;:=\; \sum_{e\in\partial f} A_e
+ &\;=\; -512\sum_{e\in\partial f} k_e \;=\; 512\,n_f,
+ \qquad
+ n_f \;:=\; -\sum_{e\in\partial f} k_e \in \mathbb{Z}.
 \end{aligned}
 \]
 Отсюда без какого-либо отдельного постулата однозначно следуют не только природа заряда («откуда заряд»),
 но и его количественная доля по отношению к излучению («сколько его»):
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Разрешение корпускулярно-волнового дуализма: частное есть корпускула (неделимый топологический заряд/квант), остаток есть волна (интерферирующее поле по 12~рёбрам кубооктаэдра):}
-  разложение~\eqref{eq:quotient-remainder-512} снимает классический парадокс корпускулярно-волнового дуализма и «коллапса волновой функции» без привлечения вероятностных постулатов. Пока на всех четырёх рёбрах квадрата разность фаз остаётся внутри главного интервала (\gls{symb:auto:m30bec4b3}),
-  все четыре неполных частных равны нулю (\gls{symb:auto:mac31f584}), и возмущение распространяется по 12~поворотным рёбрам кубооктаэдра исключительно как \textbf{остаток} \gls{symb:auto:mb8758323} (безысточниковая волна, свободно делящаяся между путями и интерферирующая на щелях со сферически изотропным фронтом второго порядка \gls{symb:auto:m78e1edb7}). Как только в локальном узле концентрации фазы разность на ребре квадрата
-  перешагивает полуоборот Паули \gls{symb:auto:m9cd39f9c} (или порог срабатывания ворот \gls{symb:auto:m5661cf93}), целочисленное деление~\eqref{eq:quotient-remainder-512} перебрасывает
-  целую единицу из остатка \gls{symb:auto:m210c5828} в \textbf{неполное частное} (\gls{symb:auto:m35211ba2}, \gls{symb:auto:m1e9516d6}), и сумма четырёх остатков по контуру квадрата становится равной \gls{symb:auto:m228a6bfe}, рождая или поглощая неделимый целочисленный вихревой квант \gls{symb:auto:m1d020b87} (\textbf{корпускулу}). Поскольку неполное частное \gls{symb:auto:m5096a92a} и индекс намотки \gls{symb:auto:m99eb836f} по определению целочисленного деления не могут принимать дробных значений, волна (остаток~\gls{symb:auto:m210c5828}) распространяется и интерферирует по всем 12~рёбрам кубооктаэдра, но рождаться и регистрироваться детектором может только неделимое целое частное (корпускула~\gls{symb:auto:mba1b07d4}).
+ разложение~\eqref{eq:quotient-remainder-512} снимает классический парадокс корпускулярно-волнового дуализма и «коллапса волновой функции» без привлечения вероятностных постулатов. Пока на всех четырёх рёбрах квадрата разность фаз остаётся внутри главного интервала (\gls{symb:auto:m30bec4b3}),
+ все четыре неполных частных равны нулю (\gls{symb:auto:mac31f584}), и возмущение распространяется по 12~поворотным рёбрам кубооктаэдра исключительно как \textbf{остаток} \gls{symb:auto:mb8758323} (безысточниковая волна, свободно делящаяся между путями и интерферирующая на щелях со сферически изотропным фронтом второго порядка \gls{symb:auto:m78e1edb7}). Как только в локальном узле концентрации фазы разность на ребре квадрата
+ перешагивает полуоборот Паули \gls{symb:auto:m9cd39f9c} (или порог срабатывания ворот \gls{symb:auto:m5661cf93}), целочисленное деление~\eqref{eq:quotient-remainder-512} перебрасывает
+ целую единицу из остатка \gls{symb:auto:m210c5828} в \textbf{неполное частное} (\gls{symb:auto:m35211ba2}, \gls{symb:auto:m1e9516d6}), и сумма четырёх остатков по контуру квадрата становится равной \gls{symb:auto:m228a6bfe}, рождая или поглощая неделимый целочисленный вихревой квант \gls{symb:auto:m1d020b87} (\textbf{корпускулу}). Поскольку неполное частное \gls{symb:auto:m5096a92a} и индекс намотки \gls{symb:auto:m99eb836f} по определению целочисленного деления не могут принимать дробных значений, волна (остаток~\gls{symb:auto:m210c5828}) распространяется и интерферирует по всем 12~рёбрам кубооктаэдра, но рождаться и регистрироваться детектором может только неделимое целое частное (корпускула~\gls{symb:auto:mba1b07d4}).
 \item \textbf{Пошаговый арифметический расчёт тактов \gls{symb:auto:m3a9ed93b} из начального вектора \gls{symb:auto:mb7fd7bce} и рождение 26 (86 в 3D) вихревых плакетов без симулятора:}
-  выпишем в явном виде начальное состояние \gls{symb:auto:m7c0246c4} (\cref{thm:catalan-uniqueness-d3}) на кубе \gls{symb:auto:mfeacaf3e} с центром \gls{symb:auto:m99a20a63} и относительными координатами \gls{symb:auto:m5835e119}:
-  \begin{itemize}[nosep,leftmargin=*]
-  \item \emph{Амплитуда:} внутри шара нуклеации \gls{symb:auto:m5738dca7} обе компоненты спинора имеют амплитуду \gls{symb:auto:m5780d1c2} квантов (\gls{symb:auto:m6ca957ba} \gls{symb:auto:mf205dd4d}), а вне шара --- вакуумное дно \gls{symb:auto:m66ceb7b0}.
-  \item \emph{Фоновая рампа океана вдоль оси~\gls{symb:auto:m11f6ad8e}:} \gls{symb:auto:m822e174c}. Так как при переходе к соседу координата~\gls{symb:auto:m11f6ad8e} меняется на \gls{symb:auto:me53dd8fe}, вдоль рампы разность фаз равна \gls{symb:auto:m909761a5} тик.
-  \item \emph{Октантный сдвиг шара нуклеации:} три знака координат задают номер октанта $\mathrm{oct}(x) = 4\,\mathbf{1}_{dz\ge 0} + 2\,\mathbf{1}_{dy\ge 0} + \mathbf{1}_{dx\ge 0} \in \{0,1,\dots,7\}$. Младшие $8$ бит числа $263$ равны $\mathrm{mask}_8 = 7 = \mathtt{00000111}_2$, поэтому первый спинорный бит $b_0(\mathrm{oct}) = (\mathrm{mask}_8 \gg \mathrm{oct})\ \&\ 1$ равен~$1$ в октантах $\mathrm{oct}\in\{0,1,2\}$ и равен~$0$ в октантах $\{3,4,5,6,7\}$, а второй бит $b_1(\mathrm{oct}) = (\mathrm{mask}_8 \gg (\mathrm{oct}\oplus 3))\ \&\ 1$ равен~$1$ в октантах $\{1,2,3\}$ и~$0$ в остальных. Старший ($9$-й) бит киральности равен $b_{\mathrm{chir}}=1$ ($\mathrm{sgn} = 2b_{\mathrm{chir}}-1 = +1$), поэтому внутри шара к фоновой рампе прибавляется сдвиг $123\,b_c(\mathrm{oct})$ тиков ($123 = 3\times 41$):
-    \[
-      \varphi_c(x,0) \;=\; \varphi_c(x,-1) \;=\; \bigl(\varphi_{\mathrm{bg}}(x) + 123\,b_c(\mathrm{oct}(x))\,\mathbf{1}_{\|x\|\le 6}\bigr)\bmod 512,
-      \qquad c\in\{0,1\}.
-    \]
-  \item \emph{Проекции квадратной грани \gls{symb:auto:m5990d4e2} и \gls{symb:auto:m2a33e42b}:} для любой свёрнутой в \gls{symb:auto:m978a6393} разности фаз \gls{symb:auto:m5ef723bd} чётная и нечётная проекции на квадратную грань со стороной квадранта \gls{symb:auto:md53907e7} вычисляются по двум школьным формулам без тригонометрии (\cref{thm:trig-free-face-projections}):
-    \[
-      C(\Delta\varphi) \;=\; 128 - |\Delta\varphi|,
-      \qquad
-      S(\Delta\varphi) \;=\; 128 - \bigl|\mathrm{wrap}(\Delta\varphi - 128)\bigr|.
-    \]
-    Вычислим значения \gls{symb:auto:m32096c2e} и \gls{symb:Scell} для всех шести разностей \gls{symb:auto:m35147183}, которые встречаются на первом такте:
-    \begin{align*}
-      \Delta\varphi = 0\colon &\quad C(0) = 128 - 0 = +128,\quad S(0) = 128 - |-128| = 0;\\
-      \Delta\varphi = \pm 41\colon &\quad C(\pm 41) = 128 - 41 = +87,\\
-      &\quad S(+41) = 128 - |41-128| = 128 - 87 = +41,\quad S(-41) = -41;\\
-      \Delta\varphi = \pm 82\colon &\quad C(\pm 82) = 128 - 82 = +46,\\
-      &\quad S(+82) = 128 - |82-128| = 128 - 46 = +82,\quad S(-82) = -82;\\
-      \Delta\varphi = \pm 123\colon &\quad C(\pm 123) = 128 - 123 = +5,\\
-      &\quad S(+123) = 128 - |123-128| = 128 - 5 = +123,\quad S(-123) = -123;\\
-      \Delta\varphi = \pm 164\colon &\quad C(\pm 164) = 128 - 164 = -36,\\
-      &\quad S(+164) = 128 - |164-128| = 128 - 36 = +92,\quad S(-164) = -92.
-    \end{align*}
-  \end{itemize}
-  Подставим теперь эти числа в целочисленную формулу ворот одной спинорной дорожки:
-  \begin{equation}
-  \label{eq:explicit-gate-formula-step0}
-    \Phi_{\mathrm{raw}}(x)
-    \;=\;
-    \left\lfloor
-      \frac{K_P\cdot\bigl(\zeta_{\mathrm{imag}} + \mathrm{sgn}(\zeta_{\mathrm{imag}})\,\delta\zeta_{\mathrm{real}}\bigr)}{\zeta_{\mathrm{real}} + R^2 + \varepsilon}
-    \right\rfloor,
-    \qquad
-    K_P = 64,\quad Q_\square = 128,\quad \mathrm{sgn}(0) := +1,
-  \end{equation}
-  где для узла~\gls{symb:auto:m11f6ad8e} с амплитудой \gls{symb:auto:mf1349acf} и 12 его соседей \gls{symb:auto:m4efd3896} с амплитудами \gls{symb:auto:m266c9bdd} все пять величин считаются умножением и сложением целых чисел (с защитным полом знаменателя \gls{symb:auto:m0d749f9e} при \gls{symb:auto:m83ccd694}):
-  \begin{align*}
-    \zeta_{\mathrm{real}} &= \mu(x)\sum_{y\in N_{12}}\mu(y)\,C(\Delta\varphi_{xy}),\quad
-    \zeta_{\mathrm{imag}} = \mu(x)\sum_{y\in N_{12}}\mu(y)\,S(\Delta\varphi_{xy}),\\
-    \delta\zeta_{\mathrm{real}} &= 128\,\mu(x)\sum_{y\in N_{12}}\mu(y) - \zeta_{\mathrm{real}},\quad
-    R^2 = 128\,\mu(x)^2,\quad \varepsilon = 64\times 128 = 8\,192.
-  \end{align*}
-  Если \gls{symb:auto:md75806f8}, пороговый затвор закрыт и \gls{symb:auto:mf37d74e1}; иначе \gls{symb:auto:m0ecc6219}.
-  Пройдём все три ключевые точки пространства на тактах \gls{symb:auto:m9e0e4d0d} действие за действием:
-  \begin{enumerate}[label=(\alph*),nosep]
-  \item \emph{Точное зануление внутри всех 8 октантов при \gls{symb:auto:m31056375} (по примеру узла \gls{symb:auto:m5bb16841}):}
-    для любого узла внутри шара нуклеации на расстоянии \gls{symb:auto:m66d1a924} от плоскостей разреза все 12 соседей лежат в том же октанте и имеют \gls{symb:auto:mf8cc083c}, поэтому сумма амплитуд соседей равна \gls{symb:auto:m7f34ed7a}.
-    Поскольку внутри одного октанта сдвиг \gls{symb:auto:m768c010c} одинаков у узла и всех 12 соседей, он вычитается в нуль, и остаётся только рампа вдоль оси~\gls{symb:auto:m11f6ad8e}:
-    \begin{itemize}[nosep,leftmargin=*]
-    \item у 4 соседей с \gls{symb:auto:m36a307c2} (\gls{symb:auto:m429ce82e}) разность фаз равна \gls{symb:auto:m9f2b7bad}, откуда \gls{symb:auto:meb1e27b1};
-    \item у 4 соседей с \gls{symb:auto:me8e2d4fe} разность фаз равна \gls{symb:auto:m9e740d8b}, откуда \gls{symb:auto:m274934f3};
-    \item у 4 соседей с \gls{symb:auto:m8be24c98} разность фаз равна \gls{symb:auto:m7eb62e1b}, откуда \gls{symb:auto:m56985ce6}.
-    \end{itemize}
-    Складываем по 12 соседям:
-    \begin{align*}
-      \zeta_{\mathrm{real}} &= 13\times\bigl(4\cdot 13\cdot 128 + 4\cdot 13\cdot 87 + 4\cdot 13\cdot 87\bigr)\\
-      &= 13\times(6\,656 + 4\,524 + 4\,524) = 13\times 15\,704 = 204\,152,\\
-      \zeta_{\mathrm{imag}} &= 13\times\bigl(4\cdot 13\cdot 0 + 4\cdot 13\cdot(+41) + 4\cdot 13\cdot(-41)\bigr)\\
-      &= 13\times(0 + 2\,132 - 2\,132) = 0,\\
-      \delta\zeta_{\mathrm{real}} &= 128\times 13\times 156 - 204\,152 = 259\,584 - 204\,152 = 55\,432,\\
-      R^2 &= 128\times 13^2 = 128\times 169 = 21\,632,\qquad \varepsilon = 64\times 128 = 8\,192,\\
-      D &= \zeta_{\mathrm{real}} + R^2 + \varepsilon = 204\,152 + 21\,632 + 8\,192 = 233\,976.
-    \end{align*}
-    Подставляем эти целые числа в дробь ворот~\eqref{eq:explicit-gate-formula-step0} (так как \gls{symb:auto:m213f268d} и остаток равен \gls{symb:auto:m991296f7}):
-    \[
-      \Phi_{\mathrm{raw}}(x,0)
-      \;=\;
-      \left\lfloor \frac{64\times(0 + 1\times 55\,432)}{233\,976} \right\rfloor
-      \;=\;
-      \left\lfloor \frac{3\,547\,648}{233\,976} \right\rfloor
-      \;=\; 15.
-    \]
-    Поскольку \gls{symb:auto:m98689946}, пороговый затвор обнуляет импульс: \gls{symb:auto:m40def1c6}.
-    Таким образом, при \gls{symb:auto:m31056375} внутренний объём всех 8 октантов аналитически покоится: просыпаются только границы раздела трёхгранного угла~\gls{symb:K3} и сферическая оболочка \gls{symb:auto:m8e498370} (ровно 543 узла во всём бесконечном пространстве).
-  \item \emph{Пошаговый расчёт скачка \gls{symb:auto:mef03dda9} тиков на плоской стенке между октантами и асимметрия деления с остатком -1 тик:}
-    возьмём два соседних узла по разные стороны плоской стенки \gls{symb:auto:m3b20a975} вдали от других разрезов: узел \gls{symb:auto:m17197988} в октанте \gls{symb:auto:m5561d464} (\gls{symb:auto:m298e24a1}, фаза второй дорожки \gls{symb:auto:m8b0167b1}) и узел \gls{symb:auto:md636afe9} под ним в октанте \gls{symb:auto:mb6a78d1d} (\gls{symb:auto:m6bee7f94}, фаза \gls{symb:auto:mc31a5560}).
-    Для узла \gls{symb:auto:meb334006} ровно 8 из 12 соседей ГЦК лежат в его собственном полупространстве \gls{symb:auto:m9b9ecb42} (без скачка 123), а 4 соседа со сдвигом \gls{symb:auto:m1b7c5dc4} лежат через стенку в слое \gls{symb:auto:m66115936}, где к рампе \gls{symb:auto:m0b67229e} прибавляется скачок +123 тика:
-    \begin{itemize}[nosep,leftmargin=*]
-    \item 8 соседей в своём октанте (\gls{symb:auto:m72f76c1d}): 2 соседа с \gls{symb:auto:m59e3f650} (\gls{symb:auto:m834d7f75}); 3 соседа с \gls{symb:auto:ma46a34ef} (\gls{symb:auto:md433b628}); 3 соседа с \gls{symb:auto:m56df443b} (\gls{symb:auto:mf6000a80});
-    \item 4 соседа через стенку (\gls{symb:auto:ma6334290}): 2 соседа с \gls{symb:auto:m9e5ca3b7} (\gls{symb:auto:m9dc7d404}); 1 сосед с \gls{symb:auto:m0738f83f} (\gls{symb:auto:me4ae6e42}); 1 сосед с \gls{symb:auto:m59a907cd} (\gls{symb:auto:mdc55556f}).
-    \end{itemize}
-    Складываем все 6 групп по 12 соседям (умножая каждую группу на \gls{symb:auto:m099e0afa}, а затем всю сумму на \gls{symb:auto:ma1305436}):
-    \begin{align*}
-      \frac{\zeta_{\mathrm{real}}(x_+)}{13}
-      &= 13\times\bigl(2\cdot 128 + 3\cdot 87 + 3\cdot 87 + 1\cdot 46 + 2\cdot 5 + 1\cdot(-36)\bigr)\\
-      &= 13\times(256 + 261 + 261 + 46 + 10 - 36) = 13\times 798 = 10\,374,\\
-      \zeta_{\mathrm{real}}(x_+) &= 13\times 10\,374 = 134\,862,\\
-      \frac{\zeta_{\mathrm{imag}}(x_+)}{13}
-      &= 13\times\bigl(2\cdot 0 + 3\cdot 41 + 3\cdot(-41) + 1\cdot 82 + 2\cdot 123 + 1\cdot 92\bigr)\\
-      &= 13\times(0 + 123 - 123 + 82 + 246 + 92) = 13\times 420 = 5\,460,\\
-      \zeta_{\mathrm{imag}}(x_+) &= 13\times 5\,460 = +70\,980.
-    \end{align*}
-    Вычисляем дефицит \gls{symb:auto:m9e0a2d54}, полный числитель \gls{symb:auto:mafc1331a} и знаменатель~\gls{symb:auto:m50c9e8d5}:
-    \begin{align*}
-      \delta\zeta_{\mathrm{real}}(x_+) &= 259\,584 - 134\,862 = 124\,722,\\
-      z_{\mathrm{drive}}(x_+) &= +70\,980 + (+1)\times 124\,722 = +195\,702,\\
-      D(x_+) &= 134\,862 + 21\,632 + 8\,192 = 164\,686.
-    \end{align*}
-    Для парного узла \gls{symb:auto:md193985b} по другую сторону стенки все 4 междоменные разности меняют знак (\gls{symb:auto:m7cb4803f}), поэтому чётная сумма \gls{symb:auto:mc10534c6}, дефицит \gls{symb:auto:md417be2f} и знаменатель \gls{symb:auto:medae42f4} остаются теми же самыми, а нечётная сумма \gls{symb:auto:m59aef01e} и числитель \gls{symb:auto:m905e555a} меняют знак на противоположный.
-    Умножая числитель на \gls{symb:auto:m2964c47d} (\gls{symb:auto:m045c3cb4}) и деля с остатком на \gls{symb:auto:m056ae9f2}:
-    \[
-      12\,524\,928 \;=\; 76\times 164\,686 + 8\,792,
-      \qquad
-      -12\,524\,928 \;=\; (-77)\times 164\,686 + 155\,894,
-    \]
-    получаем по определению целой части \gls{symb:auto:md8f24214}:
-    \[
-      \Phi(z=0^+,0) = \left\lfloor \frac{+12\,524\,928}{164\,686} \right\rfloor = +76,
-      \qquad
-      \Phi(z=-1^-,0) = \left\lfloor \frac{-12\,524\,928}{164\,686} \right\rfloor = -77.
-    \]
-    Поскольку остаток деления \gls{symb:auto:m5e2149b8} не равен нулю, округление вниз положительной и отрицательной дробей даёт неустранимую целочисленную асимметрию \gls{symb:auto:mc7b0073b} тик уже на первом такте.
-  \item \emph{Пошаговый расчёт четырёх вершин и четырёх рёбер центрального плакета \gls{symb:K3} на тактах \gls{symb:auto:m9e0e4d0d} (переброс через противофазный порог 256):}
-    рассмотрим горизонтальный квадратный плакет \gls{symb:auto:mda247e75} в слое \gls{symb:auto:m66115936} прямо над вершиной трёхгранного угла~\gls{symb:K3} с четырьмя углами
-    \[
-      V_0 = (-1,-1,0),\qquad V_1 = (-1,-1,1),\qquad V_2 = (-1,0,1),\qquad V_3 = (-1,0,0).
-    \]
-    В начальный момент \gls{symb:auto:m31056375} все четыре угла лежат внутри шара нуклеации (\gls{symb:auto:me47e2205}):
-    \begin{itemize}[nosep,leftmargin=*]
-    \item \gls{symb:auto:m508b1f39} имеет \gls{symb:auto:m585645ed} и лежит в октанте \gls{symb:auto:m7af48a27} (\gls{symb:auto:mf0592980}), откуда \gls{symb:auto:mf143bb16};
-    \item \gls{symb:auto:m74f84fbb} имеет \gls{symb:auto:mb9d17ed4} и лежит в октанте \gls{symb:auto:m7af48a27} (\gls{symb:auto:mf0592980}), откуда \gls{symb:auto:m5e707cc0};
-    \item \gls{symb:auto:m41acdcd6} имеет \gls{symb:auto:mb9d17ed4} и лежит в октанте \gls{symb:auto:mb6a78d1d} (\gls{symb:auto:m2b3ad013}), откуда \gls{symb:auto:me55a2112};
-    \item \gls{symb:auto:m2d2f1d97} имеет \gls{symb:auto:md6073640} и лежит в октанте \gls{symb:auto:mb6a78d1d} (\gls{symb:auto:m2b3ad013}), откуда \gls{symb:auto:m0fee0862}.
-    \end{itemize}
-    Проверим четыре ребра квадрата \gls{symb:auto:mfc67e51f} при \gls{symb:auto:m31056375} по формуле~\eqref{eq:quotient-remainder-512}:
-    \begin{align*}
-      e_{01}\colon &\quad (d_0\varphi)_{01}(0) = 123 - 103 = +20 \implies k_{01}(0)=0,\ \ A_{01}(0)=+20;\\
-      e_{12}\colon &\quad (d_0\varphi)_{12}(0) = 0 - 123 = -123 \implies k_{12}(0)=0,\ \ A_{12}(0)=-123;\\
-      e_{23}\colon &\quad (d_0\varphi)_{23}(0) = 492 - 0 = 512 - 20 \implies k_{23}(0)=+1,\ \ A_{23}(0)=-20;\\
-      e_{30}\colon &\quad (d_0\varphi)_{30}(0) = 103 - 492 = -512 + 123 \implies k_{30}(0)=-1,\ \ A_{30}(0)=+123.
-    \end{align*}
-    Сумма частных и остатков по квадрату при \gls{symb:auto:m31056375} равна нулю:
-    \[
-      n_{f_\star}(0) = -(0 + 0 + 1 - 1) = 0,
-      \qquad
-      (d_1 A)_{f_\star}(0) = 20 + (-123) + (-20) + 123 = 0.
-    \]
-    Теперь сделаем два шага по времени \gls{symb:auto:ma9f9c1c8}.
-    При старте с покоя (\gls{symb:auto:m22eaaf79}) шаг второго порядка \gls{symb:auto:m8cec3249} даёт:
-    \begin{align*}
-      \varphi(x,1) &= \bigl(\varphi(x,0) + \Phi(x,0)\bigr)\bmod 512,\\
-      \varphi(x,2) &= \bigl(\varphi(x,0) + 2\Phi(x,0) + \Phi(x,1)\bigr)\bmod 512.
-    \end{align*}
-    Значения ворот \gls{symb:auto:m41fe9323} и \gls{symb:auto:m8a891fde} в четырёх вершинах плакета равны \gls{symb:auto:m6aaa5f6b} и \gls{symb:auto:m00768e99}.
-    Вычислим фазы \gls{symb:auto:m83dd8ead} и \gls{symb:auto:m5468c524} в каждом из четырёх углов без пропусков:
-    \begin{itemize}[nosep,leftmargin=*]
-    \item угол \gls{symb:auto:m1d72b2d5};
-      на втором такте \gls{symb:auto:ma8fe4d04};
-    \item угол \gls{symb:auto:mc2a7aa0b};
-      на втором такте \gls{symb:auto:m76de28b0};
-    \item угол \gls{symb:auto:mc513a218};
-      на втором такте \gls{symb:auto:m491fd41a};
-    \item угол \gls{symb:auto:m0c87a31a};
-      на втором такте \gls{symb:auto:mfbd33ed0}.
-    \end{itemize}
-    При \gls{symb:auto:m69628c3f} для фаз \gls{symb:auto:mc2a93bf5} все четыре разности лежат внутри \gls{symb:auto:m978a6393}: \gls{symb:auto:mee4fff7b}, \gls{symb:auto:mfa3b6c33}, \gls{symb:auto:m98277d1f}, \gls{symb:auto:m630f0585}, поэтому все \gls{symb:auto:m46f3b2ad} и \gls{symb:auto:m2790729a} (\gls{symb:auto:m80308aaf}).
-    А на такте \gls{symb:auto:m8ea0e3f6} для фаз \gls{symb:auto:m70d9d404} выпишем деление~\eqref{eq:quotient-remainder-512} на каждом из четырёх рёбер квадрата:
-    \begin{align*}
-      e_{01}\colon &\ (d_0\varphi)_{01}(2) = 71 - 39 = +32 \implies k_{01}(2) = \lfloor 287/512\rfloor = 0,\ A_{01}(2) = +32;\\
-      e_{12}\colon &\ (d_0\varphi)_{12}(2) = 156 - 71 = +85 \implies k_{12}(2) = \lfloor 340/512\rfloor = 0,\ A_{12}(2) = +85;\\
-      e_{23}\colon &\ (d_0\varphi)_{23}(2) = 352 - 156 = +196 \implies k_{23}(2) = \lfloor 451/512\rfloor = 0,\ A_{23}(2) = +196;\\
-      e_{30}\colon &\ (d_0\varphi)_{30}(2) = 39 - 352 = -313 \implies k_{30}(2) = \lfloor -58/512\rfloor = -1,\ A_{30}(2) = +199.
-    \end{align*}
-    Складываем теперь частные \gls{symb:auto:me655c067} и остатки \gls{symb:auto:md0805f62} по четырём сторонам квадрата \gls{symb:auto:mda247e75}:
-    \[
-      n_{f_\star}(2) = -(0 + 0 + 0 - 1) = +1,
-      \qquad
-      (d_1 A)_{f_\star}(2) = 32 + 85 + 196 + 199 = 512 = +1\cdot\phaseRingCount.
-    \]
-    Мы видим рождение топологического заряда своими глазами на уровне сложения четырёх целых чисел: три стороны квадрата накопили положительный набег \gls{symb:auto:mb190a454} тиков, который перешагнул полуоборот Паули 256, поэтому на замыкающей четвёртой стороне разность -313 перебросила единицу в частное \gls{symb:auto:m339ca284}, превратив кратчайшую дугу в +199 и замкнув полный вихревой оборот \gls{symb:auto:ma4735f68} тиков (\gls{symb:auto:m7ca688c1}).
-  \end{enumerate}
-  Суммарно на такте \gls{symb:auto:m8ea0e3f6} этот двухшаговый переброс частного \gls{symb:auto:m658b8916} через противофазный порог 256 тиков на границе трёхгранного угла~\gls{symb:K3}
-  рождает из этого безвихревого состояния в плоскости~\gls{symb:xy} ровно \gls{symb:auto:m4d00f292} вихревых плакетов (13 дипольных пар \gls{symb:auto:ma3a1e37e}), в плоскости~\gls{symb:yz} --- также ровно \gls{symb:auto:m7d9ffcd0} вихревых плакетов, а в плоскости~\gls{symb:xz} (содержащей ось рампы океана~\gls{symb:auto:m593f4cff} и разрез~\gls{symb:auto:m395df8f7}) --- ровно \gls{symb:auto:m95634d19} вихревых плакета:
-  \begin{equation}
-  \label{eq:t2-26-vortex-plaquettes}
-  \begin{aligned}
-    \sum_{f\in\square_{xy}}|n_f(2)| &= \sum_{f\in\square_{yz}}|n_f(2)| = 2N_\varphi = 26,\qquad
-    \sum_{f\in\square_{xz}}|n_f(2)| = 2N_\varphi + |\triangle| = 34,\\
-    \sum_{f\in\square_{\mathrm{all}}}|n_f(2)| &= 6N_\varphi + |\triangle| = 86.
-  \end{aligned}
-  \end{equation}
-  По дискретному закону Гаусса~\eqref{eq:discrete-gauss-b} (\gls{symb:auto:m3fa341ee}, \gls{symb:auto:m41fcf164} в каждом элементарном кубе решётки) эти 86 плакетов не имеют свободных концов и образуют ровно 10 замкнутых вихревых колец, пронизывающих 85 элементарных кубов (84 куба степени~2 и 1 четырёхкратный узел сцепления степени~4 в точке \gls{symb:auto:m2b817b61}).
+ выпишем в явном виде начальное состояние \gls{symb:auto:m7c0246c4} (\cref{thm:catalan-uniqueness-d3}) на кубе \gls{symb:auto:mfeacaf3e} с центром \gls{symb:auto:m99a20a63} и относительными координатами \gls{symb:auto:m5835e119}:
+ \begin{itemize}[nosep,leftmargin=*]
+ \item \emph{Амплитуда:} внутри шара нуклеации \gls{symb:auto:m5738dca7} обе компоненты спинора имеют амплитуду \gls{symb:auto:m5780d1c2} квантов (\gls{symb:auto:m6ca957ba} \gls{symb:auto:mf205dd4d}), а вне шара --- вакуумное дно \gls{symb:auto:m66ceb7b0}.
+ \item \emph{Фоновая рампа океана вдоль оси~\gls{symb:auto:m11f6ad8e}:} \gls{symb:auto:m822e174c}. Так как при переходе к соседу координата~\gls{symb:auto:m11f6ad8e} меняется на \gls{symb:auto:me53dd8fe}, вдоль рампы разность фаз равна \gls{symb:auto:m909761a5} тик.
+ \item \emph{Октантный сдвиг шара нуклеации:} три знака координат задают номер октанта $\mathrm{oct}(x) = 4\,\mathbf{1}_{dz\ge 0} + 2\,\mathbf{1}_{dy\ge 0} + \mathbf{1}_{dx\ge 0} \in \{0,1,\dots,7\}$. Младшие $8$ бит числа $263$ равны $\mathrm{mask}_8 = 7 = \mathtt{00000111}_2$, поэтому первый спинорный бит $b_0(\mathrm{oct}) = (\mathrm{mask}_8 \gg \mathrm{oct})\ \&\ 1$ равен~$1$ в октантах $\mathrm{oct}\in\{0,1,2\}$ и равен~$0$ в октантах $\{3,4,5,6,7\}$, а второй бит $b_1(\mathrm{oct}) = (\mathrm{mask}_8 \gg (\mathrm{oct}\oplus 3))\ \&\ 1$ равен~$1$ в октантах $\{1,2,3\}$ и~$0$ в остальных. Старший ($9$-й) бит киральности равен $b_{\mathrm{chir}}=1$ ($\mathrm{sgn} = 2b_{\mathrm{chir}}-1 = +1$), поэтому внутри шара к фоновой рампе прибавляется сдвиг $123\,b_c(\mathrm{oct})$ тиков ($123 = 3\times 41$):
+ \[
+ \varphi_c(x,0) \;=\; \varphi_c(x,-1) \;=\; \bigl(\varphi_{\mathrm{bg}}(x) + 123\,b_c(\mathrm{oct}(x))\,\mathbf{1}_{\|x\|\le 6}\bigr)\bmod 512,
+ \qquad c\in\{0,1\}.
+ \]
+ \item \emph{Проекции квадратной грани \gls{symb:auto:m5990d4e2} и \gls{symb:auto:m2a33e42b}:} для любой свёрнутой в \gls{symb:auto:m978a6393} разности фаз \gls{symb:auto:m5ef723bd} чётная и нечётная проекции на квадратную грань со стороной квадранта \gls{symb:auto:md53907e7} вычисляются по двум школьным формулам без тригонометрии (\cref{thm:trig-free-face-projections}):
+ \[
+ C(\Delta\varphi) \;=\; 128 - |\Delta\varphi|,
+ \qquad
+ S(\Delta\varphi) \;=\; 128 - \bigl|\mathrm{wrap}(\Delta\varphi - 128)\bigr|.
+ \]
+ Вычислим значения \gls{symb:auto:m32096c2e} и \gls{symb:Scell} для всех шести разностей \gls{symb:auto:m35147183}, которые встречаются на первом такте:
+ \begin{align*}
+ \Delta\varphi = 0\colon &\quad C(0) = 128 - 0 = +128,\quad S(0) = 128 - |-128| = 0;\\
+ \Delta\varphi = \pm 41\colon &\quad C(\pm 41) = 128 - 41 = +87,\\
+ &\quad S(+41) = 128 - |41-128| = 128 - 87 = +41,\quad S(-41) = -41;\\
+ \Delta\varphi = \pm 82\colon &\quad C(\pm 82) = 128 - 82 = +46,\\
+ &\quad S(+82) = 128 - |82-128| = 128 - 46 = +82,\quad S(-82) = -82;\\
+ \Delta\varphi = \pm 123\colon &\quad C(\pm 123) = 128 - 123 = +5,\\
+ &\quad S(+123) = 128 - |123-128| = 128 - 5 = +123,\quad S(-123) = -123;\\
+ \Delta\varphi = \pm 164\colon &\quad C(\pm 164) = 128 - 164 = -36,\\
+ &\quad S(+164) = 128 - |164-128| = 128 - 36 = +92,\quad S(-164) = -92.
+ \end{align*}
+ \end{itemize}
+ Подставим теперь эти числа в целочисленную формулу ворот одной спинорной дорожки:
+ \begin{equation}
+ \label{eq:explicit-gate-formula-step0}
+ \Phi_{\mathrm{raw}}(x)
+ \;=\;
+ \left\lfloor
+ \frac{K_P\cdot\bigl(\zeta_{\mathrm{imag}} + \mathrm{sgn}(\zeta_{\mathrm{imag}})\,\delta\zeta_{\mathrm{real}}\bigr)}{\zeta_{\mathrm{real}} + R^2 + \varepsilon}
+ \right\rfloor,
+ \qquad
+ K_P = 64,\quad Q_\square = 128,\quad \mathrm{sgn}(0):= +1,
+ \end{equation}
+ где для узла~\gls{symb:auto:m11f6ad8e} с амплитудой \gls{symb:auto:mf1349acf} и 12 его соседей \gls{symb:auto:m4efd3896} с амплитудами \gls{symb:auto:m266c9bdd} все пять величин считаются умножением и сложением целых чисел (с защитным полом знаменателя \gls{symb:auto:m0d749f9e} при \gls{symb:auto:m83ccd694}):
+ \begin{align*}
+ \zeta_{\mathrm{real}} &= \mu(x)\sum_{y\in N_{12}}\mu(y)\,C(\Delta\varphi_{xy}),\quad
+ \zeta_{\mathrm{imag}} = \mu(x)\sum_{y\in N_{12}}\mu(y)\,S(\Delta\varphi_{xy}),\\
+ \delta\zeta_{\mathrm{real}} &= 128\,\mu(x)\sum_{y\in N_{12}}\mu(y) - \zeta_{\mathrm{real}},\quad
+ R^2 = 128\,\mu(x)^2,\quad \varepsilon = 64\times 128 = 8\,192.
+ \end{align*}
+ Если \gls{symb:auto:md75806f8}, пороговый затвор закрыт и \gls{symb:auto:mf37d74e1}; иначе \gls{symb:auto:m0ecc6219}.
+ Пройдём все три ключевые точки пространства на тактах \gls{symb:auto:m9e0e4d0d} действие за действием:
+ \begin{enumerate}[label=(\alph*),nosep]
+ \item \emph{Точное зануление внутри всех 8 октантов при \gls{symb:auto:m31056375} (по примеру узла \gls{symb:auto:m5bb16841}):}
+ для любого узла внутри шара нуклеации на расстоянии \gls{symb:auto:m66d1a924} от плоскостей разреза все 12 соседей лежат в том же октанте и имеют \gls{symb:auto:mf8cc083c}, поэтому сумма амплитуд соседей равна \gls{symb:auto:m7f34ed7a}.
+ Поскольку внутри одного октанта сдвиг \gls{symb:auto:m768c010c} одинаков у узла и всех 12 соседей, он вычитается в нуль, и остаётся только рампа вдоль оси~\gls{symb:auto:m11f6ad8e}:
+ \begin{itemize}[nosep,leftmargin=*]
+ \item у 4 соседей с \gls{symb:auto:m36a307c2} (\gls{symb:auto:m429ce82e}) разность фаз равна \gls{symb:auto:m9f2b7bad}, откуда \gls{symb:auto:meb1e27b1};
+ \item у 4 соседей с \gls{symb:auto:me8e2d4fe} разность фаз равна \gls{symb:auto:m9e740d8b}, откуда \gls{symb:auto:m274934f3};
+ \item у 4 соседей с \gls{symb:auto:m8be24c98} разность фаз равна \gls{symb:auto:m7eb62e1b}, откуда \gls{symb:auto:m56985ce6}.
+ \end{itemize}
+ Складываем по 12 соседям:
+ \begin{align*}
+ \zeta_{\mathrm{real}} &= 13\times\bigl(4\cdot 13\cdot 128 + 4\cdot 13\cdot 87 + 4\cdot 13\cdot 87\bigr)\\
+ &= 13\times(6\,656 + 4\,524 + 4\,524) = 13\times 15\,704 = 204\,152,\\
+ \zeta_{\mathrm{imag}} &= 13\times\bigl(4\cdot 13\cdot 0 + 4\cdot 13\cdot(+41) + 4\cdot 13\cdot(-41)\bigr)\\
+ &= 13\times(0 + 2\,132 - 2\,132) = 0,\\
+ \delta\zeta_{\mathrm{real}} &= 128\times 13\times 156 - 204\,152 = 259\,584 - 204\,152 = 55\,432,\\
+ R^2 &= 128\times 13^2 = 128\times 169 = 21\,632,\qquad \varepsilon = 64\times 128 = 8\,192,\\
+ D &= \zeta_{\mathrm{real}} + R^2 + \varepsilon = 204\,152 + 21\,632 + 8\,192 = 233\,976.
+ \end{align*}
+ Подставляем эти целые числа в дробь ворот~\eqref{eq:explicit-gate-formula-step0} (так как \gls{symb:auto:m213f268d} и остаток равен \gls{symb:auto:m991296f7}):
+ \[
+ \Phi_{\mathrm{raw}}(x,0)
+ \;=\;
+ \left\lfloor \frac{64\times(0 + 1\times 55\,432)}{233\,976} \right\rfloor
+ \;=\;
+ \left\lfloor \frac{3\,547\,648}{233\,976} \right\rfloor
+ \;=\; 15.
+ \]
+ Поскольку \gls{symb:auto:m98689946}, пороговый затвор обнуляет импульс: \gls{symb:auto:m40def1c6}.
+ Таким образом, при \gls{symb:auto:m31056375} внутренний объём всех 8 октантов аналитически покоится: просыпаются только границы раздела трёхгранного угла~\gls{symb:K3} и сферическая оболочка \gls{symb:auto:m8e498370} (ровно 543 узла во всём бесконечном пространстве).
+ \item \emph{Пошаговый расчёт скачка \gls{symb:auto:mef03dda9} тиков на плоской стенке между октантами и асимметрия деления с остатком -1 тик:}
+ возьмём два соседних узла по разные стороны плоской стенки \gls{symb:auto:m3b20a975} вдали от других разрезов: узел \gls{symb:auto:m17197988} в октанте \gls{symb:auto:m5561d464} (\gls{symb:auto:m298e24a1}, фаза второй дорожки \gls{symb:auto:m8b0167b1}) и узел \gls{symb:auto:md636afe9} под ним в октанте \gls{symb:auto:mb6a78d1d} (\gls{symb:auto:m6bee7f94}, фаза \gls{symb:auto:mc31a5560}).
+ Для узла \gls{symb:auto:meb334006} ровно 8 из 12 соседей ГЦК лежат в его собственном полупространстве \gls{symb:auto:m9b9ecb42} (без скачка 123), а 4 соседа со сдвигом \gls{symb:auto:m1b7c5dc4} лежат через стенку в слое \gls{symb:auto:m66115936}, где к рампе \gls{symb:auto:m0b67229e} прибавляется скачок +123 тика:
+ \begin{itemize}[nosep,leftmargin=*]
+ \item 8 соседей в своём октанте (\gls{symb:auto:m72f76c1d}): 2 соседа с \gls{symb:auto:m59e3f650} (\gls{symb:auto:m834d7f75}); 3 соседа с \gls{symb:auto:ma46a34ef} (\gls{symb:auto:md433b628}); 3 соседа с \gls{symb:auto:m56df443b} (\gls{symb:auto:mf6000a80});
+ \item 4 соседа через стенку (\gls{symb:auto:ma6334290}): 2 соседа с \gls{symb:auto:m9e5ca3b7} (\gls{symb:auto:m9dc7d404}); 1 сосед с \gls{symb:auto:m0738f83f} (\gls{symb:auto:me4ae6e42}); 1 сосед с \gls{symb:auto:m59a907cd} (\gls{symb:auto:mdc55556f}).
+ \end{itemize}
+ Складываем все 6 групп по 12 соседям (умножая каждую группу на \gls{symb:auto:m099e0afa}, а затем всю сумму на \gls{symb:auto:ma1305436}):
+ \begin{align*}
+ \frac{\zeta_{\mathrm{real}}(x_+)}{13}
+ &= 13\times\bigl(2\cdot 128 + 3\cdot 87 + 3\cdot 87 + 1\cdot 46 + 2\cdot 5 + 1\cdot(-36)\bigr)\\
+ &= 13\times(256 + 261 + 261 + 46 + 10 - 36) = 13\times 798 = 10\,374,\\
+ \zeta_{\mathrm{real}}(x_+) &= 13\times 10\,374 = 134\,862,\\
+ \frac{\zeta_{\mathrm{imag}}(x_+)}{13}
+ &= 13\times\bigl(2\cdot 0 + 3\cdot 41 + 3\cdot(-41) + 1\cdot 82 + 2\cdot 123 + 1\cdot 92\bigr)\\
+ &= 13\times(0 + 123 - 123 + 82 + 246 + 92) = 13\times 420 = 5\,460,\\
+ \zeta_{\mathrm{imag}}(x_+) &= 13\times 5\,460 = +70\,980.
+ \end{align*}
+ Вычисляем дефицит \gls{symb:auto:m9e0a2d54}, полный числитель \gls{symb:auto:mafc1331a} и знаменатель~\gls{symb:auto:m50c9e8d5}:
+ \begin{align*}
+ \delta\zeta_{\mathrm{real}}(x_+) &= 259\,584 - 134\,862 = 124\,722,\\
+ z_{\mathrm{drive}}(x_+) &= +70\,980 + (+1)\times 124\,722 = +195\,702,\\
+ D(x_+) &= 134\,862 + 21\,632 + 8\,192 = 164\,686.
+ \end{align*}
+ Для парного узла \gls{symb:auto:md193985b} по другую сторону стенки все 4 междоменные разности меняют знак (\gls{symb:auto:m7cb4803f}), поэтому чётная сумма \gls{symb:auto:mc10534c6}, дефицит \gls{symb:auto:md417be2f} и знаменатель \gls{symb:auto:medae42f4} остаются теми же самыми, а нечётная сумма \gls{symb:auto:m59aef01e} и числитель \gls{symb:auto:m905e555a} меняют знак на противоположный.
+ Умножая числитель на \gls{symb:auto:m2964c47d} (\gls{symb:auto:m045c3cb4}) и деля с остатком на \gls{symb:auto:m056ae9f2}:
+ \[
+ 12\,524\,928 \;=\; 76\times 164\,686 + 8\,792,
+ \qquad
+ -12\,524\,928 \;=\; (-77)\times 164\,686 + 155\,894,
+ \]
+ получаем по определению целой части \gls{symb:auto:md8f24214}:
+ \[
+ \Phi(z=0^+,0) = \left\lfloor \frac{+12\,524\,928}{164\,686} \right\rfloor = +76,
+ \qquad
+ \Phi(z=-1^-,0) = \left\lfloor \frac{-12\,524\,928}{164\,686} \right\rfloor = -77.
+ \]
+ Поскольку остаток деления \gls{symb:auto:m5e2149b8} не равен нулю, округление вниз положительной и отрицательной дробей даёт неустранимую целочисленную асимметрию \gls{symb:auto:mc7b0073b} тик уже на первом такте.
+ \item \emph{Пошаговый расчёт четырёх вершин и четырёх рёбер центрального плакета \gls{symb:K3} на тактах \gls{symb:auto:m9e0e4d0d} (переброс через противофазный порог 256):}
+ рассмотрим горизонтальный квадратный плакет \gls{symb:auto:mda247e75} в слое \gls{symb:auto:m66115936} прямо над вершиной трёхгранного угла~\gls{symb:K3} с четырьмя углами
+ \[
+ V_0 = (-1,-1,0),\qquad V_1 = (-1,-1,1),\qquad V_2 = (-1,0,1),\qquad V_3 = (-1,0,0).
+ \]
+ В начальный момент \gls{symb:auto:m31056375} все четыре угла лежат внутри шара нуклеации (\gls{symb:auto:me47e2205}):
+ \begin{itemize}[nosep,leftmargin=*]
+ \item \gls{symb:auto:m508b1f39} имеет \gls{symb:auto:m585645ed} и лежит в октанте \gls{symb:auto:m7af48a27} (\gls{symb:auto:mf0592980}), откуда \gls{symb:auto:mf143bb16};
+ \item \gls{symb:auto:m74f84fbb} имеет \gls{symb:auto:mb9d17ed4} и лежит в октанте \gls{symb:auto:m7af48a27} (\gls{symb:auto:mf0592980}), откуда \gls{symb:auto:m5e707cc0};
+ \item \gls{symb:auto:m41acdcd6} имеет \gls{symb:auto:mb9d17ed4} и лежит в октанте \gls{symb:auto:mb6a78d1d} (\gls{symb:auto:m2b3ad013}), откуда \gls{symb:auto:me55a2112};
+ \item \gls{symb:auto:m2d2f1d97} имеет \gls{symb:auto:md6073640} и лежит в октанте \gls{symb:auto:mb6a78d1d} (\gls{symb:auto:m2b3ad013}), откуда \gls{symb:auto:m0fee0862}.
+ \end{itemize}
+ Проверим четыре ребра квадрата \gls{symb:auto:mfc67e51f} при \gls{symb:auto:m31056375} по формуле~\eqref{eq:quotient-remainder-512}:
+ \begin{align*}
+ e_{01}\colon &\quad (d_0\varphi)_{01}(0) = 123 - 103 = +20 \implies k_{01}(0)=0,\ \ A_{01}(0)=+20;\\
+ e_{12}\colon &\quad (d_0\varphi)_{12}(0) = 0 - 123 = -123 \implies k_{12}(0)=0,\ \ A_{12}(0)=-123;\\
+ e_{23}\colon &\quad (d_0\varphi)_{23}(0) = 492 - 0 = 512 - 20 \implies k_{23}(0)=+1,\ \ A_{23}(0)=-20;\\
+ e_{30}\colon &\quad (d_0\varphi)_{30}(0) = 103 - 492 = -512 + 123 \implies k_{30}(0)=-1,\ \ A_{30}(0)=+123.
+ \end{align*}
+ Сумма частных и остатков по квадрату при \gls{symb:auto:m31056375} равна нулю:
+ \[
+ n_{f_\star}(0) = -(0 + 0 + 1 - 1) = 0,
+ \qquad
+ (d_1 A)_{f_\star}(0) = 20 + (-123) + (-20) + 123 = 0.
+ \]
+ Теперь сделаем два шага по времени \gls{symb:auto:ma9f9c1c8}.
+ При старте с покоя (\gls{symb:auto:m22eaaf79}) шаг второго порядка \gls{symb:auto:m8cec3249} даёт:
+ \begin{align*}
+ \varphi(x,1) &= \bigl(\varphi(x,0) + \Phi(x,0)\bigr)\bmod 512,\\
+ \varphi(x,2) &= \bigl(\varphi(x,0) + 2\Phi(x,0) + \Phi(x,1)\bigr)\bmod 512.
+ \end{align*}
+ Значения ворот \gls{symb:auto:m41fe9323} и \gls{symb:auto:m8a891fde} в четырёх вершинах плакета равны \gls{symb:auto:m6aaa5f6b} и \gls{symb:auto:m00768e99}.
+ Вычислим фазы \gls{symb:auto:m83dd8ead} и \gls{symb:auto:m5468c524} в каждом из четырёх углов без пропусков:
+ \begin{itemize}[nosep,leftmargin=*]
+ \item угол \gls{symb:auto:m1d72b2d5};
+ на втором такте \gls{symb:auto:ma8fe4d04};
+ \item угол \gls{symb:auto:mc2a7aa0b};
+ на втором такте \gls{symb:auto:m76de28b0};
+ \item угол \gls{symb:auto:mc513a218};
+ на втором такте \gls{symb:auto:m491fd41a};
+ \item угол \gls{symb:auto:m0c87a31a};
+ на втором такте \gls{symb:auto:mfbd33ed0}.
+ \end{itemize}
+ При \gls{symb:auto:m69628c3f} для фаз \gls{symb:auto:mc2a93bf5} все четыре разности лежат внутри \gls{symb:auto:m978a6393}: \gls{symb:auto:mee4fff7b}, \gls{symb:auto:mfa3b6c33}, \gls{symb:auto:m98277d1f}, \gls{symb:auto:m630f0585}, поэтому все \gls{symb:auto:m46f3b2ad} и \gls{symb:auto:m2790729a} (\gls{symb:auto:m80308aaf}).
+ А на такте \gls{symb:auto:m8ea0e3f6} для фаз \gls{symb:auto:m70d9d404} выпишем деление~\eqref{eq:quotient-remainder-512} на каждом из четырёх рёбер квадрата:
+ \begin{align*}
+ e_{01}\colon &\ (d_0\varphi)_{01}(2) = 71 - 39 = +32 \implies k_{01}(2) = \lfloor 287/512\rfloor = 0,\ A_{01}(2) = +32;\\
+ e_{12}\colon &\ (d_0\varphi)_{12}(2) = 156 - 71 = +85 \implies k_{12}(2) = \lfloor 340/512\rfloor = 0,\ A_{12}(2) = +85;\\
+ e_{23}\colon &\ (d_0\varphi)_{23}(2) = 352 - 156 = +196 \implies k_{23}(2) = \lfloor 451/512\rfloor = 0,\ A_{23}(2) = +196;\\
+ e_{30}\colon &\ (d_0\varphi)_{30}(2) = 39 - 352 = -313 \implies k_{30}(2) = \lfloor -58/512\rfloor = -1,\ A_{30}(2) = +199.
+ \end{align*}
+ Складываем теперь частные \gls{symb:auto:me655c067} и остатки \gls{symb:auto:md0805f62} по четырём сторонам квадрата \gls{symb:auto:mda247e75}:
+ \[
+ n_{f_\star}(2) = -(0 + 0 + 0 - 1) = +1,
+ \qquad
+ (d_1 A)_{f_\star}(2) = 32 + 85 + 196 + 199 = 512 = +1\cdot\phaseRingCount.
+ \]
+ Мы видим рождение топологического заряда своими глазами на уровне сложения четырёх целых чисел: три стороны квадрата накопили положительный набег \gls{symb:auto:mb190a454} тиков, который перешагнул полуоборот Паули 256, поэтому на замыкающей четвёртой стороне разность -313 перебросила единицу в частное \gls{symb:auto:m339ca284}, превратив кратчайшую дугу в +199 и замкнув полный вихревой оборот \gls{symb:auto:ma4735f68} тиков (\gls{symb:auto:m7ca688c1}).
+ \end{enumerate}
+ Суммарно на такте \gls{symb:auto:m8ea0e3f6} этот двухшаговый переброс частного \gls{symb:auto:m658b8916} через противофазный порог 256 тиков на границе трёхгранного угла~\gls{symb:K3}
+ рождает из этого безвихревого состояния в плоскости~\gls{symb:xy} ровно \gls{symb:auto:m4d00f292} вихревых плакетов (13 дипольных пар \gls{symb:auto:ma3a1e37e}), в плоскости~\gls{symb:yz} --- также ровно \gls{symb:auto:m7d9ffcd0} вихревых плакетов, а в плоскости~\gls{symb:xz} (содержащей ось рампы океана~\gls{symb:auto:m593f4cff} и разрез~\gls{symb:auto:m395df8f7}) --- ровно \gls{symb:auto:m95634d19} вихревых плакета:
+ \begin{equation}
+ \label{eq:t2-26-vortex-plaquettes}
+ \begin{aligned}
+ \sum_{f\in\square_{xy}}|n_f(2)| &= \sum_{f\in\square_{yz}}|n_f(2)| = 2N_\varphi = 26,\qquad
+ \sum_{f\in\square_{xz}}|n_f(2)| = 2N_\varphi + |\triangle| = 34,\\
+ \sum_{f\in\square_{\mathrm{all}}}|n_f(2)| &= 6N_\varphi + |\triangle| = 86.
+ \end{aligned}
+ \end{equation}
+ По дискретному закону Гаусса~\eqref{eq:discrete-gauss-b} (\gls{symb:auto:m3fa341ee}, \gls{symb:auto:m41fcf164} в каждом элементарном кубе решётки) эти 86 плакетов не имеют свободных концов и образуют ровно 10 замкнутых вихревых колец, пронизывающих 85 элементарных кубов (84 куба степени~2 и 1 четырёхкратный узел сцепления степени~4 в точке \gls{symb:auto:m2b817b61}).
 \item \textbf{Явный закон движения вихревых плакетов \gls{symb:auto:me2c0ae80} и вихревых петель через дефект аддитивности целой части:}
-  подстановка точной квадратуры фазы \gls{symb:auto:ma356b051} в евклидово деление~\eqref{eq:quotient-remainder-512}
-  и суммирование по замкнутому контуру грани \gls{symb:auto:mc50cde8d} (где сумма градиентов \gls{symb:auto:m667cbbe5} и \gls{symb:auto:mbb89ef87} тождественно сокращается)
-  выражают топологический заряд любого плакета \gls{symb:auto:me781f117} и его одношаговое приращение \gls{symb:auto:m17272061} в любой момент времени~\gls{symb:auto:m81d4edba} замкнутой формулой:
-  \begin{equation}
-  \label{eq:explicit-plaquette-law-of-motion}
-    n_f(t)
-    \;=\;
-    -\sum_{e\in\partial f}
-    \left\lfloor
-      \frac{(d_0\varphi)_e(0) + \sum_{\tau=0}^{t-1}(t-\tau)\bigl(d_0\Phi(\tau)\bigr)_e + \Phi_{\mathrm{Pauli}} - 1}{\phaseRingCount}
-    \right\rfloor
-    \;\in\; \mathbb{Z}.
-  \end{equation}
-  Из~\eqref{eq:explicit-plaquette-law-of-motion} следует, что пока на рёбрах \gls{symb:auto:mae773e07} треугольная сумма градиентов ворот не пересекает нечётное кратное противофазного порога \gls{symb:auto:me1bb5131}, заряд плакета строго постоянен (\gls{symb:auto:m4d513c57}). В момент переброса \gls{symb:auto:ma9645d42} на общем ребре \gls{symb:auto:m74373513} двух граней заряд меняется одновременно на двух гранях (\gls{symb:auto:mc7eeeac6}, \gls{symb:auto:m3d5a1d27}), реализуя ровно три элементарных процесса кинематики материи: рождение дипольной пары \gls{symb:auto:m4c637836}, перешагивание вихревой нити на соседнюю грань \gls{symb:auto:m7006fb5e} и аннигиляцию пары \gls{symb:auto:m05720655} в излучение~\gls{symb:auto:m67c3ce8c}.
+ подстановка точной квадратуры фазы \gls{symb:auto:ma356b051} в евклидово деление~\eqref{eq:quotient-remainder-512}
+ и суммирование по замкнутому контуру грани \gls{symb:auto:mc50cde8d} (где сумма градиентов \gls{symb:auto:m667cbbe5} и \gls{symb:auto:mbb89ef87} тождественно сокращается)
+ выражают топологический заряд любого плакета \gls{symb:auto:me781f117} и его одношаговое приращение \gls{symb:auto:m17272061} в любой момент времени~\gls{symb:auto:m81d4edba} замкнутой формулой:
+ \begin{equation}
+ \label{eq:explicit-plaquette-law-of-motion}
+ n_f(t)
+ \;=\;
+ -\sum_{e\in\partial f}
+ \left\lfloor
+ \frac{(d_0\varphi)_e(0) + \sum_{\tau=0}^{t-1}(t-\tau)\bigl(d_0\Phi(\tau)\bigr)_e + \Phi_{\mathrm{Pauli}} - 1}{\phaseRingCount}
+ \right\rfloor
+ \;\in\; \mathbb{Z}.
+ \end{equation}
+ Из~\eqref{eq:explicit-plaquette-law-of-motion} следует, что пока на рёбрах \gls{symb:auto:mae773e07} треугольная сумма градиентов ворот не пересекает нечётное кратное противофазного порога \gls{symb:auto:me1bb5131}, заряд плакета строго постоянен (\gls{symb:auto:m4d513c57}). В момент переброса \gls{symb:auto:ma9645d42} на общем ребре \gls{symb:auto:m74373513} двух граней заряд меняется одновременно на двух гранях (\gls{symb:auto:mc7eeeac6}, \gls{symb:auto:m3d5a1d27}), реализуя ровно три элементарных процесса кинематики материи: рождение дипольной пары \gls{symb:auto:m4c637836}, перешагивание вихревой нити на соседнюю грань \gls{symb:auto:m7006fb5e} и аннигиляцию пары \gls{symb:auto:m05720655} в излучение~\gls{symb:auto:m67c3ce8c}.
 \item \textbf{Однозначность барион-фотонного отношения \gls{symb:etaB} как отношения выходов частного и остатка деления~\eqref{eq:quotient-remainder-512}:}
-  поскольку частное \gls{symb:auto:m9f3432de} и остаток \gls{symb:auto:m210c5828} порождаются одним и тем же делением \gls{symb:auto:mf09949ce} на \gls{symb:auto:mb86d9c83},
-  отношение числа выживших барионных узлов (\gls{symb:auto:m1b249c2a}) к числу фотонных квантов (\gls{symb:auto:mb89eb125}) есть доля
-  переполнений главного интервала в полном потоке кубооктаэдра: на \gls{symb:auto:m7d9ffcd0} вихревых плакетов~\eqref{eq:t2-26-vortex-plaquettes}
-  CP-нечётная мнимая компонента гауссовой факторизации кулоновского канала \gls{symb:auto:mfef621bf}
-  составляет \gls{symb:auto:m82eaef3f}, доля внешних лучей рёберного канала \gls{symb:auto:m9b1a1b4f}
-  на \gls{symb:auto:m3cead1fb} октантных ступеней равна \gls{symb:auto:m954d17b1}, а прохождение через
-  \gls{symb:auto:m2979e3c4} квадранта квадратной грани даёт фактор \gls{symb:auto:mf3ac590c}:
-  \begin{equation}
-  \label{eq:eta-b-from-quotient-remainder}
-    \eta_B \;=\; \frac{\mathrm{mod\_bits}}{2\,N_\varphi}\cdot\frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^{d_{\mathrm{in}}(\square)}
-    \;=\; \frac{9}{26}\cdot\frac{5}{8}\,\alpha_{\mathrm{fs}}^4
-    \;=\; \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}135\times 10^{-10}.
-  \end{equation}
+ поскольку частное \gls{symb:auto:m9f3432de} и остаток \gls{symb:auto:m210c5828} порождаются одним и тем же делением \gls{symb:auto:mf09949ce} на \gls{symb:auto:mb86d9c83},
+ отношение числа выживших барионных узлов (\gls{symb:auto:m1b249c2a}) к числу фотонных квантов (\gls{symb:auto:mb89eb125}) есть доля
+ переполнений главного интервала в полном потоке кубооктаэдра: на \gls{symb:auto:m7d9ffcd0} вихревых плакетов~\eqref{eq:t2-26-vortex-plaquettes}
+ CP-нечётная мнимая компонента гауссовой факторизации кулоновского канала \gls{symb:auto:mfef621bf}
+ составляет \gls{symb:auto:m82eaef3f}, доля внешних лучей рёберного канала \gls{symb:auto:m9b1a1b4f}
+ на \gls{symb:auto:m3cead1fb} октантных ступеней равна \gls{symb:auto:m954d17b1}, а прохождение через
+ \gls{symb:auto:m2979e3c4} квадранта квадратной грани даёт фактор \gls{symb:auto:mf3ac590c}:
+ \begin{equation}
+ \label{eq:eta-b-from-quotient-remainder}
+ \eta_B \;=\; \frac{\mathrm{mod\_bits}}{2\,N_\varphi}\cdot\frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^{d_{\mathrm{in}}(\square)}
+ \;=\; \frac{9}{26}\cdot\frac{5}{8}\,\alpha_{\mathrm{fs}}^4
+ \;=\; \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}135\times 10^{-10}.
+ \end{equation}
 \end{enumerate}
 \end{corollary}
 
@@ -666,59 +666,59 @@
 и одном клеточном комплексе кубооктаэдра (12 вершин, 24 ребра, \gls{symb:auto:m48893e29} граней):
 \begin{enumerate}[label=(\arabic*)]
 \item \textbf{Квантовая механика (Шрёдингер, Гейзенберг, Паули):}
-  чётный дефицит голономии \gls{symb:auto:m9e0a2d54}~\eqref{eq:even-holonomy-phase} даёт кинетический
-  член фазы и дисперсию волн; нечётная часть \gls{symb:auto:m51795385}~\eqref{eq:odd-holonomy-continuity}
-  даёт уравнение непрерывности без источника; порог \gls{symb:auto:m5661cf93} тик задаёт мёртвую зону
-  Гейзенберга, а полуоборот \gls{symb:auto:m9cd39f9c} тиков при насыщении потолка \gls{symb:auto:m80a0a035} --- запрет Паули.
+ чётный дефицит голономии \gls{symb:auto:m9e0a2d54}~\eqref{eq:even-holonomy-phase} даёт кинетический
+ член фазы и дисперсию волн; нечётная часть \gls{symb:auto:m51795385}~\eqref{eq:odd-holonomy-continuity}
+ даёт уравнение непрерывности без источника; порог \gls{symb:auto:m5661cf93} тик задаёт мёртвую зону
+ Гейзенберга, а полуоборот \gls{symb:auto:m9cd39f9c} тиков при насыщении потолка \gls{symb:auto:m80a0a035} --- запрет Паули.
 \item \textbf{Электромагнетизм (\gls{symb:auto:mff28a2b9}) и постоянная тонкой структуры \gls{symb:auto:alphaFs}:}
-  абелева связность \gls{symb:auto:m210c5828}~\eqref{eq:discrete-edge-connection} на 12 связях и поток \gls{symb:auto:mb4bf9e94}~\eqref{eq:discrete-plaquette-flux}
-  через грани кубооктаэдра подчиняются точным дискретным уравнениям Максвелла~\eqref{eq:discrete-faraday}--\eqref{eq:discrete-ampere-gauss},
-  а константа связи \gls{symb:auto:m7f680e98} (гл.~\ref{ch:alpha})
-  есть доля одного реберного канала в полном фазовом бюджете кубооктаэдра при \gls{symb:auto:mb0a9146b}.
+ абелева связность \gls{symb:auto:m210c5828}~\eqref{eq:discrete-edge-connection} на 12 связях и поток \gls{symb:auto:mb4bf9e94}~\eqref{eq:discrete-plaquette-flux}
+ через грани кубооктаэдра подчиняются точным дискретным уравнениям Максвелла~\eqref{eq:discrete-faraday}--\eqref{eq:discrete-ampere-gauss},
+ а константа связи \gls{symb:auto:m7f680e98} (гл.~\ref{ch:alpha})
+ есть доля одного реберного канала в полном фазовом бюджете кубооктаэдра при \gls{symb:auto:mb0a9146b}.
 \item \textbf{Слабое и сильное взаимодействия (\gls{symb:auto:me590daf3}):}
-  двухкомпонентный спинор \gls{symb:auto:m99f95a97} несёт точную локальную группу \gls{symb:auto:m41c0c82e} на звезде, а распределение
-  неабелева потока по оболочке кубооктаэдра распадается по двум типам её двумерных граней:
-  \gls{symb:auto:m540e8472} треугольных граней (восемь компонент глюонного октета, \gls{symb:auto:m37e07554})
-  и \gls{symb:auto:mc8c3aa92} квадратных граней (три координатные плоскости \gls{symb:auto:m5d2892f7} две ориентации).
+ двухкомпонентный спинор \gls{symb:auto:m99f95a97} несёт точную локальную группу \gls{symb:auto:m41c0c82e} на звезде, а распределение
+ неабелева потока по оболочке кубооктаэдра распадается по двум типам её двумерных граней:
+ \gls{symb:auto:m540e8472} треугольных граней (восемь компонент глюонного октета, \gls{symb:auto:m37e07554})
+ и \gls{symb:auto:mc8c3aa92} квадратных граней (три координатные плоскости \gls{symb:auto:m5d2892f7} две ориентации).
 \item \textbf{Гравитация (локальное замедление такта, знак градиента фазовой скорости и преломление Редже):}
-  вес ячейки \gls{symb:auto:mf115ecb9} стоит в знаменателе тех же самых ворот
-  \gls{symb:auto:m89f2db7a} (\cref{ch:evolution}).
-  Прямой замер на носителе (\gls{symb:auto:mfeacaf3e}, канонический 3D-вихрь \texttt{VORTEX\_P} на кипящем океане)
-  даёт монотонный рост знаменателя~\gls{symb:auto:m87e33f75} от периферии к центру одетого дефекта:
-  в далёком вакууме \gls{symb:auto:m5bd2fb65}, \gls{symb:auto:m3d0d0cbc}, \gls{symb:auto:me717a5a2};
-  на сфере~\gls{symb:auto:m33a4e6bc} (\gls{symb:auto:mb650f578}) \gls{symb:auto:m8fb830f4}, \gls{symb:auto:m1df52496};
-  на~\gls{symb:auto:mce8d6ef2} (\gls{symb:auto:me5eb05bb}) \gls{symb:auto:m408ecdca}, \gls{symb:auto:m2b90fab2};
-  на одевающей сфере~\gls{symb:S1} (\gls{symb:auto:mbffe2afa}, \gls{symb:auto:m1342bd83}) \gls{symb:auto:ma3b1d8bf}, \gls{symb:auto:m528fb3dd};
-  в ядре (\gls{symb:auto:m02f5d048}) \gls{symb:auto:md05d77dc}, \gls{symb:auto:md4b029d2}.
-  Поскольку приращение фазы пробной волны за один такт~\gls{symb:auto:mf7e66328} обратно пропорционально знаменателю ворот,
-  \[
-    \Delta\Phi_{\mathrm{test}}(r) \;\propto\; \frac{1}{\zeta_{\mathrm{real}}(r)+\mu^2(r)+K_P} \;=\; \frac{1}{D_{\mathrm{vac}}\bigl(1+\varepsilon_{\mathrm{eff}}(r)\bigr)},
-    \qquad
-    \frac{d D(r)}{d r} < 0,
-  \]
-  угловая скорость набега фазы при приближении к массивному узлу (\gls{symb:auto:mf9bdb832}) строго \textbf{убывает}.
-  Поворот волнового фронта при этом происходит \textbf{строго локально на одном ребре за один такт~\gls{symb:auto:mf7e66328}},
-  без обращения к глобальному вариационному принципу Ферма. Действительно, для любых двух соседних узлов
-  поперечного ребра \gls{symb:auto:m83e766cd} (где \gls{symb:auto:mc0d40324} лежит на один шаг~\gls{symb:auto:m0f4f5144}
-  ближе к массивному центру, так что \gls{symb:auto:m9d7fc434}) приращение реберной разности фаз
-  \gls{symb:auto:m34fd6505} за один такт~\gls{symb:auto:mf7e66328} равно когранице
-  локального шага ворот~\gls{symb:auto:Phi} (частный случай дискретного закона Фарадея~\eqref{eq:discrete-faraday} при \gls{symb:auto:m0e2ba7b3}):
-  \begin{equation}
-  \label{eq:local-edge-refraction}
-    \Delta_t A_\perp(x_{\mathrm{out}}\to x_{\mathrm{in}})
-    \;=\;
-    (d_0\Phi)_{x_{\mathrm{out}}\to x_{\mathrm{in}}}
-    \;=\;
-    \Phi(x_{\mathrm{in}}) - \Phi(x_{\mathrm{out}})
-    \;<\; 0.
-  \end{equation}
-  Точка фронта~\gls{symb:auto:mc0d40324}, ближайшая к массивному узлу, за один такт поворачивает фазу на меньшее число тиков,
-  чем соседняя внешняя точка~\gls{symb:auto:m056c89db} того же ребра, поэтому дискретный волновой вектор фронта на каждом
-  такте получает поперечное приращение вдоль локального градиента знаменателя ворот \gls{symb:auto:m29dd188a},
-  заворачивая фронт \textbf{к массивному центру}, а не от него.
-  Континуальный показатель преломления вакуума \gls{symb:auto:md590cbd3}
-  (\gls{symb:auto:m32aefe89}), принцип Ферма (\gls{symb:auto:md5b1a4ef}) и угол гравитационного отклонения \gls{symb:auto:mcc58100a}
-  (\cref{rem:channel-gr-open-in-book}) являются лишь длинноволновой суммой этих одношаговых реберных поворотов~\eqref{eq:local-edge-refraction} на~\gls{symb:Ttemp}.
+ вес ячейки \gls{symb:auto:mf115ecb9} стоит в знаменателе тех же самых ворот
+ \gls{symb:auto:m89f2db7a} (\cref{ch:evolution}).
+ Прямой замер на носителе (\gls{symb:auto:mfeacaf3e}, канонический 3D-вихрь \texttt{VORTEX\_P} на кипящем океане)
+ даёт монотонный рост знаменателя~\gls{symb:auto:m87e33f75} от периферии к центру одетого дефекта:
+ в далёком вакууме \gls{symb:auto:m5bd2fb65}, \gls{symb:auto:m3d0d0cbc}, \gls{symb:auto:me717a5a2};
+ на сфере~\gls{symb:auto:m33a4e6bc} (\gls{symb:auto:mb650f578}) \gls{symb:auto:m8fb830f4}, \gls{symb:auto:m1df52496};
+ на~\gls{symb:auto:mce8d6ef2} (\gls{symb:auto:me5eb05bb}) \gls{symb:auto:m408ecdca}, \gls{symb:auto:m2b90fab2};
+ на одевающей сфере~\gls{symb:S1} (\gls{symb:auto:mbffe2afa}, \gls{symb:auto:m1342bd83}) \gls{symb:auto:ma3b1d8bf}, \gls{symb:auto:m528fb3dd};
+ в ядре (\gls{symb:auto:m02f5d048}) \gls{symb:auto:md05d77dc}, \gls{symb:auto:md4b029d2}.
+ Поскольку приращение фазы пробной волны за один такт~\gls{symb:auto:mf7e66328} обратно пропорционально знаменателю ворот,
+ \[
+ \Delta\Phi_{\mathrm{test}}(r) \;\propto\; \frac{1}{\zeta_{\mathrm{real}}(r)+\mu^2(r)+K_P} \;=\; \frac{1}{D_{\mathrm{vac}}\bigl(1+\varepsilon_{\mathrm{eff}}(r)\bigr)},
+ \qquad
+ \frac{d D(r)}{d r} < 0,
+ \]
+ угловая скорость набега фазы при приближении к массивному узлу (\gls{symb:auto:mf9bdb832}) строго \textbf{убывает}.
+ Поворот волнового фронта при этом происходит \textbf{строго локально на одном ребре за один такт~\gls{symb:auto:mf7e66328}},
+ без обращения к глобальному вариационному принципу Ферма. Действительно, для любых двух соседних узлов
+ поперечного ребра \gls{symb:auto:m83e766cd} (где \gls{symb:auto:mc0d40324} лежит на один шаг~\gls{symb:auto:m0f4f5144}
+ ближе к массивному центру, так что \gls{symb:auto:m9d7fc434}) приращение реберной разности фаз
+ \gls{symb:auto:m34fd6505} за один такт~\gls{symb:auto:mf7e66328} равно когранице
+ локального шага ворот~\gls{symb:auto:Phi} (частный случай дискретного закона Фарадея~\eqref{eq:discrete-faraday} при \gls{symb:auto:m0e2ba7b3}):
+ \begin{equation}
+ \label{eq:local-edge-refraction}
+ \Delta_t A_\perp(x_{\mathrm{out}}\to x_{\mathrm{in}})
+ \;=\;
+ (d_0\Phi)_{x_{\mathrm{out}}\to x_{\mathrm{in}}}
+ \;=\;
+ \Phi(x_{\mathrm{in}}) - \Phi(x_{\mathrm{out}})
+ \;<\; 0.
+ \end{equation}
+ Точка фронта~\gls{symb:auto:mc0d40324}, ближайшая к массивному узлу, за один такт поворачивает фазу на меньшее число тиков,
+ чем соседняя внешняя точка~\gls{symb:auto:m056c89db} того же ребра, поэтому дискретный волновой вектор фронта на каждом
+ такте получает поперечное приращение вдоль локального градиента знаменателя ворот \gls{symb:auto:m29dd188a},
+ заворачивая фронт \textbf{к массивному центру}, а не от него.
+ Континуальный показатель преломления вакуума \gls{symb:auto:md590cbd3}
+ (\gls{symb:auto:m32aefe89}), принцип Ферма (\gls{symb:auto:md5b1a4ef}) и угол гравитационного отклонения \gls{symb:auto:mcc58100a}
+ (\cref{rem:channel-gr-open-in-book}) являются лишь длинноволновой суммой этих одношаговых реберных поворотов~\eqref{eq:local-edge-refraction} на~\gls{symb:Ttemp}.
 \end{enumerate}
 Таким образом, гравитация (знаменатель ворот \gls{symb:auto:m3eef331d}), квантовая дисперсия (чётная часть числителя \gls{symb:auto:m9e0a2d54}),
 поток плотности (нечётная часть числителя \gls{symb:auto:m17690926}),
@@ -733,10 +733,10 @@
 полностью определяются комбинаторными инвариантами граней одношаговой оболочки кубооктаэдра в размерности~\gls{symb:auto:m6e65bd21}:
 \begin{equation}
 \label{eq:cubocta-face-invariants}
-  |N_{12}| = 2d(d-1) = 12,\quad
-  |\triangle| = 2^d = 8,\quad
-  |\square| = 2d = 6,\quad
-  d_{\mathrm{in}}(\square) = \frac{|N_{12}|}{d} = 2(d-1) = 4.
+ |N_{12}| = 2d(d-1) = 12,\quad
+ |\triangle| = 2^d = 8,\quad
+ |\square| = 2d = 6,\quad
+ d_{\mathrm{in}}(\square) = \frac{|N_{12}|}{d} = 2(d-1) = 4.
 \end{equation}
 Пусть \gls{symb:auto:m42330782}, \gls{symb:auto:ma491c532},
 \gls{symb:auto:m2db72f4b} и \gls{symb:auto:m88356d1a}.
@@ -745,57 +745,57 @@
 \begin{equation}
 \label{eq:quadrant-pauli-closed}
 \begin{aligned}
-  Q_\square &\;:=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} \;=\; 2^{|\triangle|-1} \;=\; 2\,K_P \;=\; 128,\\
-  \Phi_{\mathrm{Pauli}} &\;=\; \frac{\phaseRingCount}{2} \;=\; 2\,Q_\square \;=\; 2^{|\triangle|} \;=\; d_{\mathrm{in}}(\square)\,K_P \;=\; 256.
+ Q_\square &\;:=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} \;=\; 2^{|\triangle|-1} \;=\; 2\,K_P \;=\; 128,\\
+ \Phi_{\mathrm{Pauli}} &\;=\; \frac{\phaseRingCount}{2} \;=\; 2\,Q_\square \;=\; 2^{|\triangle|} \;=\; d_{\mathrm{in}}(\square)\,K_P \;=\; 256.
 \end{aligned}
 \end{equation}
 Тогда для каждого направленного ребра \gls{symb:auto:m52aa6dfc} со свёрнутой разностью фаз \gls{symb:auto:m98864b62}:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Чётная проекция ребра (когерентность) и чётное натяжение ребра:}
-  \begin{equation}
-  \label{eq:discrete-cos-closed}
-  \begin{aligned}
-    C(A_{xy}) &\;:=\; Q_\square - |A_{xy}| \;=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} - |A_{xy}| \;\in\; [-Q_\square,\,+Q_\square],\\
-    T(A_{xy}) &\;:=\; Q_\square - C(A_{xy}) \;=\; |A_{xy}| \;\ge\; 0.
-  \end{aligned}
-  \end{equation}
+ \begin{equation}
+ \label{eq:discrete-cos-closed}
+ \begin{aligned}
+ C(A_{xy}) &\;:=\; Q_\square - |A_{xy}| \;=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} - |A_{xy}| \;\in\; [-Q_\square,\,+Q_\square],\\
+ T(A_{xy}) &\;:=\; Q_\square - C(A_{xy}) \;=\; |A_{xy}| \;\ge\; 0.
+ \end{aligned}
+ \end{equation}
 \item \textbf{Нечётная проекция ребра (поток, сдвинутый на квадрант \gls{symb:Qsquare}):}
-  \begin{equation}
-  \label{eq:discrete-sin-closed}
-  \begin{aligned}
-    S(A_{xy}) &\;:=\; C\bigl(\mathrm{wrap}(A_{xy} - Q_\square)\bigr)
-    \;=\; \operatorname{sgn}(A_{xy})\cdot\Bigl(Q_\square - \bigl||A_{xy}| - Q_\square\bigr|\Bigr)\\
-    &\;=\; -S(A_{yx}) \;\in\; [-Q_\square,\,+Q_\square].
-  \end{aligned}
-  \end{equation}
+ \begin{equation}
+ \label{eq:discrete-sin-closed}
+ \begin{aligned}
+ S(A_{xy}) &\;:=\; C\bigl(\mathrm{wrap}(A_{xy} - Q_\square)\bigr)
+ \;=\; \operatorname{sgn}(A_{xy})\cdot\Bigl(Q_\square - \bigl||A_{xy}| - Q_\square\bigr|\Bigr)\\
+ &\;=\; -S(A_{yx}) \;\in\; [-Q_\square,\,+Q_\square].
+ \end{aligned}
+ \end{equation}
 \item \textbf{Метрическое тождество на квадратной грани (\gls{symb:L1}-инвариант) и точный пифагоров ротатор (\gls{symb:auto:mf1aae083}-инвариант без \gls{symb:auto:pi}):}
-  для всех \gls{symb:auto:ma6cf1d52} сумма модулей чётной и нечётной проекций тождественно постоянна:
-  \begin{equation}
-  \label{eq:l1-face-identity}
-    \bigl|C(A_{xy})\bigr| + \bigl|S(A_{xy})\bigr| \;\equiv\; Q_\square \;=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} \;=\; 2\,K_P,
-  \end{equation}
-  а целочисленная пифагорова тройка Кэли на квадранте квадратной грани
-  \begin{equation}
-  \label{eq:pythagorean-rotator-int}
-    P_x(A) := \operatorname{sgn}(C(A))\bigl(Q_\square^2 - S(A)^2\bigr),\quad
-    P_y(A) := 2\,Q_\square\,S(A),\quad
-    P_r(A) := Q_\square^2 + S(A)^2
-  \end{equation}
-  удовлетворяет точному основному тригонометрическому тождеству в целых числах:
-  \begin{equation}
-  \label{eq:pythagorean-identity-int}
-    P_x(A)^2 + P_y(A)^2 \;\equiv\; P_r(A)^2
-    \quad\Longleftrightarrow\quad
-    \left(\frac{Q_\square^2 - S^2}{Q_\square^2 + S^2}\right)^{\!2} + \left(\frac{2\,Q_\square\,S}{Q_\square^2 + S^2}\right)^{\!2} \;\equiv\; 1
-    \quad\forall\,A\in\mathbb{Z}_{\phaseRingCount}.
-  \end{equation}
-  В частности, на пороге дискретности \gls{symb:auto:m90543b2c} при \gls{symb:auto:mfd68e20b} ротатор~\eqref{eq:pythagorean-rotator-int}
-  даёт точную пифагорову тройку Гейзенберга \gls{symb:auto:m2c806b8e}, где \gls{symb:auto:mf5e606bf}.
+ для всех \gls{symb:auto:ma6cf1d52} сумма модулей чётной и нечётной проекций тождественно постоянна:
+ \begin{equation}
+ \label{eq:l1-face-identity}
+ \bigl|C(A_{xy})\bigr| + \bigl|S(A_{xy})\bigr| \;\equiv\; Q_\square \;=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} \;=\; 2\,K_P,
+ \end{equation}
+ а целочисленная пифагорова тройка Кэли на квадранте квадратной грани
+ \begin{equation}
+ \label{eq:pythagorean-rotator-int}
+ P_x(A):= \operatorname{sgn}(C(A))\bigl(Q_\square^2 - S(A)^2\bigr),\quad
+ P_y(A):= 2\,Q_\square\,S(A),\quad
+ P_r(A):= Q_\square^2 + S(A)^2
+ \end{equation}
+ удовлетворяет точному основному тригонометрическому тождеству в целых числах:
+ \begin{equation}
+ \label{eq:pythagorean-identity-int}
+ P_x(A)^2 + P_y(A)^2 \;\equiv\; P_r(A)^2
+ \quad\Longleftrightarrow\quad
+ \left(\frac{Q_\square^2 - S^2}{Q_\square^2 + S^2}\right)^{\!2} + \left(\frac{2\,Q_\square\,S}{Q_\square^2 + S^2}\right)^{\!2} \;\equiv\; 1
+ \quad\forall\,A\in\mathbb{Z}_{\phaseRingCount}.
+ \end{equation}
+ В частности, на пороге дискретности \gls{symb:auto:m90543b2c} при \gls{symb:auto:mfd68e20b} ротатор~\eqref{eq:pythagorean-rotator-int}
+ даёт точную пифагорову тройку Гейзенберга \gls{symb:auto:m2c806b8e}, где \gls{symb:auto:mf5e606bf}.
 \item \textbf{Выход к гармоническим \gls{symb:auto:mb9dabf8d} и \gls{symb:auto:mf5356d1e} на~\gls{symb:Ttemp}:}
-  при мягком чтении~\gls{symb:auto:calB} с отношением граней \gls{symb:auto:m4998362d} (\gls{symb:auto:m6f66e0ef})
-  и \gls{symb:auto:mbab22a13} многократная свёртка кусочно-линейных реберных проекций
-  \gls{symb:auto:m27de7bc2} по шагам оболочки кубооктаэдра переводит \gls{symb:L1}-ромб~\eqref{eq:l1-face-identity}
-  в гладкую \gls{symb:auto:mf1aae083}-окружность \gls{symb:auto:mfa812b8a} на~\gls{symb:Ttemp} (\cref{thm:t-cl}).
+ при мягком чтении~\gls{symb:auto:calB} с отношением граней \gls{symb:auto:m4998362d} (\gls{symb:auto:m6f66e0ef})
+ и \gls{symb:auto:mbab22a13} многократная свёртка кусочно-линейных реберных проекций
+ \gls{symb:auto:m27de7bc2} по шагам оболочки кубооктаэдра переводит \gls{symb:L1}-ромб~\eqref{eq:l1-face-identity}
+ в гладкую \gls{symb:auto:mf1aae083}-окружность \gls{symb:auto:mfa812b8a} на~\gls{symb:Ttemp} (\cref{thm:t-cl}).
 \end{enumerate}
 \end{theorem}
 
@@ -819,46 +819,46 @@
 Потребуем выполнения трёх арифметических условий замкнутости носителя:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Замок битового регистра (самодвойственность выборов бинарной занятости планковской ячейки по единичным векторам и пар переходов \gls{symb:auto:m75797717}):}
-  на планковском полу неделимая ячейка~\gls{symb:Vp} не может быть заполнена дробно --- она либо свободна (0), либо занята (1). Поэтому в \gls{symb:dimD}-мерном пространстве с единичными базисными векторами \gls{symb:auto:m56d93c5a} собственное состояние выбора узла складывается из 1~бита занятости самой центральной ячейки (покой вне осей) и \gls{symb:auto:md51f2c42} бинарных комбинаций участия (свободно/занято) единичных векторов по \gls{symb:dimD} измерениям --- всего \gls{symb:auto:m707b3333} позиций, тогда как число всех элементарных переходов \gls{symb:auto:m2d671b53} переноса занятости с одного единичного вектора на другой равно \gls{symb:auto:maaf42146} (распадаясь на \gls{symb:dimD} продольных переходов \gls{symb:auto:m2326eec4} и \gls{symb:auto:m8cf14dd6} плоскостных поворотов \gls{symb:auto:m75797717} при \gls{symb:auto:m09eca402}, которые со знаками порождают \gls{symb:auto:mc6a8bbae} вершин кубооктаэдра \gls{symb:auto:m6dfbc9ee} длины \gls{symb:auto:md87df9c3}). Биективное совпадение числа состояний выбора узла с числом пар переходов между единичными векторами даёт диофантово уравнение Каталана:
-  \begin{equation}
-  \label{eq:catalan-lock}
-    \mathrm{mod\_bits}(d) \;:=\; 1 + 2^d \;=\; d^2 \;=\; d + d(d-1).
-  \end{equation}
+ на планковском полу неделимая ячейка~\gls{symb:Vp} не может быть заполнена дробно --- она либо свободна (0), либо занята (1). Поэтому в \gls{symb:dimD}-мерном пространстве с единичными базисными векторами \gls{symb:auto:m56d93c5a} собственное состояние выбора узла складывается из 1~бита занятости самой центральной ячейки (покой вне осей) и \gls{symb:auto:md51f2c42} бинарных комбинаций участия (свободно/занято) единичных векторов по \gls{symb:dimD} измерениям --- всего \gls{symb:auto:m707b3333} позиций, тогда как число всех элементарных переходов \gls{symb:auto:m2d671b53} переноса занятости с одного единичного вектора на другой равно \gls{symb:auto:maaf42146} (распадаясь на \gls{symb:dimD} продольных переходов \gls{symb:auto:m2326eec4} и \gls{symb:auto:m8cf14dd6} плоскостных поворотов \gls{symb:auto:m75797717} при \gls{symb:auto:m09eca402}, которые со знаками порождают \gls{symb:auto:mc6a8bbae} вершин кубооктаэдра \gls{symb:auto:m6dfbc9ee} длины \gls{symb:auto:md87df9c3}). Биективное совпадение числа состояний выбора узла с числом пар переходов между единичными векторами даёт диофантово уравнение Каталана:
+ \begin{equation}
+ \label{eq:catalan-lock}
+ \mathrm{mod\_bits}(d) \;:=\; 1 + 2^d \;=\; d^2 \;=\; d + d(d-1).
+ \end{equation}
 \item \textbf{Замок целочисленности сектора Гейзенберга на кольце:} при объёме кольца \gls{symb:auto:m82941729}
-  и размере одношагового кластера \gls{symb:auto:m1888bda5} отношение
-  \begin{equation}
-  \label{eq:heisenberg-divisibility-lock}
-    \Delta\varphi_{\mathrm{disc}}(d) \;:=\; \frac{2^{1+2^d} + \bigl(1 + 2d(d-1)\bigr) + 2^d}{1 + 2d(d-1)} \;\in\; \mathbb{Z}
-  \end{equation}
-  делится нацело без остатка.
+ и размере одношагового кластера \gls{symb:auto:m1888bda5} отношение
+ \begin{equation}
+ \label{eq:heisenberg-divisibility-lock}
+ \Delta\varphi_{\mathrm{disc}}(d) \;:=\; \frac{2^{1+2^d} + \bigl(1 + 2d(d-1)\bigr) + 2^d}{1 + 2d(d-1)} \;\in\; \mathbb{Z}
+ \end{equation}
+ делится нацело без остатка.
 \item \textbf{Замок гауссовой факторизации кулоновского канала в \gls{symb:auto:m2b33a423}:} площадь «звезда \gls{symb:auto:m5d2892f7} октанты плюс ядро»
-  раскладывается в сумму квадратов стороны квадратной грани и разрядности регистра:
-  \begin{equation}
-  \label{eq:gaussian-coulomb-lock}
-    \hat M(d) \;:=\; 1 + 2d(d-1)\cdot 2^d \;=\; \bigl(2(d-1)\bigr)^2 + \bigl(1 + 2^d\bigr)^2.
-  \end{equation}
+ раскладывается в сумму квадратов стороны квадратной грани и разрядности регистра:
+ \begin{equation}
+ \label{eq:gaussian-coulomb-lock}
+ \hat M(d) \;:=\; 1 + 2d(d-1)\cdot 2^d \;=\; \bigl(2(d-1)\bigr)^2 + \bigl(1 + 2^d\bigr)^2.
+ \end{equation}
 \item \textbf{Замок булеана звезды потолка плотности \gls{symb:auto:m3064121e}:} при \gls{symb:auto:m763a24e5}
-  квадрат потолка амплитуды \gls{symb:auto:m54bc4caa} в точности совпадает с числом всех подмножеств связей звезды \gls{symb:auto:me92d2239}:
-  \begin{equation}
-  \label{eq:star-boolean-density-lock}
-    2\,|\square(d)| = 4d = 2d(d-1) = |N(d)|
-    \iff
-    K_P(d)^2 = 2^{2|\square(d)|} = 2^{|N(d)|} = 2^{12} = 4096.
-  \end{equation}
+ квадрат потолка амплитуды \gls{symb:auto:m54bc4caa} в точности совпадает с числом всех подмножеств связей звезды \gls{symb:auto:me92d2239}:
+ \begin{equation}
+ \label{eq:star-boolean-density-lock}
+ 2\,|\square(d)| = 4d = 2d(d-1) = |N(d)|
+ \iff
+ K_P(d)^2 = 2^{2|\square(d)|} = 2^{|N(d)|} = 2^{12} = 4096.
+ \end{equation}
 \end{enumerate}
 Тогда каждое из диофантовых уравнений~\eqref{eq:catalan-lock}, \eqref{eq:gaussian-coulomb-lock} и~\eqref{eq:star-boolean-density-lock} в отдельности, как и вся система~\eqref{eq:catalan-lock}--\eqref{eq:star-boolean-density-lock}, во всём множестве натуральных чисел \gls{symb:auto:m66ea2f7d}
 имеет \textbf{одно и только одно решение \gls{symb:auto:m92d322b1}}, из которого без единого свободного параметра однозначно следуют как все инварианты носителя и закона~\gls{symb:auto:m54fd1711}:
 \[
-  |N_{12}|=12,\;\; |\triangle|=8,\;\; |\square|=6,\;\; d_{\mathrm{in}}(\square)=4,\;\; \caKappaGeom^2=\frac{1}{2}\ \Bigl(\caKappaGeom=\frac{1}{\sqrt{2}}\Bigr),\;\;
-  \mathrm{mod\_bits}=9,\;\; \mathrm{frac\_bits}=6,
+ |N_{12}|=12,\;\; |\triangle|=8,\;\; |\square|=6,\;\; d_{\mathrm{in}}(\square)=4,\;\; \caKappaGeom^2=\frac{1}{2}\ \Bigl(\caKappaGeom=\frac{1}{\sqrt{2}}\Bigr),\;\;
+ \mathrm{mod\_bits}=9,\;\; \mathrm{frac\_bits}=6,
 \]
 \[
-  \phaseRingCount=512,\ K_P=64,\ K_P^2=4096,\ Q_\square=128,\ \Phi_{\mathrm{Pauli}}=256,\ N_\varphi=13,\ \Delta\varphi_{\mathrm{disc}}=41,\ \hat M = 97,
+ \phaseRingCount=512,\ K_P=64,\ K_P^2=4096,\ Q_\square=128,\ \Phi_{\mathrm{Pauli}}=256,\ N_\varphi=13,\ \Delta\varphi_{\mathrm{disc}}=41,\ \hat M = 97,
 \]
 так и \textbf{единственный 9-битный начальный вектор нуклеации Вселенной} \gls{symb:auto:mae52c6eb} на фоне кипящего океана~\gls{symb:auto:m24390d79}:
 \begin{equation}
 \label{eq:unique-initial-vector-d3}
-  \mathrm{IV}(d) \;:=\; 2^{2^d} + \bigl(2^d - 1\bigr) \;=\; 2^{8} + \bigl(2^{3} - 1\bigr) \;=\; 256 + 7 \;=\; \mathbf{263} \;=\; \texttt{0b1\_00000111},
+ \mathrm{IV}(d) \;:=\; 2^{2^d} + \bigl(2^d - 1\bigr) \;=\; 2^{8} + \bigl(2^{3} - 1\bigr) \;=\; 256 + 7 \;=\; \mathbf{263} \;=\; \texttt{0b1\_00000111},
 \end{equation}
 где старший бит \gls{symb:auto:mb22d8143} есть единичный бит хиральности центрального ядра (\gls{symb:auto:m57ec838c}),
 а младшие \gls{symb:auto:m540e8472} бит несут маску трёхгранного барионного угла~\gls{symb:K3} по \gls{symb:auto:m6e65bd21} координатным измерениям (\gls{symb:auto:md248e59c}),
@@ -869,9 +869,9 @@
 не содержат свободных параметров: вся физическая история есть единственная детерминированная целочисленная траектория
 \begin{equation}
 \label{eq:closed-universe-trajectory}
-  \symCapitalPsi^{t} \;=\; g^{t}\bigl(\mathrm{IV}(3)\bigr),
-  \qquad
-  d = 3,\quad \mathrm{IV}(3) = 263,\quad t\in\mathbb{Z}.
+ \symCapitalPsi^{t} \;=\; g^{t}\bigl(\mathrm{IV}(3)\bigr),
+ \qquad
+ d = 3,\quad \mathrm{IV}(3) = 263,\quad t\in\mathbb{Z}.
 \end{equation}
 \end{theorem}
 
@@ -882,11 +882,11 @@
 База индукции (\gls{symb:auto:m100288cc}): \gls{symb:auto:m6c94ab66}.
 Индуктивный переход (\gls{symb:auto:m28416985} при \gls{symb:auto:m6d9dda59}): пусть \gls{symb:auto:m8f7b48f5}. Умножая обе части на 2 и вычитая 1, получаем
 \[
-  2^{d+1} + 1 \;=\; 2(2^d + 1) - 1 \;>\; 2d^2 - 1.
+ 2^{d+1} + 1 \;=\; 2(2^d + 1) - 1 \;>\; 2d^2 - 1.
 \]
 Вычислим разность между \gls{symb:auto:mc772443c} и \gls{symb:auto:md5aef538}:
 \[
-  (2d^2 - 1) - (d^2 + 2d + 1) \;=\; d^2 - 2d - 2 \;=\; (d-1)^2 - 3.
+ (2d^2 - 1) - (d^2 + 2d + 1) \;=\; d^2 - 2d - 2 \;=\; (d-1)^2 - 3.
 \]
 Поскольку \gls{symb:auto:m6d9dda59}, имеем \gls{symb:auto:mfaaae5a4}, откуда \gls{symb:auto:m2035b786}, то есть \gls{symb:auto:m91f2f632},
 и по транзитивности \gls{symb:auto:mb3560f6a}. Следовательно, при \gls{symb:auto:m6d9dda59} уравнение~\eqref{eq:catalan-lock} решений не имеет,
@@ -894,9 +894,9 @@
 
 \emph{(iii)} Раскроем квадрат \gls{symb:auto:mc6e5a513} в правой части~\eqref{eq:gaussian-coulomb-lock} и вычтем 1 из обеих частей:
 \[
-  2d(d-1)\cdot 2^d \;=\; 4(d-1)^2 + 2\cdot 2^d + 2^{2d}
-  \quad\Longleftrightarrow\quad
-  2^d\bigl(2d(d-1) - 2 - 2^d\bigr) \;=\; 4(d-1)^2.
+ 2d(d-1)\cdot 2^d \;=\; 4(d-1)^2 + 2\cdot 2^d + 2^{2d}
+ \quad\Longleftrightarrow\quad
+ 2^d\bigl(2d(d-1) - 2 - 2^d\bigr) \;=\; 4(d-1)^2.
 \]
 Проверим \gls{symb:auto:m207631ad} прямой подстановкой:
 при \gls{symb:auto:m356a6487} левая часть равна \gls{symb:auto:m5ad067d1};
@@ -909,33 +909,33 @@
 Индуктивный переход (\gls{symb:auto:m28416985} при \gls{symb:auto:m49941c56}): пусть \gls{symb:auto:mf18e94ab}. Умножая на 2, получаем \gls{symb:auto:mfaa206a0}.
 Разность между \gls{symb:auto:m1f9d5b4b} и \gls{symb:auto:m83edbfeb} равна
 \[
-  (4d^2 - 4d - 4) - (2d^2 + 2d - 2) \;=\; 2d^2 - 6d - 2 \;=\; 2d(d-3) - 2 \;\ge\; 12\cdot 3 - 2 \;=\; 34 \;>\; 0,
+ (4d^2 - 4d - 4) - (2d^2 + 2d - 2) \;=\; 2d^2 - 6d - 2 \;=\; 2d(d-3) - 2 \;\ge\; 12\cdot 3 - 2 \;=\; 34 \;>\; 0,
 \]
 откуда \gls{symb:auto:m5410bcab}. Таким образом, для всех \gls{symb:auto:m49941c56} левая часть \gls{symb:auto:m0fd16ca1}, тогда как правая часть \gls{symb:auto:m56882345}.
 Следовательно, \gls{symb:auto:m6e65bd21} есть единственное решение~\eqref{eq:gaussian-coulomb-lock} во всём~\gls{symb:Nset}.
 
 \emph{(ii)} Запишем отношение~\eqref{eq:heisenberg-divisibility-lock} в виде
 \[
-  \Delta\varphi_{\mathrm{disc}}(d) \;=\; 1 + \frac{2^d\bigl(2^{2^d - d + 1} + 1\bigr)}{1 + 2d(d-1)}.
+ \Delta\varphi_{\mathrm{disc}}(d) \;=\; 1 + \frac{2^d\bigl(2^{2^d - d + 1} + 1\bigr)}{1 + 2d(d-1)}.
 \]
 При единственном корне \gls{symb:auto:m6e65bd21} уравнений~\eqref{eq:catalan-lock} и~\eqref{eq:gaussian-coulomb-lock} имеем \gls{symb:auto:mffa470e0},
 \gls{symb:auto:ma8ec5e6f} и \gls{symb:auto:m6d5d40a9}, откуда
 \[
-  \Delta\varphi_{\mathrm{disc}}(3) \;=\; 1 + \frac{8\times 65}{13} \;=\; 1 + 40 \;=\; 41 \;\in\; \mathbb{Z}.
+ \Delta\varphi_{\mathrm{disc}}(3) \;=\; 1 + \frac{8\times 65}{13} \;=\; 1 + 40 \;=\; 41 \;\in\; \mathbb{Z}.
 \]
 \emph{(iv)} Уравнение~\eqref{eq:star-boolean-density-lock} при \gls{symb:auto:mf996428a} после деления на \gls{symb:auto:m0381fe22} сводится к линейному уравнению \gls{symb:auto:ma0b6292d}, имеющему единственное решение \gls{symb:auto:m6e65bd21} (\gls{symb:auto:m2ca51689}, \gls{symb:auto:m17a377fe}).
 
 \emph{(v) Единственность кубооктаэдра ГЦК среди всех изотропных целочисленных оболочек в \gls{symb:Z3} (без теоремы Кеплера о континуальных шарах):}
-при найденном \gls{symb:auto:m6e65bd21} элементарный куб смещений \gls{symb:auto:mf9282842} (\gls{symb:auto:m96a4ddd2} ненулевых векторов) под действием кубической группы симметрии \gls{symb:Oh} (перестановки и смены знаков осей) распадается по манхэттенской норме \gls{symb:auto:m309a23e9} ровно на три орбиты (\texttt{cubic\_\allowbreak orbits\_\allowbreak partition\_\allowbreak 26}):
+при найденном \gls{symb:auto:m6e65bd21} элементарный куб смещений \gls{symb:auto:mf9282842} (\gls{symb:auto:m96a4ddd2} ненулевых векторов) под действием кубической группы симметрии \gls{symb:Oh} (перестановки и смены знаков осей) распадается по манхэттенской норме \gls{symb:auto:m309a23e9} ровно на три орбиты:
 \gls{symb:auto:m9abaf6c8} (простая кубическая решётка, \textbf{октаэдр}, \gls{symb:auto:m811017c5}),
 \gls{symb:auto:ma75a892e} (гранецентрированная кубическая решётка, \textbf{кубооктаэдр}, \gls{symb:auto:me49a778d}) и
 \gls{symb:auto:md1eb5550} (объёмноцентрированная кубическая решётка, \textbf{куб}, \gls{symb:auto:m65b87aa3}; \gls{symb:auto:m3a6c6b37}).
 Любая непустая \gls{symb:Oh}-изотропная одношаговая оболочка \gls{symb:auto:m5f35482f} есть объединение непустого подмножества орбит \gls{symb:auto:m2bf41e6c} с координационным числом \gls{symb:auto:ma3623464} (\gls{symb:auto:m4e642eb1} вариантов).
-Прямая проверка всех семи оболочек (\texttt{cuboctahedron\_\allowbreak unique\_\allowbreak isotropic\_\allowbreak shell\_\allowbreak d3}) показывает, что \textbf{каждый} из трёх замков при \gls{symb:auto:m6e65bd21} ---
+Прямая проверка всех семи оболочек показывает, что \textbf{каждый} из трёх замков при \gls{symb:auto:m6e65bd21} ---
 делимость Гейзенберга \gls{symb:auto:m7abad0a3} (\gls{symb:auto:m8e9bb287}),
 гауссов замок \gls{symb:auto:mef8542bb} и замок булеана звезды \gls{symb:auto:m02b906e7} ---
 выполняется \textbf{тогда и только тогда}, когда \gls{symb:auto:mb8d35da9}, то есть для чистого \textbf{кубооктаэдра ГЦК} (\gls{symb:auto:mb507ad41}, \gls{symb:auto:m7105b961}).
-В свою очередь, скрученный антикубооктаэдр гексагональной плотной упаковки (ГПУ, где также \gls{symb:auto:m7f61a8fa}) отсекается тем, что коцепной комплекс и антисимметричное расщепление голономии \gls{symb:auto:ma752bfc0} требуют центральной инверсии оболочки (\gls{symb:auto:md31cfcb2}, разбиение на 6 коллинеарных пар \gls{symb:auto:mb5e11f44}), которая выполняется на \gls{symb:auto:m3db654b2} (\texttt{fcc\_\allowbreak cuboctahedron\_\allowbreak centrosymmetric\_\allowbreak and\_\allowbreak planar\_\allowbreak incidence}) и нарушена в ГПУ (\gls{symb:auto:mbb429b76}).
+В свою очередь, скрученный антикубооктаэдр гексагональной плотной упаковки (ГПУ, где также \gls{symb:auto:m7f61a8fa}) отсекается тем, что коцепной комплекс и антисимметричное расщепление голономии \gls{symb:auto:ma752bfc0} требуют центральной инверсии оболочки (\gls{symb:auto:md31cfcb2}, разбиение на 6 коллинеарных пар \gls{symb:auto:mb5e11f44}), которая выполняется на \gls{symb:auto:m3db654b2} и нарушена в ГПУ (\gls{symb:auto:mbb429b76}).
 Таким образом, и размерность \gls{symb:auto:m6e65bd21}, и сама кубооктаэдральная оболочка ГЦК \gls{symb:auto:m3db654b2} однозначно выводятся из системы~\eqref{eq:catalan-lock}--\eqref{eq:star-boolean-density-lock} в~\gls{symb:auto:Z}.
 \end{proof}
 
@@ -955,8 +955,8 @@
 возврата замкнутых путей} на дискретной решётке при числе шагов \gls{symb:auto:m84488830} (формула Валлиса и формула Стирлинга для числа
 возвращающихся петель \gls{symb:auto:m3e51b193} из \gls{symb:auto:m7007624f} битовых маршрутов, \cref{thm:t-cl}):
 \[
-  \pi \;=\; \lim_{N\to\infty} \frac{1}{N}\left(\frac{2^{2N}}{\dbinom{2N}{N}}\right)^{\!2}
-  \;=\; 2\prod_{k=1}^{\infty}\frac{4k^2}{4k^2-1}.
+ \pi \;=\; \lim_{N\to\infty} \frac{1}{N}\left(\frac{2^{2N}}{\dbinom{2N}{N}}\right)^{\!2}
+ \;=\; 2\prod_{k=1}^{\infty}\frac{4k^2}{4k^2-1}.
 \]
 Каждый следующий знак числа~\gls{symb:auto:pi} кодирует следующий порядок комбинаторных корреляций многошаговых замкнутых
 путей на кубооктаэдральной решётке \gls{symb:auto:m9813df36}.
@@ -973,73 +973,73 @@
 Вся точная микрофизика исчерпывается четырьмя арифметическими правилами в целых числах~\gls{symb:auto:Z}, доступными прямому счёту:
 \begin{enumerate}[label=\textbf{Z\arabic*.},leftmargin=*]
 \item \textbf{Трёхмерность и геометрия упаковки из одного уравнения \gls{symb:auto:m7625813b}:}
-  единственный корень \gls{symb:auto:m6e65bd21} фиксирует кубооктаэдр с \gls{symb:auto:mae5f8636} соседями, \gls{symb:auto:m3cead1fb} треугольными
-  и \gls{symb:auto:m88133394} квадратными гранями (\gls{symb:auto:m2979e3c4}), разрядность слова \gls{symb:auto:ma0293df3}
-  (\gls{symb:auto:m1cb1a710}) и мантиссу амплитуды \gls{symb:auto:m544eb762} (\gls{symb:auto:md6717056}).
+ единственный корень \gls{symb:auto:m6e65bd21} фиксирует кубооктаэдр с \gls{symb:auto:mae5f8636} соседями, \gls{symb:auto:m3cead1fb} треугольными
+ и \gls{symb:auto:m88133394} квадратными гранями (\gls{symb:auto:m2979e3c4}), разрядность слова \gls{symb:auto:ma0293df3}
+ (\gls{symb:auto:m1cb1a710}) и мантиссу амплитуды \gls{symb:auto:m544eb762} (\gls{symb:auto:md6717056}).
 \item \textbf{Часы на 512 делений, порог дискретности 41 и зеркало Паули 256:}
-  на каждом ребре \gls{symb:auto:m7fdf83ac} работают кусочно-линейные проекции квадратной грани \gls{symb:auto:m45fb2279} и \gls{symb:auto:mb4244dc2}
-  с тождеством \gls{symb:auto:m557f00e8}; ворота \gls{symb:auto:m46272d3d} открываются только при \gls{symb:auto:mbea83a6c} тик,
-  а при параллельном перекрытии двух спиноров в ячейке срабатывает полуоборот \gls{symb:auto:m9cd39f9c} тиков.
+ на каждом ребре \gls{symb:auto:m7fdf83ac} работают кусочно-линейные проекции квадратной грани \gls{symb:auto:m45fb2279} и \gls{symb:auto:mb4244dc2}
+ с тождеством \gls{symb:auto:m557f00e8}; ворота \gls{symb:auto:m46272d3d} открываются только при \gls{symb:auto:mbea83a6c} тик,
+ а при параллельном перекрытии двух спиноров в ячейке срабатывает полуоборот \gls{symb:auto:m9cd39f9c} тиков.
 \item \textbf{Свет и материя как остаток и частное одного деления на 512:}
-  при евклидовом делении реберной разности фаз \gls{symb:auto:md9bba7d5} со сдвигом в \gls{symb:auto:m978a6393}
-  остаток \gls{symb:auto:m210c5828} переносит безысточниковые волны излучения (\gls{symb:auto:m2655523a}), а кограница неполного частного
-  \gls{symb:auto:m951e00e3} образует дискретные топологические заряды материи.
+ при евклидовом делении реберной разности фаз \gls{symb:auto:md9bba7d5} со сдвигом в \gls{symb:auto:m978a6393}
+ остаток \gls{symb:auto:m210c5828} переносит безысточниковые волны излучения (\gls{symb:auto:m2655523a}), а кограница неполного частного
+ \gls{symb:auto:m951e00e3} образует дискретные топологические заряды материи.
 \item \textbf{Единая обратимая траектория Вселенной \gls{symb:auto:m57f0564f}, её явная квадратура через треугольное ядро Грина и замкнутый световой конус из \gls{symb:auto:mb7fd7bce}:}
-  поворот фазы есть сложение по модулю~512, \gls{symb:auto:m984d6183}
-  (с буквальным обращением времени \gls{symb:auto:m4759054f}), стартующее из единственного
-  9-битного начального вектора \gls{symb:auto:m10400011}, который задаёт начальное условие в каждой ячейке решётки без единого свободного числа (\gls{symb:auto:m6ce022c1} при \gls{symb:auto:m16ea26b6} и \gls{symb:auto:mf85f2346} вне шара; \gls{symb:auto:mdc3eb1d5}).
-  Из явной заданности \gls{symb:auto:mb7fd7bce} следуют четыре точных аналитических интеграла траектории \gls{symb:auto:m57f0564f}:
-  \begin{enumerate}[label=(\alph*),nosep]
-  \item \emph{Поячеечный инвариант амплитуды и относительной спинорной фазы (стационарность предиката Паули~\Axref{ax:A16}):}
-    для всех \gls{symb:auto:m3625a4fa} выполняются \gls{symb:auto:mc30b58aa} и
-    \[
-      \bigl(\varphi_1(x,t)-\varphi_0(x,t)\bigr)\bmod 512
-      \;\equiv\;
-      123\,\bigl(b_1(\mathrm{oct}(x))-b_0(\mathrm{oct}(x))\bigr)\,\mathbf{1}_{\|x\|\le 6}\bmod 512.
-    \]
-    Следствие: поскольку оба условия предиката Паули (\gls{symb:auto:m1accf077} и \gls{symb:auto:m9e0b1888}) зависят только от инвариантов \gls{symb:auto:m348eb07a} и \gls{symb:auto:m7a11d512}, ячейка либо удовлетворяет им на всех тактах \gls{symb:auto:m3625a4fa}, либо не удовлетворяет никогда (в частности, для \gls{symb:auto:mb7fd7bce}, где \gls{symb:auto:maee93989} и \gls{symb:auto:m33d9737b}, внутри ячейки полуоборот Паули не включается ни на одном такте, а все перебросы через порог~256 происходят на межузловых рёбрах~\gls{symb:auto:m210c5828}).
-  \item \emph{Точная замкнутая квадратура с треугольным ядром Грина \gls{symb:auto:m82600e00}:}
-    перепишем закон шага второго порядка \gls{symb:auto:m9e80b742} для приращения фазы за один такт (угловой скорости \gls{symb:auto:ma650e9d9}):
-    \[
-      v_c(x,\tau+1) - v_c(x,\tau) \;=\; \Phi(x,\tau).
-    \]
-    При старте с покоя (\gls{symb:auto:md0540732}) последовательное сложение этих приращений по шагам \gls{symb:auto:m5e246802} даёт скорость и саму фазу без пропущенных шагов:
-    \begin{align*}
-      t=1\colon &\quad v_c(x,1) = \Phi(x,0),\quad
-        \varphi_c(x,1) = \varphi_c(x,0) + 1\,\Phi(x,0);\\
-      t=2\colon &\quad v_c(x,2) = \Phi(x,0) + \Phi(x,1),\quad
-        \varphi_c(x,2) = \varphi_c(x,0) + 2\,\Phi(x,0) + 1\,\Phi(x,1);\\
-      t=3\colon &\quad v_c(x,3) = \Phi(x,0) + \Phi(x,1) + \Phi(x,2),\\
-        &\quad \varphi_c(x,3) = \varphi_c(x,0) + 3\,\Phi(x,0) + 2\,\Phi(x,1) + 1\,\Phi(x,2).
-    \end{align*}
-    На произвольном такте \gls{symb:auto:m81d4edba} импульс \gls{symb:auto:mab3f5cdb}, полученный в момент~\gls{symb:auto:tau}, входит в каждую из \gls{symb:auto:mda466918} последующих скоростей \gls{symb:auto:mdc9bf5dd}, поэтому суммарная фаза выражается точной квадратурой:
-    \begin{equation}
-    \label{eq:exact-trajectory-quadrature}
-      \varphi_c(x,t)
-      \;=\;
-      \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512.
-    \end{equation}
-    Если на интервале \gls{symb:auto:m6fb41d01} ворота постоянны (\gls{symb:auto:ma543bb56}), вынесение \gls{symb:auto:md73daedd} за знак суммы оставляет сумму первых \gls{symb:auto:m8efd86fb} натуральных чисел \gls{symb:auto:m37a007c5}, сворачивая траекторию в параболу на циферблате~\gls{symb:Z512}:
-    \begin{equation}
-    \label{eq:stationary-gate-parabola}
-      \varphi_c(x,t)
-      \;=\;
-      \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512.
-    \end{equation}
-    При нечётном \gls{symb:auto:m775bced0} (\gls{symb:auto:m0f568cec}) условие возвращения фазы к начальному значению \gls{symb:auto:mca479046} равносильно делимости
-    \[
-      512 \;\Big|\; \frac{t(t+1)}{2}
-      \quad\Longleftrightarrow\quad
-      1024 = 2^{10} \;\Big|\; t(t+1).
-    \]
-    Так как соседние целые числа \gls{symb:auto:m8efd86fb} и \gls{symb:auto:me01d0ee3} взаимно просты (одно из них нечётно и не имеет общих делителей с~\gls{symb:auto:m63efff3c}), произведение \gls{symb:auto:m122be4b2} делится на 1024 тогда и только тогда, когда либо \gls{symb:auto:m11affb31}, либо \gls{symb:auto:m1278036c}.
-    Поэтому первое положительное возвращение самой фазы к \gls{symb:auto:m9d3a995b} наступает при \gls{symb:auto:m15909a4a}, то есть на такте \gls{symb:auto:m99250184}
-    (при этом на следующем такте \gls{symb:auto:mfdd31713} делится уже первый множитель~\gls{symb:auto:m8efd86fb}, так что \gls{symb:auto:meac39d0d}, и полное состояние второго порядка \gls{symb:auto:m658567c2} впервые возвращается в исходную точку покоя \gls{symb:auto:m38faf475} ровно через период \gls{symb:auto:md2d1b3e1} такта --- удвоенное спинорное накрытие \gls{symb:auto:m0f68a1f4}).
-  \item \emph{Точное стационарное решение вне светового конуса зародыша (\gls{symb:auto:m03d2bf42}):}
-    поскольку в фоновом океане~\gls{symb:auto:m24390d79} все реберные разности равны \gls{symb:auto:m3c88ada7} и пороговый затвор закрыт (\gls{symb:auto:m6dd33e0e}), для всех узлов вне светового конуса шара нуклеации траектория решена в замкнутом виде на все времена: \gls{symb:auto:m25f69dd0} при \gls{symb:auto:m03d2bf42}.
-  \item \emph{Конечное дерево переключений внутри светового конуса (\gls{symb:auto:me0dd2eb5}):}
-    внутри конуса сумма~\eqref{eq:exact-trajectory-quadrature} зависит от конечного дерева моментов переключения двух порогов в \gls{symb:auto:mab3f5cdb} --- порогового затвора \gls{symb:auto:md4280009} и разреза смены ветви \gls{symb:auto:m9cb0e546}, порождающих на \gls{symb:auto:m8ea0e3f6} рождение \gls{symb:auto:m29fc3a73} вихревых плакетов~\eqref{eq:t2-26-vortex-plaquettes} и последующий каскад эпох.
-  \end{enumerate}
+ поворот фазы есть сложение по модулю~512, \gls{symb:auto:m984d6183}
+ (с буквальным обращением времени \gls{symb:auto:m4759054f}), стартующее из единственного
+ 9-битного начального вектора \gls{symb:auto:m10400011}, который задаёт начальное условие в каждой ячейке решётки без единого свободного числа (\gls{symb:auto:m6ce022c1} при \gls{symb:auto:m16ea26b6} и \gls{symb:auto:mf85f2346} вне шара; \gls{symb:auto:mdc3eb1d5}).
+ Из явной заданности \gls{symb:auto:mb7fd7bce} следуют четыре точных аналитических интеграла траектории \gls{symb:auto:m57f0564f}:
+ \begin{enumerate}[label=(\alph*),nosep]
+ \item \emph{Поячеечный инвариант амплитуды и относительной спинорной фазы (стационарность предиката Паули~\Axref{ax:A16}):}
+ для всех \gls{symb:auto:m3625a4fa} выполняются \gls{symb:auto:mc30b58aa} и
+ \[
+ \bigl(\varphi_1(x,t)-\varphi_0(x,t)\bigr)\bmod 512
+ \;\equiv\;
+ 123\,\bigl(b_1(\mathrm{oct}(x))-b_0(\mathrm{oct}(x))\bigr)\,\mathbf{1}_{\|x\|\le 6}\bmod 512.
+ \]
+ Следствие: поскольку оба условия предиката Паули (\gls{symb:auto:m1accf077} и \gls{symb:auto:m9e0b1888}) зависят только от инвариантов \gls{symb:auto:m348eb07a} и \gls{symb:auto:m7a11d512}, ячейка либо удовлетворяет им на всех тактах \gls{symb:auto:m3625a4fa}, либо не удовлетворяет никогда (в частности, для \gls{symb:auto:mb7fd7bce}, где \gls{symb:auto:maee93989} и \gls{symb:auto:m33d9737b}, внутри ячейки полуоборот Паули не включается ни на одном такте, а все перебросы через порог~256 происходят на межузловых рёбрах~\gls{symb:auto:m210c5828}).
+ \item \emph{Точная замкнутая квадратура с треугольным ядром Грина \gls{symb:auto:m82600e00}:}
+ перепишем закон шага второго порядка \gls{symb:auto:m9e80b742} для приращения фазы за один такт (угловой скорости \gls{symb:auto:ma650e9d9}):
+ \[
+ v_c(x,\tau+1) - v_c(x,\tau) \;=\; \Phi(x,\tau).
+ \]
+ При старте с покоя (\gls{symb:auto:md0540732}) последовательное сложение этих приращений по шагам \gls{symb:auto:m5e246802} даёт скорость и саму фазу без пропущенных шагов:
+ \begin{align*}
+ t=1\colon &\quad v_c(x,1) = \Phi(x,0),\quad
+ \varphi_c(x,1) = \varphi_c(x,0) + 1\,\Phi(x,0);\\
+ t=2\colon &\quad v_c(x,2) = \Phi(x,0) + \Phi(x,1),\quad
+ \varphi_c(x,2) = \varphi_c(x,0) + 2\,\Phi(x,0) + 1\,\Phi(x,1);\\
+ t=3\colon &\quad v_c(x,3) = \Phi(x,0) + \Phi(x,1) + \Phi(x,2),\\
+ &\quad \varphi_c(x,3) = \varphi_c(x,0) + 3\,\Phi(x,0) + 2\,\Phi(x,1) + 1\,\Phi(x,2).
+ \end{align*}
+ На произвольном такте \gls{symb:auto:m81d4edba} импульс \gls{symb:auto:mab3f5cdb}, полученный в момент~\gls{symb:auto:tau}, входит в каждую из \gls{symb:auto:mda466918} последующих скоростей \gls{symb:auto:mdc9bf5dd}, поэтому суммарная фаза выражается точной квадратурой:
+ \begin{equation}
+ \label{eq:exact-trajectory-quadrature}
+ \varphi_c(x,t)
+ \;=\;
+ \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512.
+ \end{equation}
+ Если на интервале \gls{symb:auto:m6fb41d01} ворота постоянны (\gls{symb:auto:ma543bb56}), вынесение \gls{symb:auto:md73daedd} за знак суммы оставляет сумму первых \gls{symb:auto:m8efd86fb} натуральных чисел \gls{symb:auto:m37a007c5}, сворачивая траекторию в параболу на циферблате~\gls{symb:Z512}:
+ \begin{equation}
+ \label{eq:stationary-gate-parabola}
+ \varphi_c(x,t)
+ \;=\;
+ \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512.
+ \end{equation}
+ При нечётном \gls{symb:auto:m775bced0} (\gls{symb:auto:m0f568cec}) условие возвращения фазы к начальному значению \gls{symb:auto:mca479046} равносильно делимости
+ \[
+ 512 \;\Big|\; \frac{t(t+1)}{2}
+ \quad\Longleftrightarrow\quad
+ 1024 = 2^{10} \;\Big|\; t(t+1).
+ \]
+ Так как соседние целые числа \gls{symb:auto:m8efd86fb} и \gls{symb:auto:me01d0ee3} взаимно просты (одно из них нечётно и не имеет общих делителей с~\gls{symb:auto:m63efff3c}), произведение \gls{symb:auto:m122be4b2} делится на 1024 тогда и только тогда, когда либо \gls{symb:auto:m11affb31}, либо \gls{symb:auto:m1278036c}.
+ Поэтому первое положительное возвращение самой фазы к \gls{symb:auto:m9d3a995b} наступает при \gls{symb:auto:m15909a4a}, то есть на такте \gls{symb:auto:m99250184}
+ (при этом на следующем такте \gls{symb:auto:mfdd31713} делится уже первый множитель~\gls{symb:auto:m8efd86fb}, так что \gls{symb:auto:meac39d0d}, и полное состояние второго порядка \gls{symb:auto:m658567c2} впервые возвращается в исходную точку покоя \gls{symb:auto:m38faf475} ровно через период \gls{symb:auto:md2d1b3e1} такта --- удвоенное спинорное накрытие \gls{symb:auto:m0f68a1f4}).
+ \item \emph{Точное стационарное решение вне светового конуса зародыша (\gls{symb:auto:m03d2bf42}):}
+ поскольку в фоновом океане~\gls{symb:auto:m24390d79} все реберные разности равны \gls{symb:auto:m3c88ada7} и пороговый затвор закрыт (\gls{symb:auto:m6dd33e0e}), для всех узлов вне светового конуса шара нуклеации траектория решена в замкнутом виде на все времена: \gls{symb:auto:m25f69dd0} при \gls{symb:auto:m03d2bf42}.
+ \item \emph{Конечное дерево переключений внутри светового конуса (\gls{symb:auto:me0dd2eb5}):}
+ внутри конуса сумма~\eqref{eq:exact-trajectory-quadrature} зависит от конечного дерева моментов переключения двух порогов в \gls{symb:auto:mab3f5cdb} --- порогового затвора \gls{symb:auto:md4280009} и разреза смены ветви \gls{symb:auto:m9cb0e546}, порождающих на \gls{symb:auto:m8ea0e3f6} рождение \gls{symb:auto:m29fc3a73} вихревых плакетов~\eqref{eq:t2-26-vortex-plaquettes} и последующий каскад эпох.
+ \end{enumerate}
 \end{enumerate}
 
 Возникает главный вопрос: \emph{почему и каким образом из этих четырёх правил в целых числах~\gls{symb:auto:Z} на макроуровне~\gls{symb:Ttemp}
@@ -1061,53 +1061,53 @@
 \gls{symb:auto:m9bf0e2e0} (\cref{def:soft-readout,thm:t-cr,thm:t-cl}). Тогда:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Происхождение непрерывности, производных \gls{symb:auto:m257e4279} и констант \gls{symb:auto:m324daae8} (со скоростью сходимости \gls{symb:auto:m0f37b32d}):}
-  при \gls{symb:auto:m5dde80ea} дискретный сдвиг на один шаг решётки~\gls{symb:auto:m0f4f5144} внутри биномиальной свёртки \gls{symb:BN} имеет относительный вес
-  \[
-    \frac{w_N(k+1) - w_N(k)}{w_N(k)} \;=\; -\frac{2k+1}{N+k+1} \;=\; -\frac{2x}{N\,dh^2}\,dh + O(N^{-1}),
-    \qquad x := k\,dh,
-  \]
-  переводящий кограничный оператор \gls{symb:auto:m0e53f584} в гладкий градиент \gls{symb:nabla}, биномиальную огибающую \gls{symb:auto:m1367912d} --- в гауссиан
-  \gls{symb:auto:m363b1353}, а плотность возврата петель \gls{symb:auto:m5595d298} --- в константу~\gls{symb:auto:pi}
-  с явным главным членом при конечном масштабе усреднения (при \gls{symb:auto:m8216a587} против \gls{symb:auto:m56d2138b}):
-  \[
-    \pi_N \;=\; \pi\left(1 + \frac{1}{4N} + O(N^{-2})\right).
-  \]
-  Одновременно кусочно-линейный \gls{symb:L1}-ромб \gls{symb:auto:mf272d213} переходит в гладкую \gls{symb:auto:mf1aae083}-окружность \gls{symb:auto:mfa812b8a},
-  а полный оборот кольца \gls{symb:auto:md295f4c2} при переходе к радианной мере \gls{symb:auto:m0833718c} --- в приведённую постоянную Планка \gls{symb:auto:m20e8011c}.
-  Непрерывность пространства-времени есть свойство оператора макроскопического усреднения~\gls{symb:BN} с контролируемой поправкой \gls{symb:auto:m0f37b32d}, а не носителя~\gls{symb:Mlayer}.
+ при \gls{symb:auto:m5dde80ea} дискретный сдвиг на один шаг решётки~\gls{symb:auto:m0f4f5144} внутри биномиальной свёртки \gls{symb:BN} имеет относительный вес
+ \[
+ \frac{w_N(k+1) - w_N(k)}{w_N(k)} \;=\; -\frac{2k+1}{N+k+1} \;=\; -\frac{2x}{N\,dh^2}\,dh + O(N^{-1}),
+ \qquad x:= k\,dh,
+ \]
+ переводящий кограничный оператор \gls{symb:auto:m0e53f584} в гладкий градиент \gls{symb:nabla}, биномиальную огибающую \gls{symb:auto:m1367912d} --- в гауссиан
+ \gls{symb:auto:m363b1353}, а плотность возврата петель \gls{symb:auto:m5595d298} --- в константу~\gls{symb:auto:pi}
+ с явным главным членом при конечном масштабе усреднения (при \gls{symb:auto:m8216a587} против \gls{symb:auto:m56d2138b}):
+ \[
+ \pi_N \;=\; \pi\left(1 + \frac{1}{4N} + O(N^{-2})\right).
+ \]
+ Одновременно кусочно-линейный \gls{symb:L1}-ромб \gls{symb:auto:mf272d213} переходит в гладкую \gls{symb:auto:mf1aae083}-окружность \gls{symb:auto:mfa812b8a},
+ а полный оборот кольца \gls{symb:auto:md295f4c2} при переходе к радианной мере \gls{symb:auto:m0833718c} --- в приведённую постоянную Планка \gls{symb:auto:m20e8011c}.
+ Непрерывность пространства-времени есть свойство оператора макроскопического усреднения~\gls{symb:BN} с контролируемой поправкой \gls{symb:auto:m0f37b32d}, а не носителя~\gls{symb:Mlayer}.
 \item \textbf{Длинноволновые уравнения переноса, фазы, калибровочной связности и преломления:}
-  применение \gls{symb:BN} к ортогональному расщеплению голономии~\eqref{eq:holonomy-split} переводит нечётную часть~\eqref{eq:odd-holonomy-continuity}
-  в уравнение непрерывности \gls{symb:auto:med9c7475}, чётный дефицит~\eqref{eq:even-holonomy-phase} ---
-  в гидродинамическое представление Маделунга уравнения Шрёдингера и уравнение импульса с решёточной вязкостью \gls{symb:auto:md33e2e51},
-  евклидово деление \gls{symb:auto:md9bba7d5}~\eqref{eq:quotient-remainder-512} --- в решёточную связность \gls{symb:auto:m22a6d2c7}
-  и плакетную напряжённость \gls{symb:auto:m8e56205f} с тождеством Бьянки \gls{symb:auto:m3fa341ee}~\eqref{eq:discrete-gauss-b},
-  а знаменатель ворот \gls{symb:auto:mcd7c1682} и реберное преломление \gls{symb:auto:m46b15987}~\eqref{eq:local-edge-refraction} ---
-  в оптическую метрику с показателем преломления \gls{symb:auto:mcf05bbd7} и компонентой \gls{symb:auto:me30ad94f}.
+ применение \gls{symb:BN} к ортогональному расщеплению голономии~\eqref{eq:holonomy-split} переводит нечётную часть~\eqref{eq:odd-holonomy-continuity}
+ в уравнение непрерывности \gls{symb:auto:med9c7475}, чётный дефицит~\eqref{eq:even-holonomy-phase} ---
+ в гидродинамическое представление Маделунга уравнения Шрёдингера и уравнение импульса с решёточной вязкостью \gls{symb:auto:md33e2e51},
+ евклидово деление \gls{symb:auto:md9bba7d5}~\eqref{eq:quotient-remainder-512} --- в решёточную связность \gls{symb:auto:m22a6d2c7}
+ и плакетную напряжённость \gls{symb:auto:m8e56205f} с тождеством Бьянки \gls{symb:auto:m3fa341ee}~\eqref{eq:discrete-gauss-b},
+ а знаменатель ворот \gls{symb:auto:mcd7c1682} и реберное преломление \gls{symb:auto:m46b15987}~\eqref{eq:local-edge-refraction} ---
+ в оптическую метрику с показателем преломления \gls{symb:auto:mcf05bbd7} и компонентой \gls{symb:auto:me30ad94f}.
 \item \textbf{Единая замкнутая формула результата любого измерения \gls{symb:auto:m49faff0a} во всех четырёх объединённых взаимодействиях при любом масштабе усреднения \gls{symb:auto:m30058cbc}:}
-  поскольку оператор макроприбора \gls{symb:auto:mbf6c4e33} (с рациональными весами числа путей длины \gls{symb:auto:md148584a} на кубооктаэдре \gls{symb:auto:m3db654b2}, \gls{symb:auto:m8ed21556}) линеен и трансляционно-инвариантен на решётке Браве \gls{symb:auto:m924edaef}, он \textbf{точно коммутирует} с кограницами \gls{symb:auto:m3cb8c971} и разностью \gls{symb:auto:m3b99b989} при \textbf{любом конечном разрешении прибора \gls{symb:auto:m30058cbc}} (с нулевой погрешностью, ещё до континуального предела \gls{symb:auto:m84488830}). Подстановка замкнутой квадратуры траектории~\eqref{eq:exact-trajectory-quadrature} и закона движения вихревых плакетов~\eqref{eq:explicit-plaquette-law-of-motion} под~\gls{symb:BN} задаёт результат измерения любого макроприбора масштаба~\gls{symb:Nscale} в точке~\gls{symb:auto:m4aabf694} замкнутой конечной суммой по световому конусу \gls{symb:auto:m970e9035} одновременно во всех четырёх каналах оболочки кубооктаэдра \gls{symb:auto:m6c8b1751}:
-  \begin{equation}
-  \label{eq:closed-form-measurement-b-n}
-  \begin{aligned}
-    U(1)\colon\;\;
-    B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
-    \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
-    SU(2)\colon\;\;
-    J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
-    \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
-    SU(3)\colon\;\;
-    \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
-    \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
-    g_{00}\colon\;\;
-    g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
-  \end{aligned}
-  \end{equation}
+ поскольку оператор макроприбора \gls{symb:auto:mbf6c4e33} (с рациональными весами числа путей длины \gls{symb:auto:md148584a} на кубооктаэдре \gls{symb:auto:m3db654b2}, \gls{symb:auto:m8ed21556}) линеен и трансляционно-инвариантен на решётке Браве \gls{symb:auto:m924edaef}, он \textbf{точно коммутирует} с кограницами \gls{symb:auto:m3cb8c971} и разностью \gls{symb:auto:m3b99b989} при \textbf{любом конечном разрешении прибора \gls{symb:auto:m30058cbc}} (с нулевой погрешностью, ещё до континуального предела \gls{symb:auto:m84488830}). Подстановка замкнутой квадратуры траектории~\eqref{eq:exact-trajectory-quadrature} и закона движения вихревых плакетов~\eqref{eq:explicit-plaquette-law-of-motion} под~\gls{symb:BN} задаёт результат измерения любого макроприбора масштаба~\gls{symb:Nscale} в точке~\gls{symb:auto:m4aabf694} замкнутой конечной суммой по световому конусу \gls{symb:auto:m970e9035} одновременно во всех четырёх каналах оболочки кубооктаэдра \gls{symb:auto:m6c8b1751}:
+ \begin{equation}
+ \label{eq:closed-form-measurement-b-n}
+ \begin{aligned}
+ U(1)\colon\;\;
+ B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
+ \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
+ SU(2)\colon\;\;
+ J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
+ \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
+ SU(3)\colon\;\;
+ \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
+ \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
+ g_{00}\colon\;\;
+ g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
+ \end{aligned}
+ \end{equation}
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 Пункт~\emph{(i)} следует из тождества \gls{symb:auto:m958f2a3c}, разложения Стирлинга \gls{symb:auto:mab485e94} и теоремы~\ref{thm:t-cl}.
 Пункт~\emph{(ii)} следует из теорем~\ref{thm:holonomy-split-continuity}, \ref{thm:discrete-maxwell-sourceless}, \ref{thm:t-cr} и леммы~\ref{lem:bohm-chi}.
-Пункт~\emph{(iii)} следует из линейности конечной свёртки \gls{symb:BN} на каждом плакете и элементарном кубе: по теореме~\ref{thm:discrete-maxwell-sourceless} для каждого узла~\gls{symb:auto:m95cb0bfd} с весом \gls{symb:auto:m8e0aaa5f} выполняются \gls{symb:auto:m84f7256e} (\texttt{instrument\_\allowbreak convolution\_\allowbreak plaquette\_\allowbreak flux\_\allowbreak exact}), \gls{symb:auto:m96051cc8} (\texttt{instrument\_\allowbreak convolution\_\allowbreak gauss\_\allowbreak monopole\_\allowbreak free\_\allowbreak exact}), \gls{symb:auto:mcfab654c} (\texttt{instrument\_\allowbreak convolution\_\allowbreak faraday\_\allowbreak law\_\allowbreak exact}) и \gls{symb:auto:m5663f77c} (\texttt{gravity\_\allowbreak denominator\_\allowbreak strictly\_\allowbreak positive\_\allowbreak floor\_\allowbreak 8192}, \texttt{closed\_\allowbreak form\_\allowbreak unified\_\allowbreak 4channel\_\allowbreak measurement\_\allowbreak iv263\_\allowbreak t2}).
+Пункт~\emph{(iii)} следует из линейности конечной свёртки \gls{symb:BN} на каждом плакете и элементарном кубе: по теореме~\ref{thm:discrete-maxwell-sourceless} для каждого узла~\gls{symb:auto:m95cb0bfd} с весом \gls{symb:auto:m8e0aaa5f} выполняются \gls{symb:auto:m84f7256e}, \gls{symb:auto:m96051cc8}, \gls{symb:auto:mcfab654c} и \gls{symb:auto:m5663f77c}.
 \end{proof}
 
 \begin{proposition}[11.13B · Механизм континуальных сингулярностей и критерий щели массы при \gls{symb:auto:m6dcb94bd}]
@@ -1116,74 +1116,74 @@
 даёт три проверяемых утверждения о том, какой именно член расходится при идеализации \gls{symb:auto:m22450c5d} и при каком условии модель опровергается:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Инвариант предельной завихренности \gls{symb:auto:m70490a83} и граница применимости Навье--Стокса на масштабе Колмогорова \gls{symb:auto:me2cd6437}:}
-  в силу ограничения скорости световым конусом \gls{symb:auto:mba6157bc} (\Axref{ax:A1}) и потолка четверть-диска \gls{symb:auto:macf0436a} (\Axref{ax:A7})
-  максимальная дискретная завихренность связана с шагом решётки точным соотношением масштабирования
-  \begin{equation}
-  \label{eq:navier-stokes-regularity-bound}
-    \omega_{\max}\cdot dh = c_0
-    \iff
-    \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
-    \quad
-    \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1.
-  \end{equation}
-  Формула~\eqref{eq:navier-stokes-regularity-bound} объясняет природу потенциального вихревого взрыва континуального уравнения Навье--Стокса:
-  в пределе \gls{symb:auto:m8d4cc78c} при фиксированной скорости~\gls{symb:c0} верхняя грань завихренности \gls{symb:auto:ma7aa5fe6} расходится как \gls{symb:auto:m026af546}.
-  Отсюда следует проверяемое физическое предсказание: континуальное уравнение Навье--Стокса служит верным приближением динамики~\gls{symb:Mlayer}
-  только в области, где диссипативный масштаб Колмогорова \gls{symb:auto:md3e85609};
-  в режиме \gls{symb:auto:me2cd6437} траектория модели обязана систематически расходиться с решением континуального уравнения Навье--Стокса
-  из-за насыщения циркуляции противофазным порогом \gls{symb:auto:m9cd39f9c} тиков и потолком \gls{symb:auto:m010172df}.
+ в силу ограничения скорости световым конусом \gls{symb:auto:mba6157bc} (\Axref{ax:A1}) и потолка четверть-диска \gls{symb:auto:macf0436a} (\Axref{ax:A7})
+ максимальная дискретная завихренность связана с шагом решётки точным соотношением масштабирования
+ \begin{equation}
+ \label{eq:navier-stokes-regularity-bound}
+ \omega_{\max}\cdot dh = c_0
+ \iff
+ \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
+ \quad
+ \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1.
+ \end{equation}
+ Формула~\eqref{eq:navier-stokes-regularity-bound} объясняет природу потенциального вихревого взрыва континуального уравнения Навье--Стокса:
+ в пределе \gls{symb:auto:m8d4cc78c} при фиксированной скорости~\gls{symb:c0} верхняя грань завихренности \gls{symb:auto:ma7aa5fe6} расходится как \gls{symb:auto:m026af546}.
+ Отсюда следует проверяемое физическое предсказание: континуальное уравнение Навье--Стокса служит верным приближением динамики~\gls{symb:Mlayer}
+ только в области, где диссипативный масштаб Колмогорова \gls{symb:auto:md3e85609};
+ в режиме \gls{symb:auto:me2cd6437} траектория модели обязана систематически расходиться с решением континуального уравнения Навье--Стокса
+ из-за насыщения циркуляции противофазным порогом \gls{symb:auto:m9cd39f9c} тиков и потолком \gls{symb:auto:m010172df}.
 \item \textbf{Калибровочный сектор: точность кограницы, комбинаторное совпадение размерностей и условие размерной трансмутации по окну~\gls{symb:Nscale}:}
-  \begin{enumerate}[label=(\alph*)]
-  \item \emph{Топологическая нейтральность оболочки (\gls{symb:auto:mcaf83d06}):}
-    равенство нулю суммы плакетных чисел по замкнутой оболочке кубооктаэдра~\eqref{eq:discrete-gauss-b},
-    \gls{symb:auto:m931476f6} (\gls{symb:auto:m99eb836f}), есть прямое алгебраическое следствие точности кограничного оператора
-    \gls{symb:auto:m8e56205f}: оно запрещает уединённый поток через одну грань (\gls{symb:auto:m667980e1} при остальных \gls{symb:auto:m94d60f2d}),
-    допуская лишь комбинации с нулевой суммой --- диполь \gls{symb:auto:m7bdaf3e2} (\gls{symb:auto:m0d0edd21}) и трёхгранный угол~\gls{symb:K3} с потоками \gls{symb:auto:m9fea5217} (\gls{symb:auto:m10cd834e}).
-  \item \emph{Совпадение комбинаторных чисел кубооктаэдра с размерностями алгебр Стандартной модели:}
-    при \gls{symb:auto:m6e65bd21} числа элементов одношаговой оболочки кубооктаэдра совпадают с размерностями калибровочных факторов \gls{symb:auto:md58a2c26}:
-    \begin{equation}
-    \label{eq:sm-gauge-group-from-cuboctahedron}
-      1_{\mathrm{core}} = 1 = \dim U(1),
-      \quad
-      \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
-      \quad
-      |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3).
-    \end{equation}
-    Равенства~\eqref{eq:sm-gauge-group-from-cuboctahedron} фиксируют комбинаторное совпадение числа каналов оболочки с размерностями алгебр Ли
-    (без отождествления абелевой кограницы \gls{symb:auto:m4f0b1c42} с неабелевым коммутатором \gls{symb:auto:maaef4254}).
-  \item \emph{Щель обрезания против континуальной щели массы и критерий бегущей связи \gls{symb:auto:m530a3f0d}:}
-    микроскопический порог ворот \gls{symb:auto:me9a81a6c} тик и квант плакета \gls{symb:auto:m7b54ffdc} тиков
-    задают энергетическую щель на масштабе решёточного обрезания \gls{symb:auto:m650f485d}.
-    Однако в континуальном пределе \gls{symb:auto:m84488830} (\gls{symb:auto:m8d4cc78c}) любая щель, жёстко привязанная к \gls{symb:auto:mc9f2a245} без бегущей константы связи,
-    расходится либо обращается в нуль в физических единицах: континуальную щель массы переживает только масштаб~\gls{symb:Lambda},
-    рождаемый \textbf{размерной трансмутацией} из логарифмического бега эффективной константы связи \gls{symb:auto:m530a3f0d} по апертуре окна~\gls{symb:Nscale}.
-    Это даёт жёсткую развилку (критерий опровержения):
-    \begin{equation}
-    \label{eq:yang-mills-mass-gap}
-      \frac{\partial g_{\mathrm{eff}}(N)}{\partial\ln N} \;\ne\; 0
-      \quad\Longrightarrow\quad
-      \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0,
-    \end{equation}
-    тогда как при тождественном отсутствии бега связи по окну~\gls{symb:BN} (\gls{symb:auto:m0b13e645},
-    масштабная инвариантность без трансмутации) никакая физическая щель массы не может не зависеть от шага обрезания~\gls{symb:dt},
-    и всякое утверждение о выводе континуальной щели Янга--Миллса в модели несостоятельно по построению.
-  \end{enumerate}
+ \begin{enumerate}[label=(\alph*)]
+ \item \emph{Топологическая нейтральность оболочки (\gls{symb:auto:mcaf83d06}):}
+ равенство нулю суммы плакетных чисел по замкнутой оболочке кубооктаэдра~\eqref{eq:discrete-gauss-b},
+ \gls{symb:auto:m931476f6} (\gls{symb:auto:m99eb836f}), есть прямое алгебраическое следствие точности кограничного оператора
+ \gls{symb:auto:m8e56205f}: оно запрещает уединённый поток через одну грань (\gls{symb:auto:m667980e1} при остальных \gls{symb:auto:m94d60f2d}),
+ допуская лишь комбинации с нулевой суммой --- диполь \gls{symb:auto:m7bdaf3e2} (\gls{symb:auto:m0d0edd21}) и трёхгранный угол~\gls{symb:K3} с потоками \gls{symb:auto:m9fea5217} (\gls{symb:auto:m10cd834e}).
+ \item \emph{Совпадение комбинаторных чисел кубооктаэдра с размерностями алгебр Стандартной модели:}
+ при \gls{symb:auto:m6e65bd21} числа элементов одношаговой оболочки кубооктаэдра совпадают с размерностями калибровочных факторов \gls{symb:auto:md58a2c26}:
+ \begin{equation}
+ \label{eq:sm-gauge-group-from-cuboctahedron}
+ 1_{\mathrm{core}} = 1 = \dim U(1),
+ \quad
+ \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
+ \quad
+ |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3).
+ \end{equation}
+ Равенства~\eqref{eq:sm-gauge-group-from-cuboctahedron} фиксируют комбинаторное совпадение числа каналов оболочки с размерностями алгебр Ли
+ (без отождествления абелевой кограницы \gls{symb:auto:m4f0b1c42} с неабелевым коммутатором \gls{symb:auto:maaef4254}).
+ \item \emph{Щель обрезания против континуальной щели массы и критерий бегущей связи \gls{symb:auto:m530a3f0d}:}
+ микроскопический порог ворот \gls{symb:auto:me9a81a6c} тик и квант плакета \gls{symb:auto:m7b54ffdc} тиков
+ задают энергетическую щель на масштабе решёточного обрезания \gls{symb:auto:m650f485d}.
+ Однако в континуальном пределе \gls{symb:auto:m84488830} (\gls{symb:auto:m8d4cc78c}) любая щель, жёстко привязанная к \gls{symb:auto:mc9f2a245} без бегущей константы связи,
+ расходится либо обращается в нуль в физических единицах: континуальную щель массы переживает только масштаб~\gls{symb:Lambda},
+ рождаемый \textbf{размерной трансмутацией} из логарифмического бега эффективной константы связи \gls{symb:auto:m530a3f0d} по апертуре окна~\gls{symb:Nscale}.
+ Это даёт жёсткую развилку (критерий опровержения):
+ \begin{equation}
+ \label{eq:yang-mills-mass-gap}
+ \frac{\partial g_{\mathrm{eff}}(N)}{\partial\ln N} \;\ne\; 0
+ \quad\Longrightarrow\quad
+ \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0,
+ \end{equation}
+ тогда как при тождественном отсутствии бега связи по окну~\gls{symb:BN} (\gls{symb:auto:m0b13e645},
+ масштабная инвариантность без трансмутации) никакая физическая щель массы не может не зависеть от шага обрезания~\gls{symb:dt},
+ и всякое утверждение о выводе континуальной щели Янга--Миллса в модели несостоятельно по построению.
+ \end{enumerate}
 \item \textbf{Механизм устранения гравитационной сингулярности \gls{symb:auto:m743d468e} потолком регистра \gls{symb:auto:m2964c47d} (и что остаётся открытым для уравнений Эйнштейна):}
-  континуальная горизонтно-сингулярная расходимость \gls{symb:auto:m5061d680} в оптической метрике \gls{symb:auto:m15c9488c}
-  эквивалентна бесконечному росту знаменателя ворот \gls{symb:auto:m135e8ebb}, то есть \gls{symb:auto:m2afd41bb}.
-  На носителе~\gls{symb:Mlayer} в однокомпонентном вакуумном дне на звезде~\gls{symb:N12} (\gls{symb:auto:m2a9f921f}, \gls{symb:auto:m2d0e11e6}) имеем \gls{symb:auto:m5bd2fb65}
-  и \gls{symb:auto:m0ec63a78}, откуда
-  \[
-    D_{\mathrm{vac}} \;=\; 12 + 1 + 64 \;=\; 77\ \text{квантов}^2,
-  \]
-  тогда как потолок регистра \gls{symb:auto:md4a6c393} удерживает знаменатель в конечном интервале \gls{symb:auto:mfd0b467a}.
-  Следовательно, \gls{symb:auto:m92ce0fd2} отделена от нуля точной нижней гранью
-  \[
-    g_{00}(x) \;\ge\; \left(\frac{D_{\mathrm{vac}}}{D_{\max}}\right)^{\!2} \;=\; \left(\frac{77}{53312}\right)^{\!2} \;\approx\; 2{,}086\times 10^{-6} \;>\; 0.
-  \]
-  При этом в настоящей главе из знаменателя ворот~\gls{symb:auto:mb7cc2762} выведена только скалярная оптическая компонента \gls{symb:auto:me30ad94f}
-  и закон реберного преломления лучей~\eqref{eq:local-edge-refraction}; вывод полного дискретного действия Редже для функционала Эйнштейна--Гильберта
-  и тензорных уравнений поля \gls{symb:auto:ma0bb0562} из динамики~\gls{symb:auto:m54fd1711} здесь не выполнен и остаётся отдельной задачей.
+ континуальная горизонтно-сингулярная расходимость \gls{symb:auto:m5061d680} в оптической метрике \gls{symb:auto:m15c9488c}
+ эквивалентна бесконечному росту знаменателя ворот \gls{symb:auto:m135e8ebb}, то есть \gls{symb:auto:m2afd41bb}.
+ На носителе~\gls{symb:Mlayer} в однокомпонентном вакуумном дне на звезде~\gls{symb:N12} (\gls{symb:auto:m2a9f921f}, \gls{symb:auto:m2d0e11e6}) имеем \gls{symb:auto:m5bd2fb65}
+ и \gls{symb:auto:m0ec63a78}, откуда
+ \[
+ D_{\mathrm{vac}} \;=\; 12 + 1 + 64 \;=\; 77\ \text{квантов}^2,
+ \]
+ тогда как потолок регистра \gls{symb:auto:md4a6c393} удерживает знаменатель в конечном интервале \gls{symb:auto:mfd0b467a}.
+ Следовательно, \gls{symb:auto:m92ce0fd2} отделена от нуля точной нижней гранью
+ \[
+ g_{00}(x) \;\ge\; \left(\frac{D_{\mathrm{vac}}}{D_{\max}}\right)^{\!2} \;=\; \left(\frac{77}{53312}\right)^{\!2} \;\approx\; 2{,}086\times 10^{-6} \;>\; 0.
+ \]
+ При этом в настоящей главе из знаменателя ворот~\gls{symb:auto:mb7cc2762} выведена только скалярная оптическая компонента \gls{symb:auto:me30ad94f}
+ и закон реберного преломления лучей~\eqref{eq:local-edge-refraction}; вывод полного дискретного действия Редже для функционала Эйнштейна--Гильберта
+ и тензорных уравнений поля \gls{symb:auto:ma0bb0562} из динамики~\gls{symb:auto:m54fd1711} здесь не выполнен и остаётся отдельной задачей.
 \end{enumerate}
 \end{proposition}
 
@@ -1226,54 +1226,54 @@ $\zeta_{\mathrm{imag}}\to\partial_t\rho+\operatorname{div}(\rho\mathbf{v})=0$; $
 
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Откуда брался кажущийся источник в декартовой «лягушке» и рост до \gls{symb:auto:m572831b7}.}
-  В прежнем замере при поднятой амплитуде сида суммарная \gls{symb:auto:m7fd6712d} росла
-  с 768 до \gls{symb:auto:m8e693a6f} за 512 тактов и упиралась в \gls{symb:auto:m572831b7} на ячейку по двум причинам:
-  во-первых, линейная комбинация \gls{symb:auto:ma7994aca} в декартовых дорожках \gls{symb:auto:m3f37cd7f} не сохраняет
-  радиус \gls{symb:auto:mu}; во-вторых, в затворе потолка Бекенштейна
-  стоял лишний множитель \gls{symb:auto:md708d70d} (\texttt{1 << (2 * fb)} вместо \texttt{1 << fb}),
-  поднимавший потолок~\Axref{ax:A7} с \gls{symb:auto:mce9a976f} до \gls{symb:auto:mac5b2e4f}.
-  После исправления потолка на \gls{symb:auto:mce9a976f} (\gls{symb:auto:m80a0a035} кванта) и перехода к расщеплению
-  голономии~\eqref{eq:holonomy-split} источник исчезает, а на первой координационной сфере \gls{symb:S1}
-  канонического 3D-вихря ровно 100\% из 12 узлов кубооктаэдра лежат над порогом дискретности
-  (\gls{symb:auto:m6069da44}, на \gls{symb:auto:m33a4e6bc} --- 0\%, \gls{symb:auto:m14c132a6}),
-  воспроизводя радиус одевания \gls{symb:auto:m1342bd83}.
+ В прежнем замере при поднятой амплитуде сида суммарная \gls{symb:auto:m7fd6712d} росла
+ с 768 до \gls{symb:auto:m8e693a6f} за 512 тактов и упиралась в \gls{symb:auto:m572831b7} на ячейку по двум причинам:
+ во-первых, линейная комбинация \gls{symb:auto:ma7994aca} в декартовых дорожках \gls{symb:auto:m3f37cd7f} не сохраняет
+ радиус \gls{symb:auto:mu}; во-вторых, в затворе потолка Бекенштейна
+ стоял лишний множитель \gls{symb:auto:md708d70d} (\texttt{1 << (2 * fb)} вместо \texttt{1 << fb}),
+ поднимавший потолок~\Axref{ax:A7} с \gls{symb:auto:mce9a976f} до \gls{symb:auto:mac5b2e4f}.
+ После исправления потолка на \gls{symb:auto:mce9a976f} (\gls{symb:auto:m80a0a035} кванта) и перехода к расщеплению
+ голономии~\eqref{eq:holonomy-split} источник исчезает, а на первой координационной сфере \gls{symb:S1}
+ канонического 3D-вихря ровно 100\% из 12 узлов кубооктаэдра лежат над порогом дискретности
+ (\gls{symb:auto:m6069da44}, на \gls{symb:auto:m33a4e6bc} --- 0\%, \gls{symb:auto:m14c132a6}),
+ воспроизводя радиус одевания \gls{symb:auto:m1342bd83}.
 \item \textbf{Граница единиц внутри ворот \gls{symb:auto:Phi}: сдвиг \texttt{>> frac\_bits} и расхождение шкал 32 против 41 (\cref{tab:m-t-bridge}).}
-  В формуле ворот \gls{symb:auto:Phi} отношение голономии к знаменателю \gls{symb:auto:m60d963a4}
-  определяет угол поворота в радианах только тогда, когда числитель и знаменатель выражены
-  в одних и тех же единицах квадрата квантов (\gls{symb:auto:m70446b45}, без предварительного усечения \texttt{>> frac\_bits}).
-  При этом умножение безразмерного угла \gls{symb:auto:m0be2017f} на \gls{symb:auto:ma606a314}
-  переводит радианы в дробные доли фиксированной точки Q3.6 (\gls{symb:auto:m1b80c140}, где порог дискретности
-  \gls{symb:auto:mce717d25} равен 32), тогда как таблица поворотов и порог
-  \gls{symb:auto:md56d7e14} живут в тиках кольца \gls{symb:Z512} (\gls{symb:auto:mdc3b4332} тика,
-  где тот же угол \gls{symb:auto:m66e4bc30} равен 41 тику). Именно эта несоизмеримость двух шкал (32 в Q3.6 против 41 в \gls{symb:Z512})
-  вместе с потерей чётного дефицита \gls{symb:auto:m9e0a2d54}~\eqref{eq:even-holonomy-phase} и второй компоненты спинора
-  создавала иллюзию, будто гладкие волны и вихри «насыщаются на 32 и не достают до 41».
+ В формуле ворот \gls{symb:auto:Phi} отношение голономии к знаменателю \gls{symb:auto:m60d963a4}
+ определяет угол поворота в радианах только тогда, когда числитель и знаменатель выражены
+ в одних и тех же единицах квадрата квантов (\gls{symb:auto:m70446b45}, без предварительного усечения \texttt{>> frac\_bits}).
+ При этом умножение безразмерного угла \gls{symb:auto:m0be2017f} на \gls{symb:auto:ma606a314}
+ переводит радианы в дробные доли фиксированной точки Q3.6 (\gls{symb:auto:m1b80c140}, где порог дискретности
+ \gls{symb:auto:mce717d25} равен 32), тогда как таблица поворотов и порог
+ \gls{symb:auto:md56d7e14} живут в тиках кольца \gls{symb:Z512} (\gls{symb:auto:mdc3b4332} тика,
+ где тот же угол \gls{symb:auto:m66e4bc30} равен 41 тику). Именно эта несоизмеримость двух шкал (32 в Q3.6 против 41 в \gls{symb:Z512})
+ вместе с потерей чётного дефицита \gls{symb:auto:m9e0a2d54}~\eqref{eq:even-holonomy-phase} и второй компоненты спинора
+ создавала иллюзию, будто гладкие волны и вихри «насыщаются на 32 и не достают до 41».
 \item \textbf{Условие~\Axref{ax:A3} в глобальной форме не выводится и не выполняется.}
-  Оно сохраняется в тексте как историческая запись и подлежит переформулировке:
-  «информация не теряется» (теорема~\ref{thm:info-bijection}) плюс
-  локальное уравнение непрерывности (предложение~\ref{prop:source-or-flux}).
+ Оно сохраняется в тексте как историческая запись и подлежит переформулировке:
+ «информация не теряется» (теорема~\ref{thm:info-bijection}) плюс
+ локальное уравнение непрерывности (предложение~\ref{prop:source-or-flux}).
 \item \textbf{Точность \gls{symb:Z4} — только в декартовой записи.}
-  Арифметический сдвиг вправо есть floor, а floor нечётен; при несимметричном
-  округлении поворот теряет эквивариантность (порядка 0,15\% дорожек за такт).
-  Симметричное округление возвращает точное равенство
-  \gls{symb:auto:m00d02e4b} для \gls{symb:auto:m43bcff70}.
-  В полярном регистре вопроса нет вовсе: поворот там --- сложение по модулю,
-  и он точен для всех \gls{symb:Nring} углов без округления.
+ Арифметический сдвиг вправо есть floor, а floor нечётен; при несимметричном
+ округлении поворот теряет эквивариантность (порядка 0,15\% дорожек за такт).
+ Симметричное округление возвращает точное равенство
+ \gls{symb:auto:m00d02e4b} для \gls{symb:auto:m43bcff70}.
+ В полярном регистре вопроса нет вовсе: поворот там --- сложение по модулю,
+ и он точен для всех \gls{symb:Nring} углов без округления.
 \item \textbf{Четверть-диск~\Axref{ax:A7}, проекция моста \gls{symb:auto:mb86b9683} и тождественность \texttt{decode\,\gls{symb:auto:mc13147a1}\,encode}.}
-  Покомпонентный квадрат \gls{symb:auto:m28355fcf} не инвариантен относительно \gls{symb:auto:m41c0c82e}-смешивания компонент спинора:
-  поворот на \gls{symb:auto:mdfaf3f22} переводит пару \gls{symb:auto:m1c2bab27} с \gls{symb:auto:ma2606216} (\gls{symb:auto:m824c6d9b}) в \gls{symb:auto:m7e18df46} за пределы алфавита.
-  Инвариантна сумма квадратов \gls{symb:auto:m87b1e85c}, поэтому легальное пространство амплитуд состояния~\Axref{ax:A7}
-  есть четверть-диск \gls{symb:auto:mdfee3f82}.
-  Поскольку полярный шаг~\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer} не меняет дорожки~\gls{symb:auto:md21b0049}, внутри самого шага клампа нет:
-  затвор~\Axref{ax:A7} (\texttt{scale\_a7}) стоит на границе кодировщика \gls{symb:auto:mb86b9683}, который является
-  ортогональной проекцией из \gls{symb:auto:m28355fcf} на четверть-диск \gls{symb:auto:mde7238d2} (срезающей \gls{symb:auto:m4caccb2a} угловых пар вне круга).
-  На самом четверть-диске при симметричном округлении по центру бина \gls{symb:auto:m66d20595} (вместо смещения \gls{symb:auto:mac841c84},
-  терявшего 1 квант амплитуды из-за погрешности \gls{symb:auto:m29833164} в \texttt{torch.polar} у \gls{symb:auto:mbfc28f3a} состояний)
-  композиция \texttt{decode\,\gls{symb:auto:mc13147a1}\,encode} является точным тождеством как по фазе, так и по амплитуде (0 расхождений на всём четверть-диске).
+ Покомпонентный квадрат \gls{symb:auto:m28355fcf} не инвариантен относительно \gls{symb:auto:m41c0c82e}-смешивания компонент спинора:
+ поворот на \gls{symb:auto:mdfaf3f22} переводит пару \gls{symb:auto:m1c2bab27} с \gls{symb:auto:ma2606216} (\gls{symb:auto:m824c6d9b}) в \gls{symb:auto:m7e18df46} за пределы алфавита.
+ Инвариантна сумма квадратов \gls{symb:auto:m87b1e85c}, поэтому легальное пространство амплитуд состояния~\Axref{ax:A7}
+ есть четверть-диск \gls{symb:auto:mdfee3f82}.
+ Поскольку полярный шаг~\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer} не меняет дорожки~\gls{symb:auto:md21b0049}, внутри самого шага клампа нет:
+ затвор~\Axref{ax:A7} (\texttt{scale\_a7}) стоит на границе кодировщика \gls{symb:auto:mb86b9683}, который является
+ ортогональной проекцией из \gls{symb:auto:m28355fcf} на четверть-диск \gls{symb:auto:mde7238d2} (срезающей \gls{symb:auto:m4caccb2a} угловых пар вне круга).
+ На самом четверть-диске при симметричном округлении по центру бина \gls{symb:auto:m66d20595} (вместо смещения \gls{symb:auto:mac841c84},
+ терявшего 1 квант амплитуды из-за погрешности \gls{symb:auto:m29833164} в \texttt{torch.polar} у \gls{symb:auto:mbfc28f3a} состояний)
+ композиция \texttt{decode\,\gls{symb:auto:mc13147a1}\,encode} является точным тождеством как по фазе, так и по амплитуде (0 расхождений на всём четверть-диске).
 \item \textbf{Исключение Паули~\Axref{ax:A16} в полярном регистре: стационарный поячеечный предикат и фазовый импульс 256 тиков.}
-  В полярной схеме \gls{symb:auto:m7b353478} как амплитуды компонент \gls{symb:auto:m348eb07a}, так и их относительная фаза \gls{symb:auto:mb86a0f34} суть точные поячеечные инварианты шага~\gls{symb:auto:m54fd1711}.
-  Поэтому предикат «плотно и параллельно» (\gls{symb:auto:m50d54a61}, \gls{symb:auto:mf9e8b7c3}, \gls{symb:auto:ma59a0088}) не меняется во времени: ячейка либо входит в него навсегда с начального условия, либо не входит никогда.
-  Следовательно, в этой схеме~\Axref{ax:A16} не является динамическим событием столкновения дорожек в ячейке --- она действует как постоянный полуоборот \gls{symb:auto:m57da78fd} тиков (\gls{symb:auto:pi} рад) за такт в тех ячейках, где условие заложено в начальном векторе, и верифицируется прямым замером этого фазового скачка.
+ В полярной схеме \gls{symb:auto:m7b353478} как амплитуды компонент \gls{symb:auto:m348eb07a}, так и их относительная фаза \gls{symb:auto:mb86a0f34} суть точные поячеечные инварианты шага~\gls{symb:auto:m54fd1711}.
+ Поэтому предикат «плотно и параллельно» (\gls{symb:auto:m50d54a61}, \gls{symb:auto:mf9e8b7c3}, \gls{symb:auto:ma59a0088}) не меняется во времени: ячейка либо входит в него навсегда с начального условия, либо не входит никогда.
+ Следовательно, в этой схеме~\Axref{ax:A16} не является динамическим событием столкновения дорожек в ячейке --- она действует как постоянный полуоборот \gls{symb:auto:m57da78fd} тиков (\gls{symb:auto:pi} рад) за такт в тех ячейках, где условие заложено в начальном векторе, и верифицируется прямым замером этого фазового скачка.
 \end{enumerate}
 
 \begin{deadend}{порог ворот: оценка «порядка единицы» против замера}
@@ -1294,44 +1294,44 @@ $\zeta_{\mathrm{imag}}\to\partial_t\rho+\operatorname{div}(\rho\mathbf{v})=0$; $
 Главный структурный результат этой формализации состоит в двухступенчатой редукции, в которой сначала 16 условий главы~3 сводятся к ядру \gls{symb:auto:md14493a1}, а затем \textbf{и сами эти четыре свойства (и все остальные условия \Axref{ax:A1}--\Axref{ax:A16}) доказываются как теоремы} из структуры единого 9-битного фазового слова Каталана \gls{symb:auto:m0683a489} (\gls{symb:Z512}) при нуле свободных числовых параметров:
 \begin{enumerate}[nosep,leftmargin=*]
 \item \textbf{От уравнения Каталана \gls{symb:auto:m7625813b} к единственности \gls{symb:auto:m6e65bd21}, кубооктаэдра ГЦК (\Axref{ax:A1}, \Axref{ax:A2}) и начального вектора \gls{symb:auto:mb7fd7bce} (\Axref{ax:A15}; 0 свободных параметров):}
-  по индукции для всех \gls{symb:auto:mf996428a} доказано, что диофантово уравнение совпадения битового слова октантов с квадратом размерности \gls{symb:auto:m7625813b} имеет единственное решение \gls{symb:auto:m6e65bd21} (а в \texttt{heisenberg\_\allowbreak divisibility\_\allowbreak lock\_\allowbreak unique\_\allowbreak d3\_\allowbreak up\_\allowbreak to\_\allowbreak 8} --- что и делимость Гейзенберга \gls{symb:auto:md3a9372f} при \gls{symb:auto:mbb65211b} выполняется тогда и только тогда, когда \gls{symb:auto:m6e65bd21}). Далее, в теоремах \texttt{cuboctahedron\_\allowbreak unique\_\allowbreak isotropic\_\allowbreak shell\_\allowbreak d3} и \texttt{fcc\_\allowbreak cuboctahedron\_\allowbreak centrosymmetric\_\allowbreak and\_\allowbreak planar\_\allowbreak incidence} без обращения к континуальной теореме Кеплера доказано, что среди всех \gls{symb:auto:m4e642eb1} непустых \gls{symb:Oh}-изотропных оболочек в элементарном кубе \gls{symb:auto:mb0e7fc57} (составленных из орбит октаэдра ПК \gls{symb:auto:m811017c5}, кубооктаэдра ГЦК \gls{symb:auto:me49a778d} и куба ОЦК \gls{symb:auto:m65b87aa3}, \gls{symb:auto:m4449038c}) \textbf{каждый} из трёх замков --- делимость Гейзенберга \gls{symb:auto:me05a5a12}, гауссов замок \gls{symb:auto:mb3779f7f} и замок булеана звезды \gls{symb:auto:m2eec79ca} --- выполняется \textbf{тогда и только тогда}, когда оболочка есть чистый кубооктаэдр ГЦК (\gls{symb:auto:ma75a892e}, \gls{symb:auto:m7f61a8fa}, центрально-симметричный \gls{symb:auto:m7a45532f}, что отсекает и нецентрально-симметричный антикубооктаэдр ГПУ). Из \gls{symb:auto:m6e65bd21} и \gls{symb:auto:m3db654b2} без единого подгоночного параметра вычисляются все константы паспорта носителя: \gls{symb:auto:me033d9aa}, \gls{symb:auto:mdf26dbf6}, \gls{symb:auto:m540e8472}, \gls{symb:auto:mc8c3aa92}, \gls{symb:auto:mca40362f}, \gls{symb:auto:mb86d9c83}, \gls{symb:auto:m2f62f4b6}, \gls{symb:auto:m2964c47d}, \gls{symb:auto:m0c72cdad}, \gls{symb:auto:m94062859}, \gls{symb:auto:m9cd39f9c}, \gls{symb:auto:m3a5200d2}, \gls{symb:auto:m1fa87dce} и единственный 9-битный начальный вектор \gls{symb:auto:mb7fd7bce} (\Axref{ax:A15}, \texttt{a15\_\allowbreak iv263\_\allowbreak unique\_\allowbreak 9bit\_\allowbreak catalan\_\allowbreak seed\_\allowbreak decomposition}).
+ по индукции для всех \gls{symb:auto:mf996428a} доказано, что диофантово уравнение совпадения битового слова октантов с квадратом размерности \gls{symb:auto:m7625813b} имеет единственное решение \gls{symb:auto:m6e65bd21} (а в --- что и делимость Гейзенберга \gls{symb:auto:md3a9372f} при \gls{symb:auto:mbb65211b} выполняется тогда и только тогда, когда \gls{symb:auto:m6e65bd21}). Далее, в теоремах и без обращения к континуальной теореме Кеплера доказано, что среди всех \gls{symb:auto:m4e642eb1} непустых \gls{symb:Oh}-изотропных оболочек в элементарном кубе \gls{symb:auto:mb0e7fc57} (составленных из орбит октаэдра ПК \gls{symb:auto:m811017c5}, кубооктаэдра ГЦК \gls{symb:auto:me49a778d} и куба ОЦК \gls{symb:auto:m65b87aa3}, \gls{symb:auto:m4449038c}) \textbf{каждый} из трёх замков --- делимость Гейзенберга \gls{symb:auto:me05a5a12}, гауссов замок \gls{symb:auto:mb3779f7f} и замок булеана звезды \gls{symb:auto:m2eec79ca} --- выполняется \textbf{тогда и только тогда}, когда оболочка есть чистый кубооктаэдр ГЦК (\gls{symb:auto:ma75a892e}, \gls{symb:auto:m7f61a8fa}, центрально-симметричный \gls{symb:auto:m7a45532f}, что отсекает и нецентрально-симметричный антикубооктаэдр ГПУ). Из \gls{symb:auto:m6e65bd21} и \gls{symb:auto:m3db654b2} без единого подгоночного параметра вычисляются все константы паспорта носителя: \gls{symb:auto:me033d9aa}, \gls{symb:auto:mdf26dbf6}, \gls{symb:auto:m540e8472}, \gls{symb:auto:mc8c3aa92}, \gls{symb:auto:mca40362f}, \gls{symb:auto:mb86d9c83}, \gls{symb:auto:m2f62f4b6}, \gls{symb:auto:m2964c47d}, \gls{symb:auto:m0c72cdad}, \gls{symb:auto:m94062859}, \gls{symb:auto:m9cd39f9c}, \gls{symb:auto:m3a5200d2}, \gls{symb:auto:m1fa87dce} и единственный 9-битный начальный вектор \gls{symb:auto:mb7fd7bce} (\Axref{ax:A15}).
 \item \textbf{Вывод самих \Axref{ax:A5}, \Axref{ax:A3}, \Axref{ax:A4}, \Axref{ax:A13} из единого 9-битного кольца Каталана \gls{symb:Z512} и теоремы единственности полярного шага Верле, \Axref{ax:A6}--\Axref{ax:A8}, \Axref{ax:A14} и \Axref{ax:A16}:}
-  \begin{itemize}[nosep,leftmargin=*]
-  \item \emph{Доказательство \Axref{ax:A5} (\texttt{a5\_\allowbreak vacuum\_\allowbreak floor\_\allowbreak from\_\allowbreak ring\_\allowbreak visibility\_\allowbreak and\_\allowbreak iv263}):}
-    поскольку \gls{symb:auto:m26bf5f6e}, \gls{symb:auto:m1fc84168}-норма вектора грани \gls{symb:auto:mc0eb72c9} при \gls{symb:auto:m92557acf} строго положительна (то есть 512 фаз 9-битного кольца \gls{symb:Z512} не схлопываются в одну точку \gls{symb:auto:mf5978307}) \textbf{тогда и только тогда, когда \gls{symb:auto:m8783be0c}}, а на начальном векторе \gls{symb:auto:mb7fd7bce} младший бит вакуума равен \gls{symb:auto:m749a20b1} и амплитуда ядра равна \gls{symb:auto:m7111fc58}.
-  \item \emph{Доказательство \Axref{ax:A3}, \Axref{ax:A4} и единственности полярного шага (\texttt{a3\_\allowbreak a4\_\allowbreak from\_\allowbreak single\_\allowbreak 9bit\_\allowbreak catalan\_\allowbreak word\_\allowbreak action} и \texttt{polar\_\allowbreak step\_\allowbreak uniqueness\_\allowbreak from\_\allowbreak a3\_\allowbreak a4\_\allowbreak a5}):}
-    по замку Каталана \gls{symb:auto:m02f41125} динамический канал ячейки за один такт есть \textbf{одно 9-битное слово} \gls{symb:auto:m46272d3d}. Действие одного элемента группы \gls{symb:auto:m46272d3d} на состояние ячейки автоматически сохраняет квадратичную норму \gls{symb:auto:m1a86b40e} (\Axref{ax:A3}) и спинорную пропорцию \gls{symb:auto:m9719532f} с фазовой когерентностью \gls{symb:auto:m8602469a} (\Axref{ax:A4}); и обратно, в \gls{symb:auto:m4e47f6dc} при \gls{symb:auto:m131a4e1e} из \gls{symb:auto:mdfcb92ae} единственным решением системы \Axref{ax:A3}--\Axref{ax:A5} является \gls{symb:auto:mf70af9af}, \gls{symb:auto:mee3a4f1a} и \gls{symb:auto:mc812ca92}.
-  \item \emph{Доказательство \Axref{ax:A13}, единственности коэффициентов Верле \gls{symb:auto:m943446f0}, потолков \Axref{ax:A6}--\Axref{ax:A8}, симметрии \Axref{ax:A14} и стационарности \Axref{ax:A16}:}
-    для рекурсии второго порядка $(q,p)\mapsto(\alpha q+\beta p+\Phi,q)$ на $\mathbb{Z}_{512}^2$ отсутствие выделенного нуля на циферблате часов $\mathbb{Z}_{512}$ (сдвиговая инвариантность $(q+1,p+1)\mapsto q'+1$) даёт $\alpha+\beta=1$, а сохранение ориентированного числа состояний на фазовом торе $\mathbb{Z}_{512}^2$ (единичный определитель матрицы перехода $\det\begin{psmallmatrix}\alpha & \beta\\ 1 & 0\end{psmallmatrix} = -\beta = 1$) даёт $\beta=-1$, откуда в $\mathbb{Z}$ однозначно следуют $\alpha=2,\ \beta=-1$ и точная инволютивная обратимость шага (\Axref{ax:A13}, \texttt{a13\_\allowbreak verlet\_\allowbreak from\_\allowbreak clock\_\allowbreak shift\_\allowbreak and\_\allowbreak unit\_\allowbreak symplectic\_\allowbreak det}), а вместе с $\mu_c'=\mu_c$ --- сохранение потолка четверть-диска $\rho_q\le 4096$ (\Axref{ax:A7}), универсальный потолок насыщения ворот $|\Phi|\le 256$ с затвором Гейзенберга $\Phi=0\lor |\Phi|\ge 41$ (\Axref{ax:A6}, \Axref{ax:A8}, \texttt{a6\_\allowbreak a8\_\allowbreak gate\_\allowbreak pauli\_\allowbreak ceiling\_\allowbreak 256\_\allowbreak and\_\allowbreak heisenberg\_\allowbreak deadband\_\allowbreak 41}), точная $U(1)$-калибровочная и $C/P$-симметрия разностей и проекций на $\mathbb{Z}_{512}$ (\Axref{ax:A14}, \texttt{a14\_\allowbreak u1\_\allowbreak global\_\allowbreak phase\_\allowbreak shift\_\allowbreak invariance}, \texttt{projC\_\allowbreak even\_\allowbreak projS\_\allowbreak odd\_\allowbreak interior}) и стационарность предиката Паули (\Axref{ax:A16}).
-  \end{itemize}
+ \begin{itemize}[nosep,leftmargin=*]
+ \item \emph{Доказательство \Axref{ax:A5}:}
+ поскольку \gls{symb:auto:m26bf5f6e}, \gls{symb:auto:m1fc84168}-норма вектора грани \gls{symb:auto:mc0eb72c9} при \gls{symb:auto:m92557acf} строго положительна (то есть 512 фаз 9-битного кольца \gls{symb:Z512} не схлопываются в одну точку \gls{symb:auto:mf5978307}) \textbf{тогда и только тогда, когда \gls{symb:auto:m8783be0c}}, а на начальном векторе \gls{symb:auto:mb7fd7bce} младший бит вакуума равен \gls{symb:auto:m749a20b1} и амплитуда ядра равна \gls{symb:auto:m7111fc58}.
+ \item \emph{Доказательство \Axref{ax:A3}, \Axref{ax:A4} и единственности полярного шага ( и ):}
+ по замку Каталана \gls{symb:auto:m02f41125} динамический канал ячейки за один такт есть \textbf{одно 9-битное слово} \gls{symb:auto:m46272d3d}. Действие одного элемента группы \gls{symb:auto:m46272d3d} на состояние ячейки автоматически сохраняет квадратичную норму \gls{symb:auto:m1a86b40e} (\Axref{ax:A3}) и спинорную пропорцию \gls{symb:auto:m9719532f} с фазовой когерентностью \gls{symb:auto:m8602469a} (\Axref{ax:A4}); и обратно, в \gls{symb:auto:m4e47f6dc} при \gls{symb:auto:m131a4e1e} из \gls{symb:auto:mdfcb92ae} единственным решением системы \Axref{ax:A3}--\Axref{ax:A5} является \gls{symb:auto:mf70af9af}, \gls{symb:auto:mee3a4f1a} и \gls{symb:auto:mc812ca92}.
+ \item \emph{Доказательство \Axref{ax:A13}, единственности коэффициентов Верле \gls{symb:auto:m943446f0}, потолков \Axref{ax:A6}--\Axref{ax:A8}, симметрии \Axref{ax:A14} и стационарности \Axref{ax:A16}:}
+ для рекурсии второго порядка $(q,p)\mapsto(\alpha q+\beta p+\Phi,q)$ на $\mathbb{Z}_{512}^2$ отсутствие выделенного нуля на циферблате часов $\mathbb{Z}_{512}$ (сдвиговая инвариантность $(q+1,p+1)\mapsto q'+1$) даёт $\alpha+\beta=1$, а сохранение ориентированного числа состояний на фазовом торе $\mathbb{Z}_{512}^2$ (единичный определитель матрицы перехода $\det\begin{psmallmatrix}\alpha & \beta\\ 1 & 0\end{psmallmatrix} = -\beta = 1$) даёт $\beta=-1$, откуда в $\mathbb{Z}$ однозначно следуют $\alpha=2,\ \beta=-1$ и точная инволютивная обратимость шага (\Axref{ax:A13}), а вместе с $\mu_c'=\mu_c$ --- сохранение потолка четверть-диска $\rho_q\le 4096$ (\Axref{ax:A7}), универсальный потолок насыщения ворот $|\Phi|\le 256$ с затвором Гейзенберга $\Phi=0\lor |\Phi|\ge 41$ (\Axref{ax:A6}, \Axref{ax:A8}), точная $U(1)$-калибровочная и $C/P$-симметрия разностей и проекций на $\mathbb{Z}_{512}$ (\Axref{ax:A14}) и стационарность предиката Паули (\Axref{ax:A16}).
+ \end{itemize}
 \item \textbf{Топологические, граневые и приборные теоремы (\Axref{ax:A9}--\Axref{ax:A12} и замкнутая формула измерения~\gls{symb:BN} во всех 4 взаимодействиях):}
-  из деления с остатком на \gls{symb:auto:mb86d9c83} следуют точное расщепление голономии на связь и вихревое число \gls{symb:auto:m978dc5cf}, квантование магнитного потока плакета \gls{symb:auto:m0031a4cb} и дискретный закон Гаусса \gls{symb:auto:m58d02a81} на каждом элементарном кубе, из геометрии квадратной грани кубооктаэдра со стороной квадранта \gls{symb:auto:md53907e7} --- бестригонометрическое \gls{symb:auto:m1fc84168}-тождество \gls{symb:auto:m5ca43c33} для всех \gls{symb:auto:mf3c7ab57} и пифагоров ротатор без квадратных корней, а из линейной коммутации оператора биномиального усреднения~\gls{symb:BN} с кограницами \gls{symb:auto:m3cb8c971} и \gls{symb:auto:m3b99b989} --- замкнутая формула результата любого измерения \gls{symb:auto:m49faff0a}~\eqref{eq:closed-form-measurement-b-n} с точным выполнением \gls{symb:auto:mbc7ab79d}, \gls{symb:auto:mc360a208}, \gls{symb:auto:m13489ff5} и \gls{symb:auto:m55a6d7f8} при любом конечном масштабе усреднения \gls{symb:auto:m30058cbc} (\texttt{instrument\_\allowbreak convolution\_\allowbreak plaquette\_\allowbreak flux\_\allowbreak exact}, \texttt{instrument\_\allowbreak convolution\_\allowbreak gauss\_\allowbreak monopole\_\allowbreak free\_\allowbreak exact}, \texttt{instrument\_\allowbreak convolution\_\allowbreak faraday\_\allowbreak law\_\allowbreak exact}, \texttt{gravity\_\allowbreak denominator\_\allowbreak strictly\_\allowbreak positive\_\allowbreak floor\_\allowbreak 8192}, \texttt{closed\_\allowbreak form\_\allowbreak unified\_\allowbreak 4channel\_\allowbreak measurement\_\allowbreak iv263\_\allowbreak t2}).
+ из деления с остатком на \gls{symb:auto:mb86d9c83} следуют точное расщепление голономии на связь и вихревое число \gls{symb:auto:m978dc5cf}, квантование магнитного потока плакета \gls{symb:auto:m0031a4cb} и дискретный закон Гаусса \gls{symb:auto:m58d02a81} на каждом элементарном кубе, из геометрии квадратной грани кубооктаэдра со стороной квадранта \gls{symb:auto:md53907e7} --- бестригонометрическое \gls{symb:auto:m1fc84168}-тождество \gls{symb:auto:m5ca43c33} для всех \gls{symb:auto:mf3c7ab57} и пифагоров ротатор без квадратных корней, а из линейной коммутации оператора биномиального усреднения~\gls{symb:BN} с кограницами \gls{symb:auto:m3cb8c971} и \gls{symb:auto:m3b99b989} --- замкнутая формула результата любого измерения \gls{symb:auto:m49faff0a}~\eqref{eq:closed-form-measurement-b-n} с точным выполнением \gls{symb:auto:mbc7ab79d}, \gls{symb:auto:mc360a208}, \gls{symb:auto:m13489ff5} и \gls{symb:auto:m55a6d7f8} при любом конечном масштабе усреднения \gls{symb:auto:m30058cbc}.
 \item \textbf{Замкнутые операторы Лапласа и Даламбера, потенциала Бома, алгебры Клиффорда и матриц Паули, лестницы Ландау и алгебраических констант связей:}
-  все остальные операторы модели также выписаны в замкнутом целочисленном виде из корня \gls{symb:auto:m6e65bd21} и оболочки кубооктаэдра~\gls{symb:auto:m3db654b2}:
-  (а)~тензор второго момента кубооктаэдра строго изотропен (\gls{symb:auto:m7015d0b1}, ППН-тензор \gls{symb:auto:m611a8121}, \texttt{cuboctahedron\_\allowbreak second\_\allowbreak moment\_\allowbreak isotropy\_\allowbreak tensor}), а дискретный лапласиан \gls{symb:auto:m2bf4d942} на любом трёхмерном квадратичном многочлене \gls{symb:auto:mc57743f2} тождественно аннулирует все линейные и перекрёстные члены \gls{symb:auto:m50554b4f}, возвращая изотропный след \gls{symb:auto:m1261e3c4} (\texttt{laplacian\_\allowbreak O2\_\allowbreak exact\_\allowbreak on\_\allowbreak quadratic\_\allowbreak polynomial});
-  (б)~число квадратных граней \gls{symb:auto:m312a2a21} совпадает с числом компонент симметричного метрического тензора деформации \gls{symb:auto:mb1637fb9} тогда и только тогда, когда \gls{symb:auto:m6e65bd21} (\gls{symb:auto:m0eee31cc}, оставляя \gls{symb:auto:m5cfc3325} поперечные поляризации гравитационных волн, \texttt{gravitational\_\allowbreak strain\_\allowbreak tensor\_\allowbreak lock\_\allowbreak iff\_\allowbreak d3});
-  (в)~проекции граней обладают глобальной чётностью \gls{symb:auto:mf4466f4d} и нечётностью \gls{symb:auto:m02cb26c2} на всём~\gls{symb:auto:Z} включая границу Паули 256 (\texttt{projC\_\allowbreak even\_\allowbreak projS\_\allowbreak odd\_\allowbreak all\_\allowbreak 512}), откуда следуют точное попарное сохранение нечётного тока переноса \gls{symb:auto:m82416dd3} (\texttt{odd\_\allowbreak holonomy\_\allowbreak current\_\allowbreak pairwise\_\allowbreak conservation\_\allowbreak all\_\allowbreak 512}) и замкнутая линейная формула для чётного дефицита голономии (квантового потенциала Бома) \gls{symb:auto:m00cb2524} (\texttt{even\_\allowbreak holonomy\_\allowbreak bohm\_\allowbreak deficit\_\allowbreak eq\_\allowbreak abs\_\allowbreak connection});
-  (г)~спинорные операторы \gls{symb:auto:m3df3c2c8} на \texttt{PolarCell} сохраняют норму~\Axref{ax:A3} и четверть-диск~\Axref{ax:A7} и удовлетворяют антикоммутационному соотношению алгебры Клиффорда \gls{symb:auto:mdd29b8fb} со спинорным периодом \gls{symb:auto:m0f68a1f4} (\texttt{pauli\_\allowbreak clifford\_\allowbreak algebra\_\allowbreak on\_\allowbreak polar\_\allowbreak cell});
-  (д)~внутренняя фибрация кольца \gls{symb:auto:m84abc74f} задаёт точную биекцию на \gls{symb:Z512} с \gls{symb:auto:m1e318042} (\texttt{internal\_\allowbreak phase\_\allowbreak fibration\_\allowbreak bijection\_\allowbreak 512}), а спектр оператора энергии ворот \gls{symb:auto:mbd5a72c4} лежит строго в \gls{symb:auto:m07b448e7} (\gls{symb:auto:m01a15d4f}) с \gls{symb:auto:mbe5add6c} (\texttt{energy\_\allowbreak operator\_\allowbreak spectrum\_\allowbreak 0\_\allowbreak to\_\allowbreak 6\_\allowbreak squares});
-  (е)~алгебраический оператор постоянной тонкой структуры из теоремы~\ref{thm:alpha} при \gls{symb:auto:m6185a5bc} в кольце \gls{symb:auto:m21322c38} имеет каноническую форму \gls{symb:auto:m049b6c91} с целой частью обратного оператора \gls{symb:auto:m73958153} (\texttt{alpha\_\allowbreak fs\_\allowbreak exact\_\allowbreak z\_\allowbreak sqrt2\_\allowbreak canonical\_\allowbreak form\_\allowbreak and\_\allowbreak floor\_\allowbreak 137}), рациональные операторы трёх калибровочных секторов и термодинамики (\gls{symb:auto:mf99d7c7d}, \gls{symb:auto:mdbb01d86}, \gls{symb:auto:mfa804809}, \gls{symb:auto:m9e784793}, \gls{symb:auto:m93122bdf}, \gls{symb:auto:mfa13e1a3}) вычисляются в замкнутых несократимых дробях (\texttt{sm\_\allowbreak and\_\allowbreak cosmology\_\allowbreak closed\_\allowbreak rational\_\allowbreak operators}), гравитационный знаменатель \gls{symb:auto:mb7cc2762} раскладывается на барионный вклад и калибровочный дефицит Бома без тёмного остатка (\gls{symb:auto:mf8ebc5db}, \texttt{zero\_\allowbreak dark\_\allowbreak residual\_\allowbreak identity}) с вакуумно-голономным ореолом \gls{symb:auto:m4a53d076} на полу \gls{symb:auto:m2a9f921f}, отношением ореола к ядру \gls{symb:auto:mcefcce35} (\texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo}) и когерентным схлопыванием барьера \gls{symb:auto:m5e96e81d} в \gls{symb:auto:m53831c68} раз во втором квадранте \gls{symb:auto:mb120b420} (\texttt{coherent\_\allowbreak cuboctahedron\_\allowbreak barrier\_\allowbreak collapse\_\allowbreak 587x}), а химические реакции \gls{symb:auto:m06c9c83e} описываются замкнутыми целочисленными операторами связывания \gls{symb:auto:m7d11d0e8} и реакционного тока \gls{symb:auto:m1e1ee619} с седловой точкой переходного состояния \gls{symb:auto:m2ba1bcfe} (\gls{symb:auto:m802a83f6}, \texttt{chemical\_\allowbreak bond\_\allowbreak holonomy\_\allowbreak conservation\_\allowbreak and\_\allowbreak saddle\_\allowbreak 128}), законом Гесса (\texttt{hess\_\allowbreak law\_\allowbreak and\_\allowbreak catalytic\_\allowbreak cycle\_\allowbreak zero\_\allowbreak enthalpy}), стабильностью валентного триплета \gls{symb:auto:m55116d4c} (\gls{symb:auto:m04edcf4f}), порогом 4-квантовой активации \gls{symb:auto:m6fff2bf2} (\gls{symb:auto:m2fd1284c}), селективностью Вудворда--Хоффмана \gls{symb:auto:mc76bf177} на 6-вершинном гексагоне \gls{symb:auto:m1778cd99} кубооктаэдра против фотохимического \gls{symb:auto:mbd3fe338} (\texttt{woodward\_\allowbreak hoffmann\_\allowbreak and\_\allowbreak valence\_\allowbreak 123\_\allowbreak stability\_\allowbreak from\_\allowbreak d3}) и аналитическим открытием ворот в кубооктаэдре катализатора от \gls{symb:auto:m38f37976} до \gls{symb:auto:ma198f49c} (\texttt{catalytic\_\allowbreak reaction\_\allowbreak gate\_\allowbreak opening\_\allowbreak on\_\allowbreak cuboctahedron}).
+ все остальные операторы модели также выписаны в замкнутом целочисленном виде из корня \gls{symb:auto:m6e65bd21} и оболочки кубооктаэдра~\gls{symb:auto:m3db654b2}:
+ (а)~тензор второго момента кубооктаэдра строго изотропен (\gls{symb:auto:m7015d0b1}, ППН-тензор \gls{symb:auto:m611a8121}), а дискретный лапласиан \gls{symb:auto:m2bf4d942} на любом трёхмерном квадратичном многочлене \gls{symb:auto:mc57743f2} тождественно аннулирует все линейные и перекрёстные члены \gls{symb:auto:m50554b4f}, возвращая изотропный след \gls{symb:auto:m1261e3c4};
+ (б)~число квадратных граней \gls{symb:auto:m312a2a21} совпадает с числом компонент симметричного метрического тензора деформации \gls{symb:auto:mb1637fb9} тогда и только тогда, когда \gls{symb:auto:m6e65bd21} (\gls{symb:auto:m0eee31cc}, оставляя \gls{symb:auto:m5cfc3325} поперечные поляризации гравитационных волн);
+ (в)~проекции граней обладают глобальной чётностью \gls{symb:auto:mf4466f4d} и нечётностью \gls{symb:auto:m02cb26c2} на всём~\gls{symb:auto:Z} включая границу Паули 256, откуда следуют точное попарное сохранение нечётного тока переноса \gls{symb:auto:m82416dd3} и замкнутая линейная формула для чётного дефицита голономии (квантового потенциала Бома) \gls{symb:auto:m00cb2524};
+ (г)~спинорные операторы \gls{symb:auto:m3df3c2c8} на \texttt{PolarCell} сохраняют норму~\Axref{ax:A3} и четверть-диск~\Axref{ax:A7} и удовлетворяют антикоммутационному соотношению алгебры Клиффорда \gls{symb:auto:mdd29b8fb} со спинорным периодом \gls{symb:auto:m0f68a1f4};
+ (д)~внутренняя фибрация кольца \gls{symb:auto:m84abc74f} задаёт точную биекцию на \gls{symb:Z512} с \gls{symb:auto:m1e318042}, а спектр оператора энергии ворот \gls{symb:auto:mbd5a72c4} лежит строго в \gls{symb:auto:m07b448e7} (\gls{symb:auto:m01a15d4f}) с \gls{symb:auto:mbe5add6c};
+ (е)~алгебраический оператор постоянной тонкой структуры из теоремы~\ref{thm:alpha} при \gls{symb:auto:m6185a5bc} в кольце \gls{symb:auto:m21322c38} имеет каноническую форму \gls{symb:auto:m049b6c91} с целой частью обратного оператора \gls{symb:auto:m73958153}, рациональные операторы трёх калибровочных секторов и термодинамики (\gls{symb:auto:mf99d7c7d}, \gls{symb:auto:mdbb01d86}, \gls{symb:auto:mfa804809}, \gls{symb:auto:m9e784793}, \gls{symb:auto:m93122bdf}, \gls{symb:auto:mfa13e1a3}) вычисляются в замкнутых несократимых дробях, гравитационный знаменатель \gls{symb:auto:mb7cc2762} раскладывается на барионный вклад и калибровочный дефицит Бома без тёмного остатка (\gls{symb:auto:mf8ebc5db}) с вакуумно-голономным ореолом \gls{symb:auto:m4a53d076} на полу \gls{symb:auto:m2a9f921f}, отношением ореола к ядру \gls{symb:auto:mcefcce35} и когерентным схлопыванием барьера \gls{symb:auto:m5e96e81d} в \gls{symb:auto:m53831c68} раз во втором квадранте \gls{symb:auto:mb120b420}, а химические реакции \gls{symb:auto:m06c9c83e} описываются замкнутыми целочисленными операторами связывания \gls{symb:auto:m7d11d0e8} и реакционного тока \gls{symb:auto:m1e1ee619} с седловой точкой переходного состояния \gls{symb:auto:m2ba1bcfe} (\gls{symb:auto:m802a83f6}), законом Гесса, стабильностью валентного триплета \gls{symb:auto:m55116d4c} (\gls{symb:auto:m04edcf4f}), порогом 4-квантовой активации \gls{symb:auto:m6fff2bf2} (\gls{symb:auto:m2fd1284c}), селективностью Вудворда--Хоффмана \gls{symb:auto:mc76bf177} на 6-вершинном гексагоне \gls{symb:auto:m1778cd99} кубооктаэдра против фотохимического \gls{symb:auto:mbd3fe338} и аналитическим открытием ворот в кубооктаэдре катализатора от \gls{symb:auto:m38f37976} до \gls{symb:auto:ma198f49c}.
 \item \textbf{Необходимость и опровержимость каждой операции внутри ворот~\gls{symb:auto:Phi} (три теоремы-абляции):}
-  каждая деталь нелинейной целочисленной формулы ворот~\gls{symb:auto:Phi}~\eqref{eq:explicit-gate-formula-step0} является несущей и проверяется на канонической траектории \gls{symb:auto:mb7fd7bce} прямым контрпримером-абляцией:
-  (а)~снижение порога дискретности с \gls{symb:auto:m5661cf93} до 15 разрушает покой внутренности октантов при \gls{symb:auto:m31056375} (\texttt{ablation\_\allowbreak heisenberg\_\allowbreak threshold\_\allowbreak 15\_\allowbreak breaks\_\allowbreak octant\_\allowbreak silence}: \gls{symb:auto:m8aff0c1b});
-  (б)~замена деления с остатком вниз \gls{symb:auto:m818cda7e} (\texttt{Int.fdiv}) на усечение к нулю (\texttt{Int.tdiv}) уничтожает киральную асимметрию -1 тик на плоской доменной стенке при \gls{symb:auto:m31056375} (\texttt{ablation\_\allowbreak tdiv\_\allowbreak destroys\_\allowbreak domain\_\allowbreak wall\_\allowbreak chiral\_\allowbreak asymmetry}: \gls{symb:auto:mc432163a});
-  (в)~снятие защитного пола знаменателя \gls{symb:auto:me93866ed} на такте \gls{symb:auto:m69628c3f} в узле \gls{symb:auto:mb0444fa7} (где сырой знаменатель равен \gls{symb:auto:mba5d1818}) переворачивает знак деления, сбивает фазу \gls{symb:auto:m425ff01e} с 240 на 163 и роняет число рождающихся \gls{symb:xy}-вихрей на такте \gls{symb:auto:m8ea0e3f6} с 26 до 24 (\texttt{ablation\_\allowbreak no\_\allowbreak denom\_\allowbreak guard\_\allowbreak corrupts\_\allowbreak t2\_\allowbreak vortex\_\allowbreak pair}).
+ каждая деталь нелинейной целочисленной формулы ворот~\gls{symb:auto:Phi}~\eqref{eq:explicit-gate-formula-step0} является несущей и проверяется на канонической траектории \gls{symb:auto:mb7fd7bce} прямым контрпримером-абляцией:
+ (а)~снижение порога дискретности с \gls{symb:auto:m5661cf93} до 15 разрушает покой внутренности октантов при \gls{symb:auto:m31056375} (: \gls{symb:auto:m8aff0c1b});
+ (б)~замена деления с остатком вниз \gls{symb:auto:m818cda7e} (\texttt{Int.fdiv}) на усечение к нулю (\texttt{Int.tdiv}) уничтожает киральную асимметрию -1 тик на плоской доменной стенке при \gls{symb:auto:m31056375} (: \gls{symb:auto:mc432163a});
+ (в)~снятие защитного пола знаменателя \gls{symb:auto:me93866ed} на такте \gls{symb:auto:m69628c3f} в узле \gls{symb:auto:mb0444fa7} (где сырой знаменатель равен \gls{symb:auto:mba5d1818}) переворачивает знак деления, сбивает фазу \gls{symb:auto:m425ff01e} с 240 на 163 и роняет число рождающихся \gls{symb:xy}-вихрей на такте \gls{symb:auto:m8ea0e3f6} с 26 до 24.
 \end{enumerate}
 
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Точность \gls{symb:Z4}:} побитовая проверка
-  \gls{symb:auto:m00d02e4b} для \gls{symb:auto:m2ad3fa4b}
-  на любом состоянии. Ненулевое расхождение при точной целочисленной арифметике
-  опровергает предложение~\ref{prop:z4-exact}.
+ \gls{symb:auto:m00d02e4b} для \gls{symb:auto:m2ad3fa4b}
+ на любом состоянии. Ненулевое расхождение при точной целочисленной арифметике
+ опровергает предложение~\ref{prop:z4-exact}.
 \item \textbf{Природа дрейфа \gls{symb:auto:m22ea1c64}:} дрейф должен убывать при росте разрешения таблицы
-  поворотов (удвоение разрядности LUT). Если он от разрешения не зависит ---
-  источник не в таблице, и предложение~\ref{prop:q-scope} неверно.
+ поворотов (удвоение разрядности LUT). Если он от разрешения не зависит ---
+ источник не в таблице, и предложение~\ref{prop:q-scope} неверно.
 \item \textbf{Источник в непрерывности:} поячеечный остаток
-  \gls{symb:auto:md335e400}. Если он нулевой при любой схеме ---
-  величина сохраняется локально, и пункт~1 перечня «не выведено» снимается.
+ \gls{symb:auto:md335e400}. Если он нулевой при любой схеме ---
+ величина сохраняется локально, и пункт~1 перечня «не выведено» снимается.
 \end{enumerate}
 
 \noindent

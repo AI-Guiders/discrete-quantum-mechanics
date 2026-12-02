@@ -8,42 +8,42 @@
 В дискретной теории решёточной жидкости на гранецентрированной кубической решётке~\latGCK\ эти два объекта строго разделены по уровням описания:
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Первичный носитель (кипящий океан микроуровня~\gls{symb:Mlayer}):}
-  фиксированная трёхмерная решётка~\gls{symb:Lambda} с шагом \gls{symb:auto:m211e1469}, тактом \gls{symb:auto:m9a3248ad} и обратимым унитарным шагом эволюции~\gls{symb:auto:m54fd1711} на кольце спиноров \gls{symb:auto:m6b8d8b54} (\gls{symb:auto:m09ba55ea}).
-  В силу закона сохранения полной нормы (\gls{symb:auto:m3b6e2b65}, \gls{symb:auto:mf2d76125}), обратимости шага (\gls{symb:auto:m754e6342}, существование~\gls{symb:auto:m975dd5c3}) и недостижимости абсолютного нуля (\gls{symb:auto:m24390d79}, \gls{symb:auto:m93f728a8}) первичный океан \emph{не имеет ни начала во времени, ни тепловой смерти}.
-  Решётка не расширяется и не сжимается; её узлы не разлетаются в пустоте, а шаг~\gls{symb:ellP} остаётся неизменным на всех этапах космологической эволюции.
+ фиксированная трёхмерная решётка~\gls{symb:Lambda} с шагом \gls{symb:auto:m211e1469}, тактом \gls{symb:auto:m9a3248ad} и обратимым унитарным шагом эволюции~\gls{symb:auto:m54fd1711} на кольце спиноров \gls{symb:auto:m6b8d8b54} (\gls{symb:auto:m09ba55ea}).
+ В силу закона сохранения полной нормы (\gls{symb:auto:m3b6e2b65}, \gls{symb:auto:mf2d76125}), обратимости шага (\gls{symb:auto:m754e6342}, существование~\gls{symb:auto:m975dd5c3}) и недостижимости абсолютного нуля (\gls{symb:auto:m24390d79}, \gls{symb:auto:m93f728a8}) первичный океан \emph{не имеет ни начала во времени, ни тепловой смерти}.
+ Решётка не расширяется и не сжимается; её узлы не разлетаются в пустоте, а шаг~\gls{symb:ellP} остаётся неизменным на всех этапах космологической эволюции.
 \item \textbf{Наблюдаемый каузальный пузырь (макроуровень~\gls{symb:Ttemp}):}
-  локализованная область фазового возбуждения внутри вечно кипящего океана, возникшая \gls{symb:auto:mb5622027} тактов~\gls{symb:dt} назад (\gls{symb:auto:mca1f4016}) в результате детерминированного фазового сдвига синхронного «льда».
-  Все наблюдаемые космологические явления --- расширение каузального горизонта \gls{symb:auto:mf0145506}, нуклеосинтез, рекомбинация на такте \gls{symb:auto:mc31fda89} (\gls{symb:auto:m74070f09}) и формирование крупномасштабной структуры --- представляют собой распространение и релаксацию волн и вихревых солитонов по неподвижной решётке~\gls{symb:Lambda}.
+ локализованная область фазового возбуждения внутри вечно кипящего океана, возникшая \gls{symb:auto:mb5622027} тактов~\gls{symb:dt} назад (\gls{symb:auto:mca1f4016}) в результате детерминированного фазового сдвига синхронного «льда».
+ Все наблюдаемые космологические явления --- расширение каузального горизонта \gls{symb:auto:mf0145506}, нуклеосинтез, рекомбинация на такте \gls{symb:auto:mc31fda89} (\gls{symb:auto:m74070f09}) и формирование крупномасштабной структуры --- представляют собой распространение и релаксацию волн и вихревых солитонов по неподвижной решётке~\gls{symb:Lambda}.
 \end{enumerate}
 
 \begin{theorem}[Мост времени \gls{symb:auto:m389db49b} и отсутствие сингулярности]
 \label{thm:cosmo-time-bridge}
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Счётчик тактов каузального пузыря:}
-  при выборе локального отсчёта \gls{symb:auto:mb162c8e7} в момент старта расширения нашего каузального пузыря (переход Фаза~IV \gls{symb:auto:mc13147a1} Фаза~I) физическое время любого космологического события в секундах СИ связано с целым числом тактов автомата \gls{symb:auto:m805ad5f3} точным соотношением без свободных параметров:
-  \begin{equation}
-  \label{eq:cosmo-exact-tick-time}
-    t_{\mathrm{SI}}(\tau) = \tau\,\htick = \tau\,\caKappaGeom\,t_P,
-    \qquad
-    \htick = \frac{\caStepSpace}{\caSignalSpeed} = \frac{t_P}{\sqrt{2}} \approx 3{,}812\times 10^{-44}\ \mathrm{с}.
-  \end{equation}
-  Современному возрасту пузыря \gls{symb:auto:m34ba109c} и эпохе последней поверхности рассеяния реликтового излучения \gls{symb:auto:m74070f09} отвечают целые числа тактов:
-  \[
-    N_{\mathrm{today}} = \left\lfloor\frac{t_{\mathrm{age}}}{\htick}\right\rfloor \approx 1{,}141\times 10^{61},
-    \qquad
-    N_{\mathrm{CMB}} = \left\lfloor\frac{t_{\mathrm{recomb}}}{\htick}\right\rfloor \approx 3{,}146\times 10^{56},
-  \]
-  которые замкнуто выводятся непосредственно из тепловых квантов ДКМ \gls{symb:auto:md3b8718e} и \gls{symb:auto:m566d9295} (\cref{thm:cosmo-cmb-natural-scale}) без участия космологических подгоночных параметров через структурный множитель \gls{symb:auto:md3581e85} (\texttt{cosmoClockPrefactorRatOp}):
-  \[
-    N_{\mathrm{CMB}}^{\mathrm{alg}} = \frac{11}{40}\left(\frac{E_0}{\Theta_{\mathrm{rec}}}\right)^{\!2} = 3{,}140\times 10^{56}\;\;(379{,}32\text{ тыс. лет}),\qquad
-    N_{\mathrm{today}}^{\mathrm{alg}} = \frac{11}{40}\left(\frac{E_0}{\Theta_{\mathrm{CMB}}}\right)^{\!2}\sqrt{\frac{\alpha_{\mathrm{fs}}}{|\triangle|}} = 1{,}140\times 10^{61}\;\;(13{,}769\text{ млрд лет},\;0{,}91\sigma\text{ Planck 2018}),
-  \]
-  при этом само число тактов носителя в одной секунде СИ определяется чисто геометрической формулой без эталона~\gls{symb:auto:mb8a74a30} и без~\gls{symb:Ggrav} (\texttt{carrierSecondRingExponentOp}, \texttt{carrierSecondRationalFactorOp}):
-  \[
-    \mathcal{N}_{\mathrm{sec}}(d) \;=\; \frac{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)}{|\mathrm{N12}|+d_{\mathrm{out}}(E)}\,\phaseRingCount^{d_{\mathrm{in}}(\square)^2} \;=\; \frac{20}{17}\cdot 512^{16} \;=\; \frac{20}{17}\cdot 2^{|\mathrm{N12}|^2} \;\approx\; 2{,}6236\times 10^{43}\text{ тактов/с}\quad (\text{согласие с }1/\htick\text{ до }0{,}017\%),
-  \]
-  так что для любой календарной даты с интервалом \gls{symb:auto:me46c5cc7} секунд от опорной эпохи текущий такт Вселенной равен \gls{symb:auto:m2286b4a3}.
+ при выборе локального отсчёта \gls{symb:auto:mb162c8e7} в момент старта расширения нашего каузального пузыря (переход Фаза~IV \gls{symb:auto:mc13147a1} Фаза~I) физическое время любого космологического события в секундах СИ связано с целым числом тактов автомата \gls{symb:auto:m805ad5f3} точным соотношением без свободных параметров:
+ \begin{equation}
+ \label{eq:cosmo-exact-tick-time}
+ t_{\mathrm{SI}}(\tau) = \tau\,\htick = \tau\,\caKappaGeom\,t_P,
+ \qquad
+ \htick = \frac{\caStepSpace}{\caSignalSpeed} = \frac{t_P}{\sqrt{2}} \approx 3{,}812\times 10^{-44}\ \mathrm{с}.
+ \end{equation}
+ Современному возрасту пузыря \gls{symb:auto:m34ba109c} и эпохе последней поверхности рассеяния реликтового излучения \gls{symb:auto:m74070f09} отвечают целые числа тактов:
+ \[
+ N_{\mathrm{today}} = \left\lfloor\frac{t_{\mathrm{age}}}{\htick}\right\rfloor \approx 1{,}141\times 10^{61},
+ \qquad
+ N_{\mathrm{CMB}} = \left\lfloor\frac{t_{\mathrm{recomb}}}{\htick}\right\rfloor \approx 3{,}146\times 10^{56},
+ \]
+ которые замкнуто выводятся непосредственно из тепловых квантов ДКМ \gls{symb:auto:md3b8718e} и \gls{symb:auto:m566d9295} (\cref{thm:cosmo-cmb-natural-scale}) без участия космологических подгоночных параметров через структурный множитель \gls{symb:auto:md3581e85} (\texttt{cosmoClockPrefactorRatOp}):
+ \[
+ N_{\mathrm{CMB}}^{\mathrm{alg}} = \frac{11}{40}\left(\frac{E_0}{\Theta_{\mathrm{rec}}}\right)^{\!2} = 3{,}140\times 10^{56}\;\;(379{,}32\text{ тыс. лет}),\qquad
+ N_{\mathrm{today}}^{\mathrm{alg}} = \frac{11}{40}\left(\frac{E_0}{\Theta_{\mathrm{CMB}}}\right)^{\!2}\sqrt{\frac{\alpha_{\mathrm{fs}}}{|\triangle|}} = 1{,}140\times 10^{61}\;\;(13{,}769\text{ млрд лет},\;0{,}91\sigma\text{ Planck 2018}),
+ \]
+ при этом само число тактов носителя в одной секунде СИ определяется чисто геометрической формулой без эталона~\gls{symb:auto:mb8a74a30} и без~\gls{symb:Ggrav} (\texttt{carrierSecondRingExponentOp}, \texttt{carrierSecondRationalFactorOp}):
+ \[
+ \mathcal{N}_{\mathrm{sec}}(d) \;=\; \frac{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)}{|\mathrm{N12}|+d_{\mathrm{out}}(E)}\,\phaseRingCount^{d_{\mathrm{in}}(\square)^2} \;=\; \frac{20}{17}\cdot 512^{16} \;=\; \frac{20}{17}\cdot 2^{|\mathrm{N12}|^2} \;\approx\; 2{,}6236\times 10^{43}\text{ тактов/с}\quad (\text{согласие с }1/\htick\text{ до }0{,}017\%),
+ \]
+ так что для любой календарной даты с интервалом \gls{symb:auto:me46c5cc7} секунд от опорной эпохи текущий такт Вселенной равен \gls{symb:auto:m2286b4a3}.
 \item \textbf{Планковский монолит вместо начальной сингулярности (\gls{symb:auto:m182e997b}):}
-  поскольку в каждой ячейке~\gls{symb:Vp} занятость веществом ограничена булевым потолком \gls{symb:auto:m122436cf}, а плотность энергии спинора ограничена планковской упругостью \gls{symb:auto:m5eb6548a} (\gls{symb:auto:mcaf110c2}), при \gls{symb:auto:m11ea1b17} плотность энергии и кривизна Редже нигде не обращаются в бесконечность (\gls{symb:auto:m8e3c192f}).
+ поскольку в каждой ячейке~\gls{symb:Vp} занятость веществом ограничена булевым потолком \gls{symb:auto:m122436cf}, а плотность энергии спинора ограничена планковской упругостью \gls{symb:auto:m5eb6548a} (\gls{symb:auto:mcaf110c2}), при \gls{symb:auto:m11ea1b17} плотность энергии и кривизна Редже нигде не обращаются в бесконечность (\gls{symb:auto:m8e3c192f}).
 \end{enumerate}
 \end{theorem}

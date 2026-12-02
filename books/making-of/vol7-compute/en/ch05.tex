@@ -1,0 +1,330 @@
+\chapter{Аппаратная реализация: отличие от архитектуры фон Неймана и отображение на GPU/FPGA/ASIC}
+
+\label{ch:compute-hardware-von-neumann}
+
+Классическая архитектура фон Неймана разделяет пассивную память (RAM) и центральный арифметический процессор (CPU), соединённые узкой шиной данных (\emph{узкое горлышко фон Неймана}).
+В решёточном автомате~\latGCK\ физическая память и закон вычисления слиты воедино в каждой ячейке~\gls{symb:Vp}:
+\begin{table}[htbp]
+\centering
+\caption{Сравнение классической архитектуры фон Неймана и нативного носителя решёточного автомата~\latGCKshort.}
+\label{tab:compute-von-neumann-vs-ca}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lp{4.6cm}p{5.2cm}@{}}
+\toprule
+Характеристика & Архитектура фон Неймана (CPU + Float) & Нативный КА-носитель $\mathbb{Z}_{512}[i]^2$ на \latGCKshort \\
+\midrule
+Хранение и обработка & Разделены (память $\leftrightarrow$ шина $\leftrightarrow$ АЛУ) & Совмещены в каждом узле~$V_P$ (in-memory computing) \\
+Формат данных & Неассоциативный IEEE-754 \texttt{float32}/\texttt{float64} & Точное кольцо вычетов $\mathbb{Z}_{512}^4$ ($4\times 9\ \mathrm{бит}$) \\
+Связность на такт & Произвольная адресация RAM ($O(1)$ с кэш-промахами) & Строго $12$ фиксированных линий кубооктаэдра~$\geomNeighborTwelve$ \\
+Обратимость такта & Необратима (стирание регистров, тепло Ландауэра) & Побитово обратима ($g^{-1}$ по теореме~\ref{thm:compute-modular-leapfrog}) \\
+Сложность $N$ тел / фолдинга & $O(N^2\ldots N^3)$ матриц / экспоненциальный перебор & $O(1)$ локальных операций на узел за один такт~$\htick$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+При отображении на современные графические ускорители (CUDA GPU) и программируемые матрицы (FPGA/ASIC):
+\begin{itemize}[leftmargin=*]
+\item Трёхмерный тор \gls{symb:auto:m11325ce8} разбивается на трёхмерные тайлы в разделяемой памяти (\texttt{shared memory}) с ореолом (halo) ширины 1 шаг вдоль 12 гранецентрированных диагоналей~\gls{symb:N12}.
+\item Поскольку таблица поворотов `Rot\_LUT` и все сдвиги \gls{symb:auto:me0ef8c40}, \gls{symb:auto:m6687eb7d} являются чисто целочисленными побитовыми операциями, один такт на FPGA/ASIC реализуется одной комбинаторной ступенью сумматоров и сдвигателей без блоков плавающей запятой (FPU), что открывает путь к созданию специализированных обратимых физико-химических и биологических процессоров.
+\end{itemize}
+
+\section{Разделение классов сложности \gls{symb:auto:m3067288d} и \gls{symb:auto:m006a772f} между микроуровнем~\gls{symb:Mlayer} и проектором~\gls{symb:auto:calB}: почему криптографическая стойкость не зависит от гипотезы \gls{symb:auto:m435b446b}}
+\label{sec:compute-p-vs-np-cryptography}
+
+В классической теории вычислительной сложности два принципиально различных вопроса долгое время смешивались в одну проблему \gls{symb:auto:mc8152c91}:
+\begin{enumerate}[noitemsep]
+\item Почему природа мгновенно решает задачи укладки белка, квантовой химии и сборки молекулярных комплексов, которые в континуально-комбинаторной постановке (глобальная минимизация энергии по \gls{symb:auto:m1e3f469c} конформациям) являются \gls{symb:auto:m006a772f}-трудными (парадокс Левинталя)?
+\item Зависит ли существование односторонних функций и криптографическая стойкость от недоказанной гипотезы \gls{symb:auto:m435b446b}?
+\end{enumerate}
+
+Архитектура двухуровневой модели \gls{symb:auto:mf0a764fd} даёт точное математическое разрешение обоих вопросов:
+
+\begin{theorem}[Динамика в классе \gls{symb:auto:m3067288d} и информационная односторонность \gls{symb:auto:calB}]
+\label{thm:compute-p-np-separation}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Все замкнутые физические, химические и биологические процессы на~\gls{symb:Mlayer} лежат в классе \gls{symb:auto:m3067288d} (\gls{symb:auto:m6c69dc5b} на узел за такт):}
+ поскольку как прямой шаг эволюции~\gls{symb:auto:m54fd1711}, так и обратный шаг~\gls{symb:auto:m975dd5c3}~\eqref{eq:compute-leapfrog-inverse} на полном состоянии \gls{symb:auto:m29f5f12b} выполняются за \gls{symb:auto:m6c69dc5b} локальных целочисленных операций на узел кубооктаэдра~\gls{symb:N12}, вычисление состояния любой физической системы из~\gls{symb:Nscale} ячеек через~\gls{symb:Ttemp} тактов (включая ко-трансляционную укладку полипептидной цепи длины~\gls{symb:L} по локальным пазам тетраэдра~\gls{symb:K4}) имеет линейную сложность \gls{symb:auto:mc76a17db}.
+ Кажущаяся \gls{symb:auto:m006a772f}-трудность фолдинга и многочастичной квантовой химии является \emph{наведённой сложностью описания}, возникающей лишь тогда, когда прямой локальный шаг автомата~\gls{symb:auto:m54fd1711} подменяют задачей глобального поиска минимума по пространству конечных состояний.
+\item \textbf{Односторонность макропроекции \gls{symb:auto:m0f2f81a4} имеет теоретико-информационную природу и не зависит от \gls{symb:auto:mc8152c91}:}
+ при переходе от микросостояния \gls{symb:auto:m45ccc257} к макроскопическому наблюдению \gls{symb:auto:me96b60eb} действуют два неинъективных фильтра:
+ обнуление подпороговых фазовых импульсов Гейзенберга (\gls{symb:auto:mc5ab63e4}) и биномиальное усреднение \gls{symb:auto:m408ee9b1} в шаре радиуса~\gls{symb:auto:m06576556}, сбрасывающее относительные микрофазы в тепловую ванну кипящего океана~\gls{symb:auto:m24390d79}.
+ В результате одному макросостоянию~\gls{symb:auto:m23eb4d3f} отвечает вырожденный прообраз мощности
+ \begin{equation}
+ \label{eq:compute-kernel-degeneracy}
+ \bigl|\mathcal{B}^{-1}(Y)\bigr| \;\sim\; 2^{\lfloor\caBitBudget\rfloor R^3} = 512^{R^3} \gg 1.
+ \end{equation}
+ Поскольку недостающие биты микрофаз физически отсутствуют в выходе~\gls{symb:auto:m23eb4d3f}, задача однозначного обращения \gls{symb:auto:m33b50ed3} без доступа к микросостоянию окружения неразрешима \emph{информационно}, а не из-за нехватки времени перебора: даже гипотетический оракул \gls{symb:auto:m8eb100c2} не способен выбрать истинный прообраз~\gls{symb:auto:m964f1c3f} среди \gls{symb:auto:m2948c76b} равноправных прообразов в \gls{symb:auto:mdb59fdd3}.
+\end{enumerate}
+\end{theorem}
+
+Следовательно, термодинамическая стрела времени и криптографическая необратимость опираются не на уязвимую алгоритмическую гипотезу \gls{symb:auto:m435b446b} для биективных перестановок, а на фундаментальную неинъективность физического измерения~\gls{symb:auto:calB} (порог дискретности \gls{symb:auto:m5661cf93} и диссипацию фаз в открытый океан~\gls{symb:auto:m24390d79}).
+
+\section{Четырёхканальный нильпотентный каскад кубооктаэдра \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) в приборостроении и газовой динамике}
+\label{sec:compute-cuboctahedral-aperture-and-gas-dynamics}
+
+Инвариантность кванта действия суперъячейки \gls{symb:auto:m41ac9550} позволяет напрямую перенести геометрию четырёх каналов кубооктаэдра~\latGCKshort\ на проектирование четырёхканальных детекторов и на вычислительную газовую динамику (где шаг суперъячейки \gls{symb:auto:mac95f6fb} равен длине свободного пробега молекулы~\gls{symb:auto:m1c15a85b}).
+
+\begin{theorem}[Нильпотентность \gls{symb:auto:m0030e9cd}, трёхчленное обращение и газовая динамика]
+\label{thm:compute-cuboctahedral-19node-aperture-and-gas}
+На любой координационной сфере \gls{symb:auto:m8d6b9a82} (\gls{symb:auto:mb75119e7}) решётки~\latGCKshort\ все \gls{symb:auto:m57803597} узлов исчерпываются четырьмя физическими каналами кубооктаэдра \gls{symb:auto:m119d5ff6} с входными связностями \gls{symb:auto:m5fedd76d} и выходными связностями \gls{symb:auto:mf2df20f0}. Выполняются три структурных закона:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Спектр матрицы ветвления \gls{symb:auto:mad0d3aff} и тождество гранных чисел на диагонали \gls{symb:auto:m9728a0bf}:}
+ верхнетреугольная матрица однотактового ветвления внешних связей \gls{symb:auto:mad0d3aff} на каналах \gls{symb:auto:mdde89adf} имеет собственные значения \gls{symb:auto:mf9aab8fb} и определитель \gls{symb:auto:m1e4b4e08}, а диагональные элементы целочисленной обратной матрицы \gls{symb:auto:m9728a0bf} совпадают с числами элементов самого кубооктаэдра:
+ \begin{equation}
+ \label{eq:compute-cascade-det-and-inverse}
+ T_{\mathrm{cascade}} =
+ \begin{pmatrix}
+ 1 & 4 & 2 & 0 \\
+ 0 & 2 & 2 & 1 \\
+ 0 & 0 & 4 & 0 \\
+ 0 & 0 & 0 & 3
+ \end{pmatrix},
+ \qquad
+ \mathrm{diag}\bigl(24\,T_{\mathrm{cascade}}^{-1}\bigr)
+ = \bigl(24,\; 12,\; 6,\; 8\bigr)
+ = \bigl(|E|,\; |V|,\; |\square|,\; |\triangle|\bigr).
+ \end{equation}
+\item \textbf{Унипотентность оператора переноса \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) и точное трёхчленное обращение прибора:}
+ поузловой оператор перехода со сферы \gls{symb:auto:m74a1774d} на сферу \gls{symb:auto:m8d6b9a82} равен \gls{symb:auto:mef42c015}, где наддиагональный генератор меж-канального перетекания нильпотентен индекса \gls{symb:auto:m92d322b1}:
+ \begin{equation}
+ \label{eq:compute-nilpotent-generator}
+ N_{\mathrm{nil}} =
+ \begin{pmatrix}
+ 0 & 2 & 1/2 & 0 \\
+ 0 & 0 & 1/2 & 1/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 0 & 0 & 1 & 2/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^d = N_{\mathrm{nil}}^3 \equiv 0.
+ \end{equation}
+ Вследствие \gls{symb:auto:m0030e9cd} прямой перенос на \gls{symb:auto:m8ef12158} сфер вперёд и обратный перенос на \gls{symb:Mmass} сфер назад исчерпываются конечными квадратичными трёхчленами с тождественно нулевым остатком (в элементе \gls{symb:auto:m5295d124} прямой матрицы складываются одношаговый вклад \gls{symb:auto:mc0f449a1} от \gls{symb:auto:m81f0b2db} и двухшаговый вклад \gls{symb:auto:m54a1208b} от \gls{symb:auto:m21a2fea8}, давая \gls{symb:auto:m17fe513a}):
+ \begin{equation}
+ \label{eq:compute-forward-inverse-channel-polynomials}
+ \begin{aligned}
+ M_{\mathrm{chan}}^{+m} &= I_4 + m\,N_{\mathrm{nil}} + \binom{m}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & 2m & \frac{m^2}{2} & \frac{m(m-1)}{3} \\
+ 0 & 1 & \frac{m}{2} & \frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix},\\
+ M_{\mathrm{chan}}^{-m} &= I_4 - m\,N_{\mathrm{nil}} + \binom{m+1}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & -2m & \frac{m^2}{2} & \frac{m(m+1)}{3} \\
+ 0 & 1 & -\frac{m}{2} & -\frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix}.
+ \end{aligned}
+ \end{equation}
+ При действии на вектор первой сферы \gls{symb:auto:m3e2f3ee5} при \gls{symb:auto:m8ef12158} матрица \gls{symb:auto:m9d704e6c} порождает точное разбиение узлов сферы \gls{symb:auto:m8d6b9a82}:
+ \begin{equation}
+ \label{eq:compute-shell-channel-partition-sum}
+ \begin{aligned}
+ \mathbf{n}_k &= \mathbf{n}_1\,M_{\mathrm{chan}}^{\,k-1} = \bigl(12,\; 24m,\; 6m^2,\; 4m(m-1)\bigr),\\
+ N_{\mathrm{shell}}(k) &= 12 + 24m + 6m^2 + 4m(m-1) = 10(m+1)^2 + 2 = 10k^2 + 2,
+ \end{aligned}
+ \end{equation}
+ а прибор с четырьмя раздельными шинами считывания \gls{symb:auto:mdde89adf}, стробируемыми по каузальным окнам удержания \gls{symb:auto:mc0735f7f} тактов, восстанавливает вектор источника \gls{symb:auto:m085139d0} алгебраически точно на любом расстоянии~\gls{symb:auto:m13fbd79c}.
+\item \textbf{Двухшаговая генерация турбулентности \gls{symb:auto:m020ae8c5} и инварианты газовой динамики:}
+ в газодинамическом потоке прямая передача из баллистического канала~\gls{symb:auto:mc9ee5681} в вихревой карман~\gls{symb:auto:ma4fdf592} за один шаг равна нулю (\gls{symb:auto:m66dcda0d}), а двухшаговая амплитуда генерации вихря через сдвиговое ребро~\gls{symb:auto:energyE} (\gls{symb:auto:mbb9dcf83}) равна
+ \begin{equation}
+ \label{eq:compute-vortex-cascade-23}
+ \bigl(N_{\mathrm{nil}}^2\bigr)_{V\to\triangle} = N_{V\to E}\,N_{E\to\triangle} = 2\times\frac{1}{3} = \frac{2}{3} = \frac{d-1}{d},
+ \end{equation}
+ что вместе с внешней связностью сдвигового ребра \gls{symb:auto:m88a68a64} фиксирует показатели инерционного интервала турбулентности Колмогорова \gls{symb:auto:mfc2f2e90} и константу \gls{symb:auto:m2d35511d}.
+ Ранги каналов кубооктаэдра \gls{symb:auto:m932e12be} определяют показатели адиабаты и формулу Эйкена для числа Прандтля через константы носителя \gls{symb:auto:mcacbe2c2}:
+ \begin{equation}
+ \label{eq:compute-gas-gamma-prandtl}
+ \begin{aligned}
+ \gamma(f) &= \frac{f + (d-1)}{f} \in \left\{\frac{5}{3},\; \frac{7}{5},\; \frac{4}{3},\; \frac{9}{7}\right\},\\
+ \mathrm{Pr}(\gamma) &= \frac{d_{\mathrm{in}}(\square)\,\gamma}{\mathrm{mod\_bits}\,\gamma - d_{\mathrm{out}}(E)} = \frac{4\gamma}{9\gamma - 5}
+ \in \left\{\frac{d-1}{d} = \frac{2}{3},\; \frac{2d_{\mathrm{out}}(V)}{N_\varphi + |\square|} = \frac{14}{19},\; \frac{2\vevHierarchySteps}{N_{\mathrm{shell}}(2)/2} = \frac{16}{21}\right\},
+ \end{aligned}
+ \end{equation}
+ критическое число Маха включения двухтактовой дисперсии Бома на фронте ударной волны равно \gls{symb:auto:m03548782}, а нижний фазовый предел отношения сдвиговой вязкости к плотности энтропии равен \gls{symb:auto:m123c993b}.
+\end{enumerate}
+\end{theorem}
+
+\section{Строгая локализация квантовой механики на \gls{symb:Mlayer}-слое: мёртвая зона затвора--Ньютона \gls{symb:auto:m44e0a5b6}, фазовое зеркало Паули \gls{symb:auto:mdd7c1a3d} тактов и демаркация границ применимости}
+\label{sec:compute-strict-locality-and-demarcation}
+
+Построение целочисленного автомата~\latGCKshort\ сохраняет в силе все наблюдаемые законы стандартной квантовой механики на макроскопическом~\gls{symb:Ttemp}-слое, переводя их из глобальных постулатов гильбертова пространства на строго локальный фундамент одной элементарной ячейки~\gls{symb:Vp}.
+Принцип неопределённости Гейзенберга (\gls{symb:auto:m08c18d50}), принцип запрета Паули (\gls{symb:auto:mdc494577}) и оператор Дирака оказываются точными теоремами о работе локальных пороговых затворов внутри~\gls{symb:Vp}, что одновременно устраняет континуальные расходимости при \gls{symb:auto:mf9bdb832} и задаёт точные причинные пороги применимости каждой макроскопической формулы.
+
+\begin{theorem}[Мёртвая зона порогового затвора \gls{symb:auto:m8e64a98c}, зеркало Паули и задержки конуса]
+\label{thm:compute-local-heisenberg-pauli-gates}
+\lean{projected_step_fixed, apply_heisenberg_floor_signed, quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound}
+Пусть на трёхмерной решётке~\latGCKshort\ (\gls{symb:auto:m6e65bd21}, \gls{symb:auto:m2979e3c4}, \gls{symb:auto:m5661cf93}, \gls{symb:auto:m9cd39f9c}, \gls{symb:auto:mb86d9c83}) действует канонический обратимый оператор шага чехарды \gls{symb:auto:m54fd1711}. Выполняются три строгих закона:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Одновременная определённость \gls{symb:auto:ma9827ba9} на \gls{symb:Mlayer}-слое и мёртвая зона затвора--Ньютона из \gls{symb:auto:m8e64a98c} состояний:}
+ в каждый такт~\gls{symb:auto:tau} в каждой ячейке \gls{symb:auto:m9ac043fd} как пространственная координата~\gls{symb:auto:m11f6ad8e}, так и дискретная разностная скорость (импульс) \gls{symb:auto:md5c1b017} заданы однозначно и детерминированно при нулевой побитовой ошибке обращения (\gls{symb:auto:m7ef96ee1}).
+ При этом локальный фазовый затвор переводит в тождественный нуль (\gls{symb:auto:mcfba30b7}) все подпороговые фазовые сдвиги \gls{symb:auto:md75806f8}, образующие в кольце \gls{symb:Z512} мёртвую зону (deadband) мощности
+ \begin{equation}
+ \label{eq:compute-heisenberg-deadband-81}
+ \begin{aligned}
+ N_{\mathrm{deadband}} &= 2\Delta\varphi_{\mathrm{disc}} - 1 = 2\times 41 - 1 = 81 = 3^4 = d^{\,d_{\mathrm{in}}(\square)},\\
+ N_{\mathrm{active}} &= \phaseRingCount - N_{\mathrm{deadband}} = 512 - 81 = 431.
+ \end{aligned}
+ \end{equation}
+ Внутри мёртвой зоны \gls{symb:auto:mcda696db} импульс рассеяния равен нулю (\gls{symb:auto:m69e0d889}), и ячейка движется строго баллистически по первому закону Ньютона (\gls{symb:auto:mccec1ec9}), обеспечивая прозрачность кипящего вакуума~\gls{symb:auto:m24390d79} (\gls{symb:auto:m9c5af31e} баллистических ячеек из 4096 на каноническом 3D-сиде против вырождения до 2 ячеек за 8 тактов при отключении порога \gls{symb:auto:m4b0cf55d}).
+ Для любого внешнего \gls{symb:Ttemp}-прибора (или перехватчика в квантовом канале связи), регистрирующего только надпороговое рассеяние \gls{symb:auto:m09edfd61}, все \gls{symb:auto:m44e0a5b6} микросостояний мёртвой зоны неразличимы (81-кратная неинъективная склейка в каждой ячейке), а попытка пробить порог зондом (\gls{symb:auto:m09edfd61}) поворачивает скорость \gls{symb:auto:md58a1a92} минимум на 41 такт (\gls{symb:auto:mf82887bb}).
+ При этом синхронизация двух узлов по общему начальному вектору \gls{symb:auto:m612ba237} из их общего прошлого светового конуса позволяет им предвычислять детерминированную эволюцию траекторий \gls{symb:auto:mf5f4876b} внутри мёртвой зоны в режиме разделённого потокового ключа на~\gls{symb:Mlayer} без возмущения состояния, тогда как передача любого нового бита сообщения от отправителя к приёмнику требует внесения надпорогового импульса \gls{symb:auto:m09edfd61}, распространяющегося по решётке~\latGCKshort\ со скоростью светового конуса \gls{symb:auto:m65212c32} шаг за такт в строгом согласии с релятивистской причинностью.
+\item \textbf{Тождество локального фазового зеркала Паули (\gls{symb:auto:m471aae30}) и двухтактовая задержка светового конуса на сфере~\gls{symb:S1}:}
+ при локальном перекрытии двух сонаправленных спинорных компонент с плотностью \gls{symb:auto:m05bad0d8} в одной ячейке~\gls{symb:Vp} противофазный импульс \gls{symb:auto:m3b6b4974} тактов (\gls{symb:auto:mb5811e50}) даёт в таблице поворотов \gls{symb:auto:ma2a658df}, что в уравнении чехарды тождественно уничтожает член прямого переноса \gls{symb:auto:mf8e6adb1} и превращает ячейку в локальное фазово-сопряжённое зеркало обращения времени:
+ \begin{equation}
+ \label{eq:compute-pauli-local-mirror}
+ Z_{\mathrm{next}}(x) = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) + \delta Z_{\mathrm{Pauli}}(x)
+ = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) - 2Z_{\mathrm{curr}}(x) \equiv -Z_{\mathrm{past}}(x).
+ \end{equation}
+ Если два фермиона с параллельными спинами размещены на непересекающихся полусферах первой координационной сферы~\gls{symb:S1} (12 узлов вокруг~\gls{symb:auto:mefbda784}), то в такты \gls{symb:auto:mb162c8e7} и \gls{symb:auto:m2d765f39} локальный затвор Паули равен нулю во всём 13-узловом кластере~\gls{symb:C13} (\gls{symb:auto:m684ef016} срабатываний), и лишь на такте \gls{symb:auto:m51073f04}, когда встречные световые конусы сходятся в ядре~\gls{symb:auto:mefbda784} и квадратных циклах~\gls{symb:S1}, срабатывает зеркало \gls{symb:auto:m59cb1192} (\gls{symb:auto:m8011f430} узлов при \gls{symb:auto:mcdd820a9} и \gls{symb:auto:m21163b6f} узлов при \gls{symb:auto:mc41a3f86}), выталкивая второй фермион на внешнюю оболочку \gls{symb:auto:m95f486ab}.
+\item \textbf{Упругость Коши и дробные плато Лафлина и Джейна на решётке~\latGCKshort:}
+ отношение входных ёмкостей каналов \gls{symb:auto:mc23617bf}, \gls{symb:auto:m1ef4ad21}, \gls{symb:auto:m2979e3c4} и внешних весов \gls{symb:auto:md7a6468f} фиксирует упругие отношения изотропной центральной решётки Коши (коэффициент Пуассона \gls{symb:auto:mb990f361}, \gls{symb:auto:m58cfbb6d}, \gls{symb:auto:mcbadae7c}), предел теплоёмкости Дюлонга--Пти \gls{symb:auto:mde9a3bf2} (с законом Дебая \gls{symb:auto:m440c3b5b} при \gls{symb:auto:mf64e4ac7}) и главную серию факторов заполнения дробного квантового эффекта Холла в гексагональном срезе \gls{symb:auto:m1778cd99}:
+ \begin{equation}
+ \label{eq:compute-cauchy-and-fqhe}
+ \nu_{\mathrm{FQHE}} = \frac{p}{2p+1} \in \left\{\frac{d_{\mathrm{in}}(V)}{d},\; \frac{d-1}{d_{\mathrm{out}}(E)},\; \frac{d}{d_{\mathrm{out}}(V)}\right\}
+ = \left\{\frac{1}{3},\; \frac{2}{5},\; \frac{3}{7}\right\}.
+ \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.8pt}
+\caption{Локальный фундамент \gls{symb:Mlayer}-слоя и границы применимости континуальных формул на решётке~\latGCKshort}
+\label{tab:compute-theory-demarcation}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Закон / теория ($\Tlayer$) & Область совпадения & Порог на~\latGCKshort & Локальный затвор в~$V_P$ ($\Mlayer$) \\
+\midrule
+Гейзенберг $\Delta x\Delta p$ & Зонд $|\Phi| \ge 41$ & $|\Phi_{\mathrm{raw}}| \le 40$ ($81 = 3^4$) & Точные $(x,\Delta Z)$; инерция $\delta Z \equiv 0$ \\
+Запрет Паули КМ & Моды $\tau \ge 2k$ & Конус $\Delta\tau < 2$ на $S_1$ & Зеркало $\Phi_{\mathrm{Pauli}}=256 \implies Z_{\mathrm{next}}=-Z_{\mathrm{past}}$ \\
+Дирак $-Z\alpha/r$ & Сферы $k \gg 1$ & $k=0\leftrightarrow 1$: $G(0)-G(1)=3$ & Конечный спектр $Z=137$; предел $^{208}_{82}\mathrm{Pb}_{126}$ \\
+Гармоники $Y_{\ell m}$ & Асимптотика $k\gg 1$ & $4$ канала, $N_{\mathrm{nil}}^3 \equiv 0$ & 3-член $M_{\mathrm{chan}}^{\pm m}$ на $(V,E,\square,\triangle)$ \\
+Навье--Стокс & $k \gg 1$, $\mathrm{Ma}<\sqrt{2}$ & $\mathrm{Ma}_{\mathrm{crit}}=\sqrt{2}$; $r_{\mathrm{disc}}=41/512$ & Каскад $(N_{\mathrm{nil}}^2)_{V\to\triangle}=2/3$; окно $\le 25$ тактов \\
+ОТО и закон $1/R^2$ & $|Z|^2 \ll \rho_{\max}$ & Потолок $|Z|^2 = \rho_{\max}$ & Насыщение \texttt{SatBC\_Cppp}; отскок $N_{\mathrm{bounce}}=50$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Конструктивное разрешение пяти открытых проблем программы Г.~’т~Хоофта (CAI/CAT) в модели \texorpdfstring{\latGCKshort}{ГЦК N12} на кольце \gls{symb:auto:m47b3f7b7}}
+\label{sec:compute-thooft-cai-resolution}
+
+В пионерской монографии Г.~’т~Хоофта \textcite{tHooft2016} (\emph{The Cellular Automaton Interpretation of Quantum Mechanics}, \texttt{arXiv:1405.1548}) была поставлена фундаментальная программа, изложенная в томе «Построение» (\bcref{sec:thooft-programme}): показать, что в основании стандартной квантовой механики лежит детерминированный клеточный автомат, чьи базисные состояния (\emph{ontological states}, наш \gls{symb:Mlayer}-слой) эволюционируют по целочисленному закону перестановки без суперпозиций, тогда как волновые функции гильбертова пространства (\emph{template states}, наш \gls{symb:Ttemp}-слой) служат линейными статистическими шаблонами наблюдателя.
+При этом сам Г.~’т~Хоофт с присущей ему научной честностью сформулировал пять открытых математических проблем, которые препятствовали построению конкретной трёхмерной реализации такого автомата для Стандартной модели.
+Архитектура обратимого автомата \gls{symb:auto:m47b3f7b7} на кубооктаэдре~\latGCKshort\ предлагает конструктивное разрешение каждой из этих пяти проблем в рамках явной 3D-реализации (табл.~\ref{tab:compute-thooft-resolution}):
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Фиксация решётки~\latGCKshort\ и модуля кольца \gls{symb:auto:mc1444f7b} в схеме второго порядка (\S\,5.1, ур.~5.2--5.3 и \S\,16 у ’т~Хоофта):}
+ обратимая схема второго порядка \gls{symb:auto:mec378c96} из~\textcite[\S\,5.1]{tHooft2016} и разложение вещественной величины на целую часть и периодическую фазу в \gls{symb:auto:mee774cb5}-теории~\textcite[\S\,16, с.~147]{tHooft2016} получают однозначный физический паспорт: модуль кольца определяется пределом Бекенштейна на один оборот фазы (\gls{symb:auto:m6a5c4648}, \gls{symb:auto:m503ff608}), а носителем служит единственная плотнейшая изотропная 3D-упаковка с 12 световыми связями кубооктаэдра~\latGCKshort.
+\item \textbf{Устранение экспоненциальной неустойчивости в размерности \gls{symb:auto:m92d322b1} (\S\,17.2.1, ур.~17.74 у ’т~Хоофта):}
+ в модели линейно связанных осцилляторов на декартовой сетке \gls{symb:Zd} дисперсионное соотношение \gls{symb:auto:m6d264582} при \gls{symb:auto:m08d9c359} на краях зоны Бриллюэна (\gls{symb:auto:m562bacc5}) превышает 4, переводя \gls{symb:auto:m57bd9a31} в гиперболический косинус и вызывая экспоненциальный разгон мод~\textcite[с.~170]{tHooft2016}.
+ В 3D-реализации на~\latGCKshort\ нормировка связности \gls{symb:auto:mfe948b9f}, геометрический фактор вписанной сферы \gls{symb:auto:m63d44a6f}, насыщающий фазовый импульс \gls{symb:auto:m00d2760d} и потолок Бекенштейна удерживают поворот \texttt{Rot\_LUT} строго на единичной окружности (\gls{symb:auto:mba436708}) во всей трёхмерной зоне Бриллюэна.
+\item \textbf{Замена расходящегося ряда Бейкера--Кэмпбелла--Хаусдорфа (BCH) на локальную мёртвую зону \gls{symb:auto:m44e0a5b6} и нильпотентный каскад \gls{symb:auto:m0030e9cd} (\S\,14, \S\,21.2 и \S\,22 у ’т~Хоофта):}
+ попытка восстановить непрерывный по времени гамильтониан \gls{symb:auto:m9f6ce45c} через бесконечный ряд Фурье или ряд коммутаторов BCH приводила в~\textcite[с.~124, 234, 238]{tHooft2016} к расходимости и нелокальным хвостам («ghost interactions»).
+ В модели~\latGCKshort\ стабилизация вакуума обеспечивается за \emph{один} дискретный такт локальным порогом дискретности--Ньютона \gls{symb:auto:m551ced3d} (\gls{symb:auto:m44e0a5b6} состояний мёртвой зоны), а межканальный перенос между сферами \gls{symb:auto:m8d6b9a82} порождается нильпотентной матрицей \gls{symb:auto:m81f0b2db} с \gls{symb:auto:m69e18a2f} (\cref{thm:compute-cuboctahedral-19node-aperture-and-gas}), благодаря чему разложение обрывается точно на третьем члене без бесконечных хвостов.
+\item \textbf{Четырёхуровневая иерархия классов информационной эквивалентности (\emph{info-equivalence classes}) при сохранении побитовой обратимости микрозакона (\S\,7.1, с.~81--84 и \S\,9.3, с.~93 у ’т~Хоофта):}
+ для объяснения термодинамической стрелы времени, редукции волнового пакета и происхождения локальных калибровочных групп в~\textcite[\S\,7.1, с.~82, рис.~7--8]{tHooft2016} был поставлен вопрос: \emph{«Не являются ли классы информационной эквивалентности истинным источником калибровочных классов эквивалентности в локальных калибровочных теориях?»}, причём там же рассматривалась гипотеза о необратимости самого микроскопического закона.
+ Согласно \cref{thm:compute-p-np-separation,thm:compute-local-heisenberg-pauli-gates}, микроскопический шаг чехарды \gls{symb:auto:m54fd1711} на \gls{symb:Mlayer}-слое остаётся строго биективным (\gls{symb:auto:mb9c7bda8}, \gls{symb:auto:m65818eba}), а неинъективное склеивание микросостояний при переходе к наблюдаемым шаблонам \gls{symb:Ttemp}-слоя образует точную четырёхуровневую иерархию классов информационной эквивалентности \gls{symb:auto:m3378922d} (табл.~\ref{tab:compute-info-equivalence-hierarchy}):
+ \begin{enumerate}[label=\textbf{Уровень~\Roman*.},leftmargin=*]
+ \item \textbf{Субквантовый регистровый (\gls{symb:auto:mee774cb5}-) класс эквивалентности \gls{symb:auto:m040d2e85} и коммутационные соотношения Вейля на конечном кольце (мощность \gls{symb:auto:m7f1853c2} на компоненту спинора):}
+ в 9-битном кольце \gls{symb:Z512} (\gls{symb:auto:m9effdb7f}) три старших бита задают целое квантовое число \gls{symb:auto:m5bfd5377} (\gls{symb:auto:m3819ded0} уровней), а шесть младших бит задают 64 субквантовых состояния дробной мантиссы \gls{symb:auto:mf0577db3} внутри одного уровня \gls{symb:auto:m06576556} (\gls{symb:auto:m8a36727d}).
+ При вычислении сырого импульса \gls{symb:auto:mbafefac2} с делителем \gls{symb:auto:m1501382e} целочисленное усечение склеивает субквантовые вариации числителя, конструктивно реализуя \gls{symb:auto:mee774cb5}-разложение~\textcite[\S\,16, с.~147]{tHooft2016}.
+ Переход от онтологического базиса \gls{symb:auto:me0c31c5b} (\gls{symb:auto:m95014ac6}) к гильбертову базису шаблонов \gls{symb:auto:m6d1e5855} задаётся унитарной матрицей дискретного преобразования Фурье \gls{symb:auto:m5e36502a} (\gls{symb:auto:m362a77b0}, \gls{symb:auto:m36cb3e70}), в котором онтологический оператор циклического сдвига фазы \gls{symb:auto:m74b89bc2} и сопряжённый темплейт-оператор импульса \gls{symb:auto:mb362eabd} (\gls{symb:auto:m8571d64a}) удовлетворяют точному каноническому коммутационному соотношению Вейля (Г.~Вейль, 1927; Дж.~Швингер, 1960):
+ \begin{equation}
+ \label{eq:compute-weyl-schwinger-pq}
+ \hat{U}_Q \hat{V}_P = e^{-2\pi i / K_P}\, \hat{V}_P \hat{U}_Q, \qquad K_P = 2^{\mathrm{frac\_bits}} = 64,
+ \end{equation}
+ дающему в первом порядке по шагу \gls{symb:auto:m3225d958} стандартный коммутатор \gls{symb:auto:mc897de4a} на \gls{symb:Ttemp}-слое.
+ \item \textbf{Локальный фазовый класс пороговой эквивалентности--Ньютона \gls{symb:auto:m2b2e48ad} (мощность \gls{symb:auto:m1b82538a} на ячейку):}
+ локальный пороговый затвор \gls{symb:auto:m551ced3d} переводит все 81 подпороговое состояние импульса \gls{symb:auto:m75e7b0d6} в один нулевой отклик рассеяния \gls{symb:auto:mccb85c9b}.
+ Внутри двухтактового регистра \gls{symb:auto:m1b94b194} точная фаза сохраняется побитово и продолжает баллистический перенос (\gls{symb:auto:md4e88d6d}), однако для любого внешнего зонда все \gls{symb:auto:m44e0a5b6} подпороговых состояний попадают в единый класс эквивалентности нулевого рассеяния, порождающий предел неопределённости Гейзенберга и инерцию вакуума~\gls{symb:auto:m24390d79}.
+ \item \textbf{Топологический и калибровочный класс эквивалентности кубооктаэдра \gls{symb:auto:mbd24c1dc} и баллистическое сохранение парной голономии между неравенством Белла и границей Цирельсона:}
+ изотропный оператор переноса инвариантен относительно полной октаэдрической группы автоморфизмов кубооктаэдра \gls{symb:Oh} порядка \gls{symb:auto:m3019c875}.
+ На любой координационной сфере \gls{symb:auto:mdc37ea20} (\gls{symb:auto:m18180e45} узлов) это склеивает узлы в четыре канальных класса эквивалентности \gls{symb:auto:m8ee068b6} мощностей \gls{symb:auto:m52f7ceaa}.
+ Внутри элементарного 13-узлового ядра \gls{symb:auto:m02043155} нетривиальные клики образуют три калибровочных класса эквивалентности относительно перестановок из \gls{symb:Oh}:
+ (а)~\gls{symb:auto:m4fca5693} рёберных 2-клик (абелев фазовый канал \gls{symb:auto:mff28a2b9} вдоль 12 световых связей);
+ (б)~\gls{symb:auto:m5b1acf09} треугольных 3-клики (два киральных подкласса по 12 для слабого изоспина \gls{symb:auto:m67c0f0ef} и барионных 3-петель);
+ (в)~\gls{symb:auto:m2f7563b4} тетраэдрических 4-клик (восемь цветовых состояний присоединённого представления \gls{symb:auto:mbe6a402e} цветовой группы \gls{symb:auto:mc1dbf9a7} при \gls{symb:auto:me2020b8c}).
+ Калибровочное преобразование есть перестановка микрофаз узлов внутри одной кликовой орбиты \gls{symb:auto:m830501a3} на \gls{symb:Mlayer}-слое, сохраняющая топологический инвариант вихря на \gls{symb:Ttemp}-слое.
+ При рождении синглетной пары в общей вершине \gls{symb:auto:ma18eba4a} два разлетающихся ядра связаны общей каузальной голономией светового конуса источника в единый \emph{неразделимый антисимметричный синглетный регистр} \gls{symb:auto:mfa68530b} (\gls{symb:auto:m922ad695}, топологическим инвариантом которого служит оператор фазового полупериода противофазы \gls{symb:auto:m8015fc3b}; ср.\ каузальную связность прошлого конуса в~\textcite[\S\,3.4, \S\,11]{tHooft2016}).
+ Поскольку у каждого вектора кубооктаэдра \gls{symb:auto:mee8a3f0f} ровно две ненулевые единичные координаты (\gls{symb:auto:mb5255007}), квадрат его евклидовой длины совпадает с квадратом отношения тактовой скорости звена \gls{symb:c0} на \gls{symb:Mlayer} к скорости света \gls{symb:clight} на \gls{symb:Ttemp}:
+ \[
+ \|e\|_2^2 \;=\; \mathrm{c0OverCSqOp}(d) \;=\; \caKappaGeom(d)^{-2} \;=\; \left(\frac{\caSignalSpeed}{\speedC}\right)^{\!2} \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)},
+ \]
+ а операторы квадратов границ CHSH для сепарабельной пары \gls{symb:auto:m027e32e1}, классического предела локальных скрытых параметров \gls{symb:auto:mcabd6965} (ограниченного конусом скорости света \gls{symb:clight} на \gls{symb:Ttemp}) и квантового предела Цирельсона \gls{symb:auto:mf62e3f50} (связанного тактовой голономией со скоростью \gls{symb:auto:ma5e43e87} на \gls{symb:Mlayer}) образуют точную операторную геометрическую прогрессию со знаменателем \gls{symb:auto:m5c35d79a}:
+ \[
+ \mathrm{bellLhvSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellSeparableSqOp}(d) \;=\; d_{\mathrm{in}}(\square),
+ \qquad
+ \mathrm{tsirelsonQmSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellLhvSqOp}(d) \;=\; |{\triangle}(d)|.
+ \]
+ На самом операторе синглетного сцепления \gls{symb:auto:mab9d1586} чётный оператор голономии антисимметричен (\gls{symb:auto:mc978adcf}), тогда как нечётный оператор тока переноса энергии/сигнала тождественно равен нулю (\gls{symb:auto:m8768a505}, строгий запрет сверхсветовой сигнализации \emph{no-signaling}), а во всей подпороговой мёртвой зоне затвора \gls{symb:auto:m46355bd5} затвор закрыт (\gls{symb:auto:m4ad7b40b}, \gls{symb:auto:m3dfca1d7}), защищая неразделимый синглетный регистр \gls{symb:auto:m8852d0b2} от вакуумной декогеренции вплоть до первого надпорогового пробоя \gls{symb:auto:m2e1f094a} на детекторе.
+ \item \textbf{Макроскопический класс эквивалентности наблюдателя \gls{symb:auto:mb77006cb}, разведение однотактового и двухтактового регистров носителя (\gls{symb:auto:maa46ef73} против \gls{symb:auto:m291cd0fd} бит) и закрытие парадокса Лошмидта через динамический отбор вакуума (\gls{symb:auto:m2aa4ce7b}):}
+ на носителе~\latGCKshort\ однофазное кольцо имеет разрядность \gls{symb:auto:m10aa6ae0} бит (\gls{symb:auto:m9819a5f7}), четырёхдорожечный спинор \gls{symb:auto:mba4a609a} в одной ячейке несёт
+ \[
+ B_1 = d_{\mathrm{in}}(\square)\cdot\mathrm{mod\_bits} = |\square|^2 = d\,\geomNeighborTwelve = |K_2(\mathcal{C}_{13})| = 4\times 9 = 36\ \text{бит}
+ \]
+ (число всех \gls{symb:auto:maa778987} рёбер ядра \gls{symb:C13}), а двухтактовая пара чехарды \gls{symb:auto:md53b973d} несёт
+ \[
+ B_2 = (d-1)\,B_1 = \vevHierarchySteps\cdot\mathrm{mod\_bits} = |\square|\cdot\geomNeighborTwelve = 2\,|K_2(\mathcal{C}_{13})| = 8\times 9 = 72\ \text{бита}
+ \]
+ (число ориентированных связей ядра \gls{symb:C13}).
+ Соответственно, для куба наблюдателя из \gls{symb:auto:m08c43126} ячеек строго различаются \emph{однотактовый конфигурационный срез} \gls{symb:auto:mc4a23c36} мощности \gls{symb:auto:m9c154bdd} (\gls{symb:auto:me3cf4fe9} бит, область определения позиционного проектора \gls{symb:auto:m87241a67}) и \emph{полное двухтактовое динамическое фазовое пространство чехарды} \gls{symb:auto:m8d69afab} мощности \gls{symb:auto:m418b6d72} (\gls{symb:auto:mab35b64d} бит, область определения биективного шага \gls{symb:auto:m54fd1711} с \gls{symb:auto:mb9c7bda8} и полного термодинамического проектора \gls{symb:auto:mce03628d}).
+ Однонаправленная термодинамическая стрела времени и низкоэнтропийный старт (\gls{symb:auto:m8bdf86d9}) возникают по теореме о \emph{динамическом отборе вакуума} (см.\ том \emph{Космология}):
+ (а)~в точке нуклеации/поворота \gls{symb:auto:mb162c8e7} условие нулевой начальной скорости разлёта \gls{symb:auto:m6ebf7805} сжимает фазовое пространство до диагонали \gls{symb:auto:m6c87392f} (снижая разрядность ячейки с \gls{symb:auto:m4370d359} до \gls{symb:auto:m55d43169} бит);
+ (б)~полное конечное пространство элементарных 9-битных начальных возмущений \gls{symb:auto:meb190a74} (\gls{symb:auto:mdb71ab50} вариантов: 1 бит хиральности и \gls{symb:auto:m8a757837} бит октантов) распадается по коразмерности пересечения координатных плоскостей \gls{symb:auto:m8860829f} ровно на \emph{четыре топологических класса Киббла--Зурека};
+ (в)~в трёх классах (\gls{symb:auto:m04fadc4e}: однородный сферический сдвиг, плоская доменная стенка и двугранный диполь) суммарный топологический заряд равен нулю (\gls{symb:auto:m9b439e24}), и возмущение гаснет под порогом дискретности (\gls{symb:auto:m551ced3d}) либо аннигилирует в излучение до полупериодного горлышка \gls{symb:auto:mb7ef574f};
+ (г)~спонтанный топологический захват барионного заряда (\gls{symb:auto:mb7016aa0} к \gls{symb:auto:m037dea21}), прохождение через горлышко \gls{symb:auto:mff2c88de} (выживание барионного зерна \gls{symb:auto:me7a0ebad} в бане из 2733 фотонных квантов) и запуск Второй Эпохи происходят \emph{только в четвёртом классе} --- трёхгранном узле \gls{symb:K3} (\gls{symb:auto:m84843532}, \gls{symb:auto:m72c52227}, что даёт \gls{symb:auto:m9ffdd9c8} для материи при \gls{symb:auto:m57ec838c} и CP-двойник \gls{symb:auto:m86ff6ecb} при \gls{symb:auto:mee857a2e}).
+ В вечно кипящем океане \gls{symb:auto:m24390d79} постоянно перебираются флуктуации всех 4 классов, но макроскопический барионный пузырь с монотонным ростом энтропии \gls{symb:auto:mb4656e56} развивается исключительно из выживающего класса \gls{symb:auto:mdc50d783}.
+ \end{enumerate}
+\item \textbf{Конструктивная 3D-реализация автомата для Стандартной модели и иерархии масс (\S\,8.1--8.2 и \S\,16 у ’т~Хоофта):}
+ вместо континуальных калибровочных полей и \gls{symb:auto:mfdd93ae7} свободных параметров~\textcite[с.~12, 87--88]{tHooft2016} кликовый комплекс 13-узлового кубооктаэдра \gls{symb:auto:m02043155} (\gls{symb:auto:md63f9e42}) и фазовое кольцо \gls{symb:auto:m47b3f7b7} порождают без подгоночных параметров постоянную тонкой структуры \gls{symb:auto:mb3b26afd} (где целая часть \gls{symb:auto:mfe31ec0f} даёт структурную реализацию примера \gls{symb:auto:m6dd2b899} на с.~147 у ’т~Хоофта), магнитные моменты \gls{symb:auto:m79d49b25}, \gls{symb:auto:m22f94503}, иерархию масс \gls{symb:auto:mba5b219e} через степени \gls{symb:auto:alphaFs}, периодическую систему до \gls{symb:auto:m1ed262eb} и генетический код~\gls{symb:Z4}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.6pt}
+\caption{Как автомат \gls{symb:auto:m47b3f7b7} на~\latGCKshort\ предлагает конструктивное разрешение пяти открытых проблем программы Г.~’т~Хоофта \cite{tHooft2016}}
+\label{tab:compute-thooft-resolution}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Проблема в \cite{tHooft2016} & Раздел \cite{tHooft2016} & Причина трудности в $\mathbb{Z}^d$ & Конструктивное разрешение на~\latGCKshort \\
+\midrule
+Решётка и модуль $\mathbb{N}$ & \S\,5.1, \S\,16 & Произвольные сетка и $\mathbb{N}$ & Бекенштейн $\lfloor B_V\rfloor = 9 \implies \mathbb{Z}_{512}[i]^2$; звезда $\geomNeighborTwelve$ \\
+Разгон мод при $d > 1$ & \S\,17.2.1 (17.74) & Сумма $\sum 2(1-\cos k_i) > 4$ & Вес $1/12$, $\caKappaGeom^2=1/2$, затвор $\Phi$ и \texttt{Rot\_LUT} \\
+Ряд BCH для $\ln U$ & \S\,14, \S\,21.2 & Хвост $\ln U$ при $n\to\infty$ & Порог $81=3^4$ за $1$ такт; каскад $N_{\mathrm{nil}}^3 \equiv 0$ \\
+Инфо-классы и время & \S\,7.1, \S\,9.3 & Слияние орбит в микрозаконе & Шаг $g$ биективен ($A_{13}$); склейка $81\to 1$ и $\mathcal{B}$ \\
+КА для СМ и масс & \S\,8.1--8.2 & 25 констант и $m_{\mathrm{Pl}}/m_p$ & Клики $\mathcal{C}_{13}$ ($12,24,8$), $\alpha_{\mathrm{fs}}^{-1}\approx 137{,}036$, $\alpha_{\mathrm{fs}}^k$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\caption{Четырёхуровневая иерархия классов информационной эквивалентности (\gls{symb:auto:m371df7dc}) в автомате \gls{symb:auto:m47b3f7b7} на~\latGCKshort}
+\label{tab:compute-info-equivalence-hierarchy}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Уровень и класс $\mathcal{E}$ & Мощность $|\mathcal{E}|$ & Механизм склейки ($\Mlayer\twoheadrightarrow\Tlayer$) & Следствие на $\Tlayer$-слое \\
+\midrule
+I. Субквантовый $\mathcal{E}_{PQ}$ & $2^6 = 64 = K_P$ & $\mathrm{trunc}$, ДПФ $\mathcal{F}_{64}$ ($9 = 3 + 6$ бит) & Вейль $\hat{U}_Q\hat{V}_P = \omega_{64}^{-1}\hat{V}_P\hat{U}_Q$ \\
+II. Фазовый $\mathcal{E}_{\mathrm{Heis}}$ & $2\cdot 41-1 = 81 = 3^4$ & Затвор $|\Phi_{\mathrm{raw}}| < 41 \mapsto \delta Z \equiv 0$ & Затвор Гейзенберга и пол $A_5$ \\
+III. Калибровочный $\mathcal{E}_{\mathrm{gauge}}$ & $K_{2,3,4} = (12, 24, 8)$ & Орбиты $O_h$ ($48$), $\Lambda^2(\mathbb{C}^2)$ ($256$) & $U(1)\times SU(2)\times SU(3)$ и $2\sqrt{2}$ \\
+IV. Блочный $\mathcal{E}_{\mathcal{B}}(Y)$ & $\Omega_1\colon 512^{4 R^3}$ ($\Omega_2\colon 512^{8 R^3}$) & $\Delta_0$ ($B_2\to B_1$), $\mathrm{IV}=263$ ($1/4$) & Стрела времени $S_{\min}\to S(\tau)$ \\
+\bottomrule
+\end{tabular}
+\end{table}

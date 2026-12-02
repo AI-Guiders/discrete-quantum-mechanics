@@ -1,0 +1,421 @@
+\chapter{Элементарный объём и материя}
+
+\label{ch:matter}
+
+\section{Бинарная занятость и планкон}
+\label{sec:planckon-floor0}
+
+На каждой ячейке~\gls{symb:Vp} вводится бинарная занятость \gls{symb:auto:mf8cae215}:
+\textbf{планковская дырка} (\gls{symb:auto:me3b36ada}) или \textbf{планкон} (\gls{symb:auto:m7157b39a}).
+Плотность материи принимает значения 0 или планковская~\gls{symb:auto:me79a8940}.
+Первичный дефект --- одна ячейка.
+
+\paragraph{Термин \gls{symb:auto:alphaFs}.}
+\textbf{Постоянная тонкой структуры} на~\gls{symb:Mlayer} --- безразмерное EM-сопряжение заряда с вакуумом
+(\cref{def:alpha-meaning}), число из дна носителя, не из \gls{symb:auto:m9cf9552e}.
+Историческое имя из спектроскопии и lab-формула \eqref{eq:alpha-fs} --- T-export
+(\cref{rem:alpha-fs-bridge,sec:alpha-name}).
+Не путать с фазовым остатком \gls{symb:auto:mc42e7a1f} в насыщающей фазе (\cref{lem:vacuum-phase-residue}).
+
+\section{Несжимаемая решёточная жидкость}
+
+\begin{definition}[Модуль упругости \gls{symb:KP}]
+\label{def:kp}
+\gls{symb:auto:m5b623fe0} --- планковское давление жидкости;
+вращатель~\gls{symb:auto:Phi} насыщается при \gls{symb:auto:m0e42b180}.
+\end{definition}
+
+Отклонение плотности от фона вызывает упругий фазовый отклик;
+избыток энергии уходит волной (\gls{symb:auto:mbfbd617a}) или вихрем.
+Уравнения Эйлера и Навье--Стокса на~\gls{symb:Ttemp} --- макроосреднение.
+
+\section{Истинный переносчик массы: квант \gls{symb:auto:m7926894f}-натяжения и зигзаг (не поле Хиггса)}
+\label{sec:true-mass-carrier}
+
+В континуальной Стандартной модели массу частиц приписывают отдельному скалярному полю Хиггса:
+предполагается, что исходно безмассовые поля «вязнут'' в непрерывном конденсате~\gls{symb:auto:m7a38d8cb},
+получая массу покоя через подгоняемые константы Юкавы.
+На дискретном носителе~\gls{symb:Mlayer} эта картина перевёрнута с ног на голову:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{На~\gls{symb:Mlayer} нет отдельного поля Хиггса и нет непрерывной «вязкости''.}
+ Плотность материи в ячейке квантована жёстко: \gls{symb:auto:mf070287b} (\gls{symb:auto:mf147294e}).
+ Любой перенос по каузальным связям~\gls{symb:N12} всегда идёт с одной и той же тактовой скоростью
+ \gls{symb:auto:m9f6cefce}.
+\item \textbf{Механизм инерции и массы покоя --- внутренний зигзаг в упругой ячейке~\gls{symb:KP}.}
+ Когда топологический дефект (\gls{symb:auto:m7157b39a}, вихрь) заперт в ячейке~\gls{symb:Vp}, каузальный перенос со скоростью~\gls{symb:c0}
+ натыкается на модуль упругости среды~\gls{symb:KP} и насыщающую фазу~\gls{symb:auto:Phi}.
+ Фазовый поток
+ \[
+ \Delta\varphi_N = \mathrm{Arg}\!\left(\frac{\langle z\rangle_N}{z}\right)\in(-\pi,\pi]
+ \]
+ испытывает многократные внутренние отражения (зигзаг) в \gls{symb:auto:varepsilon}-окрестности узла~\gls{symb:Vp},
+ запирая энергию на месте. Макроскопический прибор на~\gls{symb:Ttemp}, осредняя этот зигзаг,
+ считывает его как эффективное замедление и массу покоя~\gls{symb:auto:m8984372e}.
+\item \textbf{Истинный первичный квант действия, энергии и массы на ячейке.}
+ Из гейзенберговского пола фазы \gls{symb:auto:mce962b29} рад за один такт~\gls{symb:auto:m2ed889b8}
+ следуют фундаментальные кванты одного \gls{symb:auto:m7926894f}-события:
+ \begin{align}
+ \ladderAction &= \planckHbar\,\Delta\phi_{\min} = \frac{\planckHbar}{2} \approx 5{,}273\times 10^{-35}\ \mathrm{Дж\cdot с},\\
+ \ladderEnergy &= \frac{\ladderAction}{\htick} = \frac{E_P}{\sqrt{2}} \approx 1{,}383\times 10^{9}\ \mathrm{Дж} \approx 8{,}63\times 10^{27}\ \mathrm{эВ},\\
+ m_{\arg} &= \frac{\ladderEnergy}{c^2} = \frac{m_P}{\sqrt{2}} \approx 1{,}539\times 10^{-8}\ \mathrm{кг}.
+ \end{align}
+ Деление \gls{symb:auto:mbd8c2a82} на объём ячейки Вороного \gls{symb:auto:m258201ed} немедленно замыкает
+ планковскую плотность ячейки без подгоночных коэффициентов:
+ \[
+ \rho_{\mathrm{cell}} = \frac{m_{\arg}}{\mathrm{d}V} = \frac{m_P/\sqrt{2}}{\ell_P^3/\sqrt{2}} = \frac{m_P}{\ell_P^3} = \mu_P.
+ \]
+\item \textbf{Что такое бозон Хиггса на~\gls{symb:Ttemp}.}
+ Резонанс \gls{symb:auto:mc7a5bd33} (\gls{symb:auto:mec864f2c}), наблюдаемый на коллайдере, ---
+ не первопричина массы, а \emph{вторичная макроскопическая пена} на \gls{symb:auto:m7926894f}-океане после прохождения
+ через все \gls{symb:auto:m8265aa3a} битов иерархии ослабления \gls{symb:auto:mcdbdaaa8}
+ (\gls{symb:auto:m2c5ddcf0}, \gls{symb:auto:m4701c258}, гл.~\ref{ch:si-sm}).
+ Один первичный квант \gls{symb:E0} на~\gls{symb:Mlayer} мощнее массы бозона Хиггса в
+ \[
+ \frac{\ladderEnergy}{m_H c^2} \approx 6{,}89\times 10^{16}\ \text{раз}.
+ \]
+\end{enumerate}
+
+\begin{table}[htbp]
+ \centering
+ \caption{Истинный переносчик инерции на~\gls{symb:Mlayer} против макро-резонанса Хиггса на~\gls{symb:Ttemp}.}
+ \label{tab:arg-vs-higgs}
+ \footnotesize
+ \setlength{\tabcolsep}{3.5pt}
+ \begin{tabular}{@{}llll@{}}
+ \toprule
+ величина & формула & значение (СИ / эВ) & физический статус \\
+ \midrule
+ квант действия $\ladderAction$ & $\planckHbar/2$ & $5{,}27\times 10^{-35}\ \mathrm{Дж\cdot с}$ & 1 такт $\Delta\phi_{\min}=1/2$ на $\hv$ \\
+ квант энергии $\ladderEnergy$ & $\ladderAction/\htick = E_P/\sqrt{2}$ & $1{,}38\times 10^{9}\ \mathrm{Дж}\ (\sim 8{,}6\times 10^{27}\ \mathrm{эВ})$ & первичный шаг энергии на $\Mlayer$ \\
+ квант массы $m_{\arg}$ & $\ladderEnergy/c^2 = m_P/\sqrt{2}$ & $1{,}54\times 10^{-8}\ \mathrm{кг}$ & инерционный эквивалент $\mathrm{Arg}$-тика \\
+ скорость переноса $\caSignalSpeed$ & $\caStepSpace/\htick = \sqrt{2}\,c$ & $4{,}24\times 10^{8}\ \NotationUnitMetrePerSecond$ & каузальный шаг по связям $N_{12}$ \\
+ бозон Хиггса $m_H$ ($\Tlayer$) & $\sqrt{2\lambda}\,v \sim \alpha_{\mathrm{fs}}^8 E_P$ & $125{,}31\ \mathrm{ГэВ}\ (\sim 1{,}25\times 10^{11}\ \mathrm{эВ})$ & вторичная пена ($\sim 10^{16}\times$ слабее $\ladderEnergy$) \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\section{Теорема о механической лестнице}
+\label{sec:theorem-51}
+
+\begin{theorem}[Лестница Ландау на ячейке]
+\label{thm:51}
+После теорем о дискретности и законе~\gls{symb:auto:m54fd1711} (\cref{thm:discreteness,thm:g-law}) локальные механические величины на~\gls{symb:Vp} образуют
+единственную лестницу \gls{symb:auto:mc57a6ba8}
+без трёх независимых подгоняемых параметров.
+\end{theorem}
+
+\begin{lemma}[5.1a]
+\label{lem:51a}
+\[
+ \ladderAction=\planckHbar/2.
+\]
+\end{lemma}
+
+\begin{proof}
+\pfrom{минимального фазового события на такт (A5, дискретный ротор)}
+\[
+ \Delta\phi_{\min}=\tfrac12.
+\]
+Ненулевой осциллирующий фон задаёт минимальное изменение аргумента на~\gls{symb:Vp} за такт~\gls{symb:dt}.
+\pfollows
+\[
+ \ladderAction=\planckHbar\,\Delta\phi_{\min}=\frac{\planckHbar}{2}.
+\]
+\end{proof}
+
+\begin{lemma}[5.1b]
+\label{lem:51b}
+Из \gls{symb:s0} и пары \gls{symb:auto:m4e574875}: \gls{symb:auto:m4bd7fc2e}, \gls{symb:auto:m19dced4b}, \gls{symb:auto:m1145dc6a},
+и потому \gls{symb:auto:m2535d961}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{определения лестницы на \gls{symb:auto:m4e574875}}
+квант действия, отнесённый к шагу, есть импульс; тот же квант, отнесённый к такту, --- энергия:
+\begin{align}
+ \ladderMomentum &= \frac{\ladderAction}{\caStepSpace} = \frac{\planckHbar}{2\caStepSpace}, \\
+ \ladderEnergy &= \frac{\ladderAction}{\htick}.
+\end{align}
+\pusing{тактовой скорости \gls{symb:auto:m72c98599}}
+\[
+ \ladderEnergy=\ladderMomentum \caSignalSpeed.
+\]
+Масса аргумента определяется через макроскопическую скорость света из SI-моста:
+\gls{symb:auto:m713627a0} при \gls{symb:auto:me6bdce7c}, откуда \gls{symb:auto:m4940de20}.
+\ptransform{определения \gls{symb:auto:m1145dc6a} и подстановки \gls{symb:auto:mf5e9d630}}
+\[
+ m_{\arg}=\frac{\ladderEnergy}{c^2}=\frac{2\ladderEnergy}{\caSignalSpeed^2}=\frac{2\ladderMomentum}{\caSignalSpeed}.
+\]
+\pfollows \gls{symb:auto:m2535d961}; множитель \gls{symb:auto:mee2caa07} есть \gls{symb:auto:m00eb6934}.
+\end{proof}
+
+\begin{lemma}[5.1c]
+\label{lem:51c}
+\gls{symb:auto:m37c13822}, \gls{symb:auto:mc948bedf}, \gls{symb:auto:m0f1860df} ---
+соотношение \gls{symb:auto:mfb48bfae} на одной ячейке~\gls{symb:Vp}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{определения момента на шаге}
+\[
+ L_0=\ladderMomentum\caStepSpace=\ladderAction.
+\]
+\pfrom{леммы~\ref{lem:51b}}
+\gls{symb:auto:m088e6866} с \gls{symb:auto:m1c178c5d}.
+Набрать \gls{symb:auto:m7a38d8cb} за один такт --- ускорение
+\[
+ g_M=\frac{\caSignalSpeed/2}{\htick}=\frac{\caSignalSpeed}{2\htick}.
+\]
+Сила одного кванта импульса за такт:
+\[
+ \ladderForce=\frac{\ladderMomentum}{\htick}.
+\]
+\psubst{\gls{symb:auto:m2535d961}}
+\[
+ m_{\arg} g_M=\frac{\ladderMomentum}{\htick}=\ladderForce,
+\]
+то есть \gls{symb:auto:mfb48bfae} на ячейке~\gls{symb:Vp}.
+\end{proof}
+
+\begin{lemma}[5.1d]
+\label{lem:51d}
+Ударный член \gls{symb:auto:mbeb0f96a} на~\gls{symb:auto:Z} \gls{symb:auto:m4d97e684} \gls{symb:auto:m08e85333};
+интеграл \gls{symb:auto:mcda97331} --- только макроописание на~\gls{symb:Ttemp}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{теоремы~\ref{thm:g-law}}
+\gls{symb:auto:m4bd7fc2e} на связи.
+\pusing{CL-4 (\cref{sec:congruence})}
+удар даёт целое число квантов \gls{symb:auto:m9e3f9271} на такт, откуда
+\[
+ \Delta p=\ladderMomentum\cdot n,\qquad n\in\mathbb{Z}.
+\]
+
+\smallskip
+\pfrom{отсутствия континуума на~\gls{symb:Mlayer}}
+интеграл \gls{symb:auto:maace5b3b} не определён (нет меры Лебега).
+\pusing{осреднения \gls{symb:auto:calB} (\cref{def:soft-readout})}
+тот же поток читается на~\gls{symb:Ttemp} как маделунговый ток.
+\end{proof}
+
+\begin{lemma}[5.1e]
+\label{lem:51e}
+\gls{symb:auto:ma9cbd6f7}, \gls{symb:auto:m7a2c28c4}, \gls{symb:auto:mec14b3b8}.
+\end{lemma}
+
+\begin{proof}
+\pusing{лемм~\cref{lem:51b,lem:51c} и \gls{symb:auto:m72c98599}}
+\begin{align*}
+ \ladderEnergy&=\frac{\ladderAction}{\htick}=\frac{\ladderMomentum\caStepSpace}{\htick}=\ladderMomentum \caSignalSpeed,\\
+ \ladderForce\caStepSpace&=\frac{\ladderMomentum}{\htick}\cdot\caStepSpace=\ladderMomentum \caSignalSpeed,\\
+ \frac{L_0}{\htick}&=\frac{\ladderAction}{\htick}=\ladderEnergy.
+\end{align*}
+\pfollows
+три записи энергии совпадают.
+\pfrom{CL-4 (\cref{sec:congruence})}
+\gls{symb:auto:m4b33267a} и \gls{symb:auto:m7a2c28c4}.
+\end{proof}
+
+\begin{proof}[Доказательство теоремы]
+\pfrom{леммы~\ref{lem:51a}}
+\[
+ \ladderAction=\frac{\planckHbar}{2}.
+\]
+\pfrom{леммы~\ref{lem:51b}}
+деление на \gls{symb:a} и \gls{symb:dt} даёт \gls{symb:p0} и \gls{symb:E0};
+масса через \gls{symb:auto:m713627a0} даёт \gls{symb:auto:m2535d961}.
+
+\pfrom{леммы~\ref{lem:51c}}
+сила одного кванта импульса за такт совпадает с \gls{symb:auto:m90a02691} на ячейке~\gls{symb:Vp}.
+
+\pfrom{леммы~\ref{lem:51d}}
+приращение импульса на решётке целочисленно (\gls{symb:auto:m0bd1bfa5}),
+а интеграл \gls{symb:auto:mcda97331} на~\gls{symb:Mlayer} не определён.
+
+\pfrom{леммы~\ref{lem:51e}}
+три записи энергии совпадают:
+\[
+ \ladderEnergy=\ladderMomentum \caSignalSpeed=\ladderForce\caStepSpace=\frac{L_0}{\htick}.
+\]
+\phence свободного параметра, подгоняемого отдельно для импульса, силы и энергии, не остаётся.
+\end{proof}
+
+\begin{corollary}[Закон Ньютона на ячейке]
+\gls{symb:auto:me58d10c8}, \gls{symb:auto:m4a16330f}, \gls{symb:auto:m635eb964} при \gls{symb:auto:m48180508}.
+\end{corollary}
+
+\section{Термодинамические потенциалы на \gls{symb:Ttemp}}
+\label{sec:thermo-potentials}
+
+Классические потенциалы относятся к макроуровню~\gls{symb:Ttemp}: на~\gls{symb:Mlayer} нет температуры прибора
+и нет гиббсовского ансамбля по~\gls{symb:auto:m54fd1711} (\cref{prop:determinism}).
+Их можно задать однозначно, если зафиксировать абсолютную энтропию по Планку
+(\cref{ch:axiom-rationale}) и связать макроскопические \gls{symb:auto:mb2c7c0ca}, \gls{symb:auto:m511993d3}, \gls{symb:auto:mc9ee5681} с лестницей
+Теорема~\ref{thm:51} после осреднения с биномиальным ядром (\cref{def:soft-readout}).
+
+\paragraph{Внутренняя энергия.}
+Из леммы~\ref{lem:51e} следует энергия на~\gls{symb:Mlayer} дискретна: \gls{symb:auto:m6dede352},
+\gls{symb:auto:m2187a21c}.
+На~\gls{symb:Ttemp} в объёме~\gls{symb:auto:mc9ee5681} прибор видит гладкую плотность возбуждений
+\gls{symb:auto:m16b212b1} и определяет
+\begin{equation}
+\label{eq:internal-energy}
+ U(V)=\int_V \mathscr{n}_E(X)\,\ladderEnergy\,\mathrm{d}^3X
+ = \int_V u(X)\,\mathrm{d}^3X,
+ \qquad u=\mathscr{n}_E \ladderEnergy.
+\end{equation}
+Вакуум (\gls{symb:auto:mff3a11de} везде) даёт \gls{symb:auto:m212d23d2}; это согласуется с \gls{symb:auto:m20182b4e} при \gls{symb:auto:m4b9df12b},
+если основное состояние невырождено (\gls{symb:auto:mfe44ded3} в формулировке Планка).
+
+\paragraph{Давление и модуль.}
+Модуль~\gls{symb:auto:m5b623fe0} (\cref{def:kp}) --- планковское давление несжимаемой решёточной жидкости:
+вращатель насыщается при \gls{symb:auto:m38bcb526}.
+В термодинамике объём~\gls{symb:auto:mc9ee5681} --- макрообъём прибора; давление~\gls{symb:auto:m511993d3} --- сопряжённая
+к~\gls{symb:auto:mc9ee5681} величина при медленных деформациях фона.
+В натуральных единицах (\gls{symb:auto:m69ead52c}) равновесный вакуум (\gls{symb:auto:m88851fb0})
+лежит у нижней границы насыщения; для малых отклонений \gls{symb:auto:mb6a16b68}
+\begin{equation}
+\label{eq:pressure-linear}
+ P \;\approx\; K_P\,\frac{\delta\rho}{K_P} = \delta\rho,
+ \qquad
+ \left.\frac{\partial P}{\partial V}\right|_{T}
+ \sim -\frac{K_P}{V}\quad\text{при фиксированной массе.}
+\end{equation}
+Полная нелинейная связь \gls{symb:auto:m22510d36} задаётся той же насыщающей фазой,
+из которого в \cref{sec:gl-free-energy} получен член \gls{symb:auto:m651def4a}
+(\gls{symb:auto:m31008fe7});
+\gls{symb:auto:mc5d7c41e} описывает \emph{поле}~\gls{symb:auto:Phi}, а \gls{symb:auto:m511993d3} и~\gls{symb:auto:mb2c7c0ca} --- скаляры
+субъекта наблюдения на~\gls{symb:Ttemp}.
+
+\paragraph{Энтропия.}
+На~\gls{symb:Mlayer} энтропия фазы --- мера смешения аргументов~\gls{symb:auto:m395df8f7}
+в пределах одной ячейки~\gls{symb:Vp} при фиксированном~\gls{symb:auto:mc3156e00}.
+После~\gls{symb:auto:calB} прибор не различает микрофазу внутри вокселя:
+макроэнтропия~\gls{symb:Scell} --- функция \gls{symb:Ttemp} и макропараметров, согласованная с
+\[
+ S = k_{\mathrm{B}}\ln W
+\]
+(Планк), где \gls{symb:auto:me2415cb7} --- число равновесных \emph{макро}состояний, неразличимых readout'ом.
+Условие \gls{symb:auto:md52a5f1d} задаёт нулевую точку шкалы и делает
+абсолютными потенциалы ниже.
+
+\paragraph{Функции Гельмгольца и Гиббса.}
+При фиксированных \gls{symb:Ttemp} и~\gls{symb:auto:mc9ee5681} (канонический ансамбль на~\gls{symb:Ttemp}) определяют
+\begin{equation}
+\label{eq:helmholtz}
+ F = U - TS.
+\end{equation}
+При фиксированных \gls{symb:Ttemp} и~\gls{symb:auto:m511993d3} вводят энтальпию \gls{symb:auto:mb49a5667} и
+\begin{equation}
+\label{eq:gibbs}
+ G = H - TS = U + PV - TS = F + PV.
+\end{equation}
+Связи \gls{symb:auto:m227d575c}, \gls{symb:auto:madb5a839} --- стандартные
+тождества при гладкости \gls{symb:auto:m36a461ce}; модель не подменяет их новыми аксиомами,
+а фиксирует \emph{микроскопические} якоря \gls{symb:E0} и~\gls{symb:KP}, из которых \gls{symb:auto:mb2c7c0ca} и~\gls{symb:auto:m511993d3}
+следуют после~\eqref{eq:internal-energy} и насыщения фазы.
+Полевая свободная энергия~\eqref{eq:gl-free-energy} --- другой уровень описания:
+\gls{symb:auto:m05ab2080} для неоднородного \gls{symb:auto:md02790fc}, тогда как \gls{symb:auto:me69f20e9} в~\eqref{eq:helmholtz}
+--- скаляр равновесного объёма~\gls{symb:auto:mc9ee5681}.
+Химический потенциал \gls{symb:auto:m257d8ac7}.
+
+\section{Симметрии и дискретные заряды}
+
+\begin{proposition}[Теорема Нётер на решётке]
+На~\gls{symb:Mlayer} сохраняются:
+\begin{itemize}
+\item заряд при \gls{symb:auto:mff28a2b9}: \gls{symb:auto:m2303e699};
+\item импульс: \gls{symb:auto:m886c333b} по модулю~\gls{symb:p0};
+\item момент при \gls{symb:auto:mf384632e} изотropного~\gls{symb:Nscale}: \gls{symb:auto:m12d9fbb5};
+\item энергия: \gls{symb:auto:mcfcab2c6};
+\item топологический заряд: \gls{symb:auto:m3d000ca5}.
+\end{itemize}
+\end{proposition}
+
+\section{Внутренний спектр и зонная логика}
+\label{sec:planckon-internal-spectrum}
+
+Три этажа вверх от планковского пола --- \fvolrefs{ch:floors-preface,ch:floor0,ch:floor1,ch:floor2}.
+Здесь остаётся общая механика: атомные орбитали на~\gls{symb:Ttemp} --- readout составного узла;
+планкон несёт ту же логику квантования на~\gls{symb:Mlayer}.
+
+\section{Геометрический квант связи \gls{symb:auto:maef98671}}
+
+\begin{proposition}[Равномерное деление переноса по звезде кубооктаэдра]
+В силу изотропии локального шага~\gls{symb:auto:m54fd1711} на~\latGCK\ с \gls{symb:auto:m35877159} ближайшими соседями доля фазового и импульсного переноса, приходящаяся на одно каузальное ребро за один такт~\gls{symb:dt}, равна
+\[
+ \kappa_{\mathrm{link}} = \frac{1}{\geomNeighborTwelve} = \frac{1}{12} = \frac{\nu_{\mathrm{CA}}}{\caSignalSpeed\,\caStepSpace},
+\]
+а на плоском гексагональном срезе \gls{symb:auto:m1778cd99} с \gls{symb:auto:m8da189e3} соседями --- \gls{symb:auto:m5d4e1a88}.
+\end{proposition}
+
+\section{Первая зона Бриллюэна, закон дисперсии фононов и тепловой спектр Бозе--Эйнштейна}
+\label{sec:phonons-bose-spectrum}
+
+Периодичность гранецентрированной кубической решётки~\gls{symb:Lambda} с шагом \gls{symb:auto:m85c06543} ограничивает волновые векторы коллективных возбуждений первой зоной Бриллюэна (\gls{symb:auto:m32f13032}), а квазиимпульс сохранён с точностью до векторов обратной решётки (\gls{symb:auto:m937c21d4}).
+
+\begin{theorem}[Закон дисперсии в зоне Бриллюэна~\latGCKshort\ и спектр Бозе--Эйнштейна]
+\label{thm:fcc-dispersion-bose}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Структурный фактор звезды и изотропный световой конус:}
+ на \gls{symb:auto:m35877159} единичных рёбрах звезды \gls{symb:auto:m12634282} (и циклических перестановках) структурный фактор при \gls{symb:auto:m81d85e95} равен
+ \[
+ S(\mathbf{k}):= \frac{1}{\geomNeighborTwelve}\sum_{\mathbf{e}\in\geomNeighborTwelve} e^{i\mathbf{k}\cdot\mathbf{e}}
+ = \frac{1}{d}\bigl(\cos q_x\cos q_y + \cos q_y\cos q_z + \cos q_z\cos q_x\bigr).
+ \]
+ В длинноволновом пределе (\gls{symb:auto:m3beccbe8}) разложение \gls{symb:auto:mad712ccc} строго изотропно во втором порядке:
+ \[
+ S(\mathbf{k}) = 1 - \frac{\caKappaGeom^2}{d}\,a^2|\mathbf{k}|^2 + O(|\mathbf{k}|^4)
+ = 1 - \frac{1}{|\square|}\,a^2|\mathbf{k}|^2 + O(|\mathbf{k}|^4),
+ \]
+ откуда уравнение второго порядка схемы «лягушка» с нормировкой связи \gls{symb:auto:mde51b5ee} на звезде
+ (единственной, при которой длинноволновый предел даёт \gls{symb:auto:m1533564c})
+ даёт точную дисперсию в первой зоне Бриллюэна:
+ \begin{equation}
+ \label{eq:fcc-exact-dispersion}
+ \begin{gathered}
+ \cos\!\bigl(\omega(\mathbf{k})\,\htick\bigr) = \frac{d\,S(\mathbf{k}) - 1}{d - 1},
+ \qquad
+ \sin^2\!\left(\frac{\omega(\mathbf{k})\,\htick}{2}\right) = \frac{d}{2(d-1)}\bigl(1 - S(\mathbf{k})\bigr),\\
+ \xrightarrow{|\mathbf{k}|a\ll 1}\quad
+ \omega(\mathbf{k}) = \caKappaGeom\,\caSignalSpeed\,|\mathbf{k}| = c\,|\mathbf{k}|,
+ \end{gathered}
+ \end{equation}
+ то есть изотропный световой конус \gls{symb:auto:m1533564c} возникает автоматически при \gls{symb:auto:m3beccbe8}.
+ На звезде из \gls{symb:N12} связей структурный фактор ограничен снизу:
+ в \gls{symb:auto:mc032adc1}-точке зоны (например \gls{symb:auto:m5e995867}) восемь связей дают \gls{symb:auto:mcebc5f71},
+ четыре --- ноль, откуда \gls{symb:auto:ma7ffe2cd} и \gls{symb:auto:mc5d643a6}:
+ край зоны достигается \emph{в точности} при \gls{symb:auto:m29db55e4} и остаётся колеблющимся.
+ Гиперболических мод (\gls{symb:auto:m80d9ca9b}) на этой звезде нет ни в одной точке зоны,
+ что и снимает разгон, известный для декартовой сетки \gls{symb:Zd} при \gls{symb:auto:m0411cc23}
+ (\bcref{sec:thooft-programme}).
+\item \textbf{Распределение Бозе--Эйнштейна и закон Стефана--Больцмана:}
+ поскольку в секторе излучения (\gls{symb:auto:mbfbd617a}, две поперечные поляризации \gls{symb:auto:m6948d4a5}) каждая мода~\gls{symb:auto:mba360d8e} несёт целое число квантов \gls{symb:auto:mf6cf84f3} с энергией \gls{symb:auto:m73069ee8} (\cref{thm:51}), в тепловом равновесии на макроуровне~\gls{symb:Ttemp} при температуре~\gls{symb:Ttemp} среднее число заполнения моды и спектральная плотность энергии равны:
+ \[
+ \langle n(\omega)\rangle = \frac{1}{e^{\planckHbar\omega/(k_{\mathrm{B}}T)} - 1},\qquad
+ u(T) = \int_0^{\infty} \planckHbar\omega\,g(\omega)\,\langle n(\omega)\rangle\,\mathrm{d}\omega
+ = \frac{\pi^2}{d\cdot d_{\mathrm{out}}(E)}\,\frac{(k_{\mathrm{B}}T)^4}{(\planckHbar c)^3}
+ = \frac{\pi^2}{15}\,\frac{(k_{\mathrm{B}}T)^4}{(\planckHbar c)^3}.
+ \]
+\end{enumerate}
+\end{theorem}
+
+\section{Макроскопический газ в несжимаемом океане: уравнения Менделеева--Клапейрона и Ван-дер-Ваальса}
+\label{sec:macro-gas-vdw}
+
+В классической кинетической теории газ описывают как ансамбль упругих шариков, летящих в пустоте.
+На решётке~\latGCKshort\ пустых ячеек нет (\gls{symb:auto:m24390d79}): всё пространство заполнено несжимаемой кипящей жидкостью \gls{symb:auto:m1a941bc3} с жёсткостью \gls{symb:auto:m4a6edf5a}.
+Молекулы газа представляют собой устойчивые составные вихревые солитоны второго кристалла (\gls{symb:auto:m89084abf}), плывущие сквозь этот океан путём эстафетной передачи фазового узора от узла к узлу; при сжатии газа сжимается не сама планковская жидкость (\gls{symb:auto:m3b6e2b65}), а среднее расстояние между вихревыми узлами на решётке.
+
+При сближении двух молекул перекрываются их надпороговые фазовые ореолы~\gls{symb:auto:m663622d9}, что порождает уравнение состояния реального газа Ван-дер-Ваальса без эмпирических подгоночных констант:
+\[
+ \left(P + \frac{a_{\mathrm{VdW}}}{V^2}\right)(V - b_{\mathrm{VdW}}) = n_{\mathrm{mol}}RT,
+\]
+где исключённый объём и коэффициент когезионного притяжения определяются каузальным барьером отталкивания (\gls{symb:auto:md47479a8}) и перекрытием дальних хвостов через константу сцепления~\gls{symb:auto:alphaFs}:
+\[
+ b_{\mathrm{VdW}} \;=\; d_{\mathrm{in}}(\square)\,n_{\mathrm{mol}}N_A N_{\mathrm{vort}}\ell_P^3 \;=\; 4\,n_{\mathrm{mol}}N_A N_{\mathrm{vort}}\ell_P^3,
+ \qquad
+ a_{\mathrm{VdW}} \;=\; N_A^2 N_{\mathrm{vort}}^2 K_P \ell_P^6 \alpha_{\mathrm{fs}}.
+\]
+В пределе экстремального гравитационного сжатия газ не уходит в бесконечную плотность (\gls{symb:auto:ma5d05774}), а достигает абсолютного потолка заполнения решётки \gls{symb:auto:m6f192a2f} во всех ячейках области (\gls{symb:auto:mf4015cf7}), образуя несжимаемый планковский монолит без сингулярности.

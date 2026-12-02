@@ -10,37 +10,37 @@
 Для когерентного макроскопического узла массы~\gls{symb:Mmass} и причинного радиуса связности на решётке кубооктаэдра~\gls{symb:O2_3} с геометрическим фактором проекции~\gls{symb:kgeom} и информационным битовым бюджетом ячейки~\gls{symb:BV} без введения свободных биологических параметров выполняются следующие тождества:
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Фрактальный закон системного шага и такта:}
-  собственный пространственный квант и собственный такт узла относятся к планковскому шагу~\gls{symb:ellP} и такту~\gls{symb:dt} в точности как отношение планковской массы к массе узла~\gls{symb:Mmass}:
-  \begin{equation}
-  \label{eq:observer-fractal-quanta}
-    \Delta x_{\mathrm{sys}} := \frac{\planckHbar}{M c} = \frac{m_P}{M}\,\ell_P = \varepsilon\,\ell_P,
-    \qquad
-    \Delta t_{\mathrm{sys}} := \frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed} = \frac{\planckHbar}{M\caSignalSpeed c} = \frac{m_P}{M}\,\htick = \varepsilon\,\htick.
-  \end{equation}
-  \wherelegend{
-    \whereitem{\gls{symb:hbar}}{приведённая постоянная Планка}{Дж·с}
-    \whereitem{\gls{symb:Mmass}}{масса когерентного макроскопического узла}{кг}
-    \whereitem{\gls{symb:clight}}{скорость света}{м/с}
-    \whereitem{\gls{symb:c0}}{тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
-    \whereitem{\gls{symb:ellP}}{планковская длина (элементарный шаг решётки)}{м}
-    \whereitem{\gls{symb:dt}}{длительность одного такта}{с}
-  }
-  Чем меньше масса когерентного узла~\gls{symb:Mmass}, тем ближе его собственные системные кванты к фундаментальному шагу решётки~\gls{symb:ellP} и такту~\gls{symb:dt}.
+ собственный пространственный квант и собственный такт узла относятся к планковскому шагу~\gls{symb:ellP} и такту~\gls{symb:dt} в точности как отношение планковской массы к массе узла~\gls{symb:Mmass}:
+ \begin{equation}
+ \label{eq:observer-fractal-quanta}
+ \Delta x_{\mathrm{sys}}:= \frac{\planckHbar}{M c} = \frac{m_P}{M}\,\ell_P = \varepsilon\,\ell_P,
+ \qquad
+ \Delta t_{\mathrm{sys}}:= \frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed} = \frac{\planckHbar}{M\caSignalSpeed c} = \frac{m_P}{M}\,\htick = \varepsilon\,\htick.
+ \end{equation}
+ \wherelegend{
+ \whereitem{\gls{symb:hbar}}{приведённая постоянная Планка}{Дж·с}
+ \whereitem{\gls{symb:Mmass}}{масса когерентного макроскопического узла}{кг}
+ \whereitem{\gls{symb:clight}}{скорость света}{м/с}
+ \whereitem{\gls{symb:c0}}{тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
+ \whereitem{\gls{symb:ellP}}{планковская длина (элементарный шаг решётки)}{м}
+ \whereitem{\gls{symb:dt}}{длительность одного такта}{с}
+ }
+ Чем меньше масса когерентного узла~\gls{symb:Mmass}, тем ближе его собственные системные кванты к фундаментальному шагу решётки~\gls{symb:ellP} и такту~\gls{symb:dt}.
 \item \textbf{Информационная ёмкость Бекештейна на один полный обход узла:}
-  максимальное число бит упорядоченной фазовой информации, которое может быть накоплено в объёме причинного радиуса при энергии покоя узла, равно:
-  \begin{equation}
-  \label{eq:observer-bekenstein-imax}
-    I_{\max}(M, R_{\mathrm{eff}}) = \frac{2\pi\,M c\,R_{\mathrm{eff}}}{\planckHbar\ln 2} = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}} = \frac{\caBitBudget}{\varepsilon}\,\frac{R_{\mathrm{eff}}}{\ell_P}.
-  \end{equation}
+ максимальное число бит упорядоченной фазовой информации, которое может быть накоплено в объёме причинного радиуса при энергии покоя узла, равно:
+ \begin{equation}
+ \label{eq:observer-bekenstein-imax}
+ I_{\max}(M, R_{\mathrm{eff}}) = \frac{2\pi\,M c\,R_{\mathrm{eff}}}{\planckHbar\ln 2} = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}} = \frac{\caBitBudget}{\varepsilon}\,\frac{R_{\mathrm{eff}}}{\ell_P}.
+ \end{equation}
 \item \textbf{Точное сокращение массы~\gls{symb:Mmass} в длительности кадра восприятия:}
-  время, необходимое узлу для полной последовательной свёртки всех бит информационной ёмкости~\eqref{eq:observer-bekenstein-imax} со скоростью системного такта~\eqref{eq:observer-fractal-quanta}, \emph{не зависит от массы~\gls{symb:Mmass}} (масса в числителе ёмкости и в знаменателе системного такта сокращается тождественно) и определяется только геометрическим радиусом связности, проекцией кубооктаэдра~\gls{symb:kgeom} и битовым бюджетом~\gls{symb:BV}:
-  \begin{equation}
-  \label{eq:observer-tau-frame}
-    \tau_{\mathrm{frame}} := I_{\max}\,\Delta t_{\mathrm{sys}}
-    = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed}
-    = \caBitBudget\,\caKappaGeom\,\frac{R_{\mathrm{eff}}}{c}
-    = \frac{2\pi\,\caKappaGeom}{\ln 2}\,\frac{R_{\mathrm{eff}}}{c}.
-  \end{equation}
-  При параллельной развёртке по битовым каналам ячейки~\gls{symb:BV} базовое причинное время прохода равно отношению радиуса связности к тактовой скорости сигнала~\gls{symb:c0}.
+ время, необходимое узлу для полной последовательной свёртки всех бит информационной ёмкости~\eqref{eq:observer-bekenstein-imax} со скоростью системного такта~\eqref{eq:observer-fractal-quanta}, \emph{не зависит от массы~\gls{symb:Mmass}} (масса в числителе ёмкости и в знаменателе системного такта сокращается тождественно) и определяется только геометрическим радиусом связности, проекцией кубооктаэдра~\gls{symb:kgeom} и битовым бюджетом~\gls{symb:BV}:
+ \begin{equation}
+ \label{eq:observer-tau-frame}
+ \tau_{\mathrm{frame}}:= I_{\max}\,\Delta t_{\mathrm{sys}}
+ = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed}
+ = \caBitBudget\,\caKappaGeom\,\frac{R_{\mathrm{eff}}}{c}
+ = \frac{2\pi\,\caKappaGeom}{\ln 2}\,\frac{R_{\mathrm{eff}}}{c}.
+ \end{equation}
+ При параллельной развёртке по битовым каналам ячейки~\gls{symb:BV} базовое причинное время прохода равно отношению радиуса связности к тактовой скорости сигнала~\gls{symb:c0}.
 \end{enumerate}
 \end{theorem}

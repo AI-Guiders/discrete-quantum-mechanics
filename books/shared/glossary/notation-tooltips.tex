@@ -4,7 +4,9 @@
 \ExplSyntaxOn
 \cs_new_protected:Npn \notation_gls:n #1
  {
-   \glslink {#1} { \glossentryname {#1} }
+   \cs_if_exist:cTF { NotationAutoName@#1 }
+     { \use:c { NotationAutoName@#1 } }
+     { \glslink {#1} { \glossentryname {#1} } }
  }
 \AtBeginDocument
  {

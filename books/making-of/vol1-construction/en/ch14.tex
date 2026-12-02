@@ -1,0 +1,481 @@
+\chapter{Критические эксперименты (построение)}
+
+\label{ch:critical-construction}
+
+Том \emph{construction} заканчивается \textbf{журналом вычислительной лаборатории}
+(\cref{ch:computational-laboratory}): полные постановки, критерии принятия и анализ
+по \cref{ch:measurement-processing}.
+Ниже --- серия CE-M: для каждого опыта сначала \emph{карточка} (постановка и критерий),
+полный текст каждого опыта --- в \texttt{book/sources/lab-journal/ce-m-*.tex} (обычный \LaTeX{}, четыре подраздела).
+Decisive-провал модели --- когда наблюдаемое стабильно нарушает критерий при сходящейся постановке.
+
+
+\begin{labseries}{Серия CE-M: макро-\Tlayer\ с дискретного \Mlayer}{sec:lab-series-ce-m}
+
+\begin{labrecord}{CE-M-00 · Две скорости: \gls{symb:auto:m7696fa0c} и CODATA-\gls{symb:clight}}{lab:ce-m-00}
+\label{exp:cem00}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+На микроуровне~\gls{symb:Mlayer} каузальность ограничена тактовой скоростью звена \gls{symb:auto:m72c98599};
+в учебниках и CODATA фигурирует макроскопическая \gls{symb:clight} и continuum-упаковка \gls{symb:auto:m6483c079}.
+Смешиваются ли эти объекты, если задать SI-мост \emph{снизу вверх} от геометрии FCC, а не подгонкой \gls{symb:auto:m7fd697bd}?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Одна безразмерная константа \gls{symb:auto:kappa} одновременно связывает шаг времени, шаг энергии и макро-\gls{symb:clight} (\cref{def:si-bridge,sec:fcc-kappa}).
+\item Отношение \gls{symb:auto:m955520eb} следует из геометрии (\gls{symb:auto:me6bdce7c} на FCC), а не вводится как определение \gls{symb:auto:kappa} (\cref{prop:c0-over-c,rem:two-c-burden}).
+\item Планковский тик continuum (\gls{symb:tP} при \gls{symb:clight}) \emph{не} тождественен одному шагу~\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer} (\cref{prop:m-one-tick-cone,def:two-speeds-formal}).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+При фиксированных CODATA-константах алгебра SI-моста замыкается: \gls{symb:auto:m542e87f4} и \gls{symb:auto:m71cdcd3a} с остатками только машинного округления.
+
+\textbf{Наблюдаемые.}
+\gls{symb:auto:m8e36fd22}, \gls{symb:auto:m70330ed2}, \gls{symb:auto:m955520eb}, \gls{symb:auto:m592a0418} (табл.~\ref{tab:exp-ce-m-00}) --- четыре проекции одной строки констант.
+
+\textbf{Критерий согласия с теорией.}
+Совпадение трёх проекций \gls{symb:auto:kappa}; \gls{symb:auto:ma6eb00ef}; алгебраические остатки SI-тождеств \gls{symb:auto:mde50118a} (\cref{sec:compare-reference}, тип~B).
+
+\subsubsection*{Теоретическая часть}
+Один такт~\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer} --- один шаг по \gls{symb:N12} внутри светового конуса (\cref{prop:m-one-tick-cone}).
+Тактовая скорость \gls{symb:c0} и скорость, с которой макроскопический фронт после осреднения сопоставляется с \gls{symb:clight}, --- разные уровни описания (\cref{def:two-speeds-formal}).
+SI-мост \emph{определяет} \gls{symb:auto:m4536f455} и \gls{symb:auto:mdecb182e}, где \gls{symb:auto:kappa} выводится из изотропии FCC (\cref{sec:fcc-kappa}), а не из измеренного отношения \gls{symb:auto:m24c90c4e}.
+
+Опыт чисто алгебраический: поле \gls{symb:auto:m395df8f7} на решётке не эволюционирует; проверяется согласованность определений перед любыми гидро- и SM-сверками.
+
+\textbf{Проверка размерностей.}
+В базовых размерностях системы СИ (\gls{symb:auto:ma81f1cde}):
+\[
+ [\caKappaGeom] = \left[\frac{R_{\mathrm{in}}}{R_{\mathrm{out}}}\right] = \frac{\mathrm{L}}{\mathrm{L}} = 1,\qquad
+ \left[\frac{\htick}{t_P}\right] = \frac{\mathrm{T}}{\mathrm{T}} = 1,\qquad
+ \left[\frac{\caSignalSpeed}{\speedC}\right] = \frac{\mathrm{L\,T^{-1}}}{\mathrm{L\,T^{-1}}} = 1,\qquad
+ \left[\frac{\ladderEnergy}{E_P}\right] = \frac{\mathrm{M\,L^2\,T^{-2}}}{\mathrm{M\,L^2\,T^{-2}}} = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+Модуль констант \texttt{mt\_ca.si\_constants.SI}; воспроизведение:
+\texttt{python verify\_principles.py --suite carrier}.
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Зафиксировать коммит и окружение (\cref{ch:computational-laboratory}).
+\item Вычислить строку SI-моста и перенести значения в табл.~\ref{tab:exp-ce-m-00}.
+\item Сравнить \gls{symb:auto:m955520eb} с \gls{symb:auto:m25fbce1d} и с \gls{symb:auto:mbfe16f27}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Наблюдаемые SI-моста (CE-M-00)}
+\label{tab:exp-ce-m-00}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Величина & Значение \\
+\midrule
+$\kappa_{\mathrm{geom}}$ (FCC) & $0{,}707107$ \\
+$hT/t_P$ & $0{,}707107$ \\
+$c_0/c$ & $1{,}414214$ \\
+$E_0/E_P$ & $0{,}707107$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Три проекции \gls{symb:auto:kappa} совпадают побитово в таблице: геометрия FCC, время и энергия на звене --- одна константа.
+\gls{symb:auto:mfd766633} --- следствие \gls{symb:auto:kappa}, не подгонка (\cref{prop:c0-over-c}).
+
+Погрешность: тип~B (алгебра + float); ансамбль не требуется.
+
+\textbf{Вывод.}
+Continuum-формула \gls{symb:auto:m6483c079} описывает \emph{макро}упаковку; микро-тик и \gls{symb:c0} живут на~\gls{symb:Mlayer} и связываются с CODATA только через явный мост.
+\textbf{Статус записи:} опыт закрыт по согласованию с \cref{rem:two-c-burden}.
+\end{labrecord}
+
+\begin{labrecord}{CE-M-01 · Классический предел после осреднения \gls{symb:auto:calB} (T-CR / T-CL)}{lab:ce-m-01}
+\label{exp:cem01}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+На микроуровне~\gls{symb:Mlayer} эволюция задаётся дискретным законом~\gls{symb:auto:m54fd1711} на решётке; наблюдатель на~\gls{symb:Ttemp} видит не \gls{symb:auto:m395df8f7}, а поле после прибора~\gls{symb:auto:calB}
+(\cref{def:soft-readout}, посылки C0--C4).
+Возникает ли на \emph{инфракрасных} масштабах (\gls{symb:auto:m904c8cf1}) картина, неотличимая от непрерывной:
+сглаженное ядро осреднения, эффективный лапласиан FCC и гидродинамическое (Madelung) описание плотности \gls{symb:auto:meba1c310}?
+
+\textbf{Что именно проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item \textbf{T-CR.} Многослойное биномиальное ядро \gls{symb:auto:calB} при росте числа проходов~\gls{symb:auto:m06576556}
+ сходится к гауссову профилю ширины \gls{symb:auto:m9e11e36d} --- тест на то, что «континуум'' здесь следствие осреднения, а не предел \gls{symb:auto:mfe3fa112}.
+\item \textbf{Спектр лапласиана.} В длинноволновом пределе дискретный оператор \gls{symb:auto:me0b6de89} на FCC даёт ведущий член \gls{symb:auto:m4bc8d28e}
+ (\cref{thm:t-cl}).
+\item \textbf{Классическая гидро.} На гладкой модуляции \gls{symb:auto:mcdf514d4} квантовое давление Бома \gls{symb:auto:m02e6a184} подавлено параметром \gls{symb:auto:m43e2a6be}
+ (\cref{lem:bohm-chi}); сравниваем численный Madelung-остаток с этой шкалой.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+При фиксированной длине волны моды относительная ошибка «дискретное ядро \gls{symb:auto:mc13147a1} гаусс'' убывает с~\gls{symb:auto:m06576556} как степенной закон T-CR;
+для \gls{symb:auto:m70fd95f5} остаток Madelung остаётся малой долей амплитуды и не растёт при удлинении волны
+(систематика сетки, а не провал гидропредела).
+
+\textbf{Наблюдаемые величины.}
+Максимальная относительная ошибка профиля vs~\gls{symb:auto:m06576556} (табл.~\ref{tab:exp-ce-m-01-gauss});
+относительный остаток Madelung и частота \gls{symb:auto:m69fbe9ef} дискретного шага vs~\gls{symb:auto:m98e839c1} (табл.~\ref{tab:exp-ce-m-01-mad}).
+\gls{symb:auto:m69fbe9ef} --- диагностика \emph{тактовой} дисперсии на решётке, не макроскопическая скорость света без SI-калибровки (\cref{def:two-speeds-formal}).
+
+\textbf{Критерий согласия с теорией.}
+Сходимость по~\gls{symb:auto:m06576556} в полосе \gls{symb:auto:mc52c08f4} из \cref{thm:t-cr};
+ведущий лапласиановый член с коэффициентом \gls{symb:auto:ma8792c02} на FCC;
+Madelung rel на длинных волнах стабилизируется на уровне сеточной погрешности (тип~B, \cref{ch:measurement-processing}), а не на порядке единицы.
+
+\subsubsection*{Теоретическая часть}
+Теорема T-CR (\cref{thm:t-cr}) фиксирует: прибор с ядром \gls{symb:auto:calB} не различает дискретное поле от гладкого,
+если \gls{symb:auto:m4c920cb8}.
+Теорема T-CL (\cref{thm:t-cl}) переносит это на динамику: в IR спектр ядра, дискретный лапласиан и NLSE/Madelung-разложение
+согласованы с континуумной гидродинамикой; роль «квантовости'' на~\gls{symb:Ttemp} --- член \gls{symb:auto:mc80f005a}.
+
+Опыт не ставит под сомнение сам закон~\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer}: он проверяет \emph{цепочку readout} \gls{symb:auto:mfa019646} и последующий анализ на~\gls{symb:Ttemp}
+на синтетических гладких конфигурациях, где аналитические оценки T-CR/T-CL применимы напрямую.
+
+\textbf{Проверка размерностей.}
+Число проходов фильтра~\gls{symb:auto:m06576556}, относительное уклонение профиля и отношение шага сетки к длине волны безразмерны:
+\[
+ [R] = 1,\qquad
+ \left[\frac{\sigma_R\,\ell_P}{\lambda}\right] = \frac{\mathrm{L}}{\mathrm{L}} = 1,\qquad
+ \left[\chi = \left(\frac{\ell_P}{\lambda}\right)^2\right] = 1,\qquad
+ [\omega_{\mathrm{tick}}] = [\omega\,\htick] = \mathrm{T^{-1}\cdot T} = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+Численная реализация цепочки readout и гидропредела в репозитории; воспроизведение:
+\texttt{python verify\_principles.py --suite t\_macro --device cpu}.
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Зафиксировать коммит и окружение (как в протоколе лаборатории, \cref{ch:computational-laboratory}).
+\item Для набора \gls{symb:auto:m20edfc70} сравнить нормированный профиль \gls{symb:auto:calB} с гауссом той же \gls{symb:auto:m9e11e36d}.
+\item На FCC-срезе снять длинноволновый Madelung-остаток для \gls{symb:auto:m7f87994d}.
+\item Записать \gls{symb:auto:m69fbe9ef} как частоту дискретного шага на той же сетке.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Сходимость биномиального ядра к гауссову профилю (T-CR)}
+\label{tab:exp-ce-m-01-gauss}
+\begin{tabular}{@{}ll@{}}
+\toprule
+$R$ (проходов $\mathcal{B}$) & $\max$ отн.\ ошибка профиля \\
+\midrule
+4 & $8{,}04\times 10^{-5}$ \\
+16 & $1{,}57\times 10^{-5}$ \\
+64 & $3{,}93\times 10^{-6}$ \\
+256 & $9{,}83\times 10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Длинноволновый Madelung и тактовая частота}
+\label{tab:exp-ce-m-01-mad}
+\begin{tabular}{@{}lll@{}}
+\toprule
+$\lambda/\Delta x$ & Madelung, отн.\ & $\omega_{\mathrm{tick}}$ \\
+\midrule
+32 & $4{,}17\times 10^{-2}$ & $0{,}0016$ \\
+64 & $2{,}81\times 10^{-2}$ & $0{,}0008$ \\
+128 & $2{,}76\times 10^{-2}$ & $0{,}0002$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+\textbf{Ядро vs гаусс.}
+Четыре порядка убывания ошибки при увеличении \gls{symb:auto:m06576556} в 4 раза согласуются с ведущим остатком \gls{symb:auto:m2a6dbd0b} в T-CR:
+это не подгонка, а проверка формы биномиального накопления \gls{symb:auto:m0828722d}.
+
+\textbf{Madelung.}
+Относительный остаток \gls{symb:auto:m5e16cc0e} при \gls{symb:auto:mee7640cc} трактуем как сеточную систематику (тип~B): при удвоении \gls{symb:lambda} он не взрывается,
+что отделяет гидропредел от артефакта «слишком короткая волна''.
+Сопоставление с \cref{lem:bohm-chi}: при \gls{symb:auto:m45d58c16} ожидаемое подавление \gls{symb:auto:m02e6a184} согласовано с тем,
+что остаток Madelung не доминирует над классической инерцией на этих модах.
+
+\textbf{\gls{symb:auto:m69fbe9ef}.}
+Уменьшение с ростом \gls{symb:auto:m98e839c1} отражает дискретную дисперсию по времени на решётке; не смешивать с macro-\gls{symb:clight} до прохождения SI-моста (\cref{lab:ce-m-00}).
+
+\textbf{Вывод.}
+Цепочка «\gls{symb:auto:m54fd1711} на~\gls{symb:Mlayer} \gls{symb:auto:mc13147a1} \gls{symb:auto:calB} \gls{symb:auto:mc13147a1} гидродинамика на~\gls{symb:Ttemp}'' на гладких IR-модах согласована с теоремами T-CR и T-CL:
+континуум и классический предел --- свойство масштаба наблюдателя, а не исчезновения планковской ячейки.
+\textbf{Статус записи:} опыт закрыт по согласованию с указанными порогами обработки измерений.
+\end{labrecord}
+
+\begin{labrecord}{CE-M-04 · Полное квантование возбуждений на \Mlayer}{lab:ce-m-04}
+\label{exp:cem04}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+На слое~\gls{symb:Ttemp} квантовость проявляется через \gls{symb:auto:meba1c310}, интерференцию и давление Бома (\cref{ch:macro}).
+На~\gls{symb:Mlayer} энергия возбуждений дискретна: допустимы ли \emph{полуцелые} уровни в терминах непрерывной волны \gls{symb:auto:mafa9a365}, или спектр задаётся целыми квантами энергии на звене?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Полное квантование: \gls{symb:auto:mec14b3b8} на~\gls{symb:Mlayer} (\cref{cor:full-quantization}).
+\item Связь тактовой частоты и энергии звена \gls{symb:auto:md28cd5c1} без введения поля \gls{symb:Psi} как онтологии на~\gls{symb:Mlayer}.
+\item Согласованность с теоремой~5.2 / следствием о дискретном спектре возбуждений.
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Численная реализация констант и счётчиков возбуждений воспроизводит целочисленный \gls{symb:auto:m680291a9} и тождество \gls{symb:auto:md28cd5c1} в машинном допуске.
+
+\textbf{Наблюдаемые.}
+\gls{symb:auto:m6ee82723}, проверка \gls{symb:auto:md28cd5c1}, пример квантового числа \gls{symb:auto:m680291a9} (табл.~\ref{tab:exp-ce-m-04}).
+
+\textbf{Критерий согласия с теорией.}
+Алгебраические тождества в допуске \gls{symb:auto:m8a2dfbb0} (тип~B); интерпретация Madelung/\gls{symb:auto:meba1c310} только на~\gls{symb:Ttemp} (\cref{rem:full-quant-proof}).
+
+\subsubsection*{Теоретическая часть}
+Следствие о полном квантовании отделяет микроэнергию от макро-волновой картинки: на~\gls{symb:Mlayer} нет требования «гладкой \gls{symb:Psi}-волны''; на~\gls{symb:Ttemp} она появляется после \gls{symb:auto:calB} и статистики.
+
+\textbf{Проверка размерностей.}
+Тактовая частота \gls{symb:auto:m574aa69d} и квант энергии \gls{symb:auto:ma4b21547} согласованы по размерности действия и энергии:
+\[
+ [\nu_0] = [\htick^{-1}] = \mathrm{T^{-1}}\ (\mathrm{Гц}),\qquad
+ [\planckHbar\,\nu_0] = \mathrm{M\,L^2\,T^{-1}\cdot T^{-1}} = \mathrm{M\,L^2\,T^{-2}} = [2\ladderEnergy],\qquad
+ [n_E] = 1\ (\mathbb{Z}).
+\]
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{python verify\_principles.py --suite carrier}.
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Зафиксировать коммит; вычислить \gls{symb:auto:m6ee82723} из \gls{symb:E0}, \gls{symb:auto:m214282ca}.
+\item Проверить \gls{symb:auto:md28cd5c1} и целочисленность представителя \gls{symb:auto:m680291a9}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Дискретные кванты энергии на \Mlayer\ (CE-M-04)}
+\label{tab:exp-ce-m-04}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Наблюдаемая & Значение \\
+\midrule
+$\nu_0$ [Hz] & $2{,}62\times 10^{43}$ \\
+$\hbar\nu_0=2E_0$ & выполнено \\
+Пример $n_E$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Тождество \gls{symb:auto:md28cd5c1} --- связь такта и энергии звена, не спектроскопия конкретной частицы.
+\gls{symb:auto:m891e9894} иллюстрирует дискретность; полный каталог возбуждений --- в MODEL, не в этой записи.
+
+Погрешность: тип~B (алгебра).
+
+\textbf{Вывод.}
+На~\gls{symb:Mlayer} энергия квантована целым \gls{symb:auto:m680291a9}; волновая онтология --- предмет слоя~\gls{symb:Ttemp}.
+\textbf{Статус записи:} опыт закрыт по \cref{cor:full-quantization}.
+\end{labrecord}
+
+\begin{labrecord}{CE-M-02 · SI-мост и \gls{symb:auto:alpha} без кругового входа}{lab:ce-m-02}
+\label{exp:cem02}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Постоянная тонкой структуры \gls{symb:auto:alpha} и масштаб \gls{symb:auto:m7a38d8cb} в Стандартной модели обычно \emph{входят} как параметры.
+В модели coupling и массы upstairs должны вытекать из геометрии насыщающей фазы и лестницы §7--§8 без кругового «подставили \gls{symb:auto:alpha} из CODATA, получили \gls{symb:auto:alpha}''.
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item \gls{symb:auto:m6ad88fe2} из геометрического счёта (\gls{symb:auto:mcf963bf1} и связанные факторы, \cref{ch:alpha}) согласуется с CODATA как \emph{выход}, не как fit.
+\item Массы \gls{symb:auto:ma1ec7300}, \gls{symb:auto:mf7a2b82f}, \gls{symb:me} (и связанные якоря) из upstairs-лестницы дают относительные отклонения \gls{symb:auto:m8c602865} к PDG в заявленной полосе модели.
+\item Независимые косвенные наблюдаемые не раздувают \gls{symb:auto:me6c40749} сверх порога сравнения (\cref{sec:compare-reference}).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+При фиксированной лестнице и SI-мосте CE-M-00 относительные ошибки масс остаются на уровне \gls{symb:auto:m05c6ad4c}--\gls{symb:auto:m34587242}, а \gls{symb:auto:mcad82e3e} попадает в полосу CODATA без дополнительных свободных параметров.
+
+\textbf{Наблюдаемые.}
+\gls{symb:auto:m6ad88fe2}, \gls{symb:auto:m7a38d8cb}, \gls{symb:auto:m72ddd86d}, \gls{symb:auto:m22721de1}, \gls{symb:auto:mb2fe49b3} (табл.~\ref{tab:exp-ce-m-02}).
+
+\textbf{Критерий согласия с теорией.}
+\gls{symb:auto:m8c602865} в полосе, зафиксированной для upstream-якорей; \gls{symb:auto:mcad82e3e} согласован с экспериментом как следствие геометрии; \gls{symb:auto:m44b38f97} для независимых косвенных.
+
+\subsubsection*{Теоретическая часть}
+Глава~\cref{ch:alpha} связывает \gls{symb:auto:m2fa5263c} с фазой насыщения и дискретным счётом степеней свободы; глава~\cref{ch:si-sm} задаёт массы через лестницу и \gls{symb:auto:m7a38d8cb}.
+Массы на~\gls{symb:Ttemp} --- \emph{косвенные}: они зависят от выбранных upstairs-якорей (\cref{sec:multiple-observables}); сравнение с PDG всегда сопровождается явным перечнем зависимостей.
+
+\textbf{Проверка размерностей.}
+Константа тонкой структуры и относительные невязки масс безразмерны, а вакуумное среднее~\gls{symb:auto:m7a38d8cb} имеет размерность энергии:
+\[
+ [\alpha_{\mathrm{pref}}^{-1}] = \left[\frac{\hat M}{\caKappaGeom}\right] = 1,\qquad
+ [v] = [\alpha_{\mathrm{fs}}^{\vevHierarchySteps}\ladderEnergy] = \mathrm{M\,L^2\,T^{-2}}\ (\mathrm{ГэВ}),\qquad
+ \left[\frac{\delta m}{m}\right] = \frac{\mathrm{M}}{\mathrm{M}} = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{python verify\_principles.py --suite alpha --device cpu}.
+
+\begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
+\item Зафиксировать коммит; прогнать suite \texttt{alpha}.
+\item Снять \gls{symb:auto:m6ad88fe2} и \gls{symb:auto:m7a38d8cb} из SI-цепочки.
+\item Вычислить \gls{symb:auto:m8c602865} для \gls{symb:Hham}, \gls{symb:Pfld}, \gls{symb:echar} относительно PDG при той же лестнице.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{SI-мост и массы upstairs (CE-M-02)}
+\label{tab:exp-ce-m-02}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Поле & Значение \\
+\midrule
+$\alpha^{-1}_{\mathrm{pref}}$ & $137{,}03599919$ \\
+$v$ [GeV] & $246{,}0873$ \\
+$|\delta m_H/m_H|$ & $4{,}73\times 10^{-4}$ \\
+$|\delta m_p|$ & $3{,}16\times 10^{-3}$ \\
+$|\delta m_e|$ & $4{,}50\times 10^{-3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+\gls{symb:auto:m6ad88fe2} совпадает с CODATA в пределах заявленной точности модели --- coupling не подставлен задним числом.
+Ошибки масс --- относительные \gls{symb:auto:m2ff9dd5f} к PDG при \emph{одной} фиксированной лестнице; это не независимые «пять разных экспериментов'', а согласованный блок (\cref{sec:multiple-observables}).
+
+Погрешность: тип~B для алгебры \gls{symb:auto:alpha}; массы --- сравнение с внешним эталоном PDG (тип~B) плюс учёт зависимых якорей.
+
+\textbf{Вывод.}
+Цепочка §7--§8.2 замкнута: геометрия \gls{symb:auto:mc13147a1} \gls{symb:auto:alpha}, лестница \gls{symb:auto:mc13147a1} \gls{symb:auto:m7a38d8cb} и массы без fit \gls{symb:auto:alpha} из эксперимента.
+\textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-m-02} и порогам \cref{sec:compare-reference}.
+\end{labrecord}
+
+\begin{labrecord}{CE-M-03 · Лестница масс \gls{symb:auto:m7a38d8cb}, \gls{symb:auto:ma1ec7300}, \gls{symb:auto:mf7a2b82f}, \gls{symb:me}, \gls{symb:auto:mdab36c85} vs PDG}{lab:ce-m-03}
+\label{exp:cem03}
+
+\subsubsection*{Постановка}
+\textbf{Физический вопрос.}
+Стандартная модель фиксирует массы фермионов, бозона Хиггса и масштаб \gls{symb:auto:m7a38d8cb} как измеренные величины.
+Модель утверждает, что те же числа выводятся из лестницы масштабов и bare-параметров (\cref{thm:vev,prop:ladder-scale-steps}) без подгонки каждой массы отдельно.
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item \gls{symb:auto:m7a38d8cb} и массы \gls{symb:auto:ma1ec7300}, \gls{symb:auto:mf7a2b82f}, \gls{symb:me}, \gls{symb:auto:mdab36c85} из формул главы SI согласуются с PDG в полосе модели.
+\item Bare \gls{symb:auto:mf99d7c7d} и \gls{symb:auto:mdf629744} из seed (\cref{prop:alpha-s-seed}) остаются в согласованном блоке с массами.
+\item Сводная таблица модель/PDG (\cref{tab:si-pdg-ce-m}, глава~\cref{ch:si-sm}) не смешивает зависимые якоря как независимые тесты (\cref{sec:multiple-observables}).
+\end{enumerate}
+
+\textbf{Рабочая гипотеза.}
+Относительные отклонения масс остаются \gls{symb:auto:m752fc9ca}--\gls{symb:auto:mcc5acbb2} при фиксированной лестнице; ни одна строка сводной таблицы не выходит за verify-полосу без объяснения upstream.
+
+\textbf{Наблюдаемые.}
+Строки сводной таблицы PDG; контрольные \gls{symb:auto:m2ff9dd5f} по отдельным массам (табл.~\ref{tab:exp-ce-m-03-checks}).
+
+\textbf{Критерий согласия с теорией.}
+Каждая масса в полосе, зафиксированной для SM-suite; интерпретация только с учётом графа зависимостей якорей.
+
+\subsubsection*{Теоретическая часть}
+Теорема о \gls{symb:auto:m7a38d8cb} и шаги лестницы задают дискретные масштабы; массы частиц --- функции этих масштабов и bare coupling (\cref{ch:si-sm,ch:alpha}).
+Сравнение с PDG --- проверка \emph{всего блока} предсказаний, а не «одна масса = один степень свободы''.
+
+\textbf{Проверка размерностей.}
+Массы частиц выражаются через первичный квант инерции \gls{symb:auto:mb2574d64}:
+\[
+ [m_H] = [m_p] = [m_n] = [\massElectron] = [m_{\arg}] = \mathrm{M},\qquad
+ [\sin^2\theta_W] = \left[\frac{d}{N_\varphi}\right] = 1,\qquad
+ [\alpha_s] = 1.
+\]
+
+\subsubsection*{Ход эксперимента}
+Воспроизведение: \texttt{python verify\_principles.py --suite sm}.
+Сводка модель/PDG: табл.~\ref{tab:si-pdg-ce-m} (глава~\cref{ch:si-sm}, приложение).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Относительные отклонения масс к PDG (CE-M-03)}
+\label{tab:exp-ce-m-03-checks}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Наблюдаемая & Согласие с полосой & $|\delta|$ \\
+\midrule
+$m_H$ & да & $4{,}73\times 10^{-4}$ \\
+$m_p$ & да & $3{,}16\times 10^{-3}$ \\
+$m_e$ & да & $4{,}50\times 10^{-3}$ \\
+$m_n$ & да & $3{,}44\times 10^{-3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Анализ, расчёт погрешности и выводы}
+Все четыре массы в одном порядке отклонения от PDG; это согласовано с одной лестницей, а не с четырьмя независимыми fits.
+Строки табл.~\ref{tab:si-pdg-ce-m} читаются вместе с \cref{sec:multiple-observables}: повторное использование \gls{symb:auto:m7a38d8cb} или \gls{symb:me} в разных строках не удваивает статистический вес.
+
+Погрешность: тип~B (сравнение с PDG как внешним эталоном).
+
+\textbf{Вывод.}
+Лестница масс и bare-параметры дают SM-спектр в заявленной полосе без построчной подгонки.
+\textbf{Статус записи:} опыт закрыт по сводной таблице и табл.~\ref{tab:exp-ce-m-03-checks}.
+\end{labrecord}
+
+\begin{labrecord}{CE-M-05 · Классические эксперименты КМ и правило Борна на сиде мира \texttt{VACUUM\_BOIL}}{lab:ce-m-05}
+\label{exp:cem05}
+
+\subsubsection*{Постановка}
+\lean{QM_scale_cancellation_K, QM_double_slit_which_way, QM_aharonov_bohm_holonomy, QM_quantum_zeno_heisenberg, QM_stern_gerlach_su2_720, QM_pauli_hom_antibunching, QM_bell_chsh_tsirelson, QM_tunneling_lattice_wkb, QM_single_click_born_on_boil}
+\textbf{Физический вопрос.}
+Позволяет ли единый побитово-обратимый оператор шага~\gls{symb:auto:m54fd1711} на кольце \gls{symb:auto:m47b3f7b7} и решётке~\latGCKshort\ при переносе на произвольный масштабный этаж \gls{symb:auto:m3cc4cb5a} (\gls{symb:auto:m6d46463f}) воспроизвести классические эксперименты квантовой механики и статистику одиночных отсчётов детектора с канонического сида мира \texttt{VACUUM\_BOIL} без генератора случайных чисел?
+
+\textbf{Что проверяем.}
+\begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
+\item Побитовую инвариантность траектории \gls{symb:auto:m47b3f7b7} и кванта действия \gls{symb:auto:m71bb1aee} на этажах \texttt{planck}, \texttt{star\_2}, \texttt{compton}, \texttt{bohr}, \texttt{lyman}.
+\item Двухщелевую интерференцию в пороговом (\gls{symb:auto:mf0b39a25}, \gls{symb:auto:meac46f37}) и надпороговом дифракционном (\gls{symb:auto:ma7536a9c}, \gls{symb:auto:m79583e89}, \gls{symb:auto:mb187c8d8}) режимах, сохранность полос при подпороговом пробнике (\gls{symb:auto:m2cfbdc6e} тик) и гашение пика детектором пути.
+\item Голономию Ааронова--Бома для заряда~\gls{symb:auto:m0859d0c4} (нуль на полупериоде 256 тиков, возврат на 512 тиках) и куперовской пары~\gls{symb:auto:m9d782183} (возврат на 256 тиках).
+\item Квантовый эффект Зенона при одиночном шаге синхронизации \gls{symb:auto:m146893d4} тик и переход при накоплении \gls{symb:auto:m03327d52} тик.
+\item Двухканальное расщепление Штерна--Герлаха \gls{symb:auto:m7f993c0d} и спинорное двойное накрытие \gls{symb:auto:m41c0c82e} (\gls{symb:auto:m0bdcca41}, \gls{symb:auto:mcccec09d}).
+\item Импульс запрета Паули \gls{symb:auto:m9cd39f9c} тиков при двойном заселении суперъячейки~\gls{symb:Vp} на фоне нулевого отталкивания невозмущённого \texttt{VACUUM\_BOIL}.
+\item Геометрическую лестницу между неравенством Белла и границей Цирельсона со знаменателем \gls{symb:auto:m41787ae6} на осях граней~\gls{symb:auto:md22be66d} и вершин~\gls{symb:auto:m8c63eb33}: \gls{symb:auto:m2596cec7}, \gls{symb:auto:mc1ebeddf}, \gls{symb:auto:m40cdf4f4}.
+\item Масштабную инвариантность параметра барьера \gls{symb:auto:m37b419c6}, согласие с ВКБ при \gls{symb:auto:m95b36a6b} и логарифмическую регулярность шага \gls{symb:auto:m38cc8964} при подавлении прохождения \gls{symb:auto:m2503b27d}.
+\item Локальный по времени первый пробой~\gls{symb:auto:mda153078} одного узла из~13 на сиде \texttt{VACUUM\_BOIL}, биективный обход экрана \gls{symb:auto:m90a79419} при сдвиге фазы вакуума и квадратичный отклик \gls{symb:auto:me79e85dd} с \gls{symb:auto:m0242b6ac}.
+\end{enumerate}
+
+\subsubsection*{Ход эксперимента и сводка результатов}
+Воспроизведение: \texttt{python verify\_principles.py --suite qm}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Верификация классических экспериментов КМ на масштабно-инвариантном автомате (CE-M-05)}
+\label{tab:exp-ce-m-05}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Проверка (\texttt{--suite qm}) & Ключевая наблюдаемая на сиде мира & Статус \\
+\midrule
+Сокращение масштаба $K$ & Побитовое совпадение $K\in[1,\,8{,}97\times 10^{26}]$, $s_{\mathrm{floor}}(K)=\ladderAction$ & PASS \\
+Двухщелевая интерференция & $I_{1,2}^{\mathrm{th}}=0,\ I_{12}^{\mathrm{th}}=2116$;\quad $I_1^{\mathrm{diff}}=1849,\ I_{12}^{(0)}=4096,\ I_{12}^{(\pi)}=0$ & PASS \\
+Голономия Ааронова--Бома & $1e$: $I(0)=I(512)=52,\ I(256)=0$;\quad $2e$: $I(128)=0,\ I(256)=52$ & PASS \\
+Квантовый эффект Зенона & Шаг $10<41$ тик заморожен; $250$ тиков $\to n_E=6$ квантов & PASS \\
+Расщепление Штерна--Герлаха & $p_{\mathrm{floor}}(K)h_L(K)=\ladderAction$, $|\psi(2\pi)+\psi|<10^{-7}$, $|\psi(4\pi)-\psi|<2\cdot 10^{-7}$ & PASS \\
+Антигруппировка Паули & Фон \texttt{VACUUM\_BOIL}: $0$ тиков; двойное заселение $V_P$: $256$ тиков ($\pi$) & PASS \\
+Лестница Белла и Цирельсона & $S_{\mathrm{prod}}=\sqrt{2}\ \to\ S_{\mathrm{LHV}}=2\ \to\ S_{\mathrm{QM}}=4\caKappaGeom=2\sqrt{2}$ & PASS \\
+Туннелирование и ВКБ & $u(K)=\mathrm{inv}$, откл.\ ВКБ $10^{-5}$, $\tau(\hat M)^{24}=9{,}69\times 10^{-56}$ & PASS \\
+Одиночный клик и правило Борна & $1/13$ клик в $t_*$, обход $[0..12]$, гистограмма $\{5{:}2,6{:}6,7{:}2,8{:}1\}$, $R^2=0{,}979$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Вывод}
+Все девять проверок сьюта \texttt{qm} выполняются на едином операторе шага~\gls{symb:auto:m54fd1711} со стартом из канонического \gls{symb:auto:mf18c31fc}-сида мира \texttt{VACUUM\_BOIL} без генератора случайных чисел и без свободных параметров.
+\textbf{Статус записи:} опыт закрыт (\cref{sec:macro-qm-mechanics-vs-interpretations}).
+\end{labrecord}
+
+\end{labseries}
+
+\medskip
+\noindent\textbf{Открытые линии (вне журнала CE-M).}
+NLSE-коэффициент T6; полные live-sim на \latGCKshort/гекс-срезе для заявленных T-предсказаний;
+bound-state lattice для para-Ps \gls{symb:auto:tau} --- оформляются новыми записями \texttt{labrecord} по мере закрытия UoW.
+
+\appendix

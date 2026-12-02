@@ -4825,5 +4825,837 @@
       "Тождество Капелли",
       "Парсеваля равенство"
     ]
+  },
+  "Shockley — Queisser": {
+    "query": "Shockley — Queisser",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1326177",
+    "label_ru": "Предел Шокли — Квиссера",
+    "label_en": "Shockley–Queisser limit",
+    "aliases_ru": [],
+    "aliases_en": [
+      "detailed balance limit",
+      "Shockley Queisser Efficiency Limit",
+      "SQ Limit"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Navier — Stokes": {
+    "query": "Navier — Stokes",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q201321",
+    "label_ru": "уравнения Навье — Стокса",
+    "label_en": "Navier–Stokes equations",
+    "aliases_ru": [
+      "Уравнение Навье — Стокса",
+      "Уравнения Навье-Стокса",
+      "Навье — Стокса уравнения",
+      "Уравнение Навье - Стокса"
+    ],
+    "aliases_en": [
+      "Navier-Stokes equations",
+      "Navier-Stokes equation"
+    ],
+    "mathworld_id": "Navier-StokesEquations",
+    "eom_id": "Navier-Stokes_equations",
+    "proofwiki_id": "",
+    "nlab_id": "Navier-Stokes equation",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Runge — Kutta": {
+    "query": "Runge — Kutta",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q725944",
+    "label_ru": "метод Рунге — Кутты",
+    "label_en": "Runge–Kutta method",
+    "aliases_ru": [
+      "Методы Рунге-Кутты",
+      "Метод Рунге-Кутты",
+      "Метод Рунге — Кутта",
+      "Метод Рунге-Кутта"
+    ],
+    "aliases_en": [
+      "Runge-Kutta",
+      "RK",
+      "Runge-Kutta method",
+      "RK method"
+    ],
+    "mathworld_id": "Runge-KuttaMethod",
+    "eom_id": "Runge-Kutta_method",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Berlin — Heidelberg — New": {
+    "query": "Berlin — Heidelberg — New",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Springer Science+Business Media",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Springer Science+Business Media",
+      "Outline of applied physics",
+      "Mercedes-Benz M 950"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "матрица Паде": {
+    "query": "матрица Паде",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Матрица: Перезагрузка",
+    "label_en": "",
+    "aliases_ru": [
+      "Матрица: Перезагрузка",
+      "Матрицы Паули",
+      "Матрица перехода"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Plus — Minus": {
+    "query": "Plus — Minus",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1856381",
+    "label_ru": "плюс-минус",
+    "label_en": "plus-minus",
+    "aliases_ru": [
+      "Плюс/минус",
+      "+/-",
+      "Коэффициент полезности",
+      "P/M"
+    ],
+    "aliases_en": [
+      "±",
+      "plus/minus",
+      "+/−"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "формула Виллиса": {
+    "query": "формула Виллиса",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Планетарная передача",
+    "label_en": "",
+    "aliases_ru": [
+      "Планетарная передача"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Banach — Tarski": {
+    "query": "Banach — Tarski",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q737851",
+    "label_ru": "Парадокс Банаха — Тарского",
+    "label_en": "Banach–Tarski paradox",
+    "aliases_ru": [
+      "Парадокс Банаха-Тарского",
+      "Парадокс Хаусдорфа — Банаха — Тарского",
+      "Парадокс удвоения шара"
+    ],
+    "aliases_en": [
+      "Banach-Tarski paradox"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Banach-Tarski_Paradox",
+    "nlab_id": "Banach-Tarski paradox",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Gauss — Ostrogradsky": {
+    "query": "Gauss — Ostrogradsky",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Divergence theorem",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Divergence theorem",
+      "Total variation",
+      "Mikhail Ostrogradsky"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "уравнение Пиллаи": {
+    "query": "уравнение Пиллаи",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Уравнение Хилла",
+    "label_en": "",
+    "aliases_ru": [
+      "Уравнение Хилла"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Fresnel — Airy": {
+    "query": "Fresnel — Airy",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q129493195",
+    "label_ru": "",
+    "label_en": "FRESNEL-AIRY FORMULAS FOR QUASI-ANISOTROPIC MEDIA",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Newton — Leibniz": {
+    "query": "Newton — Leibniz",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Fundamental theorem of calculus",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Fundamental theorem of calculus",
+      "Stokes' theorem",
+      "Leibniz–Newton calculus controversy"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Newton — Cotes": {
+    "query": "Newton — Cotes",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q944241",
+    "label_ru": "Формулы Ньютона – Котса",
+    "label_en": "Newton–Cotes formula",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Newton–Cotes quadrature rules",
+      "Newton–Cotes, Quadrature rules",
+      "Newton–Cotes rules",
+      "Newton–Cotes formulas"
+    ],
+    "mathworld_id": "Newton-CotesFormulas",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Newton-Cotes_Rule",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Cook — Levin": {
+    "query": "Cook — Levin",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q377276",
+    "label_ru": "Теорема Кука — Левина",
+    "label_en": "Cook–Levin theorem",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Cook's theorem"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Fermat — Catalan": {
+    "query": "Fermat — Catalan",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q851604",
+    "label_ru": "гипотеза Ферма-Каталана",
+    "label_en": "Fermat–Catalan conjecture",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "Fermat-CatalanConjecture",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Euler — Lagrange": {
+    "query": "Euler — Lagrange",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q875744",
+    "label_ru": "уравнение Эйлера — Лагранжа",
+    "label_en": "Euler–Lagrange equation",
+    "aliases_ru": [
+      "уравнения Лагранжа — Эйлера",
+      "уравнения Эйлера — Лагранжа"
+    ],
+    "aliases_en": [
+      "Lagrange's equations of the second kind",
+      "Euler-Lagrange equation"
+    ],
+    "mathworld_id": "Euler-LagrangeDifferentialEquation",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Euler-Lagrange_Equation",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Лежандра — Якоби": {
+    "query": "Лежандра — Якоби",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Символ Кронекера — Якоби",
+    "label_en": "",
+    "aliases_ru": [
+      "Символ Кронекера — Якоби",
+      "Символ Лежандра",
+      "Эллиптические функции Якоби"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Ньютона — Котеса": {
+    "query": "Ньютона — Котеса",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Котс",
+    "label_en": "",
+    "aliases_ru": [
+      "Котс",
+      "Список объектов, названных в честь Исаака Ньютона",
+      "Численные методы"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Кука — Левина": {
+    "query": "Кука — Левина",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Теорема Кука — Левина",
+    "label_en": "",
+    "aliases_ru": [
+      "Теорема Кука — Левина",
+      "Левин, Леонид Анатольевич",
+      "Задача поиска изоморфного подграфа"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "теорема Кука — Левина": {
+    "query": "теорема Кука — Левина",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q377276",
+    "label_ru": "Теорема Кука — Левина",
+    "label_en": "Cook–Levin theorem",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Cook's theorem"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Ферма — Каталана": {
+    "query": "Ферма — Каталана",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Гипотеза Ферма — Каталана",
+    "label_en": "",
+    "aliases_ru": [
+      "Гипотеза Ферма — Каталана",
+      "Диофантово уравнение"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Taylor — Newton": {
+    "query": "Taylor — Newton",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q85267236",
+    "label_ru": "",
+    "label_en": "Taylor Newton",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Brahmagupta — Fibonacci": {
+    "query": "Brahmagupta — Fibonacci",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q279090",
+    "label_ru": "тождество Брахмагупты — Фибоначчи",
+    "label_en": "Brahmagupta–Fibonacci identity",
+    "aliases_ru": [
+      "тождество Брахмагупты",
+      "тождество Диофанта"
+    ],
+    "aliases_en": [
+      "Diophantus' Identity"
+    ],
+    "mathworld_id": "FibonacciIdentity",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Euler — Maclaurin": {
+    "query": "Euler — Maclaurin",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q282023",
+    "label_ru": "формула Эйлера — Маклорена",
+    "label_en": "Euler–Maclaurin formula",
+    "aliases_ru": [
+      "формула суммирования Эйлера — Маклорена",
+      "формула Эйлера-Маклорена"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "Euler-MaclaurinIntegrationFormulas",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Cambridge — London": {
+    "query": "Cambridge — London",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Cambridgeshire derby",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Cambridgeshire derby",
+      "Golden triangle (universities)",
+      "Sue Groom"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "формула Симпсона": {
+    "query": "формула Симпсона",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q722507",
+    "label_ru": "формула Симпсона",
+    "label_en": "Simpson's rule",
+    "aliases_ru": [
+      "Симпсона формула",
+      "метод Симпсона",
+      "формула Ньютона-Симпсона"
+    ],
+    "aliases_en": [
+      "Simpson's 1/3 rule",
+      "Simpson's 3/8 rule",
+      "composite Simpson's rule"
+    ],
+    "mathworld_id": "SimpsonsRule",
+    "eom_id": "",
+    "proofwiki_id": "Simpson's_Rule",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Брахмагупты — Фибоначчи": {
+    "query": "Брахмагупты — Фибоначчи",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Тождество Брахмагупты — Фибоначчи",
+    "label_en": "",
+    "aliases_ru": [
+      "Тождество Брахмагупты — Фибоначчи",
+      "Метод разложения Эйлера",
+      "Тождество восьми квадратов"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "тождество Брахмагупты — Фибоначчи": {
+    "query": "тождество Брахмагупты — Фибоначчи",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q279090",
+    "label_ru": "тождество Брахмагупты — Фибоначчи",
+    "label_en": "Brahmagupta–Fibonacci identity",
+    "aliases_ru": [
+      "тождество Брахмагупты",
+      "тождество Диофанта"
+    ],
+    "aliases_en": [
+      "Diophantus' Identity"
+    ],
+    "mathworld_id": "FibonacciIdentity",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Эйлера — Маклорена": {
+    "query": "Эйлера — Маклорена",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Формула Эйлера — Маклорена",
+    "label_en": "",
+    "aliases_ru": [
+      "Формула Эйлера — Маклорена",
+      "Формула Симпсона",
+      "Ряд Лейбница"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Wave — Particle": {
+    "query": "Wave — Particle",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q193068",
+    "label_ru": "корпускулярно-волновой дуализм",
+    "label_en": "wave–particle duality",
+    "aliases_ru": [
+      "дуализм корпускулярно-волновой"
+    ],
+    "aliases_en": [
+      "wave-particle duality"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Wave-Particle_Duality",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Quotient — Remainder": {
+    "query": "Quotient — Remainder",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Euclidean division",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Euclidean division",
+      "Sharp EL-500W series",
+      "Polynomial long division"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Cartan — Weyl": {
+    "query": "Cartan — Weyl",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Representation theory of semisimple Lie algebras",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Representation theory of semisimple Lie algebras",
+      "Chevalley basis",
+      "Affine Lie algebra"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Wigner — Seitz": {
+    "query": "Wigner — Seitz",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q910427",
+    "label_ru": "Ячейка Вигнера-Зейтца",
+    "label_en": "Wigner–Seitz cell",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Wigner-Seitz cell"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Gauss — Green": {
+    "query": "Gauss — Green",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q57386464",
+    "label_ru": "",
+    "label_en": "Gauss-Green theorem for weakly differentiable vector fields, sets of finite perimeter, and balance laws",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Aharonov — Bohm": {
+    "query": "Aharonov — Bohm",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q400083",
+    "label_ru": "Эффект Ааронова — Бома",
+    "label_en": "Aharonov–Bohm effect",
+    "aliases_ru": [
+      "Эффект Ааронова-Бома",
+      "Ааронова — Бома эффект"
+    ],
+    "aliases_en": [
+      "Aharonov-Bohm effect"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Projection — Retraction": {
+    "query": "Projection — Retraction",
+    "ok": true,
+    "source": "wikipedia_en",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "Glycogen synthase kinase-3 beta",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Glycogen synthase kinase-3 beta",
+      "EPH receptor B2"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Action — Reaction": {
+    "query": "Action — Reaction",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q114538031",
+    "label_ru": "",
+    "label_en": "Action Reaction",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Tully — Fisher": {
+    "query": "Tully — Fisher",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1147069",
+    "label_ru": "Зависимость Талли — Фишера",
+    "label_en": "Tully–Fisher relation",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Талли — Фишера": {
+    "query": "Талли — Фишера",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Зависимость Талли — Фишера",
+    "label_en": "",
+    "aliases_ru": [
+      "Зависимость Талли — Фишера",
+      "Талли, Ричард Брент",
+      "NGC 3501"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "теорема Гёделя": {
+    "query": "теорема Гёделя",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q200787",
+    "label_ru": "Теорема Гёделя о неполноте",
+    "label_en": "Gödel's incompleteness theorems",
+    "aliases_ru": [
+      "Вторая теорема Геделя",
+      "Теоремы о неполноте",
+      "Теорема о неполноте",
+      "Теоремы Геделя о неполноте",
+      "Теорема неполноты"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "GoedelsIncompletenessTheorem",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

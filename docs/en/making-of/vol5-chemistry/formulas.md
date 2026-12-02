@@ -8,10 +8,10 @@
 
 $$
 N_\varphi
-    = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V)
-    = 1 + 1 + 4 + 7 = 13,
-    \qquad
-    m_e = \frac{\alpha_{\mathrm{fs}}^{d-1}}{N_\varphi}\,m_H. \tag{1}
+ = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V)
+ = 1 + 1 + 4 + 7 = 13,
+ \qquad
+ m_e = \frac{\alpha_{\mathrm{fs}}^{d-1}}{N_\varphi}\,m_H. \tag{1}
 $$
 
 ---
@@ -20,9 +20,9 @@ $$
 
 $$
 \begin{aligned}
-    L_p &= (d-1)\!\left\lfloor\frac{p + (d-1)}{d-1}\right\rfloor^{\!d-1} \in \bigl\{2,\; 8,\; 8,\; 18,\; 18,\; 32,\; 32\bigr\},\\
-    Z_{\mathrm{noble}}(p) &= \sum_{m=1}^p L_m \in \bigl\{2,\; 10,\; 18,\; 36,\; 54,\; 86,\; 118\bigr\}.
-  \end{aligned} \tag{2}
+ L_p &= (d-1)\!\left\lfloor\frac{p + (d-1)}{d-1}\right\rfloor^{\!d-1} \in \bigl\{2,\; 8,\; 8,\; 18,\; 18,\; 32,\; 32\bigr\},\\
+ Z_{\mathrm{noble}}(p) &= \sum_{m=1}^p L_m \in \bigl\{2,\; 10,\; 18,\; 36,\; 54,\; 86,\; 118\bigr\}.
+ \end{aligned} \tag{2}
 $$
 
 ---
@@ -31,9 +31,9 @@ $$
 
 $$
 \begin{aligned}
-    M_{\mathrm{magic}}^{(\mathrm{low})}(k) &= \frac{k(k+1)(k+2)}{d} \in \bigl\{2,\; 8,\; 20\bigr\} &&(k = 1,2,3),\\
-    M_{\mathrm{magic}}^{(\mathrm{high})}(k) &= \frac{k\bigl(k^2 + d_{\mathrm{out}}(E)\bigr)}{d} \in \bigl\{28,\; 50,\; 82,\; 126\bigr\} &&(k = 4,5,6,7),
-  \end{aligned} \tag{3}
+ M_{\mathrm{magic}}^{(\mathrm{low})}(k) &= \frac{k(k+1)(k+2)}{d} \in \bigl\{2,\; 8,\; 20\bigr\} &&(k = 1,2,3),\\
+ M_{\mathrm{magic}}^{(\mathrm{high})}(k) &= \frac{k\bigl(k^2 + d_{\mathrm{out}}(E)\bigr)}{d} \in \bigl\{28,\; 50,\; 82,\; 126\bigr\} &&(k = 4,5,6,7),
+ \end{aligned} \tag{3}
 $$
 
 ---
@@ -50,10 +50,10 @@ $$
 
 $$
 \begin{aligned}
-    Z_{\max}^{\mathrm{stable}} &= (d-1)\Delta\varphi_{\mathrm{disc}} = 82,\qquad
-    N_{\max}^{\mathrm{stable}} = (d-1)N_{\mathrm{HB}} = 126,\\
-    A_{\max}^{\mathrm{stable}} &= Z_{\max}^{\mathrm{stable}} + N_{\max}^{\mathrm{stable}} = (d-1) N_{\mathrm{hier}} N_\varphi = 208
-  \end{aligned} \tag{5}
+ Z_{\max}^{\mathrm{stable}} &= (d-1)\Delta\varphi_{\mathrm{disc}} = 82,\qquad
+ N_{\max}^{\mathrm{stable}} = (d-1)N_{\mathrm{HB}} = 126,\\
+ A_{\max}^{\mathrm{stable}} &= Z_{\max}^{\mathrm{stable}} + N_{\max}^{\mathrm{stable}} = (d-1) N_{\mathrm{hier}} N_\varphi = 208
+ \end{aligned} \tag{5}
 $$
 
 ---
@@ -62,9 +62,9 @@ $$
 
 $$
 \begin{aligned}
-    \Delta Z_{\mathrm{rem}} &= Z_{\mathrm{point}}^{\mathrm{EM}} - Z_{\mathrm{noble}}(7) = 137 - 118 = 19\\
-    &= N_\varphi + |\square| =  N_{12} + d_{\mathrm{out}}(V) = \underbrace{2}_{C_0(V)} + \underbrace{14}_{C_3(\triangle)} + \underbrace{3}_{d(\square)}\ \text{элементов}:
-  \end{aligned} \tag{6}
+ \Delta Z_{\mathrm{rem}} &= Z_{\mathrm{point}}^{\mathrm{EM}} - Z_{\mathrm{noble}}(7) = 137 - 118 = 19\\
+ &= N_\varphi + |\square| =  N_{12} + d_{\mathrm{out}}(V) = \underbrace{2}_{C_0(V)} + \underbrace{14}_{C_3(\triangle)} + \underbrace{3}_{d(\square)}\ \text{элементов}:
+ \end{aligned} \tag{6}
 $$
 
 ---
@@ -81,9 +81,9 @@ $$
 
 $$
 \begin{aligned}
-    E(k-1 \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{in}}(x) =  N_{12} \,\bigl(k^d - (k-1)^d\bigr) = 12(3k^2 - 3k + 1),\\
-    E(k \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{same}}(x) = d_{\mathrm{in}}(\square)\, N_{12} \,k^2 = 48k^2.
-  \end{aligned} \tag{8}
+ E(k-1 \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{in}}(x) =  N_{12} \,\bigl(k^d - (k-1)^d\bigr) = 12(3k^2 - 3k + 1),\\
+ E(k \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{same}}(x) = d_{\mathrm{in}}(\square)\, N_{12} \,k^2 = 48k^2.
+ \end{aligned} \tag{8}
 $$
 
 ---
@@ -100,14 +100,14 @@ $$
 
 $$
 \begin{aligned}
-    D_{k,k} &= \sqrt{\frac{ N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k)}},\qquad
-    D_{k,k-1} = -\sqrt{\frac{ N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k-1)}},\\
-    \mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(Z) &=
-    \begin{pmatrix}
-      I - Z\alpha_{\mathrm{fs}}\,G_{\mathrm{FCC}} & D^\dagger \\
-      D & -I - Z\alpha_{\mathrm{fs}}\,\overline{G}_{\mathrm{FCC}}
-    \end{pmatrix}.
-  \end{aligned} \tag{10}
+ D_{k,k} &= \sqrt{\frac{ N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k)}},\qquad
+ D_{k,k-1} = -\sqrt{\frac{ N_{12} - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k-1)}},\\
+ \mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(Z) &=
+ \begin{pmatrix}
+ I - Z\alpha_{\mathrm{fs}}\,G_{\mathrm{FCC}} & D^\dagger \\
+ D & -I - Z\alpha_{\mathrm{fs}}\,\overline{G}_{\mathrm{FCC}}
+ \end{pmatrix}.
+ \end{aligned} \tag{10}
 $$
 
 ---
@@ -116,8 +116,8 @@ $$
 
 $$
 \cos\theta(m_{\mathrm{LP}})
-    = -\frac{1}{d} + m_{\mathrm{LP}}\,\delta_{\mathrm{pack}}
-    = -\frac{8 - m_{\mathrm{LP}}}{24}, \tag{11}
+ = -\frac{1}{d} + m_{\mathrm{LP}}\,\delta_{\mathrm{pack}}
+ = -\frac{8 - m_{\mathrm{LP}}}{24}, \tag{11}
 $$
 
 ---
@@ -128,9 +128,9 @@ $$
 
 $$
 r_{\mathrm{cov}}(Z)
-  = \left(d - \frac{2Z}{N_\varphi}\right) \kappa \,a_0
-  = \frac{39 - 2Z}{13}\, \kappa \,a_0,
-  \qquad Z\in\{4,5,6,7,8,9\}. \tag{12}
+ = \left(d - \frac{2Z}{N_\varphi}\right) \kappa \,a_0
+ = \frac{39 - 2Z}{13}\, \kappa \,a_0,
+ \qquad Z\in\{4,5,6,7,8,9\}. \tag{12}
 $$
 
 ---
@@ -139,7 +139,7 @@ $$
 
 $$
 r_{\mathrm{cov}}^{(b)}(Z) =  \kappa _{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
-  \qquad b\in\bigl\{1,\ \tfrac{3}{2},\ 2,\ 3\bigr\}. \tag{13}
+ \qquad b\in\bigl\{1,\ \tfrac{3}{2},\ 2,\ 3\bigr\}. \tag{13}
 $$
 
 ---
@@ -148,9 +148,9 @@ $$
 
 $$
 r_{\mathrm{cov}}^{(n=3)}(Z_3)
-  = r_{\mathrm{cov}}^{(n=2)}(Z_3- N_{\mathrm{hier}} ) + \frac{ N_{12} }{N_\varphi}\, \kappa \,a_0
-  = \frac{39 - 2(Z_3- N_{\mathrm{hier}} ) +  N_{12} }{N_\varphi}\, \kappa \,a_0,
-  \qquad Z_3\in\{14,15,16\}. \tag{14}
+ = r_{\mathrm{cov}}^{(n=2)}(Z_3- N_{\mathrm{hier}} ) + \frac{ N_{12} }{N_\varphi}\, \kappa \,a_0
+ = \frac{39 - 2(Z_3- N_{\mathrm{hier}} ) +  N_{12} }{N_\varphi}\, \kappa \,a_0,
+ \qquad Z_3\in\{14,15,16\}. \tag{14}
 $$
 
 ---
@@ -159,10 +159,10 @@ $$
 
 $$
 \frac{E_\pi(\text{Si}) / E_\sigma(\text{Si})}{E_\pi(\text{C}) / E_\sigma(\text{C})}
-    = \left(\frac{r_{\mathrm{cov}}^{(1)}(\text{C})}{r_{\mathrm{cov}}^{(1)}(\text{Si})}\right)^{\!2}
-    = \left(\frac{27}{39}\right)^{\!2}
-    = \left(\frac{9}{13}\right)^{\!2}
-    = \frac{81}{169} \approx 0{,}479 < \frac{1}{2}. \tag{15}
+ = \left(\frac{r_{\mathrm{cov}}^{(1)}(\text{C})}{r_{\mathrm{cov}}^{(1)}(\text{Si})}\right)^{\!2}
+ = \left(\frac{27}{39}\right)^{\!2}
+ = \left(\frac{9}{13}\right)^{\!2}
+ = \frac{81}{169} \approx 0{,}479 < \frac{1}{2}. \tag{15}
 $$
 
 ---
@@ -171,10 +171,10 @@ $$
 
 $$
 \frac{r_{\mathrm{cov}}^{(1)}(Z_1) + r_{\mathrm{cov}}^{(1)}(Z_2)}{r_{\mathrm{cov}}(\text{H})}
-  = \frac{78 - 2(Z_1 + Z_2)}{13}
-  = 6 - \frac{2(Z_1 + Z_2)}{13} \in \mathbb{Z}
-  \quad\Longleftrightarrow\quad
-  Z_1 + Z_2 = N_\varphi = 13. \tag{16}
+ = \frac{78 - 2(Z_1 + Z_2)}{13}
+ = 6 - \frac{2(Z_1 + Z_2)}{13} \in \mathbb{Z}
+ \quad\Longleftrightarrow\quad
+ Z_1 + Z_2 = N_\varphi = 13. \tag{16}
 $$
 
 ---
@@ -185,11 +185,11 @@ $$
 
 $$
 E_{\mathrm{HB}}
-  = \frac{D_0(\text{H}_2)}{ \kappa ^2 N_{\mathrm{shell}}(2)}
-  = \frac{BE_H}{d\, \kappa ^2 N_{\mathrm{shell}}(2)}
-  = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
-  \approx 0{,}2160\ \mathrm{эВ}
-  \approx 20{,}84\ \frac{\mathrm{кДж}}{\mathrm{моль}} \tag{17}
+ = \frac{D_0(\text{H}_2)}{ \kappa ^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{d\, \kappa ^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
+ \approx 0{,}2160\ \mathrm{эВ}
+ \approx 20{,}84\ \frac{\mathrm{кДж}}{\mathrm{моль}} \tag{17}
 $$
 
 ---
@@ -206,8 +206,8 @@ $$
 
 $$
 \frac{1}{\lfloor B_V \rfloor} = \frac{1}{9}
-    \;\le\; \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}}
-    \;\le\; \frac{d_{\mathrm{in}}(\square)}{d^3} = \frac{4}{27}. \tag{19}
+ \;\le\; \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}}
+ \;\le\; \frac{d_{\mathrm{in}}(\square)}{d^3} = \frac{4}{27}. \tag{19}
 $$
 
 ---
@@ -216,11 +216,11 @@ $$
 
 $$
 E_{\mathrm{soft}}^{(m)} \in \left\{
-      \frac{d-1}{d_{\mathrm{soft}}}\,E_{\mathrm{HB}},\quad
-      1\cdot E_{\mathrm{HB}},\quad
-      (d-1)\,E_{\mathrm{HB}}
-    \right\}
-    = \left\{\frac{2}{7},\ 1,\ 2\right\}E_{\mathrm{HB}}. \tag{20}
+ \frac{d-1}{d_{\mathrm{soft}}}\,E_{\mathrm{HB}},\quad
+ 1\cdot E_{\mathrm{HB}},\quad
+ (d-1)\,E_{\mathrm{HB}}
+ \right\}
+ = \left\{\frac{2}{7},\ 1,\ 2\right\}E_{\mathrm{HB}}. \tag{20}
 $$
 
 ---
@@ -229,16 +229,16 @@ $$
 
 $$
 \begin{aligned}
-    \mathrm{zSiliconCarbideCoreOp}(d) &= \mathrm{zCalciumOp}(d) = \mathrm{nuclearMagicLowOp}(d,d) = d_{\mathrm{in}}(\square)\cdot d_{\mathrm{out}}(E)(d),\\
-    \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSiliconOp}(d))]\bigr)
-    &= \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zAluminumOp}(d))]\bigr)
-    = \mathrm{zIronOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot N_\varphi(d),\\
-    \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zSiliconOp}(d))]\bigr)
-    &= \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSulfurOp}(d))]\bigr)
-    = \mathrm{zNickelOp}(d) = \mathrm{nuclearMagicHighOp}\bigl(d,d_{\mathrm{in}}(\square)\bigr),\\
-    \mathrm{zIronSulfideCoreOp}(d) &= \mathrm{zNickelSilicideCoreOp}(d) = \mathrm{zMagnesiteCarbonateMantleOp}(d)
-    = \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr).
-  \end{aligned} \tag{21}
+ \mathrm{zSiliconCarbideCoreOp}(d) &= \mathrm{zCalciumOp}(d) = \mathrm{nuclearMagicLowOp}(d,d) = d_{\mathrm{in}}(\square)\cdot d_{\mathrm{out}}(E)(d),\\
+ \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSiliconOp}(d))]\bigr)
+ &= \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zAluminumOp}(d))]\bigr)
+ = \mathrm{zIronOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot N_\varphi(d),\\
+ \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zSiliconOp}(d))]\bigr)
+ &= \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSulfurOp}(d))]\bigr)
+ = \mathrm{zNickelOp}(d) = \mathrm{nuclearMagicHighOp}\bigl(d,d_{\mathrm{in}}(\square)\bigr),\\
+ \mathrm{zIronSulfideCoreOp}(d) &= \mathrm{zNickelSilicideCoreOp}(d) = \mathrm{zMagnesiteCarbonateMantleOp}(d)
+ = \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr).
+ \end{aligned} \tag{21}
 $$
 
 ---
@@ -265,7 +265,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{24}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{24}
 $$
 
 ---
@@ -274,8 +274,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{25}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{25}
 $$
 
 ---
@@ -288,13 +288,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -302,7 +302,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{27}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{27}
 $$
 
 ---
@@ -335,7 +335,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{31}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{31}
 $$
 
 ---

@@ -8,10 +8,10 @@
 
 $$
 \begin{aligned}
-   B_V &= \frac{2\pi}{\ln 2} \approx 9{,}06472\ \mathrm{бит}
-  \quad\Longrightarrow\quad
-  \mathrm{mod\_bits} = \lfloor B_V \rfloor = 9\ \mathrm{бит},\\
-   N_{\mathrm{ring}} &= 2^{\mathrm{mod\_bits}} = 512.
+  B_V &= \frac{2\pi}{\ln 2} \approx 9{,}06472\ \mathrm{бит}
+ \quad\Longrightarrow\quad
+ \mathrm{mod\_bits} = \lfloor B_V \rfloor = 9\ \mathrm{бит},\\
+  N_{\mathrm{ring}} &= 2^{\mathrm{mod\_bits}} = 512.
 \end{aligned} \tag{1}
 $$
 
@@ -57,16 +57,16 @@ $$
 
 $$
 T_{\mathrm{cascade}} =
-    \begin{pmatrix}
-      1 & 4 & 2 & 0 \\
-      0 & 2 & 2 & 1 \\
-      0 & 0 & 4 & 0 \\
-      0 & 0 & 0 & 3
-    \end{pmatrix},
-    \qquad
-    \mathrm{diag}\bigl(24\,T_{\mathrm{cascade}}^{-1}\bigr)
-    = \bigl(24,\; 12,\; 6,\; 8\bigr)
-    = \bigl(|E|,\; |V|,\; |\square|,\; |\triangle|\bigr). \tag{6}
+ \begin{pmatrix}
+ 1 & 4 & 2 & 0 \\
+ 0 & 2 & 2 & 1 \\
+ 0 & 0 & 4 & 0 \\
+ 0 & 0 & 0 & 3
+ \end{pmatrix},
+ \qquad
+ \mathrm{diag}\bigl(24\,T_{\mathrm{cascade}}^{-1}\bigr)
+ = \bigl(24,\; 12,\; 6,\; 8\bigr)
+ = \bigl(|E|,\; |V|,\; |\square|,\; |\triangle|\bigr). \tag{6}
 $$
 
 ---
@@ -75,22 +75,22 @@ $$
 
 $$
 N_{\mathrm{nil}} =
-    \begin{pmatrix}
-      0 & 2 & 1/2 & 0 \\
-      0 & 0 & 1/2 & 1/3 \\
-      0 & 0 & 0 & 0 \\
-      0 & 0 & 0 & 0
-    \end{pmatrix},
-    \qquad
-    N_{\mathrm{nil}}^2 =
-    \begin{pmatrix}
-      0 & 0 & 1 & 2/3 \\
-      0 & 0 & 0 & 0 \\
-      0 & 0 & 0 & 0 \\
-      0 & 0 & 0 & 0
-    \end{pmatrix},
-    \qquad
-    N_{\mathrm{nil}}^d = N_{\mathrm{nil}}^3 \equiv 0. \tag{7}
+ \begin{pmatrix}
+ 0 & 2 & 1/2 & 0 \\
+ 0 & 0 & 1/2 & 1/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 0 & 0 & 1 & 2/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^d = N_{\mathrm{nil}}^3 \equiv 0. \tag{7}
 $$
 
 ---
@@ -99,21 +99,21 @@ $$
 
 $$
 \begin{aligned}
-    M_{\mathrm{chan}}^{+m} &= I_4 + m\,N_{\mathrm{nil}} + \binom{m}{2} N_{\mathrm{nil}}^2 =
-    \begin{pmatrix}
-      1 & 2m & \frac{m^2}{2} & \frac{m(m-1)}{3} \\
-      0 & 1 & \frac{m}{2} & \frac{m}{3} \\
-      0 & 0 & 1 & 0 \\
-      0 & 0 & 0 & 1
-    \end{pmatrix},\\
-    M_{\mathrm{chan}}^{-m} &= I_4 - m\,N_{\mathrm{nil}} + \binom{m+1}{2} N_{\mathrm{nil}}^2 =
-    \begin{pmatrix}
-      1 & -2m & \frac{m^2}{2} & \frac{m(m+1)}{3} \\
-      0 & 1 & -\frac{m}{2} & -\frac{m}{3} \\
-      0 & 0 & 1 & 0 \\
-      0 & 0 & 0 & 1
-    \end{pmatrix}.
-  \end{aligned} \tag{8}
+ M_{\mathrm{chan}}^{+m} &= I_4 + m\,N_{\mathrm{nil}} + \binom{m}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & 2m & \frac{m^2}{2} & \frac{m(m-1)}{3} \\
+ 0 & 1 & \frac{m}{2} & \frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix},\\
+ M_{\mathrm{chan}}^{-m} &= I_4 - m\,N_{\mathrm{nil}} + \binom{m+1}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & -2m & \frac{m^2}{2} & \frac{m(m+1)}{3} \\
+ 0 & 1 & -\frac{m}{2} & -\frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix}.
+ \end{aligned} \tag{8}
 $$
 
 ---
@@ -122,9 +122,9 @@ $$
 
 $$
 \begin{aligned}
-    \mathbf{n}_k &= \mathbf{n}_1\,M_{\mathrm{chan}}^{\,k-1} = \bigl(12,\; 24m,\; 6m^2,\; 4m(m-1)\bigr),\\
-    N_{\mathrm{shell}}(k) &= 12 + 24m + 6m^2 + 4m(m-1) = 10(m+1)^2 + 2 = 10k^2 + 2,
-  \end{aligned} \tag{9}
+ \mathbf{n}_k &= \mathbf{n}_1\,M_{\mathrm{chan}}^{\,k-1} = \bigl(12,\; 24m,\; 6m^2,\; 4m(m-1)\bigr),\\
+ N_{\mathrm{shell}}(k) &= 12 + 24m + 6m^2 + 4m(m-1) = 10(m+1)^2 + 2 = 10k^2 + 2,
+ \end{aligned} \tag{9}
 $$
 
 ---
@@ -141,10 +141,10 @@ $$
 
 $$
 \begin{aligned}
-    \gamma(f) &= \frac{f + (d-1)}{f} \in \left\{\frac{5}{3},\; \frac{7}{5},\; \frac{4}{3},\; \frac{9}{7}\right\},\\
-    \mathrm{Pr}(\gamma) &= \frac{d_{\mathrm{in}}(\square)\,\gamma}{\mathrm{mod\_bits}\,\gamma - d_{\mathrm{out}}(E)} = \frac{4\gamma}{9\gamma - 5}
-    \in \left\{\frac{d-1}{d} = \frac{2}{3},\; \frac{2d_{\mathrm{out}}(V)}{N_\varphi + |\square|} = \frac{14}{19},\; \frac{2 N_{\mathrm{hier}} }{N_{\mathrm{shell}}(2)/2} = \frac{16}{21}\right\},
-  \end{aligned} \tag{11}
+ \gamma(f) &= \frac{f + (d-1)}{f} \in \left\{\frac{5}{3},\; \frac{7}{5},\; \frac{4}{3},\; \frac{9}{7}\right\},\\
+ \mathrm{Pr}(\gamma) &= \frac{d_{\mathrm{in}}(\square)\,\gamma}{\mathrm{mod\_bits}\,\gamma - d_{\mathrm{out}}(E)} = \frac{4\gamma}{9\gamma - 5}
+ \in \left\{\frac{d-1}{d} = \frac{2}{3},\; \frac{2d_{\mathrm{out}}(V)}{N_\varphi + |\square|} = \frac{14}{19},\; \frac{2 N_{\mathrm{hier}} }{N_{\mathrm{shell}}(2)/2} = \frac{16}{21}\right\},
+ \end{aligned} \tag{11}
 $$
 
 ---
@@ -153,9 +153,9 @@ $$
 
 $$
 \begin{aligned}
-    N_{\mathrm{deadband}} &= 2\Delta\varphi_{\mathrm{disc}} - 1 = 2\times 41 - 1 = 81 = 3^4 = d^{\,d_{\mathrm{in}}(\square)},\\
-    N_{\mathrm{active}} &=  N_{\mathrm{ring}} - N_{\mathrm{deadband}} = 512 - 81 = 431.
-  \end{aligned} \tag{12}
+ N_{\mathrm{deadband}} &= 2\Delta\varphi_{\mathrm{disc}} - 1 = 2\times 41 - 1 = 81 = 3^4 = d^{\,d_{\mathrm{in}}(\square)},\\
+ N_{\mathrm{active}} &=  N_{\mathrm{ring}} - N_{\mathrm{deadband}} = 512 - 81 = 431.
+ \end{aligned} \tag{12}
 $$
 
 ---
@@ -164,7 +164,7 @@ $$
 
 $$
 Z_{\mathrm{next}}(x) = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) + \delta Z_{\mathrm{Pauli}}(x)
-    = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) - 2Z_{\mathrm{curr}}(x) \equiv -Z_{\mathrm{past}}(x). \tag{13}
+ = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) - 2Z_{\mathrm{curr}}(x) \equiv -Z_{\mathrm{past}}(x). \tag{13}
 $$
 
 ---
@@ -173,7 +173,7 @@ $$
 
 $$
 \nu_{\mathrm{FQHE}} = \frac{p}{2p+1} \in \left\{\frac{d_{\mathrm{in}}(V)}{d},\; \frac{d-1}{d_{\mathrm{out}}(E)},\; \frac{d}{d_{\mathrm{out}}(V)}\right\}
-    = \left\{\frac{1}{3},\; \frac{2}{5},\; \frac{3}{7}\right\}. \tag{14}
+ = \left\{\frac{1}{3},\; \frac{2}{5},\; \frac{3}{7}\right\}. \tag{14}
 $$
 
 ---
@@ -208,7 +208,7 @@ $$
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
-  + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{18}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{18}
 $$
 
 ---
@@ -217,8 +217,8 @@ $$
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
-  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
-  + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{19}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{19}
 $$
 
 ---
@@ -231,13 +231,13 @@ $$
 
 *где:*
 
-- $\hbar$ — приведённая постоянная Планка `[Дж·с]`
+-   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
-- $m_e$ — масса покоя электрона `[кг]`
+-   $m_e$ — масса покоя электрона `[кг]`
 
-- $c$ — скорость света в вакууме `[м/с]`
+-   $c$ — скорость света в вакууме `[м/с]`
 
-- $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
+-   $\alpha_{\mathrm{fs}}$ — постоянная тонкой структуры `[1, безразм.]`
 
 ---
 
@@ -245,7 +245,7 @@ $$
 
 $$
 \frac{u(\tau)}{\tau}
-  \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{21}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{21}
 $$
 
 ---
@@ -278,7 +278,7 @@ $$
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
-  \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{25}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{25}
 $$
 
 ---
