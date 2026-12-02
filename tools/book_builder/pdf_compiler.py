@@ -43,7 +43,8 @@ def build_volume_pdf(book: BookVolume, env: dict[str, str], force: bool = False)
         return
 
     job_name = Path(book.pdf_name).stem + "__build"
-    for _pass_num in (1, 2):
+    biber_bin = shutil.which("biber", path=env.get("PATH"))
+    for pass_num in (1, 2):
         subprocess.run(
             [
                 xelatex_bin,
@@ -59,6 +60,14 @@ def build_volume_pdf(book: BookVolume, env: dict[str, str], force: bool = False)
             check=True,
             stdout=subprocess.DEVNULL,
         )
+        if pass_num == 1 and biber_bin:
+            subprocess.run(
+                [biber_bin, f"--input-directory={work_dir}", f"--output-directory={work_dir}", job_name],
+                cwd=str(src_dir),
+                env=env,
+                check=False,
+                stdout=subprocess.DEVNULL,
+            )
     built_pdf = work_dir / f"{job_name}.pdf"
     shutil.copy2(built_pdf, out_pdf)
     print(f"Built PDF: {out_pdf} ({out_pdf.stat().st_size} bytes)")

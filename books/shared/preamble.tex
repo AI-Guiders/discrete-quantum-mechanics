@@ -163,12 +163,26 @@
 
 \renewcommand{\proofname}{Доказательство}
 
-% --- Leanblueprint macros (formatted as a neat footnote in PDF print mode; active in plasTeX web blueprint) ---
+% --- Leanblueprint macros (formatted as clickable file links in PDF footnote; active in plasTeX web blueprint) ---
+\IfFileExists{glossary/lean-links.tex}{\input{glossary/lean-links.tex}}{}
+\newcommand{\FormatOneLeanDecl}[1]{%
+  \StrGobbleLeft{#1}{0}[\leantok]%
+  \ifcsdef{LeanDeclHref@\leantok}{%
+    \csuse{LeanDeclHref@\leantok}%
+  }{%
+    \StrSubstitute{\leantok}{_}{\_\allowbreak}[\leanpretty]%
+    \href{https://github.com/AI-Guiders/dqm-lean/blob/main}{\texttt{\leanpretty}}%
+  }%
+}
 \newcommand{\lean}[1]{%
   \begingroup
-  \StrSubstitute{#1}{_}{\_\allowbreak}[\leanpretty]%
-  \StrSubstitute{\leanpretty}{,}{, \allowbreak}[\leanpretty]%
-  \footnote{\scriptsize\textbf{Формальная верификация в Lean~4:} \texttt{\leanpretty}.}%
+  \footnote{\scriptsize\textbf{Формальная верификация в Lean~4:}
+    \def\leansep{}%
+    \foreach \leandecl in {#1} {%
+      \leansep\FormatOneLeanDecl{\leandecl}%
+      \gdef\leansep{, \allowbreak}%
+    }.%
+  }%
   \endgroup
 }
 \providecommand{\discussion}[1]{}

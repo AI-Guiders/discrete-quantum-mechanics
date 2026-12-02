@@ -6364,5 +6364,94 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "оператор Гамильтона": {
+    "query": "оператор Гамильтона",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q4335215",
+    "label_ru": "Оператор Гамильтона",
+    "label_en": "",
+    "aliases_ru": [
+      "Гамильтона оператор"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Белла — Файна": {
+    "query": "Белла — Файна",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "Bella (Q792453)",
+      "Bella (Q52533)",
+      "Белла",
+      "Белладонна",
+      "Faina (Q988788)"
+    ]
+  },
+  "факторизация Белла — Файна": {
+    "query": "факторизация Белла — Файна",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "factorization (Q188804)",
+      "integer factorization (Q4846249)",
+      "Факторизация",
+      "Факторизация целых чисел",
+      "Bella (Q792453)"
+    ]
+  },
+  "теорема Белла": {
+    "query": "теорема Белла",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q388525",
+    "label_ru": "неравенства Белла",
+    "label_en": "Bell's theorem",
+    "aliases_ru": [
+      "теорема Белла"
+    ],
+    "aliases_en": [
+      "Bell inequalities",
+      "Bell inequality",
+      "Bell theorem",
+      "Bell's inequality"
+    ],
+    "mathworld_id": "",
+    "eom_id": "Bell_inequalities",
+    "proofwiki_id": "",
+    "nlab_id": "Bell's theorem",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

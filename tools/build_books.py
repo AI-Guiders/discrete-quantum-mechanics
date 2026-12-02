@@ -14,7 +14,7 @@ import os
 from book_builder.blueprint_compiler import build_volume_blueprint
 from book_builder.catalog import BOOKS, LEAN_ROOT
 from book_builder.latex_normalizer import load_gls_map
-from book_builder.lean_index import build_lean_decl_index
+from book_builder.lean_index import build_lean_decl_index, write_lean_links_tex
 from book_builder.pdf_compiler import build_volume_pdf
 
 
@@ -36,6 +36,7 @@ def main(argv: list[str] | None = None) -> int:
     env["PATH"] = os.pathsep.join(extra_paths + [env.get("PATH", "")])
 
     lean_index = build_lean_decl_index()
+    write_lean_links_tex(lean_index)
     gls_map = load_gls_map()
     print(
         f"Indexed {len(lean_index)} Lean 4 declarations & modules from {LEAN_ROOT} and {len(gls_map)} glossary symbols."
