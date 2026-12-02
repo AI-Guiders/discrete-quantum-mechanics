@@ -5,11 +5,12 @@
 \section{Опережение кулоновского разлёта в 12-лучевом концентраторе и баллистический волновод Гейзенберга}
 \label{sec:applied-c0-overdrive-and-waveguide}
 
-В теоремах \texttt{c0\_superluminal\_link\_applications\_and\_lossless\_ballistic\_transmission\_operator} и \texttt{encapsulated\_automaton\_input\_output\_theorem} (\texttt{lean/MtCarrier/UnifiedOperators.lean}, разделы~20 и~27) доказана двойственность двух противоположных режимов работы оболочки кубооктаэдра $O_2(d)=\mathrm{cubicOrbit3D}(d-1)$:
+В модуле \texttt{lean/MtCarrier/UnifiedOperators.lean} (разделы~20 и~27) доказана двойственность двух противоположных режимов работы оболочки кубооктаэдра $O_2(d)=\mathrm{cubicOrbit3D}(d-1)$:
 
-\begin{theorem}[Операторный закон опережения кулоновского разлёта тактовой скоростью $\caSignalSpeed$ и баллистической передачи энергии и информации без потерь]
+\begin{theorem}[Опережение кулоновского разлёта скоростью $\caSignalSpeed$ и баллистический волновод]
 \label{thm:applied-c0-and-lossless-waveguide}
-Для любого $d\in\mathbb{N}$ операторный закон Каталана $\mathrm{CatalanLaw}(P,d)$ эквивалентен системе следующих точных операторных свойств:
+\lean{c0_superluminal_link_applications_and_lossless_ballistic_transmission_operator, encapsulated_automaton_input_output_theorem}
+Для любого $d\in\mathbb{N}$ условие $1+2^d=d^2$ ($\mathrm{CatalanLaw}(P,d)$) эквивалентно системе следующих точных операторных свойств:
 \begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
 \item \textbf{Опережение электромагнитного разлёта тактовой скоростью звена $\caSignalSpeed$ в 12-лучевом кубооктаэдре и гидродинамические пределы:}
   квадрат отношения тактовой скорости звена $\caSignalSpeed$ на $\Mlayer$-слое к скорости электромагнитного фронта $\speedC$ на $\Tlayer$-слое вдоль каждого из $|N(d)|$ векторов $e\in O_2(d)$ строго превышает единицу вакуума:

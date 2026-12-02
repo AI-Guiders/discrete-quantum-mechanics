@@ -6,8 +6,9 @@
 
 \section{Киральный выпрямитель (храповик $-1$ тик) на целочисленном делении вниз \texttt{Int.fdiv}}
 \label{sec:applied-chiral-ratchet}
+\lean{iv263_flat_domain_wall_asymmetry_t0, ablation_tdiv_destroys_domain_wall_chiral_asymmetry, plaquette_flux_eq_512_mul_winding, plaquette_winding_zero_of_principal, shared_edge_charge_conservation, instrument_convolution_faraday_law_exact}
 
-В теореме \texttt{iv263\_flat\_domain\_wall\_asymmetry\_t0} и теореме-абляции \texttt{ablation\_\allowbreak tdiv\_\allowbreak destroys\_\allowbreak domain\_\allowbreak wall\_\allowbreak chiral\_\allowbreak asymmetry} (\texttt{WorldTrajectory.lean}) доказано фундаментальное свойство целочисленного деления с остатком вниз $\lfloor u / D\rfloor$:
+В модуле \texttt{WorldTrajectory.lean} доказано фундаментальное свойство целочисленного деления с остатком вниз $\lfloor u / D\rfloor$:
 для любого положительного числителя $u > 0$, не кратного знаменателю $D > 0$ ($u \bmod D \ne 0$), выполняется точное тождество
 \begin{equation}
 \label{eq:applied-floor-ratchet}
@@ -21,10 +22,10 @@
 \section{Топологический аккумулятор и квантованный сброс \texorpdfstring{$512$}{512} тиков при рекомбинации вихревых петель}
 \label{sec:applied-topological-battery}
 
-По теореме~\bcref{thm:discrete-maxwell-sourceless} (\texttt{plaquette\_\allowbreak flux\_\allowbreak eq\_\allowbreak 512\_\allowbreak mul\_\allowbreak winding} в \texttt{HolonomyMaxwell.lean}) каждый элементарный вихревой плакет $n_f = \pm 1$ удерживает в своей границе строго квантованную циркуляцию реберной связности:
+По теореме~\bcref{thm:discrete-maxwell-sourceless} (\texttt{HolonomyMaxwell.lean}) каждый элементарный вихревой плакет $n_f = \pm 1$ удерживает в своей границе строго квантованную циркуляцию реберной связности:
 \begin{equation}
 \label{eq:applied-plaquette-512-storage}
   B_f \;=\; (d_1 A)_f \;=\; A_{01} + A_{12} + A_{23} + A_{30} \;=\; 512\,n_f.
 \end{equation}
-Пока все четыре ребра плакета находятся вдали от разреза Паули $|A_e| = 256$, целочисленный заряд $n_f \in \mathbb{Z}$ топологически защищён: никакие малые возмущения $|A_e| < 256$ не могут изменить $n_f$ (\texttt{plaquette\_\allowbreak winding\_\allowbreak zero\_\allowbreak of\_\allowbreak principal}).
-При управляемом сведении двух противоположно ориентированных плакетов $(n_{f_+}=+1,\ n_{f_-}=-1)$ на общее ребро~$e_{\mathrm{shared}}$ и подаче импульса, переводящего $A_{e_{\mathrm{shared}}}$ обратно через порог $\pm 256$ ($\Delta k_{e_{\mathrm{shared}}} = \pm 1$), пара аннигилирует ($(+1,-1)\to(0,0)$ по теореме \texttt{shared\_edge\_charge\_conservation}), высвобождая запасённую фазовую циркуляцию $512$ тиков напрямую в направленный импульс электрического поля $E_e = -\Delta_t A_e - (d_0\Phi)_e$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak faraday\_\allowbreak law\_\allowbreak exact}).
+Пока все четыре ребра плакета находятся вдали от разреза Паули $|A_e| = 256$, целочисленный заряд $n_f \in \mathbb{Z}$ топологически защищён: никакие малые возмущения $|A_e| < 256$ не могут изменить $n_f$.
+При управляемом сведении двух противоположно ориентированных плакетов $(n_{f_+}=+1,\ n_{f_-}=-1)$ на общее ребро~$e_{\mathrm{shared}}$ и подаче импульса, переводящего $A_{e_{\mathrm{shared}}}$ обратно через порог $\pm 256$ ($\Delta k_{e_{\mathrm{shared}}} = \pm 1$), пара аннигилирует ($(+1,-1)\to(0,0)$), высвобождая запасённую фазовую циркуляцию $512$ тиков напрямую в направленный импульс электрического поля $E_e = -\Delta_t A_e - (d_0\Phi)_e$.

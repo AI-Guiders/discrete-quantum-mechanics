@@ -20,23 +20,24 @@
 
 Ключевое свойство корневой решётки $D_3 = \{(z,y,x)\in\mathbb{Z}^3 : (z+y+x)\bmod 2 = 0\}$ и её первой координационной оболочки~$O_2$ состоит в том, что под действием биномиального оператора макроприбора~$\mathcal{B}_N$ (усреднения по путям длины $2N$ на~$O_2$) тензорная структура операторов переноса и волнового оператора остаётся инвариантной на любом масштабе $L = N\,dh$.
 
-\begin{theorem}[Масштабная инвариантность изотропного лапласиана $\Delta_{O_2(L)}$ и четырёхканального измерения $\mathcal{M}(x,t,N)$]
+\begin{theorem}[Масштабная инвариантность лапласиана $\Delta_{O_2(L)}$ и четырёхканального измерения]
 \label{thm:applied-scale-invariance}
+\lean{cuboctahedron_second_moment_isotropy_tensor, laplacian_O2_exact_on_quadratic_polynomial, instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact}
 Пусть $O_2(L) := L\cdot O_2 = \{L\,e : e\in O_2\}$ --- масштабированная кубооктаэдральная оболочка с шагом $L = N\,dh$ ($N\ge 1$). Тогда на любом масштабе~$L$ выполняются три точных операторных свойства (\texttt{UnifiedOperators.lean}):
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Инвариантность тензора второго момента и ППН-тензора (\texttt{cuboctahedron\_\allowbreak second\_\allowbreak moment\_\allowbreak isotropy\_\allowbreak tensor}):}
-  для всех $e\in O_2(L)$ квадрат длины ребра равен $\|e\|_2^2 = 2L^2$, матрица вторых моментов строго диагональна и изотропна:
+  для всех $\mathbf{e}\in O_2(L)$ квадрат длины ребра равен $\|\mathbf{e}\|_2^2 = 2L^2$, а матрица вторых моментов $E_L^{\mathsf{T}}E_L$ строго скалярна и изотропна:
   \begin{equation}
   \label{eq:applied-second-moment-L}
-    \sum_{e\in O_2(L)} e_i\,e_j \;=\; 8L^2\,\delta_{ij} \;=\; |\triangle(3)|\,L^2\,\delta_{ij},
+    E_L^{\mathsf{T}}E_L \;=\; \sum_{\mathbf{e}\in O_2(L)} \mathbf{e}\,\mathbf{e}^{\mathsf{T}} \;=\; 8L^2\,I_3 \;=\; |\triangle(3)|\,L^2\,I_3,
     \qquad
-    \sum_{e\in O_2(L)} \frac{e_i\,e_j}{\|e\|_2^2} \;=\; 4\,\delta_{ij} \;=\; d_{\mathrm{in}}(\square)\,\delta_{ij},
+    \sum_{\mathbf{e}\in O_2(L)} \frac{\mathbf{e}\,\mathbf{e}^{\mathsf{T}}}{\|\mathbf{e}\|_2^2} \;=\; 4\,I_3 \;=\; d_{\mathrm{in}}(\square)\,I_3,
   \end{equation}
   а дискретный лапласиан $(\Delta_{O_2(L)} f)(x) = \sum_{e\in O_2(L)}(f(x+e)-f(x))$ на любом трёхмерном квадратичном поле $f(z,y,x) = ax^2+by^2+cz^2+dxy+exz+gyz+px+qy+rz+u$ тождественно аннулирует все перекрёстные члены $xy,xz,yz$ и возвращает $8L^2(a+b+c)$ (\texttt{laplacian\_\allowbreak O2\_\allowbreak exact\_\allowbreak on\_\allowbreak quadratic\_\allowbreak polynomial}).
 \item \textbf{Точное сохранение калибровочных и топологических законов на любом окне прибора $N\ge 1$ (\texttt{HolonomyMaxwell.lean}):}
   под действием биномиального окна прибора $\mathcal{B}_N$ квантование плакетного потока $(d_1\mathcal{B}_N[A])_f = 512\,\mathcal{B}_N[n_f]$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak plaquette\_\allowbreak flux\_\allowbreak exact}), закон отсутствия изолированных монополей $\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f] \equiv 0$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak gauss\_\allowbreak monopole\_\allowbreak free\_\allowbreak exact}) и закон индукции Фарадея $\Delta_t B_f^{(N)} + (d_1 E^{(N)})_f \equiv 0$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak faraday\_\allowbreak law\_\allowbreak exact}) выполняются с нулевой погрешностью при любом конечном~$N\ge 1$.
 \item \textbf{Иерархия физических реализаций кубооктаэдра $O_2(L)$:}
-  поскольку свободная энергия Гинзбурга--Ландау--Бома достигает минимума на изотропной оболочке~\eqref{eq:applied-second-moment-L}, одна и та же $12$-вершинная геометрия~$O_2(L)$ реализуется на четырёх макроскопических этажах:
+  поскольку функционал свободной энергии Гинзбурга--Ландау и квантовый потенциал Бома достигают минимума на изотропной оболочке~\eqref{eq:applied-second-moment-L}, одна и та же $12$-вершинная геометрия~$O_2(L)$ реализуется на четырёх макроскопических этажах:
   \begin{itemize}[nosep,leftmargin=*]
   \item \emph{Кристаллический этаж ($L \sim 2{,}5\text{--}4\ \text{\AA}$, $N\sim 10^{25}$):} атомные ГЦК-решётки переходных и благородных металлов ($\mathrm{Ni},\ \mathrm{Pd},\ \mathrm{Pt},\ \mathrm{Cu},\ \mathrm{Ag},\ \mathrm{Au},\ \mathrm{Al},\ \gamma\text{-}\mathrm{Fe}$), в которых каждый узел окружён $12$ ближайшими соседями по вершинам кубооктаэдра;
   \item \emph{Мезоскопический и кавитационный этаж ($L \sim 1\ \text{мкм}\text{--}1\ \text{мм}$, $N\sim 10^{29}\text{--}10^{32}$):} стоячие акустические и плазмонные моды в сферических и додекаэдральных микрополостях;

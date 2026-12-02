@@ -19,8 +19,9 @@
   \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) &\;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}.
 \end{align}
 
-\begin{theorem}[Аналитические теоремы химической кинетики, переходного состояния $|A^\ddagger|=128$, селективности Вудворда--Хоффмана и катализа на кубооктаэдре~$O_2$]
+\begin{theorem}[Химическая кинетика, переходное состояние $|A^\ddagger|=128$ и катализ на $O_2$]
 \label{thm:applied-chemical-reactions-and-catalysis}
+\lean{catalan_lock_iff_d3, chemical_bond_holonomy_conservation_and_saddle_128, hess_law_and_catalytic_cycle_zero_enthalpy, woodward_hoffmann_and_valence_123_stability_from_d3, catalytic_reaction_gate_opening_on_cuboctahedron}
 Все четыре операторных свойства химической реакции выводятся по цепочке из теоремы Каталана \texttt{catalan\_\allowbreak lock\_\allowbreak iff\_\allowbreak d3} без единого параметра, без условных ветвлений \texttt{if}, без локальных связок \texttt{let} и без аксиомы выбора \texttt{Classical.choice} (\texttt{UnifiedOperators.lean}):
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Сохранение бюджета связи и седловая точка переходного состояния $|A^\ddagger| = Q_\square(d) = 128$ (\texttt{chemical\_\allowbreak bond\_\allowbreak holonomy\_\allowbreak conservation\_\allowbreak and\_\allowbreak saddle\_\allowbreak 128}):}
