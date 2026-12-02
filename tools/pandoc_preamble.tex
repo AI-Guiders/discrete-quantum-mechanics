@@ -39,3 +39,11 @@
 \input{glossary/notation-entries.tex}
 \input{glossary/notation-macros.tex}
 \newcommand{\PlanckCell}{\caPlanckCell}
+
+% Поддержка единого каталога формул и экспликации величин («где: ... [размерность]»)
+\newcommand{\whereitem}[3]{\item $#1$ --- #2~\texttt{[#3]}}
+\newcommand{\wherelegend}[1]{\begin{formulawhere}\begin{itemize}#1\end{itemize}\end{formulawhere}}
+\newcommand{\newformulaentry}[5]{}
+\newcommand{\useformula}[1]{}
+\newcommand{\useformulashort}[1]{}
+\newcommand{\printformulaindex}{}

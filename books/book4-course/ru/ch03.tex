@@ -47,10 +47,11 @@
     \mathcal{E}_3(\varphi + 256) + \mathcal{E}_3(\varphi) \;\equiv\; (0, 0) \qquad \forall\,\varphi\in\mathbb{Z}_{512}.
   \]
 \item \textbf{Универсальный постоянный разностный Вронскиан $\mathcal{W}_3(\varphi)\equiv 128$:}
-  вычислим дискретный вронскиан $\mathcal{W}_3(\varphi) = \mathcal{C}_3(\varphi)\mathcal{S}_3(\varphi+1) - \mathcal{S}_3(\varphi)\mathcal{C}_3(\varphi+1) = \langle i\mathcal{E}_3(\varphi),\Delta\mathcal{E}_3(\varphi)\rangle$. Внутри первого квадранта ($\mathcal{C}=128-m_7$, $\mathcal{S}=m_7$):
+  вычислим матричный дискретный вронскиан. Внутри первого квадранта ($\mathcal{C}=128-m_7$, $\mathcal{S}=m_7$):
   \[
-    (128 - m_7)(m_7 + 1) - m_7(128 - m_7 - 1)
-    \;=\; 128m_7 + 128 - m_7^2 - m_7 - 128m_7 + m_7^2 + m_7
+    \mathcal{W}_3(\varphi)
+    \;=\; \det\bigl[\mathbf{u}_3(\varphi),\,\mathbf{u}_3(\varphi+1)\bigr]
+    \;=\; (128 - m_7)(m_7 + 1) - m_7(128 - m_7 - 1)
     \;\equiv\; \mathbf{128}!
   \]
   Во всех $512$~точках кольца (включая все 4 угла ромба!) симплектическая площадь одного шага ротатора \textbf{строго постоянна и равна $\mathcal{W}_3(\varphi) \equiv 128 = Q_\square(3)$}, а её интеграл по всему кольцу равен $512 \times 128 = 65\,536$!

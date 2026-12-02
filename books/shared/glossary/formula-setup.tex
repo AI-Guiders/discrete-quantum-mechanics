@@ -1,0 +1,107 @@
+% Единый SSOT-каталог и указатель формул («Индекс -> Формула -> Легенда с размерностями»)
+% Сквозная нумерация формул по всему тому: (1), (2), (3), ...
+\ifdefined\counterwithout
+  \counterwithout{equation}{chapter}
+\fi
+
+% Элемент экспликации («где:») с единицей измерения / размерностью
+\newcommand{\whereitem}[3]{%
+  \item $#1$ --- #2~\texttt{[#3]}%
+}
+
+% Блок экспликации под выключной формулой
+\newcommand{\wherelegend}[1]{%
+  \par\nopagebreak\vspace{0.25em}%
+  \noindent\emph{\foreignlanguage{russian}{где:}}%
+  \begin{itemize}[nosep,leftmargin=1.8em,label={\textbullet}]
+    #1
+  \end{itemize}%
+  \vspace{0.35em}%
+}
+
+% Регистрация паспортной формулы в едином каталоге:
+% #1 = id (ключ формулы, метка будет eq:#1)
+% #2 = sort key
+% #3 = название формулы
+% #4 = тело уравнения (LaTeX math)
+% #5 = список \whereitem{символ}{смысл}{размерность}
+\makeatletter
+\newcommand{\newformulaentry}[5]{%
+  \expandafter\gdef\csname FormulaTitle@#1\endcsname{#3}%
+  \expandafter\gdef\csname FormulaEq@#1\endcsname{#4}%
+  \expandafter\gdef\csname FormulaWhere@#1\endcsname{#5}%
+  \newglossaryentry{form:#1}{%
+    type=formulas,
+    sort={#2},
+    name={\eqref{eq:#1}},
+    description={%
+      \textbf{#3}\par\nopagebreak
+      \vspace{0.2em}%
+      $\displaystyle #4$\par\nopagebreak
+      \vspace{0.2em}%
+      \emph{где:}%
+      \begin{itemize}[nosep,leftmargin=1.5em,label={\textbullet}]
+        #5
+      \end{itemize}%
+    }%
+  }%
+}
+
+% Вызов формулы в главе вместе с её экспликацией «где:»
+\newcommand{\useformula}[1]{%
+  \glsadd{form:#1}%
+  \begin{equation}\label{eq:#1}
+    \csname FormulaEq@#1\endcsname
+  \end{equation}%
+  \wherelegend{\csname FormulaWhere@#1\endcsname}%
+}
+
+% Короткий вызов формулы в главе без повтора легенды
+\newcommand{\useformulashort}[1]{%
+  \glsadd{form:#1}%
+  \begin{equation}\label{eq:#1}
+    \csname FormulaEq@#1\endcsname
+  \end{equation}%
+}
+\makeatother
+
+% Табличный стиль сводного Указателя формул («Индекс -> Формула и легенда -> Стр.»)
+\newcommand{\formulalongtablecols}{@{}p{0.12\linewidth}p{0.76\linewidth}p{0.08\linewidth}@{}}
+\newcommand{\formulatablehead}{%
+  \toprule
+  \foreignlanguage{russian}{Индекс} &
+  \foreignlanguage{russian}{Формула и экспликация величин (где: символ --- смысл [размерность])} &
+  \foreignlanguage{russian}{Стр.} \\
+  \midrule
+}
+
+\newglossarystyle{formulalong}{%
+  \renewenvironment{theglossary}{%
+    \small
+    \setlength{\tabcolsep}{5pt}%
+    \renewcommand{\arraystretch}{1.25}%
+    \begin{longtable}{\formulalongtablecols}%
+    \formulatablehead
+    \endfirsthead
+    \formulatablehead
+    \endhead
+    \bottomrule
+    \endfoot
+  }{%
+    \end{longtable}%
+  }%
+  \renewcommand*{\glossaryheader}{}%
+  \renewcommand*{\glsgroupheading}[1]{}%
+  \renewcommand{\glossentry}[2]{%
+    \glstarget{##1}{\textbf{\glossentryname{##1}}} &
+    \glossentrydesc{##1} &
+    ##2\tabularnewline
+    \midrule
+  }%
+  \renewcommand{\subglossentry}[3]{}%
+  \renewcommand*{\glsgroupskip}{}%
+}
+
+\newcommand{\printformulaindex}{%
+  \printnoidxglossary[type=formulas,style=formulalong,title={Указатель формул}]%
+}

@@ -30,8 +30,9 @@
 Оба триплетных экситона ($882\text{ нм}$, $1{,}406\text{ эВ}$) лежат строго внутри окна поглощения кремния с запасом $15^2 = 225\text{ нм}$.
 
 \section{Согласование оболочечного и фазового импеданса на границе «Тетрацен -- \texorpdfstring{$\mathrm{SiO_x}$}{SiOx} -- Кремний»}
+\lean{checkZeroPhononSingletFissionSiliconPhotovoltaicBoostOp}
 
-Полное доказательство теоремы \texttt{checkZeroPhononSingletFissionSiliconPhotovoltaicBoostOp} (\texttt{lean/MtCarrier/HardwarePhotovoltaics.lean}) приведено в Книге~I; здесь зафиксируем четыре рабочих инварианта для инженера чистой комнаты:
+Математический вывод условий резонансного согласования приведён в Книге~I; здесь зафиксируем четыре рабочих инварианта для инженера чистой комнаты:
 \begin{enumerate}[label=\textbf{\arabic*.},noitemsep]
 \item \textbf{Оболочечный дефицит тетрацена на голом кремнии:}
   $Z(\mathrm{C_{18}H_{12}}) = 18\times 6 + 12\times 1 = \mathbf{120} = Q_\square(3) - |{\triangle}(3)| = 128 - 8$. На прямом контакте с голым $\mathrm{Si}(100)$ ($Z=14$) оболочка не достаёт до седла $Q_\square = 128$ на $8$ единиц, а сдвиг синглет-триплетной щели равен $|N(3)|^2 = 12^2 = \mathbf{144\text{ мэВ}}$ (\texttt{arXiv:2310.15736}).
@@ -114,8 +115,9 @@
 
 Полная верифицированная база операторов открыта в пяти репозиториях \texttt{AI-Guiders}:
 \begin{itemize}[noitemsep]
-\item \url{https://github.com/AI-Guiders/scientific-papers} --- автономные модули Lean~4 (\texttt{RotatorQuadrature.lean}, \texttt{LogicCohomology.lean}, \texttt{PillaiDiophantine.lean}, \texttt{AbcPlanetaryWronskian.lean}, \texttt{ModelTheoreticLimit.lean}, \texttt{CollatzPlanetarySplice.lean});
-\item \url{https://github.com/AI-Guiders/discrete-quantum-mechanics} --- ядро ДКМ (\texttt{lean/MtCarrier/UnifiedOperators.lean}) и настоящая серия книг;
+\item \url{https://github.com/AI-Guiders/scientific-papers} --- рецензируемые математические статьи и сопроводительные формальные спецификации в Lean~4;
+\item \url{https://github.com/AI-Guiders/discrete-quantum-mechanics} --- настоящая серия монографий и учебный портал;
+\item \url{https://github.com/AI-Guiders/python-physics} --- вычислительные проверки физических принципов (\texttt{pytest}) и аппаратные модели RTL;
 \item \url{https://github.com/AI-Guiders/guiders-physics} --- побитово идентичный цифровой двойник ячейки (\texttt{VerletCell72}, \texttt{CarrierCore.cs}) на \texttt{.NET~11};
 \item \url{https://github.com/AI-Guiders/ai-welcome-atlas} и \url{https://github.com/AI-Guiders/ai-atlas-mcp} --- база знаний в стандарте Open Knowledge Format и анти-конфабуляционный MCP-сервер (блокирующий галлюцинации языковых моделей и требующий проверки каждого расчёта компилятором Lean~4).
 \end{itemize}

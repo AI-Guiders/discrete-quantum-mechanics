@@ -6,32 +6,44 @@
 
 \section{Безынтегральная голономная дефектоскопия и геофизическая томография}
 \label{sec:applied-holonomic-tomography}
+\lean{closed_form_unified_4channel_measurement_iv263_t2, odd_holonomy_current_pairwise_conservation_all_512, even_holonomy_bohm_deficit_eq_abs_connection, gravity_denominator_strictly_positive_floor_8192, no_dark_matter_and_vacuum_holonomy_halo, zero_dark_residual_identity, pauliPredicate}
 
 В классической геофизике и неразрушающем контроле акустическая сейсмика, электромагнитное зондирование и гравиметрия решаются как три несвязанные обратные задачи с эмпирическими подгоночными коэффициентами породы.
 В замкнутой механике кубооктаэдра все четыре отклика зондирующего пакета на неоднородность $\mu(y)$ определяются единой алгебраической матрицей:
 \begin{enumerate}[leftmargin=*]
-\item \textbf{Нечётный акустический сдвиг тока:} $J_{xy} = \mu_x\mu_y S(A_{xy})$ (попарно консервативный на всех $512$ углах, \texttt{odd\_\allowbreak holonomy\_\allowbreak current\_\allowbreak pairwise\_\allowbreak conservation\_\allowbreak all\_\allowbreak 512});
+\item \textbf{Нечётный акустический сдвиг тока:} $J_{xy} = \mu_x\mu_y S(A_{xy})$ (попарно консервативный на всех $512$ углах);
 \item \textbf{Чётный фазовый дефицит Бома (дисперсионный скос пакета):}
   \begin{equation}
   \label{eq:applied-bohm-tomography}
-    \delta K_{xy} \;=\; 128\,\mu_x\mu_y - \mu_x\mu_y C(A_{xy}) \;=\; \mu_x\mu_y\,|A_{xy}| \;\ge\; 0
+    \delta K_{xy} \;=\; 128\,\mu_x\mu_y - \mu_x\mu_y C(A_{xy}) \;=\; \mu_x\mu_y\,|A_{xy}| \;\ge\; 0;
   \end{equation}
-  (\texttt{even\_\allowbreak holonomy\_\allowbreak bohm\_\allowbreak deficit\_\allowbreak eq\_\allowbreak abs\_\allowbreak connection});
 \item \textbf{Задержка времени пробега (оптический показатель преломления):}
   \begin{equation}
   \label{eq:applied-refraction-tomography}
-    n_{\mathrm{opt}}^{(N)}(x,t) \;=\; \frac{1}{D_{\mathrm{vac}}}\sum_{y} W_N(x-y)\,\bigl(\zeta_{\mathrm{real}}(y,t) + 128\mu(y)^2 + 8\,192\bigr) \;>\; 0
+    n_{\mathrm{opt}}^{(N)}(x,t) \;=\; \frac{1}{D_{\mathrm{vac}}}\sum_{y} W_N(x-y)\,\bigl(\zeta_{\mathrm{real}}(y,t) + 128\mu(y)^2 + 8\,192\bigr) \;>\; 0.
   \end{equation}
-  (\texttt{gravity\_\allowbreak denominator\_\allowbreak strictly\_\allowbreak positive\_\allowbreak floor\_\allowbreak 8192}).
 \end{enumerate}
 Поскольку для каждого ребра выполняется точное линейное соотношение $C(A_{xy}) + |A_{xy}| \equiv 128$, одновременное измерение на поверхности приёмной антенной решёткой (размещённой по узлам плоского гексагонального среза $\{111\}$ кубооктаэдра) времени задержки~\eqref{eq:applied-refraction-tomography} и дисперсионного дефицита Бома~\eqref{eq:applied-bohm-tomography} позволяет исключить неизвестную фазу $|A_{xy}|$ и напрямую восстановить карту квадрата плотности $\mu(y)^2$ внутри объёма без решения некорректных интегральных уравнений Фредгольма.
 
-Более того, сквозная беспораметрическая теорема \texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo} (и универсальное тождество \texttt{zero\_\allowbreak dark\_\allowbreak residual\_\allowbreak identity} в \texttt{UnifiedOperators.lean}) доказывает, что гравитационный знаменатель $D(x)$ раскладывается на барионный вклад $D_{\mathrm{baryon}}(\mu)$ и калибровочный дефицит Бома $\delta K(x) = \sum_{O_2}\mu_x\mu_y|A_{xy}|$ \emph{тождественно без остатка} ($D_{\mathrm{dark}}\equiv 0$). В классическом пустом вакууме ($\mu=0$) фазовый ореол невозможен ($D(0,A)\equiv 8\,192$), тогда как на доказанном единичном полу вакуума $\mu_{\mathrm{vac}} = \mathrm{IV}(3)\bmod 2 = 1$ даже в отсутствие барионов ($\mu=1$) возникает чисто фазовый гравитационный импеданс $D_{\mathrm{vac}}(x) = 9\,856 - \sum_{O_2}|A_{xy}|$ ($9\,364$ на пороге дискретности $|A|=41$, $8\,320$ на границе квадранта $|A|=128$ и $6\,784$ на разрезе Паули $|A|=256$) с точным отношением ёмкости кубооктаэдрального ореола к $3\mathrm{D}$-ядру Вороного $W_{\mathrm{halo}}/W_{\mathrm{core}} = 2\,048/384 = 16/3$. Отсюда следует фундаментальный инженерный вывод для экспериментальной физики: подземные сцинтилляционные и криогенные детекторы ядерной отдачи (ищущие несуществующие корпускулярные частицы «тёмной материи» с $\mu>1$, $\delta K=0$) тождественно обречены на нулевой результат, а реальным прибором для регистрации астрофизических и геофизических гало деформации является $4$-канальный голономный фазовый градиентометр Ааронова--Бома, измеряющий $\delta K_{\mathrm{vac}} = 9\,856 - D_{\mathrm{vac}}$.
+Более того, из тождества $C(A_{xy}) = 128 - |A_{xy}|$ напрямую следует, что гравитационный знаменатель раскладывается на барионный вклад и калибровочный дефицит Бома \emph{тождественно без остатка}:
+\begin{equation}
+  \label{eq:applied-zero-dark-residual}
+  D(x) \;=\; \underbrace{\varepsilon + 128\,\mu_x^2 + 128\sum_{y\in x+O_2}\mu_x\mu_y}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{y\in x+O_2}\mu_x\mu_y\,|A_{xy}|}_{\delta K(x)},
+  \qquad
+  D_{\mathrm{dark}}(x) \;\equiv\; 0.
+\end{equation}
+В классическом пустом вакууме ($\mu=0$) фазовый ореол невозможен ($D(0,A)\equiv 8\,192$), тогда как на единичном полу вакуума $\mu_{\mathrm{vac}} = 1$ даже в отсутствие барионов возникает чисто фазовый гравитационный импеданс
+\[
+  D_{\mathrm{vac}}(x) \;=\; 9\,856 - \sum_{y\in x+O_2}|A_{xy}|,
+  \qquad
+  \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} \;=\; \frac{2\,048}{384} \;=\; \frac{16}{3}
+\]
+($D_{\mathrm{vac}} = 9\,364$ на пороге дискретности $|A|=41$, $8\,320$ на границе квадранта $|A|=128$ и $6\,784$ на разрезе Паули $|A|=256$). Отсюда следует фундаментальный инженерный вывод для экспериментальной физики: подземные сцинтилляционные и криогенные детекторы ядерной отдачи (ищущие несуществующие корпускулярные частицы «тёмной материи» с $\mu>1$, $\delta K=0$) тождественно обречены на нулевой результат, а реальным прибором для регистрации астрофизических и геофизических гало деформации является $4$-канальный голономный фазовый градиентометр Ааронова--Бома, измеряющий $\delta K_{\mathrm{vac}} = 9\,856 - D_{\mathrm{vac}}$.
 
 \section{Строение ядер планет и механизм фазового геодинамо на противофазном пороге \texorpdfstring{$A_{16}$}{A16}}
 \label{sec:applied-planetary-cores}
 
-Применим замкнутые операторы плотностного потолка~\Axref{ax:A7} ($\rho_q = \mu_0^2+\mu_1^2 \le 4096$), оптического преломления~\eqref{eq:applied-refraction-tomography} и спинорного исключения Паули~\Axref{ax:A16} (\texttt{pauliPredicate} в \texttt{WorldTrajectory.lean}) к гравитационному сжатию вещества в центральном ядре планеты:
+Применим замкнутые операторы плотностного потолка~\Axref{ax:A7} ($\rho_q = \mu_0^2+\mu_1^2 \le 4096$), оптического преломления~\eqref{eq:applied-refraction-tomography} и спинорного исключения Паули~\Axref{ax:A16} к гравитационному сжатию вещества в центральном ядре планеты:
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Формирование ГЦК-ядра и гравитационная фокусировка:}
   под действием реберного преломления $\Delta_t A_\perp = (d_0\Phi)_\perp < 0$ в сторону роста знаменателя~$D(x)$ тяжёлые элементы ($\mathrm{Fe},\ \mathrm{Ni}$) концентрируются к центру масс, где при высоком давлении кристаллизуются в плотнейшую гранецентрированную кубическую фазу ($\gamma\text{-}\mathrm{Fe}/\mathrm{Ni}$ с координационным кубооктаэдром~$O_2$, $|N_{12}|=12$).

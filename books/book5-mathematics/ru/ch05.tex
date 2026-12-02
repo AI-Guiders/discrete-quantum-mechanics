@@ -10,7 +10,10 @@
   M_{(P,Q,D)} \;=\; \begin{pmatrix} P & D \\ 0 & Q \end{pmatrix} \in M_2(\mathbb{Z}), \qquad
   M_L \;=\; M_{(P_M,Q_M,D_M)}\cdots M_{(P_1,Q_1,D_1)} \;=\; \begin{pmatrix} P_{\mathrm{tot}}(L) & D_{\mathrm{tot}}(L) \\ 0 & Q_{\mathrm{tot}}(L) \end{pmatrix},
 \end{equation}
-с полными передаточными числами $P_{\mathrm{tot}}(L) = \prod P_k$, $Q_{\mathrm{tot}}(L) = \prod Q_k$, модулем зазора $C_{\mathrm{tot}}(L) = P_{\mathrm{tot}}(L) - Q_{\mathrm{tot}}(L)$ и накопленным дрейфом $D_{\mathrm{tot}}\bigl((p, q, d) :: L_{\mathrm{rest}}\bigr) = Q_{\mathrm{tot}}(L_{\mathrm{rest}})\,d + p\,D_{\mathrm{tot}}(L_{\mathrm{rest}})$.
+с полными передаточными числами $P_{\mathrm{tot}}(L) = \prod P_k$, $Q_{\mathrm{tot}}(L) = \prod Q_k$, модулем зазора $C_{\mathrm{tot}}(L) = P_{\mathrm{tot}}(L) - Q_{\mathrm{tot}}(L)$ и рекуррентным накопленным дрейфом:
+\[
+  D_{\mathrm{tot}}\bigl((p, q, d) :: L_{\mathrm{rest}}\bigr) \;=\; Q_{\mathrm{tot}}(L_{\mathrm{rest}})\,d + p\,D_{\mathrm{tot}}(L_{\mathrm{rest}}).
+\]
 
 \begin{theorem}[Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа]
 \label{thm:math-multiscrew-cascade-extremal-envelope}
@@ -98,7 +101,11 @@
 
 \begin{proof}
 \leanok
-Тождества~\eqref{eq:math-vec-ocean-sum}--\eqref{eq:math-counterwave-zero-iff-trichotomy} и свойства моделей $\mathcal{O}_1, \mathcal{O}_2$ следуют из билинейности евклидова скалярного произведения $\|\mathbf{C}_\Sigma \pm \delta\mathbf{A}_\Sigma\|_2^2 = \|\mathbf{C}_\Sigma\|_2^2 \pm 2\delta\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle + \delta^2\|\mathbf{A}_\Sigma\|_2^2$ и собственного разложения матрицы $T_R$.
+Тождества~\eqref{eq:math-vec-ocean-sum}--\eqref{eq:math-counterwave-zero-iff-trichotomy} и свойства моделей $\mathcal{O}_1, \mathcal{O}_2$ следуют из билинейности евклидова скалярного произведения
+\[
+  \|\mathbf{C}_\Sigma \pm \delta\mathbf{A}_\Sigma\|_2^2 \;=\; \|\mathbf{C}_\Sigma\|_2^2 \pm 2\delta\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle + \delta^2\|\mathbf{A}_\Sigma\|_2^2
+\]
+и собственного разложения матрицы $T_R$.
 \end{proof}
 
 \section{Конструктивное построение \texorpdfstring{$\mathbb{R}$ и $\mathbb{C}$}{R and C}, биекция с \texorpdfstring{$S^1(\mathbb{C})$}{S1(C)} и теорема Мальцева}

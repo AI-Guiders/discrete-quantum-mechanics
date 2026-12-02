@@ -92,12 +92,13 @@ $T_{\mathrm{crit}}(\text{H}_2\text{O})$, К & $\frac{\vevHierarchySteps}{d_{\mat
 \textbf{Что проверяем.}
 \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
 \item Совпадение длин периодов $L_p = 2\lfloor(p+2)/2\rfloor^2 \in \{2,8,8,18,18,32,32\}$, атомных номеров благородных газов $Z_{\mathrm{noble}} \in \{2,10,18,36,54,86,118\}$, ядерных магических полиномов $M_{\mathrm{magic}}^{(\mathrm{low})}(1\ldots 3) = \{2,8,20\}$, $M_{\mathrm{magic}}^{(\mathrm{high})}(4\ldots 7) = \{28,50,82,126\}$, тождества $2\Delta\varphi_{\mathrm{disc}} + 2N_{\mathrm{HB}} = 82 + 126 = 208 = 2\vevHierarchySteps N_\varphi$ ($^{208}_{82}\text{Pb}_{126}$) и $M_{\mathrm{magic}}^{(\mathrm{high})}(8) = 184$.
-\item Выполнение дискретного тождества Гаусса $E_{\mathrm{in}}(k) + E_{\mathrm{same}}(k) + E_{\mathrm{out}}(k) \equiv 12(10k^2+2)$ при всех $k\ge 1$ и конечность решёточной гармонической функции Грина в центре: $G_{\mathrm{FCC}}(0) - G_{\mathrm{FCC}}(1) = d = 3$ ($G_{\mathrm{FCC}}(0) \approx 3{,}9158425$).
+\item Выполнение дискретной теоремы Гаусса для межсферных рёбер $E_{\mathrm{in}}(k) + E_{\mathrm{same}}(k) + E_{\mathrm{out}}(k) \equiv 12(10k^2+2)$ при всех $k\ge 1$ и конечность решёточной гармонической функции Грина в центре: $G_{\mathrm{FCC}}(0) - G_{\mathrm{FCC}}(1) = d = 3$ ($G_{\mathrm{FCC}}(0) \approx 3{,}9158425$).
 \item Положительность энергии моды первой сферы $E_{1s}^{(k=1)}(137) > +0{,}6\,m_e c^2$ в графовом операторе Дирака $\mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(Z)$ при пробое центральной моды ядра ($k=0$) через $E=0$ при $Z=81\text{--}82$ и через $E=-m_e c^2$ при переходе $Z = 122 \to 123$.
 \end{enumerate}
 
 {\sloppy\textbf{Рабочая гипотеза.}
-Все перечисленные структурные числа периодической системы, ядерных оболочек и графового спектра Дирака воспроизводятся без свободных параметров (\texttt{Chem\_periodic\_and\_fcc\_dirac}).\par}
+\lean{Chem_periodic_and_fcc_dirac}
+Все перечисленные структурные числа периодической системы, ядерных оболочек и графового спектра Дирака воспроизводятся без свободных параметров.\par}
 
 \textbf{Наблюдаемые.}
 $Z_{\mathrm{noble}}(1\ldots 7)$, $M_{\mathrm{magic}}(1\ldots 8)$, $(Z,N,A)$ для $^{208}_{82}\text{Pb}_{126}$, $G_{\mathrm{FCC}}(0)$, $Z_{\mathrm{core}}(E=0)$, $Z_{\mathrm{core}}(E=-1)$, $E_{1s}^{(k=1)}(137)$ (табл.~\ref{tab:exp-ce-ch-02}).
@@ -115,7 +116,7 @@ $Z_{\mathrm{noble}}(1\ldots 7)$, $M_{\mathrm{magic}}(1\ldots 8)$, $(Z,N,A)$ дл
 \]
 
 \subsubsection*{Ход эксперимента}
-{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm} (\texttt{Chem\_periodic\_and\_fcc\_dirac}).\par}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Вычислить длины периодов, благородные газы, ядерные магические числа $k=1\ldots 8$ и параметры $^{208}_{82}\text{Pb}_{126}$.
@@ -150,6 +151,6 @@ $Z_{\mathrm{noble}}(1\ldots 7)$, $M_{\mathrm{magic}}(1\ldots 8)$, $(Z,N,A)$ дл
 
 \textbf{Вывод.}
 Вся периодическая таблица элементов и границы ядерной устойчивости вытекают из геометрии координационных сфер~\latGCKshort.
-\textbf{Статус записи:} верифицировано автоматическим гейтом \texttt{Chem\_periodic\_and\_fcc\_dirac}.
+\textbf{Статус записи:} верифицировано автоматическим гейтом.
 \end{labrecord}
 \end{labseries}

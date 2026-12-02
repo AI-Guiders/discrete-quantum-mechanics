@@ -41,6 +41,7 @@ plugins:
           build: true
           site_name: Дискретная квантовая механика и проективная математика
           nav_translations:
+            "Formula Index": "Указатель формул"
             "Overview & 5 Books": "Обзор и 5 книг"
             "For Engineers, Shipbuilders & CAD": "Инженерам, корабелам и САПР"
             "For Mathematicians & Lean 4": "Математикам и Lean 4"
@@ -219,12 +220,14 @@ nav:
       - "Глава 6. Атомные и ядерные оболочки кубооктаэдра, планетогенез по 6 зонам диска, тождества Безу на $\\mathbb{Z}_{512}$, сверхпроводимость и когерентный $587$-кратный коллапс барьера": books/book1-monograph/ch07.md
       - "Глава 7. Молекулярная биофизика, планетарные фотонные окна, генетический код ДНК, фолдинг белков и морфогенез": books/book1-monograph/ch08.md
       - "Глава 8. Бесфононный кремниевый гетеропереход $120 + 8 = 128$, общая конструкция предела по счётным моноидам стадий и гёделевская неизбежность лабораторного арбитража": books/book1-monograph/ch09.md
+      - "Formula Index": books/book1-monograph/formulas.md
   - "Book II. Laboratory & Simulation Manual":
       - "1. Введение. Лабораторный арбитраж в едином Естествознании и связь четырёх книг": books/book2-laboratory/ch01.md
       - "2. Бесфононная кремниевая фотовольтаика ($441\\text{ нм} \\to 2\\times 882\\text{ нм} < 1107\\text{ нм}$): протокол чистой комнаты и матрица диагностики": books/book2-laboratory/ch02.md
       - "3. Сводный реестр критических экспериментов и лабораторно-вычислительных гейтов (`CE-M`, `CE-F`, `CE-A`, `CE-RD`)": books/book2-laboratory/ch03.md
       - "4. Обработка результатов измерений": books/book2-laboratory/ch04.md
       - "5. Вычислительная лаборатория серии": books/book2-laboratory/ch05.md
+      - "Formula Index": books/book2-laboratory/formulas.md
   - "Book III. Engineering & Applied Design Handbook":
       - "1. Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца $\\mathbb{Z}_{512}$": books/book3-engineering/ch01.md
       - "2. Теоретическая электротехника фазовой эстафеты на ГЦК-кубооктаэдрах ($V=\\mathcal{C}_3,\\ I=\\mathcal{S}_3$)": books/book3-engineering/ch02.md
@@ -241,6 +244,7 @@ nav:
       - "13. Вычислительная лаборатория серии": books/book3-engineering/ch13.md
       - "14. Обработка результатов измерений": books/book3-engineering/ch14.md
       - "15. Критические эксперименты и инженерные гейты верификации (серия CE-RD)": books/book3-engineering/ch15.md
+      - "Formula Index": books/book3-engineering/formulas.md
   - "Book IV. Unified Natural Sciences Course":
       - "1. Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»": books/book4-course/ch01.md
       - "2. Ступень I. Устройство носителя и рождение трёхмерного пространства ($1 + 2^d = d^2$)": books/book4-course/ch02.md
@@ -251,12 +255,14 @@ nav:
       - "7. Ступень VI. Биология, генетический код ДНК и морфогенез органов": books/book4-course/ch07.md
       - "8. Ступень VII. Кремниевый чип и инженерные установки своими руками": books/book4-course/ch08.md
       - "9. Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию": books/book4-course/ch09.md
+      - "Formula Index": books/book4-course/formulas.md
   - "Book V. Projective Manifold Mathematics":
       - "1. Предисловие. Отделение чистой проективной математики от физики носителя": books/book5-mathematics/ch01.md
       - "2. Дискретный ротатор $\\mathbb{Z}_{4Q}$, однородные проективные поля $\\mathbb{Q}(i,\\sqrt{d-1})$ и анализ без делений": books/book5-mathematics/ch02.md
       - "3. Изотропный дискриминантный конус в $\\mathrm{SL}_2(\\mathbb{Z})$, моноид башни аппроксимантов Паде и бескорневое кубическое сжатие": books/book5-mathematics/ch03.md
       - "4. Трёхшахтные планетарные дифференциалы $\\mathcal{A} + \\mathcal{B} = \\mathcal{C}$, вронскиан Мейсона--Стотерса и проекторы Лагранжа--Вандермонда": books/book5-mathematics/ch04.md
       - "5. Алгебра многовинтовых планетарных каскадов и встречно-волновая суперпозиция на сфере Римана $\\mathbb{P}^1$": books/book5-mathematics/ch05.md
+      - "Formula Index": books/book5-mathematics/formulas.md
   - "Scientific Papers (11 Papers)":
       - "1. Foundations of DQM: Dimension d=3, Verlet on Z_512, Born Rule & Fine-Structure Constant": papers/p01-foundations-maxwell-fine-structure.md
       - "2. Refractive Gravity, Vacuum Holonomy Halo (16/3), Nuclear Shells & 587x Barrier Collapse": papers/p02-gravity-halo-nuclear-collapse.md
@@ -288,6 +294,7 @@ nav:
           - "15. Клеточные автоматы, обратимость и представление Маделунга": making-of/vol1-construction/ch15.md
           - "16. Литература": making-of/vol1-construction/ch16.md
           - "17. Журнал опытов: SI, PDG и реестр сверок": making-of/vol1-construction/ch17.md
+          - "Formula Index": making-of/vol1-construction/formulas.md
       - "Vol 2. Floors Upward (Floors 0–2 & Critical Experiments)":
           - "1. С планковского пола вверх": making-of/vol2-floors/ch01.md
           - "2. Этаж 0. Планковский пол": making-of/vol2-floors/ch02.md
@@ -296,6 +303,7 @@ nav:
           - "5. Вычислительная лаборатория серии": making-of/vol2-floors/ch05.md
           - "6. Обработка результатов измерений": making-of/vol2-floors/ch06.md
           - "7. Критические эксперименты (этажи)": making-of/vol2-floors/ch07.md
+          - "Formula Index": making-of/vol2-floors/formulas.md
       - "Vol 3. Cosmology & Observable Macro-World (IV=263)":
           - "1. Два времени: вечно кипящий океан микроуровня $M$ и эволюция каузального пузыря на макроуровне $T$": making-of/vol3-cosmology/ch01.md
           - "2. Девятибитный начальный вектор Вселенной ($\\mathrm{IV}\\in\\mathbb{Z}_{512}$), механизм Киббла--Зурека и барионная асимметрия": making-of/vol3-cosmology/ch02.md
@@ -303,6 +311,7 @@ nav:
           - "4. Вычислительная лаборатория серии": making-of/vol3-cosmology/ch04.md
           - "5. Обработка результатов измерений": making-of/vol3-cosmology/ch05.md
           - "6. Критические эксперименты и фальсификация космологического тома": making-of/vol3-cosmology/ch06.md
+          - "Formula Index": making-of/vol3-cosmology/formulas.md
       - "Vol 4. Observer & Living Scales of Perception":
           - "1. Физика когерентного макро-узла $(M, R_{\\mathrm{eff}})$: системные кванты $(\\Delta x_{\\mathrm{sys}}, \\Delta t_{\\mathrm{sys}})$ и закон масштабирования": making-of/vol4-observer/ch01.md
           - "2. Межвидовой закон темпа восприятия $\\tau_1/\\tau_2 = R_1/R_2$ и порог слияния мельканий": making-of/vol4-observer/ch02.md
@@ -310,6 +319,7 @@ nav:
           - "4. Вычислительная лаборатория серии": making-of/vol4-observer/ch04.md
           - "5. Обработка результатов измерений": making-of/vol4-observer/ch05.md
           - "6. Критические эксперименты и фальсификация тома наблюдателя": making-of/vol4-observer/ch06.md
+          - "Formula Index": making-of/vol4-observer/formulas.md
       - "Vol 5. Chemistry, Periodic Table & Catalysis":
           - "1. От кубооктаэдра ГЦК к атому, экранированию и ковалентной связи": making-of/vol5-chemistry/ch01.md
           - "2. Второй период ($\\text{Li}\\ldots\\text{Ne}$), ковалентные радиусы и четвёрка жизни $\\text{H, C, N, O}$": making-of/vol5-chemistry/ch02.md
@@ -317,6 +327,7 @@ nav:
           - "4. Вычислительная лаборатория серии": making-of/vol5-chemistry/ch04.md
           - "5. Обработка результатов измерений": making-of/vol5-chemistry/ch05.md
           - "6. Критические эксперименты и фальсификация химического тома": making-of/vol5-chemistry/ch06.md
+          - "Formula Index": making-of/vol5-chemistry/formulas.md
       - "Vol 6. Biology, DNA Genetic Code & Ontogenesis":
           - "1. Цифровая геометрия ДНК/РНК, замок Уотсона--Крика и штрихкод большой бороздки": making-of/vol6-biology/ch01.md
           - "2. Геометрический вывод генетического кода: почему $64\\to 20+1=21$": making-of/vol6-biology/ch02.md
@@ -326,6 +337,7 @@ nav:
           - "6. Вычислительная лаборатория серии": making-of/vol6-biology/ch06.md
           - "7. Обработка результатов измерений": making-of/vol6-biology/ch07.md
           - "8. Критические эксперименты и верификация биологического тома": making-of/vol6-biology/ch08.md
+          - "Formula Index": making-of/vol6-biology/formulas.md
       - "Vol 7. Computational Architecture & Reversible Registers":
           - "1. Введение": making-of/vol7-compute/ch01.md
           - "2. От физического закона $g$ к архитектуре вычислителя: почему числа с плавающей запятой нарушают физику": making-of/vol7-compute/ch02.md
@@ -335,6 +347,7 @@ nav:
           - "6. Вычислительная лаборатория серии": making-of/vol7-compute/ch06.md
           - "7. Обработка результатов измерений": making-of/vol7-compute/ch07.md
           - "8. Критические тесты и верификация вычислительной архитектуры": making-of/vol7-compute/ch08.md
+          - "Formula Index": making-of/vol7-compute/formulas.md
       - "Vol 8. Applied Cuboctahedral Mechanics & Phase Technologies":
           - "1. Масштабная инвариантность кубооктаэдра $O_2$: что физически разрешено и что запрещено законами сохранения": making-of/vol8-applied/ch01.md
           - "2. Когерентное схлопывание импеданса барьера в 12-лучевом кубооктаэдре: решёточный синтез против теплового нагрева": making-of/vol8-applied/ch02.md
@@ -348,3 +361,4 @@ nav:
           - "10. Вычислительная лаборатория серии": making-of/vol8-applied/ch10.md
           - "11. Обработка результатов измерений": making-of/vol8-applied/ch11.md
           - "12. Критические эксперименты и инженерные гейты верификации (серия CE-RD)": making-of/vol8-applied/ch12.md
+          - "Formula Index": making-of/vol8-applied/formulas.md

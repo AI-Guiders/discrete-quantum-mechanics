@@ -20,7 +20,11 @@
   \end{equation}
   где подгруппа полюсов $(\{0, 256\}, + \bmod 512) \cong (\mathbb{F}_2, \oplus)$ ($256 + 256 \equiv 0 \pmod{512}$).
 \item \textbf{Канал~2 (нелинейный пороговый класс --- сложение проекций после оператора $\mathcal{C}_3$ с целочисленным делением на $\phaseRingCount(3) = 512$):}
-  для дефекта грани $\Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3) := Q_\square(3) - \bigl(\mathcal{C}_3(\psi_1) + \mathcal{C}_3(\psi_2) + \mathcal{C}_3(\psi_3)\bigr)$ в силу равенства $(1 + d)Q_\square(3) = 4 \times 128 = 512 = \phaseRingCount(3)$ неполные частные целочисленного деления на $512$ со знаком к нулю задают безветвевые операторы дизъюнкции и конъюнкции:
+  для дефекта треугольной грани
+  \[
+    \Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3) \;:=\; Q_\square(3) - \bigl(\mathcal{C}_3(\psi_1) + \mathcal{C}_3(\psi_2) + \mathcal{C}_3(\psi_3)\bigr)
+  \]
+  в силу равенства $(1 + d)Q_\square(3) = 4 \times 128 = 512 = \phaseRingCount(3)$ неполные частные целочисленного деления на $512$ со знаком к нулю задают безветвевые операторы дизъюнкции и конъюнкции:
   \begin{align}
     q_{\mathrm{OR}}(\psi_1, \psi_2, \psi_3) &:= \mathrm{tdiv}\bigl(\Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3),\,512\bigr) \in \{0, 1\}, \label{eq:mono-post-rotator-or-and} \\
     q_{\mathrm{AND}}(\psi_1, \psi_2, \psi_3) &:= \mathrm{tdiv}\Bigl(128 + \sum_{k=1}^3 \mathcal{C}_3(\psi_k),\,512\Bigr) \in \{0, 1\}. \label{eq:mono-post-rotator-and}

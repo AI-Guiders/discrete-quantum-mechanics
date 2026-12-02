@@ -9,9 +9,12 @@ local MD_FORMAT = "markdown-raw_attribute-smart-multiline_tables-simple_tables-g
 local gls_symbols = {}
 local current_ch = 0
 local current_sec = 0
+local current_ch_title = ""
+local current_sec_title = ""
 local eq_counter = 0
 local tab_counter = 0
 local doc_lang = "ru"
+local formula_registry = {}
 
 local EN_HEADWORD_MAP = {
   ["Теорема"] = "Theorem",
@@ -108,6 +111,14 @@ local function pass1_header(el)
 end
 
 local function pass1_div(el)
+  if el.classes and el.classes:includes("formulawhere") and #formula_registry > 0 then
+    local w_doc = pandoc.Pandoc(el.content):walk({
+      Math = pass1_math,
+      Str = process_str,
+    })
+    local w_md = pandoc.write(w_doc, MD_FORMAT, { wrap_text = "wrap-none" }):gsub("^%s+", ""):gsub("%s+$", "")
+    formula_registry[#formula_registry].where_md = w_md
+  end
   if el.identifier and el.identifier ~= "" then
     local lbl_txt = el.identifier
     if #el.content > 0 and (el.content[1].t == "Para" or el.content[1].t == "Plain") then
@@ -155,12 +166,16 @@ local function pass1_math(el)
     clean = clean:gsub("^\\begin{align%*?}", "\\begin{aligned}"):gsub("\\end{align%*?}$", "\\end{aligned}")
 
     local found_num = nil
+    local first_lbl = nil
+    local all_lbls = {}
     local anchors = pandoc.List()
     for lbl in clean:gmatch("\\label{([^}]+)}") do
       if not found_num then
         eq_counter = eq_counter + 1
         found_num = eq_counter
+        first_lbl = lbl
       end
+      table.insert(all_lbls, lbl)
       register_label(lbl, string.format("(%d)", found_num))
       anchors:insert(pandoc.RawInline("html", string.format('<a id="%s"></a>', lbl)))
     end
@@ -175,7 +190,20 @@ local function pass1_math(el)
         table.insert(lines, line)
       end
     end
-    el.text = "\n" .. table.concat(lines, "\n") .. "\n"
+    local formatted_math = "\n" .. table.concat(lines, "\n") .. "\n"
+    el.text = formatted_math
+    if found_num and first_lbl then
+      table.insert(formula_registry, {
+        num = found_num,
+        label = first_lbl,
+        all_labels = table.concat(all_lbls, ", "),
+        ch = current_ch,
+        sec = current_sec,
+        ch_title = current_ch_title,
+        sec_title = current_sec_title,
+        math_tex = formatted_math,
+      })
+    end
     if #anchors > 0 then
       anchors:insert(el)
       return anchors
@@ -345,6 +373,11 @@ local function pass2_div(el)
     }
   elseif classes:includes("center") or classes:includes("description") or classes:includes("minipage") then
     return el.content
+  elseif classes:includes("formulawhere") then
+    local where_label = doc_lang == "en" and "*where:*" or "*где:*"
+    local out_blocks = pandoc.List({ pandoc.Para({ pandoc.RawInline("markdown", where_label) }) })
+    out_blocks:extend(el.content)
+    return out_blocks
   elseif classes:includes("flushright") then
     local inner_html = pandoc.write(pandoc.Pandoc(el.content), "html")
     local wrapped = string.format(
@@ -466,34 +499,68 @@ function Pandoc(doc)
   doc = doc:walk({ Link = collect_gls_link })
   doc = doc:walk({ Para = clean_para_if_empty })
 
-  -- Step 2: Traverse full book/paper AST to number equations/tables and collect all labels with their chapter index
+  -- Step 2: Traverse full book/paper AST in document reading order to number equations/tables and collect all labels
   current_ch = (tonumber(doc.meta.start_ch_index and pandoc.utils.stringify(doc.meta.start_ch_index)) or 1) - 1
   current_sec = 0
-  for i = 1, #doc.blocks do
-    local blk = doc.blocks[i]
-    if blk.t == "Header" and blk.level == 1 then
-      current_ch = current_ch + 1
-      current_sec = 0
-      register_label(blk.identifier, "Гл. " .. tostring(current_ch))
-    elseif blk.t == "Header" then
-      if blk.level == 2 then
-        current_sec = current_sec + 1
+  current_ch_title = ""
+  current_sec_title = ""
+
+  local function walk_blocks_in_order(blocks)
+    for i = 1, #blocks do
+      local blk = blocks[i]
+      if blk.t == "Header" and blk.level == 1 then
+        current_ch = current_ch + 1
+        current_sec = 0
+        register_label(blk.identifier, (doc_lang == "en" and "Ch. " or "Гл. ") .. tostring(current_ch))
+      elseif blk.t == "Header" then
+        if blk.level == 2 then
+          current_sec = current_sec + 1
+        end
+        local sec_txt = current_ch > 0 and string.format("§%d.%d", current_ch, current_sec) or string.format("§%d", current_sec)
+        register_label(blk.identifier, sec_txt)
+      elseif blk.t == "Table" then
+        pass1_table(blk)
       end
-      local sec_txt = current_ch > 0 and string.format("§%d.%d", current_ch, current_sec) or string.format("§%d", current_sec)
-      register_label(blk.identifier, sec_txt)
-    elseif blk.t == "Div" then
-      pass1_div(blk)
-    elseif blk.t == "Table" then
-      pass1_table(blk)
+
+      if blk.t == "OrderedList" or blk.t == "BulletList" then
+        for j = 1, #blk.content do
+          blk.content[j] = walk_blocks_in_order(blk.content[j])
+        end
+      elseif blk.t == "Div" then
+        if blk.classes and blk.classes:includes("formulawhere") then
+          blk = blk:walk({
+            Span = pass1_span,
+            Math = pass1_math,
+            Str = process_str,
+          })
+          if #formula_registry > 0 then
+            local w_md = pandoc.write(pandoc.Pandoc(blk.content), MD_FORMAT, { wrap_text = "wrap-none" }):gsub("^%s+", ""):gsub("%s+$", "")
+            formula_registry[#formula_registry].where_md = w_md
+          end
+        else
+          pass1_div(blk)
+          blk.content = walk_blocks_in_order(blk.content)
+        end
+      else
+        blk = blk:walk({
+          Span = pass1_span,
+          Math = pass1_math,
+          Str = process_str,
+        })
+      end
+
+      if blk.t == "Header" and blk.level == 1 then
+        current_ch_title = pandoc.write(pandoc.Pandoc({ pandoc.Plain(blk.content) }), MD_FORMAT, { wrap_text = "wrap-none" }):gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
+        current_sec_title = ""
+      elseif blk.t == "Header" and blk.level == 2 then
+        current_sec_title = pandoc.write(pandoc.Pandoc({ pandoc.Plain(blk.content) }), MD_FORMAT, { wrap_text = "wrap-none" }):gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
+      end
+      blocks[i] = blk
     end
-    doc.blocks[i] = blk:walk({
-      Div = pass1_div,
-      Table = pass1_table,
-      Span = pass1_span,
-      Math = pass1_math,
-      Str = process_str,
-    })
+    return blocks
   end
+
+  doc.blocks = walk_blocks_in_order(doc.blocks)
 
   local split_out_dir = doc.meta.split_out_dir and pandoc.utils.stringify(doc.meta.split_out_dir) or nil
   is_multi_chapter = (split_out_dir ~= nil and split_out_dir ~= "")
@@ -531,6 +598,63 @@ function Pandoc(doc)
       local f = assert(io.open(out_path, "w"))
       f:write(ch_md)
       f:close()
+    end
+
+    -- Write standalone Formula Index (`formulas.md`) for this book
+    if #formula_registry > 0 then
+      local f_lines = {}
+      if doc_lang == "en" then
+        table.insert(f_lines, "# Formula Index")
+        table.insert(f_lines, "")
+        table.insert(f_lines, string.format("Complete index of all **%d** numbered equations in this volume (`Index -> Context -> Formula`). Click any equation number to jump directly to its derivation in the text.", #formula_registry))
+      else
+        table.insert(f_lines, "# Указатель формул")
+        table.insert(f_lines, "")
+        table.insert(f_lines, string.format("Полный указатель всех **%d** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.", #formula_registry))
+      end
+      table.insert(f_lines, "")
+
+      local last_ch = -999
+      for _, entry in ipairs(formula_registry) do
+        if entry.ch ~= last_ch then
+          last_ch = entry.ch
+          local ch_file = string.format("ch%02d.md", entry.ch)
+          local ch_heading = entry.ch_title ~= "" and entry.ch_title or string.format("Chapter %d", entry.ch)
+          table.insert(f_lines, string.format("## [%s](%s)", ch_heading, ch_file))
+          table.insert(f_lines, "")
+        end
+        local ch_file = string.format("ch%02d.md", entry.ch)
+        local sec_badge = entry.sec > 0 and string.format("§%d.%d", entry.ch, entry.sec) or string.format("Ch. %d", entry.ch)
+        local sec_desc = entry.sec_title ~= "" and (" — *" .. entry.sec_title .. "*") or ""
+        table.insert(
+          f_lines,
+          string.format(
+            "**[(%d)](%s#%s)** · %s%s · `%s`",
+            entry.num,
+            ch_file,
+            entry.label,
+            sec_badge,
+            sec_desc,
+            entry.all_labels
+          )
+        )
+        table.insert(f_lines, "")
+        table.insert(f_lines, "$$" .. entry.math_tex .. "$$")
+        if entry.where_md and entry.where_md ~= "" then
+          table.insert(f_lines, "")
+          table.insert(f_lines, doc_lang == "en" and "*where:*" or "*где:*")
+          table.insert(f_lines, "")
+          table.insert(f_lines, entry.where_md)
+        end
+        table.insert(f_lines, "")
+        table.insert(f_lines, "---")
+        table.insert(f_lines, "")
+      end
+
+      local f_path = string.format("%s/formulas.md", split_out_dir)
+      local ff = assert(io.open(f_path, "w"))
+      ff:write(table.concat(f_lines, "\n"))
+      ff:close()
     end
     return pandoc.Pandoc({})
   else

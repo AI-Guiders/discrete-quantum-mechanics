@@ -111,7 +111,7 @@ class TheoremHeaderHygieneRule:
 
 
 class ProseCodeLeakRule:
-    """Forbids long snake_case code identifiers inside human book prose (belong in \\lean{...})."""
+    """Forbids long snake_case code identifiers and .lean file appeals inside human book prose (belong in \\lean{...})."""
 
     def __init__(self, max_ident_len: int = 18) -> None:
         self.max_ident_len = max_ident_len
@@ -125,7 +125,16 @@ class ProseCodeLeakRule:
         if candidate.kind != "inline_code":
             return []
         ident = candidate.text
-        if "_" in ident and len(ident) > self.max_ident_len:
+        if ident.endswith(".lean"):
+            return [
+                LintIssue(
+                    file=candidate.file,
+                    line=candidate.line,
+                    code="LEAN-FILE-IN-PROSE",
+                    message=f"Lean file '{ident}' cited in prose/proof. Write mathematical argument instead and move Lean ref to \\lean{{...}}.",
+                )
+            ]
+        if "." not in ident and "_" in ident and len(ident) > self.max_ident_len:
             return [
                 LintIssue(
                     file=candidate.file,
@@ -137,10 +146,38 @@ class ProseCodeLeakRule:
         return []
 
 
+class InlineMathReadabilityRule:
+    """Forbids overly long inline math expressions $...$ in prose; derivations belong in display equations or \\eqref{...}."""
+
+    def __init__(self, max_math_len: int = 135) -> None:
+        self.max_math_len = max_math_len
+
+    def evaluate(
+        self,
+        candidate: TermCandidate,
+        resolver: WikidataAuthorityResolver,
+    ) -> list[LintIssue]:
+        del resolver
+        if candidate.kind != "inline_math":
+            return []
+        expr = candidate.text
+        if len(expr) > self.max_math_len:
+            return [
+                LintIssue(
+                    file=candidate.file,
+                    line=candidate.line,
+                    code="LONG-INLINE-MATH",
+                    message=f"Inline formula is {len(expr)} chars (> {self.max_math_len}): '${expr[:65]}...$'. Move derivation to a display equation or cite via \\eqref{{...}}.",
+                )
+            ]
+        return []
+
+
 def default_rules() -> list[TerminologyRule]:
     return [
         HyphenatedEponymRule(),
         NamedConstructRule(),
         TheoremHeaderHygieneRule(),
         ProseCodeLeakRule(),
+        InlineMathReadabilityRule(),
     ]

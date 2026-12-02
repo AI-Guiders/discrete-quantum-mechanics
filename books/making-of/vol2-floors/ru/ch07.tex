@@ -102,8 +102,8 @@ pm стабильно уходит в аннигиляционный исход 
 \]
 
 \subsubsection*{Ход эксперимента}
+\lean{Floor1_n_body_chain}
 Три начальных профиля на boil; полный шаг $g$.
-Реестр: \texttt{Floor1\_n\_body\_chain}.
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Прогнать \texttt{chain4\_alt\_pm}; зафиксировать остаточный топозаряд.
@@ -159,8 +159,8 @@ $n$-тельная цепь на этаже~1 наследует знаковы�
 \]
 
 \subsubsection*{Ход эксперимента}
+\lean{Floor1_shell_transitions_boil, Floor1_shell_excitation_relax}
 Два класса прогонов: shell-transitions и excitation-relax на boil; параллельно --- антиподальный референс.
-Реестр floor1: \texttt{Floor1\_shell\_transitions\_boil}, \texttt{Floor1\_shell\_excitation\_relax}.
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Инициализировать планкон + возбуждение оболочки на boil; снять траекторию до релаксации.
@@ -194,7 +194,8 @@ $n$-тельная цепь на этаже~1 наследует знаковы�
 \end{enumerate}
 
 {\sloppy\textbf{Рабочая гипотеза.}
-Все перечисленные инварианты Стандартной модели воспроизводятся из геометрии клик кубооктаэдра и 9-битного кольца $\mathbb{Z}_{512}$ без подгоночных параметров Юкавы с точностью внутри допусков PDG (\texttt{SM\_vortex\_clique\_atlas}).\par}
+\lean{SM_vortex_clique_atlas}
+Все перечисленные инварианты Стандартной модели воспроизводятся из геометрии клик кубооктаэдра и 9-битного кольца $\mathbb{Z}_{512}$ без подгоночных параметров Юкавы с точностью внутри допусков PDG.\par}
 
 \textbf{Наблюдаемые.}
 Число клик $(K_2,K_3,K_4,K_5)$, $\mu_p/\mu_N$, $\mu_n/\mu_N$, $m_\mu/\massElectron$, $m_\tau/\massElectron$, $\gamma_{\mathrm{CKM}}$, $\sin^2\theta_{12,23,13}^{\mathrm{PMNS}}$, $g_A$, $\tau_\mu$, $\tau_n$ (табл.~\ref{tab:exp-ce-f-04}).
@@ -213,7 +214,7 @@ $n$-тельная цепь на этаже~1 наследует знаковы�
 \]
 
 \subsubsection*{Ход эксперимента}
-{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm} (\texttt{SM\_vortex\_clique\_atlas}).\par}
+{\sloppy Воспроизведение: \texttt{python verify\_principles.py} \texttt{--suite sm}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Перебрать подмножества звезды~$\geomNeighborTwelve$, проверить числа клик $K_2\ldots K_5$, ортогональность плоскостей рёбер~$K_3$ и единственность апекса~$K_4$.
@@ -250,7 +251,7 @@ $n$-тельная цепь на этаже~1 наследует знаковы�
 
 \textbf{Вывод.}
 Вся номенклатура частиц, углов смешивания и слабых распадов Стандартной модели является замкнутым следствием топологии вихрей и клик на носителе~\latGCKshort.
-\textbf{Статус записи:} верифицировано автоматическим гейтом \texttt{SM\_vortex\_clique\_atlas}.
+\textbf{Статус записи:} верифицировано автоматическим гейтом.
 \end{labrecord}
 
 \end{labseries}
@@ -294,8 +295,8 @@ pm $\to$ дипольная прокси; pp $\to$ контроль без то�
 \]
 
 \subsubsection*{Ход эксперимента}
+\lean{Floor1_pm_coarse_dipole}
 Два NN-сценария: \texttt{pm\_nn}, \texttt{pp\_nn}; осреднение $|\Phi|$ на mid-plane.
-Реестр: \texttt{Floor1\_pm\_coarse\_dipole}.
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Прогнать pm; построить $\Delta|\Phi|$; зафиксировать число пиков и ось.
@@ -425,7 +426,8 @@ QED-$\tau$ --- макро-observable; вывод через лестницу т�
 \]
 
 \subsubsection*{Ход эксперимента}
-Прогоны \texttt{Annihilation\_PDG\_tau\_strict}; опционально \texttt{Annihilation\_PDG\_tau\_bridge} для диагностики.
+\lean{Annihilation_PDG_tau_strict, Annihilation_PDG_tau_bridge}
+Прогоны по строгому upstream-маршруту и диагностическому мосту:
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Вычислить $\tau$ по \eqref{eq:para-ps-tau} с upstream $m_e$.

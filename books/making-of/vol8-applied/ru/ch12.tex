@@ -33,7 +33,7 @@
 В естественных единицах ядра~$\Mlayer$ амплитуда $\mu\in\{1,\dots,64\}$ измеряется в квантах, проекция грани $C(A)\in[-128,128]$ --- в долях $Q_\square=128$, а все слагаемые знаменателя~$D$ ($\zeta_{\mathrm{real}}$, $128\mu^2$ и $\varepsilon = 64\times 128 = 8\,192$) имеют единую размерность $\mathrm{кванты}^2\cdot Q_\square$, поэтому отношение $K = D_{\mathrm{thermal}}/D_{\mathrm{coherent}}$ строго безразмерно ($[K] = 1$).
 
 \subsubsection*{Ход эксперимента}
-{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{UnifiedOperators.lean}, \texttt{WorldTrajectory.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
+{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Вычислить в целочисленной арифметике $D_{\mathrm{thermal}}(\mu)$ при $|A_{xy}|=41$ и $D_{\mathrm{coherent}}(\mu)$ при $|A_{xy}|=139$ для $\mu\in\{13, 64\}$.
@@ -98,7 +98,7 @@
 Фазовые импульсы $\Phi_\pm$, реберная связность $A_e \in (-256,256]$ и плакетный поток $B_f = 512\,n_f$ измеряются в безразмерных тиках кольца $\mathbb{Z}_{512}$ ($[\Phi] = [B_f] = 1\ \text{тик}$), которым на макроуровне~$\Tlayer$ отвечает квант действия $s_0 = h / 512$.
 
 \subsubsection*{Ход эксперимента}
-{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{WorldTrajectory.lean}, \texttt{HolonomyMaxwell.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
+{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Вычислить голономии $(\zeta_{\mathrm{real}},\zeta_{\mathrm{imag}}) = (134\,862,\ \pm 70\,980)$ на противоположных сторонах плоской стенки октантов $\mathrm{IV}(3)=263$.
@@ -126,7 +126,7 @@
 \end{table}
 
 \subsubsection*{Анализ, расчёт погрешности и выводы}
-Арифметика целочисленного деления с остатком точна ($\Delta = 0$, тип~B); обе теоремы в \texttt{WorldTrajectory.lean} не зависят ни от одной аксиомы Lean~4.
+Арифметика целочисленного деления с остатком точна ($\Delta = 0$, тип~B) и не зависит от дополнительных физических допущений.
 
 \textbf{Вывод.}
 Сдвиг округления вниз $\lfloor u/D\rfloor$ на доменной стенке формирует точный однонаправленный фазовый храповик в $-1$ тик за такт, а переброс ребра через разрез Паули $\pm 256$ квантует запас и сброс вихревого потока порциями ровно по $512$ тиков.
@@ -138,13 +138,13 @@
 
 \subsubsection*{Постановка}
 \textbf{Физический вопрос.}
-Выполняются ли для замкнутого $4$-канального оператора измерения макроприбора $\mathcal{M}(x,t,N) = \mathcal{B}_N[\mathcal{O}(\Psi^t)](x)$ при любом конечном окне $N\ge 1$ точные тождества голономной томографии ($\delta K_{xy} = \mu_x\mu_y|A_{xy}|$, $J_{xy}+J_{yx}=0$, $(d_1\mathcal{B}_N[A])_f = 512\,\mathcal{B}_N[n_f]$, $\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f]\equiv 0$) и строгая положительность оптического знаменателя $D(x,t) \ge 8\,192 > 0$, исключающая сингулярность $g_{00}^{(N)}\to 0$ в сжатых ядрах планет?
+Выполняются ли для замкнутого $4$-канального оператора макроскопического усреднения $\mathcal{M}(x,t,N) = \mathcal{B}_N[\mathcal{O}(\Psi^t)](x)$ при любом конечном масштабе усреднения $N\ge 1$ точные тождества голономной томографии ($\delta K_{xy} = \mu_x\mu_y|A_{xy}|$, $J_{xy}+J_{yx}=0$, $(d_1\mathcal{B}_N[A])_f = 512\,\mathcal{B}_N[n_f]$, $\operatorname{div}_{\mathrm{cube}}\mathcal{B}_N[n_f]\equiv 0$) и строгая положительность оптического знаменателя $D(x,t) \ge 8\,192 > 0$, исключающая сингулярность $g_{00}^{(N)}\to 0$ в сжатых ядрах планет?
 
 \textbf{Что проверяем.}
 {\sloppy
 \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,itemsep=0.25em]
 \item Замкнутую линейную формулу для чётного дефицита Бома $\delta K_{xy} = 128\mu_x\mu_y - \mu_x\mu_y C(d\varphi) = \mu_x\mu_y|\mathrm{wrap}_{512}(d\varphi)|$ и антисимметрию тока $J_{xy}+J_{yx}=0$ на всех $512$ углах кольца (\texttt{even\_\allowbreak holonomy\_\allowbreak bohm\_\allowbreak deficit\_\allowbreak eq\_\allowbreak abs\_\allowbreak connection}, \texttt{odd\_\allowbreak holonomy\_\allowbreak current\_\allowbreak pairwise\_\allowbreak conservation\_\allowbreak all\_\allowbreak 512}).
-\item Точную коммутацию оператора прибора~$\mathcal{B}_N$ с уравнениями Максвелла--Гаусса--Фарадея при любом конечном~$N\ge 1$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak plaquette\_\allowbreak flux\_\allowbreak exact}, \texttt{instrument\_\allowbreak convolution\_\allowbreak gauss\_\allowbreak monopole\_\allowbreak free\_\allowbreak exact}).
+\item Точную коммутацию оператора прибора~$\mathcal{B}_N$ с уравнениями Максвелла и законом электромагнитной индукции Фарадея при любом конечном~$N\ge 1$ (\texttt{instrument\_\allowbreak convolution\_\allowbreak plaquette\_\allowbreak flux\_\allowbreak exact}, \texttt{instrument\_\allowbreak convolution\_\allowbreak gauss\_\allowbreak monopole\_\allowbreak free\_\allowbreak exact}).
 \item Строгую нижнюю границу $D(x,t) > 0$ ($D\ge 8\,192$), тождество полноты ДКМ без тёмного остатка $D_{\mathrm{dark}} \equiv D - (D_{\mathrm{baryon}} - \delta K) \equiv 0$ ($D_{\mathrm{vac}}(0)=9\,856$, $D_{\mathrm{vac}}(41)=9\,364$, $W_{\mathrm{halo}}/W_{\mathrm{core}} = 2\,048/384 = 16/3$) и нулевую дивергенцию куба $\max|\operatorname{div}_{\mathrm{cube}} n_f| = 0$ на $86$ вихревых плакетах 3D-решётки $\mathrm{IV}(3)=263$ (\texttt{gravity\_\allowbreak denominator\_\allowbreak strictly\_\allowbreak positive\_\allowbreak floor\_\allowbreak 8192}, \texttt{no\_\allowbreak dark\_\allowbreak matter\_\allowbreak and\_\allowbreak vacuum\_\allowbreak holonomy\_\allowbreak halo}, \texttt{closed\_\allowbreak form\_\allowbreak unified\_\allowbreak 4channel\_\allowbreak measurement\_\allowbreak iv263\_\allowbreak t2}).
 \end{enumerate}\par}
 
@@ -161,10 +161,10 @@
 Поскольку $C(d\varphi) = 128 - |\mathrm{wrap}_{512}(d\varphi)|$, сумма $C(d\varphi) + |\mathrm{wrap}_{512}(d\varphi)| \equiv 128$ позволяет однозначно разделять плотностной множитель $\mu_x\mu_y$ и фазовый разрыв $|A_{xy}|$ по совместному замеру продольной задержки~$D$ и дисперсионного дефицита~$\delta K_{xy}$.
 
 \textbf{Проверка размерностей.}
-Оператор окна прибора $W_N(z) = 12^{-2N}\#\{\gamma\in O_2^{2N}\}$ безразмерен и нормирован на единицу ($\sum_z W_N(z) = 1$), поэтому все сглаженные наблюдаемые $\mathcal{B}_N[F]$ сохраняют точную физическую размерность исходных решёточных полей~$F$.
+Весовое ядро биномиальной свёртки $W_N(z) = 12^{-2N}\#\{\gamma\in O_2^{2N}\}$ безразмерно и нормировано на единицу ($\sum_z W_N(z) = 1$), поэтому все сглаженные наблюдаемые $\mathcal{B}_N[F]$ сохраняют точную физическую размерность исходных решёточных полей~$F$.
 
 \subsubsection*{Ход эксперимента}
-{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{UnifiedOperators.lean}, \texttt{HolonomyMaxwell.lean}, \texttt{WorldTrajectory.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
+{\sloppy Воспроизведение: \texttt{lake build} в \texttt{lean/} и \texttt{python verify\_principles.py --suite m\_axioms}.\par}
 
 \begin{enumerate}[label=\textbf{Шаг \arabic*:},leftmargin=*,itemsep=0.35em]
 \item Проверить тождества $128 - C(r) = |r|$ и $S(r) + S((512-r)\bmod 512) = 0$ по всем $512$ остаткам кольца $\mathbb{Z}_{512}$.
@@ -192,10 +192,10 @@
 \end{table}
 
 \subsubsection*{Анализ, расчёт погрешности и выводы}
-Все пять операторных тождеств доказаны в Lean~4 для произвольных целочисленных входов без аппроксимаций ($\Delta = 0$, тип~B).
+Все пять операторных тождеств выполняются для произвольных целочисленных входов без аппроксимаций ($\Delta = 0$, тип~B).
 
 \textbf{Вывод.}
-Замкнутая 4-канальная формула $\mathcal{M}(x,t,N)$ обеспечивает точную алгебраическую реконструкцию внутренних профилей плотности и фазовой связности при любом конечном окне прибора $N\ge 1$ и гарантирует отсутствие сингулярностей в сверхплотных ядрах.
+Замкнутая 4-канальная формула $\mathcal{M}(x,t,N)$ обеспечивает точную алгебраическую реконструкцию внутренних профилей плотности и фазовой связности при любом конечном масштабе усреднения $N\ge 1$ и гарантирует отсутствие сингулярностей в сверхплотных ядрах.
 \textbf{Статус записи:} опыт закрыт по табл.~\ref{tab:exp-ce-rd-03}.
 \end{labrecord}
 
@@ -219,13 +219,13 @@
 Связывающая проекция $C(A)$, реакционный ток $S(A)$, пороги $3\Delta\varphi_{\mathrm{disc}}$ и $4\Delta\varphi_{\mathrm{disc}}$, знаменатели $D_{\mathrm{uncat}}, D_{\mathrm{cat}}$ и выходные импульсы ворот $\Phi_{\mathrm{gate}}$ (табл.~\ref{tab:exp-ce-rd-04}).
 
 \textbf{Критерий согласия с теорией.}
-Побитовое совпадение всех четырёх аналитических теорем в Lean~4 (`0 sorry`, `0 Classical.choice`, `0 if`, `0 let`).
+Точное выполнение всех четырёх аналитических соотношений без условных ветвлений и свободных параметров.
 
 \subsubsection*{Теоретическая часть}
 По теореме~\ref{thm:applied-chemical-reactions-and-catalysis} ковалентная связь вдоль клики кубооктаэдра кратности $b\in\{1,2,3\}$ определяется операторами $\mathcal{E}_{\mathrm{bond}} = b\mu_x\mu_y C(d\varphi)$, $\delta K_{\mathrm{bond}} = b\mu_x\mu_y|\mathrm{wrap}_{512}(d\varphi)|$ и $\mathcal{J}_{\mathrm{rxn}} = b\mu_x\mu_y S(d\varphi)$, а каталитическое ускорение — снижением знаменателя импеданса $D(x)$ за счёт отрицательной реальной голономии $\zeta_{\mathrm{real}}^{\mathrm{cat}} < 0$ координационной полости кубооктаэдра~$O_2$.
 
 \subsubsection*{Ход эксперимента}
-Воспроизведение: \texttt{lake build} в \texttt{lean/} (\texttt{UnifiedOperators.lean}, \texttt{AxiomGuard.lean}) и \texttt{python verify\_principles.py --suite m\_axioms}.
+Воспроизведение: \texttt{lake build} в \texttt{lean/} и \texttt{python verify\_principles.py --suite m\_axioms}.
 
 \begin{table}[htbp]
 \centering

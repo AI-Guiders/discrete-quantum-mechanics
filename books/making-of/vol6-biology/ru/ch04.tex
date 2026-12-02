@@ -5,7 +5,7 @@
 \section{Пошаговый цикл клетки без захардкоженных тегов}
 \label{sec:bio-cell-cycle-o1}
 
-Построенная лестница ($\text{этажи }0\text{--}2 \to \text{химия }Z=1\ldots 16 \to E_{\mathrm{HB}}=BE_H/(d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)) \to \text{штрихкод большой бороздки} \to O(1)\text{-фолдинг}$) задаёт прямую архитектуру клеточного автомата морфогенеза (\texttt{genome-printer} / \texttt{CASA}) на макро-решётке кубооктаэдра~$N_{12}$:
+Построенная лестница (от этажей $0\text{--}2$ и химии $Z=1\ldots 16$ через квант водородной связи $E_{\mathrm{HB}}=BE_H/63$ и штрихкод большой бороздки к $O(1)$-фолдингу) задаёт прямую архитектуру клеточного автомата морфогенеза (\texttt{genome-printer} / \texttt{CASA}) на макро-решётке кубооктаэдра~$N_{12}$:
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Трансляция и $O(1)$-укладка:}
   кодирующая последовательность гена переводится по таблице~\eqref{eq:bio-rumer-identity} ($64\to 20+1$) в полипептидную цепь, которая ко-трансляционно за $O(L)$ шагов укладывается на решётке кубооктаэдра, формируя на поверхности глобулы распознающую вилку доноров и акцепторов~$E_{\mathrm{HB}}$.
@@ -20,7 +20,7 @@
 
 Подобно тому как укладка полипептидной цепи длины~$L$ не требует глобального перебора конформаций, формирование трёхмерных полостей, сосудистых трубок и слоистых структур мозга на этажах $k = 12\ldots 13$ является прямым следствием геометрии упаковки ромбических додекаэдров Вигнера--Зейтца на решётке~\latGCKshort:
 
-\begin{theorem}[Точные комбинаторные инварианты альвеолярного пузырька $S_1$ и шестислойной кортикальной колонки на решётке~\latGCKshort]
+\begin{theorem}[Инварианты альвеолярного пузырька $S_1$ и шестислойной кортикальной колонки]
 \label{thm:bio-organogenesis-invariants}
 Пусть клетки ткани занимают узлы трёхмерной решётки~\latGCK\ с $\geomNeighborTwelve = 12$ гранями контакта ($|N_6| = 6$ латеральных граней в гексагональном эпителиальном срезе $\{111\}$ и $3 + 3$ апикально-базальных граней), причём деление клетки требует энергетического кванта $\Delta G_{\mathrm{ATP}} = (d-1)E_{\mathrm{HB}} = 2E_{\mathrm{HB}}$, а полное окружение клетки по всем $\geomNeighborTwelve = 12$ граням без свободной базальной поверхности запускает кавитацию (апоптоз) центрального узла. Тогда:
 \begin{enumerate}[leftmargin=*]
@@ -66,7 +66,7 @@
 Сумма внутрислойных и межслойных связей равна $72 + 75 = 147 = 1 + 12 + 42 + 92 = N_{\mathrm{ball}}(3)$.
 \end{proof}
 
-\begin{theorem}[Протеомное расщепление звезды $\geomNeighborTwelve$ и топологическая самоклассификация растущей ткани по характеристике Эйлера--Бетти на~$\Mlayer$]
+\begin{theorem}[Протеомное расщепление звезды и топологическая классификация ткани на~$\Mlayer$]
 \label{thm:bio-euler-betti-self-classification}
 На первичном уровне носителя~$\Mlayer$ выбор морфогенетического режима не требует внешнего управляющего ключа и однозначно задаётся расщеплением симметрии $12$-лучевой звезды ромбического додекаэдра $\geomNeighborTwelve = 6_{\{111\}}\oplus 3_{\mathrm{apical}}\oplus 3_{\mathrm{basal}}$ под действием структурных замков экспрессированного протеома:
 \begin{itemize}[leftmargin=*]
@@ -121,11 +121,12 @@
 \end{enumerate}
 \end{corollary}
 
-\begin{theorem}[Гомоморфизм многокомпонентной внешней среды, голографический экран Маркова на границе кубооктаэдра и замкнутый оператор генеза организма в среде]
+\begin{theorem}[Гомоморфизм многокомпонентной среды и оператор генеза организма]
 \label{thm:bio-closed-form-genesis-in-environment}
-Для любого $d\in\mathbb{N}$, внутренней подсистемы $\mathcal{E}_{\mathrm{sys}}$ и произвольных гетерогенных внешних сред $\mathcal{E}_1,\mathcal{E}_2$ (состоящих из любого конечного числа вакуумных, растворительных, ионных, фотонных, метаболических и соседних клеточных потоков $(\mu_e,\Delta\varphi_e)$) в \texttt{lean/MtCarrier/UnifiedOperators.lean} (\texttt{multi\_component\_environment\_homomorphism\_and\_markov\_blanket}, \texttt{universal\_environment\_coupling\_across\_quantum\_chemistry\_cosmology} и \texttt{closed\_form\_organism\_genesis\_in\_environment\_operator}) доказаны следующие чисто операторные законы:
+\lean{multi_component_environment_homomorphism_and_markov_blanket, universal_environment_coupling_across_quantum_chemistry_cosmology, closed_form_organism_genesis_in_environment_operator, predictive_mutagenesis_and_epigenetic_saturation_operator, inverse_phenotype_to_genome_compiler_operator, generative_biometal_discovery_and_multi_regime_allometry_operator, universal_cosmobiology_three_planetary_windows_operator}
+Для любого $d\in\mathbb{N}$, внутренней подсистемы $\mathcal{E}_{\mathrm{sys}}$ и произвольных гетерогенных внешних сред $\mathcal{E}_1,\mathcal{E}_2$ (состоящих из любого конечного числа вакуумных, растворительных, ионных, фотонных, метаболических и соседних клеточных потоков $(\mu_e,\Delta\varphi_e)$) выполняются следующие чисто операторные законы:
 \begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
-\item \textbf{Аддитивный гомоморфизм суперпозиции сред и голографический экран Маркова:}
+\item \textbf{Аддитивный гомоморфизм суперпозиции сред и граница условной независимости:}
   граничные операторы суммарного амплитудного веса $\mathrm{envSumMuListOp}$, чётной голономии $\mathrm{envZrListOp}(d,\mu_x,\cdot)$ и нечётного тока переноса $\mathrm{envZiListOp}(d,\mu_x,\cdot)$ являются точными гомоморфизмами конкатенации списков компонентов внешней среды $\mathcal{E}_1\mathbin{++}\mathcal{E}_2$:
   \begin{equation}
   \label{eq:env-list-homomorphism}
@@ -135,9 +136,13 @@
     \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_2).
   \end{aligned}
   \end{equation}
-  Любые две сколь угодно сложные внешние среды $\mathcal{E}_1,\mathcal{E}_2$, индуцирующие на границе кубооктаэдра одинаковую тройку $(\mathrm{envSumMuListOp},\mathrm{envZrListOp},\mathrm{envZiListOp})$, порождают тождественно совпадающий импеданс открытой системы $\mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) = \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2)$ и тождественно совпадающий оператор ворот эволюции $\mathrm{openMultiEnvGateOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) = \mathrm{openMultiEnvGateOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2)$.
+  Любые две сколь угодно сложные внешние среды $\mathcal{E}_1,\mathcal{E}_2$, индуцирующие на границе кубооктаэдра одинаковую тройку $(\mathrm{envSumMuListOp},\mathrm{envZrListOp},\mathrm{envZiListOp})$, порождают тождественно совпадающий импеданс и оператор ворот открытой системы:
+  \begin{align*}
+    \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) &= \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2), \\
+    \mathrm{openMultiEnvGateOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) &= \mathrm{openMultiEnvGateOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2).
+  \end{align*}
 \item \textbf{Операторная связка кода, второй сферы и водородного делителя:}
-  при операторном законе Каталана $\mathrm{CatalanLaw}(P,d)$ оператор пространства кодонов $\mathrm{codonSpaceOp}(d) = d_{\mathrm{in}}(\square)^d$, оператор суммы октетов Румера $\mathrm{aminoAcidClassesOp}(d) = |{\triangle}(d)| + N_\varphi(d)$, оператор делителя водородной связи $\mathrm{hBondDivisorOp}(d) = K_P(d) - \mu_{\mathrm{vac}}(d)$ и оператор координационных сфер кубооктаэдра $\mathrm{cuboctShellSizeOp}(d,k) = (|N(d)| - \mathrm{c0OverCSqOp}(d))k^2 + \mathrm{c0OverCSqOp}(d)$ связаны точными операторными соотношениями:
+  при условии $1+2^d=d^2$ ($\mathrm{CatalanLaw}(P,d)$) оператор пространства кодонов $\mathrm{codonSpaceOp}(d) = d_{\mathrm{in}}(\square)^d$, оператор суммы октетов Румера $\mathrm{aminoAcidClassesOp}(d) = |{\triangle}(d)| + N_\varphi(d)$, оператор делителя водородной связи $\mathrm{hBondDivisorOp}(d) = K_P(d) - \mu_{\mathrm{vac}}(d)$ и оператор координационных сфер кубооктаэдра $\mathrm{cuboctShellSizeOp}(d,k) = (|N(d)| - \mathrm{c0OverCSqOp}(d))k^2 + \mathrm{c0OverCSqOp}(d)$ связаны точными операторными соотношениями:
   \begin{equation}
   \label{eq:bio-operator-identities-clean}
   \begin{aligned}
@@ -147,8 +152,8 @@
   \end{aligned}
   \end{equation}
   а побитовые операторы комплементарности Уотсона--Крика $\mathrm{watsonCrickCompOp}(d,\cdot)$ и стебля Румера $\mathrm{rumerStemInvolutionOp}(d,\cdot)$ являются точными инволюциями.
-\item \textbf{Замкнутый оператор генеза организма в среде $\mathrm{ontogenyGenesisInEnvOp}(d,m_{\mathrm{genome}},\sigma_{\mathrm{axis}},\sigma_{\mathrm{Ig}},m_{\mathrm{env}},\Phi_{\mathrm{env}},R)$:}
-  сопряжение генома с внешней средой определяется тремя безветвевыми операторами-затворами среды --- затвором совпадения планетарного окна растворителя $\mathrm{envSolventMatchGateOp}(d,m_{\mathrm{genome}},m_{\mathrm{env}})$ (где $\mathrm{planetaryEnvWindowOp}(d,m_{\mathrm{env}})\in\{d_{\mathrm{out}}(E)(d),\,|\square(d)|,\,|{\triangle}(d)|-\mu_{\mathrm{vac}}(d)\}$), метаболическим затвором Гейзенберга от внешнего притока энергии $\mathrm{envMetabolicGateOp}(d,\Phi_{\mathrm{env}})$ и граничным затвором контакта со свободной поверхностью среды $\mathrm{envFreeSurfaceGateOp}(d,z_{\mathrm{int}}) = \mathrm{isPosNat}(|N(d)| - z_{\mathrm{int}})$:
+\item \textbf{Замкнутый оператор генеза организма в среде:}
+  сопряжение генома с внешней средой определяется тремя безветвевыми операторами-затворами среды --- затвором совпадения планетарного окна растворителя $\mathrm{envSolventMatchGateOp}(d,m_{\mathrm{genome}},m_{\mathrm{env}})$ (где $\mathrm{planetaryEnvWindowOp}(d,m_{\mathrm{env}})\in\{5,\,6,\,7\}$), метаболическим затвором Гейзенберга от внешнего притока энергии $\mathrm{envMetabolicGateOp}(d,\Phi_{\mathrm{env}})$ и граничным затвором контакта со свободной поверхностью среды $\mathrm{envFreeSurfaceGateOp}(d,z_{\mathrm{int}})$:
   \begin{itemize}[noitemsep]
   \item при несовпадении среды растворителя ($\mathrm{envSolventMatchGateOp}=0$) либо в подпороговой голодной среде ($|\Phi_{\mathrm{env}}| < \Delta\varphi_{\mathrm{disc}}(d) \implies \mathrm{envMetabolicGateOp}=0$) оператор $\mathrm{ontogenyGenesisInEnvOp}$ удерживает организм в состоянии покоящейся зиготы/споры $\mathrm{zygoteDormantComplexOp}(d) = (\mu_{\mathrm{vac}}(d),0,0,0)$;
   \item при полном внутреннем запирании клетки соседями без контакта с внешней средой ($z_{\mathrm{int}} = |N(d)|$) граничный затвор среды закрывается ($\mathrm{envFreeSurfaceGateOp}(d,|N(d)|) = 0$), запуская кавитацию просвета (люмена);
@@ -165,7 +170,7 @@
     \end{aligned}
     \end{equation}
   \end{itemize}
-\item \textbf{Предсказуемый мутагенез, эпигенетический часовой сдвиг $\mathrm{CpG}$ и компенсаторное управление по уровню сатурации среды (\texttt{predictive\_mutagenesis\_and\_epigenetic\_saturation\_operator}):}
+\item \textbf{Предсказуемый мутагенез, эпигенетический часовой сдвиг $\mathrm{CpG}$ и компенсаторное управление по уровню сатурации среды:}
   безветвевой оператор мутационного сдвига основания $b\in\mathbb{Z}_{d_{\mathrm{in}}(\square)}$ под действием фазового импульса внешней среды $\Phi_{\mathrm{env}}$
   \[
     \mathrm{envDrivenBaseMutationOp}(d,b,\Phi_{\mathrm{env}})
@@ -175,10 +180,10 @@
   (где $\gamma_{\mathrm{Ti}}(d,\Phi_{\mathrm{env}}) = \mathrm{envTransitionGateNatOp}(d,\Phi_{\mathrm{env}})$ и $\gamma_{\mathrm{Tv}}(d,\Phi_{\mathrm{env}}) = \mathrm{envTransversionGateNatOp}(d,\Phi_{\mathrm{env}})$) разделяет все режимы сатурации внешней среды на три детерминированные фазы:
   \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,noitemsep]
   \item \emph{Подпороговый гомеостаз} ($|\Phi_{\mathrm{env}}| < \Delta\varphi_{\mathrm{disc}}(d) \implies \gamma_{\mathrm{Ti}}=\gamma_{\mathrm{Tv}}=0$): $\mathrm{envDrivenBaseMutationOp}(d,b,0) = b$ (нулевой мутагенез);
-  \item \emph{Доседловая валентная перегрузка} ($\Delta\varphi_{\mathrm{disc}}(d) \le |\Phi_{\mathrm{env}}| \le d\cdot\Delta\varphi_{\mathrm{disc}}(d) < Q_\square(d) \implies \gamma_{\mathrm{Ti}}=1,\ \gamma_{\mathrm{Tv}}=0$): $\mathrm{envDrivenBaseMutationOp}(d,b,\Phi_{\mathrm{env}}) = b\oplus\mu_{\mathrm{vac}}(d)$ (чистая транзиция младшего бита, при которой дезаминирование эпигенетического стебля $\mathrm{cpgEpigeneticStemOp}(d) = |{\triangle}(d)|-\mu_{\mathrm{vac}}(d)$ детерминированно переводит его в $\mathrm{deaminateFirstBaseStemOp}(\mathrm{cpgEpigeneticStemOp}(d)) = d$, а в третьей позиции кодона синонимически буферизованы $\mathrm{synonymousTi3CodonsOp}(d) = d_{\mathrm{out}}(E)(d)\cdot |N(d)| = \mathrm{codonSpaceOp}(d) - d_{\mathrm{in}}(\square)$ кодонов с несократимой долей $(d_{\mathrm{in}}(\square)^2-\mu_{\mathrm{vac}}(d)) / d_{\mathrm{in}}(\square)^2$);
+  \item \emph{Доседловая валентная перегрузка} ($41 \le |\Phi_{\mathrm{env}}| \le 123 < 128$, $\gamma_{\mathrm{Ti}}=1,\ \gamma_{\mathrm{Tv}}=0$): $\mathrm{envDrivenBaseMutationOp}(d,b,\Phi_{\mathrm{env}}) = b\oplus\mu_{\mathrm{vac}}(d)$ (чистая транзиция младшего бита, при которой дезаминирование эпигенетического стебля $\mathrm{cpgEpigeneticStemOp}(d) = 7$ детерминированно переводит его в $\mathrm{deaminateFirstBaseStemOp}(7) = 3$, а в третьей позиции кодона синонимически буферизованы $\mathrm{synonymousTi3CodonsOp}(d) = 60$ кодонов из $64$ с долей $15/16$);
   \item \emph{Заседловой стерический пробой} ($|\Phi_{\mathrm{env}}| \ge Q_\square(d)$, в частности при $d_{\mathrm{in}}(\square)\cdot\Delta\varphi_{\mathrm{disc}}(d) > Q_\square(d) \implies \gamma_{\mathrm{Tv}}=1$): $\mathrm{envDrivenBaseMutationOp}(d,b,\Phi_{\mathrm{env}}) = b\oplus\mathrm{c0OverCSqOp}(d) = \mathrm{watsonCrickCompOp}(d,b)$ (чистая трансверсия старшего бита кольца, срыв которой на замках $(\sigma_{\mathrm{Ig}},\sigma_{\mathrm{axis}})$ редуцирует морфогенез по цепочке $\Delta\varphi_{\mathrm{disc}}(d)\to 0\to\mathrm{c0OverCSqOp}(d)$, тогда как подача противофазного компенсирующего потока среды в $\mathrm{envZiListOp}$ обнуляет суммарный ток и возвращает ткань в подпороговый гомеостаз).
   \end{enumerate}
-\item \textbf{Аналитический обратный оператор-компилятор генома по целевому 3D-фенотипу и внешней среде (\texttt{inverse\_phenotype\_to\_genome\_compiler\_operator}):}
+\item \textbf{Аналитический обратный оператор-компилятор генома по целевому 3D-фенотипу и внешней среде:}
   безветвевые обратные операторы топологических замков
   \[
     \mathrm{inverseTargetSigmaAxisOp}(d,\chi_{\mathrm{target}}) \;:=\; 1 - \mathrm{eqIntIndicatorOp}\bigl(\chi_{\mathrm{target}},\,\mathrm{c0OverCSqOp}(d)\bigr),
@@ -199,7 +204,7 @@
   \end{aligned}
   \end{equation}
   а мутационный оператор $\mathrm{envDrivenBaseMutationOp}(d,\cdot,\Phi_{\mathrm{env}})$ в каждом режиме сатурации $\Phi_{\mathrm{env}}\in\{0,\Delta\varphi_{\mathrm{disc}}(d),Q_\square(d)\}$ и эпигенетический оператор дезаминирования $\mathrm{deaminateFirstBaseStemOp}$ являются собственными аналитическими обратными отображениями (точными инволюциями).
-\item \textbf{Генеративный вывод биометаллов дыхания, фотосинтеза и транскрипции самим носителем и многорежимный оператор аллометрии и долголетия по классам животных (\texttt{generative\_biometal\_discovery\_and\_multi\_regime\_allometry\_operator}):}
+\item \textbf{Генеративный вывод биометаллов дыхания, фотосинтеза и транскрипции самим носителем и многорежимный оператор аллометрии и долголетия по классам животных:}
   заряд тетрапиррольной клетки из $d_{\mathrm{in}}(\square)$ атомов азота совпадает с первым высшим ядерным магическим замыканием ($\mathrm{tetrapyrroleCageChargeOp}(d) = \mathrm{nuclearMagicHighOp}(d,d_{\mathrm{in}}(\square))$), а заряд гексагистидиновой клетки из $|\square(d)|$ атомов азота совпадает со второй координационной сферой кубооктаэдра ($\mathrm{hexahistidineCageChargeOp}(d) = \mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))$). При этом генеративный оператор $\mathrm{discoverBioMetalInCageOp}(\mathrm{maxZ},\mathrm{cage},\mathrm{ligand},\mathrm{targetShell})$, перебирающий элементы $Z_M\in [0,K_P(d))$ без внешней подсказки, однозначно выделяет шесть фундаментальных биометаллов по условию замыкания оболочек носителя:
   \begin{equation}
   \label{eq:generative-biometal-discovery}
@@ -224,7 +229,7 @@
     \mathrm{corticalLongevityMultiplierOp}\bigl(d,\mu_{\mathrm{vac}}(d),0,0\bigr) = \mu_{\mathrm{vac}}(d),\qquad
     \mathrm{corticalLongevityMultiplierOp}\bigl(d,\mu_{\mathrm{vac}}(d),\mu_{\mathrm{vac}}(d),0\bigr) = d.
   \]
-\item \textbf{Универсальный космобиологический оператор по всем трём планетарным окнам жизни $m_{\mathrm{env}}\in\{-\mu_{\mathrm{vac}}(d),\,0,\,+\mu_{\mathrm{vac}}(d)\}$ (\texttt{universal\_cosmobiology\_three\_planetary\_windows\_operator}):}
+\item \textbf{Универсальный космобиологический оператор по всем трём планетарным окнам жизни $m_{\mathrm{env}}\in\{-\mu_{\mathrm{vac}}(d),\,0,\,+\mu_{\mathrm{vac}}(d)\}$:}
   во всех трёх планетарных окнах жизни хребты биополимеров, ароматические гетероциклы среза $\{111\}$, фотонные шаги звезды, толщины мембран и каталитические металлоцентры однозначно выводятся из спектра замкнутых оболочек ДКМ:
   \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,noitemsep]
   \item \emph{Полимерные хребты и ароматические кольца $\{111\}$:} углерод-азотное звено $-\mathrm{C\text{--}N}-$ замыкает одетый кластер ($\mathrm{zPeptideBackboneLinkOp}(d) = N_\varphi(d)$), кремний-азотное силазановое звено $-\mathrm{Si\text{--}N}-$ замыкает смысловую полусферу кода ($\mathrm{zSilazaneBackboneLinkOp}(d) = \mathrm{aminoAcidClassesOp}(d)$ при $\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zSilazaneBackboneLinkOp}(d) = \mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))$), а как органическое бензольное кольцо $\mathrm{C_6H_6}$, так и неорганическое боразиновое кольцо $\mathrm{B_3N_3H_6}$ замыкают вторую координационную сферу кубооктаэдра ($\mathrm{zBenzeneRingOp}(d) = \mathrm{zBorazineRingOp}(d) = \mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))$);

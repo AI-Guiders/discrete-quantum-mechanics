@@ -8,13 +8,24 @@
 \label{sec:applied-chiral-ratchet}
 \lean{iv263_flat_domain_wall_asymmetry_t0, ablation_tdiv_destroys_domain_wall_chiral_asymmetry, plaquette_flux_eq_512_mul_winding, plaquette_winding_zero_of_principal, shared_edge_charge_conservation, instrument_convolution_faraday_law_exact}
 
-В модуле \texttt{WorldTrajectory.lean} доказано фундаментальное свойство целочисленного деления с остатком вниз $\lfloor u / D\rfloor$:
-для любого положительного числителя $u > 0$, не кратного знаменателю $D > 0$ ($u \bmod D \ne 0$), выполняется точное тождество
+Целочисленное деление с остатком вниз $\lfloor u / D\rfloor$ обладает фундаментальным арифметическим свойством: для любого положительного числителя $u > 0$, не кратного знаменателю $D > 0$, остаток лежит в интервале $r = u \bmod D \in \{1,\dots,D-1\}$, откуда
+\[
+  u \;=\; q D + r,
+  \qquad
+  -u \;=\; (-q - 1)D + (D - r),
+\]
+и выполняется точное тождество
 \begin{equation}
 \label{eq:applied-floor-ratchet}
-  \left\lfloor \frac{+u}{D} \right\rfloor + \left\lfloor \frac{-u}{D} \right\rfloor \;=\; -1.
+  \left\lfloor \frac{+u}{D} \right\rfloor + \left\lfloor \frac{-u}{D} \right\rfloor \;=\; q + (-q - 1) \;=\; -1.
 \end{equation}
-На плоской доменной стенке кристалла $\mathrm{IV}(3)=263$ ($u = 64\times 195\,702 = 12\,524\,928$, $D = 164\,686$) положительный берег стенки получает импульс $\Phi_+ = \lfloor +12\,524\,928 / 164\,686\rfloor = +76$ тиков, а отрицательный берег --- импульс $\Phi_- = \lfloor -12\,524\,928 / 164\,686\rfloor = -77$ тиков, так что суммарный сдвиг через стенку равен $\Phi_+ + \Phi_- = -1$ тику за такт.
+На плоской доменной стенке кристалла при $\mathrm{IV}(3)=263$ ($u = 64\times 195\,702 = 12\,524\,928$, $D = 164\,686$) положительный и отрицательный берега стенки получают импульсы
+\[
+  \Phi_+ \;=\; \left\lfloor \frac{+12\,524\,928}{164\,686} \right\rfloor \;=\; +76,
+  \qquad
+  \Phi_- \;=\; \left\lfloor \frac{-12\,524\,928}{164\,686} \right\rfloor \;=\; -77,
+\]
+так что суммарный сдвиг через стенку равен $\Phi_+ + \Phi_- = -1$ тику за такт.
 
 \textbf{Техническая реализация (твердотельный фазовый выпрямитель):}
 если в гетероструктуре или многослойном ГЦК-переходе с закреплённой доменной стенкой ($\Delta\varphi_0 = 123$ тика) возбуждать чисто симметричные знакопеременные колебания тока $\pm\zeta_{\mathrm{imag}}$ с амплитудой выше порога дискретности ($|\Phi| \ge 41$, так что $u \bmod D \ne 0$), то на каждом периоде качания асимметрия~\eqref{eq:applied-floor-ratchet} накапливает однонаправленный фазовый сдвиг $\Delta\varphi_{\mathrm{net}} = -1$ тик за цикл без внешнего постоянного смещения, преобразуя симметричный высокочастотный шум или акустическую накачку в направленную фазовую ЭДС $(d_0\Phi)_e$.
@@ -22,7 +33,7 @@
 \section{Топологический аккумулятор и квантованный сброс \texorpdfstring{$512$}{512} тиков при рекомбинации вихревых петель}
 \label{sec:applied-topological-battery}
 
-По теореме~\bcref{thm:discrete-maxwell-sourceless} (\texttt{HolonomyMaxwell.lean}) каждый элементарный вихревой плакет $n_f = \pm 1$ удерживает в своей границе строго квантованную циркуляцию реберной связности:
+По теореме~\bcref{thm:discrete-maxwell-sourceless} каждый элементарный вихревой плакет $n_f = \pm 1$ удерживает в своей границе строго квантованную циркуляцию реберной связности:
 \begin{equation}
 \label{eq:applied-plaquette-512-storage}
   B_f \;=\; (d_1 A)_f \;=\; A_{01} + A_{12} + A_{23} + A_{30} \;=\; 512\,n_f.

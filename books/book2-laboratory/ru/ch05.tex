@@ -104,7 +104,7 @@
 \label{sec:lab-lean4-operator-kernel}
 \lean{Lean4_carrier_bridge, catalan_lock_iff_d3, catalan_law_of_d3, runCarrierAutomatonOp, iterFieldStepOp, encapsulated_automaton_input_output_theorem, multi_component_environment_homomorphism_and_markov_blanket, universal_operator_linearity_and_multilinearity, scale_invariance_of_holonomy_and_gate_operators, cross_floor_shell_closure_isomorphism_operator, complete_quantization_of_phase_space_and_all_observables_operator}
 
-Все фундаментальные определения и теоремы модели формализованы и проверены компилятором \textbf{Lean~4} в пакете \texttt{lean/MtCarrier/} (\texttt{Spec.lean}, \texttt{FaceAlgebra.lean}, \texttt{HolonomyMaxwell.lean}, \texttt{WorldTrajectory.lean}, \texttt{UnifiedOperators.lean}, \texttt{AxiomGuard.lean} и исполняемый мост \texttt{DumpJson.lean}, сверяемый побитово с \texttt{mt\_ca/carrier\_core.py}).
+В качестве дополнительного контура машинной проверки все ключевые определения и теоремы модели формализованы в пакете \texttt{lean/MtCarrier/} и сверяются побитово с эталонной реализацией автомата.
 
 Архитектура формального ядра подчиняется четырём принципам:
 \begin{enumerate}[leftmargin=*,noitemsep]

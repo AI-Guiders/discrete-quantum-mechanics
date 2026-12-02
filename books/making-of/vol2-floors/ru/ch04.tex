@@ -29,8 +29,9 @@
 выводится непосредственно из переписи полных подграфов (клик) на \latGCKshort,
 запрета Паули и модуля~$K_P$.
 
-\begin{theorem}[Перепись клик $K_m$ на 13-узловом кластере $\mathcal{C}_{13}$ и три ортогональные плоскости цвета на \latGCKshort]
+\begin{theorem}[Перепись клик $K_m$ на 13-узловом кластере $\mathcal{C}_{13}$ и три плоскости цвета]
 \label{thm:floor2-fcc-cliques}
+\lean{SM_vortex_clique_atlas}
 Пусть $K_m$ --- полный подграф из $m$ узлов~$\Lambda$, в котором любая пара вершин
 соединена ребром ближайших соседей длины $1\cdot\caStepSpace$ (прямой каузальный обмен за один такт~$\htick$ по A1).
 Тогда на первой сфере $S_1$ ($12$ вершин кубооктаэдра, $24$ поверхностных ребра, образующих $4$ пересекающихся больших шестиугольника в плоскостях $\{111\}$, и $8$ треугольных граней~$\triangle$) и в полном 13-узловом кластере $\mathcal{C}_{13} = \{x_0\}\cup S_1$ ($N_\varphi = 1 + \geomNeighborTwelve = 13$):
@@ -221,7 +222,7 @@ $\caSignalSpeed=dh/dt$, а вся механика порождается одн
     \qquad g\in\{0,1,2\}.
   \]
   Индекс $g$ не закреплён жёстко за поколением: каноническое присвоение $(e,\mu,\tau)$ --- по возрастанию амплитуды ($m_e$ --- наименьшая из трёх амплитуд, $m_\mu$ --- средняя, $m_\tau$ --- наибольшая; каноническая реализация --- \texttt{mt\_ca/si\_sm\_rows.py}, \texttt{lep\_w = sorted(...)}).
-  Поскольку $\caKappaGeom^2=1/2$, отношение суммы масс к квадрату суммы амплитуд (тождество Коидэ)
+  Поскольку $\caKappaGeom^2=1/2$, отношение суммы масс к квадрату суммы амплитуд (формула Коидэ)
   выполняется тождественно:
   \[
     \frac{\massElectron + m_\mu + m_\tau}{\bigl(\sqrt{\massElectron}+\sqrt{m_\mu}+\sqrt{m_\tau}\bigr)^2}
@@ -291,7 +292,10 @@ $\alpha_s(v)=d/(\vevHierarchySteps\pi)=3/(8\pi)$.
 \item \textbf{Бозонные моды и калибровочные каналы ($B=0$, спин $0,1,2$):}
   скалярное дыхание амплитуды кластера порождает бозон Хиггса $m_H^{(\mathrm{bare})} = \caKappaGeom^2 v$;
   поперечные фазовые волны без топологического полюса ($n=0$) порождают безмассовый фотон с константой связи $\alpha_{\mathrm{fs}}$;
-  переброс спинорных компонент на $N_\varphi=13$ узлах фиксирует электрослабый угол Вайнберга $\sin^2\theta_W(M_Z) = d/N_\varphi + \caKappaGeom^2\alpha_{\mathrm{fs}}/\vevHierarchySteps = 3/13 + \alpha_{\mathrm{fs}}/16 \approx 0{,}231225$ и массы $W^\pm,Z^0$;
+  переброс спинорных компонент на $N_\varphi=13$ узлах фиксирует электрослабый угол Вайнберга и массы $W^\pm,Z^0$:
+  \[
+    \sin^2\theta_W(M_Z) \;=\; \frac{d}{N_\varphi} + \frac{\caKappaGeom^2\alpha_{\mathrm{fs}}}{\vevHierarchySteps} \;=\; \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16} \;\approx\; 0{,}231225;
+  \]
   обмен потоком между тремя ортогональными плоскостями треугольника~$K_3$ через $\vevHierarchySteps = |\triangle| = 8$ треугольных граней задаёт константу сильной связи $\alpha_s(v) = \frac{d\,d_{\mathrm{in}}(\square)}{\vevHierarchySteps}r = \frac{3}{2}r \implies \alpha_s(M_Z)\approx 0{,}1179$.
 \item \textbf{Лептонный ротор без треугольной клики ($K_1$, $B=0$, спин $1/2$) и матрица PMNS:}
   вихрь с единичной обмоткой $|n|=1$, распределённый по $N_\varphi = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V) = 1+1+4+7 = 13$ узлам кубооктаэдра, порождает три осевых поколения заряженных лептонов $(e,\mu,\tau)$ с инвариантом Коидэ $Q_{\mathrm{Koide}} = (d-1)/d = 2/3$, а доли слоёв вершинного канала $V=(1,4,7)$ в $N_\varphi=13$ и третьей сфере $N_{\mathrm{shell}}(3)=92$ определяют три угла смешивания нейтрино:
@@ -316,13 +320,16 @@ $\alpha_s(v)=d/(\vevHierarchySteps\pi)=3/(8\pi)$.
   \end{aligned}
   \end{equation}
 \item \textbf{Целочисленные каналы слабых распадов ($\tau_\mu,\tau_n$) без множителя $\pi^3$:}
-  релаксация возбуждённой осевой моды мюона ($g=1\to 0$) идёт через $N_{\mathrm{open}}(\mu) = \geomNeighborTwelve(\phaseRingCount - N_\varphi) = 12\times 499 = 5988$ открытых каналов фазового кольца ($\Gamma_\mu = G_F^2 m_\mu^5 f_{\mathrm{Dalitz}}/N_{\mathrm{open}}(\mu) \implies \tau_\mu \approx 2{,}196\ \text{мкс}$), а $\beta$-распад нейтрона идёт через $N_{\mathrm{open}}(n) = N_{\mathrm{HB}}(\geomNeighborTwelve - 1)/\geomNeighborTwelve = 63\times 11/12 = 57{,}75$ каналов амплитудного регистра при аксиальном отношении $g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d N_\varphi} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156} \approx 1{,}27564$ ($\tau_n \approx 875\text{--}879\ \text{с}$).
+  релаксация возбуждённой осевой моды мюона ($g=1\to 0$) идёт через $N_{\mathrm{open}}(\mu) = \geomNeighborTwelve(\phaseRingCount - N_\varphi) = 12\times 499 = 5988$ открытых каналов фазового кольца ($\Gamma_\mu = G_F^2 m_\mu^5 f_{\mathrm{Dalitz}}/N_{\mathrm{open}}(\mu) \implies \tau_\mu \approx 2{,}196\ \text{мкс}$), а $\beta$-распад нейтрона идёт через $N_{\mathrm{open}}(n) = N_{\mathrm{HB}}(\geomNeighborTwelve - 1)/\geomNeighborTwelve = 63\times 11/12 = 57{,}75$ каналов амплитудного регистра ($\tau_n \approx 875\text{--}879\ \text{с}$) при аксиальном отношении:
+  \[
+    g_A \;=\; \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} \;=\; \frac{5}{4} + \frac{1}{39} \;=\; \frac{199}{156} \;\approx\; 1{,}27564.
+  \]
 \end{enumerate}
 \end{theorem}
 
 \begin{table}[htbp]
 \centering
-\caption{Сводный вихревой атлас частиц, углов смешивания и каналов распада Стандартной модели на кубооктаэдре~\latGCKshort\ (\texttt{SM\_vortex\_clique\_atlas}).}
+\caption{Сводный вихревой атлас частиц, углов смешивания и каналов распада Стандартной модели на кубооктаэдре~\latGCKshort.}
 \label{tab:floor2-sm-vortex-atlas}
 \scriptsize
 \setlength{\tabcolsep}{2.5pt}

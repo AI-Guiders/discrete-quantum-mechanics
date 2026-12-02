@@ -2,12 +2,13 @@
 
 \label{ch:applied-materials-cad-superconductivity}
 
-\section{Квантование потока Купера--Ааронова--Бома и генеративный синтез сплавов по замкнутым оболочкам кубооктаэдра}
+\section{Квантование потока в эффекте Ааронова--Бома для пар Купера и генеративный синтез сплавов по замкнутым оболочкам кубооктаэдра}
 \label{sec:applied-cooper-and-alloys}
 
-\begin{theorem}[Оператор куперовского возврата $2e$ на полупериоде $\Phi_{\mathrm{Pauli}}(d)$ и генеративного замыкания функциональных сплавов и сверхпроводников]
+\begin{theorem}[Куперовский возврат $2e$ на полупериоде $\Phi_{\mathrm{Pauli}}(d)$ и синтез сплавов]
 \label{thm:applied-materials-and-superconductors}
-Для любого $d\in\mathbb{N}$ операторный закон Каталана $\mathrm{CatalanLaw}(P,d)$ (\texttt{generative\_materials\_cooper\_pairing\_and\_superconductor\_shells\_operator} в \texttt{lean/MtCarrier/UnifiedOperators.lean}) эквивалентен системе следующих операторных тождеств:
+\lean{generative_materials_cooper_pairing_and_superconductor_shells_operator}
+Для любого $d\in\mathbb{N}$ условие $1+2^d=d^2$ ($\mathrm{CatalanLaw}(P,d)$) эквивалентно системе следующих операторных тождеств:
 \begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
 \item \textbf{Удвоение фазового отклика куперовской пары ($2e = \mathrm{c0OverCSqOp}(d)\cdot e$):}
   операторы чётной и нечётной голономии спин-синглетной пары $\mathrm{cooperPairProjCOp}(d,\Delta\varphi) = \mathcal{C}_d(\mathrm{c0OverCSqOp}(d)\cdot\Delta\varphi)$ и $\mathrm{cooperPairProjSOp}(d,\Delta\varphi) = \mathcal{S}_d(\mathrm{c0OverCSqOp}(d)\cdot\Delta\varphi)$ достигают деструктивного минимума уже на четверть-периодном седле $Q_\square(d)$ и полного конструктивного возврата Ааронова--Бома на полупериоде противофазы $\Phi_{\mathrm{Pauli}}(d)$:

@@ -50,7 +50,11 @@
 \item \textbf{Закон инерции в зазоре зацепления зуба ($|\Delta\varphi|\le 40 < 41 \implies \Phi_{\mathrm{rad}} = 0$):}
   пока разность фаз между соседними узлами меньше порога зацепления зуба $\Delta\varphi_{\mathrm{disc}} = 41$, число излучённых квантов $\hat{n}_E(\Delta\varphi) = \lfloor|\Delta\varphi|/41\rfloor = 0$ равно нулю, и ротор вращается по инерции ($\Delta^2\varphi = 0 \implies \Delta\varphi = v_0 = \mathrm{const}$) без трения, без излучения и без тепла Ландауэра.
 \item \textbf{Второй закон Ньютона (обратимый шаг Верле с переменной инерцией узла):}
-  $\Delta^2\varphi(\mathbf{x},t) = \varphi(t+1)-2\varphi(t)+\varphi(t-1) = \lfloor N_{\mathrm{torque}}(\mathbf{x},t)/D(\mathbf{x},t)\rfloor$ ($\det = +1\in\mathrm{SL}_2(\mathbb{Z})$), где ускорение фазы равно отношению момента силы $N_{\mathrm{torque}}$ к локальному моменту инерции (импедансу ворот) узла $D(\mathbf{x})\in[8\,192,\; 833\times 8\,192]$.
+  \[
+    \Delta^2\varphi(\mathbf{x},t) \;=\; \varphi(t+1) - 2\varphi(t) + \varphi(t-1) \;=\; \left\lfloor \frac{N_{\mathrm{torque}}(\mathbf{x},t)}{D(\mathbf{x},t)} \right\rfloor
+    \qquad \bigl(\det = +1\in\mathrm{SL}_2(\mathbb{Z})\bigr),
+  \]
+  где ускорение фазы равно отношению момента силы $N_{\mathrm{torque}}$ к локальному моменту инерции (импедансу ворот) узла $D(\mathbf{x})\in[8\,192,\; 833\times 8\,192]$.
 \item \textbf{Третий закон Ньютона по всем 12 валам кубооктаэдра ($\mathcal{S}_3(-\Delta\varphi) = -\mathcal{S}_3(\Delta\varphi)$):}
   сила действия узла $\mathbf{x}$ на соседа $\mathbf{y}$ равна и противоположна силе противодействия ($F_{\mathbf{x}\to\mathbf{y}} + F_{\mathbf{y}\to\mathbf{x}} \equiv 0$), откуда без единого дополнительного постулата следуют законы сохранения энергии, импульса, момента импульса, заряда, правила Кирхгофа и уравнения Максвелла ($D_{k+1} D_k = 0$).
 \end{enumerate}

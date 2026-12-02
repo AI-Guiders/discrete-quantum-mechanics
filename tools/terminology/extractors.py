@@ -42,8 +42,11 @@ NAMED_CONSTRUCT_RE = re.compile(
 # 3. Theorem / lemma / proposition / corollary optional title `[...]`
 THEOREM_HEADER_RE = re.compile(r"\\begin\{(?:theorem|lemma|proposition|corollary)\}\[([^\]]+)\]")
 
-# 4. Inline \texttt{...} identifiers
-INLINE_CODE_RE = re.compile(r"\\texttt\{([a-zA-Z0-9_\\]+)\}")
+# 4. Inline \texttt{...} identifiers and .lean file paths
+INLINE_CODE_RE = re.compile(r"\\texttt\{([a-zA-Z0-9_\\/.]+)\}")
+
+# 5. Inline math $...$ (single dollar, not $$...$$)
+INLINE_MATH_RE = re.compile(r"(?<!\$)\$(?!\$)([^$\n]+)\$(?!\$)")
 
 
 def extract_candidates(path: Path) -> list[TermCandidate]:
@@ -102,5 +105,18 @@ def extract_candidates(path: Path) -> list[TermCandidate]:
                         text=ident,
                     )
                 )
+
+            # Skip table rows (contain '&') and headers when checking inline math length in prose
+            if "&" not in line and not stripped.startswith(("\\chapter", "\\section", "\\subsection", "\\caption", "\\begin{theorem}", "\\begin{lemma}", "\\begin{proposition}", "\\begin{corollary}")):
+                for m in INLINE_MATH_RE.finditer(line):
+                    math_expr = m.group(1).strip()
+                    candidates.append(
+                        TermCandidate(
+                            file=path,
+                            line=lineno,
+                            kind="inline_math",
+                            text=math_expr,
+                        )
+                    )
 
     return candidates
