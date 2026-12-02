@@ -1,0 +1,106 @@
+"""
+Document extractors (`tools/terminology/extractors.py`).
+
+Pure parsing responsibility: extracts eponyms, named scientific constructs, theorem headers,
+and inline code identifiers from LaTeX (`.tex`) files without any network or policy logic.
+"""
+
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+from .models import TermCandidate
+
+# 1. Hyphenated multi-surname eponyms in LaTeX (e.g. Коши--Римана, Оккама--Мальцева)
+HYPHEN_EPONYM_RE = re.compile(r"\b([А-ЯЁA-Z][а-яёa-z]{2,}(?:--[А-ЯЁA-Z][а-яёa-z]{2,})+)\b")
+
+# 2. Named scientific constructs: "<Headword> <CapitalizedName(--CapitalizedName)*>"
+NAMED_CONSTRUCT_RE = re.compile(
+    r"\b("
+    r"[Тт]еорем[аыуеой]|"
+    r"[Лл]емм[аыуеой]|"
+    r"[Зз]акон[ауеом]?|"
+    r"[Уу]равнени[еяюемй]|"
+    r"[Тт]ождеств[оауом]|"
+    r"[Нн]еравенств[оауом]|"
+    r"[Пп]арадокс[ауеом]?|"
+    r"[Бб]ритв[аыуеой]|"
+    r"[Пп]одъём[ауеом]?|"
+    r"[Оо]деял[оауом]|"
+    r"[Пп]ринцип[ауеом]?|"
+    r"[Уу]слови[еяюемй]|"
+    r"[Фф]ормул[аыуеой]|"
+    r"[Мм]атриц[аыуеой]|"
+    r"[Оо]пределител[ьяюем]?|"
+    r"[Вв]ронскиан[ауеом]?|"
+    r"[Пп]роектор[аыуом]?|"
+    r"[Аа]лгебр[аыуеой]"
+    r")\s+((?:де\s+)?[А-ЯЁ][а-яё]{2,}(?:--[А-ЯЁ][а-яё]{2,})*)"
+)
+
+# 3. Theorem / lemma / proposition / corollary optional title `[...]`
+THEOREM_HEADER_RE = re.compile(r"\\begin\{(?:theorem|lemma|proposition|corollary)\}\[([^\]]+)\]")
+
+# 4. Inline \texttt{...} identifiers
+INLINE_CODE_RE = re.compile(r"\\texttt\{([a-zA-Z0-9_\\]+)\}")
+
+
+def extract_candidates(path: Path) -> list[TermCandidate]:
+    """Extract all terminology and prose candidates from a LaTeX file."""
+    candidates: list[TermCandidate] = []
+    lines = path.read_text(encoding="utf-8").splitlines()
+
+    for lineno, line in enumerate(lines, start=1):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("%"):
+            continue
+
+        for m in HYPHEN_EPONYM_RE.finditer(line):
+            eponym = m.group(1)
+            candidates.append(
+                TermCandidate(
+                    file=path,
+                    line=lineno,
+                    kind="hyphen_eponym",
+                    text=eponym,
+                    eponym=eponym,
+                )
+            )
+
+        for m in NAMED_CONSTRUCT_RE.finditer(line):
+            headword, eponym = m.group(1), m.group(2)
+            candidates.append(
+                TermCandidate(
+                    file=path,
+                    line=lineno,
+                    kind="named_construct",
+                    text=f"{headword} {eponym}",
+                    headword=headword,
+                    eponym=eponym,
+                )
+            )
+
+        for m in THEOREM_HEADER_RE.finditer(line):
+            candidates.append(
+                TermCandidate(
+                    file=path,
+                    line=lineno,
+                    kind="theorem_header",
+                    text=m.group(1),
+                )
+            )
+
+        if not stripped.startswith("\\lean{"):
+            for m in INLINE_CODE_RE.finditer(line):
+                ident = m.group(1).replace("\\allowbreak", "").replace("\\_", "_").strip()
+                candidates.append(
+                    TermCandidate(
+                        file=path,
+                        line=lineno,
+                        kind="inline_code",
+                        text=ident,
+                    )
+                )
+
+    return candidates

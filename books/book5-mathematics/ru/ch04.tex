@@ -1,35 +1,35 @@
-\chapter{Трёхшахтные планетарные дифференциалы \texorpdfstring{$\mathcal{A} + \mathcal{B} = \mathcal{C}$}{A + B = C}, вронскиан Мейсона--Стотерса и проекторы Лагранжа--Вандермонда}
+\chapter{Трёхшахтные планетарные дифференциалы \texorpdfstring{$\mathcal{A} + \mathcal{B} = \mathcal{C}$}{A + B = C}, теорема Мейсона--Стотерса и интерполяция Лагранжа}
 
 \label{ch:math-planetary-differentials}
 
-\section{Ортогональный репер трёхшахтного дифференциала \texorpdfstring{$\mathcal{F}_3$}{F3}, матрица моментов Ганкеля и целочисленный вронскиан Мейсона--Стотерса}
+\section{Ортогональный репер дифференциала \texorpdfstring{$\mathcal{F}_3$}{F3}, матрица Ганкеля и теорема Мейсона--Стотерса}
 
-Любой трёхшахтный аддитивный баланс $A + B = C$ при факторизации валов $A = a_1 a_2 = \widetilde{A}X^3$, $B = b_1 b_2 = \widetilde{B}Y^3$, $C = c_1 c_2 = \widetilde{C}Z^3$ (с кубическим дефектом $S_3 = A + B - C$ и дефектами нижних этажей $S_1 = \widetilde{A}X + \widetilde{B}Y - \widetilde{C}Z$, $S_2 = \widetilde{A}X^2 + \widetilde{B}Y^2 - \widetilde{C}Z^2$) задаёт ортогональность вектора радиусов $\mathbf{r} = (a_1, b_1, c_1)$ и вектора угловых скоростей $\mathbf{\omega} = (a_2, b_2, -c_2)$ ($\mathbf{r}\cdot\mathbf{\omega} = A + B - C$).
+Любой трёхшахтный аддитивный баланс $A + B = C$ при факторизации валов $A = a_1 a_2 = \widetilde{A}X^3$, $B = b_1 b_2 = \widetilde{B}Y^3$, $C = c_1 c_2 = \widetilde{C}Z^3$ (с кубическим дефектом $S_3 = A + B - C$ и дефектами нижних этажей $S_1 = \widetilde{A}X + \widetilde{B}Y - \widetilde{C}Z$, $S_2 = \widetilde{A}X^2 + \widetilde{B}Y^2 - \widetilde{C}Z^2$) задаёт ортогональность вектора радиусов $\mathbf{r} = (a_1, b_1, c_1)^{\mathsf{T}}$ и вектора угловых скоростей $\boldsymbol{\omega} = (a_2, b_2, -c_2)^{\mathsf{T}}$ ($\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega} = A + B - C$).
 
-\begin{theorem}[Ортогональный репер дифференциала $\mathcal{F}_3$, определитель Ганкеля--Вандермонда, целочисленный вронскиан Мейсона--Стотерса, проекторы Лагранжа--Вандермонда и стереографическое вложение в ротатор $\mathbb{Z}_{4Q}$]
+\begin{theorem}[Ортогональный репер $\mathcal{F}_3$, матрица Ганкеля и интерполяция Лагранжа]
 \label{thm:math-abc-planetary-wronskian-full}
 \lean{thm8_unified_3x3_pillai_abc_skeletal_matrix_and_radical_floor_embedding, thm9_pillai_abc_differential_bezout_and_pade_laws, thm12_reverse_pade_bezout_cubic_annihilation_and_radical_bound, thm13_integer_mason_stothers_cubic_wronskian_and_fourth_power_det, thm14_master_pillai_and_abc_bilateral_convergence_chains, thm14b_abc_hankel_vandermonde_floor_defect_trichotomy_and_bilateral_bezout_bracket, thm14c_abc_three_shaft_minor_closure_and_joint_beta_gamma_brackets, thm16_weierstrass_stereographic_abc_embedding_into_z512_rotator, thm30_unified_pillai_abc_collatz_planetary_differential_bridge}
 \uses{thm:math-wronskian-weierstrass-quadratures, thm:math-pade-tower-cubic-compression}
 \leanok
-Для произвольных целых параметров $(\widetilde{A}, \widetilde{B}, \widetilde{C}, X, Y, Z, u_0, v_0, t)$ с весами валов $w_x = \widetilde{A}X$, $w_y = \widetilde{B}Y$, $w_z = \widetilde{C}Z$, полным радикал-скелетом $R_{\mathrm{full}} = (\widetilde{A}\widetilde{B}\widetilde{C})(X Y Z)$ и определителем Безу $d_{\mathrm{Bez}} = w_x v_0 - w_y u_0$ выполняются следующие безусловные тождества:
+Для произвольных целых параметров $(\widetilde{A}, \widetilde{B}, \widetilde{C}, X, Y, Z, u_0, v_0, t)$ с весами валов $w_x = \widetilde{A}X$, $w_y = \widetilde{B}Y$, $w_z = \widetilde{C}Z$, полным радикал-скелетом $R_{\mathrm{full}} = (\widetilde{A}\widetilde{B}\widetilde{C})(X Y Z)$ и линейной формой Безу $d_{\mathrm{Bez}} = w_x v_0 - w_y u_0$ выполняются следующие безусловные тождества:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Тождество Лагранжа--Бине--Коши репера $\mathcal{F}_3$ и факторизация определителя Ганкеля $3\times 3$:}
-  для миноров $M_{BC} = b_1 c_2 + c_1 b_2$, $M_{CA} = c_1 a_2 + a_1 c_2$, $S_{AB} = a_1 b_2 - b_1 a_2$, $M_{AB} = a_1 b_2 + b_1 a_2$ и матрицы моментов Ганкеля $\mathcal{H}_3 = \bigl(S_{i+j-1}\bigr)_{i,j=0}^2$ ($S_k = \widetilde{A}X^k + \widetilde{B}Y^k - \widetilde{C}Z^k$) выполняются:
+\item \textbf{Тождество Лагранжа для репера $\mathcal{F}_3$ и матричная факторизация Ганкеля через определитель Вандермонда:}
+  для миноров $M_{BC} = b_1 c_2 + c_1 b_2$, $M_{CA} = c_1 a_2 + a_1 c_2$, $S_{AB} = a_1 b_2 - b_1 a_2$, $M_{AB} = a_1 b_2 + b_1 a_2$ и матрицы моментов Ганкеля $\mathcal{H}_3 = \bigl(S_{i+j-1}\bigr)_{i,j=0}^2 \in M_3(\mathbb{Z})$, которая раскладывается в произведение $\mathcal{H}_3 = V^{\mathsf{T}}\operatorname{diag}(\widetilde{A}, \widetilde{B}, -\widetilde{C})V$ с матрицей Вандермонда $V \in M_3(\mathbb{Z})$ узлов $(X, Y, Z)$, выполняются:
   \begin{align}
-    M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (a_1 a_2 + b_1 b_2 - c_1 c_2)^2 &\equiv (a_1^2 + b_1^2 + c_1^2)(a_2^2 + b_2^2 + c_2^2), \label{eq:math-frame-f3-lagrange} \\
+    M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega})^2 &\equiv \|\mathbf{r}\|_2^2\,\|\boldsymbol{\omega}\|_2^2, \label{eq:math-frame-f3-lagrange} \\
     (A + B)^2 + S_{AB}^2 &\equiv (A - B)^2 + M_{AB}^2 \;=\; (a_1^2 + b_1^2)(a_2^2 + b_2^2), \label{eq:math-brahmagupta-shafts} \\
-    -\det\mathcal{H}_3 &\equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2. \label{eq:math-hankel-vandermonde-det}
+    -\det\mathcal{H}_3 = -\det(V^{\mathsf{T}} D V) &\equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(\det V)^2 \;=\; \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2. \label{eq:math-hankel-vandermonde-det}
   \end{align}
-\item \textbf{Калибровочно-инвариантный кубический вронскиан Мейсона--Стотерса и определитель четвёртых степеней:}
-  для калибровочно-сдвинутого семейства $(\alpha(t), \beta(t)) = \bigl(u_0 Z^2 + t w_x,\ v_0 Z^2 + t w_y\bigr)$ и квадратичных валов $A^*(t) = \alpha(t) X^2$, $B^*(t) = \beta(t) Y^2$ кубический вронскиан $W^*(t) := A B^*(t) - B A^*(t)$ не зависит от калибровочного параметра $t$ ($\Delta_t W^*(t) \equiv 0$, сохранение Нётер) и удовлетворяет тождествам:
+\item \textbf{Калибровочно-инвариантный кубический вронскиан в теореме Мейсона--Стотерса и определитель четвёртых степеней:}
+  для калибровочно-сдвинутого семейства $(\alpha(t), \beta(t)) = \bigl(u_0 Z^2 + t w_x,\ v_0 Z^2 + t w_y\bigr)$ и квадратичных валов $A^*(t) = \alpha(t) X^2$, $B^*(t) = \beta(t) Y^2$ кубический вронскиан $W^*(t) := A B^*(t) - B A^*(t) = \det\begin{pmatrix} A & B \\ A^*(t) & B^*(t) \end{pmatrix}$ не зависит от калибровочного параметра $t$ ($\Delta_t W^*(t) \equiv 0$, теорема Нётер) и удовлетворяет тождествам:
   \begin{align}
     w_x\,\beta(t) - w_y\,\alpha(t) &\equiv d_{\mathrm{Bez}}\,Z^2, \label{eq:math-ms-minor-z2} \\
     W^*(t) := A\,B^*(t) - B\,A^*(t) &\equiv d_{\mathrm{Bez}}\,(X^2 Y^2 Z^2), \label{eq:math-ms-cubic-wronskian} \\
     d_{\mathrm{Bez}}\,(A B C) &\equiv R_{\mathrm{full}}\,W^*(t), \label{eq:math-volume-wronskian-equiv} \\
     -\det\mathcal{W}_{\mathrm{MS}} &\equiv d_{\mathrm{Bez}}\,\bigl(X^4 + Y^4 + Z^4\bigr) + \bigl(Y^2 u_0 - X^2 v_0\bigr)\,S_3. \label{eq:math-ms-fourth-power-det}
   \end{align}
-\item \textbf{Проекторы Лагранжа--Вандермонда по дефектам этажей $(S_1, S_2, S_3)$ и трёхшахтная система коллапса объёма:}
-  на любых этажах $(S_1, S_2, S_3)$ выполняются точные проекционные тождества Лагранжа--Вандермонда и трёхшахтные уравнения дефектов миноров $d_{\mathrm{Min},Z} = Z^2 - (w_x\beta - w_y\alpha)$, $d_{\mathrm{Min},Y} = Y^2 - (w_x\gamma - w_z\alpha)$, $d_{\mathrm{Min},X} = X^2 - (w_z\beta - w_y\gamma)$:
+\item \textbf{Интерполяционные проекторы для матрицы Вандермонда по вектору дефектов этажей $\mathbf{S} = (S_1, S_2, S_3)^{\mathsf{T}}$:}
+  обращение матрицы Вандермонда по интерполяционной формуле Лагранжа выражает валы $(A, B, C)$ через вектор дефектов $\mathbf{S} = (S_1, S_2, S_3)^{\mathsf{T}}$ и дефекты миноров $d_{\mathrm{Min},Z} = Z^2 - (w_x\beta - w_y\alpha)$, $d_{\mathrm{Min},Y} = Y^2 - (w_x\gamma - w_z\alpha)$, $d_{\mathrm{Min},X} = X^2 - (w_z\beta - w_y\gamma)$:
   \begin{align}
     C\,(Z - X)(Z - Y) &\equiv Z^2\,\bigl(S_2(X + Y) - S_1 X Y - S_3\bigr), \label{eq:math-vandermonde-proj-c} \\
     A\,(X - Y)(X - Z) &\equiv X^2\,\bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr), \label{eq:math-vandermonde-proj-a} \\
@@ -38,8 +38,8 @@
     w_z\,B + (\widetilde{B}\widetilde{C}^2)(Y Z^2)\,\alpha - R_{\mathrm{full}}\,\gamma &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Y}, \label{eq:math-three-shaft-collapse-b} \\
     w_y w_z\,A - R_{\mathrm{full}}(w_z\beta - w_y\gamma) &\equiv R_{\mathrm{full}}\,d_{\mathrm{Min},X}. \label{eq:math-three-shaft-collapse-a}
   \end{align}
-\item \textbf{Стереографическое вложение трёхшахтного дифференциала $\mathcal{C} := \mathcal{A} + \mathcal{B}$ в ротатор $\mathbb{Z}_{4Q}$ и двусторонняя целочисленная вилка захвата ячейки:}
-  для любого четверть-периода $Q \in \mathbb{Z}$, фазы $\varphi_0 \in \mathbb{Z}$ ($\mathcal{C}_{\mathrm{rot}} = Q - \varphi_0,\ \mathcal{S}_{\mathrm{rot}} = \varphi_0$), резидуала ротатора $I_{\mathrm{rot}} = \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}$ и определителя Безу $g = \mathcal{A}v - \mathcal{B}u$ ($w = u + v$, $\Delta_{\mathrm{rot}} = \mathcal{C}_{\mathrm{rot}}v - \mathcal{S}_{\mathrm{rot}}u$) выполняются:
+\item \textbf{Стереографическое вложение трёхшахтного дифференциала $\mathcal{C} := \mathcal{A} + \mathcal{B}$ в ротатор $\mathbb{Z}_{4Q}$:}
+  для любого четверть-периода $Q \in \mathbb{Z}$, фазы $\varphi_0 \in \mathbb{Z}$ ($\mathcal{C}_{\mathrm{rot}} = Q - \varphi_0,\ \mathcal{S}_{\mathrm{rot}} = \varphi_0$), определителя $I_{\mathrm{rot}} = \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}$ и линейной формы Безу $g = \mathcal{A}v - \mathcal{B}u$ ($w = u + v$, $\Delta_{\mathrm{rot}} = \mathcal{C}_{\mathrm{rot}}v - \mathcal{S}_{\mathrm{rot}}u$) выполняются:
   \begin{align}
     Q\,\mathcal{A} &\equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
     Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \label{eq:math-rotator-ab-split} \\
@@ -51,5 +51,5 @@
 
 \begin{proof}
 \leanok
-Все полиномиальные тождества~\eqref{eq:math-frame-f3-lagrange}--\eqref{eq:math-rotator-bezout-det} следуют из раскрытия скобок в коммутативном кольце $\mathbb{Z}$.
+Тождество~\eqref{eq:math-hankel-vandermonde-det} следует из теоремы об определителе произведения матриц $\det(V^{\mathsf{T}} D V) = (\det D)(\det V)^2$, а остальные матричные и полиномиальные тождества~\eqref{eq:math-frame-f3-lagrange}--\eqref{eq:math-rotator-bezout-det} проверяются прямым раскрытием скобок в кольце $\mathbb{Z}$.
 \end{proof}

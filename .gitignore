@@ -18,6 +18,7 @@ build/
 
 # --- CDP / local IDE habitat (not SSOT) ---
 .cdp/
+.cache/
 
 # --- Ad-hoc sim & verify output (SSOT envelope: mt_ca.app.results schema) ---
 runs/*

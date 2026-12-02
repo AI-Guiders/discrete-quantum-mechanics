@@ -11,6 +11,28 @@ local current_ch = 0
 local current_sec = 0
 local eq_counter = 0
 local tab_counter = 0
+local doc_lang = "ru"
+
+local EN_HEADWORD_MAP = {
+  ["Теорема"] = "Theorem",
+  ["Лемма"] = "Lemma",
+  ["Предложение"] = "Proposition",
+  ["Следствие"] = "Corollary",
+  ["Определение"] = "Definition",
+  ["Условие"] = "Condition",
+  ["Замечание"] = "Remark",
+  ["Доказательство"] = "Proof",
+}
+
+local function localize_headword(s)
+  if doc_lang ~= "en" then
+    return s
+  end
+  for ru, en in pairs(EN_HEADWORD_MAP) do
+    s = s:gsub("^" .. ru, en)
+  end
+  return s
+end
 
 -- Global label registry across the entire document AST:
 -- labels[id] = { ch = int, text = string }
@@ -91,7 +113,7 @@ local function pass1_div(el)
     if #el.content > 0 and (el.content[1].t == "Para" or el.content[1].t == "Plain") then
       local first_inlines = el.content[1].content
       if #first_inlines >= 1 and first_inlines[1].t == "Strong" then
-        local strong_txt = pandoc.utils.stringify(first_inlines[1])
+        local strong_txt = localize_headword(pandoc.utils.stringify(first_inlines[1]))
         if strong_txt ~= "" then
           lbl_txt = strong_txt
         end
@@ -387,7 +409,7 @@ local function pass2_div(el)
       end
 
       local title_md = pandoc.write(pandoc.Pandoc({ pandoc.Plain(title_inlines) }), MD_FORMAT, { wrap_text = "wrap-none" })
-      title_md = title_md:gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", ""):gsub("%.$", "")
+      title_md = localize_headword(title_md:gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", ""):gsub("%.$", ""))
       if title_md ~= "" then
         header_title = title_md
       end
@@ -424,13 +446,22 @@ local function pass2_div(el)
     id_anchor,
     marker,
     adm_kind,
-    header_title:gsub('"', "'"),
+    localize_headword(header_title):gsub('"', "'"),
     table.concat(indented_lines, "\n")
   )
   return pandoc.RawBlock("markdown", raw)
 end
 
 function Pandoc(doc)
+  if doc.meta.lang then
+    doc_lang = pandoc.utils.stringify(doc.meta.lang)
+  elseif doc.meta.split_out_dir then
+    local out_dir_str = pandoc.utils.stringify(doc.meta.split_out_dir)
+    if out_dir_str:find("/en/") or out_dir_str:find("\\en\\") then
+      doc_lang = "en"
+    end
+  end
+
   -- Step 1: Collect \gls definitions from Pandoc AST links
   doc = doc:walk({ Link = collect_gls_link })
   doc = doc:walk({ Para = clean_para_if_empty })
