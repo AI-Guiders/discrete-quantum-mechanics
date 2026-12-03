@@ -1,0 +1,40 @@
+\section{Планковская решётка}
+\label{sec:planck-lattice}
+
+\begin{definition}[Планковская решётка]
+\label{def:planck-lattice}
+Носитель \gls{symb:Lambda} --- \latGCK\ \gls{symb:auto:Rthree}
+(теорема~\ref{thm:fcc-choice}, \cref{def:packing-types}).
+Срез плоскостью \gls{symb:auto:m1778cd99} даёт гексагональный слой \gls{symb:auto:m7d643fa8} (\cref{sec:hex-slice}, \cref{fig:carrier-fcc-111-slice}).
+Объём элементарной ячейки Вороного
+\[
+ v_{\hv}=\caStepSpace^3/\sqrt{2}.
+\]
+\end{definition}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=1.0]
+ \def\r{0.28}
+ \IsoSphereInk{0}{0}{0}{\r}
+ \foreach \x/\y/\z in {
+ 1,1,0/1,-1,0/-1,1,0/-1,-1,0,
+ 1,0,1/1,0,-1/-1,0,1/-1,0,-1,
+ 0,1,1/0,1,-1/0,-1,1/0,-1,-1
+ } {
+ \IsoSphereMuted{\x}{\y}{\z}{\r}
+ }
+ \draw[carrier muted, dashed, fill=gray!8, opacity=0.45]
+ (-1.2,-1.2,1.2) -- (1.2,-1.2,0) -- (1.2,1.2,-0.4) -- (-1.2,1.2,0.4) -- cycle;
+ \node[carrier muted, font=\scriptsize, anchor=south west] at (-1.0,0.5,0.5) {$\{111\}$};
+\end{tikzpicture}
+ \caption{Носитель \latGCKshort\ и срез плоскостью \gls{symb:auto:m1778cd99}: вложенный гексагональный слой.}
+ \label{fig:carrier-fcc-111-slice}
+\end{figure}
+
+Для этого носителя \gls{symb:auto:madc62b5b} при \gls{symb:auto:me6bdce7c},
+где \gls{symb:auto:m9fdc738c} --- планковское время в учебниковой нормировке; тогда \gls{symb:auto:mf9d669ac}.
+Это не подгонка задним числом: непрерывное определение \gls{symb:auto:m9fdc738c} предполагает \gls{symb:auto:m77eafddb},
+тогда как на решётке с \gls{symb:auto:me6bdce7c} тактовая и макроскопическая скорости
+принципиально различаются.
+

@@ -1,0 +1,52 @@
+\section{Каузальность и наблюдаемая скорость света}
+\label{sec:c-light-cone}
+
+По решётке сигнал проходит за такт не дальше~\gls{symb:auto:m1e6a1517}.
+На микроуровне мировая линия --- ломаная по рёбрам \gls{symb:auto:m41d5b68c} со скоростью звена~\gls{symb:c0};
+массивная частица --- зигзаг внутри того же конуса (\cref{fig:carrier-worldlines-fcc,fig:carrier-worldlines-hex}).
+Макроскопический наблюдатель, осредняя поле на масштабах \gls{symb:auto:m639dc8b5},
+восстанавливает null-линию со скоростью \gls{symb:auto:m713627a0} на \latGCK.
+Локальная структура размера порядка~\gls{symb:a} несёт конус~\gls{symb:c0};
+составная структура, простирающаяся на многие ячейки, усредняется до макроскопической~\gls{symb:clight}.
+По \cref{prop:m-one-tick-cone,prop:t-speed-limit} на~\gls{symb:Ttemp} не возникает фронта
+с наблюдаемой скоростью \gls{symb:auto:mfb62b40c}; на~\gls{symb:Mlayer} сигнал не выходит за конус~\gls{symb:c0}
+(одно ребро за \gls{symb:dt}).
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=2.05cm, y=2.05cm]
+ \def\tlim{1.2}
+ \def\xlim{1.25}
+ \def\kappa{0.7071}
+ \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+ \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+ \draw[carrier muted, line width=0.65pt]
+ (0,0) -- (0.22,0.18) -- (0.38,0.08) -- (0.55,0.22) -- (0.72,0.12);
+ \pgfmathsetmacro{\cmacro}{1.08/\kappa}
+ \draw[carrier object] (0,0) -- (\xlim,\xlim/\cmacro);
+ \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.35) {$\caSignalSpeed$};
+ \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.72) {$c=\symKappa \caSignalSpeed$};
+\end{tikzpicture}
+ \caption{Мировые линии на \latGCKshort\ (\gls{symb:auto:me6bdce7c}): микро-null, зигзаг и макро-фотон \gls{symb:auto:m713627a0}.}
+ \label{fig:carrier-worldlines-fcc}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=2.05cm, y=2.05cm]
+ \def\tlim{1.2}
+ \def\xlim{1.25}
+ \def\kappa{0.8660}
+ \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+ \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+ \draw[carrier muted, line width=0.65pt]
+ (0,0) -- (0.22,0.18) -- (0.38,0.08) -- (0.55,0.22) -- (0.72,0.12);
+ \pgfmathsetmacro{\cmacro}{1.08/\kappa}
+ \draw[carrier object] (0,0) -- (\xlim,\xlim/\cmacro);
+ \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.35) {$\caSignalSpeed$};
+ \node[anchor=west, font=\scriptsize, inner sep=1pt] at (0.45,0.72) {$c=\symKappa \caSignalSpeed$};
+\end{tikzpicture}
+ \caption{Мировые линии на гекс-срезе \gls{symb:auto:m7d643fa8} (\gls{symb:auto:ma28b7af8}).}
+ \label{fig:carrier-worldlines-hex}
+\end{figure}
+

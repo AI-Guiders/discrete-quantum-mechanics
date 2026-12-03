@@ -1,0 +1,413 @@
+\section{Выбор \latGCKgen\ с двенадцатью соседями из правила «один такт = одно ребро»}
+\label{sec:fcc-choice}
+
+В~\cref{sec:epsilon} установлено главное правило дискретного переноса: \emph{перемещаться можно только по рёбрам каузальной окрестности \gls{symb:auto:m41d5b68c} --- один такт~\gls{symb:dt} равен одному ребру}. Если между двумя узлами нет ребра, однотактовый переход между ними невозможен. Посмотрим, что из этого правила с необходимостью следует для размерности пространства~\gls{symb:dimD} и устройства самой оболочки~\gls{symb:auto:m41d5b68c}.
+
+Пусть в \gls{symb:dimD}-мерном пространстве заданы \gls{symb:dimD} единичных базисных векторов \gls{symb:auto:m56d93c5a}.
+\begin{enumerate}
+\item \textbf{Откуда берётся уравнение Каталана \gls{symb:auto:m7625813b} и размерность \gls{symb:auto:m6e65bd21}:}
+ на планковском полу (\cref{sec:planck-floor,sec:descent-phase-disc}) неделимая элементарная ячейка~\gls{symb:Vp} не может быть заполнена дробно --- она либо свободна (0), либо занята (1). Поэтому внутри одного узла собственное состояние выбора складывается из 1~бита занятости самой центральной ячейки (остаться на месте вне осей) и \gls{symb:auto:md51f2c42} бинарных комбинаций участия (свободно/занято) вдоль \gls{symb:dimD} единичных векторов \gls{symb:auto:m56d93c5a} --- всего \gls{symb:auto:m707b3333} состояний. С другой стороны, любой элементарный акт движения или поворота на решётке есть перенос занятости с одного единичного вектора \gls{symb:auto:m80a2d907} на другой единичный вектор \gls{symb:auto:mde0b7ed0}; таких упорядоченных пар единичных векторов \gls{symb:auto:m2d671b53} существует ровно \gls{symb:auto:maaf42146}. Чтобы узел кодировал все элементарные переходы \gls{symb:auto:m2d671b53} своим собственным состоянием без внешней памяти, число состояний выбора обязано совпадать с числом пар переходов:
+ \begin{equation}
+ \label{eq:catalan-from-edges}
+ 1 + 2^d \;=\; d^2 \quad\Longleftrightarrow\quad d = 3 \qquad \bigl(1 + 2^3 = 9 = 3^2\bigr).
+ \end{equation}
+\item \textbf{Почему поворот обязан быть ребром \gls{symb:auto:m6dfbc9ee} (\gls{symb:auto:m3395bb00} рёбер кубооктаэдра):}
+ разложим \gls{symb:auto:m028a2932} пар переходов \gls{symb:auto:m2d671b53} на \gls{symb:auto:m6e65bd21} продольные пары \gls{symb:auto:mf9f0585f} вдоль одной и той же оси и \gls{symb:auto:ma2a5d3e5} внедиагональных пар \gls{symb:auto:m2d671b53} (\gls{symb:auto:m09eca402}), переводящих движение с оси~\gls{symb:auto:m042dc451} на другую ось~\gls{symb:auto:m5c2dd944}:
+ \[
+ d^2 \;=\; d + d(d-1) \;=\; 3 + 6 \;=\; 9.
+ \]
+ Если один такт равен одному ребру, то \emph{поворот обязан быть ребром}. Простая кубическая сетка (\latPKshort, рёбра \gls{symb:auto:mf29235d5}, \gls{symb:auto:m35f5e907}) составлена только из продольных пар \gls{symb:auto:mf9f0585f} и не содержит ни одного ребра, меняющего направление за один шаг. Чтобы поворот с \gls{symb:auto:m80a2d907} на \gls{symb:auto:mde0b7ed0} (\gls{symb:auto:m09eca402}) осуществлялся за один такт, само ребро обязано иметь вид
+ \begin{equation}
+ \label{eq:turn-edge-cuboct}
+ e \;=\; \pm\mathbf{e}_i \pm\mathbf{e}_j \qquad (1\le i < j \le d).
+ \end{equation}
+ В трёх измерениях (\gls{symb:auto:m6e65bd21}) число независимых плоскостей вращения и наклона (число углов Эйлера \gls{symb:auto:m9495d628}) в точности совпадает с числом осей \gls{symb:auto:m6e65bd21}: это три координатные плоскости \gls{symb:auto:m48907622}. В каждой из трёх плоскостей лежат 4 знаковые комбинации~\eqref{eq:turn-edge-cuboct}, что даёт
+ \[
+ |N(x)| \;=\; 4 + 4 + 4 \;=\; 2d(d-1) \;=\; 12
+ \]
+ поворотных рёбер строго одинаковой евклидовой длины \gls{symb:auto:m8ab1ffab} (в единицах полушага куба), концы которых образуют \textbf{кубооктаэдр} гранецентрированной кубической решётки (\latGCKshort).
+\end{enumerate}
+
+\begin{definition}[Типы упаковки в трёх измерениях]
+\label{def:packing-types}
+Сравнивая носители, используем стандартную кристаллографическую терминологию
+(без англоязычных аббревиатур SC, BCC, FCC, HCP в прозе):
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.52\linewidth}cc@{}}
+\toprule
+название & сокр. & $|N|$ \\
+\midrule
+\latPK & \latPKshort & $6$ \\
+\latOCK & \latOCKshort & $8$ \\
+\latGCK & \latGCKshort & $12$ \\
+\latGPU & \latGPUshort & $12$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Носитель модели --- \latGCK\ \gls{symb:auto:m7e95ada3}.
+В формулах иногда пишут \gls{symb:auto:mf93fc784} как условное обозначение этого типа Браве.
+\end{definition}
+
+\begin{theorem}[Носитель в \gls{symb:auto:m42ba13be}]
+\label{thm:fcc-choice}
+Пусть выполнены: замощение без дыр; единственная длина~\gls{symb:a};
+только светоподобные рёбра за один~\gls{symb:dt};
+изотропия вакуума; один носитель на узел; физическое пространство трёхмерно.
+Тогда \gls{symb:Lambda} --- \latGCK, \gls{symb:auto:ma1bc3771} для всех узлов,
+\gls{symb:auto:meba49e6a}.
+\end{theorem}
+
+\begin{proof}
+Сначала отбираем упаковки с одной длиной ребра и без дыр, затем отсекаем вторую оболочку световым конусом.
+
+\emph{Упаковка.}
+\pusing{модели шара радиуса \gls{symb:auto:m5dd74bf6} на узле}
+Ячейку представляем шаром радиуса \gls{symb:auto:m5dd74bf6}: касание двух шаров есть ребро длины~\gls{symb:a}.
+В трёх измерениях плотнейшая упаковка равных шаров --- гранецентрированная кубическая или гексагональная плотная (теорема Кеплера).
+У каждого шара тогда ровно двенадцать соседей на расстоянии~\gls{symb:a}.
+\latPK\ имеет шесть соседей, \latOCK --- восемь; обе реже и отпадают, раз требуется максимальная плотность при одной длине ребра
+(\cref{fig:carrier-packing-sc,fig:carrier-packing-bcc,fig:carrier-packing-fcc}).
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+ \def\r{0.38}
+ \IsoSphereInk{0}{0}{0}{\r}
+ \foreach \x/\y/\z in {1,0,0/-1,0,0/0,1,0/0,-1,0/0,0,1/0,0,-1} {
+ \IsoSphereMuted{\x}{\y}{\z}{\r}
+ }
+ \node[anchor=north, font=\footnotesize] at (0,-1.15) {ПК, $|N|=6$};
+\end{tikzpicture}
+ \caption{\latPK\ (\latPKshort): \gls{symb:auto:m35f5e907}.}
+ \label{fig:carrier-packing-sc}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+ \def\r{0.36}
+ \IsoSphereInk{0}{0}{0}{\r}
+ \foreach \s in {-1,1} {
+ \IsoSphereMuted{\s}{\s}{\s}{\r}
+ \IsoSphereMuted{\s}{\s}{-\s}{\r}
+ \IsoSphereMuted{\s}{-\s}{\s}{\r}
+ \IsoSphereMuted{-\s}{\s}{\s}{\r}
+ }
+ \node[anchor=north, font=\footnotesize] at (0,-1.2) {ОЦК, $|N|=8$};
+\end{tikzpicture}
+ \caption{\latOCK\ (\latOCKshort): \gls{symb:auto:m1538269f}.}
+ \label{fig:carrier-packing-bcc}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+ \def\r{0.34}
+ \IsoSphereInk{0}{0}{0}{\r}
+ \foreach \x/\y/\z in {
+ 1,1,0/1,-1,0/-1,1,0/-1,-1,0,
+ 1,0,1/1,0,-1/-1,0,1/-1,0,-1,
+ 0,1,1/0,1,-1/0,-1,1/0,-1,-1
+ } {
+ \IsoSphereMuted{\x}{\y}{\z}{\r}
+ }
+ \node[anchor=north, font=\footnotesize] at (0,-1.25) {ГЦК, $|N|=12$};
+\end{tikzpicture}
+ \caption{\latGCK\ (\latGCKshort): \gls{symb:auto:maf0f1eaf}.}
+ \label{fig:carrier-packing-fcc}
+\end{figure}
+
+Плотность и \gls{symb:auto:m001f4f9d} у \latGCKshort\ и \latGPUshort\ совпадают; их различает симметрия.
+\pfrom{требования изотропии вакуума}
+у \latGCKshort\ три равные кубические оси, у \latGPUshort --- выделенная ось слоёв.
+\phence носитель --- \latGCK.
+
+\emph{Световой конус.}
+Двенадцать соседей узла в начале координат, при ребре кубической ячейки \gls{symb:auto:m0186854e}, суть все перестановки
+\[
+ \bigl(\pm\caStepSpace/\sqrt{2},\ \pm\caStepSpace/\sqrt{2},\ 0\bigr).
+\]
+Расстояние до начала
+\[
+ \sqrt{2\cdot(\caStepSpace/\sqrt{2})^2}=\caStepSpace.
+\]
+Вторая оболочка --- перестановки \gls{symb:auto:m8aef1143}, расстояние \gls{symb:auto:m0186854e}.
+\pusing{одного такта \gls{symb:auto:m1e6a1517}}
+интервал до узла второй оболочки
+\[
+ \caSignalSpeed^2\htick^2-(\caStepSpace\sqrt{2})^2=\caStepSpace^2-2\caStepSpace^2=-\caStepSpace^2<0.
+\]
+\pfollows
+узел второй оболочки за этот такт недостижим
+(\cref{fig:carrier-light-cone-2d,fig:carrier-light-cone-3d}).
+Остаётся первая оболочка: \gls{symb:auto:ma1bc3771} (\cref{fig:carrier-fcc-shell}).
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \CarrierLightCone{1.15}{1.35}
+ \fill[carrier muted, opacity=0.25] (-1.35,1.15) -- (0,0) -- (1.35,1.15) -- cycle;
+ \node[carrier site] at (0,0) {};
+ \node[carrier muted, font=\scriptsize] at (-0.35,0.55) {будущее};
+ \draw[carrier object] (0,0) -- (1.0,1.15);
+ \node[carrier site, minimum size=2.5pt] at (1.0,1.15) {};
+ \draw[carrier muted, dashed] (0,0) -- (1.41,1.15);
+ \node[carrier muted, font=\scriptsize] at (1.05,0.75) {$\caStepSpace\sqrt{2}$};
+ \CarrierDimH{0}{1.0}{1.15}{$\caStepSpace$}
+ \CarrierDimV{0}{1.15}{0}{$\caStepTime$}
+\end{tikzpicture}
+ \caption{Световой конус \gls{symb:c0} в срезе \gls{symb:auto:m4aabf694}: первая оболочка на конусе, вторая (\gls{symb:auto:m0186854e}) --- вне.}
+ \label{fig:carrier-light-cone-2d}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=0.95]
+ \foreach \a in {0,45,...,315} {
+ \draw[carrier muted] (0,0,0) -- ({1.1*cos(\a)},{1.1*sin(\a)},1.1);
+ }
+ \draw[carrier object] (0,0,0) -- (0,0,1.1);
+ \fill[carrier fill, opacity=0.5] (0,0,0) -- (1.1,0,1.1) -- (0,1.1,1.1) -- cycle;
+ \node[carrier site] at (0,0,0) {};
+\end{tikzpicture}
+ \caption{Световой конус в объёме \gls{symb:auto:me09da1ed}.}
+ \label{fig:carrier-light-cone-3d}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=1.05]
+ \def\r{0.36}
+ \IsoSphereInk{0}{0}{0}{\r}
+ \foreach \x/\y/\z in {
+ 1,1,0/1,-1,0/-1,1,0/-1,-1,0,
+ 1,0,1/1,0,-1/-1,0,1/-1,0,-1,
+ 0,1,1/0,1,-1/0,-1,1/0,-1,-1
+ } {
+ \IsoSphereMuted{\x}{\y}{\z}{\r}
+ }
+ \draw[carrier arrow, carrier muted] (0,0,0) -- (1,0,0);
+ \node[carrier muted, font=\scriptsize, anchor=west] at (0.55,-0.15) {$\caStepSpace$};
+\end{tikzpicture}
+ \caption{Плотнейшая \latGCK: \gls{symb:auto:maf0f1eaf} касающихся сфер.}
+ \label{fig:carrier-fcc-shell}
+\end{figure}
+
+\emph{Связь.}
+\pfrom{изотропии микрошага на двенадцати рёбрах}
+\[
+ \kappa_{\mathrm{link}}=\frac{1}{|N|}=\frac{1}{12}.
+\]
+\end{proof}
+
+\subsection{Однотактовое тело: почему кубооктаэдр}
+\label{sec:one-tick-hull}
+
+Кубооктаэдр в тексте появляется не как «выбранный из каталога Архимеда'' многогранник,
+а как \emph{имя} пространственного следа одного микрошага при уже принятом носителе.
+
+\begin{definition}[Однотактовая оболочка на \gls{symb:Mlayer}]
+\label{def:one-tick-hull}
+Пусть \gls{symb:auto:mfc59b2ea} --- первая координационная сфера (\cref{thm:fcc-choice}).
+При условии~\ref{ax:A1} за один~\gls{symb:dt} из~\gls{symb:auto:m11f6ad8e} достижимы только точки~\gls{symb:auto:m41d5b68c}.
+Пространственное тело одного такта --- выпуклая оболочка \gls{symb:auto:md8170379}.
+\end{definition}
+
+На альтернативных решётках, отсечённых в доказательстве~\ref{thm:fcc-choice}, то же определение
+даёт другие тела --- и это показывает, что многогранник \emph{следует} за решёткой, а не подменяет её:
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+решётка & $|N|$ & $\mathcal{K}(x)=\mathrm{conv}\,N(x)$ \\
+\midrule
+\latPKshort & $6$ & октаэдр \\
+\latOCKshort & $8$ & куб \\
+\latGCKshort\ / \latGPUshort & $12$ & кубооктаэдр / призма с шестиугольным основанием \\
+\bottomrule
+\end{tabular}
+\end{center}
+\latGPU\ с той же плотностью, что \latGCK, оставляет выделенную ось слоёв;
+\pfrom{изотропии вакуума в \cref{thm:fcc-choice}}
+носитель --- \latGCK, а не \latGPU.
+
+\begin{proposition}[Кубооктаэдр как оболочка \latGCKshort, плоскости Эйлера и изотропия второго момента]
+\label{prop:cubocta-fcc}
+Пусть \gls{symb:Lambda} --- \latGCK\ и \gls{symb:auto:m69a1188b}.
+Тогда \gls{symb:auto:me5f958c9} --- все двенадцать поворотных векторов \gls{symb:auto:m5748b076} (в безразмерных полушагах куба: \gls{symb:auto:m8234b408}),
+и \gls{symb:auto:me3c1a83d} --- правильный кубооктаэдр с ребром~\gls{symb:a},
+шестью квадратными и восемью треугольными гранями (\cref{fig:carrier-cuboctahedron}), обладающий следующими свойствами:
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Три плоскости углов Эйлера и углы наклона на треугольных гранях:}
+ двенадцать вершин \gls{symb:O2_3} распадаются на три взаимно ортогональных экваториальных квадрата по 4~вершины в координатных плоскостях \gls{symb:auto:m48907622}, отвечающих трём углам Эйлера (\gls{symb:auto:m7caa3e5c}), тогда как каждая из 8~треугольных граней соединяет по одной вершине из плоскостей \gls{symb:xy}, \gls{symb:xz} и \gls{symb:yz}, задавая углы наклона между ортогональными плоскостями вращения при переходе вдоль ребра кубооктаэдра.
+\item \textbf{Точная сферическая изотропия во втором порядке \gls{symb:auto:m05f05507} и точный закон анизотропии в четвёртом порядке \gls{symb:auto:m8f8ec37d}:}
+ для любого волнового вектора \gls{symb:auto:ma4b365d4} сумма степеней проекций по 12 вершинам \gls{symb:auto:mba9400a0} удовлетворяет точным тождествам
+ \begin{equation}
+ \label{eq:cuboct-moments-2-4}
+ \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^2 \;=\; 8\,|\mathbf{k}|^2,\qquad
+ \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^4 \;=\; 12\,|\mathbf{k}|^4 - 4\sum_{i=1}^3 k_i^4,
+ \end{equation}
+ вследствие чего дисперсионное разложение
+ \begin{equation}
+ \label{eq:cuboct-dispersion-2-4}
+ \sum_{j=1}^{12}\bigl(1 - \cos(\mathbf{k}\cdot e_j)\bigr)
+ \;=\; \underbrace{4\,|\mathbf{k}|^2}_{\text{сферический фронт }O(|\mathbf{k}|^2)}
+ \;-\; \underbrace{\left(\frac{1}{2}\,|\mathbf{k}|^4 - \frac{1}{6}\sum_{i=1}^3 k_i^4\right)}_{\text{кубическая анизотропия }O(|\mathbf{k}|^4)}
+ \;+\; O(|\mathbf{k}|^6)
+ \end{equation}
+ строго изотропно во втором порядке, а решёточная анизотропия возникает только в четвёртом порядке, где отношение \gls{symb:auto:m04c46679} отличается ровно в \gls{symb:auto:m6e65bd21} раза между координатной осью \gls{symb:auto:m0303d6c1} (\gls{symb:auto:ma5dbe99c}) и пространственной диагональю \gls{symb:auto:m791b6b19} (\gls{symb:auto:m74ed34d3}, вдоль диагонали грани \gls{symb:auto:m43a88720} --- \gls{symb:auto:m31435868}).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Двенадцать точек лежат на сфере радиуса~\gls{symb:a} и попарно симметричны относительно координатных плоскостей.
+Любая грань \gls{symb:auto:ma4a0d17a} обязана лежать в плоскости, несущей максимальную аффинную оболочку подмножества~\gls{symb:auto:me5f958c9}.
+Такие плоскости --- координатные квадраты (четыре соседа в одной плоскости \gls{symb:auto:m3ad26b7b})
+и равносторонние треугольники на диагональных сечениях \gls{symb:auto:m9a851e6b}.
+Других вершин у выпуклой оболочки нет: все точки \gls{symb:auto:me5f958c9} уже вершины.
+Полученное тело совпадает с классическим кубооктаэдром (дуальный ромбическому додекаэдру --- ячейке Вороного на \latGCKshort).
+\end{proof}
+
+\begin{remark}[Что не рассматривается]
+Икосаэдр, додекаэдр или усечённый октаэдр \emph{не} возникают как \gls{symb:auto:m98f25300} у периодической решётки
+с одной длиной ребра~\gls{symb:a} и первой координационной сферой в~\gls{symb:auto:Rthree}:
+у Браве-носителя соседи --- фиксированный дискретный набор, а не произвольные двенадцать точек на сфере.
+Ячейка Вороного на \latGCKshort --- ромбический додекаэдр; это \emph{зона одного узла}, а не однотактовая каузальная оболочка (\cref{def:one-tick-hull}).
+\end{remark}
+
+\subsection{Геометрия однотактового тела на \latGCKshort}
+\label{sec:fcc-kappa}
+
+Далее метрика тела \gls{symb:auto:me5b3b4c1} из \cref{prop:cubocta-fcc}.
+Вершины --- те же точки \gls{symb:auto:m5748b076} и перестановки, где \gls{symb:auto:m69a1188b}.
+Расстояние от центра до вершины уже сосчитано:
+\[
+ R_{\mathrm{out}}=a.
+\]
+Четыре точки \gls{symb:auto:m24aa222f} и \gls{symb:auto:m885b8b82} лежат в плоскости \gls{symb:auto:m00ea1200} и образуют квадрат со стороной~\gls{symb:a}.
+Таких квадратных граней шесть.
+Расстояние от центра до грани
+\[
+ R_{\mathrm{in}}^{\mathrm{hull}}=a/\sqrt{2}.
+\]
+Отношение двух длин одного и того же тела
+\[
+ \caKappaGeom=R_{\mathrm{in}}^{\mathrm{hull}}/R_{\mathrm{out}}=1/\sqrt{2}
+\]
+ещё не использует скорость света: это геометрия оболочки.
+Треугольная грань через \gls{symb:auto:m3cf11d37}, \gls{symb:auto:m56a8fa44} и \gls{symb:auto:m434ad769} лежит в плоскости \gls{symb:auto:m74f21a32} и отстоит от центра на \gls{symb:auto:mde01c7a8}.
+Квадратные и треугольные грани лежат на разных расстояниях, поэтому одной вписанной сферы, касающейся всех граней, нет.
+В мост \gls{symb:auto:m713627a0} входит расстояние до квадратной грани
+(\cref{fig:carrier-cuboctahedron,fig:carrier-cubocta-meridian}).
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=1.15]
+ \foreach \x/\y/\z in {1,1,0/1,-1,0/-1,1,0/-1,-1,0/1,0,1/1,0,-1/-1,0,1/-1,0,-1/0,1,1/0,1,-1/0,-1,1/0,-1,-1} {
+ \fill[carrier fill] (\x,\y,\z) circle (1.8pt);
+ }
+ \node[carrier site] at (0,0,0) {};
+ \draw[carrier object] (1,1,0)--(1,0,1)--(0,1,1)--(-1,1,0)--(-1,0,1)--(0,-1,1)--(1,-1,0)--(1,0,-1)--(0,1,-1)--(-1,1,0);
+ \draw[carrier muted, dashed] (1,1,0)--(0,1,1)--(-1,1,0);
+ \fill[carrier hifill, opacity=0.5] (1,1,0)--(1,0,1)--(0,1,1)--cycle;
+\end{tikzpicture}
+ \caption{Кубооктаэдр --- выпуклая оболочка двенадцати соседей \latGCKshort.}
+ \label{fig:carrier-cuboctahedron}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier muted] (-0.05,0) -- (1.3,0);
+ \node[carrier site] at (0,0) {};
+ \draw[carrier object] (0.72,0) -- (0.72,-0.38) -- (0.72,0.38);
+ \draw[carrier arrow] (0,0) -- (0.72,0);
+ \node[anchor=south, font=\scriptsize] at (0.36,-0.12) {$R_{\mathrm{in}}^{\mathrm{hull}}$};
+ \draw[carrier arrow] (0,0) -- (0.55,0.48);
+ \node[anchor=west, font=\scriptsize] at (0.6,0.5) {$R_{\mathrm{out}}=a$};
+ \draw[carrier muted, dashed] (0.48,0.62) -- (0.72,0.62);
+ \node[carrier muted, font=\scriptsize] at (0.6,0.75) {$a\sqrt{2/3}$};
+\end{tikzpicture}
+ \caption{Меридиан: квадратная и треугольная грани на разных расстояниях от центра.}
+ \label{fig:carrier-cubocta-meridian}
+\end{figure}
+
+Объём ячейки Вороного считается отдельно.
+Кубическая ячейка со стороной \gls{symb:auto:m9edcb9fd} имеет объём \gls{symb:auto:m56ea3b1d} и содержит четыре узла \latGCKshort, поэтому на один узел
+\[
+ v_{\hv}=A^3/4=a^3/\sqrt{2}.
+\]
+Стена Вороного проходит посредине ребра к соседу, на расстоянии \gls{symb:auto:m5dd74bf6} от узла.
+Это не радиус оболочки:
+\[
+ R_{\mathrm{in}}^{\mathrm{Voronoi}}=a/2=\caKappaGeom\, R_{\mathrm{in}}^{\mathrm{hull}}.
+\]
+(\cref{fig:carrier-hull-voronoi,fig:carrier-voronoi-cell}).
+Двенадцать соседей двойственны двенадцати ромбам этой ячейки.
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, scale=1.45]
+ \node[carrier site] at (0,0) {};
+ \draw[carrier object] (0,0) circle (1);
+ \draw[carrier muted] (0,0) circle ({1/sqrt(2)});
+ \draw[carrier muted, dashed] (0,0) circle (0.5);
+ \draw[carrier arrow] (0,0) -- (1,0);
+ \node[anchor=south, inner sep=1pt] at (0.5,-0.06) {$R_{\mathrm{out}}=a$};
+ \draw[carrier arrow, carrier muted] (0,0) -- ({0.5/sqrt(2)},{0.5/sqrt(2)});
+ \node[carrier muted, font=\scriptsize, anchor=west] at (0.42,0.38) {$R_{\mathrm{in}}^{\mathrm{hull}}$};
+ \draw[carrier arrow, carrier muted, dashed] (0,0) -- (0.5,0);
+ \node[carrier muted, font=\scriptsize, anchor=north] at (0.5,0.08) {$R_{\mathrm{in}}^{\mathrm{Voronoi}}$};
+ \node[anchor=north, font=\footnotesize] at (0,-1.25)
+ {$\caKappaGeom=1/\sqrt{2}$};
+\end{tikzpicture}
+ \caption{Три радиуса однотактового тела на одном узле.}
+ \label{fig:carrier-hull-voronoi}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, iso view, scale=1.0]
+ \node[carrier site] at (0,0,0) {};
+ \fill[carrier hifill, opacity=0.55]
+ (1,0,0) -- (0,1,0) -- (-1,0,0) -- (0,-1,0) -- cycle;
+ \draw[carrier object]
+ (1,0,0) -- (0,1,0) -- (-1,0,0) -- (0,-1,0) -- cycle;
+ \foreach \x/\y/\z in {1,1,0/1,-1,0/-1,1,0/-1,-1,0/1,0,1/1,0,-1/-1,0,1/-1,0,-1/0,1,1/0,1,-1/0,-1,1/0,-1,-1} {
+ \draw[carrier muted, line width=0.4pt] (0,0,0) -- (\x*0.55,\y*0.55,\z*0.55);
+ \fill[carrier fill, opacity=0.35] (\x*0.55,\y*0.55,\z*0.55) circle (1.5pt);
+ }
+ \draw[carrier object] (0.55,0.55,0) -- (0.55,0,0.55) -- (0,0.55,0.55) -- cycle;
+\end{tikzpicture}
+ \caption{Замощение \gls{symb:auto:Rthree} ячейками Вороного (ромбододекаэдры).}
+ \label{fig:carrier-voronoi-cell}
+\end{figure}
+
+Объём самой оболочки находится вычитанием.
+Многогранник с вершинами всех перестановок \gls{symb:auto:m5a02bb12} есть пересечение октаэдра \gls{symb:auto:mc7635312} и куба \gls{symb:auto:md7c0a3fb}.
+Объём октаэдра \gls{symb:auto:m53cdd1a6} равен \gls{symb:auto:m7b41fd76}, поэтому при правой части~2 объём равен \gls{symb:auto:me3f4cf7d}.
+Шесть шапок за гранями куба, по одной на полуось, имеют объём \gls{symb:auto:ma8792c02} каждая: при \gls{symb:auto:m11f6ad8e} от~1 до~2 сечение \gls{symb:auto:m958e2fff} есть квадрат в повёрнутых осях площади \gls{symb:auto:m4a7724f7}, и
+\[
+ \int_1^2 2(2-x)^2\,\mathrm{d}x=\frac{2}{3}.
+\]
+Шесть шапок дают~4, остаётся \gls{symb:auto:m9d0c037c}.
+Ребро этого многогранника равно \gls{symb:auto:mbfe16f27}.
+Масштаб к ребру~\gls{symb:a} есть множитель \gls{symb:auto:mf452d1d5}, объём умножается на \gls{symb:auto:ma708818a}:
+\[
+ V_{\mathrm{hull}}=\frac{20}{3}\cdot\frac{a^3}{2\sqrt{2}}=\frac{5\sqrt{2}}{3}\,a^3,
+ \qquad
+ \frac{V_{\mathrm{hull}}}{v_{\hv}}=\frac{5\sqrt{2}}{3}\cdot\sqrt{2}=\frac{10}{3}.
+\]
+Формула \gls{symb:auto:m8abe8ee8} с отношением \gls{symb:auto:mb2ff430d} --- объём другого тела.
+
+Макроскопическая скорость связана с тактовой тем же отношением радиусов оболочки:
+\begin{align}
+ c &= \caKappaGeom \caSignalSpeed, \\
+ \htick &= \caKappaGeom\, t_P, \\
+ \caSignalSpeed &= \sqrt{2}\,c,
+ \label{eq:hull-speed-bridge}
+\end{align}
+где \gls{symb:auto:m9fdc738c} --- учебниковая метка.
+Непрерывное определение \gls{symb:auto:m9fdc738c} предполагало бы \gls{symb:auto:m77eafddb}; на этой оболочке тактовая и макроскопическая скорости различаются множителем~\gls{symb:auto:mbfe16f27}.
+

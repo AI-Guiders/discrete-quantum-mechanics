@@ -1,0 +1,96 @@
+\section{Четырёхканальный нильпотентный каскад кубооктаэдра \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) в приборостроении и газовой динамике}
+\label{sec:compute-cuboctahedral-aperture-and-gas-dynamics}
+
+Инвариантность кванта действия суперъячейки \gls{symb:auto:m41ac9550} позволяет напрямую перенести геометрию четырёх каналов кубооктаэдра~\latGCKshort\ на проектирование четырёхканальных детекторов и на вычислительную газовую динамику (где шаг суперъячейки \gls{symb:auto:mac95f6fb} равен длине свободного пробега молекулы~\gls{symb:auto:m1c15a85b}).
+
+\begin{theorem}[Нильпотентность \gls{symb:auto:m0030e9cd}, трёхчленное обращение и газовая динамика]
+\label{thm:compute-cuboctahedral-19node-aperture-and-gas}
+На любой координационной сфере \gls{symb:auto:m8d6b9a82} (\gls{symb:auto:mb75119e7}) решётки~\latGCKshort\ все \gls{symb:auto:m57803597} узлов исчерпываются четырьмя физическими каналами кубооктаэдра \gls{symb:auto:m119d5ff6} с входными связностями \gls{symb:auto:m5fedd76d} и выходными связностями \gls{symb:auto:mf2df20f0}. Выполняются три структурных закона:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Спектр матрицы ветвления \gls{symb:auto:mad0d3aff} и тождество гранных чисел на диагонали \gls{symb:auto:m9728a0bf}:}
+ верхнетреугольная матрица однотактового ветвления внешних связей \gls{symb:auto:mad0d3aff} на каналах \gls{symb:auto:mdde89adf} имеет собственные значения \gls{symb:auto:mf9aab8fb} и определитель \gls{symb:auto:m1e4b4e08}, а диагональные элементы целочисленной обратной матрицы \gls{symb:auto:m9728a0bf} совпадают с числами элементов самого кубооктаэдра:
+ \begin{equation}
+ \label{eq:compute-cascade-det-and-inverse}
+ T_{\mathrm{cascade}} =
+ \begin{pmatrix}
+ 1 & 4 & 2 & 0 \\
+ 0 & 2 & 2 & 1 \\
+ 0 & 0 & 4 & 0 \\
+ 0 & 0 & 0 & 3
+ \end{pmatrix},
+ \qquad
+ \mathrm{diag}\bigl(24\,T_{\mathrm{cascade}}^{-1}\bigr)
+ = \bigl(24,\; 12,\; 6,\; 8\bigr)
+ = \bigl(|E|,\; |V|,\; |\square|,\; |\triangle|\bigr).
+ \end{equation}
+\item \textbf{Унипотентность оператора переноса \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) и точное трёхчленное обращение прибора:}
+ поузловой оператор перехода со сферы \gls{symb:auto:m74a1774d} на сферу \gls{symb:auto:m8d6b9a82} равен \gls{symb:auto:mef42c015}, где наддиагональный генератор меж-канального перетекания нильпотентен индекса \gls{symb:auto:m92d322b1}:
+ \begin{equation}
+ \label{eq:compute-nilpotent-generator}
+ N_{\mathrm{nil}} =
+ \begin{pmatrix}
+ 0 & 2 & 1/2 & 0 \\
+ 0 & 0 & 1/2 & 1/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 0 & 0 & 1 & 2/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^d = N_{\mathrm{nil}}^3 \equiv 0.
+ \end{equation}
+ Вследствие \gls{symb:auto:m0030e9cd} прямой перенос на \gls{symb:auto:m8ef12158} сфер вперёд и обратный перенос на \gls{symb:Mmass} сфер назад исчерпываются конечными квадратичными трёхчленами с тождественно нулевым остатком (в элементе \gls{symb:auto:m5295d124} прямой матрицы складываются одношаговый вклад \gls{symb:auto:mc0f449a1} от \gls{symb:auto:m81f0b2db} и двухшаговый вклад \gls{symb:auto:m54a1208b} от \gls{symb:auto:m21a2fea8}, давая \gls{symb:auto:m17fe513a}):
+ \begin{equation}
+ \label{eq:compute-forward-inverse-channel-polynomials}
+ \begin{aligned}
+ M_{\mathrm{chan}}^{+m} &= I_4 + m\,N_{\mathrm{nil}} + \binom{m}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & 2m & \frac{m^2}{2} & \frac{m(m-1)}{3} \\
+ 0 & 1 & \frac{m}{2} & \frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix},\\
+ M_{\mathrm{chan}}^{-m} &= I_4 - m\,N_{\mathrm{nil}} + \binom{m+1}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & -2m & \frac{m^2}{2} & \frac{m(m+1)}{3} \\
+ 0 & 1 & -\frac{m}{2} & -\frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix}.
+ \end{aligned}
+ \end{equation}
+ При действии на вектор первой сферы \gls{symb:auto:m3e2f3ee5} при \gls{symb:auto:m8ef12158} матрица \gls{symb:auto:m9d704e6c} порождает точное разбиение узлов сферы \gls{symb:auto:m8d6b9a82}:
+ \begin{equation}
+ \label{eq:compute-shell-channel-partition-sum}
+ \begin{aligned}
+ \mathbf{n}_k &= \mathbf{n}_1\,M_{\mathrm{chan}}^{\,k-1} = \bigl(12,\; 24m,\; 6m^2,\; 4m(m-1)\bigr),\\
+ N_{\mathrm{shell}}(k) &= 12 + 24m + 6m^2 + 4m(m-1) = 10(m+1)^2 + 2 = 10k^2 + 2,
+ \end{aligned}
+ \end{equation}
+ а прибор с четырьмя раздельными шинами считывания \gls{symb:auto:mdde89adf}, стробируемыми по каузальным окнам удержания \gls{symb:auto:mc0735f7f} тактов, восстанавливает вектор источника \gls{symb:auto:m085139d0} алгебраически точно на любом расстоянии~\gls{symb:auto:m13fbd79c}.
+\item \textbf{Двухшаговая генерация турбулентности \gls{symb:auto:m020ae8c5} и инварианты газовой динамики:}
+ в газодинамическом потоке прямая передача из баллистического канала~\gls{symb:auto:mc9ee5681} в вихревой карман~\gls{symb:auto:ma4fdf592} за один шаг равна нулю (\gls{symb:auto:m66dcda0d}), а двухшаговая амплитуда генерации вихря через сдвиговое ребро~\gls{symb:auto:energyE} (\gls{symb:auto:mbb9dcf83}) равна
+ \begin{equation}
+ \label{eq:compute-vortex-cascade-23}
+ \bigl(N_{\mathrm{nil}}^2\bigr)_{V\to\triangle} = N_{V\to E}\,N_{E\to\triangle} = 2\times\frac{1}{3} = \frac{2}{3} = \frac{d-1}{d},
+ \end{equation}
+ что вместе с внешней связностью сдвигового ребра \gls{symb:auto:m88a68a64} фиксирует показатели инерционного интервала турбулентности Колмогорова \gls{symb:auto:mfc2f2e90} и константу \gls{symb:auto:m2d35511d}.
+ Ранги каналов кубооктаэдра \gls{symb:auto:m932e12be} определяют показатели адиабаты и формулу Эйкена для числа Прандтля через константы носителя \gls{symb:auto:mcacbe2c2}:
+ \begin{equation}
+ \label{eq:compute-gas-gamma-prandtl}
+ \begin{aligned}
+ \gamma(f) &= \frac{f + (d-1)}{f} \in \left\{\frac{5}{3},\; \frac{7}{5},\; \frac{4}{3},\; \frac{9}{7}\right\},\\
+ \mathrm{Pr}(\gamma) &= \frac{d_{\mathrm{in}}(\square)\,\gamma}{\mathrm{mod\_bits}\,\gamma - d_{\mathrm{out}}(E)} = \frac{4\gamma}{9\gamma - 5}
+ \in \left\{\frac{d-1}{d} = \frac{2}{3},\; \frac{2d_{\mathrm{out}}(V)}{N_\varphi + |\square|} = \frac{14}{19},\; \frac{2\vevHierarchySteps}{N_{\mathrm{shell}}(2)/2} = \frac{16}{21}\right\},
+ \end{aligned}
+ \end{equation}
+ критическое число Маха включения двухтактовой дисперсии Бома на фронте ударной волны равно \gls{symb:auto:m03548782}, а нижний фазовый предел отношения сдвиговой вязкости к плотности энтропии равен \gls{symb:auto:m123c993b}.
+\end{enumerate}
+\end{theorem}
+

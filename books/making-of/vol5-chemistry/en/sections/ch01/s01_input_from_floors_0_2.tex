@@ -1,0 +1,60 @@
+\section{Вход с физических этажей 0--2}
+
+Том химии не вводит новых постулатов поверх закона~\gls{symb:auto:m54fd1711}: все атомные и молекулярные структуры
+строятся как устойчивые целочисленные конфигурации на том же графе~\latGCKshort\ (\gls{symb:auto:ma46f2941},
+\gls{symb:auto:m25a2040d}, \gls{symb:auto:mef9c8bcd}, \gls{symb:auto:m63be6133}):
+\begin{enumerate}[noitemsep]
+\item \textbf{Ядро (\gls{symb:auto:mafee2d69}, этаж~2):} протоны и нейтроны как замкнутые треугольные клики~\gls{symb:K3} (\gls{symb:auto:ma0b4c333})
+ в трёх взаимно ортогональных плоскостях \gls{symb:auto:m79ea67aa}.
+\item \textbf{Четыре канала подоболочек (\gls{symb:auto:m12916a14}, этаж~1):} на любой координационной сфере радиуса~\gls{symb:auto:mb75119e7}
+ все \gls{symb:auto:m1d108fc8} узлов раскладываются ровно на четыре канала кубооктаэдра:
+ \begin{itemize}[noitemsep]
+ \item \gls{symb:auto:m22d31036} (12 вершин): сферическая мода~\gls{symb:auto:ma0f1490a} (1 мода \gls{symb:auto:m63f88496} спина \gls{symb:auto:m13e5b412} места) и 3 диагональные моды~\gls{symb:auto:m8ffa3842};
+ \item \gls{symb:auto:m9eec784d} (\gls{symb:auto:m54624635} узлов квадратных граней вдоль осей \gls{symb:auto:mb60fdcfd}):
+ три гантели \gls{symb:auto:m22e50f59} (\gls{symb:auto:mc42efcf2} мест) и две осевые моды~\gls{symb:auto:m8bdfcc75};
+ \item \gls{symb:auto:m9335b591} (\gls{symb:auto:m5cadef86} узлов треугольных граней в 8 октантах куба): октуполь~\gls{symb:auto:m9336ecbd};
+ \item \gls{symb:auto:m9b1a1b4f} (\gls{symb:auto:mcca6c47f} рёберных узлов): полное замыкание всех 7 мод \gls{symb:auto:m4a0a1921}-подоболочки (\gls{symb:auto:m69c10761} мест).
+ \end{itemize}
+ Сумма удвоенных по Паули размерностей каналов \gls{symb:auto:ma9e41d81} даёт точные ёмкости периодов
+ таблицы Менделеева: \gls{symb:auto:mb9c8e655}.
+\item \textbf{Целочисленная упаковка второго кристалла (\gls{symb:auto:m66f4bfa9}):}
+ боpовский радиус атома водорода \gls{symb:auto:m0f08be15},
+ энергия связи Ридберга в нативных единицах ячейки \gls{symb:auto:m60606320},
+ и точное число планковских ячеек Вороного в атомном ромбическом додекаэдрической ячейке Вигнера--Зейтца
+ \gls{symb:auto:m03804dd3}.
+\end{enumerate}
+
+\begin{theorem}[Перенос матрицы кубооктаэдра и фазового кольца на макроэтажи при сокращении масштаба~\gls{symb:Kscale}]
+\label{thm:chem-scale-cancellation}
+При переходе от планковской ячейки (\gls{symb:auto:mbfdb7120}, \gls{symb:auto:mbdc21d52}) к любому когерентному этажу вложенного кристалла
+с целочисленным шагом ребра \gls{symb:auto:mac95f6fb} (\gls{symb:auto:m8ebe9270}, в частности \gls{symb:auto:m9942cd25} на атомном этаже \gls{symb:auto:mf0bca8a1} и \gls{symb:auto:m471f4319} на ковалентном этаже \gls{symb:auto:m89084abf}) масштабный множитель~\gls{symb:Kscale} \emph{тождественно сокращается} сразу в трёх инвариантах:
+\begin{enumerate}[noitemsep]
+\item \textbf{Инвариантность каналов и проекций кубооктаэдра:}
+ выпуклая оболочка каузального шара радиуса~\gls{symb:Kscale} на~\latGCKshort\ есть кубооктаэдр с ребром \gls{symb:auto:mc6e9ff33}, сохраняющий те же четыре канала \gls{symb:auto:mdde89adf}, те же клики \gls{symb:auto:mea60a299} и те же безразмерные отношения
+ \[
+ \caKappaGeom(K) = \frac{R_{\mathrm{in}}(K)}{R_{\mathrm{out}}(K)} = \frac{\caKappaGeom\,K\,dh}{K\,dh} = \caKappaGeom,\qquad
+ \caKappaGeom_{\mathrm{hex}}(K) = \caKappaGeom_{\mathrm{hex}},\qquad
+ \delta_{\mathrm{pack}}(K) = \frac{\caKappaGeom(K)^2}{\geomNeighborTwelve} = \delta_{\mathrm{pack}}.
+ \]
+\item \textbf{Целочисленная самоподобность ромбических додекаэдров Вороного:}
+ отношение объёма макро-ячейки Вигнера--Зейтца с ребром \gls{symb:auto:mc6e9ff33} к объёму планковской ячейки \gls{symb:auto:m82ebe931} равно точному кубу целого числа \gls{symb:auto:m57c83f88}, поэтому узлы верхнего кристалла упаковываются по тем же координационным сферам \gls{symb:auto:m4b9e5bb7} (\gls{symb:auto:m029e6df1}).
+\item \textbf{Инвариантность кванта действия и битового бюджета фазового кольца:}
+ при растяжении шага длины \gls{symb:auto:m8750353f} сопряжённый шаг импульса сжимается в~\gls{symb:Kscale} раз (\gls{symb:auto:mdc45d3d6}), так что квант действия одного шага на этаже~\gls{symb:Kscale} не зависит от~\gls{symb:Kscale}:
+ \[
+ s_{\mathrm{floor}}(K) = \Delta p \cdot \Delta x = \left(\frac{p_0}{K}\right)\cdot\bigl(K\cdot dh\bigr) = p_0\cdot dh = \ladderAction = \frac{\hbar}{2}.
+ \]
+ Следовательно, любой когерентный квантовый узел на этаже~\gls{symb:Kscale} (электронная оболочка атома, ковалентный или водородный замок, кодонный триплет) живёт в том же фазовом кольце \gls{symb:auto:ma3e201c7} с тем же бюджетом Бекенштейна \gls{symb:auto:m0e142c70} (\gls{symb:auto:md9446a90}, \gls{symb:auto:m7081b70e}, \gls{symb:auto:m2f62f4b6}, \gls{symb:auto:m5661cf93}), что и одна планковская ячейка.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Внешняя изотропия вакуума \gls{symb:auto:m13de0b88} и дискретность кубооктаэдра \gls{symb:Oh}]
+\label{cor:chem-so3-vs-oh-bound}
+Теорема~\ref{thm:chem-scale-cancellation} разрешает кажущийся парадокс между макроскопической изотропией пространства на уровне~\gls{symb:Ttemp} (\bcref{ch:macro}) и появлением дискретных инвариантов кубооктаэдра (\gls{symb:auto:m89143022}) в атомной и молекулярной физике:
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Свободный пролёт в вакууме (\gls{symb:auto:md15fb119}, внешняя группа \gls{symb:auto:m13de0b88}):}
+ поскольку квадратичный тензор 12-точечной звезды кубооктаэдра строго изотропен (\gls{symb:auto:mf00303c5}), разностный лапласиан~\latGCKshort\ на длинных волнах совпадает со сферически-симметричным оператором \gls{symb:auto:m075e6222} вплоть до анизотропных поправок четвёртого порядка по градиентам \gls{symb:auto:m1c933335} (относительная анизотропия дисперсии \gls{symb:auto:m40921516} для оптического фотона). Поэтому в пустом пространстве отсутствуют выделенные мировые оси, и любой атом или молекула как единое целое свободно поворачивается в непрерывной группе~\gls{symb:auto:m13de0b88}.
+\item \textbf{Упаковка вокруг единого центра (\gls{symb:auto:m9885f128}, внутренняя группа \gls{symb:Oh} и оболочечные инварианты Маккея):}
+ внутри связанного состояния (электронные оболочки вокруг ядра~\gls{symb:auto:m909f99a7}, ковалентные связи вокруг центрального атома гидрида \gls{symb:auto:md1fc61cb}, свободные кластеры благородных газов и металлов в сверхзвуковых пучках) волновые пакеты с квантом действия \gls{symb:auto:m8b96c526} и запретом Паули (\gls{symb:auto:m9cd39f9c}) плотно упакованы на координационных сферах \gls{symb:auto:md9a97722} вокруг \emph{одного общего центра}. Вследствие этого взаимные углы связей (\gls{symb:auto:mf7063493}), константы экранирования (\gls{symb:auto:m83a9f91a}), 18-электронное правило переходных металлов (\gls{symb:auto:m94fd65ea}) и геометрические магические числа свободных атомных кластеров в вакууме (\gls{symb:auto:m3f916e68}, сохраняющиеся как комбинаторный инвариант заполнения координационных сфер и при изометрической релаксации кубооктаэдра в икосаэдр Маккея) воспроизводят дискретную топологию оболочек на масштабе \gls{symb:auto:mac95f6fb}.
+\end{enumerate}
+\end{corollary}
+

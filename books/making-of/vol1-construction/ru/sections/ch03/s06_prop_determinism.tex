@@ -1,0 +1,50 @@
+\section{Детерминизм и «квантовая случайность''}
+
+\begin{proposition}[Детерминизм \gls{symb:Mlayer}]
+\label{prop:determinism}
+Поскольку новое состояние есть функция предыдущего,
+\[
+ \symCapitalPsi^{t+1}=g(\symCapitalPsi^t),
+\]
+на каждом такте значение одно, и траектория \gls{symb:auto:m0c132069} восстанавливается из \gls{symb:auto:m8524743d}.
+\end{proposition}
+
+\begin{proof}
+\pfrom{определения \gls{symb:auto:m68871289}}
+при фиксированном \gls{symb:auto:m0c132069} правая часть однозначна.
+\phence индукция по~\gls{symb:auto:m8efd86fb} восстанавливает \gls{symb:auto:m0c132069} из \gls{symb:auto:m8524743d} и правила~\gls{symb:auto:m54fd1711}.
+\end{proof}
+
+На \gls{symb:Ttemp} частота исхода есть квадрат модуля амплитуды \eqref{eq:born};
+она возникает из динамического хаоса фаз и грубости прибора (\cref{fig:axiom-layer-m,fig:axiom-layer-t}).
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=0.32cm, y=0.32cm]
+ \foreach \r in {0,...,15} {
+ \foreach \c in {0,...,15} {
+ \pgfmathsetmacro{\v}{cos(12*\r + 7*\c)}
+ \pgfmathsetmacro{\g}{int(50 + 40*\v)}
+ \fill[gray!\g] (\c,15-\r) rectangle ++(1,1);
+ }
+ }
+\end{tikzpicture}
+ \caption{\gls{symb:Mcal}: детерминированное микрополе \gls{symb:auto:m9ed26004}.}
+ \label{fig:axiom-layer-m}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=0.32cm, y=0.32cm]
+ \foreach \r in {0,...,15} {
+ \foreach \c in {0,...,15} {
+ \pgfmathsetmacro{\v}{0.6*cos(12*\r + 7*\c) + 0.25*cos(3*\r) + 0.2*cos(3*\c)}
+ \pgfmathsetmacro{\g}{int(50 + 35*\v)}
+ \fill[gray!\g] (\c,15-\r) rectangle ++(1,1);
+ }
+ }
+\end{tikzpicture}
+ \caption{\gls{symb:Tcal}: грубый макро-readout \gls{symb:auto:m348bf992}.}
+ \label{fig:axiom-layer-t}
+\end{figure}
+

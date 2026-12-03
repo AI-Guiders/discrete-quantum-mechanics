@@ -1,0 +1,32 @@
+\section{Каузальная окрестность одного такта}
+\label{sec:epsilon}
+
+В дискретном пространстве-времени распространение любого физического возмущения складывается из элементарных переходов за один такт времени~\gls{symb:dt}.
+Поскольку максимальная скорость передачи сигнала по связям решётки равна \gls{symb:auto:m6bbae3cd} (\cref{def:step-tick}),
+состояние узла~\gls{symb:auto:m11f6ad8e} в момент \gls{symb:auto:m352d803e} может зависеть только от состояния самого узла~\gls{symb:auto:m11f6ad8e} и тех его ближайших соседей, которые находятся на расстоянии ровно одного пространственного шага~\gls{symb:a}.
+
+\begin{definition}[Каузальная \gls{symb:auto:varepsilon}-окрестность одного такта]
+\label{def:epsilon}
+Для всякого узла \gls{symb:auto:m60484fda} его каузальной однотактовой окрестностью \gls{symb:auto:m61228560} называется конечное множество соседних узлов~\gls{symb:auto:m95cb0bfd}, соединённых с~\gls{symb:auto:m11f6ad8e} светоподобными рёбрами равной длины~\gls{symb:a}, вдоль которых интервал Минковского на микроуровне обращается в нуль:
+\[
+ N(x) = \bigl\{\,y \in \carrierLattice \;\big|\; \|y - x\| = \caStepSpace,\quad \Delta s_{\Mlayer}^2 = \caSignalSpeed^2 \htick^2 - \|y - x\|^2 = 0\,\bigr\}.
+\]
+\end{definition}
+
+Условие равенства длины всех рёбрам~\gls{symb:a} в~\cref{def:epsilon} имеет прямой физический смысл:
+любая более длинная связь (например, диагональ квадратной ячейки в окрестности Мура длины \gls{symb:auto:mb9f259b3} или связь со второй координационной сферой) за тот же такт~\gls{symb:dt} имела бы пространственноподобный интервал \gls{symb:auto:m2920aaca} и требовала бы скорости переноса выше~\gls{symb:c0}, что запрещено условием локальной каузальности~\gls{symb:auto:m86684571} (\cref{ch:axioms}).
+Поэтому однотактовая окрестность~\gls{symb:auto:m41d5b68c} исчерпывается первой координационной сферой решётки (\cref{fig:carrier-epsilon}).
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, scale=1.35]
+ \CarrierHexRing{0.42}{0.72}
+ \filldraw[carrier object] (0,0) circle (2.5pt);
+ \node[anchor=west, inner sep=2pt] at (0.08,-0.02) {$x$};
+ \node[anchor=south, inner sep=3pt] at (0,1.05) {$N(x)$};
+ \draw[carrier arrow, carrier muted] (0.42,0) -- (0.72,0);
+ \node[anchor=south, carrier muted, inner sep=1pt] at (0.57,-0.12) {$\caStepSpace$};
+\end{tikzpicture}
+ \caption{Каузальная \gls{symb:auto:varepsilon}-окрестность \gls{symb:auto:m41d5b68c}: множество ближайших узлов на светоподобном расстоянии~\gls{symb:a}, достижимых за один такт~\gls{symb:dt}.}
+ \label{fig:carrier-epsilon}
+\end{figure}

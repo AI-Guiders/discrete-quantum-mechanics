@@ -1,0 +1,39 @@
+\section{Безынтегральная голономная дефектоскопия и геофизическая томография}
+\label{sec:applied-holonomic-tomography}
+\lean{closed_form_unified_4channel_measurement_iv263_t2, odd_holonomy_current_pairwise_conservation_all_512, even_holonomy_bohm_deficit_eq_abs_connection, gravity_denominator_strictly_positive_floor_8192, no_dark_matter_and_vacuum_holonomy_halo, zero_dark_residual_identity, pauliPredicate}
+
+В классической геофизике и неразрушающем контроле акустическая сейсмика, электромагнитное зондирование и гравиметрия решаются как три несвязанные обратные задачи с эмпирическими подгоночными коэффициентами породы. В замкнутой механике кубооктаэдра~\gls{symb:O2_3} все четыре отклика зондирующего пакета на неоднородность определяются единой алгебраической системой:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Нечётный акустический сдвиг тока на проекции~\gls{symb:S3}:}
+ \[
+ J_{\mathbf{x}\mathbf{y}} \;=\; \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,\mathcal{S}_3(A_{\mathbf{x}\mathbf{y}}),
+ \]
+ попарно консервативный на всех 512 углах кольца~\gls{symb:Z512};
+\item \textbf{Чётный фазовый дефицит Бома (дисперсионный скос пакета):}
+ \begin{equation}
+ \label{eq:applied-bohm-tomography}
+ \delta K_{\mathbf{x}\mathbf{y}} \;=\; 128\,\mu_{\mathbf{x}}\mu_{\mathbf{y}} - \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}| \;\ge\; 0;
+ \end{equation}
+\item \textbf{Задержка времени пробега (оптический показатель преломления):}
+ \begin{equation}
+ \label{eq:applied-refraction-tomography}
+ n_{\mathrm{opt}}^{(N)}(\mathbf{x},t) \;=\; \frac{1}{D_{\mathrm{vac}}}\sum_{\mathbf{y}} W_N(\mathbf{x}-\mathbf{y})\,\bigl(\zeta_{\mathrm{real}}(\mathbf{y},t) + 128\,\mu(\mathbf{y})^2 + 8\,192\bigr) \;>\; 0.
+ \end{equation}
+\end{enumerate}
+Поскольку для каждого ребра в первом квадранте сумма чётной проекции~\gls{symb:C3} и модуля разности фаз тождественно равна четверть-периоду~\gls{symb:Qsquare} (128), одновременное измерение на поверхности приёмной антенной решёткой (размещённой по узлам плоского гексагонального среза кубооктаэдра~\gls{symb:O2_3}) времени задержки~\eqref{eq:applied-refraction-tomography} и дисперсионного дефицита Бома~\eqref{eq:applied-bohm-tomography} позволяет исключить неизвестную фазу и напрямую восстановить карту квадрата плотности внутри объёма без решения некорректных интегральных уравнений Фредгольма.
+
+Более того, из тождества дополнения до четверть-периода~\gls{symb:Qsquare} напрямую следует, что гравитационный знаменатель раскладывается на барионный вклад и калибровочный дефицит Бома \emph{тождественно без остатка}:
+\begin{equation}
+ \label{eq:applied-zero-dark-residual}
+ D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + 128\,\mu_{\mathbf{x}}^2 + 128\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}|}_{\delta K(\mathbf{x})},
+ \qquad
+ D_{\mathrm{dark}}(\mathbf{x}) \;\equiv\; 0.
+\end{equation}
+В классическом пустом вакууме с нулевой амплитудой фазовый ореол невозможен, тогда как на доказанном единичном полу вакуума~\gls{symb:muVac} (равном 1) даже в отсутствие барионов возникает чисто фазовый гравитационный импеданс:
+\[
+ D_{\mathrm{vac}}(\mathbf{x}) \;=\; 9\,856 - \sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}|A_{\mathbf{x}\mathbf{y}}|,
+ \qquad
+ \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} \;=\; \frac{2\,048}{384} \;=\; \frac{16}{3}.
+\]
+Отсюда следует фундаментальный инженерный вывод для экспериментальной физики: подземные сцинтилляционные и криогенные детекторы ядерной отдачи (ищущие несуществующие корпускулярные частицы «тёмной материи») тождественно обречены на нулевой результат, а реальным прибором для регистрации астрофизических и геофизических гало деформации является четырёхканальный голономный фазовый градиентометр на основе эффекта Ааронова--Бома, измеряющий вакуумный дефицит Бома.
+

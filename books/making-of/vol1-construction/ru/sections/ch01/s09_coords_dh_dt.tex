@@ -1,0 +1,47 @@
+\section{Обобщённые координаты ячейки и механическая лестница от одной ступени действия}
+\label{sec:coords-dh-dt}
+\label{ch:native-coords}
+
+Вернёмся к вопросу, оставленному открытым при обсуждении макроскопических уравнений (§\ref{sec:macro-known}):
+почему в механике все наблюдаемые величины раскладываются по трём базовым размерностям --- длины, времени и массы --- и откуда берутся первичные единицы импульса, энергии и силы?
+На дискретной решётке ответ становится прозрачным: как только зафиксированы элементарный шаг пространства~\gls{symb:a}, такт времени~\gls{symb:dt} и единственный квант фазового действия на ячейку \gls{symb:auto:m9ec6ef79}, все остальные механические кванты получаются из~\gls{symb:s0} делением на~\gls{symb:a} и~\gls{symb:dt} без введения новых сущностей.
+
+\begin{definition}[Внешние обобщённые координаты \gls{symb:auto:mdf10e512} и лестница квантов]
+\label{def:dh-dt}
+Пусть \gls{symb:a} --- шаг решётки, а \gls{symb:dt} --- длительность одного такта.
+\textbf{Внешними координатами} на микроуровне~\gls{symb:Mlayer} называется пара элементарных приращений
+\[
+ dh:= \caStepSpace,\qquad dt:= \htick,
+\]
+отношение которых задаёт тактовую скорость переноса по связи \gls{symb:auto:m4c1d61f2} (в безразмерном счёте автомата полагают \gls{symb:auto:m2385862f}).
+Из одной \textbf{ступени действия} \gls{symb:s0} на ячейке~\gls{symb:auto:md049ece8} непосредственно определяются первичные кванты импульса, энергии, силы и инерции:
+\[
+ \ladderMomentum = \frac{\ladderAction}{dh},\qquad
+ \ladderEnergy = \frac{\ladderAction}{dt},\qquad
+ \ladderForce = \frac{\ladderAction}{dh\cdot dt},\qquad
+ m_{\arg} = \frac{2\ladderAction\,dt}{dh^2}.
+\]
+\end{definition}
+
+\begin{definition}[Внутренние координаты регистра ячейки]
+\label{def:internal-coords}
+Состояние внутри самой ячейки~\gls{symb:Vp} полностью задаётся тройкой целых чисел \gls{symb:auto:mfabf17c5} --- или, что равносильно, парой \gls{symb:auto:m42ec916b} --- для каждой из двух спинорных компонент (\cref{sec:descent-phase-disc}).
+Невозбуждённому фону кипящего вакуума в этих координатах отвечает нулевой подпороговый остаток \gls{symb:auto:m6888a332}, то есть целочисленная сетка секторов \gls{symb:auto:m2b2481a1}.
+\end{definition}
+
+\begin{table}[ht]
+\centering
+\caption{Механическая лестница квантов от одной ступени действия \gls{symb:s0} в координатах \gls{symb:auto:mdf10e512}.}
+\label{tab:dh-dt-bridge}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Величина на $\layerMicro$ & Запись через $\caCoordsDhDt$ & Выражение через $\planckHbar$ на $\layerMacro$ \\
+\midrule
+квант действия $\ladderAction$ & на $(\hv,1\,\htick)$ & $\planckHbar/2$ \\
+квант импульса $\ladderMomentum$ & $\ladderAction/dh$ & $\planckHbar/(2\caStepSpace)$ \\
+квант энергии $\ladderEnergy$ & $\ladderAction/dt$ & $\planckHbar/(2\htick)$ \\
+квант силы $\ladderForce$ & $\ladderAction/(dh\cdot dt)$ & $\planckHbar/(2\caStepSpace\,\htick)$ \\
+тактовая скорость $\caSignalSpeed$ & $dh/dt$ & $\caStepSpace/\htick$ \\
+\bottomrule
+\end{tabular}
+\end{table}

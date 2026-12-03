@@ -1,0 +1,43 @@
+\section{Спектр масс частиц и магнитные моменты нуклонов}
+
+Начиная от первичного кванта инерции ячейки \gls{symb:auto:mc0a2c613} (\cref{sec:true-mass-carrier}),
+массы бозона Хиггса, нуклонов, кварковых ступеней и трёх поколений заряженных лептонов однозначно определяются геометрией кубооктаэдра~\latGCKshort\ без подгоночных констант Юкавы (\fvolrefs{ch:floor2}):
+
+\begin{proposition}[Иерархия масс и магнитных моментов в единицах \gls{symb:auto:mbd8c2a82}]
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Бозон Хиггса и топ-кварк на полке~\gls{symb:auto:m7a38d8cb} (\gls{symb:auto:m29b0d619}):}
+ бозон Хиггса отвечает квадрату отношения сфер кубооктаэдра~\gls{symb:auto:m00eb6934}, а верхний потолок одиночного фермионного фокуса (топ-кварк) --- первой степени~\gls{symb:auto:kappa}:
+ \begin{align*}
+ m_H^{(\mathrm{bare})} &= \caKappaGeom^2 v = \frac{\caKappaGeom^2}{\sqrt{r}}\,\alpha_{\mathrm{fs}}^{\vevHierarchySteps}\,m_{\arg} \approx 123{,}04\ \mathrm{ГэВ},\\
+ m_H &= m_H^{(\mathrm{bare})}\sqrt{1 + \vevHierarchySteps\frac{\alpha_{\mathrm{fs}}}{\pi\caKappaGeom^2}} \approx 125{,}31\ \mathrm{ГэВ},\qquad
+ m_t^{(\mathrm{bare})} = \caKappaGeom\,v = \frac{m_H^{(\mathrm{bare})}}{\caKappaGeom} \approx 174{,}01\ \mathrm{ГэВ}.
+ \end{align*}
+\item \textbf{Барионный треугольник~\gls{symb:K3}: протон, нейтрон и их магнитные моменты (\gls{symb:auto:m8a6cd52c}):}
+ с учётом кванта упаковки кубооктаэдра \gls{symb:auto:m825b5978}:
+ \begin{align*}
+ m_p &= \alpha_{\mathrm{fs}}\,m_H^{(\mathrm{bare})}\bigl(1 + \delta_{\mathrm{pack}}\bigr) \approx 935{,}30\ \mathrm{МэВ},\qquad
+ m_n = m_p + 2\massElectron \approx 936{,}33\ \mathrm{МэВ},\\
+ \mu_p &= \bigl(d - 5\delta_{\mathrm{pack}}\bigr)\mu_N = \frac{67}{24}\,\mu_N \approx +2{,}7917\,\mu_N,\\
+ \mu_n &= \bigl(-2 + 2\delta_{\mathrm{pack}}\bigr)\mu_N = -\frac{23}{12}\,\mu_N \approx -1{,}9167\,\mu_N,\qquad
+ \mu_p + \mu_n = \frac{7}{8}\,\mu_N = 0{,}8750\,\mu_N.
+ \end{align*}
+\item \textbf{Легчайший заряженный дефект (электрон, \gls{symb:auto:m00f90035}) и три поколения лептонов (\gls{symb:auto:md31b2493}):}
+ одетый кластер из \gls{symb:auto:mb6575031} ячеек определяет массу электрона
+ \[
+ \massElectron = \frac{\alpha_{\mathrm{fs}}^2\,m_H}{N_\varphi} \approx 0{,}5133\ \mathrm{МэВ},
+ \]
+ а три пространственных стека поколений (\gls{symb:auto:m0fc549b7}, \gls{symb:auto:mc093b11e}) с амплитудой кубооктаэдра~\gls{symb:auto:mfda60118}
+ и начальным фазовым сдвигом двухкомпонентного спинора на битовом регистре ячейки \gls{symb:auto:m9d7dffa1}
+ дают формулу масс поколений:
+ \begin{align*}
+ \sqrt{m_g} &\propto 1 + \frac{1}{\caKappaGeom}\cos\!\left(\frac{2\pi g}{d} + \frac{2}{\lfloor\caBitBudget\rfloor}\right),\\
+ \frac{m_\mu}{\massElectron} &\approx 206{,}7703\ \ (\text{PDG: }206{,}7683),\qquad
+ \frac{m_\tau}{\massElectron} \approx 3477{,}47\ \ (\text{PDG: }3477{,}23\pm 0{,}23).
+ \end{align*}
+ Индекс \gls{symb:auto:m54fd1711} не закреплён жёстко за поколением: каноническое присвоение \gls{symb:auto:mc9c201eb} --- по возрастанию амплитуды (\gls{symb:me} --- наименьшая из трёх амплитуд, \gls{symb:auto:mf0bfa179} --- средняя, \gls{symb:auto:m2eed90ba} --- наибольшая; каноническая реализация --- \texttt{mt\_ca/si\_sm\_rows.py}, \texttt{lep\_w = sorted(...)}).
+\item \textbf{Кварковые ступени (\gls{symb:auto:me1a07add}):}
+ зарядовые шаги переключения вершин треугольника~\gls{symb:K3} равны \gls{symb:auto:mbf1a6b68}, \gls{symb:auto:m4ad55130} (\gls{symb:auto:mc787c5b7}),
+ а старшие кварковые пороги равны \gls{symb:auto:m7dea02bb}, \gls{symb:auto:m0adbfa40} и \gls{symb:auto:md25a6fa7}.
+\end{enumerate}
+\end{proposition}
+

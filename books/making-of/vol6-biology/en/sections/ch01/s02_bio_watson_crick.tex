@@ -1,0 +1,36 @@
+\section{Трёхдорожечный водородное спаривание по Дж.~Уотсону и Ф.~Крику в гексагональном срезе \gls{symb:auto:m1778cd99}}
+\label{sec:bio-watson-crick}
+
+В плоском срезе \gls{symb:auto:m1778cd99} решётки~\latGCKshort\ (\gls{symb:auto:m5156000d}, звезда~\gls{symb:auto:m3c5671e3} с углом~\gls{symb:auto:m54a57cdc}) азотистые основания образуют жёсткие плоские гетероциклы: пурины (\gls{symb:auto:m922df832}: сшивка 6- и 5-членного колец) и пиримидины (\gls{symb:auto:m29c8e2da}: 6-членное кольцо).
+Постоянный поперечник двойной спирали фиксируется суммой одного пурина и одного пиримидина, а вдоль фронтального стыка идут ровно \gls{symb:auto:m6e65bd21} параллельные дорожки водородных связей со знаками полярности (\gls{symb:auto:ma979ef10} для донора \gls{symb:auto:m3446f0d7}, \gls{symb:auto:m3bc15c8a} для акцептора \gls{symb:auto:m2f203e19} или \gls{symb:auto:mf6d856cd}, 0 для неполярного \gls{symb:auto:ma551f087}):
+\begin{itemize}[noitemsep]
+\item \textbf{Пара \gls{symb:auto:m8caa40bd}:} \gls{symb:auto:me41b3428} \gls{symb:auto:mecc94b07} \gls{symb:auto:m130d4b3f} --- замыкаются все \gls{symb:auto:m6e65bd21} дорожки с энергией \gls{symb:auto:meb761d34} (\gls{symb:auto:mfd7beb70});
+\item \textbf{Пара \gls{symb:auto:m94529b1c} (\gls{symb:auto:m683d1d01}):} \gls{symb:auto:m9cd93686} \gls{symb:auto:mecc94b07} \gls{symb:auto:mce5a78d8} --- замыкаются \gls{symb:auto:m870de6ee} дорожки с энергией \gls{symb:auto:m729c5314} (\gls{symb:auto:m9e00e1ec}), отношение \gls{symb:auto:mb6a3cf26};
+\item \textbf{Геометрический запрет некомплементарных пар (\gls{symb:auto:m7eaa158b}, \gls{symb:auto:m2f2a7fec}):} столкновение одноимённых знаков (\gls{symb:auto:mb84da6d4} и \gls{symb:auto:me6a9fc04}) на двух дорожках одновременно вызывает кулоновское отталкивание и выталкивает ошибочное основание из гексагонального среза \gls{symb:auto:m1778cd99}.
+\end{itemize}
+
+Вдоль оси двойной спирали B-ДНК вертикальный шаг \gls{symb:auto:pi}-стэкинга между соседними этажами пар оснований равен произведению битового бюджета ячейки \gls{symb:auto:md9446a90} на ковалентный радиус водорода \gls{symb:auto:mbbed24e0}:
+\begin{equation}
+\label{eq:bio-dna-stacking-step}
+ h_{\mathrm{stack}}(\text{B-DNA})
+ = \lfloor\caBitBudget\rfloor\,\caKappaGeom\,a_0
+ = 9\caKappaGeom\,a_0
+ \approx 3{,}368\ \text{\normalfont\AA}
+\end{equation}
+(рентгеноструктурные данные B-ДНК: \gls{symb:auto:m12d5e231}, откл.\ -0,36\%).
+Число пар оснований на один полный виток двойной спирали равно экваториальному коэффициенту квадратичного роста сфер кубооктаэдра \gls{symb:auto:mbd1c754c}:
+\[
+ n_{\mathrm{turn}}(\text{B-DNA}) = \geomNeighborTwelve - 2 = 10\text{ пар оснований на виток}
+\]
+(шаг витка \gls{symb:auto:m471bb88a}, поворот \gls{symb:auto:m07f17acc}),
+а универсальный энергетический квант клетки --- свободная энергия гидролиза терминальной фосфатной связи АТФ (\gls{symb:auto:m6f9bb7a4}) --- равен удвоенному кванту водородной связи~\eqref{eq:bio-hbond-quantum} (равенству энергии двухдорожечной пары~\gls{symb:auto:m94529b1c}):
+\[
+ \Delta G_{\mathrm{ATP}}
+ = (d-1)\,E_{\mathrm{HB}}
+ = \frac{d-1}{d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)}\,BE_H
+ = \frac{d-1}{2^{\mathrm{frac\_bits}}-1}\,BE_H
+ \approx 0{,}432\ \mathrm{эВ}
+ \approx 41{,}7\ \SiFrac{кДж}{моль}
+\]
+(физиологический диапазон в клетке: \gls{symb:auto:m4f8f00a0}).
+

@@ -1,0 +1,42 @@
+\section{Тождество угловой фрустрации \gls{symb:auto:mb7209e62}: периодический кристалл против тетраэдрической спирали Бурдейка и Коксетера}
+\label{sec:bio-geometric-frustration}
+
+\begin{theorem}[Геометрическая фрустрация тетраэдра~\gls{symb:K4} и масштаб \gls{symb:auto:m6a26421f} трёх типов жизни]
+\label{thm:bio-frustration-and-three-life-types}
+На решётке~\latGCKshort\ (\gls{symb:auto:m6e65bd21}, \gls{symb:auto:ma46f2941}, \gls{symb:auto:mc8c3aa92}, \gls{symb:auto:me706078e}, \gls{symb:auto:mad580e5f}) выполняются три структурных закона:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Дополнительность двугранных углов каналов \gls{symb:auto:ma4fdf592} и \gls{symb:auto:m7d166ea0} и щель фрустрации \gls{symb:auto:md9b81480}:}
+ двугранный угол правильного тетраэдра~\gls{symb:K4} (канал~8 треугольных граней~\gls{symb:auto:ma4fdf592}) равен \gls{symb:auto:m7af1584e}, а двугранный угол правильного октаэдра (канал~6 квадратных граней~\gls{symb:auto:m7d166ea0}, совпадающий с центральным валентным углом \gls{symb:auto:m68269864}-узла) равен \gls{symb:auto:ma5846be1}. Их сумма тождественно равна развёрнутому углу:
+ \begin{equation}
+ \label{eq:bio-tet-oct-dihedral-complement}
+ \begin{aligned}
+ \arccos\!\left(+\frac{1}{d}\right) + \arccos\!\left(-\frac{1}{d}\right) &\equiv \pi\quad (180^\circ),\\
+ \Delta\theta_{\mathrm{frust}} &= 2\pi - d_{\mathrm{out}}(E)\arccos\!\left(+\frac{1}{d}\right) \approx 7{,}3561^\circ > 0.
+ \end{aligned}
+ \end{equation}
+ Поскольку пять тетраэдров~\gls{symb:K4} вокруг общего ребра~\gls{symb:K2} оставляют незамкнутую угловую щель \gls{symb:auto:m9fe682e5}, периодическое замощение пространства (кристаллы и минералы) требует чередования каналов \gls{symb:auto:ma4fdf592} и \gls{symb:auto:m7d166ea0} в отношении \gls{symb:auto:med5cce4a}, тогда как полимерные цепи, растущие по локальному минимуму энергии чисто тетраэдрических пазов~\gls{symb:K4} без октаэдрических вставок, принудительно скручиваются в апериодическую хиральную спираль Бурдейка и Коксетера (\gls{symb:auto:alpha}-спираль белка \gls{symb:auto:m059889cc} и двойную спираль нуклеиновых кислот \gls{symb:auto:m7ff9d85c}).
+\item \textbf{Масштабный закон \gls{symb:auto:md0fa6267} для трёх планетарных типов жизни (\gls{symb:auto:mfe0e9c0a}):}
+ в трёх температурных окнах жизни с квантами мягкого замка \gls{symb:auto:mc5e7f4ed} соизмеримый шаг ковалентного звена хребта \gls{symb:auto:m65d4d45b}, шаг витка \gls{symb:auto:alpha}-спирали \gls{symb:auto:m73f96af5}, толщина 18-звенного трансмембранного стержня \gls{symb:auto:mb8d2ef20} и шаг стэкинга информационного дуплекса \gls{symb:auto:m64c8ee0f} масштабируются пропорционально трём последовательным инвариантам кубооктаэдра \gls{symb:auto:m713c698f}:
+ \begin{equation}
+ \label{eq:bio-three-life-5-6-7-law}
+ \begin{aligned}
+ R_{\mathrm{bond}}^{(m)} &= \left(d_{\mathrm{in}}(\square) + m\,\frac{d-1}{d}\right)\caKappaGeom a_0
+ = \frac{2\bigl(|\square| + m\bigr)}{d}\,\caKappaGeom a_0
+ \in \left\{\frac{10}{3},\; 4,\; \frac{14}{3}\right\}\caKappaGeom a_0,\\
+ L_{\mathrm{TM}}^{(m)} &= \bigl(\geomNeighborTwelve + |\square|\bigr) R_{\mathrm{bond}}^{(m)}
+ = \bigl(|\square| + m\bigr)\,\geomNeighborTwelve\,\caKappaGeom a_0
+ \in \bigl\{5,\; 6,\; 7\bigr\}\cdot 12\caKappaGeom a_0 = \bigl\{60,\; 72,\; 84\bigr\}\caKappaGeom a_0,\\
+ h_{\mathrm{stack}}^{(m)} &= \frac{\mathrm{mod\_bits}}{d_{\mathrm{in}}(\square)}\,R_{\mathrm{bond}}^{(m)}
+ = \frac{3\bigl(|\square| + m\bigr)}{2}\,\caKappaGeom a_0
+ \in \bigl\{7{,}5,\; 9{,}0,\; 10{,}5\bigr\}\caKappaGeom a_0,
+ \end{aligned}
+ \end{equation}
+ что при приведённых шагах фотонов \gls{symb:auto:m8a44bf59} (\gls{symb:auto:m00f4a503}, а на дискретном кольце с множителем \gls{symb:auto:m86d5c178}: \gls{symb:auto:m4747fa01}) даёт без подгоночных параметров:
+ \begin{itemize}[noitemsep]
+ \item \emph{Окно \gls{symb:auto:ma6ec4bae} (криогенная жизнь, Титан, \gls{symb:auto:m690c5655}, жидкий \gls{symb:auto:m1486fa30}):} сопряжённый имин-нитрильный хребет \gls{symb:auto:m55b09afc} с длиной звена \gls{symb:auto:mf5110ef7} (опыт: \gls{symb:auto:md084cd31}), шаг спирали \gls{symb:auto:m2a4c1dd4}, шаг стэкинга \gls{symb:auto:m7bfd357b} и толщину инвертированной акрилонитриловой мембраны (азотосомы) \gls{symb:auto:m5a28ebd7} (расчёт Стивенсона, Лунина и Клэнси: \gls{symb:auto:m7a1c2586});
+ \item \emph{Окно \gls{symb:auto:m5e49227d} (водно-углеродная жизнь, Земля, \gls{symb:auto:mf040880a}, жидкая \gls{symb:auto:mf971d75a}):} пептидный хребет \gls{symb:auto:m63521b52} с \gls{symb:auto:mbba9e45b}, \gls{symb:auto:m413fc505}, \gls{symb:auto:mb6559d77} и толщину липидного бислоя \gls{symb:auto:m4298d244} (опыт: \gls{symb:auto:ma3869bee});
+ \item \emph{Окно \gls{symb:auto:m9d059617} (термофильная жизнь, Венера, \gls{symb:auto:m783d672d}):} при едином шаге звена \gls{symb:auto:me08c5b24} (опыт: \gls{symb:auto:m5fd23f61}), шаге спирали \gls{symb:auto:m7c62dd15}, шаге стэкинга \gls{symb:auto:m4de60fc9} и толщине мембраны \gls{symb:auto:mc6976a4b} в протонных кислотных расплавах (\gls{symb:auto:m84e65ba9}) носителями служат устойчивые к кислотному сольволизу полифосфатные и борофосфатные цепи \gls{symb:auto:m359f7ca0}, а в апротонных высококипящих расплавах и сухих безводных условиях поверхности Венеры (\gls{symb:auto:m9666e0f0}) — силазановые (\gls{symb:auto:m758b1714}) и фторсилоксановые цепи в сочетании с ароматическим боразин-бороксольным каркасом (\gls{symb:auto:mfc9dfdc7}, \gls{symb:auto:m0ece91c6}).
+ \end{itemize}
+\end{enumerate}
+\end{theorem}
+

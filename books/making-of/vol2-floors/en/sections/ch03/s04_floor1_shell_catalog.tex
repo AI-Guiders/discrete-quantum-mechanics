@@ -1,0 +1,91 @@
+\section{Координационные сферы и каталог мод}
+\label{sec:floor1-shell-catalog}
+
+На графе \gls{symb:Lambda} с каузальной звездой \gls{symb:N12} (FCC, \bcref{ch:carrier})
+вокруг узла планкона различают \emph{координационные сферы} --- множества узлов
+на фиксированном графовом расстоянии от ядра.
+
+\begin{table}[htbp]
+ \centering
+ \caption{Сферы вокруг планкона на FCC (\gls{symb:auto:ma46f2941}).}
+ \label{tab:floor1-shells}
+ \begin{tabular}{@{}cll@{}}
+ \toprule
+ сфера $k$ & узлов & смысл для $\rho_\Theta$ \\
+ \midrule
+ $0$ & $1$ & ядро $b=1$ \\
+ $1$ & $12$ & $\varepsilon$-звезда; $R_{\mathrm{dress}}=1\cdot\caStepSpace$ \\
+ $2$ & $42$ & внешние моды возбуждения \\
+ $3$ & $92$ & следующий ярус возбуждения \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+Шар \gls{symb:auto:m64e2d80c} содержит 147 узлов --- конечный носитель каталога на этом этаже,
+без континуума внутри одной планковской ячейки.
+
+\begin{proposition}[Основная мода и возбуждения на сферах 2--3]
+\label{prop:floor1-shell-modes}
+У легчайшего \gls{symb:auto:mea1cc3a2} устойчивое облако \gls{symb:auto:m663622d9} занимает только сферу~1
+(\cref{prop:floor1-dress-radius}).
+Любая непустая активация сферы \gls{symb:auto:ma3fa1651} при том же топозаряде --- \emph{возбуждённое состояние}
+того же \gls{symb:auto:mea1cc3a2}, не новая устойчивая материя.
+\end{proposition}
+
+\begin{proof}
+\pfrom{\cref{prop:floor1-dress-radius} и локальности A1}
+основное состояние --- минимальный ореол на \gls{symb:auto:varepsilon}-звезде.
+\pfrom{учёта классов B=0 на полосе этажа~1 (\cref{sec:floor1-census})}
+единственная устойчивая материя с \gls{symb:auto:m200f2a25} на этом радиусе --- легчайший \gls{symb:auto:mea1cc3a2}
+с минимальным ореолом на \gls{symb:auto:varepsilon}-звезде;
+возбуждения с тем же \gls{symb:auto:mc3156e00} релаксируют к этому основному состоянию с уходом энергии
+в свободный фотонный сектор.
+\phence активация сфер 2 или 3 не даёт нового устойчивого класса.
+\end{proof}
+
+\emph{Элементарные} моды на сферах 2 и 3: один узел с \gls{symb:auto:m634d8d76}
+при полной \gls{symb:auto:varepsilon}-звезде --- всего \gls{symb:auto:m3d3e06dc} конфигурации.
+Полный перечень всех составных паттернов на 42 узлах сферы~2 не требуется:
+они относятся к тем же возбуждённым состояниям, а не к отдельным частицам.
+
+\subsection{Четыре канала кубооктаэдра и правила отбора между сферами}
+\label{sec:floor1-four-channels}
+
+Для любого узла \gls{symb:auto:m60484fda} с упорядоченными модулями координат \gls{symb:auto:md756160c} (\gls{symb:auto:m403a43b5})
+графовое расстояние на \latGCKshort\ равно норме кубооктаэдра
+\[
+ k = \max\!\left(a,\;\frac{a+b+c}{2}\right).
+\]
+У каждого узла на сфере \gls{symb:auto:mb75119e7} его \gls{symb:auto:ma46f2941} связей распадаются по сферам \gls{symb:auto:m4136a771}, \gls{symb:auto:m13fbd79c} и \gls{symb:auto:m8d2d1975}
+(\gls{symb:auto:mfa6378e4} за один такт~\gls{symb:dt} по A1):
+\[
+ d_{\mathrm{in}} + d_{\mathrm{same}} + d_{\mathrm{out}} = 12.
+\]
+
+\begin{theorem}[Четыре канала кубооктаэдра на координационных сферах ГЦК]
+\label{thm:floor1-four-channels}
+При любом \gls{symb:auto:mb75119e7} все \gls{symb:auto:m1d108fc8} узлов координационной сферы~\gls{symb:auto:m13fbd79c}
+исчерпываются ровно четырьмя классами \gls{symb:auto:m10235cb3}
+по геометрическим элементам кубооктаэдра (пятого класса \gls{symb:auto:md4d2ba4a} на \latGCKshort\ не существует):
+\begin{enumerate}[noitemsep]
+\item \textbf{Вершинный канал \gls{symb:auto:m22d31036}} (\gls{symb:auto:m4cbca258}):
+ \gls{symb:auto:m06af0522} для всех \gls{symb:auto:mb75119e7} (продолжения 12 лучей звезды; открыт с \gls{symb:auto:mbffe2afa});
+\item \textbf{Рёберный канал \gls{symb:auto:m9b1a1b4f}} (\gls{symb:auto:m3dc81e6c}):
+ \gls{symb:auto:mecdbed44} (внутренние точки 24 рёбер; открыт с \gls{symb:auto:me5eb05bb});
+\item \textbf{Квадратно-граневой канал \gls{symb:auto:m9eec784d}} (\gls{symb:auto:m205ebb63}):
+ \gls{symb:auto:m9ffa7e1e} (внутренность 6 квадратных граней; открыт с \gls{symb:auto:me5eb05bb});
+\item \textbf{Треугольно-граневой канал \gls{symb:auto:m9335b591}} (\gls{symb:auto:m808d8544}):
+ \gls{symb:auto:m1b35cc07} (внутренность 8 треугольных граней; открыт с \gls{symb:auto:mb650f578}).
+\end{enumerate}
+При переходе \gls{symb:auto:ma28e6fd0} внешние связи \gls{symb:auto:m55bdbd0d} каждого узла образуют каскадную (верхнетреугольную) матрицу отбора:
+\begin{align*}
+ V\ (d_{\mathrm{out}}=7) &\longrightarrow 1\,V + 4\,E + 2\,\square + 0\,\triangle,\\
+ E\ (d_{\mathrm{out}}=5) &\longrightarrow 0\,V + 2\,E + 2\,\square + 1\,\triangle,\\
+ \square\ (d_{\mathrm{out}}=4) &\longrightarrow 0\,V + 0\,E + 4\,\square + 0\,\triangle,\\
+ \triangle\ (d_{\mathrm{out}}=3) &\longrightarrow 0\,V + 0\,E + 0\,\square + 3\,\triangle.
+\end{align*}
+В частности, прямой однотактовый переход между вершинным лучом~\gls{symb:auto:mc9ee5681} и треугольной гранью~\gls{symb:auto:ma4fdf592}
+запрещён (\gls{symb:auto:m39127f65}): возбуждение \gls{symb:auto:ma4fdf592}-канала на сфере~3 идёт только двухтактовым мостом
+через ребро сферы~2 (\gls{symb:auto:m9b29e9b4}).
+\end{theorem}
+

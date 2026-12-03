@@ -1,0 +1,151 @@
+\section{Теорема о механической лестнице}
+\label{sec:theorem-51}
+
+\begin{theorem}[Лестница Ландау на ячейке]
+\label{thm:51}
+После теорем о дискретности и законе~\gls{symb:auto:m54fd1711} (\cref{thm:discreteness,thm:g-law}) локальные механические величины на~\gls{symb:Vp} образуют
+единственную лестницу \gls{symb:auto:mc57a6ba8}
+без трёх независимых подгоняемых параметров.
+\end{theorem}
+
+\begin{lemma}[5.1a]
+\label{lem:51a}
+\[
+ \ladderAction=\planckHbar/2.
+\]
+\end{lemma}
+
+\begin{proof}
+\pfrom{минимального фазового события на такт (A5, дискретный ротор)}
+\[
+ \Delta\phi_{\min}=\tfrac12.
+\]
+Ненулевой осциллирующий фон задаёт минимальное изменение аргумента на~\gls{symb:Vp} за такт~\gls{symb:dt}.
+\pfollows
+\[
+ \ladderAction=\planckHbar\,\Delta\phi_{\min}=\frac{\planckHbar}{2}.
+\]
+\end{proof}
+
+\begin{lemma}[5.1b]
+\label{lem:51b}
+Из \gls{symb:s0} и пары \gls{symb:auto:m4e574875}: \gls{symb:auto:m4bd7fc2e}, \gls{symb:auto:m19dced4b}, \gls{symb:auto:m1145dc6a},
+и потому \gls{symb:auto:m2535d961}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{определения лестницы на \gls{symb:auto:m4e574875}}
+квант действия, отнесённый к шагу, есть импульс; тот же квант, отнесённый к такту, --- энергия:
+\begin{align}
+ \ladderMomentum &= \frac{\ladderAction}{\caStepSpace} = \frac{\planckHbar}{2\caStepSpace}, \\
+ \ladderEnergy &= \frac{\ladderAction}{\htick}.
+\end{align}
+\pusing{тактовой скорости \gls{symb:auto:m72c98599}}
+\[
+ \ladderEnergy=\ladderMomentum \caSignalSpeed.
+\]
+Масса аргумента определяется через макроскопическую скорость света из SI-моста:
+\gls{symb:auto:m713627a0} при \gls{symb:auto:me6bdce7c}, откуда \gls{symb:auto:m4940de20}.
+\ptransform{определения \gls{symb:auto:m1145dc6a} и подстановки \gls{symb:auto:mf5e9d630}}
+\[
+ m_{\arg}=\frac{\ladderEnergy}{c^2}=\frac{2\ladderEnergy}{\caSignalSpeed^2}=\frac{2\ladderMomentum}{\caSignalSpeed}.
+\]
+\pfollows \gls{symb:auto:m2535d961}; множитель \gls{symb:auto:mee2caa07} есть \gls{symb:auto:m00eb6934}.
+\end{proof}
+
+\begin{lemma}[5.1c]
+\label{lem:51c}
+\gls{symb:auto:m37c13822}, \gls{symb:auto:mc948bedf}, \gls{symb:auto:m0f1860df} ---
+соотношение \gls{symb:auto:mfb48bfae} на одной ячейке~\gls{symb:Vp}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{определения момента на шаге}
+\[
+ L_0=\ladderMomentum\caStepSpace=\ladderAction.
+\]
+\pfrom{леммы~\ref{lem:51b}}
+\gls{symb:auto:m088e6866} с \gls{symb:auto:m1c178c5d}.
+Набрать \gls{symb:auto:m7a38d8cb} за один такт --- ускорение
+\[
+ g_M=\frac{\caSignalSpeed/2}{\htick}=\frac{\caSignalSpeed}{2\htick}.
+\]
+Сила одного кванта импульса за такт:
+\[
+ \ladderForce=\frac{\ladderMomentum}{\htick}.
+\]
+\psubst{\gls{symb:auto:m2535d961}}
+\[
+ m_{\arg} g_M=\frac{\ladderMomentum}{\htick}=\ladderForce,
+\]
+то есть \gls{symb:auto:mfb48bfae} на ячейке~\gls{symb:Vp}.
+\end{proof}
+
+\begin{lemma}[5.1d]
+\label{lem:51d}
+Ударный член \gls{symb:auto:mbeb0f96a} на~\gls{symb:auto:Z} \gls{symb:auto:m4d97e684} \gls{symb:auto:m08e85333};
+интеграл \gls{symb:auto:mcda97331} --- только макроописание на~\gls{symb:Ttemp}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{теоремы~\ref{thm:g-law}}
+\gls{symb:auto:m4bd7fc2e} на связи.
+\pusing{CL-4 (\cref{sec:congruence})}
+удар даёт целое число квантов \gls{symb:auto:m9e3f9271} на такт, откуда
+\[
+ \Delta p=\ladderMomentum\cdot n,\qquad n\in\mathbb{Z}.
+\]
+
+\smallskip
+\pfrom{отсутствия континуума на~\gls{symb:Mlayer}}
+интеграл \gls{symb:auto:maace5b3b} не определён (нет меры Лебега).
+\pusing{осреднения \gls{symb:auto:calB} (\cref{def:soft-readout})}
+тот же поток читается на~\gls{symb:Ttemp} как маделунговый ток.
+\end{proof}
+
+\begin{lemma}[5.1e]
+\label{lem:51e}
+\gls{symb:auto:ma9cbd6f7}, \gls{symb:auto:m7a2c28c4}, \gls{symb:auto:mec14b3b8}.
+\end{lemma}
+
+\begin{proof}
+\pusing{лемм~\cref{lem:51b,lem:51c} и \gls{symb:auto:m72c98599}}
+\begin{align*}
+ \ladderEnergy&=\frac{\ladderAction}{\htick}=\frac{\ladderMomentum\caStepSpace}{\htick}=\ladderMomentum \caSignalSpeed,\\
+ \ladderForce\caStepSpace&=\frac{\ladderMomentum}{\htick}\cdot\caStepSpace=\ladderMomentum \caSignalSpeed,\\
+ \frac{L_0}{\htick}&=\frac{\ladderAction}{\htick}=\ladderEnergy.
+\end{align*}
+\pfollows
+три записи энергии совпадают.
+\pfrom{CL-4 (\cref{sec:congruence})}
+\gls{symb:auto:m4b33267a} и \gls{symb:auto:m7a2c28c4}.
+\end{proof}
+
+\begin{proof}[Доказательство теоремы]
+\pfrom{леммы~\ref{lem:51a}}
+\[
+ \ladderAction=\frac{\planckHbar}{2}.
+\]
+\pfrom{леммы~\ref{lem:51b}}
+деление на \gls{symb:a} и \gls{symb:dt} даёт \gls{symb:p0} и \gls{symb:E0};
+масса через \gls{symb:auto:m713627a0} даёт \gls{symb:auto:m2535d961}.
+
+\pfrom{леммы~\ref{lem:51c}}
+сила одного кванта импульса за такт совпадает с \gls{symb:auto:m90a02691} на ячейке~\gls{symb:Vp}.
+
+\pfrom{леммы~\ref{lem:51d}}
+приращение импульса на решётке целочисленно (\gls{symb:auto:m0bd1bfa5}),
+а интеграл \gls{symb:auto:mcda97331} на~\gls{symb:Mlayer} не определён.
+
+\pfrom{леммы~\ref{lem:51e}}
+три записи энергии совпадают:
+\[
+ \ladderEnergy=\ladderMomentum \caSignalSpeed=\ladderForce\caStepSpace=\frac{L_0}{\htick}.
+\]
+\phence свободного параметра, подгоняемого отдельно для импульса, силы и энергии, не остаётся.
+\end{proof}
+
+\begin{corollary}[Закон Ньютона на ячейке]
+\gls{symb:auto:me58d10c8}, \gls{symb:auto:m4a16330f}, \gls{symb:auto:m635eb964} при \gls{symb:auto:m48180508}.
+\end{corollary}
+

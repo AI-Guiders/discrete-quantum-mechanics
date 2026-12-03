@@ -1,0 +1,51 @@
+\section{Первая зона Бриллюэна, закон дисперсии фононов и тепловой спектр распределения Бозе--Эйнштейна}
+\label{sec:phonons-bose-spectrum}
+
+Периодичность гранецентрированной кубической решётки~\gls{symb:Lambda} с шагом \gls{symb:auto:m85c06543} ограничивает волновые векторы коллективных возбуждений первой зоной Бриллюэна (\gls{symb:auto:m32f13032}), а квазиимпульс сохранён с точностью до векторов обратной решётки (\gls{symb:auto:m937c21d4}).
+
+\begin{theorem}[Закон дисперсии в зоне Бриллюэна~\latGCKshort\ и спектр распределения Бозе--Эйнштейна]
+\label{thm:fcc-dispersion-bose}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Структурный фактор звезды и изотропный световой конус:}
+ на \gls{symb:auto:m35877159} единичных рёбрах звезды \gls{symb:auto:m12634282} (и циклических перестановках) структурный фактор при \gls{symb:auto:m81d85e95} равен
+ \[
+ S(\mathbf{k}):= \frac{1}{\geomNeighborTwelve}\sum_{\mathbf{e}\in\geomNeighborTwelve} e^{i\mathbf{k}\cdot\mathbf{e}}
+ = \frac{1}{d}\bigl(\cos q_x\cos q_y + \cos q_y\cos q_z + \cos q_z\cos q_x\bigr).
+ \]
+ В длинноволновом пределе (\gls{symb:auto:m3beccbe8}) разложение \gls{symb:auto:mad712ccc} строго изотропно во втором порядке:
+ \[
+ S(\mathbf{k}) = 1 - \frac{\caKappaGeom^2}{d}\,a^2|\mathbf{k}|^2 + O(|\mathbf{k}|^4)
+ = 1 - \frac{1}{|\square|}\,a^2|\mathbf{k}|^2 + O(|\mathbf{k}|^4),
+ \]
+ откуда уравнение второго порядка схемы «лягушка» с нормировкой связи \gls{symb:auto:mde51b5ee} на звезде
+ (единственной, при которой длинноволновый предел даёт \gls{symb:auto:m1533564c})
+ даёт точную дисперсию в первой зоне Бриллюэна:
+ \begin{equation}
+ \label{eq:fcc-exact-dispersion}
+ \begin{gathered}
+ \cos\!\bigl(\omega(\mathbf{k})\,\htick\bigr) = \frac{d\,S(\mathbf{k}) - 1}{d - 1},
+ \qquad
+ \sin^2\!\left(\frac{\omega(\mathbf{k})\,\htick}{2}\right) = \frac{d}{2(d-1)}\bigl(1 - S(\mathbf{k})\bigr),\\
+ \xrightarrow{|\mathbf{k}|a\ll 1}\quad
+ \omega(\mathbf{k}) = \caKappaGeom\,\caSignalSpeed\,|\mathbf{k}| = c\,|\mathbf{k}|,
+ \end{gathered}
+ \end{equation}
+ то есть изотропный световой конус \gls{symb:auto:m1533564c} возникает автоматически при \gls{symb:auto:m3beccbe8}.
+ На звезде из \gls{symb:N12} связей структурный фактор ограничен снизу:
+ в \gls{symb:auto:mc032adc1}-точке зоны (например \gls{symb:auto:m5e995867}) восемь связей дают \gls{symb:auto:mcebc5f71},
+ четыре --- ноль, откуда \gls{symb:auto:ma7ffe2cd} и \gls{symb:auto:mc5d643a6}:
+ край зоны достигается \emph{в точности} при \gls{symb:auto:m29db55e4} и остаётся колеблющимся.
+ Гиперболических мод (\gls{symb:auto:m80d9ca9b}) на этой звезде нет ни в одной точке зоны,
+ что и снимает разгон, известный для декартовой сетки \gls{symb:Zd} при \gls{symb:auto:m0411cc23}
+ (\bcref{sec:thooft-programme}).
+\item \textbf{Распределение Бозе--Эйнштейна и закон Стефана--Больцмана:}
+ поскольку в секторе излучения (\gls{symb:auto:mbfbd617a}, две поперечные поляризации \gls{symb:auto:m6948d4a5}) каждая мода~\gls{symb:auto:mba360d8e} несёт целое число квантов \gls{symb:auto:mf6cf84f3} с энергией \gls{symb:auto:m73069ee8} (\cref{thm:51}), в тепловом равновесии на макроуровне~\gls{symb:Ttemp} при температуре~\gls{symb:Ttemp} среднее число заполнения моды и спектральная плотность энергии равны:
+ \[
+ \langle n(\omega)\rangle = \frac{1}{e^{\planckHbar\omega/(k_{\mathrm{B}}T)} - 1},\qquad
+ u(T) = \int_0^{\infty} \planckHbar\omega\,g(\omega)\,\langle n(\omega)\rangle\,\mathrm{d}\omega
+ = \frac{\pi^2}{d\cdot d_{\mathrm{out}}(E)}\,\frac{(k_{\mathrm{B}}T)^4}{(\planckHbar c)^3}
+ = \frac{\pi^2}{15}\,\frac{(k_{\mathrm{B}}T)^4}{(\planckHbar c)^3}.
+ \]
+\end{enumerate}
+\end{theorem}
+

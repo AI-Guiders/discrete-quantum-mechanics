@@ -1,0 +1,50 @@
+\section{Лестница \gls{symb:auto:m680291a9} на кольце}
+\label{sec:floor0-ne-ladder}
+
+Энергия события на~\gls{symb:Mlayer} квантуется лестницей \gls{symb:auto:m7a2c28c4} (\bcref{lem:51e}).
+Число \gls{symb:auto:m680291a9} считается по накопленным тикам фазы на кольце:
+\[
+ n_E = \left\lfloor \frac{|\Phi|}{\Delta\varphi_{\mathrm{disc}}}\right\rfloor,
+ \qquad
+ \Delta\varphi_{\mathrm{disc}} = 41.
+\]
+
+\begin{table}[htbp]
+ \centering
+ \caption{Вехи внутреннего спектра на \gls{symb:auto:m93d3f1a7}.}
+ \label{tab:floor0-landmarks}
+ \begin{tabular}{@{}rlcl@{}}
+ \toprule
+ веха & тики $\Phi$ & $n_E$ & смысл \\
+ \midrule
+ первый квант & $41$ & $1$ & минимальный разрешённый скачок ($\Delta\varphi_{\min}$) \\
+ второй квант & $82$ & $2$ & второй уровень лестницы \\
+ полуоборот Паули & $256$ & $6$ & импульс $\phaseRingCount/2$ (поворот на $\pi$) \\
+ полный оборот кольца & $512$ & $12$ & цикл $U(1)$ на $\mathbb{Z}_{\phaseRingCount}$ \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+Связь с запретом Паули: импульс \gls{symb:auto:pi} на половине кольца (256 тиков) --- та же дискретная
+\gls{symb:auto:pi}-ротация, что в конгруэнтной лестнице CL-2 (\bcref{ch:evolution}).
+Полный оборот 512 тиков даёт \gls{symb:auto:ma0f8131f} --- двенадцать квантов \gls{symb:E0} на один цикл фазы.
+
+\begin{proposition}[Лестница \gls{symb:auto:m680291a9}]
+\label{prop:floor0-ne-ladder}
+Для \gls{symb:auto:mb86d9c83} и \gls{symb:auto:m5661cf93}:
+\[
+ n_E(\Phi) = \lfloor |\Phi| / 41\rfloor,\quad
+ \Phi_{\pi} = \phaseRingCount/2 = 256,\quad
+ \Phi_{2\pi} = \phaseRingCount = 512.
+\]
+\end{proposition}
+
+\begin{proof}
+\pfrom{определения \gls{symb:auto:m680291a9} и \gls{symb:auto:m5661cf93}}
+первые две строки таблицы~\ref{tab:floor0-landmarks} дают \gls{symb:auto:m891e9894} при \gls{symb:auto:md4280009} и \gls{symb:auto:m3996c18e} при \gls{symb:auto:m919d84bb}.
+\pusing{CL-2 (\bcref{ch:evolution}): половина кольца --- поворот на \gls{symb:auto:pi}}
+\gls{symb:auto:m02ab1ead} и \gls{symb:auto:m64b2f089} с остатком, откуда \gls{symb:auto:maa9cb222}.
+\pusing{полного оборота \gls{symb:auto:m47933206}}
+\gls{symb:auto:m46a9a7d3} с остатком, откуда \gls{symb:auto:ma0f8131f} и \gls{symb:auto:mfd5158c4}.
+\end{proof}
+

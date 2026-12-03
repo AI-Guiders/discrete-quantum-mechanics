@@ -1,0 +1,131 @@
+\section{Какая форма закона сохранения следует: расщепление голономии и закон движения \gls{symb:auto:mu}}
+\label{sec:holonomy-split-mu}
+
+Из локального закона следует не глобальная константа, а \textbf{уравнение непрерывности}:
+изменение веса ячейки \gls{symb:auto:mf4112594} равно потоку через её двенадцать связей.
+Чтобы увидеть, откуда берётся этот поток и какую роль выполняет амплитуда
+\gls{symb:auto:m4d2f95c4} рядом с фазой \gls{symb:auto:mdcf77ec4},
+достаточно записать действие дискретного лапласиана звезды \gls{symb:auto:m41d5b68c} в полярной форме \gls{symb:auto:mf9136ee4}
+и умножить уравнение эволюции \gls{symb:auto:me3babdc0} на \gls{symb:auto:ma29354ee}.
+
+\begin{theorem}[Ортогональное расщепление голономии и точное уравнение непрерывности]
+\label{thm:holonomy-split-continuity}
+Для любого поля \gls{symb:auto:mb0e20796} на решётке с симметричным шаблоном соседей
+\gls{symb:auto:mf8afe514} (\gls{symb:auto:mf4ae84d4}) произведение \gls{symb:auto:m9eb693cb} и голономия звезды
+\gls{symb:auto:m7f0f9a5a}
+расщепляются на действительную (чётную по \gls{symb:auto:m35147183}) и мнимую (нечётную по \gls{symb:auto:m35147183}) части:
+\begin{equation}
+\label{eq:holonomy-split}
+ i\,(\partial_t z)\,z^*
+ \;=\;
+ \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
+ \;+\;
+ i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
+ \;=\;
+ -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr).
+\end{equation}
+Отсюда следуют два ортогональных закона --- для фазы \gls{symb:varphi} и для амплитуды \gls{symb:auto:mu}:
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Чётный дефицит голономии задаёт положительную угловую частоту фазы \gls{symb:auto:m318bafff} при фиксированном \gls{symb:auto:mu}:}
+ \begin{equation}
+ \label{eq:even-holonomy-phase}
+ \begin{aligned}
+ -\mu^2\,\partial_t\varphi
+ &\;=\;
+ \mu^2\,\omega(x)
+ \;=\;
+ \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
+ \delta\zeta_{\mathrm{real}}(x)
+ &\;:=\;
+ |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
+ \;=\;
+ \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
+ \end{aligned}
+ \end{equation}
+ Слагаемые противоположных связей \gls{symb:auto:m7d0881d2} и \gls{symb:auto:m007782f8} в \gls{symb:auto:m9e0a2d54}
+ имеют одинаковый знак (\gls{symb:auto:m441212e0}) и не сокращаются
+ на симметричной звезде: именно \gls{symb:auto:m9e0a2d54} задаёт частоту плоской волны,
+ равномерный ход фазы кипящего океана и одевающий ореол вихря на первой координационной сфере \gls{symb:S1}.
+\item \textbf{Нечётная голономия \gls{symb:auto:m51795385} есть дивергенция антисимметричного реберного потока и переносит вес \gls{symb:auto:mf4112594} между соседями:}
+ \begin{equation}
+ \label{eq:odd-holonomy-continuity}
+ \frac{1}{2}\,\partial_t\bigl(\mu^2(x)\bigr)
+ \;=\;
+ -\gamma\,\zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\sum_{y\in N(x)} J(x\to y)
+ \;=\;
+ -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x),
+ \end{equation}
+ где поток по направленному ребру \gls{symb:auto:m7fdf83ac} равен
+ \begin{equation}
+ \label{eq:edge-flux}
+ J(x\to y) \;:=\; \gamma\,\mu(x)\mu(y)\sin\bigl(\varphi(x)-\varphi(y)\bigr) \;=\; -J(y\to x).
+ \end{equation}
+\item \textbf{Источник тождественно равен нулю:} в силу антисимметрии \gls{symb:auto:m34bd9ba9}
+ на каждом ребре решётки сумма дивергенций по всем узлам равна нулю для любой конфигурации:
+ \begin{equation}
+ \label{eq:zero-global-source}
+ \sum_{x\in\carrierLattice} \zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\frac{1}{\gamma}\sum_{x\in\carrierLattice}\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
+ \;\equiv\; 0.
+ \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Подстановка \gls{symb:auto:mf9136ee4} даёт \gls{symb:auto:mdf6dea88},
+откуда \gls{symb:auto:m7f79beb0}.
+Для звезды соседей \gls{symb:auto:mc9937c00}, поэтому
+\gls{symb:auto:m5f903ef7}
+и \gls{symb:auto:ma634fa37}.
+Приравнивание действительных и мнимых частей даёт~\eqref{eq:even-holonomy-phase}--\eqref{eq:edge-flux}.
+Суммирование~\eqref{eq:edge-flux} по всем ориентированным рёбрам \gls{symb:auto:md330d6e6} решётки разбивается
+на пары противоположных ориентаций \gls{symb:auto:mfb6cd9c7}, что доказывает~\eqref{eq:zero-global-source}.
+\end{proof}
+
+\begin{corollary}[Что делает амплитуда \gls{symb:auto:mu} на \gls{symb:Mlayer}]
+\label{cor:what-mu-does}
+В полярном регистре \gls{symb:auto:m3468e888} амплитуда \gls{symb:auto:mu}
+выполняет три согласованные функции:
+\begin{enumerate}[label=(\arabic*)]
+\item \textbf{Инерция фазы (почему ядро возбуждается выше порога дискретности, а массивная оболочка преломляет внешние волны):}
+ приращение фазы \gls{symb:auto:Phi} определяется отношением \gls{symb:auto:m5f55ae8d}, где
+ в числителе стоит фазовое натяжение \gls{symb:auto:mfb52bece},
+ а в знаменателе --- полный вес ворот \gls{symb:auto:ma985dcb5}.
+ Для \emph{собственной} фазы вихря на ядре и первой сфере \gls{symb:S1} противоположные соседи находятся
+ в противофазе (\gls{symb:auto:m1b941e14}), поэтому дефицит \gls{symb:auto:m9e0a2d54} максимален
+ (\gls{symb:auto:m8e46f12d} в ядре и \gls{symb:auto:m2ebf329e} на \gls{symb:S1} против \gls{symb:auto:m2a6c95f4} в далёком вакууме)
+ и открывает пороговый затвор (\gls{symb:auto:m0c9671fa} тик, \gls{symb:auto:mf66b12b8}).
+ Напротив, для \emph{внешней пробной волны} с малым градиентом \gls{symb:auto:ma0d9db28},
+ проходящей сквозь одетую оболочку массивного дефекта, знаменатель \gls{symb:auto:m884b2d4d}
+ монотонно растёт при приближении к центру (\gls{symb:auto:m565796bb}),
+ уменьшая угловую скорость набега фазы пробной волны (\gls{symb:auto:m3fd2c878}).
+\item \textbf{Проводимость связи:} и фазовое натяжение~\eqref{eq:even-holonomy-phase},
+ и реберный поток~\eqref{eq:edge-flux} пропорциональны произведению \gls{symb:auto:mbe510b5d} на концах связи.
+\item \textbf{Перенос веса при столкновениях и стационарность уединённых структур:}
+ на стационарных гармонических конфигурациях (\gls{symb:auto:mb6e601ab}: плоская волна,
+ линейный рамп кипящего океана, радиально-симметричный уединённый вихрь)
+ поток через звезду уравновешен (\gls{symb:auto:m079edace}), поэтому профиль амплитуды \gls{symb:auto:mf1349acf}
+ стоит на месте, пока фаза вращается со скоростью \gls{symb:auto:m16f132cd}.
+ При наложении и столкновении волновых пакетов или вихревых пар (\gls{symb:auto:mbb052f2e}) гармоничность фазы
+ нарушается (\gls{symb:auto:m60a7c799}), и вес \gls{symb:auto:mf4112594} перетекает по рёбрам по закону
+ \begin{equation}
+ \label{eq:discrete-mu-step}
+ q(x,t+1) \;=\; q(x,t) \;-\; \sum_{y\in N(x)} J_{\mathrm{disc}}(x\to y),
+ \qquad
+ J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y),
+ \end{equation}
+ между полом~\Axref{ax:A5} (\gls{symb:auto:m8783be0c}) и потолком~\Axref{ax:A7} (\gls{symb:auto:m6e051e06}) без рождения из вакуума.
+\end{enumerate}
+\end{corollary}
+
+\begin{proposition}[Критерий: поток или источник]
+\label{prop:source-or-flux}
+Если дискретный шаг меняет вес ячейки по антисимметричному реберному потоку~\eqref{eq:discrete-mu-step},
+то \gls{symb:auto:m5333eca5} поячеечно, и \gls{symb:auto:m1d129519} сохраняется точно.
+Ненулевой рост \gls{symb:auto:m1d129519} возможен только тогда, когда схема подменяет реберный перенос
+неунитарным декартовым сложением («лягушкой» на \gls{symb:auto:m3f37cd7f} без сохранения модуля).
+\end{proposition}
+

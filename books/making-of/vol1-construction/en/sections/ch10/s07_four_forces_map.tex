@@ -1,0 +1,148 @@
+\section{Единая природа четырёх фундаментальных взаимодействий}
+\label{sec:four-forces-map}
+
+На микроуровне~\gls{symb:Mlayer} действует единственный локальный закон эволюции~\gls{symb:auto:m54fd1711} (\cref{ch:evolution}) на решётке~\latGCKshort.
+Четыре фундаментальных взаимодействия классической и квантовой физики не являются четырьмя независимыми полями, наложенными поверх пространства:
+на макроуровне~\gls{symb:Ttemp} они возникают как четыре различных канала проявления одной и той же фазовой упругости кипящего океана в зависимости от топологии дефекта и масштаба расстояний.
+
+\begin{proposition}[Электромагнитный канал]
+\label{prop:channel-em}
+На макроуровне~\gls{symb:Ttemp} градиенты общей фазы~\gls{symb:auto:mff28a2b9} на рёбрах кубооктаэдра и циркуляция потока~\gls{symb:auto:md22c04ee} по граням ячейки после биномиального усреднения~\gls{symb:auto:calB} порождают уравнения Максвелла (\cref{ch:macro,def:soft-readout}).
+Скорость распространения поперечных волн фазового давления равна \gls{symb:auto:mfcdc7cbb},
+а безразмерная константа связи кулоновского взаимодействия двух топологических вихрей \gls{symb:auto:m02f1d59c} на больших расстояниях равна~\gls{symb:auto:alphaFs} (\cref{ch:alpha,thm:alpha}).
+\end{proposition}
+
+\begin{proposition}[Слабый канал и угол Вайнберга из геометрии одетого кластера]
+\label{prop:weinberg-bare}
+Слабое взаимодействие отвечает переключению относительной фазы двух компонент спинора~\gls{symb:auto:m34d374f6} (\gls{symb:auto:m41c0c82e}-переворот на полуоборот кольца \gls{symb:auto:ma5543bbd} тактов, \cref{ch:evolution}).
+Отношение числа пространственных измерений \gls{symb:auto:m6e65bd21} к полному числу ячеек одетого однотактового кластера \gls{symb:auto:mb6575031} (центральное ядро и двенадцать соседей кубооктаэдра) задаёт затравочное значение квадрата синуса угла смешивания Вайнберга:
+\begin{equation}
+\label{eq:sin2-bare}
+ \sin^2\theta_W^{(\mathrm{bare})}
+ = \frac{d}{\geomNeighborTwelve + 1}
+ = \frac{d}{N_\varphi}
+ = \frac{3}{13} \approx 0{,}23077.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Из \gls{symb:auto:mcc9da46f} независимых фазовых степеней свободы одетого кластера ровно \gls{symb:auto:m6e65bd21} пространственных направления участвуют в векторном переносе импульса по осям решётки, тогда как остальные \gls{symb:auto:m2af22c26} принадлежат чисто внутренним циркуляциям оболочки.
+Отношение пространственной доли к полному фазовому бюджету кластера даёт~\eqref{eq:sin2-bare}, а учёт одного электромагнитного шага по \gls{symb:auto:me439026e} спин-иерархическим состояниям башни определяет значение на полюсе \gls{symb:auto:m909f99a7}-бозона:
+\[
+ \sin^2\theta_W(M_Z) = \frac{d}{N_\varphi} + \frac{\caKappaGeom^2\alpha_{\mathrm{fs}}}{\vevHierarchySteps} = \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16} \approx 0{,}231225
+ \qquad\bigl(\text{PDG: }0{,}23122\pm 0{,}00004,\ 0{,}13\sigma\bigr).
+\]
+\end{proof}
+
+\begin{proposition}[Сильный канал и константа связи \gls{symb:auto:m66ff45b7}]
+\label{prop:alpha-s-seed}
+На малых расстояниях внутри барионного треугольника~\gls{symb:K3} три взаимно ортогональные координатные плоскости \gls{symb:auto:m79ea67aa} его рёбер образуют трёхцветный замок удержания (\gls{symb:auto:m26bee8fa}, \fvolrefs{ch:floor2}).
+На электрослабой полке~\gls{symb:auto:m7a38d8cb} (глубина иерархии \gls{symb:auto:m711f6a0b}) константа сильного взаимодействия определяется отношением числа цветовых плоскостей \gls{symb:auto:m6e65bd21} к полному фазовому объёму восьмибитной башни \gls{symb:auto:mb521d17f}:
+\begin{equation}
+\label{eq:alpha-s-seed}
+ \alpha_s^{(0)} = \frac{d}{\vevHierarchySteps\,\pi} = \frac{3}{8\pi} \approx 0{,}119366,
+ \qquad
+ \alpha_s(M_Z) = \frac{d}{\vevHierarchySteps\,\pi}\!\left(1 - \frac{1}{\vevHierarchySteps\,N_\varphi}\right)
+ = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218,
+\end{equation}
+что с учётом поправки на шов однотактового кластера \gls{symb:auto:m32daadc1} на полюсе \gls{symb:auto:m58466d12} согласуется с измерением PDG (\gls{symb:auto:mfd343387}, расхождение \gls{symb:auto:m1241686a}; тогда как при дальнейшем спуске по энергии ниже~\gls{symb:auto:m3e3ff34a} в область удержания решёточная связь возрастает к инфракрасному порогу \gls{symb:auto:m69b032e2} и далее к конфайнменту).
+\end{proposition}
+
+\begin{proof}
+В то время как электрослабое взаимодействие проходит все \gls{symb:auto:m711f6a0b} битовых ступеней ослабления по степеням~\gls{symb:auto:alphaFs}, короткодействующий барионный канал замыкает три ортогональные плоскости клики~\gls{symb:K3} непосредственно внутри одной иерархической ячейки башни объёма~\gls{symb:auto:mb521d17f}, откуда следует~\eqref{eq:alpha-s-seed}.
+\end{proof}
+
+\begin{theorem}[Три сектора взаимодействий как сечения кубооктаэдра]
+\label{thm:three-interaction-sectors}
+Три калибровочных взаимодействия Стандартной модели не требуют слияния в единую численную константу~\gls{symb:auto:mf9b01dc3} на сверхвысокой энергии, поскольку они представляют собой три взаимно ортогональных геометрических сечения одного и того же шага~\gls{symb:auto:m54fd1711} двухкомпонентного спинора \gls{symb:auto:m1a941bc3} на однотактовом кластере кубооктаэдра:
+\begin{enumerate}[noitemsep]
+\item \textbf{Сильный сектор (высота иерархической башни \gls{symb:auto:m711f6a0b}):}
+ короткодействующее замыкание барионного треугольника~\gls{symb:K3} по \gls{symb:auto:m6e65bd21} ортогональным плоскостям внутри одной ячейки башни без разведения по 12 лучам звезды даёт \gls{symb:auto:m56c12274}.
+\item \textbf{Слабый сектор (ширина однотактового кластера \gls{symb:auto:mb6575031}):}
+ переключение компонент спинора \gls{symb:auto:m9fa576bf} по \gls{symb:auto:m6e65bd21} пространственным осям внутри 13-узлового кластера даёт \gls{symb:auto:mc02e8dd2}.
+\item \textbf{Электромагнитный сектор (полная площадь «звезда \gls{symb:auto:m5d2892f7} башня» \gls{symb:auto:madf7a2d2}):}
+ дальнодействующий перенос общей фазы~\gls{symb:auto:mff28a2b9} по всем \gls{symb:auto:m368d3e08} лучам звезды на всех \gls{symb:auto:m711f6a0b} этажах башни плюс центральное ядро даёт \gls{symb:auto:maeb9eed3}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[Гравитационный канал: деформация Редже, отклонение света и две поляризации]
+\label{rem:channel-gr-open-in-book}
+Гравитация не является пятым квантовым полем на~\gls{symb:Mlayer}, а представляет собой макроскопическую упругую деформацию \gls{symb:auto:m0a286e5b} плотности кипящего океана вокруг массивных узлов (\gls{symb:auto:m41003e33}):
+\begin{enumerate}[noitemsep]
+\item \textbf{Угловой шаблон Редже на треугольных гранях~\gls{symb:K3}:}
+ при малых деформациях рёбер \gls{symb:auto:m67415dd3} угол треугольной плакетки напротив ребра~\gls{symb:clight} равен
+ \[
+ \theta_f^{(c)} = \frac{\pi}{d} + \frac{\caKappaGeom^2}{\caKappaGeom_{\mathrm{hex}}}\bigl(2\varepsilon_c - \varepsilon_a - \varepsilon_b\bigr) + O(\varepsilon^2),
+ \]
+ а дефицит угла \gls{symb:auto:mbb1e16a5} порождает дискретный тензор Эйнштейна \gls{symb:auto:m74a1dce1}.
+\item \textbf{Равенство \gls{symb:auto:mdb5fd680} и отклонение луча света:}
+ в силу матричного тождества изотропии кубооктаэдра \gls{symb:auto:mf7bb9a5d} статическая пространственная деформация \gls{symb:auto:m0d5fffd9} в точности равна по модулю временно́й задержке такта \gls{symb:auto:m7d46d3f3}, откуда \gls{symb:auto:mf8cc8d8b} и полный угол отклонения света в поле тяготения равен
+ \[
+ \theta_{\mathrm{def}} = (1 + \gamma_{\mathrm{PPN}})\,\frac{2GM}{c^2 b} = \frac{d_{\mathrm{in}}(\square)\,GM}{c^2 b} = \frac{4GM}{c^2 b}.
+ \]
+\item \textbf{Две поперечные поляризации гравитационных волн (\gls{symb:auto:m4434bb99}):}
+ из \gls{symb:auto:m0e24a2e2} компонент симметричного тензора~\gls{symb:auto:mb9fc6f28} закон сохранения импульса (\gls{symb:auto:m4df1e3bf}) исключает \gls{symb:auto:m6e65bd21} продольные моды, а несжимаемость океана~\gls{symb:auto:m3b6e2b65} и планковская жёсткость~\gls{symb:KP} (\gls{symb:auto:mcaf110c2}) исключают скалярный след \gls{symb:auto:mf2f34c77}, оставляя ровно
+ \[
+ N_{\mathrm{GW}} = |\square| - d - 1 = 6 - 3 - 1 = 2\text{ поперечные бесследовые поляризации }(+,\times).
+ \]
+\item \textbf{Отсутствие вакуумной катастрофы (\gls{symb:auto:m9aa16435}) и горизонтная кривизна пузыря:}
+ в однородном кипящем океане \gls{symb:auto:m6662468e}, поэтому фоновая плотность~\gls{symb:auto:m24390d79} не создаёт кривизны (\gls{symb:auto:m9aa16435}); наблюдаемая малая инфракрасная кривизна определяется конечным радиусом нашего каузального пузыря \gls{symb:auto:m5e6633fd} при возрасте \gls{symb:auto:m32f24a85} тактов и отношением площади вписанной сферы горизонта к площади граней кубооктаэдра \gls{symb:auto:m92a77f68}:
+ \[
+ \Lambda_{\mathrm{bubble}}\,\ell_P^2 = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2} = \frac{3-\sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2} \approx 3{,}06\times 10^{-122}
+ \qquad\bigl(\text{Planck 2018: }\Lambda_{\mathrm{obs}}\,\ell_P^2 \approx 2{,}89\times 10^{-122}\bigr).
+ \]
+\end{enumerate}
+\end{proposition}
+
+\begin{proposition}[Матрицы смешивания CKM и PMNS из \gls{symb:auto:m7cfdb483} и \gls{symb:auto:mbca26af4}]
+\label{prop:ckm-pmns-sectors}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Гауссова факторизация \gls{symb:auto:m93d2cdeb} в \gls{symb:auto:m2b33a423} и матрица CKM (\gls{symb:auto:m46704182}):}
+ в гауссовом кольце спинора~\gls{symb:auto:m2b33a423} кулоновский знаменатель раскладывается в сумму квадратов внутреннего ветвления квадратной грани \gls{symb:auto:m2979e3c4} и битового бюджета ячейки \gls{symb:auto:md9446a90}:
+ \[
+ \hat M = d_{\mathrm{in}}(\square)^2 + \lfloor\caBitBudget\rfloor^2 = 4^2 + 9^2 = 97.
+ \]
+ На удвоенном по спину кластере \gls{symb:auto:m7d9ffcd0} комплексная координата вершины треугольника унитарности кварков равна
+ \begin{align*}
+ \bar\rho + i\,\bar\eta &= \frac{d_{\mathrm{in}}(\square) + i\,\lfloor\caBitBudget\rfloor}{2\,N_\varphi} = \frac{4 + 9i}{26},\\
+ \bar\rho &= \frac{2}{13}\approx 0{,}1538\ (\text{PDG: }0{,}159\pm 0{,}010),\qquad
+ \bar\eta = \frac{9}{26}\approx 0{,}3462\ (\text{PDG: }0{,}348\pm 0{,}010),
+ \end{align*}
+ откуда длина стороны треугольника равна \gls{symb:auto:m0425ca2a} (PDG: \gls{symb:auto:mb509df04}),
+ а угол CP-нарушения связан с лептонной фазой \gls{symb:auto:m9d7dffa1} тождеством
+ \[
+ \tan\gamma = \frac{\bar\eta}{\bar\rho} = \frac{\lfloor\caBitBudget\rfloor}{d_{\mathrm{in}}(\square)} = \frac{1}{2\delta_0} = \frac{9}{4}
+ \quad\Longrightarrow\quad
+ \gamma = \arctan\!\left(\frac{9}{4}\right) \approx 66{,}04^\circ\ \ (\text{PDG: }65{,}4^\circ\pm 2{,}5^\circ).
+ \]
+ Параметры Вольфенштейна \gls{symb:lambda} и~\gls{symb:auto:m6dcd4ce2} равны
+ \begin{align*}
+ \lambda &= \frac{d}{N_\varphi}\left(1 - \frac{d-1}{d}\,\delta_{\mathrm{pack}}\right) = \frac{35}{156} \approx 0{,}22436\ (\text{PDG: }0{,}22500\pm 0{,}00067),\\
+ A &= \frac{\geomNeighborTwelve - 2}{\geomNeighborTwelve} = \frac{5}{6} \approx 0{,}8333\ (\text{PDG: }0{,}826\pm 0{,}015).
+ \end{align*}
+\item \textbf{Разбиение \gls{symb:auto:mcc9da46f} секторов вершинным каналом \gls{symb:auto:m22d31036} и углы смешивания нейтрино PMNS:}
+ разложение \gls{symb:auto:m124ed139} однозначно фиксирует все три угла смешивания нейтральных лептонов:
+ \[
+ \sin^2\theta_{12}^{\mathrm{PMNS}} = \frac{d_{\mathrm{same}}(V)}{N_\varphi} = \frac{4}{13} \approx 0{,}3077\ (\text{PDG: }0{,}307\pm 0{,}013,\ 0{,}05\sigma),
+ \]
+ \[
+ \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi} = \frac{7}{13} \approx 0{,}5385\ (\text{PDG: }0{,}546\pm 0{,}021,\ 0{,}36\sigma),
+ \]
+ \[
+ \sin^2\theta_{13}^{\mathrm{PMNS}} = \frac{1 + d_{\mathrm{in}}(V)}{N_{\mathrm{shell}}(3)} = \frac{2}{92} = \frac{1}{46} \approx 0{,}02174\ (\text{PDG: }0{,}0220\pm 0{,}0007,\ 0{,}37\sigma).
+ \]
+\item \textbf{Времена жизни (\gls{symb:auto:m51a8b980}) без континуальных \gls{symb:auto:m664d25d2}, натяжение струны \gls{symb:auto:mfd698e5f} и космологические отношения (\gls{symb:auto:m62e10c84}):}
+ на дискретном кольце \gls{symb:auto:m93d3f1a7} (\gls{symb:auto:mc1444f7b}) знаменатели фазового объёма являются точными целыми числами открытых каналов (а не континуальными интегралами \gls{symb:auto:m94ed7ab1}, \gls{symb:auto:m544213d4}, \gls{symb:auto:m505625a5}, \gls{symb:auto:m63f4e299} с петлевыми рядами):
+ для мюона число открытых фазовых каналов по \gls{symb:auto:m35877159} лучам звезды за вычетом \gls{symb:auto:mcc9da46f} секторов ядра равно \gls{symb:auto:mdc275679}, что без всяких петлевых поправок КЭД даёт \gls{symb:auto:mb549280e} (PDG: \gls{symb:auto:m9352ebe7}, откл.~0,058\%);
+ для двухфотонного распада \gls{symb:auto:m44c6598e} число открытых каналов на \gls{symb:auto:m2979e3c4} канала квадратной грани за вычетом \gls{symb:auto:m8d78bf14} бит спинорного заголовка равно \gls{symb:auto:mfa4ca977} (\gls{symb:auto:mc5c1ff96} против \gls{symb:auto:m851b824c}), а для \gls{symb:auto:mffe31758} вдоль \gls{symb:auto:m259f4631} лучей звезды получаем \gls{symb:auto:m28d954f8} (PDG: \gls{symb:auto:m59bf4366}, откл.~0,051\%);
+ аксиальный заряд нуклона \gls{symb:auto:mcf35141f} (PDG: \gls{symb:auto:mabcb905a}), расщепление масс \gls{symb:auto:m2e7820be} и число открытых слотов \gls{symb:auto:mb7fc05b6} дают время жизни свободного нейтрона \gls{symb:auto:m76c9cc9d} (эксперимент в ловушке: \gls{symb:auto:mdf151b5f}, откл.~0,38\%);
+ натяжение цветовой струны внутри барионного треугольника~\gls{symb:K3} равно \gls{symb:auto:m9d04298e} (решёточная КХД: \gls{symb:auto:m5b03371f}, \gls{symb:auto:m54573e5a});
+ барион-фотонное отношение в пузыре и отношение канальной ёмкости спинорного ореола голономии вакуума \gls{symb:auto:m82a54a73} к числу пространственных каналов барионного ядра \gls{symb:auto:m532241c0} равны:
+ \[
+ \eta_B \;=\; \bar\eta\,\frac{d_{\mathrm{out}}(E)}{\vevHierarchySteps}\,\alpha_{\mathrm{fs}}^4 \;=\; \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}135\times 10^{-10},
+ \qquad
+ \frac{\Omega_{\mathrm{halo}}}{\Omega_b} \;=\; \frac{C_{\mathrm{halo}}}{C_{\mathrm{core}}} \;=\; \frac{2\vevHierarchySteps}{d} \;=\; \frac{16}{3} \;\approx\; 5{,}333
+ \]
+ (Planck~2018: \gls{symb:auto:ma464a1a8}, \gls{symb:auto:mcbb4d290}).
+\end{enumerate}
+\end{proposition}

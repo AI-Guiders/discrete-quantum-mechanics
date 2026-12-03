@@ -1,0 +1,36 @@
+\section{Почему основание --- жёсткая плитка, а хромосома квантуется катушками по \gls{symb:auto:mb706af6c} пар оснований на \gls{symb:auto:m7081b70e} гистонах}
+\label{sec:bio-nucleosome-147}
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Почему буква генома не может быть одиночным атомом и не требует поатомного пересчёта:}
+ при \gls{symb:auto:m81fa459b} (\gls{symb:auto:md91d245d}) одиночная водородная связь (\gls{symb:auto:m406d8bd9}) испытывала бы тепловой срыв с вероятностью \gls{symb:auto:me46316c7} и не имела бы тыльной грани для чтения без разрыва цепи.
+ Плоский гетероцикл азотистого основания в срезе \gls{symb:auto:m1778cd99} скреплён внутренними ковалентными \gls{symb:auto:m5156000d}-связями (\gls{symb:auto:m9ee738ad}), которые при \gls{symb:auto:m81fa459b} полностью заморожены.
+ Поэтому на биологическом этаже \gls{symb:auto:m96c16538} каждое азотистое основание выступает как \textbf{одна монолитная жёсткая плитка}, разводящая на переднем торце \gls{symb:auto:m6e65bd21} водородные цепи двойной спирали по Дж.~Уотсону и Ф.~Крику, а на тыльном торце --- \gls{symb:auto:m378d7c54} слота большой бороздки.
+ Ширина пары оснований между гликозидными узлами \gls{symb:auto:m61fce376} равна
+ \[
+ R(\text{C1}'\text{--C1}')
+ = \bigl(1 + d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(V)\bigr)\caKappaGeom\,a_0
+ \approx 10{,}851\ \text{\normalfont\AA}
+ \qquad\bigl(\text{рентген B-ДНК: }10{,}85\ \text{\normalfont\AA},\ \text{откл.\ }+0{,}01\%\bigr),
+ \]
+ а полный внешний диаметр двойной спирали B-ДНК равен
+ \[
+ D_{\mathrm{DNA}}
+ = \bigl(N_{\mathrm{shell}}(2) + \geomNeighborTwelve\bigr)\caKappaGeom\,a_0
+ \approx 20{,}21\ \text{\normalfont\AA}
+ \qquad\bigl(\text{рентген B-ДНК: }20{,}0\ \text{\normalfont\AA},\ \text{откл.\ }+1{,}0\%\bigr).
+ \]
+\item \textbf{Квант нуклеосомной катушки хроматина (\gls{symb:auto:mb706af6c} пар оснований на \gls{symb:auto:m7081b70e} гистонах):}
+ чтобы не сканировать миллиарды пар оснований на каждом такте, клетка наматывает неактивную нить ДНК на белковые катушки --- гистоновые октамеры из \gls{symb:auto:mf939c360} субъединиц (\gls{symb:auto:m78ba1bb2}).
+ Число пар оснований ДНК, намотанных на одну нуклеосомную катушку, в точности равно полному числу узлов трёхсферного шара кубооктаэдра~\latGCKshort\ (\gls{symb:auto:m8fb87cc2}), в котором открываются все четыре канала \gls{symb:auto:mdde89adf}:
+ \begin{equation}
+ \label{eq:bio-nucleosome-147}
+ N_{\mathrm{nuc}}
+ = N_{\mathrm{ball}}(d)
+ = \sum_{k=0}^{d} N_{\mathrm{shell}}(k)
+ = 1 + \geomNeighborTwelve + N_{\mathrm{shell}}(2) + N_{\mathrm{shell}}(3)
+ = 147\text{ пар оснований}
+ \end{equation}
+ (кристаллография нуклеосомы PDB \texttt{1AOI}: \gls{symb:auto:mb555861a} на 8 гистонах).
+ Все катушки закрытого хроматина (\gls{symb:auto:m347a3022} длины хромосомы) экранируют большую бороздку и выключают её из тактового цикла, оставляя для \gls{symb:auto:m6c69dc5b}-чтения только открытые регуляторные окна между катушками.
+\end{enumerate}

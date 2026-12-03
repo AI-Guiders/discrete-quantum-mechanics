@@ -1,0 +1,87 @@
+\section{Статус этажа~0}
+\label{sec:floor0-open}
+
+Критерий этажа~0: алгебра вех (\cref{sec:floor0-ne-ladder,prop:floor0-ne-ladder}),
+основное состояние (\cref{prop:floor0-vortex-ground}), монодромия \gls{symb:auto:m41c0c82e}
+(\cref{prop:floor0-su2-monodromy}), каталог регистров (\cref{sec:floor0-catalog})
+и внутренняя динамика \emph{одного} планкона на \emph{одном} узле на кипящем океане
+(\cref{sec:floor0-phase-space}).
+
+\paragraph{Закрыто.}
+После релаксации вихря на ядре остаётся \gls{symb:auto:mff3a11de} (\cref{prop:floor0-vortex-ground});
+при дальнейшей эволюции закона~\gls{symb:auto:m54fd1711} на кипящем океане (A5) на том же узле
+появляются такты с \gls{symb:auto:mf66b12b8}, орбиты в \gls{symb:auto:mc25f313d} разделяются на основную и возбуждённые ветки,
+а правила отбора между уровнями \gls{symb:auto:m680291a9} из \bcref{ch:evolution} не нарушаются.
+
+\begin{table}[htbp]
+ \centering
+ \caption{Закрытые вопросы этажа~0 (один планкон, один \gls{symb:Vp}, кипящий океан).}
+ \label{tab:floor0-closed}
+ \begin{tabular}{@{}p{0.38\linewidth}p{0.52\linewidth}@{}}
+ \toprule
+ вопрос & итог \\
+ \midrule
+ лестница $n_E$, вехи $41,82,256,512$ &
+ \cref{prop:floor0-ne-ladder}, \cref{tab:floor0-landmarks} \\
+ основное состояние после релаксации &
+ $n_E=0$ при $b=1$, $|n|$ на контуре (\cref{prop:floor0-vortex-ground}) \\
+ возбуждения $n_E\ge 1$ при свободной эволюции &
+ после релаксации в ходе эволюции; не в основном срезе \\
+ орбиты $\Gamma_{\hv}$, основная и возбуждённые ветки &
+ десятки различимых $(q,p)$ при сохранении $n=\pm1$ \\
+ отбор между уровнями $n_E$ &
+ правила согласованности \bcref{ch:evolution}; проверено на ядре \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\paragraph{Два разных «периода» и теорема о возврате Пуанкаре на торе.}
+\label{para:floor0-two-periods}
+Число 512 на этаже~0 --- это размер фазового кольца \gls{symb:auto:m93d3f1a7}
+и длина \emph{полного оборота} импульса~\gls{symb:auto:Phi} в \emph{одной} планковской ячейке~\gls{symb:Vp}
+(\cref{sec:floor0-ne-ladder}).
+При постоянном шаге \gls{symb:auto:m5661cf93} по этому кольцу тот же вычет~\gls{symb:auto:Phi}
+возвращается через 512 M-тиков: это \emph{арифметика внутреннего регистра} планкона,
+а не свойство всей решётки.
+Иное --- \emph{глобальный период автомата на всей}~\gls{symb:Lambda}:
+через сколько тактов одновременно на \emph{всех} узлах тора повторяется пара состояний
+схемы «лягушка'' \gls{symb:auto:m839cf37a} при том же законе~\gls{symb:auto:m54fd1711} на кипящем океане.
+
+\begin{proposition}[Существование и экспоненциальная недостижимость глобального периода на торе]
+\label{prop:floor0-global-poincare-period}
+Поскольку двухшаговый оператор эволюции~\gls{symb:auto:m54fd1711} обратим и взаимно-однозначен (\gls{symb:auto:m754e6342}) на конечном пространстве состояний тора мощности \gls{symb:auto:m4536f78a}, по принципу Дирихле любая траектория строго периодична с конечным периодом \gls{symb:auto:mb71e69df}.
+Однако уже для минимального трёхмерного куба \gls{symb:auto:m19f351bc} (\gls{symb:auto:ma288a710}) верхняя оценка числа состояний составляет \gls{symb:auto:m7ee3170f}, поэтому в пределах возраста нашего каузального пузыря глобальный возврат Пуанкаре невозможен, а коллективные фазы на торе ведут себя как эргодическая тепловая ванна~\gls{symb:auto:m24390d79}.
+\end{proposition}
+
+\begin{table}[htbp]
+ \centering
+ \caption{Сводка граничных вопросов этажа~0 и перехода к этажу~1.}
+ \label{tab:floor0-open}
+ \footnotesize
+ \setlength{\tabcolsep}{4pt}
+ \begin{tabular}{@{}p{0.38\linewidth}p{0.52\linewidth}@{}}
+ \toprule
+ вопрос & итог \\
+ \midrule
+ глобальный период автомата на всей решётке $\Lambda$ &
+ \textbf{закрыто}: строго конечен ($T_{\mathrm{Poincare}} \le 512^{4|\Lambda|}$ в силу биективности~$g$), но экспоненциально превышает возраст пузыря $N_{\mathrm{today}}\sim 10^{61}$ (\cref{prop:floor0-global-poincare-period,para:floor0-two-periods}) \\
+ полный перечень $2^{B_{\hv}}$ классов &
+ не требуется; достаточно орбит на одном узле \\
+ внешние моды на $\varepsilon$-оболочке (1-я сфера соседей) &
+ \cref{ch:floor1} \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\paragraph{Связь с электроном.}
+Лабораторный электрон --- частица на~\gls{symb:Ttemp}; планкон --- носитель на~\gls{symb:Mlayer}
+(\cref{para:floors-three-carriers,para:floors-composite-ladder}).
+Масса, заряд и радиус (через облако \gls{symb:auto:m663622d9}, \bcref{ch:matter}) выводятся на других этажах.
+Внутренний спектр этажа~0 --- \emph{микроскопический прототип зонной структуры}
+(дискретные уровни, отборы, Паули), общий для любого планкона,
+в том числе для того, что на~\gls{symb:Ttemp} читается как электрон.
+
+\paragraph{Связь с кварками и квантовыми числами.}
+Цвет, поколение, изоспин --- не здесь.
+Их разбор --- после закрытия этажа~0 и внешних оболочек (этаж~1),
+когда составной узел на~\gls{symb:auto:varepsilon} даёт больше степеней свободы, чем одно~\gls{symb:Vp}.

@@ -1,0 +1,58 @@
+\section{Теорема T-CR: континуум как следствие осреднения}
+\label{sec:t-cr}
+
+\begin{theorem}[T-CR]
+\label{thm:t-cr}
+Континуум не постулат микроуровня~\gls{symb:Mlayer}.
+При фиксированной \gls{symb:ellP} и радиусе осреднения \gls{symb:auto:md58fad03}
+любой прибор с ядром~\gls{symb:auto:calB} (условия C0--C4) видит поле,
+неотличимое от непрерывного на шкалах \gls{symb:auto:m904c8cf1},
+с относительной ошибкой \gls{symb:auto:mb32627f1}.
+\end{theorem}
+
+\begin{proof}
+\puseref{осреднения с биномиальным ядром (C0--C4)}{def:soft-readout}
+ядро \gls{symb:auto:calB} --- \gls{symb:auto:m06576556}-кратная свёртка с \gls{symb:auto:mba365b87} на ортогональном срезе.
+
+\smallskip
+\emph{Одномерная цепь.}
+\pfrom{одного прохода \gls{symb:auto:m871b0c86}}
+символ Фурье
+\gls{symb:auto:m836e529d}.
+После \gls{symb:auto:m06576556} проходов \gls{symb:auto:m9d056c0a}.
+Один проход сдвигает узел на \gls{symb:auto:m0de61a04} с вероятностями \gls{symb:auto:mf9d40614}, \gls{symb:auto:mee2caa07}, \gls{symb:auto:mf9d40614},
+поэтому дисперсия равна \gls{symb:auto:m190cf88a}.
+\gls{symb:auto:m06576556} проходов складывают дисперсии: \gls{symb:auto:me54e80af}.
+Гауссово ядро с той же дисперсией имеет символ \gls{symb:auto:me1d00074}.
+
+\ptransform{разложения \gls{symb:auto:m8fc859c6} при \gls{symb:auto:m5b8cfaa1}}
+\[
+ \ln\cos(k/2)=-\frac{k^2}{8}-\frac{k^4}{192}+O(k^6).
+\]
+Умножение на \gls{symb:auto:mf51a431e} даёт логарифм символа:
+\[
+ \ln\widehat W_R(k)=-\frac{Rk^2}{4}-\frac{Rk^4}{96}+O(Rk^6),
+\]
+и отношение к гауссову символу
+\[
+ \frac{\widehat W_R(k)}{G_R(k)}=\exp\Bigl(-\frac{Rk^4}{96}+O(Rk^6)\Bigr).
+\]
+При фиксированном~\gls{symb:auto:m06576556} и \gls{symb:auto:m94acc829} отклонение отношения от единицы есть \gls{symb:auto:m27052460},
+то есть \gls{symb:auto:m8074f842}.
+Длина волны \gls{symb:auto:mb72913f1} при \gls{symb:auto:m0018a522} переводит ту же оценку в \gls{symb:auto:mb32627f1}.
+
+\smallskip
+\emph{Ультрафиолет и отсутствие \gls{symb:auto:m011c5425}.}
+При \gls{symb:auto:m6d00d61c} (масштаб \gls{symb:ellP}) имеем \gls{symb:auto:m2c476834}: осреднение подавляет
+УФ-моды без предела \gls{symb:auto:m011c5425}; континуум --- свойство осреднения на~\gls{symb:Ttemp}, не аксиома~\gls{symb:Mlayer}.
+
+\smallskip
+\emph{\latGCKshort\ в \gls{symb:auto:m42ba13be}.}
+На \latGCK\ ядро глубины~2 по путям (\cref{def:soft-readout}, гл.~\ref{ch:macro})
+даёт \gls{symb:auto:m696d71e9} и изотropный второй момент \gls{symb:auto:mc7e56894}
+(полное перечисление двухшаговых путей на~\gls{symb:N12}).
+Separable накопление \gls{symb:auto:md5d4240a} переносит одномерную оценку \gls{symb:auto:m27052460}
+на каждую ось product-среза; изотropия \gls{symb:Mlayer} обеспечивает одну шкалу \gls{symb:auto:m9e11e36d} во всех
+направлениях осреднения.
+\end{proof}
+

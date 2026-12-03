@@ -1,0 +1,131 @@
+\section{Теорема T-CL: аналитический классический предел}
+\label{sec:t-cl}
+
+\begin{theorem}[T-CL]
+\label{thm:t-cl}
+На слое~\gls{symb:Ttemp} при фиксированных \gls{symb:a}, \gls{symb:dt} на~\gls{symb:Mlayer}
+«классика'' --- предел по масштабу наблюдателя, не по \gls{symb:auto:m011c5425}.
+Пусть \gls{symb:auto:m06576556} --- радиус осреднения (\cref{def:soft-readout}),
+\gls{symb:auto:me54e80af} на product-срезе,
+\gls{symb:lambda} --- длина волны наблюдаемой моды,
+\[
+ \varepsilon=\frac{\sigma_R\caStepSpace}{\lambda},\qquad
+ \chi=\Bigl(\frac{\caStepSpace}{\lambda}\Bigr)^2.
+\]
+При \gls{symb:auto:mee36eece}, \gls{symb:auto:meacd573a} и посылках \cref{thm:t-cr} и гидропредела
+(изотропное ядро глубины~2 на \latGCKshort):
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Спектр.} \gls{symb:auto:m093ca09f} при \gls{symb:auto:ma6cb6d63}.
+\item \textbf{Лапласиан.} \gls{symb:auto:mdb24015f} в IR.
+\item \textbf{Динамика.} Эффективное уравнение NLSE/GL с вязкостью \gls{symb:auto:nu} и остатком \gls{symb:auto:m2a6dbd0b}
+ (разложение насыщающей фазы на медленном \gls{symb:auto:Phi}, \cref{sec:gl-free-energy}).
+\item \textbf{Гидро.} Madelung-разложение даёт continuity+Euler/NS;
+ квантовое давление Бома \gls{symb:auto:mc80f005a} на гладких модах;
+ при доминировании инерции и \gls{symb:auto:mdd932203} над \gls{symb:auto:m02e6a184} ---
+ классическая гидродинамика.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Про \gls{symb:auto:m9d583e5d} и \gls{symb:auto:mf49a5601}]
+Увеличение \gls{symb:a} при фиксированном метре эквивалентно \gls{symb:auto:m2f0204ac}
+(больше ячеек на длину волны), а не деформации планковской ячейки на~\gls{symb:Mlayer}.
+Один лишь рост \gls{symb:tP} при фиксированном \gls{symb:a} разрывает связку \gls{symb:auto:m72c98599}
+(\cref{ch:carrier}); временная «классика'' --- это много тактов~\gls{symb:auto:m54fd1711} на один макро-такт прибора.
+\end{remark}
+
+\begin{definition}[Квантовое давление Бома на~\gls{symb:Ttemp}]
+\label{def:bohm-pressure}
+Для плотности \gls{symb:auto:ma6f07ec0} на макроскопическом слое положим \gls{symb:auto:md690f240}.
+В координатах прибора (единицы длины --- \gls{symb:a} на~\gls{symb:Mlayer}, см.~\cref{ch:carrier})
+\[
+ Q_{\mathrm{Bohm}}(x)\;:=\;-\frac{\planckHbar^2}{2m_{\mathrm{eff}}}\,
+ \frac{\partial_x^2 u(x)}{u(x)},
+\]
+где \gls{symb:auto:mcb77d319} --- эффективная масса пакета на~\gls{symb:Ttemp} из разложения насыщающей фазы
+(\cref{sec:gl-free-energy}); \gls{symb:auto:m498df6d1} --- производная по координате прибора.
+В силовом уравнении Madelung на~\gls{symb:Ttemp} входит \gls{symb:auto:m50ae88f7}.
+\end{definition}
+
+\begin{lemma}[Оценка \gls{symb:auto:m02e6a184} на гладкой модуляции]
+\label{lem:bohm-chi}
+Пусть \gls{symb:auto:m1d2916e1} с \gls{symb:auto:ma3b16099},
+\gls{symb:auto:m191b9b53}, \gls{symb:auto:mfd0fdb1e}.
+Тогда при \gls{symb:auto:meacd573a}
+\[
+ \sup_x |Q_{\mathrm{Bohm}}(x)|
+ \;\le\;
+ \frac{\planckHbar^2}{m_{\mathrm{eff}}}\,
+ \eta\,\chi\,\pi^2\,\bigl(1+O(\eta+\chi)\bigr).
+\]
+В частности \gls{symb:auto:meb3dc705} при фиксированной амплитуде \gls{symb:auto:m2899aeb8}.
+\end{lemma}
+
+\begin{proof}
+Безразмеризуем \gls{symb:auto:m1956c250}, \gls{symb:auto:m6a7a7ff8}; положим \gls{symb:auto:mbe22a510}, \gls{symb:auto:mc9e019f5},
+\gls{symb:auto:mdb0bc87d}.
+\phence \gls{symb:auto:mf8a17b74}, \gls{symb:auto:m0d22b939}.
+
+\smallskip
+\emph{Разложение по \gls{symb:auto:m2899aeb8}.}
+При \gls{symb:auto:m13b56110} разложим \gls{symb:auto:m392786a4}:
+\[
+ (1+\eta\cos\theta)^{1/2}
+ =1+\tfrac{\eta}{2}\cos\theta-\tfrac{\eta^2}{8}\cos^2\theta+O(\eta^3),
+\]
+\pfollows
+\[
+ u=1+\frac{\eta}{2}\cos\theta+O(\eta^2),\qquad
+ u_\theta=-\frac{\eta}{2}\sin\theta+O(\eta^2),\qquad
+ u_{\theta\theta}=-\frac{\eta}{2}\cos\theta+O(\eta^2).
+\]
+Тогда
+\[
+ \frac{\partial_x^2 u}{u}
+ =k^2\,\frac{u_{\theta\theta}}{u}
+ =-\frac{k^2\eta}{2}\cos\theta+O(\eta^2 k^2),
+\]
+и
+\[
+ \Bigl|\frac{\partial_x^2 u}{u}\Bigr|
+ \le\frac{k^2\eta}{2}+O(\eta^2 k^2).
+\]
+Подставляя \gls{symb:auto:m6a7a7ff8} и \gls{symb:auto:mfd0fdb1e} при \gls{symb:auto:m86eda770} в решёточных единицах,
+\gls{symb:auto:m5c707d7b}, получаем
+\gls{symb:auto:ma6f5f2db}.
+Умножение на \gls{symb:auto:m014f7fae} даёт заявленную границу с \gls{symb:auto:mc52c56c3} в скобке.
+
+\smallskip
+\emph{Замечание о дискретной сетке.}
+На конечной решётке \gls{symb:auto:m498df6d1} в~\cref{def:bohm-pressure} можно понимать как центральную разность
+шага \gls{symb:a}; при \gls{symb:auto:m191b9b53} замена \gls{symb:auto:m5ec23305}
+меняет правую часть на ту же ведущую \gls{symb:auto:m534d6736} с иной константой
+(ошибка дискретизации \gls{symb:auto:m2d60fedb}).
+\end{proof}
+
+\begin{proof}[Доказательство пункта~\emph{(iv)} теоремы~\ref{thm:t-cl}]
+\pfrom{разложения Маделунга \gls{symb:auto:m99bc8818} на~\gls{symb:Ttemp}}
+получаем уравнение непрерывности для \gls{symb:auto:rho} и уравнение импульса для \gls{symb:auto:m794d5d22}
+с силой \gls{symb:auto:m50ae88f7} плюс градиенты давления от нелинейности насыщающей фазы и вязкости \gls{symb:auto:nu}
+(модель, \S4.1.1-HL).
+
+\pusing{моды \gls{symb:auto:mcb2d364a} и леммы~\ref{lem:bohm-chi}}
+\[
+ \sup_x|\partial_x Q_{\mathrm{Bohm}}(x)|=O\!\left(\frac{\eta\chi}{\lambda}\right)=O\!\left(\frac{\chi}{\lambda}\right).
+\]
+Инерционный член \gls{symb:auto:m618f9a76} и вязкий \gls{symb:auto:mff23b363} на том же масштабе
+задаются макроскопической скоростью и \gls{symb:auto:nu}.
+\phence при \gls{symb:auto:m880872df} и фиксированных \gls{symb:auto:m3cbc5f36}, \gls{symb:auto:m05884f09} доминируют \gls{symb:auto:m8035c8ac} и \gls{symb:auto:m90450f3c}
+над \gls{symb:auto:m50ae88f7}, и ведущим описанием пакета становится классическая гидродинамика (Навье--Стокс/Euler).
+\end{proof}
+
+\begin{corollary}[Природа вихревой сингулярности уравнений Навье--Стокса и её снятие на решётке]
+\label{cor:navier-stokes-regularization}
+Классические уравнения Навье--Стокса на непрерывном пространстве~\gls{symb:auto:Rthree} являются асимптотическим приближением закона~\gls{symb:auto:m54fd1711} лишь в длинноволновой области \gls{symb:auto:m167eb32c}, где отброшено квантовое давление Бома \gls{symb:auto:me36da5f0} и сняты ограничения дискретной ячейки.
+Когда трёхмерный вихревой шнур закручивается внутрь и растягивается вдоль оси, его поперечный радиус~\gls{symb:auto:m96c1eeec} сжимается:
+\begin{enumerate}[noitemsep]
+\item в формальной континуальной модели (\gls{symb:auto:m5ae340c1}, \gls{symb:auto:md3cf18a5}) отсутствие минимального масштаба длины позволяет шнуру неограниченно утончаться (\gls{symb:auto:mf613cfc2}), вследствие чего градиенты скорости и давления при взаимном сокращении порождают нефизическую сингулярность \gls{symb:auto:m857375e4} за конечное время при конечной полной энергии;
+\item на физическом носителе~\latGCKshort\ при сжатии вихря к масштабу решётки (\gls{symb:auto:m53337eba}, \gls{symb:auto:m734adc7b}) условие \gls{symb:auto:meacd573a} нарушается, и вступают в действие четыре барьера микроуровня~\gls{symb:Mlayer}: возвращающая сила квантового давления Бома \gls{symb:auto:m1701dfb6}, минимальный радиус одевания топологического ядра \gls{symb:auto:mdb69f1d2} (\fvolrefs{ch:floor1}), каузальный предел скорости \gls{symb:auto:mda4fd634} (\gls{symb:auto:m86684571}) и потолок насыщения фазового импульса и плотности~\gls{symb:KP} (\gls{symb:auto:mcaf110c2}: \gls{symb:auto:m5e5e0d19}).
+\end{enumerate}
+Поэтому в реальной жидкости сжимающийся вихревой шнур никогда не достигает бесконечной скорости, а стабилизируется на радиусе \gls{symb:auto:m853fe8c0} в виде квантованной вихревой нити с целым инвариантом обмотки \gls{symb:auto:m3d000ca5}.
+\end{corollary}
+

@@ -1,0 +1,39 @@
+\section{Возбуждённые состояния и релаксация}
+\label{sec:floor1-excited-states}
+
+\emph{Возбуждённое состояние} здесь --- тот же топологический заряд \gls{symb:auto:mea1cc3a2}, что и в основном,
+но облако \gls{symb:auto:m663622d9} занято ещё на координационных сферах \gls{symb:auto:ma3fa1651}, а не только на \gls{symb:auto:varepsilon}-звезде
+(\cref{prop:floor1-dress-radius}).
+По закону~\gls{symb:auto:m54fd1711} существует нисходящий путь к основному состоянию с испусканием
+электромагнитного кванта (свободный фотонный сектор, \cref{sec:floor1-census})
+при сохранении аддитивных инвариантов узла;
+поэтому такая конфигурация не является устойчивой материей на этаже~1.
+Это та же логика, что \emph{релаксация} возбуждённого уровня в квантовой механике:
+спуск в основное состояние и уход лишней энергии в излучение, а не распад «другой частицы''.
+
+На макроязыке~\gls{symb:Ttemp} для многих таких событий ту же картину описывают
+экспоненциальным распадом и шириной линии~\gls{symb:auto:Gamma};
+на~\gls{symb:Mlayer} длительность релаксации задаётся числом тактов
+\gls{symb:auto:m9ee85720}, а не непрерывным временем жизни из PDG.
+Каузальная нижняя граница для релаксации со сферы \gls{symb:auto:ma3fa1651} равна \gls{symb:auto:m3872b045} (из A1).
+На заполненной решётке под A5 (кипящий океан на всех~\gls{symb:Vp}) одноузловое возбуждение с полуоборотом Паули
+(\gls{symb:auto:m337f0880} тиков при шаге Гейзенберга \gls{symb:auto:m5661cf93} тик)
+отдаёт избыток во внешнюю ванну через долю связей \gls{symb:auto:m3322c7ef},
+что задаёт канальный потолок удержания (\cref{thm:floor1-four-channels}):
+\begin{equation}
+\label{eq:floor1-channel-ceiling}
+ n_{\mathrm{ticks}}^{\max}(d_{\mathrm{out}})
+ = \left\lceil\frac{\geomNeighborTwelve}{d_{\mathrm{out}}}\cdot\frac{N_{\mathrm{ring}}/2}{\Delta\varphi_{\mathrm{disc}}}\right\rceil
+ = \left\lceil\frac{12}{d_{\mathrm{out}}}\cdot\frac{256}{41}\right\rceil
+ =
+ \begin{cases}
+ 11, & V\ (d_{\mathrm{out}}=7),\\
+ 15, & E\ (d_{\mathrm{out}}=5),\\
+ 19, & \square\ (d_{\mathrm{out}}=4),\\
+ 25, & \triangle\ (d_{\mathrm{out}}=3).
+ \end{cases}
+\end{equation}
+На сфере~2 квадратно-граневые моды~\gls{symb:auto:m7d166ea0} (\gls{symb:auto:m069119a8}, \gls{symb:auto:m2af6e26f})
+опираются сразу на четыре активные вершины \gls{symb:auto:varepsilon}-звезды планкона и потому удерживают \gls{symb:auto:m634d8d76}
+до своего потолка (\gls{symb:auto:m47fe63f7} тактов), значительно дольше рёберных (\gls{symb:auto:energyE}) и вершинных (\gls{symb:auto:mc9ee5681}) мод.
+

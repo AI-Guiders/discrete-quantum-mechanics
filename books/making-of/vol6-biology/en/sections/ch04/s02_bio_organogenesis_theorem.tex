@@ -1,0 +1,223 @@
+\section{Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга (\gls{symb:auto:m0b4ba13d})}
+\label{sec:bio-organogenesis-theorem}
+
+Подобно тому как укладка полипептидной цепи длины~\gls{symb:L} не требует глобального перебора конформаций, формирование трёхмерных полостей, сосудистых трубок и слоистых структур мозга на этажах \gls{symb:auto:m5016c0e4} является прямым следствием геометрии упаковки ромбических додекаэдрических ячеек Вигнера--Зейтца на решётке~\latGCKshort:
+
+\begin{theorem}[Инварианты альвеолярного пузырька \gls{symb:S1} и шестислойной кортикальной колонки]
+\label{thm:bio-organogenesis-invariants}
+Пусть клетки ткани занимают узлы трёхмерной решётки~\latGCK\ с \gls{symb:auto:m35877159} гранями контакта (\gls{symb:auto:m8da189e3} латеральных граней в гексагональном эпителиальном срезе \gls{symb:auto:m1778cd99} и \gls{symb:auto:m66034db8} апикально-базальных граней), причём деление клетки требует энергетического кванта \gls{symb:auto:mc986fe96}, а полное окружение клетки по всем \gls{symb:auto:m35877159} граням без свободной базальной поверхности запускает кавитацию (апоптоз) центрального узла. Тогда:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Полый эпителиальный пузырёк (альвеола / ацинус на первой сфере~\gls{symb:S1}):}
+ однократное радиальное деление клетки-основательницы в \gls{symb:auto:me8eeeacb} вдоль всех \gls{symb:auto:m35877159} каналов звезды заселяет первую координационную сферу \gls{symb:S1} (\gls{symb:auto:md7f53417}), после чего центральная клетка оказывается замкнутой по всем \gls{symb:auto:m79c6da9c} граням и освобождает просвет (люмен).
+ Оставшиеся 12 клеток стенки пузырька связаны между собой ровно по рёбрам однотактового кубооктаэдра:
+ \begin{equation}
+ \label{eq:bio-vesicle-24-contacts}
+ N_{\mathrm{contacts}}(S_1) = \frac{1}{2}\,\geomNeighborTwelve\,d_{\mathrm{lat}}(V) = \frac{12\times 4}{2} = 24 = |E_{\mathrm{cuboct}}|
+ \end{equation}
+ с суммарной энергией гомотипического сцепления \gls{symb:auto:m6034405e}.
+\item \textbf{Шестислойная колонка неокортекса (\gls{symb:auto:mbd638444} слоёв, 42 нейрона, 41 деление, 147 контактов):}
+ число канонических ламинарных слоёв коры головного мозга млекопитающих (Слои~\gls{symb:auto:m8f24b66a}) равно числу квадратных граней кубооктаэдра \gls{symb:auto:mb383fe9a}, а каждая элементарная гексагональная мини-колонка в срезе \gls{symb:auto:m1778cd99} содержит 1 центральный нейрон и \gls{symb:auto:m8da189e3} окружающих нейронов первой гексагональной звезды:
+ \[
+ N_{\mathrm{mini}} = 1 + |N_6| = 7 = d_{\mathrm{out}}(V) = d_{\mathrm{soft}}.
+ \]
+ Следовательно, полная шестислойная кортикальная колонка содержит ровно число узлов второй координационной сферы кубооктаэдра:
+ \begin{equation}
+ \label{eq:bio-cortex-42-neurons}
+ N_{\mathrm{col}} = |\square|\cdot d_{\mathrm{soft}} = 6 \times 7 = 42 = N_{\mathrm{shell}}(2)\text{ нейронов},
+ \end{equation}
+ вырастает из одной родоначальной клетки радиальной глии ровно за число митотических делений, равное дискретному порогу дискретности:
+ \begin{equation}
+ \label{eq:bio-cortex-41-divisions}
+ N_{\mathrm{div}} = N_{\mathrm{col}} - 1 = N_{\mathrm{shell}}(2) - 1 = 41 = \Delta\varphi_{\mathrm{disc}},
+ \end{equation}
+ а полное число межклеточных и синаптических контактов по звезде~\gls{symb:N12} внутри этой 42-нейронной колонки (12 внутрислойных связей в каждом из 6 гексагональных колёс плюс 15 межслойных синаптических связей \gls{symb:auto:m84aab71a} на каждом из 5 переходов между соседними слоями) в точности равно кумулятивному объёму трёхсферного шара кубооктаэдра (вместимости нуклеосомы ДНК~\eqref{eq:bio-nucleosome-147}):
+ \begin{equation}
+ \label{eq:bio-cortex-147-contacts}
+ N_{\mathrm{contacts}}(\text{col})
+ = |\square|\cdot\geomNeighborTwelve + \bigl(|\square| - 1\bigr)\cdot d\,d_{\mathrm{out}}(E)
+ = 6\times 12 + 5\times 15
+ = 72 + 75
+ = 147
+ = N_{\mathrm{ball}}(d)!
+ \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+В плоском гексагональном колесе из \gls{symb:auto:m7f9e0ff6} узлов среза \gls{symb:auto:m1778cd99} центральный узел соединён с 6 вершинами шестиугольника, а 6 вершин соединены по периметру 6 рёбрами, что даёт \gls{symb:auto:m3d0b7087} внутрислойных рёбер на каждый из \gls{symb:auto:mc8c3aa92} слоёв (\gls{symb:auto:ma8052d1c}).
+При вертикальной укладке двух таких 7-узловых колёс со сдвигом на вектор звезды \gls{symb:auto:m5f9ca7bb} центральный узел нижнего слоя соединяется с 3 узлами верхнего слоя, а 6 периферийных узлов нижнего слоя дают ещё 12 связей длины~\gls{symb:auto:mbfe16f27} с узлами верхнего слоя, образуя ровно \gls{symb:auto:mfe084b9a} межслойных синаптических контактов на каждую из \gls{symb:auto:m5ee54ae5} границ между слоями (\gls{symb:auto:mbebedf15}).
+Сумма внутрислойных и межслойных связей равна \gls{symb:auto:m5d979dd6}.
+\end{proof}
+
+\begin{theorem}[Протеомное расщепление звезды и топологическая классификация ткани на~\gls{symb:Mlayer}]
+\label{thm:bio-euler-betti-self-classification}
+На первичном уровне носителя~\gls{symb:Mlayer} выбор морфогенетического режима не требует внешнего управляющего ключа и однозначно задаётся расщеплением симметрии 12-лучевой звезды ромбического додекаэдра \gls{symb:auto:ma425f2e7} под действием структурных замков экспрессированного протеома:
+\begin{itemize}[leftmargin=*]
+\item в отсутствие осевых факторов транскрипции (\texttt{Trp-pin}, \texttt{C2H2}) и трансмембранных стержней~\texttt{TM18} сохраняется изотропная кубическая симметрия~\gls{symb:Oh} (\gls{symb:auto:ma630443d}), порождающая сферическую морулу~\gls{symb:auto:m725768d7} с последующей кавитацией центра \gls{symb:auto:me8eeeacb} в полый пузырёк~\gls{symb:S1};
+\item при экспрессии осевых замков (\texttt{Trp-pin}, \texttt{C2H2}, \texttt{TM18}) симметрия редуцируется до~\gls{symb:auto:m6b6385f3} (планарное деление в 6 лучей \gls{symb:auto:md50773e7} со сдвигом вдоль \gls{symb:auto:m6c28e126}), что в отсутствие гетеротипической пары иммуноглобулиновых замков \gls{symb:auto:m221e30ca} (\gls{symb:auto:m06d280f2}) ведёт к кавитации осевых ядер в полую трубку~\gls{symb:auto:m7577821b}, а при наличии пары \gls{symb:auto:m84aab71a} стабилизирует центральные нейроны межслойными синапсами, формируя \gls{symb:auto:mc8c3aa92}-слойную колонку~\gls{symb:auto:mc8930e72}.
+\end{itemize}
+Пусть \gls{symb:auto:mc9c44900} --- симплициально-клеточный комплекс живых клеток на решётке~\latGCKshort\ в такт~\gls{symb:auto:m8efd86fb}, где \gls{symb:auto:mea6178fd} --- число замкнутых треугольных 3-клик, \gls{symb:auto:m2f6a5bdc} --- число поверхностных квадратных 4-циклов со стороной~\gls{symb:auto:mbfe16f27} и диагональю~2, не перекрытых центральной вершиной, а \gls{symb:auto:m0e668438} --- число трёхмерных тетраэдрических 4-клик. Тогда двумерная эйлерова характеристика \gls{symb:auto:mc5795a67} и числа Бетти \gls{symb:auto:ma2bf02b0} однозначно идентифицируют растущую структуру непосредственно на носителе~\gls{symb:Mlayer}:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Сплошная морула до кавитации (\gls{symb:auto:m725768d7}, \gls{symb:auto:m69628c3f}):}
+ \gls{symb:auto:m5e5c603d}, \gls{symb:auto:m0b7146b2}, \gls{symb:auto:m73157cf4} и \gls{symb:auto:m3cfe1d7b}, \gls{symb:auto:m762651ad} (стягиваемый трёхмерный шар~\gls{symb:auto:mf6cedf36}).
+\item \textbf{Полый альвеолярный пузырёк после кавитации центра (\gls{symb:S1}, \gls{symb:auto:m8ea0e3f6}):}
+ \gls{symb:auto:md589e6b0}, \gls{symb:auto:mbb79f561}, \gls{symb:auto:mdfa81af7}, \gls{symb:auto:m1df4e11a}, \gls{symb:auto:me810dd5a}, откуда поверхностная эйлерова характеристика тождественно равна эйлеровой характеристике двумерной сферы~\gls{symb:auto:m6a7dad95}:
+ \begin{equation}
+ \label{eq:bio-euler-vesicle-2}
+ \chi_{\mathrm{2D}}(S_1) = V - E + \bigl(F_\triangle + F_\square^{\mathrm{surf}}\bigr) = 12 - 24 + (8 + 6) = 2 = \chi(S^2),\qquad
+ (\beta_0,\beta_1,\beta_2) = (1,0,1).
+ \end{equation}
+\item \textbf{Полая гексагональная трубка произвольной длины (\gls{symb:auto:m7577821b}, \gls{symb:auto:m8402d916} колец):}
+ при каждом продольном шаге на \gls{symb:auto:m6c28e126} после кавитации осевого узла добавляются \gls{symb:auto:me66024e5} вершин, \gls{symb:auto:m4d79827f} рёбер, \gls{symb:auto:m970d21b2} треугольных граней и \gls{symb:auto:m3b6c429e} квадратные грани, причём \gls{symb:auto:ma06a7e48}. В результате при любом числе колец \gls{symb:auto:m8402d916} эйлерова характеристика стенки трубки тождественно равна нулю (открытый цилиндр \gls{symb:auto:mec7b3766}):
+ \begin{equation}
+ \label{eq:bio-euler-tube-0}
+ \chi_{\mathrm{2D}}(\mathrm{Tube}_R)
+ = 6R - (16R - 10) + 10(R-1)
+ \equiv 0 = \chi(S^1\times I),\quad
+ \beta = (1,1,0).
+ \end{equation}
+\item \textbf{Сплошная ламинарная колонка коры (\gls{symb:auto:m45d113f7}, \gls{symb:auto:m89c4036e}):}
+ спасение центральных хабов синапсами \gls{symb:auto:m851e0ad9} сохраняет \gls{symb:auto:m095644da} трёхмерных тетраэдров (30 тетраэдров при \gls{symb:auto:m5f771148}) и аннулирует открытые квадраты (\gls{symb:auto:m73157cf4}) при \gls{symb:auto:mb973a142}, \gls{symb:auto:m12c7d86f} и \gls{symb:auto:m92a85493}. При полном числе слоёв коры \gls{symb:auto:mcd0b5949} разность числа контактов и числа треугольников равна единице (\gls{symb:auto:m3df3bb5e}), а двумерная эйлерова сумма тождественно равна дискретному порогу дискретности (числу делений колонки):
+ \begin{equation}
+ \label{eq:bio-euler-column-41}
+ \chi_{\mathrm{2D}}(\mathrm{Col}_6)
+ = V(6) - E(6) + F_\triangle(6)
+ = 42 - 147 + 146
+ = 41 = \Delta\varphi_{\mathrm{disc}}.
+ \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Для оболочки кубооктаэдра \gls{symb:S1} после удаления центральной вершины \gls{symb:auto:me8eeeacb} все 8 тетраэдров исчезают (\gls{symb:auto:m15a1af2a}), а поверхность состоит ровно из \gls{symb:auto:m540e8472} правильных треугольников и \gls{symb:auto:mc8c3aa92} квадратов со стороной~\gls{symb:auto:mbfe16f27} и диагональю~2, что даёт \gls{symb:auto:ma41ca919}.
+При сдвиге гексагонального кольца \gls{symb:auto:md50773e7} на вектор \gls{symb:auto:m6c28e126} без центральных узлов между 6 вершинами нижнего кольца и 6 вершинами верхнего кольца имеется ровно \gls{symb:auto:mf3444927} рёбер длины~\gls{symb:auto:mbfe16f27}, которые разбивают боковую поверхность цилиндрического пояса на 8 треугольников и 2 противоположных квадрата (\gls{symb:auto:me31b29af}), откуда \gls{symb:auto:m6641039a} на каждом шаге \gls{symb:auto:m61c099bd}.
+Наконец, при сохранении центрального узла в каждом из \gls{symb:L} гексагональных колёс каждый слой содержит 6 внутренних треугольников, а каждый межслойный переход добавляет 22 треугольника и \gls{symb:auto:m8b4ab171} тетраэдров~\gls{symb:K4}, откуда \gls{symb:auto:m61f853a8} и \gls{symb:auto:m301b3591}, что при \gls{symb:auto:mcd0b5949} даёт \gls{symb:auto:mf9d8562b}.
+\end{proof}
+
+\begin{corollary}[Замкнутый de novo синтез хромосомы по целевой 3D-морфологии]
+\label{cor:bio-chromosome-to-organ-and-observer}
+Конкатенация синтезированных по \cref{thm:bio-constructive-inverse-folding} локусов с 3-связевыми межгенными изоляторами длины \gls{symb:auto:m8380e38c} (\gls{symb:auto:m0434f649}) порождает минимальную самодостаточную хромосому на~\gls{symb:Z4}, которая при слепом сканировании без внешней разметки и автономном росте по \cref{thm:bio-euler-betti-self-classification} детерминированно воспроизводит все три 3D-морфологии:
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Стадия 2 (полый пузырёк \gls{symb:S1}, \gls{symb:auto:m834a0cef}):} 1 изотропный метаболический локус длины \gls{symb:auto:m866b2171} (\texttt{CatalyticTriad} \gls{symb:auto:ma979ef10} \texttt{WalkerATP}) \gls{symb:auto:m2a525685};
+\item \textbf{Стадия 3 (полая гексагональная трубка \gls{symb:auto:m22c8f58a}, \gls{symb:auto:m273dde9a}):} 1 осевой локус длины \gls{symb:auto:mafbb7d05} (\texttt{C2H2} \gls{symb:auto:ma979ef10} \texttt{Trp-pin} \gls{symb:auto:ma979ef10} \texttt{TM18}) \gls{symb:auto:m70059f62};
+\item \textbf{Стадия 4 (шестислойная кортикальная колонка \gls{symb:auto:mc8930e72}, \gls{symb:auto:m44747019}):} минимальная двухлокусная хромосома длины \gls{symb:auto:m133db68f} с комплементарной парой синаптических замков \gls{symb:auto:m221e30ca} (\gls{symb:auto:m06d280f2}) \gls{symb:auto:m59764df1}.
+\end{enumerate}
+\end{corollary}
+
+\begin{theorem}[Гомоморфизм многокомпонентной среды и оператор генеза организма]
+\label{thm:bio-closed-form-genesis-in-environment}
+\lean{multi_component_environment_homomorphism_and_markov_blanket, universal_environment_coupling_across_quantum_chemistry_cosmology, closed_form_organism_genesis_in_environment_operator, predictive_mutagenesis_and_epigenetic_saturation_operator, inverse_phenotype_to_genome_compiler_operator, generative_biometal_discovery_and_multi_regime_allometry_operator, universal_cosmobiology_three_planetary_windows_operator}
+Для любого \gls{symb:auto:m66ea2f7d}, внутренней подсистемы \gls{symb:auto:m85bde80f} и произвольных гетерогенных внешних сред \gls{symb:auto:mf76ff76e} (состоящих из любого конечного числа вакуумных, растворительных, ионных, фотонных, метаболических и соседних клеточных потоков \gls{symb:auto:m49bc914e}) выполняются следующие чисто операторные законы:
+\begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
+\item \textbf{Аддитивный гомоморфизм суперпозиции сред и граница условной независимости:}
+ граничные операторы суммарного амплитудного веса \gls{symb:auto:m27a3c4cd}, чётной голономии \gls{symb:auto:m54c857cb} и нечётного тока переноса \gls{symb:auto:m95d99c6c} являются точными гомоморфизмами конкатенации списков компонентов внешней среды \gls{symb:auto:m5207e345}:
+ \begin{equation}
+ \label{eq:env-list-homomorphism}
+ \begin{aligned}
+ \mathrm{envSumMuListOp}(\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envSumMuListOp}(\mathcal{E}_1) + \mathrm{envSumMuListOp}(\mathcal{E}_2),\\
+ \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_2),\\
+ \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_2).
+ \end{aligned}
+ \end{equation}
+ Любые две сколь угодно сложные внешние среды \gls{symb:auto:mf76ff76e}, индуцирующие на границе кубооктаэдра одинаковую тройку \gls{symb:auto:mf655c34f}, порождают тождественно совпадающий импеданс и оператор ворот открытой системы:
+ \begin{align*}
+ \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) &= \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2), \\
+ \mathrm{openMultiEnvGateOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) &= \mathrm{openMultiEnvGateOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2).
+ \end{align*}
+\item \textbf{Операторная связка кода, второй сферы и водородного делителя:}
+ при условии \gls{symb:auto:m7625813b} (\gls{symb:auto:m91a2b060}) оператор пространства кодонов \gls{symb:auto:m52694832}, оператор суммы октетов Румера \gls{symb:auto:med25b0ba}, оператор делителя водородной связи \gls{symb:auto:m9d87b46e} и оператор координационных сфер кубооктаэдра \gls{symb:auto:m381d4f78} связаны точными операторными соотношениями:
+ \begin{equation}
+ \label{eq:bio-operator-identities-clean}
+ \begin{aligned}
+ \mathrm{codonSpaceOp}(d) &= K_P(d),\\
+ \mathrm{c0OverCSqOp}(d)\cdot\mathrm{aminoAcidClassesOp}(d) &= \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),\\
+ \mathrm{c0OverCSqOp}(d)\cdot\mathrm{hBondDivisorOp}(d) &= d\cdot\mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),
+ \end{aligned}
+ \end{equation}
+ а побитовые операторы комплементарности по Дж.~Уотсону и Ф.~Крику \gls{symb:auto:m2fd5c978} и стебля Румера \gls{symb:auto:mf0f5462b} являются точными инволюциями.
+\item \textbf{Замкнутый оператор генеза организма в среде:}
+ сопряжение генома с внешней средой определяется тремя безветвевыми операторами-затворами среды --- затвором совпадения планетарного окна растворителя \gls{symb:auto:m0afe85ce} (где \gls{symb:auto:mfd43abc5}), метаболическим затвором Гейзенберга от внешнего притока энергии \gls{symb:auto:m00379d8a} и граничным затвором контакта со свободной поверхностью среды \gls{symb:auto:me25c1dae}:
+ \begin{itemize}[noitemsep]
+ \item при несовпадении среды растворителя (\gls{symb:auto:m5cb7da29}) либо в подпороговой голодной среде (\gls{symb:auto:m82694c10}) оператор \gls{symb:auto:mb1f7afe0} удерживает организм в состоянии покоящейся зиготы/споры \gls{symb:auto:m343792a5};
+ \item при полном внутреннем запирании клетки соседями без контакта с внешней средой (\gls{symb:auto:m223bb95a}) граничный затвор среды закрывается (\gls{symb:auto:m26c2343e}), запуская кавитацию просвета (люмена);
+ \item в совместимой метаболически активной внешней среде (\gls{symb:auto:ma6bad2d9}) оператор \gls{symb:auto:mb1f7afe0} детерминированно порождает стадии морфогенеза, топологические инварианты которых выражаются исключительно через структурные операторы ДКМ:
+ \begin{equation}
+ \label{eq:ontogeny-genesis-operator-invariants}
+ \begin{aligned}
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,0,0,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{c0OverCSqOp}(d),\\
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,0,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= 0\quad (\forall R\in\mathbb{Z}),\\
+ V\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),\\
+ V\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) - \mu_{\mathrm{vac}}(d) &= \Delta\varphi_{\mathrm{disc}}(d),\\
+ E\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{cuboctBallOp}(d),\\
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \Delta\varphi_{\mathrm{disc}}(d).
+ \end{aligned}
+ \end{equation}
+ \end{itemize}
+\item \textbf{Предсказуемый мутагенез, эпигенетический часовой сдвиг \gls{symb:auto:meef470a2} и компенсаторное управление по уровню сатурации среды:}
+ безветвевой оператор мутационного сдвига основания \gls{symb:auto:mafd77c30} под действием фазового импульса внешней среды \gls{symb:auto:med1c6e8c}
+ \[
+ \mathrm{envDrivenBaseMutationOp}(d,b,\Phi_{\mathrm{env}})
+ \;:=\;
+ b \;\oplus\; \Bigl(\mu_{\mathrm{vac}}(d)\cdot\gamma_{\mathrm{Ti}}(d,\Phi_{\mathrm{env}})\cdot\bigl(1-\gamma_{\mathrm{Tv}}(d,\Phi_{\mathrm{env}})\bigr) + \mathrm{c0OverCSqOp}(d)\cdot\gamma_{\mathrm{Tv}}(d,\Phi_{\mathrm{env}})\Bigr)
+ \]
+ (где \gls{symb:auto:m0cb89362} и \gls{symb:auto:md611a890}) разделяет все режимы сатурации внешней среды на три детерминированные фазы:
+ \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,noitemsep]
+ \item \emph{Подпороговый гомеостаз} (\gls{symb:auto:mef0a397b}): \gls{symb:auto:mddd80f9e} (нулевой мутагенез);
+ \item \emph{Доседловая валентная перегрузка} (\gls{symb:auto:m81a627c7}, \gls{symb:auto:mad119259}): \gls{symb:auto:mafdde118} (чистая транзиция младшего бита, при которой дезаминирование эпигенетического стебля \gls{symb:auto:m7d3b15bc} детерминированно переводит его в \gls{symb:auto:m583d807f}, а в третьей позиции кодона синонимически буферизованы \gls{symb:auto:md865222b} кодонов из 64 с долей \gls{symb:auto:mad00deb6});
+ \item \emph{Заседловой стерический пробой} (\gls{symb:auto:m3395b198}, в частности при \gls{symb:auto:mb534f93a}): \gls{symb:auto:mc9e6dda7} (чистая трансверсия старшего бита кольца, срыв которой на замках \gls{symb:auto:ma351327f} редуцирует морфогенез по цепочке \gls{symb:auto:mef2f20d5}, тогда как подача противофазного компенсирующего потока среды в \gls{symb:auto:me77666bd} обнуляет суммарный ток и возвращает ткань в подпороговый гомеостаз).
+ \end{enumerate}
+\item \textbf{Аналитический обратный оператор-компилятор генома по целевому 3D-фенотипу и внешней среде:}
+ безветвевые обратные операторы топологических замков
+ \[
+ \mathrm{inverseTargetSigmaAxisOp}(d,\chi_{\mathrm{target}}) \;:=\; 1 - \mathrm{eqIntIndicatorOp}\bigl(\chi_{\mathrm{target}},\,\mathrm{c0OverCSqOp}(d)\bigr),
+ \qquad
+ \mathrm{inverseTargetSigmaIgOp}(d,\chi_{\mathrm{target}}) \;:=\; \mathrm{eqIntIndicatorOp}\bigl(\chi_{\mathrm{target}},\,\Delta\varphi_{\mathrm{disc}}(d)\bigr)
+ \]
+ вместе с безветвевым оператором синтеза белкового чтеца большой бороздки \gls{symb:auto:mab640f00} и защищённым от сдвига рамки обратным кодонным кодировщиком \gls{symb:auto:mdcb73a6f} задают замкнутый оператор \gls{symb:auto:m749d0fe6}, который является точным правым обратным к оператору генеза организма во всех трёх планетарных окнах внешней среды \gls{symb:auto:meec24a03}:
+ \begin{equation}
+ \label{eq:inverse-phenotype-compiler-identity}
+ \begin{aligned}
+ \forall m_{\mathrm{env}}\in\bigl\{-\mu_{\mathrm{vac}}(d),0,+\mu_{\mathrm{vac}}(d)\bigr\},\;\;
+ \forall \chi_{\mathrm{target}}\in\bigl\{\mathrm{c0OverCSqOp}(d),0,\Delta\varphi_{\mathrm{disc}}(d)\bigr\},\qquad
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{compilePhenotypeInEnvOp}(d,\chi_{\mathrm{target}},m_{\mathrm{env}},\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \chi_{\mathrm{target}},\\
+ \forall b\in\mathbb{Z}_{d_{\mathrm{in}}(\square)},\qquad
+ \mathrm{grooveReadOp}\bigl(d,\mathrm{grooveSynthOp}(d,b)\bigr) = b
+ \;\wedge\;
+ \mathrm{decodeFrameProtectedCodonOp}\bigl(d,\mathrm{encodeFrameProtectedCodonOp}(d,b)\bigr) &= b,
+ \end{aligned}
+ \end{equation}
+ а мутационный оператор \gls{symb:auto:m5d38f81f} в каждом режиме сатурации \gls{symb:auto:mfd631e71} и эпигенетический оператор дезаминирования \gls{symb:auto:mc10c71d4} являются собственными аналитическими обратными отображениями (точными инволюциями).
+\item \textbf{Генеративный вывод биометаллов дыхания, фотосинтеза и транскрипции самим носителем и многорежимный оператор аллометрии и долголетия по классам животных:}
+ заряд тетрапиррольной клетки из \gls{symb:auto:m04d1c8e2} атомов азота совпадает с первым высшим ядерным магическим замыканием (\gls{symb:auto:m53b65673}), а заряд гексагистидиновой клетки из \gls{symb:auto:me2f50d34} атомов азота совпадает со второй координационной сферой кубооктаэдра (\gls{symb:auto:mb033002e}). При этом генеративный оператор \gls{symb:auto:meefe0e25}, перебирающий элементы \gls{symb:auto:m6ab4ba43} без внешней подсказки, однозначно выделяет шесть фундаментальных биометаллов по условию замыкания оболочек носителя:
+ \begin{equation}
+ \label{eq:generative-biometal-discovery}
+ \begin{aligned}
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\Delta\varphi_{\mathrm{disc}}(d)-\mu_{\mathrm{vac}}(d)\bigr) &= \bigl[\mathrm{zMagnesiumOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\mathrm{cuboctBall2Op}(d)\bigr) &= \bigl[d^d\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{nuclearMagicHighOp}(d,d_{\mathrm{in}}(\square))\bigr) &= \bigl[\mathrm{zNickelOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zOxygenOp}(d),\,K_P(d)+|\square(d)|\bigr) &= \bigl[\mathrm{zIronOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{zSulfurOp}(d),\,0,\,\mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))\bigr) &= \bigl[\mathrm{zIronOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zSulfurOp}(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zNitrogenOp}(d),\,K_P(d)+|N(d)|\bigr) &= \bigl[d\cdot\mathrm{zNeonOp}(d)\bigr],
+ \end{aligned}
+ \end{equation}
+ а оператор метаболической аллометрии \gls{symb:auto:m5aa9d828} по рангу циркуляторного канала \gls{symb:auto:mdae41b1d} и оператор кортикально-репарационного ресурса жизненных циклов \gls{symb:auto:md4d0f98e} дают точное разделение по классам животных:
+ \[
+ \mathrm{allometryExponentRatioOp}(d,d) = \bigl(\mathrm{c0OverCSqOp}(d),d\bigr),\qquad
+ \mathrm{allometryExponentRatioOp}\bigl(d,d_{\mathrm{in}}(\square)\bigr) = \bigl(d,d_{\mathrm{in}}(\square)\bigr),
+ \]
+ \[
+ \mathrm{allometryExponentRatioOp}\bigl(d,d_{\mathrm{out}}(E)(d)\bigr) = \bigl(d_{\mathrm{in}}(\square),d_{\mathrm{out}}(E)(d)\bigr),
+ \]
+ \[
+ \mathrm{corticalLongevityMultiplierOp}\bigl(d,\mu_{\mathrm{vac}}(d),0,0\bigr) = \mu_{\mathrm{vac}}(d),\qquad
+ \mathrm{corticalLongevityMultiplierOp}\bigl(d,\mu_{\mathrm{vac}}(d),\mu_{\mathrm{vac}}(d),0\bigr) = d.
+ \]
+\item \textbf{Универсальный космобиологический оператор по всем трём планетарным окнам жизни \gls{symb:auto:meec24a03}:}
+ во всех трёх планетарных окнах жизни хребты биополимеров, ароматические гетероциклы среза \gls{symb:auto:m1778cd99}, фотонные шаги звезды, толщины мембран и каталитические металлоцентры однозначно выводятся из спектра замкнутых оболочек ДКМ:
+ \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=*,noitemsep]
+ \item \emph{Полимерные хребты и ароматические кольца \gls{symb:auto:m1778cd99}:} углерод-азотное звено \gls{symb:auto:me590bb56} замыкает одетый кластер (\gls{symb:auto:mf893a32c}), кремний-азотное силазановое звено \gls{symb:auto:mfea7cb9b} замыкает смысловую полусферу кода (\gls{symb:auto:m2c8a4196} при \gls{symb:auto:mbec35429}), а как органическое бензольное кольцо \gls{symb:auto:m22d8538b}, так и неорганическое боразиновое кольцо \gls{symb:auto:mf44f6cce} замыкают вторую координационную сферу кубооктаэдра (\gls{symb:auto:m29cd5db7});
+ \item \emph{Фотонные шаги звезды и мембраны трёх миров:} оператор фотонного резонанса \gls{symb:auto:md794227b} и оператор толщины мембраны \gls{symb:auto:m8ab9d9b1} дают в криогенном окне \gls{symb:auto:m6c889990} значения \gls{symb:auto:m427792ab} и \gls{symb:auto:m9799fd9e}, в водно-углеродном окне \gls{symb:auto:med11c09c} --- значения \gls{symb:auto:mfacf2da0} и \gls{symb:auto:ma51689d6}, а в термофильном окне \gls{symb:auto:m0fa6e990} --- значения \gls{symb:auto:m25fbd0e7} и \gls{symb:auto:m0fe50555};
+ \item \emph{Генеративный отбор метаболического топлива и каталитических металлов в криогенной и термофильной биосферах:} в криогенном окне (\gls{symb:auto:m6c889990}) энергетические субстраты ацетилен и цианид разделяют замкнутую оболочку азота, угарного газа и кремния (\gls{symb:auto:m58048a41}), а генеративный оператор \gls{symb:auto:m4ef27411} для замыкания второй сферы кубооктаэдра \gls{symb:auto:m99529e2a} на этих субстратах однозначно выделяет никель (\gls{symb:auto:m44622406}); в термофильном окне (\gls{symb:auto:m0fa6e990}) четырёхсерная тетратиолатная клетка замыкает амплитудный потолок планковской ячейки (\gls{symb:auto:mf6131b87}), а генеративный оператор \gls{symb:auto:m4ef27411} внутри неё однозначно выделяет никель (\gls{symb:auto:m44622406}) для замыкания третьей сферы кубооктаэдра \gls{symb:auto:mde2f90d3} и молибден (\gls{symb:auto:m0b77ddc0}) для замыкания оболочки \gls{symb:auto:me1e03222}.
+ \end{enumerate}
+\end{enumerate}
+\end{theorem}

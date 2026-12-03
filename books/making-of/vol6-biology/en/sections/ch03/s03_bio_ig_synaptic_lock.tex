@@ -1,0 +1,31 @@
+\section{Синаптический иммуноглобулиновый замок (\gls{symb:auto:m84aab71a})}
+\label{sec:bio-ig-synaptic-lock}
+
+В рецепторах клеточной адгезии, формирующих синаптическую специфичность нейронов (\texttt{Dpr} \gls{symb:auto:meb753a72} \texttt{DIP}), длина замкнутой дисульфидной петли первого иммуноглобулинового домена \gls{symb:auto:mc2efd172} у донорных молекул (\gls{symb:auto:m0a00cc59}) равна водородному делителю кубооктаэдра:
+\[
+ L_{\mathrm{loop}}(\text{Ig}_{\mathrm{donor}})
+ = d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)
+ = \frac{1-\caKappaGeom^6}{\caKappaGeom^6}\,\lfloor\caBitBudget\rfloor
+ = 2^{\mathrm{frac\_bits}} - 1,
+\]
+а междоменный шаг от \gls{symb:auto:md8ffaef1} первой петли до цистеина второго домена у донорного выступа (с гребнем \gls{symb:auto:m9d4fa88b}, вилка \gls{symb:auto:m8bd1e7a2}) и у акцепторной впадины (с канавкой \gls{symb:auto:mba60bc01}, вилка \gls{symb:auto:m52eaec3d}) отклоняется от числа узлов второй координационной сферы \gls{symb:auto:m69b7a544} ровно на~\gls{symb:auto:mb2e77e0a}:
+\[
+ \Delta_{\mathrm{Cys}}(\text{Ig}_{\mathrm{donor}}) = N_{\mathrm{shell}}(2) - 1 = \Delta\varphi_{\mathrm{disc}},\qquad
+ \Delta_{\mathrm{Cys}}(\text{Ig}_{\mathrm{acceptor}}) = N_{\mathrm{shell}}(2) + 1,
+\]
+\[
+ \Delta_{\mathrm{Cys}}(\text{Ig}_{\mathrm{donor}}) + \Delta_{\mathrm{Cys}}(\text{Ig}_{\mathrm{acceptor}}) = 2\,N_{\mathrm{shell}}(2).
+\]
+При антипараллельной стыковке \gls{symb:auto:beta}-граней Ключа и Замка в гексагональном срезе \gls{symb:auto:m1778cd99} избирательность синаптических пар (\gls{symb:auto:maa81d249}) определяется без внешних таблиц сродства комплементарностью вилок водородных связей (\gls{symb:auto:m82b09835}) и стерических карманов на семи структурных смещениях кубооктаэдра от консервативного штифта \gls{symb:auto:m7a6c6bdf} (\gls{symb:auto:m20b9f9f5}) и конца петли \gls{symb:auto:md8ffaef1}:
+\[
+ \bigl\{\text{W}+d,\ \ \text{W}+d_{\mathrm{in}}(\square),\ \ \text{W}+|\square|,\ \ \text{W}+\geomNeighborTwelve,\ \ \text{W}+N_\varphi,\ \ \text{Cys}_F-\geomNeighborTwelve,\ \ \text{Cys}_F-d_{\mathrm{out}}(E)\bigr\}:
+\]
+\begin{itemize}[noitemsep]
+\item \textbf{Контакт \gls{symb:auto:m90d6718e} и \gls{symb:auto:m0f0a185d}:}
+ вилка \gls{symb:auto:m87ec1858} (\gls{symb:auto:m8bd1e7a2} на \gls{symb:auto:m90d6718e}) и гидрофобный \gls{symb:auto:m77e613b5} (\gls{symb:auto:mcab9cea0} на \gls{symb:auto:m8955bcd9}) связывают \gls{symb:auto:m0e118e91} (\gls{symb:auto:m52eaec3d} на \gls{symb:auto:m90d6718e}) и \gls{symb:auto:m45e5a18d} (\gls{symb:auto:m6c1a842a}) группы \texttt{DIP-theta/eta}, тогда как пара \gls{symb:auto:m9c0b2b29} (\gls{symb:auto:m27df3f1b} на \gls{symb:auto:m90d6718e}) \gls{symb:auto:ma979ef10} ароматическое кольцо \gls{symb:auto:mcb908766} (\gls{symb:auto:m1778cd99} на \gls{symb:auto:m8955bcd9}) избирательно защёлкивается на \gls{symb:auto:m24df60a3} (\gls{symb:auto:m52eaec3d} на \gls{symb:auto:m90d6718e}) \gls{symb:auto:ma979ef10} \gls{symb:auto:m3cc0ec31} (\gls{symb:auto:m6c1a842a}) группы \texttt{DIP-epsilon/zeta};
+\item \textbf{Контакт \gls{symb:auto:ma1d49260}:}
+ отрицательный акцептор \gls{symb:auto:m62624745} (\gls{symb:auto:m52eaec3d} на \gls{symb:auto:ma1d49260} у \texttt{dpr11/15/16}) защёлкивается на положительной гребёнке \gls{symb:auto:m61f5a6a0} (\gls{symb:auto:m8bd1e7a2} на \gls{symb:auto:m367e7586} и грани~\gls{symb:auto:me69f20e9}) замка \texttt{DIP-gamma};
+\item \textbf{Контакт \gls{symb:auto:m7cf60f5f} и \gls{symb:auto:mdca850e7}:}
+ индольный клин \gls{symb:auto:m7a6c6bdf} на \gls{symb:auto:mc03fc16b} и гидроксил \gls{symb:auto:m79f0b1ee} (\gls{symb:auto:m464d5310} на \gls{symb:auto:mdca850e7} у \texttt{dpr6/10}) точно входят в полость \gls{symb:auto:mff765a50} на \gls{symb:auto:m952b5090} и акцептор \gls{symb:auto:m24df60a3} (\gls{symb:auto:mdca850e7}) замка \texttt{DIP-alpha}, тогда как \gls{symb:auto:mf4654b3b} на \gls{symb:auto:mc03fc16b} и \gls{symb:auto:m87ec1858} на \gls{symb:auto:mdca850e7} (\texttt{dpr8/9}) фиксируют замок \texttt{DIP-beta}.
+\end{itemize}
+

@@ -1,0 +1,32 @@
+\section{Электрослабый масштаб и вакуумное среднее}
+
+Из информационного бюджета Бекенштейна одной планковской ячейки \gls{symb:auto:m56352d3c} (\cref{sec:bit-budget})
+следует разрядность фазового регистра \gls{symb:auto:madc67cbf} (\gls{symb:auto:m9819a5f7}).
+За вычетом одного старшего бита занятости ядра планкона (\gls{symb:auto:mf147294e}) остаётся ровно
+\[
+ \vevHierarchySteps = \lfloor\caBitBudget\rfloor - 1 = 8
+\]
+иерархических битовых ступеней ослабления амплитуды между первичным квантом ячейки~\gls{symb:E0} и электрослабой пеной макроуровня~\gls{symb:Ttemp}.
+
+\begin{theorem}[Электрослабый масштаб вакуумного среднего]
+\label{thm:vev}
+В естественных единицах ячейки \gls{symb:auto:m7c6f0d05}, где \gls{symb:auto:ma96885ed}, а фазовый вычет одного такта равен \gls{symb:auto:m29fd79a2}, электрослабый масштаб вакуумного среднего равен
+\[
+ v = \frac{1}{\sqrt{r}}\,\alpha_{\mathrm{fs}}^{\vevHierarchySteps}\,\ladderEnergy
+ = \alpha_{\mathrm{fs}}^{8} E_P \sqrt{2\pi}
+ \approx 246{,}09\ \mathrm{ГэВ}.
+\]
+\end{theorem}
+
+\begin{proof}
+\pfromref{информационного бюджета ячейки}{sec:bit-budget}
+каждая из \gls{symb:auto:m66e674a1} битовых ступеней иерархии вносит кулоновский фактор ослабления~\gls{symb:auto:alphaFs} (\cref{thm:alpha}), что даёт пиковую шкалу энергии
+\[
+ v_{\mathrm{peak}} = \alpha_{\mathrm{fs}}^{\vevHierarchySteps} E_P = \frac{\alpha_{\mathrm{fs}}^{\vevHierarchySteps}}{\caKappaGeom}\,\ladderEnergy.
+\]
+При переходе от узловой амплитуды на~\gls{symb:Mlayer} к макроскопической гауссовой огибающей на~\gls{symb:Ttemp} (\cref{thm:t-cr,def:soft-readout})
+нормировочный интеграл по фазовому циклу с вычетом \gls{symb:auto:m33d52314} и геометрическим фактором кубооктаэдра \gls{symb:auto:m63d44a6f} даёт множитель \gls{symb:auto:mff707997}.
+\psubst{\gls{symb:auto:ma004ce25}}
+получаем требуемое выражение \gls{symb:auto:mee57d328}.
+\end{proof}
+

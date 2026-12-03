@@ -1,0 +1,72 @@
+\section{Единый вихревой атлас частиц, матриц смешивания CKM/PMNS и каналов распада Стандартной модели на кликах кубооктаэдра}
+\label{sec:floor2-sm-vortex-atlas}
+
+Подведём итог построению этажей~\gls{symb:auto:m80a1d4ba}: все элементарные частицы, константы связи, матрицы смешивания и скорости распада Стандартной модели исчерпываются топологическими конфигурациями вихрей и клик \gls{symb:auto:mf618d041} (\gls{symb:auto:m29c5093b}, \gls{symb:auto:m0457ed2e}) на одном и том же 13-узловом кластере кубооктаэдра~\latGCKshort.
+
+\begin{theorem}[Единый вихревой атлас Стандартной модели на кликах \gls{symb:auto:m80018f67} кубооктаэдра]
+\label{thm:floor2-sm-vortex-clique-atlas}
+На решётке~\latGCKshort\ со спинорным кольцом \gls{symb:auto:m6b8d8b54} (\gls{symb:auto:mb86d9c83}, \gls{symb:auto:mca40362f}, \gls{symb:auto:m7081b70e}, \gls{symb:auto:m06d280f2}, \gls{symb:auto:m5661cf93}, \gls{symb:auto:m7cfdb483}, \gls{symb:auto:m47d1b076}, \gls{symb:auto:mba533770}) все сектора Стандартной модели однозначно задаются четырьмя топологическими классами вихревых узлов на полке \gls{symb:auto:m6db88314}:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Бозонные моды и калибровочные каналы (\gls{symb:auto:m200f2a25}, спин \gls{symb:auto:m9805b47f}):}
+ скалярное дыхание амплитуды кластера порождает бозон Хиггса \gls{symb:auto:m0688a4fa};
+ поперечные фазовые волны без топологического полюса (\gls{symb:auto:mbfbd617a}) порождают безмассовый фотон с константой связи \gls{symb:auto:alphaFs};
+ переброс спинорных компонент на \gls{symb:auto:m7cfdb483} узлах фиксирует электрослабый угол Вайнберга и массы \gls{symb:auto:m940c795b}:
+ \[
+ \sin^2\theta_W(M_Z) \;=\; \frac{d}{N_\varphi} + \frac{\caKappaGeom^2\alpha_{\mathrm{fs}}}{\vevHierarchySteps} \;=\; \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16} \;\approx\; 0{,}231225;
+ \]
+ обмен потоком между тремя ортогональными плоскостями треугольника~\gls{symb:K3} через \gls{symb:auto:m13d033cf} треугольных граней задаёт константу сильной связи \gls{symb:auto:mf1ec55ef}.
+\item \textbf{Лептонный ротор без треугольной клики (\gls{symb:K1}, \gls{symb:auto:m200f2a25}, спин \gls{symb:auto:mee2caa07}) и матрица PMNS:}
+ вихрь с единичной обмоткой \gls{symb:auto:m755f4620}, распределённый по \gls{symb:auto:m77358dad} узлам кубооктаэдра, порождает три осевых поколения заряженных лептонов \gls{symb:auto:mc9c201eb} с инвариантом Коидэ \gls{symb:auto:mf3f28eb9}, а доли слоёв вершинного канала \gls{symb:auto:m22d31036} в \gls{symb:auto:m7cfdb483} и третьей сфере \gls{symb:auto:m133a6133} определяют три угла смешивания нейтрино:
+ \begin{equation}
+ \label{eq:floor2-pmns-exact-fractions}
+ \begin{aligned}
+ \sin^2\theta_{12}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{same}}(V)}{N_\varphi} = \frac{4}{13},\qquad
+ \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi} = \frac{7}{13},\\
+ \sin^2\theta_{13}^{\mathrm{PMNS}} &= \frac{1 + d_{\mathrm{in}}(V)}{N_{\mathrm{shell}}(3)} = \frac{2}{92} = \frac{1}{46}.
+ \end{aligned}
+ \end{equation}
+\item \textbf{Барионная клика~\gls{symb:K3}, тетраэдр~\gls{symb:K4} и матрица кваркового смешивания CKM из гауссова разложения \gls{symb:auto:mdcd0c3a8}:}
+ замкнутый треугольник~\gls{symb:K3} (\gls{symb:auto:m3c28ede7}, три ребра в плоскостях \gls{symb:auto:m9d56978f}) несёт массу протона \gls{symb:auto:mc257a2df}, разность масс нуклонов \gls{symb:auto:m3285dce9} и шесть кварковых ступеней (\gls{symb:auto:m70803320}, \gls{symb:auto:m1b980e60}, \gls{symb:auto:m5fa45845}, \gls{symb:auto:m2001e822}, \gls{symb:auto:m53cfefbc}, \gls{symb:auto:m085dd1f6}).
+ Разложение кулоновского знаменателя \gls{symb:auto:m04ec0c70} в гауссовом кольце \gls{symb:auto:m2b33a423} на \gls{symb:auto:m7d9ffcd0} спинорных состояниях кластера задаёт все четыре параметра Вольфенштейна матрицы CKM и барионную асимметрию Вселенной:
+ \begin{equation}
+ \label{eq:floor2-ckm-gaussian-97}
+ \begin{aligned}
+ \lambda &= \frac{d}{N_\varphi}\!\left(1 - \frac{d-1}{d}\delta_{\mathrm{pack}}\right) = \frac{35}{156},\qquad
+ A = \frac{\geomNeighborTwelve - 2}{\geomNeighborTwelve} = \frac{5}{6},\\
+ \bar\rho + i\bar\eta &= \frac{d_{\mathrm{in}}(\square) + i\,\mathrm{mod\_bits}}{2N_\varphi} = \frac{4 + 9i}{26},\qquad
+ \eta_B = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{\vevHierarchySteps}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4.
+ \end{aligned}
+ \end{equation}
+\item \textbf{Целочисленные каналы слабых распадов (\gls{symb:auto:m4280ffd3}) без множителя \gls{symb:auto:m664d25d2}:}
+ релаксация возбуждённой осевой моды мюона (\gls{symb:auto:m960ae02d}) идёт через \gls{symb:auto:mdc275679} открытых каналов фазового кольца (\gls{symb:auto:md728d05a}), а \gls{symb:auto:beta}-распад нейтрона идёт через \gls{symb:auto:m4f6fbfb5} каналов амплитудного регистра (\gls{symb:auto:m4d794d68}) при аксиальном отношении:
+ \[
+ g_A \;=\; \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} \;=\; \frac{5}{4} + \frac{1}{39} \;=\; \frac{199}{156} \;\approx\; 1{,}27564.
+ \]
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Сводный вихревой атлас частиц, углов смешивания и каналов распада Стандартной модели на кубооктаэдре~\latGCKshort.}
+\label{tab:floor2-sm-vortex-atlas}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Объект СМ & Носитель на \latGCKshort & Формула ($\Mlayer\to\layerMacro$) & Модель & PDG \\
+\midrule
+Клики $x_0$ / $\mathcal{C}_{13}$ & Конус над $S_1=(12,24,8,0)$ & $(1,12,24,8)$ / $(13,36,32,8)$ & $\chi=1$ & $\chi=1$ \\
+Бозон Хиггса $m_H$ & Амплитуда $N_\varphi=13$ & $\caKappaGeom^2 v\sqrt{1+8\alpha_{\mathrm{fs}}/(\pi\caKappaGeom^2)}$ & $125{,}31\ \text{ГэВ}$ & $125{,}25\ \text{ГэВ}$ \\
+Угол $\sin^2\theta_W(M_Z)$ & $d=3$ оси в $N_\varphi=13$ & $3/13 + \alpha_{\mathrm{fs}}/16$ & $0{,}231225$ & $0{,}23122(4)$ \\
+Связь $\alpha_s(M_Z)$ & $\vevHierarchySteps=8$ граней $\triangle$ & Бегунок от $\alpha_s(v)=\frac{3}{2}r$ & $0{,}11788$ & $0{,}1179(9)$ \\
+Электрон $\massElectron$ & Ротор $B=0$ на $N_\varphi=13$ & $\alpha_{\mathrm{fs}}^2 m_H / 13$ & $0{,}5133\ \text{МэВ}$ & $0{,}5110\ \text{МэВ}$ \\
+$m_\mu/\massElectron,\ m_\tau/\massElectron$ & 3 оси $g\in\{0,1,2\}$ (сортировка амплитуд по возрастанию), $\delta_0=2/9$ & $(1+\caKappaGeom^{-1}\cos(2\pi g/3+2/9))^2$ & $206{,}77;\ 3477{,}5$ & $206{,}77;\ 3477{,}2$ \\
+Протон $m_p,\ \mu_p/\mu_N$ & Клика $K_3$ ($B=1$) & $\alpha_{\mathrm{fs}} m_H^{(\mathrm{bare})}(1+\frac{1}{24});\ \frac{67}{24}$ & $935{,}3\ \text{МэВ};\ +2{,}792$ & $938{,}3\ \text{МэВ};\ +2{,}793$ \\
+Нейтрон $\mu_n/\mu_N,\ g_A$ & $K_3$ ($Q=0$, $k=2$) & $-2+\frac{2}{24}=-\frac{23}{12};\ \frac{199}{156}$ & $-1{,}917;\ 1{,}2756$ & $-1{,}913;\ 1{,}2754$ \\
+Вершина CKM $(\bar\rho,\bar\eta,\gamma)$ & $\hat M=4^2+9^2=97$ на $26$ & $(4+9i)/26,\ \arctan(9/4)$ & $0{,}154;\ 0{,}346;\ 66{,}0^\circ$ & $0{,}159;\ 0{,}348;\ 65{,}4^\circ$ \\
+Углы PMNS $\sin^2\theta_{12,23,13}$ & $V=(1,4,7)$ в $13$ и $S_3=92$ & $4/13,\ 7/13,\ 2/92=1/46$ & $0{,}308;\ 0{,}538;\ 0{,}0217$ & $0{,}307;\ 0{,}546;\ 0{,}0220$ \\
+Распады $\tau_\mu,\ \tau_n$ & $N_{\mathrm{open}}=5988;\ 57{,}75$ & Сброс в $\mathbb{Z}_{512}$ без $\pi^3$ & $2{,}196\ \text{мкс};\ 875\ \text{с}$ & $2{,}197\ \text{мкс};\ 878{,}4\ \text{с}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+

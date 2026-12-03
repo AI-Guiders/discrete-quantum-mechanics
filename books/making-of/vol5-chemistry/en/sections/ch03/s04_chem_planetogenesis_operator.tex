@@ -1,0 +1,78 @@
+\section{Универсальный оператор планетогенеза, реакций дифференциации всех типов планетных ядер и межэтажного изоморфизма замкнутых оболочек}
+\label{sec:chem-planetogenesis-operator}
+
+Геохимическая дифференциация протопланетного диска и внутреннее расслоение всех типов планетных и субзвёздных тел (включая тела без биосферы: газовые гиганты, коричневые карлики, суперионные ледяные гиганты, азотно-карбонильные транснептуновые тела, карбидно-алмазные экзопланеты, сверхгорячие корундовые суперземли, хондритовые оливиновые тела, сульфидно-железные и силицидно-никелевые ядра, металлические железно-никелевые ядра с перовскитной мантией и радиогенным нагревателем динамо) подчиняются тому же операторному закону замыкания оболочек кубооктаэдра \gls{symb:O2_d}:
+
+\begin{theorem}[Планетогенез, реакции расслоения ядер и мантии и межэтажный изоморфизм]
+\label{thm:chem-planetogenesis-and-cross-floor-isomorphism}
+\lean{planetogenesis_all_planetary_cores_and_mantle_invariants_operator, cross_floor_shell_closure_isomorphism_operator, generative_periodic_table_feynman_core_limits_and_end_to_end_dna_genesis, superheavy_synthesis_recipes_and_uranium_shell_transfer_to_island_184, post_island_cavitated_hypernuclei_neutron_pasta_and_nonsingular_black_hole_core, gauss_green_compression_series_denominators_and_rational_bounds}
+Для любого \gls{symb:auto:m66ea2f7d} условие \gls{symb:auto:m7625813b} (\gls{symb:auto:m91a2b060}) эквивалентно системе следующих чисто операторных соотношений между оператором низших ядерных магических оболочек \gls{symb:auto:m0b6e45f9}, оператором высших ядерных магических оболочек \gls{symb:auto:mc9d60860}, оператором координационных сфер \gls{symb:auto:mb196f56f}, оператором заряда многоэлементного кластера \gls{symb:auto:mfd10e27d}, универсальным оператором замкнутых реакций дифференциации \gls{symb:auto:m810e18f0} и генеративным оператором бинарных пар \gls{symb:auto:m207890b1}:
+\begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
+\item \textbf{Водородно-гелиевые ядра газовых гигантов и литий-борный порог коричневых карликов:}
+ \[
+ \mathrm{zHeliumOp}(d) = \mathrm{nuclearMagicLowOp}\bigl(d,\mu_{\mathrm{vac}}(d)\bigr) = \mathrm{c0OverCSqOp}(d),\qquad
+ \mathrm{zHydrogenOp}(d) + \mathrm{zHeliumOp}(d) = d,
+ \]
+ \[
+ \mathrm{isClosedDifferentiationReactionOp}\bigl(d,\,[(1,\mathrm{zLithiumOp}(d)),(1,\mathrm{zBoronOp}(d))],\,[(1,\mathrm{zOxygenOp}(d))]\bigr) = \mathrm{true}.
+ \]
+\item \textbf{Суперионные ледяные ядра (\gls{symb:auto:ma75cb78a}) и криогенные азотно-карбонильные ядра (\gls{symb:auto:m6871c384}):}
+ \[
+ \mathrm{zMethaneIceOp}(d) = \mathrm{zAmmoniaIceOp}(d) = \mathrm{zWaterIceOp}(d) = \mathrm{zNeonOp}(d) = |N(d)| - \mathrm{c0OverCSqOp}(d),
+ \]
+ \[
+ \mathrm{zDinitrogenIceOp}(d) = \mathrm{zCarbonMonoxideIceOp}(d) = \mathrm{zSiliconOp}(d) = N_\varphi(d) + \mu_{\mathrm{vac}}(d).
+ \]
+\item \textbf{Карбидно-алмазные ядра экзопланет (\gls{symb:auto:mc1e23c60}), металлические железно-никелевые ядра (\gls{symb:auto:m6fa24e82}, \gls{symb:auto:m88d42054}) и тройное замыкание второй сферы (\gls{symb:auto:mbd37f9e3}):}
+ генеративный оператор \gls{symb:auto:m207890b1} и реакционный оператор \gls{symb:auto:mbb31f67a} автоматически выделяют замкнутые реакции расслоения ядра и мантии:
+ \begin{equation}
+ \label{eq:planetogenesis-reaction-identities}
+ \begin{aligned}
+ \mathrm{zSiliconCarbideCoreOp}(d) &= \mathrm{zCalciumOp}(d) = \mathrm{nuclearMagicLowOp}(d,d) = d_{\mathrm{in}}(\square)\cdot d_{\mathrm{out}}(E)(d),\\
+ \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSiliconOp}(d))]\bigr)
+ &= \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zAluminumOp}(d))]\bigr)
+ = \mathrm{zIronOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot N_\varphi(d),\\
+ \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zSiliconOp}(d))]\bigr)
+ &= \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSulfurOp}(d))]\bigr)
+ = \mathrm{zNickelOp}(d) = \mathrm{nuclearMagicHighOp}\bigl(d,d_{\mathrm{in}}(\square)\bigr),\\
+ \mathrm{zIronSulfideCoreOp}(d) &= \mathrm{zNickelSilicideCoreOp}(d) = \mathrm{zMagnesiteCarbonateMantleOp}(d)
+ = \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr).
+ \end{aligned}
+ \end{equation}
+\item \textbf{Тугоплавкие корундовые ядра (\gls{symb:auto:me5d5e4d3}), перовскитная мантия (\gls{symb:auto:m610c4e7c}), хондритовый оливин (\gls{symb:auto:m2d6cf750}) и радиогенный двигатель динамо (\gls{symb:auto:m432373fa}):}
+ \[
+ \mathrm{zPerovskiteMantleOp}(d) = \mathrm{zCorundumCoreOp}(d) = \mathrm{nuclearMagicHighOp}\bigl(d,d_{\mathrm{out}}(E)(d)\bigr),
+ \]
+ \[
+ \mathrm{zOlivineChondriteOp}(d) = \mathrm{zPerovskiteMantleOp}(d) + \mathrm{zCalciumOp}(d) = K_P(d) + |\square(d)|,
+ \]
+ \[
+ \mathrm{zUraniumOp}(d) = \mathrm{cuboctShellSizeOp}(d,d),\qquad
+ \mathrm{zLeadTerminalOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot\Delta\varphi_{\mathrm{disc}}(d),
+ \]
+ \[
+ \mathrm{nLeadTerminalOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot\mathrm{hBondDivisorOp}(d),\qquad
+ \mathrm{aLeadTerminalOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot |{\triangle}(d)|\cdot N_\varphi(d).
+ \]
+\item \textbf{Межэтажный изоморфизм замкнутых оболочек ДКМ:}
+ каждая каноническая оболочка кубооктаэдра \gls{symb:O2_d} связывает инварианты всех этажей единым операторным равенством:
+ \begin{itemize}[noitemsep]
+ \item оболочка \gls{symb:auto:m054ac5c2}: квадрат отношения скоростей \gls{symb:auto:mc8d48727} \gls{symb:auto:m21606782} шаг лестницы между неравенством Белла и границей Цирельсона \gls{symb:auto:mc97cd2d0} \gls{symb:auto:m21606782} число поляризаций гравитационной волны \gls{symb:auto:m10e4172c} \gls{symb:auto:m21606782} первое ядерное магическое замыкание \gls{symb:auto:m5661a6f0} \gls{symb:auto:m21606782} эйлерова характеристика альвеолярного пузырька \gls{symb:auto:mfa62fea8};
+ \item оболочка \gls{symb:auto:ma3286ffb}: число треугольных граней кубооктаэдра \gls{symb:auto:m21606782} квантовая граница Цирельсона \gls{symb:auto:mf62e3f50} \gls{symb:auto:m21606782} второе ядерное магическое замыкание \gls{symb:auto:m8ba74e2f} \gls{symb:auto:m21606782} размер нерасщеплённого Октета~I Румера;
+ \item оболочка \gls{symb:auto:m66c558dd}: сумма трёх орбит куба смещений \gls{symb:auto:mdc8947a6} \gls{symb:auto:m21606782} число экваториальных вихревых плакетов при \gls{symb:auto:m8ea0e3f6} \gls{symb:auto:m21606782} железное ядро планет \gls{symb:auto:m9a6906cc};
+ \item оболочка \gls{symb:auto:m03e0dac6}: квантовый порог дискретности \gls{symb:auto:m21606782} шаг донорной иммуноглобулиновой петли синапса \gls{symb:auto:m46da7a8d} \gls{symb:auto:m21606782} число делений и эйлерова характеристика кортикальной колонки мозга \gls{symb:auto:m5e3a02a3};
+ \item оболочка \gls{symb:auto:m99529e2a} (вторая сфера \gls{symb:auto:mce8d6ef2}): сульфидное ядро \gls{symb:auto:mecbd233e} \gls{symb:auto:m21606782} силицидное ядро \gls{symb:auto:m718222f2} \gls{symb:auto:m21606782} карбонат мантии \gls{symb:auto:me0cd4997} \gls{symb:auto:m21606782} удвоенное число смысловых классов кода \gls{symb:auto:m158a2273} \gls{symb:auto:m21606782} число нейронов кортикальной колонки \gls{symb:auto:m0d2ace53};
+ \item оболочка \gls{symb:auto:mdb378d57} (трёхсферный шар \gls{symb:auto:mc1550646}): вместимость нуклеосомной катушки хроматина \gls{symb:auto:m21606782} полное число синаптических контактов кортикальной колонки \gls{symb:auto:md0f1215e}.
+ \end{itemize}
+\item \textbf{Генеративный вывод периодов Маделунга, четырёх физических пределов таблицы Менделеева, рецептов синтеза \gls{symb:auto:mc501292b}, двухсферного сброса урана на \gls{symb:auto:mf158c4c7}, кавитированных гиперядер и ряда сферического сжатия по теореме Гаусса--Остроградского:}
+ \begin{itemize}[noitemsep]
+ \item кумулятивная сумма \gls{symb:auto:m68c85140} длин периодов \gls{symb:auto:m1b6ee262} порождает все замкнутые благородные газы (включая \gls{symb:auto:m56d6162f}), число элементов 8-го периода до точечного предела и строгая цепочка четырёх физических пределов равны:
+ \begin{align*}
+ \mathrm{period8RemainingElementsOp}(d) &= N_\varphi(d)+|\square(d)| \;=\; 2 + 14 + 3 \;=\; 19, \\
+ 82 < 92 < 114 < 118 < 120 &< 122 < 126 < 137 < 172 < 173 < 184;
+ \end{align*}
+ \item генератор \gls{symb:auto:ma9909d10} выделяет каналы синтеза \gls{symb:auto:mf4a88fb2} (\gls{symb:auto:m25cf044c}), \gls{symb:auto:m838698c4} и три канала для \gls{symb:auto:m5be40e59} (\gls{symb:auto:m13f29c56}, \gls{symb:auto:m61676b20}, \gls{symb:auto:m4ea4f907}), а в столкновении двух ядер урана (\gls{symb:auto:m56c6eca4}, \gls{symb:auto:m3d2877e1}) сброс двух внутренних нейтронных сфер \gls{symb:auto:md72a02e7} оставляет ровно \gls{symb:auto:mae28f6d6} нейтронов;
+ \item за порогом кавитации центрального узла \gls{symb:auto:m02f5d048} (\gls{symb:auto:m09252efb}) четвёртая сфера равна \gls{symb:auto:mab19ad8e}, предел первой сферы равен \gls{symb:auto:m3a95f396}, на противофазном потолке \gls{symb:auto:m6c3eaf76} гравитационный импеданс равен \gls{symb:auto:m111a43eb} с целым коэффициентом сжатия \gls{symb:auto:m51453c56}, а первые семь знаменателей ряда сферического сжатия по теореме Гаусса--Остроградского \gls{symb:auto:me1568f4b} равны \gls{symb:auto:m0c54450d}.
+ \end{itemize}
+\end{enumerate}
+\end{theorem}

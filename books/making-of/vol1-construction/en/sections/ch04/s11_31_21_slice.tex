@@ -1,0 +1,37 @@
+\section{Геометрическая связь объёмного носителя \gls{symb:auto:m42ba13be} и плоского среза \gls{symb:auto:m7d643fa8}}
+\label{sec:31-21-slice}
+
+Гранецентрированная кубическая решётка в трёхмерном пространстве \gls{symb:auto:m42ba13be} образуется плотнейшей упаковкой плоских треугольных слоёв чередования \gls{symb:auto:mffec8aaf} вдоль пространственных диагоналей куба \gls{symb:auto:m6d958c25} (\cref{sec:hex-slice,sec:fcc-choice}).
+Сечение решётки~\latGCKshort\ любой из четырёх октаэдрических плоскостей семейства \gls{symb:auto:m1778cd99} представляет собой правильную двумерную треугольную сетку центров с шестиугольными ячейками Вороного и координационным числом \gls{symb:auto:m8da189e3} (\cref{fig:carrier-slice-hex-layer,fig:carrier-slice-fcc-layer}).
+
+Сопоставление однотактового многоугольника в срезе \gls{symb:auto:m7d643fa8} и однотактового многогранника в объёме \gls{symb:auto:m42ba13be} выявляет точное различие их геометрических проекций (\cref{sec:two-c}):
+\begin{itemize}[noitemsep]
+\item в плоском гексагональном срезе \gls{symb:auto:m1778cd99} (\gls{symb:auto:m8da189e3}) каузальная оболочка одного такта есть правильный шестиугольник с отношением радиусов вписанной и описанной окружностей \gls{symb:auto:m5157c956} и весом связи \gls{symb:auto:m5d4e1a88};
+\item в полном трёхмерном объёме~\latGCKshort\ (\gls{symb:auto:m80e2886f}) каузальная оболочка одного такта есть кубооктаэдр с отношением радиусов вписанной и описанной сфер \gls{symb:auto:m9342f973} и весом связи \gls{symb:auto:m88d0e7d1}.
+\end{itemize}
+Фундаментальное соотношение скоростей \gls{symb:auto:ma929ccf9} определяется полным трёхмерным кубооктаэдром, тогда как коэффициент плоского среза \gls{symb:auto:m706b0945} управляет сжатием радиусов при переходе от трёхмерных тетраэдрических связей (\gls{symb:auto:m68269864}) к плоским гексагональным связям (\gls{symb:auto:m5156000d}) в срезе \gls{symb:auto:m1778cd99}.
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \CarrierHexRing{0.38}{0.65}
+ \filldraw[carrier object] (0,0) circle (2pt);
+\end{tikzpicture}
+ \caption{Гексагональный срез \gls{symb:auto:m7d643fa8} плоскости \gls{symb:auto:m1778cd99}: правильный шестиугольник с \gls{symb:auto:ma28b7af8} и \gls{symb:auto:mfacf4d30}.}
+ \label{fig:carrier-slice-hex-layer}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel]
+ \draw[carrier object] (0,0) circle (0.95);
+ \foreach \a in {0,72,...,288} {
+ \filldraw[carrier object, carrier fill] ({0.95*cos(\a)},{0.95*sin(\a)}) circle (2pt);
+ }
+ \filldraw[carrier object] (0,0) circle (2.5pt);
+ \draw[carrier muted, dashed, line width=0.7pt] (-1.15,-0.55) -- (1.15,0.55);
+ \node[anchor=south west, font=\scriptsize, carrier muted] at (-1.0,0.45) {$\{111\}$};
+\end{tikzpicture}
+ \caption{Трёхмерный носитель \gls{symb:auto:m42ba13be} \latGCKshort\ и положение среза \gls{symb:auto:m1778cd99} внутри кубооктаэдра: \gls{symb:auto:me6bdce7c}, \gls{symb:auto:m19658ff0}.}
+ \label{fig:carrier-slice-fcc-layer}
+\end{figure}

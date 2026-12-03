@@ -30,7 +30,7 @@ def build_volume_pdf(book: BookVolume, env: dict[str, str], force: bool = False)
     main_tex_file = src_dir / book.main_tex
 
     latest_src_mtime = max(
-        [p.stat().st_mtime for p in chapter_dir.glob("*.tex")]
+        [p.stat().st_mtime for p in chapter_dir.rglob("*.tex")]
         + [preamble_file.stat().st_mtime, main_tex_file.stat().st_mtime]
     )
     if (

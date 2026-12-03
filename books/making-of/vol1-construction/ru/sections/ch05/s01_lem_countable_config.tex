@@ -1,0 +1,116 @@
+\section{От постулата к теореме}
+
+Ранний постулат «решётка существует'' снят.
+При абсолютных условиях (гл.~\ref{ch:axioms}) и геометрии носителя (гл.~\ref{ch:carrier})
+дискретность~\gls{symb:Lambda}, шаг~\gls{symb:a} и такт~\gls{symb:dt} \emph{выводятся}.
+
+\begin{lemma}[Счётное пространство финитных конфигураций над вакуумным фоном]
+\label{lem:countable-config}
+В постановке поля и нормы (\cref{def:field-a3}) на любом конечном каузальном пузыре (или конечном торе \gls{symb:auto:m9ec5efeb} из \gls{symb:auto:m4ece19da} узлов) пространство микросостояний \gls{symb:auto:mb5a1cd58} с конечным алфавитом~\gls{symb:auto:m6dcd4ce2} конечно (\gls{symb:auto:m3b6bbd3c}), пространство всех финитных возмущений вакуумного фона \gls{symb:auto:medaeea24} счётно, а эволюция \gls{symb:auto:mc93e42b3} --- биекция.
+\end{lemma}
+
+\begin{proof}
+\pusing{определения поля (\cref{def:field-a3}) и бюджета (\cref{sec:bit-budget})}
+на каждом узле~\gls{symb:auto:m11f6ad8e} состояние принадлежит конечному алфавиту~\gls{symb:auto:m6dcd4ce2} мощности \gls{symb:auto:m57efaacc}.
+\phence на конечном объёме \gls{symb:auto:m9ec5efeb} из \gls{symb:Nscale} узлов множество конфигураций конечно (\gls{symb:auto:m8a3f3053}), а счётное объединение конечных множеств \gls{symb:auto:medaeea24} по всем конечным радиусам каузального пузыря счётно (тогда как полное бесконечное произведение \gls{symb:auto:m8d7b356b} без ограничения конечной энергии над фоном имеет мощность континуума~\gls{symb:auto:m7a323702}).
+\pfrom{сохранения нормы и обратимости шага (\Axref{ax:A13})}
+\gls{symb:auto:m54fd1711} имеет явный локальный обратный оператор \gls{symb:auto:m975dd5c3} и задаёт биекцию (перестановку) на~\gls{symb:auto:m0d773644} и на~\gls{symb:auto:m7c605e83}.
+\end{proof}
+
+\begin{lemma}[\latGCKshort: носитель и элементарная шкала]
+\label{lem:fcc-scale}
+Носитель --- \latGCK\ \gls{symb:Lambda} с \gls{symb:auto:ma1bc3771} (\cref{thm:fcc-choice,def:packing-types}).
+Шаг~\gls{symb:a} и такт~\gls{symb:dt} однозначно задаются однотактовым телом на \latGCKshort\ (\cref{sec:fcc-kappa});
+\gls{symb:Vp} --- узел решётки (регистр поля и нормы (\cref{def:field-a3})).
+\end{lemma}
+
+\begin{proof}
+\pfrom{теоремы~\ref{thm:fcc-choice}}
+\[
+ \carrierLattice\ \text{--- \latGCK},\qquad |N(x)|=12.
+\]
+
+\smallskip
+\emph{Шаг~\gls{symb:a}.}
+\pusing{геометрии однотактового тела (\cref{sec:fcc-kappa})}
+пусть \gls{symb:auto:m69a1188b} --- ребро кубооктаэдра.
+\pfollows
+объём ячейки Вороного
+\[
+ v_{\hv}=\frac{a^3}{\sqrt{2}}=\frac{\caStepSpace^3}{\sqrt{2}},
+\]
+минимальный регистр при плотнейшей упаковке.
+
+\smallskip
+\emph{Шаг~\gls{symb:dt}.}
+Тот же раздел задаёт \gls{symb:auto:m0295684e} и
+\gls{symb:auto:m72c98599}.
+\pfrom{планковской идентификации (\cref{def:si-bridge}) при \gls{symb:auto:m9948353d}}
+\begin{align}
+ \htick &= \caKappaGeom\,t_P, \\
+ \caSignalSpeed &= \sqrt{2}\,\speedC.
+\end{align}
+
+\smallskip
+\emph{Ячейка~\gls{symb:Vp}.}
+\puseref{определения поля и нормы}{def:field-a3}
+получаем: \gls{symb:Vp} --- узел \latGCKshort\ (регистр~\gls{symb:auto:m395df8f7}); \gls{symb:auto:m5cf70d6f} --- объём Вороного (\gls{symb:auto:m5dfb513f} при \gls{symb:auto:me9ae47b1}).
+\end{proof}
+
+\begin{lemma}[Атомность регистра]
+\label{lem:register-atom}
+Элементарная ячейка~\gls{symb:Vp} не дробится
+на под-решётку с шагом \gls{symb:auto:m02e3a2bf} без смены алфавита и закона~\gls{symb:auto:m54fd1711}.
+\end{lemma}
+
+\begin{proof}
+\pfrom{запрета двух совпадающих спиноров в одном~\gls{symb:Vp}}
+регистр на узле атомарен.
+\pusing{минимального фазового шага \gls{symb:auto:mce962b29}}
+\begin{align}
+ \ladderAction &= \frac{\planckHbar}{2}, \\
+ \ladderMomentum &= \frac{\planckHbar}{2\caStepSpace}.
+\end{align}
+Топологический заряд \gls{symb:auto:m3d000ca5} и полюс привязаны к границе одной ячейки~\gls{symb:Vp};
+размазывание полюса по подузлам разнесло бы \gls{symb:auto:md1854cae}.
+Потолок плотности и \gls{symb:auto:m3d9d4f71} фиксируют бюджет~\gls{symb:auto:m08e4705c} на регистр.
+\phence формальное дробление~\gls{symb:Vp} потребовало бы нескольких независимых алфавитов на месте одного узла \latGCKshort, то есть другого закона~\gls{symb:auto:m54fd1711}.
+\end{proof}
+
+\begin{theorem}[Дискретность и минимальная ячейка \gls{symb:Vp}]
+\label{thm:discreteness}
+Пусть \gls{symb:auto:m54fd1711} --- допустимый локальный закон на~\gls{symb:Mlayer},
+удовлетворяющий абсолютным условиям~\cref{ch:axioms} на геометрии \latGCKgen~\cref{ch:carrier}.
+Тогда:
+\begin{enumerate}[label=(\roman*)]
+\item \gls{symb:auto:m54fd1711} --- дискретная динамика на~\gls{symb:Lambda};
+\item существуют счётный носитель~\latGCK\ \gls{symb:Lambda}, элементарная ячейка~\gls{symb:Vp}, шаг~\gls{symb:a} и такт~\gls{symb:dt};
+\item дробление регистра «ниже~\gls{symb:a}'' меняет алфавит: под-решётка несёт другой закон.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{(i).}
+Предположим, \gls{symb:auto:m54fd1711} --- «поле на континууме'': \gls{symb:auto:ma3c3b8ab} при \gls{symb:auto:m658c2b1f} с несчётными степенями свободы в точке.
+\pfrom{леммы~\ref{lem:countable-config}}
+допустимый закон действует на счётном \gls{symb:auto:calC} с конечным алфавитом на узле.
+Биективная эволюция на \gls{symb:auto:calC} не воспроизводит континуальный поток на~\gls{symb:auto:Rthree}.
+\phence \gls{symb:auto:m54fd1711} --- дискретная динамика на~\gls{symb:Lambda}.
+
+\smallskip
+\emph{(ii).}
+\pfrom{теоремы~\ref{thm:fcc-choice} и леммы~\ref{lem:fcc-scale}}
+существуют \latGCK\ \gls{symb:Lambda}, \gls{symb:auto:maf0f1eaf}, шаг \gls{symb:a}, такт \gls{symb:dt} и ячейка~\gls{symb:Vp}.
+
+\smallskip
+\emph{(iii).}
+Если подрешётка с \gls{symb:auto:m02e3a2bf} несла тот же~\gls{symb:auto:m54fd1711}, на узле \latGCKshort\ было бы несколько регистров с общим топологическим зарядом.
+\pfrom{леммы~\ref{lem:register-atom}}
+это запрещено: заряд и полюс привязаны к одной~\gls{symb:Vp}, бюджет не делится без смены алфавита.
+\end{proof}
+
+\begin{corollary}[Дискретность как следствие]
+\label{cor:discreteness}
+Дискретность микроуровня есть содержание теоремы~\ref{thm:discreteness}.
+\end{corollary}
+

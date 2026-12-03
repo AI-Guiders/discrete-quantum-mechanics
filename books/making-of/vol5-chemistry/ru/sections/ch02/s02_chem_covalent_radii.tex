@@ -1,0 +1,64 @@
+\section{Линейный закон ковалентных радиусов второго периода и длина пептидной связи}
+\label{sec:chem-covalent-radii}
+
+Ковалентный радиус атома водорода (половина равновесной длины связи молекулы~\gls{symb:auto:m77efdebe}) равен проекции боровского радиуса на вписанную сферу кубооктаэдра:
+\[
+ r_{\mathrm{cov}}(\text{H}) = \frac{1}{2} R_e(\text{H}_2) = \caKappaGeom\,a_0 \approx 0{,}3742\ \text{\normalfont\AA}
+ \qquad\bigl(\text{справочник: }0{,}371\ \text{\normalfont\AA}\bigr).
+\]
+На второй оболочке (\gls{symb:auto:m2091fb29}, \gls{symb:auto:m87b0057f}) каждый добавленный протон ядра (\gls{symb:auto:m329d394a}) стягивает спиновую пару (\gls{symb:auto:m88fd452b}, множитель~2) по \gls{symb:auto:mef9c8bcd} узлам одетого кластера ровно на долю \gls{symb:auto:mb5f313d5} от тройного шага \gls{symb:auto:m5fa8cffd}:
+\begin{equation}
+\label{eq:chem-covalent-radius-law}
+ r_{\mathrm{cov}}(Z)
+ = \left(d - \frac{2Z}{N_\varphi}\right)\caKappaGeom\,a_0
+ = \frac{39 - 2Z}{13}\,\caKappaGeom\,a_0,
+ \qquad Z\in\{4,5,6,7,8,9\}.
+\end{equation}
+Формула~\eqref{eq:chem-covalent-radius-law} без единого подгоняемого параметра воспроизводит ковалентные радиусы всех нещелочных элементов второго периода с точностью лучше~1\%:
+\begin{itemize}[noitemsep]
+\item \gls{symb:auto:m10d78783}: \gls{symb:auto:m1779c381} (справочник: \gls{symb:auto:m1d527664}, откл.\ -0,86\%);
+\item \gls{symb:auto:mfc26f545}: \gls{symb:auto:m6bbcd1e5} (справочник: \gls{symb:auto:m0555d6e0}, откл.\ -0,63\%);
+\item \gls{symb:auto:m395f2b83}: \gls{symb:auto:mcd111140} (справочник: \gls{symb:auto:m0b9ad3ce}, откл.\ +0,93\%);
+\item \gls{symb:auto:m7e726b65}: \gls{symb:auto:m51630b11} (справочник: \gls{symb:auto:m4dbb7817}, откл.\ +0,64\%);
+\item \gls{symb:auto:m6cdeb965}: \gls{symb:auto:md76a2668} (справочник: \gls{symb:auto:m9f49598b}, откл.\ +0,31\%);
+\item \gls{symb:auto:md46a9cad}: \gls{symb:auto:m245a3ec4} (справочник: \gls{symb:auto:m2d58a911}, откл.\ +0,74\%).
+\end{itemize}
+Особую роль в биохимии играет сумма ковалентных радиусов углерода (\gls{symb:auto:m682778eb}) и азота (\gls{symb:auto:m41154794}) --- длина одинарной связи~\gls{symb:auto:m3b3f6788} белкового остова:
+\[
+ R(\text{C--N})
+ = r_{\mathrm{cov}}(6) + r_{\mathrm{cov}}(7)
+ = \frac{27 + 25}{13}\,\caKappaGeom\,a_0
+ = 4\caKappaGeom\,a_0
+ = 2 R_e(\text{H}_2)
+ \approx 1{,}497\ \text{\normalfont\AA}
+\]
+(эксперимент: \gls{symb:auto:m84b02da9}),
+где кластерный знаменатель \gls{symb:auto:m7cfdb483} сокращается \emph{нацело} (\gls{symb:auto:m3fc193c6}), делая шаг \gls{symb:auto:m3b3f6788} белковой цепи строго соизмеримым с решёткой водорода (\gls{symb:auto:m87d7560d})!
+
+\subsection{Кратные связи (\gls{symb:auto:mebd521d8}) через проекцию гексагонального среза \gls{symb:auto:m8126ab2f} и пептидное пептидное звено модели Л.~Полинга и Р.~Кори}
+\label{sec:chem-multiple-bonds}
+
+При переходе атома второго периода из трёхмерного тетраэдрического канала \gls{symb:auto:m68269864} (\gls{symb:auto:mc5b25dae}) в плоский гексагональный срез \gls{symb:auto:m1778cd99} (\gls{symb:auto:m5156000d}, порядок связи \gls{symb:auto:m90f50c69}) или вдоль одномерного ребра (\gls{symb:auto:me8c5e5be}, порядок связи \gls{symb:auto:m023afe2b}) его ковалентный радиус сжимается множителем вписанной окружности гексагонального среза \gls{symb:auto:ma28b7af8} (\bcref{ch:carrier}, причём \gls{symb:auto:m82c98df3}):
+\begin{equation}
+\label{eq:chem-multiple-bond-radius}
+ r_{\mathrm{cov}}^{(b)}(Z) = \caKappaGeom_{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
+ \qquad b\in\bigl\{1,\ \tfrac{3}{2},\ 2,\ 3\bigr\}.
+\end{equation}
+Из~\eqref{eq:chem-multiple-bond-radius} без подгоняемых параметров следуют длины двойных и тройных связей и всех трёх связей плоского \emph{trans}-пептидного звена \gls{symb:auto:m6804c01a} в срезе \gls{symb:auto:m1778cd99} (при резонансном порядке \gls{symb:auto:m7d75f939} на атоме азота):
+\begin{itemize}[noitemsep]
+\item \textbf{Двойная связь \gls{symb:auto:m96f77fb9}, карбонильная связь \gls{symb:auto:mcc81f03b} и тройная связь \gls{symb:auto:m70140b74}:}
+ \begin{align*}
+ R(\text{C=C}) &= 2\,\caKappaGeom_{\mathrm{hex}}\,r_{\mathrm{cov}}^{(1)}(\text{C}) \;\approx\; 1{,}346\ \text{\normalfont\AA} \quad (\text{NIST: } 1{,}339\ \text{\normalfont\AA},\ +0{,}53\%), \\
+ R(\text{C=O}) &= \caKappaGeom_{\mathrm{hex}}\bigl(r_{\mathrm{cov}}^{(1)}(\text{C}) + r_{\mathrm{cov}}^{(1)}(\text{O})\bigr) \;\approx\; 1{,}246\ \text{\normalfont\AA} \quad (\text{NIST: } 1{,}235\ \text{\normalfont\AA},\ +0{,}92\%), \\
+ R(\text{N}\equiv\text{N}) &= 2\,\caKappaGeom_{\mathrm{hex}}^2\,r_{\mathrm{cov}}^{(1)}(\text{N}) \;=\; \frac{2d}{d_{\mathrm{in}}(\square)}\,r_{\mathrm{cov}}^{(1)}(\text{N}) \;\approx\; 1{,}079\ \text{\normalfont\AA} \quad (\text{NIST: } 1{,}098\ \text{\normalfont\AA},\ -1{,}67\%);
+ \end{align*}
+\item \textbf{Три связи пептидного пептидного звена модели Л.~Полинга и Р.~Кори:}
+ \begin{align*}
+ R(\text{C}_\alpha\text{--C}') &= (1+\caKappaGeom_{\mathrm{hex}})\,r_{\mathrm{cov}}^{(1)}(\text{C}) \;\approx\; 1{,}450\ \text{\normalfont\AA} \quad (\text{рентген: } 1{,}45\text{--}1{,}51\ \text{\normalfont\AA}), \\
+ R(\text{C}'\text{--N}) &= \caKappaGeom_{\mathrm{hex}}\,r_{\mathrm{cov}}^{(1)}(\text{C}) + \frac{1+\caKappaGeom_{\mathrm{hex}}}{2}\,r_{\mathrm{cov}}^{(1)}(\text{N}) \;\approx\; 1{,}344\ \text{\normalfont\AA} \quad (\text{рентген: } 1{,}330\ \text{\normalfont\AA},\ +1{,}08\%), \\
+ R(\text{N--C}_\alpha) &= r_{\mathrm{cov}}^{(1)}(\text{C}) + \frac{1+\caKappaGeom_{\mathrm{hex}}}{2}\,r_{\mathrm{cov}}^{(1)}(\text{N}) \;\approx\; 1{,}449\ \text{\normalfont\AA} \quad (\text{рентген: } 1{,}455\ \text{\normalfont\AA},\ -0{,}44\%);
+ \end{align*}
+\item \textbf{Виртуальный шаг \gls{symb:auto:mf58258c9} в \emph{trans}-пептидной плоскости \gls{symb:auto:m1778cd99} (\gls{symb:auto:m54a57cdc}):}
+ \gls{symb:auto:m0658b9b9} (рентгеноструктурные параметры Л.~Полинга и Р.~Кори: \gls{symb:auto:me43389ac}, откл.\ -1,16\%).
+\end{itemize}
+

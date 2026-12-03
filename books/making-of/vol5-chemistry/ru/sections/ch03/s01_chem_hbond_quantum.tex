@@ -1,0 +1,151 @@
+\section{Изоэнергетический резонанс кислорода и водорода и квант водородной связи}
+\label{sec:chem-hbond-quantum}
+
+Из \cref{tab:chem-ie-z1-10} следует фундаментальный факт:
+кислород (\gls{symb:auto:m9777eff0}) --- единственный элемент таблицы Менделеева, у которого за счёт экранирования шестью гранями канала~\gls{symb:auto:md22be66d} (\gls{symb:auto:mdabd3106}, \gls{symb:auto:m89ec0817}) первый потенциал ионизации в точности совпадает с энергией Ридберга атома водорода:
+\[
+ IE_1(\text{O}) = IE_1(\text{H}) = BE_H \approx 13{,}61\ \mathrm{эВ}\qquad\bigl(\text{совпадение NIST с точностью }9\times 10^{-4}\bigr).
+\]
+Вследствие этого равенства протон~\gls{symb:auto:me6657d1f} между донорным и акцепторным атомами второго периода (\gls{symb:auto:m8b0cf0c4}, \gls{symb:auto:m2f8c7731}, \gls{symb:auto:m22684a76}) образует резонансный мост между первой (\gls{symb:auto:mbffe2afa}, ковалентное плечо \gls{symb:auto:m8dd381f8}) и второй (\gls{symb:auto:me5eb05bb}, водородное плечо \gls{symb:auto:mdb95087c}) координационными сферами с полной длиной моста
+\[
+ R(\text{O}\cdots\text{O}) = (1 + 2)\,R(\text{O--H}) = d\cdot R(\text{O--H}) \approx 2{,}88\ \text{\normalfont\AA}
+ \qquad\bigl(\text{в димере воды и ДНК: }2{,}80\text{--}2{,}90\ \text{\normalfont\AA}\bigr).
+\]
+Энергия одной водородной связи равна доле одной спиновой пары Паули (\gls{symb:auto:m1ae73982} пар на второй координационной сфере \gls{symb:auto:m2f429daa}) от ковалентного кванта \gls{symb:auto:m191422de}, причём водородный делитель удовлетворяет четырёхстороннему тождеству констант ДКМ:
+\[
+ N_{\mathrm{HB}}
+:= d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)
+ = \frac{1-\caKappaGeom^6}{\caKappaGeom^6}\,\lfloor\caBitBudget\rfloor
+ = \vevHierarchySteps^2 - 1
+ = 2^{\mathrm{frac\_bits}} - 1
+ = z_{\min}^{-1} - 1,
+\]
+откуда без единого голого числа:
+\begin{equation}
+\label{eq:chem-hbond-quantum}
+ E_{\mathrm{HB}}
+ = \frac{D_0(\text{H}_2)}{\caKappaGeom^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
+ \approx 0{,}2160\ \mathrm{эВ}
+ \approx 20{,}84\ \SiFrac{кДж}{моль}
+\end{equation}
+(что отличается от минимального амплитудного шага ячейки \gls{symb:auto:m5084bef8} ровно на 1 квант из \gls{symb:auto:mf165593e}, при эксперименте для жидкой воды и дуплекса ДНК \gls{symb:auto:m119e95f6}).
+В силу того, что \gls{symb:auto:m60306e97} (\gls{symb:auto:me491802e}), одиночная водородная связь устойчива против теплового дрожания при~\gls{symb:auto:m81fa459b}, но обратимо переключается ферментом без разрушения ковалентного остова (\gls{symb:auto:mad2c1f17}).
+
+\subsection{Фазовые переходы воды (\gls{symb:auto:mf971d75a}) и сверхпроводящая щель из \gls{symb:auto:m4c4489bc} и мягкой грани \gls{symb:auto:m31a8fe6e}}
+\label{subsec:chem-water-phases-bcs}
+
+В жидкой воде и кристаллическом льду~\gls{symb:auto:m7c4483d9} каждая молекула~\gls{symb:auto:mf971d75a} образует 4 тетраэдрических водородных связи (по \gls{symb:auto:m870de6ee} связи в расчёте на одну молекулу).
+Отсюда без подгоночных коэффициентов следуют все термодинамические точки фазовых переходов воды и универсальное отношение сверхпроводящей щели:
+\begin{enumerate}[noitemsep]
+\item \textbf{Теплота парообразования и плавления воды:}
+ полный разрыв обеих связей на молекулу при испарении даёт \gls{symb:auto:m6b1b3398} (эксперимент: \gls{symb:auto:m73e350b4} при~\gls{symb:auto:m1821749c} и \gls{symb:auto:m0bd0123c} при~\gls{symb:auto:mbaf800ba}), а при плавлении льда~\gls{symb:auto:m7c4483d9} разрывается ровно доля \gls{symb:auto:m77897bbe} связей мягкой грани кубооктаэдра:
+ \[
+ \Delta H_{\mathrm{fus}}(\text{H}_2\text{O}) = \frac{d-1}{d_{\mathrm{soft}}}\,N_A E_{\mathrm{HB}} = \frac{2}{7}\,N_A E_{\mathrm{HB}} \approx 5{,}954\ \SiFrac{кДж}{моль}
+ \]
+ (эксперимент: \gls{symb:auto:m72b32cc5}, откл.\ -0,92\%).
+\item \textbf{Точки плавления, кипения и критическая точка воды (\gls{symb:auto:meebe1696}):}
+ \begin{align*}
+ T_{\mathrm{melt}} &= \frac{T_{\mathrm{HB}}}{\lfloor\caBitBudget\rfloor} = \frac{T_{\mathrm{HB}}}{9} \approx 278{,}5\ \mathrm{К}\ (273{,}15\ \mathrm{К}),\\
+ T_{\mathrm{boil}} &= \frac{d_{\mathrm{in}}(\square)}{d^3}\,T_{\mathrm{HB}} = \frac{4}{27}\,T_{\mathrm{HB}} \approx 371{,}3\ \mathrm{К}\ (373{,}15\ \mathrm{К}),\\
+ T_{\mathrm{crit}} &= \frac{\vevHierarchySteps}{d_{\mathrm{in}}(\square)\vevHierarchySteps-1}\,T_{\mathrm{HB}} = \frac{8}{31}\,T_{\mathrm{HB}} \approx 646{,}7\ \mathrm{К}\ (647{,}1\ \mathrm{К}).
+ \end{align*}
+\item \textbf{Универсальное отношение сверхпроводящей щели Купера--БКШ на мягкой грани \gls{symb:auto:m31a8fe6e}:}
+ при фононном спаривании электронов со спиновым вырождением~2 на мягкой грани кубооктаэдра \gls{symb:auto:m31a8fe6e} отношение удвоенной щели к критической температуре равно
+ \[
+ \frac{2\Delta_0}{k_{\mathrm{B}}T_c} = \frac{d_{\mathrm{soft}}}{2}\frac{\hat M}{\hat M - 1} = \frac{7}{2}\cdot\frac{97}{96} \approx 3{,}536\qquad\bigl(\text{предел БКШ: }3{,}528,\ \text{откл. }+0{,}24\%\bigr).
+ \]
+\end{enumerate}
+
+\begin{theorem}[Условия самовоспроизводящегося автомата и три температурных окна биосфер]
+\label{thm:chem-three-thermal-windows}
+На решётке~\latGCKshort\ локализованный самовоспроизводящийся автомат с линейной памятью и \gls{symb:auto:m6c69dc5b}-укладкой на шаг существует в среде с температурой~\gls{symb:Ttemp} тогда и только тогда, когда в этой среде реализована пара энергетических шкал \gls{symb:auto:m7d4dd99e}, удовлетворяющая трём инвариантным условиям кубооктаэдра:
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Двухуровневая иерархия по координационному числу кубооктаэдра:}
+ отношение энергии связи жёсткого информационного хребта~\gls{symb:auto:mf478b2f4} (сохраняющего линейную последовательность символов против теплового разрыва) к энергии обратимого мягкого замка \gls{symb:auto:mf18c31fc}-укладки~\gls{symb:auto:m79037a48} не меньше полного координационного числа первой сферы кубооктаэдра:
+ \begin{equation}
+ \label{eq:chem-hard-soft-hierarchy-12}
+ \frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \;\ge\; \geomNeighborTwelve = 12.
+ \end{equation}
+\item \textbf{Универсальное фазовое окно подвижности мягких замков:}
+ безразмерное отношение тепловой энергии среды \gls{symb:auto:m05fe2f8a} к кванту мягкого замка~\gls{symb:auto:m79037a48} лежит между порогом вымерзания в неподвижный кристалл \gls{symb:auto:m48b83d79} и порогом теплового срыва в неупорядоченный газ \gls{symb:auto:maebd125d}:
+ \begin{equation}
+ \label{eq:chem-universal-mobility-window}
+ \frac{1}{\lfloor\caBitBudget\rfloor} = \frac{1}{9}
+ \;\le\; \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}}
+ \;\le\; \frac{d_{\mathrm{in}}(\square)}{d^3} = \frac{4}{27}.
+ \end{equation}
+\item \textbf{Наследование трёх квантов \gls{symb:auto:m3217cbdc} из фазовых переходов кубооктаэдра:}
+ на молекулярном этаже (\gls{symb:auto:m89084abf}) допустимые кванты мягкого замка \gls{symb:auto:m3217cbdc} (\gls{symb:auto:mfe0e9c0a}) не вводятся как внешние параметры, а совпадают с тремя уже выведенными в п.~1 константами фазовых переходов тетраэдрической сетки (\texttt{fus\_in\_ehb\_quanta}\gls{symb:auto:mcbb1b8c0}, одиночным квантом \gls{symb:auto:mb3b098e9} и \texttt{vap\_in\_ehb\_quanta}\gls{symb:auto:m4988bac2} в модуле \texttt{m\_chemistry.py}):
+ \begin{equation}
+ \label{eq:chem-three-soft-quanta-ladder}
+ E_{\mathrm{soft}}^{(m)} \in \left\{
+ \frac{d-1}{d_{\mathrm{soft}}}\,E_{\mathrm{HB}},\quad
+ 1\cdot E_{\mathrm{HB}},\quad
+ (d-1)\,E_{\mathrm{HB}}
+ \right\}
+ = \left\{\frac{2}{7},\ 1,\ 2\right\}E_{\mathrm{HB}}.
+ \end{equation}
+\end{enumerate}
+Подстановка лестницы~\eqref{eq:chem-three-soft-quanta-ladder} в универсальное окно~\eqref{eq:chem-universal-mobility-window} при \gls{symb:auto:mf3e9fa89} и проверка барьера~\eqref{eq:chem-hard-soft-hierarchy-12} однозначно определяют три дискретных температурных окна планетарных биосфер:
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Ступень \gls{symb:auto:mb1c1f8c1} (криогенное окно мягкой грани, \gls{symb:auto:m9c01fbbb}):}
+ \[
+ T^{(-1)} \in \left[\frac{2}{63},\,\frac{8}{189}\right]T_{\mathrm{HB}}
+ = \mathbf{[79{,}6\ \mathrm{К},\ 106{,}1\ \mathrm{К}]}
+ \qquad\bigl(\text{углеводородные моря Титана: }90\text{--}94\ \mathrm{К}\bigr).
+ \]
+ Порог жёсткого хребта~\eqref{eq:chem-hard-soft-hierarchy-12} здесь равен \gls{symb:auto:m3d3ece6b} (\gls{symb:auto:m4cd6cac8}), благодаря чему вымерзшие водородные мосты и ковалентные азот-углеродные цепи (азотосомы/полиазины) работают как неразрушимый жёсткий скелет памяти, а конформационно-дипольное переключение идёт на кванте мягкой грани \gls{symb:auto:mda4bc807} (при этом полярный аммиачный режим при \gls{symb:auto:m18c21900} с \gls{symb:auto:m439b5fd4} остаётся промежуточной внерезонансной зоной).
+\item \textbf{Ступень \gls{symb:auto:m35e72e57} (водное окно основного резонанса, \gls{symb:auto:m7c87ec9c}):}
+ \[
+ T^{(0)} \in \left[\frac{1}{9},\,\frac{4}{27}\right]T_{\mathrm{HB}}
+ = \mathbf{[278{,}5\ \mathrm{К},\ 371{,}3\ \mathrm{К}]}
+ \qquad\bigl(\text{Земля и водные экзопланеты: }273\text{--}373\ \mathrm{К}\bigr).
+ \]
+ Барьер иерархии \gls{symb:auto:me060a20a} (\gls{symb:auto:m3011b40d}) с запасом выполняется для ковалентного пептидно-нуклеинового хребта \gls{symb:auto:m3b3f6788} (\gls{symb:auto:mce86e6a3}, \gls{symb:auto:m5d3d3056}, в амидном резонансе до \gls{symb:auto:m72348998}).
+\item \textbf{Ступень \gls{symb:auto:mb1e835e5} (высокотемпературное безводное окно, \gls{symb:auto:me52ab0bd}):}
+ \[
+ T^{(+1)} \in \left[\frac{2}{9},\,\frac{8}{27}\right]T_{\mathrm{HB}}
+ = \mathbf{[556{,}9\ \mathrm{К},\ 742{,}6\ \mathrm{К}]}
+ \quad\bigl(\text{Венера, }737\ \mathrm{К}\text{; супервенеры}\bigr).
+ \]
+ На верхней ступени условие иерархии~\eqref{eq:chem-hard-soft-hierarchy-12} требует для жёсткого информационного хребта энергии связи
+ \[
+ E_{\mathrm{hard}} \;\ge\; 12\,E_{\mathrm{soft}}^{(+1)} = 24\,E_{\mathrm{HB}} \approx 5{,}18\ \mathrm{эВ} \approx 500{,}1\ \SiFrac{кДж}{моль},
+ \]
+ чтобы исключить тепловой разрыв памяти при \gls{symb:auto:m6bf07fa5}. Одинарные \gls{symb:auto:sigma}-связи \gls{symb:auto:m54367774} (\gls{symb:auto:m4e2760b8}) лежат ниже этого порога, тогда как \gls{symb:auto:pi}-сопряжённые ароматические цепи и кольца \gls{symb:auto:mfc9dfdc7} (боразин / \gls{symb:auto:m6a0315cf}) и бороксольные полимеры \gls{symb:auto:m0ece91c6} (\gls{symb:auto:m3213402a}, энергия связи \gls{symb:auto:m3acccaed}) проходят барьер \gls{symb:auto:m6a30bab8} с запасом, делая \gls{symb:auto:pi}-сопряжённый боро-кислородно-азотный каркас необходимым и единственным геометрически соизмеримым носителем высокотемпературной жизни.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Астрофизические биосигнатуры трёх окон и реперные частоты SETI]
+\label{cor:chem-biosignatures-seti}
+Из \cref{cor:chem-diophantine-backbones-planets,thm:chem-three-thermal-windows} следуют три наблюдательных критерия для спектроскопии экзопланет и программ поиска внеземных сигналов (SETI):
+\begin{enumerate}[leftmargin=*,noitemsep]
+\item \textbf{Решёточные шаги фотонов \gls{symb:auto:me18b101c} без~\gls{symb:auto:pi} на \gls{symb:Mlayer}-слое и ИК-реперы в \gls{symb:Ttemp}-проекции:}
+ поскольку на решётке~\latGCKshort\ энергия Ридберга равна \gls{symb:auto:mca23ee7a}, приведённый (радиальный) шаг фотона Ридберга \gls{symb:auto:m4655619c} и трёх фотонов мягких замков \gls{symb:auto:md08c742f} выражается через боровский радиус~\gls{symb:auto:md430d2a7} и чисто алгебраическую постоянную~\gls{symb:auto:alphaFs} \emph{вообще без участия~\gls{symb:auto:pi}}:
+ \[
+ \frac{\bar\lambda_{\mathrm{Ly}}}{a_0} = \frac{d-1}{\alpha_{\mathrm{fs}}} = \frac{2}{\alpha_{\mathrm{fs}}},\qquad
+ \frac{\bar\lambda^{(+1,\,0,\,-1)}}{a_0}
+ = \bigl\{N_{\mathrm{HB}},\ (d-1)N_{\mathrm{HB}},\ d_{\mathrm{soft}}N_{\mathrm{HB}}\bigr\}\,\alpha_{\mathrm{fs}}^{-1}
+ = \bigl\{63,\ 126,\ 441\bigr\}\,\alpha_{\mathrm{fs}}^{-1}.
+ \]
+ Континуальный множитель~\gls{symb:auto:m0833718c} возникает исключительно в лабораторном \gls{symb:Ttemp}-проекторе при переходе от радиального шага~\gls{symb:auto:ma59d5185} к длине окружности цикла \gls{symb:auto:me7f89f14} для дифракционного спектрографа (\gls{symb:auto:md19c73d1}), давая в среднем ИК-диапазоне космических обсерваторий (JWST / LIFE) три реперные длины волн:
+ \[
+ \lambda^{(+1)} = 2\pi\bar\lambda^{(+1)} \approx 2{,}87\ \text{мкм},\quad
+ \lambda^{(0)} = 2\pi\bar\lambda^{(0)} \approx 5{,}74\ \text{мкм},\quad
+ \lambda^{(-1)} = 2\pi\bar\lambda^{(-1)} \approx 20{,}1\ \text{мкм},
+ \]
+ причём в окне \gls{symb:auto:m9d059617} (\gls{symb:auto:m1bcd8774}) биосигнатурой служат безводные ИК-полосы \gls{symb:auto:pi}-сопряжённых колец боразина/бороксола (\gls{symb:auto:mfc9dfdc7}, \gls{symb:auto:m0ece91c6}), а в окне \gls{symb:auto:ma6ec4bae} (\gls{symb:auto:ma6c555f7}) --- неравновесные нитрилы (\gls{symb:auto:m5e1ec6e3}, \gls{symb:auto:m93341fdc}) при истощении ацетилена и \gls{symb:auto:m77efdebe}.
+\item \textbf{Декаметровые и метровые радиореперы обратной стороны Луны:}
+ деление сверхтонкой частоты водорода \gls{symb:auto:mcd89867e} на инвариантные делители кубооктаэдра \gls{symb:auto:mcc9da46f} и \gls{symb:auto:m0674adf4} выделяет реперные частоты
+ \[
+ f_{13} = \frac{f_{\mathrm{HI}}}{N_\varphi} \approx 109{,}26\ \mathrm{МГц},\qquad
+ f_{63} = \frac{f_{\mathrm{HI}}}{N_{\mathrm{HB}}} \approx 22{,}546\ \mathrm{МГц}.
+ \]
+ Поскольку частоты метрового и особенно декаметрового диапазона (\gls{symb:auto:mda58b3c6}) подвержены отсечке и фазовым искажениям в земной ионосфере, а также маскируются галактическим синхротронным фоном и техногенными помехами Земли, канал \gls{symb:auto:mb69b2d8a} (вместе с \gls{symb:auto:m4e6464db}) представляет собой целевой диапазон именно для космических и лунных радиоинтерферометров на обратной стороне Луны (таких как \texttt{LuSEE-Night} и \texttt{FARSIDE}), а не для наземных радиотелескопов.
+\item \textbf{Инвариантный паспорт разумного наблюдателя в модуляции сигнала:}
+ независимо от ступени \gls{symb:auto:mfe0e9c0a} любая биосфера на решётке~\latGCKshort\ разделяет одну и ту же последовательность координационных сфер и шаров кубооктаэдра \gls{symb:auto:mb836ee50}, \gls{symb:auto:m8d711930}, водородный делитель \gls{symb:auto:m06d280f2} и эйлеров инвариант 6-слойной кортикальной колонки \gls{symb:auto:mf2c213cf} (при масштабировании тактовой частоты кадра наблюдателя \gls{symb:auto:m590c29eb} за счёт тождественности больцмановского окна \gls{symb:auto:m8b7782a6}).
+\end{enumerate}
+\end{corollary}
+

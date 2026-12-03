@@ -1,0 +1,27 @@
+\section{Сколько состояний у одного планкона}
+\label{sec:floor0-catalog}
+
+Три внутренних регистра (\cref{sec:floor0-registers}) можно перечислить по отдельности:
+
+\begin{itemize}[noitemsep]
+\item \textbf{кольцо} --- 512 положений \gls{symb:auto:m600cdc34} на \gls{symb:auto:m93d3f1a7};
+ канонически это пара \gls{symb:auto:m954de8ad} с \gls{symb:auto:mc3971aab},
+ \gls{symb:auto:m19f305e4} и швом в 21 тик
+ (\gls{symb:auto:m744c8513}, \bcref{ch:evolution});
+\item \textbf{лестница \gls{symb:auto:m680291a9}} --- 13 классов \gls{symb:auto:m90a79419}
+ (\gls{symb:auto:m2913585b}, полный оборот кольца даёт \gls{symb:auto:ma0f8131f});
+\item \textbf{ориентация \gls{symb:auto:m41c0c82e}} --- точка на сфере Блоха;
+ на дискретной сетке амплитуд с шагом \gls{symb:auto:m20728014} различных направлений порядка \gls{symb:auto:m9a5b5cba}.
+\end{itemize}
+
+Наивное произведение этих чисел даёт миллиарды комбинаций.
+Однако вся ячейка \gls{symb:Vp} ограничена бит-бюджетом Бекенштейна
+\gls{symb:auto:m86f6a906} (\bcref{ch:evolution}): столько различимых состояний
+\emph{всего}, а не на каждый регистр отдельно.
+Регистры связаны через представление \gls{symb:auto:m87a16fc0}, а не перемножаются
+как независимые квантовые числа лабораторной таблицы.
+
+При эволюции закона~\gls{symb:auto:m54fd1711} на кипящем вакууме (A5) перечислены орбиты внутренней пары \gls{symb:auto:mb0d2ffa9}
+на одном узле: различаются основная ветка (\gls{symb:auto:mff3a11de}) и возбуждённые ветки (\gls{symb:auto:mcd7f7ab4}).
+Полный перебор всех \gls{symb:auto:ma9241cf5} классов по фазе и Блоху для этажа~0 не требуется.
+

@@ -1,0 +1,32 @@
+\section{Три слоя плотности}
+\label{sec:floor1-density-layers}
+
+На одном узле различают три объекта, которые на~\gls{symb:Ttemp} часто смешивают:
+
+\begin{table}[htbp]
+ \centering
+ \caption{Слои плотности вокруг планкона.}
+ \label{tab:floor1-density}
+ \begin{tabular}{@{}lll@{}}
+ \toprule
+ поле & смысл на~$\layerMicro$ & аналог на~$\layerMacro$ \\
+ \midrule
+ $|z|^2$, $\rho_E$ & энергоплотность \emph{среды}; вакуум кипит везде & не $\rho_e$ \\
+ $b\in\{0,1\}$ на ядре & занятость ячейки: дырка или планкон & жёсткий скелет узла \\
+ $\rho_\Theta(x)$ & облако вокруг ядра: где $|\Delta\varphi|$, $|\zeta|\geq\Delta\varphi_{\min}$ & $\rho_e(r)$ \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+Гейзенберг на голономии (\gls{symb:auto:m610a9d80} рад,
+\bcref{lem:51a}) не позволяет сжать фазовый дефект в бесконечно острый угол.
+Поэтому планкон не может быть только битом «ячейка занята'':
+вокруг ядра остаётся \emph{неустранимый ореол}.
+Модуль упругости~\gls{symb:KP} (\bcref{def:kp}) удерживает ядро; Гейзенберг --- хвост.
+
+На~\gls{symb:Mlayer} облако задаётся порогом, без подгоняемой гладкой функции:
+\[
+ \rho_\Theta(x)=\mathbf{1}\big[|\Delta\varphi_N(x)|\geq\Delta\varphi_{\min}\big].
+\]
+Гладкость появляется только после осреднения с биномиальным ядром (\bcref{def:soft-readout}) на~\gls{symb:Ttemp}.
+

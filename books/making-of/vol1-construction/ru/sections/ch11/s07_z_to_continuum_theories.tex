@@ -1,0 +1,255 @@
+\section{Вся физика в целых числах \gls{symb:auto:Z} и происхождение континуальных теорий на~\gls{symb:Ttemp}: уравнения Шрёдингера, Навье--Стокса, Янга--Миллса и Эйнштейна}
+\label{sec:z-to-continuum-theories}
+
+Из теорем~\ref{thm:holonomy-split-continuity}--\ref{thm:catalan-uniqueness-d3} следует, что на фундаментальном носителе~\gls{symb:Mlayer}
+природа не использует ни вещественных чисел~\gls{symb:auto:R}, ни дифференциального исчисления, ни бесконечномерных функциональных интегралов.
+Вся точная микрофизика исчерпывается четырьмя арифметическими правилами в целых числах~\gls{symb:auto:Z}, доступными прямому счёту:
+\begin{enumerate}[label=\textbf{Z\arabic*.},leftmargin=*]
+\item \textbf{Трёхмерность и геометрия упаковки из одного уравнения \gls{symb:auto:m7625813b}:}
+ единственный корень \gls{symb:auto:m6e65bd21} фиксирует кубооктаэдр с \gls{symb:auto:mae5f8636} соседями, \gls{symb:auto:m3cead1fb} треугольными
+ и \gls{symb:auto:m88133394} квадратными гранями (\gls{symb:auto:m2979e3c4}), разрядность слова \gls{symb:auto:ma0293df3}
+ (\gls{symb:auto:m1cb1a710}) и мантиссу амплитуды \gls{symb:auto:m544eb762} (\gls{symb:auto:md6717056}).
+\item \textbf{Часы на 512 делений, порог дискретности 41 и зеркало Паули 256:}
+ на каждом ребре \gls{symb:auto:m7fdf83ac} работают кусочно-линейные проекции квадратной грани \gls{symb:auto:m45fb2279} и \gls{symb:auto:mb4244dc2}
+ с тождеством \gls{symb:auto:m557f00e8}; ворота \gls{symb:auto:m46272d3d} открываются только при \gls{symb:auto:mbea83a6c} тик,
+ а при параллельном перекрытии двух спиноров в ячейке срабатывает полуоборот \gls{symb:auto:m9cd39f9c} тиков.
+\item \textbf{Свет и материя как остаток и частное одного деления на 512:}
+ при евклидовом делении реберной разности фаз \gls{symb:auto:md9bba7d5} со сдвигом в \gls{symb:auto:m978a6393}
+ остаток \gls{symb:auto:m210c5828} переносит безысточниковые волны излучения (\gls{symb:auto:m2655523a}), а кограница неполного частного
+ \gls{symb:auto:m951e00e3} образует дискретные топологические заряды материи.
+\item \textbf{Единая обратимая траектория Вселенной \gls{symb:auto:m57f0564f}, её явная квадратура через треугольное ядро Грина и замкнутый световой конус из \gls{symb:auto:mb7fd7bce}:}
+ поворот фазы есть сложение по модулю~512, \gls{symb:auto:m984d6183}
+ (с буквальным обращением времени \gls{symb:auto:m4759054f}), стартующее из единственного
+ 9-битного начального вектора \gls{symb:auto:m10400011}, который задаёт начальное условие в каждой ячейке решётки без единого свободного числа (\gls{symb:auto:m6ce022c1} при \gls{symb:auto:m16ea26b6} и \gls{symb:auto:mf85f2346} вне шара; \gls{symb:auto:mdc3eb1d5}).
+ Из явной заданности \gls{symb:auto:mb7fd7bce} следуют четыре точных аналитических интеграла траектории \gls{symb:auto:m57f0564f}:
+ \begin{enumerate}[label=(\alph*),nosep]
+ \item \emph{Поячеечный инвариант амплитуды и относительной спинорной фазы (стационарность предиката Паули~\Axref{ax:A16}):}
+ для всех \gls{symb:auto:m3625a4fa} выполняются \gls{symb:auto:mc30b58aa} и
+ \[
+ \bigl(\varphi_1(x,t)-\varphi_0(x,t)\bigr)\bmod 512
+ \;\equiv\;
+ 123\,\bigl(b_1(\mathrm{oct}(x))-b_0(\mathrm{oct}(x))\bigr)\,\mathbf{1}_{\|x\|\le 6}\bmod 512.
+ \]
+ Следствие: поскольку оба условия предиката Паули (\gls{symb:auto:m1accf077} и \gls{symb:auto:m9e0b1888}) зависят только от инвариантов \gls{symb:auto:m348eb07a} и \gls{symb:auto:m7a11d512}, ячейка либо удовлетворяет им на всех тактах \gls{symb:auto:m3625a4fa}, либо не удовлетворяет никогда (в частности, для \gls{symb:auto:mb7fd7bce}, где \gls{symb:auto:maee93989} и \gls{symb:auto:m33d9737b}, внутри ячейки полуоборот Паули не включается ни на одном такте, а все перебросы через порог~256 происходят на межузловых рёбрах~\gls{symb:auto:m210c5828}).
+ \item \emph{Точная замкнутая квадратура с треугольным ядром Грина \gls{symb:auto:m82600e00}:}
+ перепишем закон шага второго порядка \gls{symb:auto:m9e80b742} для приращения фазы за один такт (угловой скорости \gls{symb:auto:ma650e9d9}):
+ \[
+ v_c(x,\tau+1) - v_c(x,\tau) \;=\; \Phi(x,\tau).
+ \]
+ При старте с покоя (\gls{symb:auto:md0540732}) последовательное сложение этих приращений по шагам \gls{symb:auto:m5e246802} даёт скорость и саму фазу без пропущенных шагов:
+ \begin{align*}
+ t=1\colon &\quad v_c(x,1) = \Phi(x,0),\quad
+ \varphi_c(x,1) = \varphi_c(x,0) + 1\,\Phi(x,0);\\
+ t=2\colon &\quad v_c(x,2) = \Phi(x,0) + \Phi(x,1),\quad
+ \varphi_c(x,2) = \varphi_c(x,0) + 2\,\Phi(x,0) + 1\,\Phi(x,1);\\
+ t=3\colon &\quad v_c(x,3) = \Phi(x,0) + \Phi(x,1) + \Phi(x,2),\\
+ &\quad \varphi_c(x,3) = \varphi_c(x,0) + 3\,\Phi(x,0) + 2\,\Phi(x,1) + 1\,\Phi(x,2).
+ \end{align*}
+ На произвольном такте \gls{symb:auto:m81d4edba} импульс \gls{symb:auto:mab3f5cdb}, полученный в момент~\gls{symb:auto:tau}, входит в каждую из \gls{symb:auto:mda466918} последующих скоростей \gls{symb:auto:mdc9bf5dd}, поэтому суммарная фаза выражается точной квадратурой:
+ \begin{equation}
+ \label{eq:exact-trajectory-quadrature}
+ \varphi_c(x,t)
+ \;=\;
+ \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512.
+ \end{equation}
+ Если на интервале \gls{symb:auto:m6fb41d01} ворота постоянны (\gls{symb:auto:ma543bb56}), вынесение \gls{symb:auto:md73daedd} за знак суммы оставляет сумму первых \gls{symb:auto:m8efd86fb} натуральных чисел \gls{symb:auto:m37a007c5}, сворачивая траекторию в параболу на циферблате~\gls{symb:Z512}:
+ \begin{equation}
+ \label{eq:stationary-gate-parabola}
+ \varphi_c(x,t)
+ \;=\;
+ \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512.
+ \end{equation}
+ При нечётном \gls{symb:auto:m775bced0} (\gls{symb:auto:m0f568cec}) условие возвращения фазы к начальному значению \gls{symb:auto:mca479046} равносильно делимости
+ \[
+ 512 \;\Big|\; \frac{t(t+1)}{2}
+ \quad\Longleftrightarrow\quad
+ 1024 = 2^{10} \;\Big|\; t(t+1).
+ \]
+ Так как соседние целые числа \gls{symb:auto:m8efd86fb} и \gls{symb:auto:me01d0ee3} взаимно просты (одно из них нечётно и не имеет общих делителей с~\gls{symb:auto:m63efff3c}), произведение \gls{symb:auto:m122be4b2} делится на 1024 тогда и только тогда, когда либо \gls{symb:auto:m11affb31}, либо \gls{symb:auto:m1278036c}.
+ Поэтому первое положительное возвращение самой фазы к \gls{symb:auto:m9d3a995b} наступает при \gls{symb:auto:m15909a4a}, то есть на такте \gls{symb:auto:m99250184}
+ (при этом на следующем такте \gls{symb:auto:mfdd31713} делится уже первый множитель~\gls{symb:auto:m8efd86fb}, так что \gls{symb:auto:meac39d0d}, и полное состояние второго порядка \gls{symb:auto:m658567c2} впервые возвращается в исходную точку покоя \gls{symb:auto:m38faf475} ровно через период \gls{symb:auto:md2d1b3e1} такта --- удвоенное спинорное накрытие \gls{symb:auto:m0f68a1f4}).
+ \item \emph{Точное стационарное решение вне светового конуса зародыша (\gls{symb:auto:m03d2bf42}):}
+ поскольку в фоновом океане~\gls{symb:auto:m24390d79} все реберные разности равны \gls{symb:auto:m3c88ada7} и пороговый затвор закрыт (\gls{symb:auto:m6dd33e0e}), для всех узлов вне светового конуса шара нуклеации траектория решена в замкнутом виде на все времена: \gls{symb:auto:m25f69dd0} при \gls{symb:auto:m03d2bf42}.
+ \item \emph{Конечное дерево переключений внутри светового конуса (\gls{symb:auto:me0dd2eb5}):}
+ внутри конуса сумма~\eqref{eq:exact-trajectory-quadrature} зависит от конечного дерева моментов переключения двух порогов в \gls{symb:auto:mab3f5cdb} --- порогового затвора \gls{symb:auto:md4280009} и разреза смены ветви \gls{symb:auto:m9cb0e546}, порождающих на \gls{symb:auto:m8ea0e3f6} рождение \gls{symb:auto:m29fc3a73} вихревых плакетов~\eqref{eq:t2-26-vortex-plaquettes} и последующий каскад эпох.
+ \end{enumerate}
+\end{enumerate}
+
+Возникает главный вопрос: \emph{почему и каким образом из этих четырёх правил в целых числах~\gls{symb:auto:Z} на макроуровне~\gls{symb:Ttemp}
+рождается вся классическая и современная теоретическая физика --- непрерывный математический анализ, уравнение Шрёдингера,
+гидродинамика уравнений Навье--Стокса, калибровочные поля и общая теория относительности Эйнштейна, и что эта дискретная модель
+говорит о классических открытых проблемах континуальных теорий?}
+Ответ распадается на два утверждения с разным эпистемическим статусом:
+\begin{itemize}[nosep,leftmargin=*]
+\item \textbf{Теорема~\ref{thm:continuum-emergence-from-z} (11.13A)} доказывает, почему континуальные уравнения и константы \gls{symb:auto:m257e4279}, \gls{symb:auto:pi}, \gls{symb:echar}, \gls{symb:auto:maf76df3c} неизбежно возникают как длинноволновая проекция правил \textbf{Z1--Z4} при биномиальном усреднении целочисленного сигнала оператором~\gls{symb:BN} (\gls{symb:auto:m5dde80ea}).
+\item \textbf{Предложение~\ref{prop:continuum-open-problems-as-artifacts} (11.13B)} формулирует точный статус классических проблем континуума (сингулярность уравнений Навье--Стокса, щель массовой щели в теории Янга--Миллса, гравитационные сингулярности) в этой модели: модель не решает их в континуальном пределе \gls{symb:auto:m8d4cc78c}, а \emph{снимает по построению} как артефакты идеализации \gls{symb:auto:m22450c5d}.
+\end{itemize}
+
+\begin{theorem}[11.13A · Происхождение макроуравнений на~\gls{symb:Ttemp} при усреднении~\gls{symb:BN}]
+\label{thm:continuum-emergence-from-z}
+\label{thm:continuum-emergence-ym-mass-gap}
+\lean{instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact, gravity_denominator_strictly_positive_floor_8192, closed_form_unified_4channel_measurement_iv263_t2, bekenstein_scale_spinor, plaquette_flux_eq_512_mul_winding, discrete_gauss_cube_divergence_zero, l1_face_identity_int, pythagorean_rotator_identity_all_512}
+Пусть \gls{symb:auto:m57f0564f} --- целочисленная траектория на решётке кубооктаэдра~\latGCKshort\ (\gls{symb:auto:m6e65bd21}),
+а \gls{symb:BN} --- оператор биномиального усреднения по \gls{symb:auto:m5dde80ea} шагам решётки с весами путей
+\gls{symb:auto:m9bf0e2e0} (\cref{def:soft-readout,thm:t-cr,thm:t-cl}). Тогда:
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Происхождение непрерывности, производных \gls{symb:auto:m257e4279} и констант \gls{symb:auto:m324daae8} (со скоростью сходимости \gls{symb:auto:m0f37b32d}):}
+ при \gls{symb:auto:m5dde80ea} дискретный сдвиг на один шаг решётки~\gls{symb:auto:m0f4f5144} внутри биномиальной свёртки \gls{symb:BN} имеет относительный вес
+ \[
+ \frac{w_N(k+1) - w_N(k)}{w_N(k)} \;=\; -\frac{2k+1}{N+k+1} \;=\; -\frac{2x}{N\,dh^2}\,dh + O(N^{-1}),
+ \qquad x:= k\,dh,
+ \]
+ переводящий кограничный оператор \gls{symb:auto:m0e53f584} в гладкий градиент \gls{symb:nabla}, биномиальную огибающую \gls{symb:auto:m1367912d} --- в гауссиан
+ \gls{symb:auto:m363b1353}, а плотность возврата петель \gls{symb:auto:m5595d298} --- в константу~\gls{symb:auto:pi}
+ с явным главным членом при конечном масштабе усреднения (при \gls{symb:auto:m8216a587} против \gls{symb:auto:m56d2138b}):
+ \[
+ \pi_N \;=\; \pi\left(1 + \frac{1}{4N} + O(N^{-2})\right).
+ \]
+ Одновременно кусочно-линейный \gls{symb:L1}-ромб \gls{symb:auto:mf272d213} переходит в гладкую \gls{symb:auto:mf1aae083}-окружность \gls{symb:auto:mfa812b8a},
+ а полный оборот кольца \gls{symb:auto:md295f4c2} при переходе к радианной мере \gls{symb:auto:m0833718c} --- в приведённую постоянную Планка \gls{symb:auto:m20e8011c}.
+ Непрерывность пространства-времени есть свойство оператора макроскопического усреднения~\gls{symb:BN} с контролируемой поправкой \gls{symb:auto:m0f37b32d}, а не носителя~\gls{symb:Mlayer}.
+\item \textbf{Длинноволновые уравнения переноса, фазы, калибровочной связности и преломления:}
+ применение \gls{symb:BN} к ортогональному расщеплению голономии~\eqref{eq:holonomy-split} переводит нечётную часть~\eqref{eq:odd-holonomy-continuity}
+ в уравнение непрерывности \gls{symb:auto:med9c7475}, чётный дефицит~\eqref{eq:even-holonomy-phase} ---
+ в гидродинамическое уравнения Маделунга уравнения Шрёдингера и уравнение импульса с решёточной вязкостью \gls{symb:auto:md33e2e51},
+ евклидово деление \gls{symb:auto:md9bba7d5}~\eqref{eq:quotient-remainder-512} --- в решёточную связность \gls{symb:auto:m22a6d2c7}
+ и плакетную напряжённость \gls{symb:auto:m8e56205f} с тождеством Бьянки \gls{symb:auto:m3fa341ee}~\eqref{eq:discrete-gauss-b},
+ а знаменатель ворот \gls{symb:auto:mcd7c1682} и реберное преломление \gls{symb:auto:m46b15987}~\eqref{eq:local-edge-refraction} ---
+ в оптическую метрику с показателем преломления \gls{symb:auto:mcf05bbd7} и компонентой \gls{symb:auto:me30ad94f}.
+\item \textbf{Единая замкнутая формула результата любого измерения \gls{symb:auto:m49faff0a} во всех четырёх объединённых взаимодействиях при любом масштабе усреднения \gls{symb:auto:m30058cbc}:}
+ поскольку оператор макроприбора \gls{symb:auto:mbf6c4e33} (с рациональными весами числа путей длины \gls{symb:auto:md148584a} на кубооктаэдре \gls{symb:auto:m3db654b2}, \gls{symb:auto:m8ed21556}) линеен и трансляционно-инвариантен на решётке Браве \gls{symb:auto:m924edaef}, он \textbf{точно коммутирует} с кограницами \gls{symb:auto:m3cb8c971} и разностью \gls{symb:auto:m3b99b989} при \textbf{любом конечном разрешении прибора \gls{symb:auto:m30058cbc}} (с нулевой погрешностью, ещё до континуального предела \gls{symb:auto:m84488830}). Подстановка замкнутой квадратуры траектории~\eqref{eq:exact-trajectory-quadrature} и закона движения вихревых плакетов~\eqref{eq:explicit-plaquette-law-of-motion} под~\gls{symb:BN} задаёт результат измерения любого макроприбора масштаба~\gls{symb:Nscale} в точке~\gls{symb:auto:m4aabf694} замкнутой конечной суммой по световому конусу \gls{symb:auto:m970e9035} одновременно во всех четырёх каналах оболочки кубооктаэдра \gls{symb:auto:m6c8b1751}:
+ \begin{equation}
+ \label{eq:closed-form-measurement-b-n}
+ \begin{aligned}
+ U(1)\colon\;\;
+ B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
+ \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
+ SU(2)\colon\;\;
+ J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
+ \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
+ SU(3)\colon\;\;
+ \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
+ \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
+ g_{00}\colon\;\;
+ g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
+ \end{aligned}
+ \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Пункт~\emph{(i)} следует из тождества \gls{symb:auto:m958f2a3c}, разложения Стирлинга \gls{symb:auto:mab485e94} и теоремы~\ref{thm:t-cl}.
+Пункт~\emph{(ii)} следует из теорем~\ref{thm:holonomy-split-continuity}, \ref{thm:discrete-maxwell-sourceless}, \ref{thm:t-cr} и леммы~\ref{lem:bohm-chi}.
+Пункт~\emph{(iii)} следует из линейности конечной свёртки \gls{symb:BN} на каждом плакете и элементарном кубе: по теореме~\ref{thm:discrete-maxwell-sourceless} для каждого узла~\gls{symb:auto:m95cb0bfd} с весом \gls{symb:auto:m8e0aaa5f} выполняются \gls{symb:auto:m84f7256e}, \gls{symb:auto:m96051cc8}, \gls{symb:auto:mcfab654c} и \gls{symb:auto:m5663f77c}.
+\end{proof}
+
+\begin{proposition}[11.13B · Механизм континуальных сингулярностей и критерий щели массы при \gls{symb:auto:m6dcb94bd}]
+\label{prop:continuum-open-problems-as-artifacts}
+Сопоставление дискретного носителя~\gls{symb:Mlayer} (\gls{symb:auto:me63c7c6d}) с классическими проблемами континуальных уравнений
+даёт три проверяемых утверждения о том, какой именно член расходится при идеализации \gls{symb:auto:m22450c5d} и при каком условии модель опровергается:
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Инвариант предельной завихренности \gls{symb:auto:m70490a83} и граница применимости уравнений Навье--Стокса на масштабе Колмогорова \gls{symb:auto:me2cd6437}:}
+ в силу ограничения скорости световым конусом \gls{symb:auto:mba6157bc} (\Axref{ax:A1}) и потолка четверть-диска \gls{symb:auto:macf0436a} (\Axref{ax:A7})
+ максимальная дискретная завихренность связана с шагом решётки точным соотношением масштабирования
+ \begin{equation}
+ \label{eq:navier-stokes-regularity-bound}
+ \omega_{\max}\cdot dh = c_0
+ \iff
+ \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
+ \quad
+ \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1.
+ \end{equation}
+ Формула~\eqref{eq:navier-stokes-regularity-bound} объясняет природу потенциального вихревого взрыва континуального уравнения Навье--Стокса:
+ в пределе \gls{symb:auto:m8d4cc78c} при фиксированной скорости~\gls{symb:c0} верхняя грань завихренности \gls{symb:auto:ma7aa5fe6} расходится как \gls{symb:auto:m026af546}.
+ Отсюда следует проверяемое физическое предсказание: континуальное уравнение Навье--Стокса служит верным приближением динамики~\gls{symb:Mlayer}
+ только в области, где диссипативный масштаб Колмогорова \gls{symb:auto:md3e85609};
+ в режиме \gls{symb:auto:me2cd6437} траектория модели обязана систематически расходиться с решением континуального уравнения Навье--Стокса
+ из-за насыщения циркуляции противофазным порогом \gls{symb:auto:m9cd39f9c} тиков и потолком \gls{symb:auto:m010172df}.
+\item \textbf{Калибровочный сектор: точность кограницы, комбинаторное совпадение размерностей и условие размерной трансмутации по окну~\gls{symb:Nscale}:}
+ \begin{enumerate}[label=(\alph*)]
+ \item \emph{Топологическая нейтральность оболочки (\gls{symb:auto:mcaf83d06}):}
+ равенство нулю суммы плакетных чисел по замкнутой оболочке кубооктаэдра~\eqref{eq:discrete-gauss-b},
+ \gls{symb:auto:m931476f6} (\gls{symb:auto:m99eb836f}), есть прямое алгебраическое следствие точности кограничного оператора
+ \gls{symb:auto:m8e56205f}: оно запрещает уединённый поток через одну грань (\gls{symb:auto:m667980e1} при остальных \gls{symb:auto:m94d60f2d}),
+ допуская лишь комбинации с нулевой суммой --- диполь \gls{symb:auto:m7bdaf3e2} (\gls{symb:auto:m0d0edd21}) и трёхгранный угол~\gls{symb:K3} с потоками \gls{symb:auto:m9fea5217} (\gls{symb:auto:m10cd834e}).
+ \item \emph{Совпадение комбинаторных чисел кубооктаэдра с размерностями алгебр Стандартной модели:}
+ при \gls{symb:auto:m6e65bd21} числа элементов одношаговой оболочки кубооктаэдра совпадают с размерностями калибровочных факторов \gls{symb:auto:md58a2c26}:
+ \begin{equation}
+ \label{eq:sm-gauge-group-from-cuboctahedron}
+ 1_{\mathrm{core}} = 1 = \dim U(1),
+ \quad
+ \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
+ \quad
+ |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3).
+ \end{equation}
+ Равенства~\eqref{eq:sm-gauge-group-from-cuboctahedron} фиксируют комбинаторное совпадение числа каналов оболочки с размерностями алгебр Ли
+ (без отождествления абелевой кограницы \gls{symb:auto:m4f0b1c42} с неабелевым коммутатором \gls{symb:auto:maaef4254}).
+ \item \emph{Щель обрезания против континуальной щели массы и критерий бегущей связи \gls{symb:auto:m530a3f0d}:}
+ микроскопический порог ворот \gls{symb:auto:me9a81a6c} тик и квант плакета \gls{symb:auto:m7b54ffdc} тиков
+ задают энергетическую щель на масштабе решёточного обрезания \gls{symb:auto:m650f485d}.
+ Однако в континуальном пределе \gls{symb:auto:m84488830} (\gls{symb:auto:m8d4cc78c}) любая щель, жёстко привязанная к \gls{symb:auto:mc9f2a245} без бегущей константы связи,
+ расходится либо обращается в нуль в физических единицах: континуальную щель массы переживает только масштаб~\gls{symb:Lambda},
+ рождаемый \textbf{размерной трансмутацией} из логарифмического бега эффективной константы связи \gls{symb:auto:m530a3f0d} по апертуре окна~\gls{symb:Nscale}.
+ Это даёт жёсткую развилку (критерий опровержения):
+ \begin{equation}
+ \label{eq:yang-mills-mass-gap}
+ \frac{\partial g_{\mathrm{eff}}(N)}{\partial\ln N} \;\ne\; 0
+ \quad\Longrightarrow\quad
+ \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0,
+ \end{equation}
+ тогда как при тождественном отсутствии бега связи по окну~\gls{symb:BN} (\gls{symb:auto:m0b13e645},
+ масштабная инвариантность без трансмутации) никакая физическая щель массы не может не зависеть от шага обрезания~\gls{symb:dt},
+ и всякое утверждение о выводе континуальной массовой щели в теории Янга--Миллса в модели несостоятельно по построению.
+ \end{enumerate}
+\item \textbf{Механизм устранения гравитационной сингулярности \gls{symb:auto:m743d468e} потолком регистра \gls{symb:auto:m2964c47d} (и что остаётся открытым для уравнений Эйнштейна):}
+ континуальная горизонтно-сингулярная расходимость \gls{symb:auto:m5061d680} в оптической метрике \gls{symb:auto:m15c9488c}
+ эквивалентна бесконечному росту знаменателя ворот \gls{symb:auto:m135e8ebb}, то есть \gls{symb:auto:m2afd41bb}.
+ На носителе~\gls{symb:Mlayer} в однокомпонентном вакуумном дне на звезде~\gls{symb:N12} (\gls{symb:auto:m2a9f921f}, \gls{symb:auto:m2d0e11e6}) имеем \gls{symb:auto:m5bd2fb65}
+ и \gls{symb:auto:m0ec63a78}, откуда
+ \[
+ D_{\mathrm{vac}} \;=\; 12 + 1 + 64 \;=\; 77\ \text{квантов}^2,
+ \]
+ тогда как потолок регистра \gls{symb:auto:md4a6c393} удерживает знаменатель в конечном интервале \gls{symb:auto:mfd0b467a}.
+ Следовательно, \gls{symb:auto:m92ce0fd2} отделена от нуля точной нижней гранью
+ \[
+ g_{00}(x) \;\ge\; \left(\frac{D_{\mathrm{vac}}}{D_{\max}}\right)^{\!2} \;=\; \left(\frac{77}{53312}\right)^{\!2} \;\approx\; 2{,}086\times 10^{-6} \;>\; 0.
+ \]
+ При этом в настоящей главе из знаменателя ворот~\gls{symb:auto:mb7cc2762} выведена только скалярная оптическая компонента \gls{symb:auto:me30ad94f}
+ и закон реберного преломления лучей~\eqref{eq:local-edge-refraction}; вывод полного дискретного действия Редже для функционала Эйнштейна--Гильберта
+ и тензорных уравнений поля \gls{symb:auto:ma0bb0562} из динамики~\gls{symb:auto:m54fd1711} здесь не выполнен и остаётся отдельной задачей.
+\end{enumerate}
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{Как из четырёх правил в целых числах~\gls{symb:auto:Z} на~\gls{symb:Mlayer} при сглаживании прибором~\gls{symb:BN} возникает континуальная физика на~\gls{symb:Ttemp} (Теорема~\ref{thm:continuum-emergence-from-z}) и какие проблемы континуума снимаются конечным обрезанием носителя (Предложение~\ref{prop:continuum-open-problems-as-artifacts}).}
+\label{tab:z-to-continuum-physics}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}p{0.23\linewidth}p{0.26\linewidth}p{0.25\linewidth}p{0.20\linewidth}@{}}
+\toprule
+Правило в целых числах~$\mathbb{Z}$ на~$\Mlayer$ & Что происходит при сглаживании~$\mathcal{B}_N$ & Теория на~$\Tlayer$ (учебник) & Что снимается обрезанием носителя ($dh>0,\ K_P=64$) \\
+\midrule
+Замок $1+2^d=d^2\implies d=3$, кубооктаэдр $|N_{12}|=12$, $8\triangle+6\square$, регистр $9$ бит ($\mathbb{Z}_{512}$) &
+Биномиальный подсчёт путей $\binom{2N}{N+k}/2^{2N}\to$ гауссиан, $d_0\to\partial_\mu$, $|C|+|S|=128\to\cos^2+\sin^2=1$ &
+Непрерывное $\mathbb{R}^{3,1}$, матанализ, константы $\pi,\ e,\ \planckHbar=h/(2\pi)$ &
+Произвол размерности $d=3$ и предел $dh\to 0$ \\
+\addlinespace[2pt]
+Расщепление голономии: чётный дефицит $\delta\zeta_{\mathrm{real}}\ge 0$ и антисимметричный поток $\zeta_{\mathrm{imag}}=-\operatorname{div}_{\mathrm{disc}}\mathbf{j}$ &
+$\zeta_{\mathrm{imag}}\to\partial_t\rho+\operatorname{div}(\rho\mathbf{v})=0$; $\delta\zeta_{\mathrm{real}}\to -\frac{\planckHbar^2}{2m}\nabla^2\psi$ и давление Бома при $\nu_{\mathrm{CA}}=\caKappaGeom^2 dh^2/dt$ &
+Уравнение Шрёдингера, гидродинамика Маделунга и Навье--Стокса &
+Предел $dh\to 0$ в завихренности ($|\operatorname{curl}\mathbf{v}|\le c_0/dh$, $\rho_q\le 4096$) \\
+\addlinespace[2pt]
+Деление с остатком $(d_0\varphi)_{xy}=512\,k_{xy}+A_{xy}$ на гранях $8\triangle\cup 6\square$, $B_f=(d_1 A)_f=512\,n_f$, $|\Phi|\ge 41$ &
+Остаток $A_{xy}\to$ потенциал $A_\mu$; частное $n_f=-(d_1 k)_f\to$ топологический заряд; числа граней $(1,3,8)$ &
+Уравнения Максвелла и решёточные калибровочные поля &
+Внешние источники, нейтральность $\sum n_f=0$ и щель обрезания $|\Phi|\ge 41$ \\
+\addlinespace[2pt]
+Вес $q=\mu^2$ в знаменателе ворот $D(x)=\zeta_{\mathrm{real}}+\mu^2+64$ и реберный поворот $\Delta_t A_\perp=(d_0\Phi)_\perp < 0$ &
+Локальное замедление такта $n(x)=D(x)/D_{\mathrm{vac}}\to g_{00}=n^{-2}$ ($D_{\mathrm{vac}}=77$), сумма реберных поворотов $\to$ геодезические &
+Оптическая метрика гравитации, преломление света $\theta=4GM/(c^2 b)$ &
+Сингулярность $D\to\infty$ ($77\le D\le 53312<\infty$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+

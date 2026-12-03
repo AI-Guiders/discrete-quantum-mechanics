@@ -1,0 +1,50 @@
+\section{Косвенные измерения и перенос неопределённости}
+\label{sec:indirect-gum}
+
+Для косвенно измеряемой величины вида:
+\begin{equation}
+ \label{eq:indirect-func-def}
+ y \;=\; f(x_1, \dots, x_n)
+\end{equation}
+при малых отклонениях входных аргументов от их наилучших оценок закон линейного переноса неопределённости (GUM) имеет вид:
+\begin{equation}
+\label{eq:gum-linear}
+ u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j),
+\end{equation}
+где парные коэффициенты корреляции входов обращаются в нуль для статистически независимых измерений.
+
+Для степенного монома от входных величин:
+\[
+ y \;=\; c\,x_1^{a_1}\cdots x_n^{a_n}
+\]
+закон переноса~\eqref{eq:gum-linear} записывается в относительной форме:
+\begin{equation}
+\label{eq:gum-relative}
+ \left(\frac{u(y)}{|y|}\right)^{\!2}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}.
+\end{equation}
+
+\begin{remark}[Пример: ведущий порядок для времени жизни пара-позитрония]
+\label{ex:para-ps-tau}
+Время жизни синглетного состояния пара-позитрония в ведущем порядке определяется через постоянную Планка~\gls{symb:hbar}, массу электрона~\gls{symb:me}, скорость света~\gls{symb:clight} и пятую степень постоянной тонкой структуры~\gls{symb:auto:alphaFs}:
+\begin{equation}
+\label{eq:para-ps-tau}
+ \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}.
+\end{equation}
+\wherelegend{
+ \whereitem{\gls{symb:hbar}}{приведённая постоянная Планка}{Дж·с}
+ \whereitem{\gls{symb:me}}{масса покоя электрона}{кг}
+ \whereitem{\gls{symb:clight}}{скорость света в вакууме}{м/с}
+ \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры}{1, безразм.}
+}
+Из относительной формулы~\eqref{eq:gum-relative} при независимых погрешностях массы электрона~\gls{symb:me} и постоянной тонкой структуры~\gls{symb:auto:alphaFs} получаем оценку относительной неопределённости:
+\begin{equation}
+\label{eq:tau-relative-unc}
+ \frac{u(\tau)}{\tau}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}.
+\end{equation}
+Систематическая поправка самой модели (учёт следующих радиационных порядков) добавляется отдельно как компонента типа~B и не подменяет табличную неопределённость массы электрона~\gls{symb:me}.
+\end{remark}
+

@@ -1,0 +1,163 @@
+\section{Две скорости и мост \gls{symb:auto:m713627a0}}
+\label{sec:two-c}
+
+На гексагональном срезе \gls{symb:auto:m7d643fa8} коэффициент
+\[
+\caKappaGeom_{\mathrm{hex}}=\sqrt{3}/2
+\]
+(\cref{sec:hex-slice}); на \latGCK
+\[
+\caKappaGeom_{\mathrm{FCC}}=1/\sqrt{2}
+\]
+(\cref{sec:fcc-kappa}; индекс \gls{symb:auto:mf93fc784} --- тип Браве из \cref{def:packing-types}).
+Величина \gls{symb:auto:kappa} --- отношение радиусов вписанной и описанной сфер однотактового тела.
+Тождество \gls{symb:auto:m713627a0} служит проверкой согласованности макроописания
+после фиксации \gls{symb:auto:m4536f455} (\cref{fig:carrier-two-speeds-micro,fig:carrier-two-speeds-macro}).
+
+\begin{definition}[Две скорости и continuum-упаковка \gls{symb:tP}]
+\label{def:two-speeds-formal}
+\begin{itemize}
+ \item \textbf{Скорость звена на \gls{symb:Mlayer}:}
+ \gls{symb:auto:md37be1fe} (\cref{def:minkowski-carrier-split}).
+ \item \textbf{Макроскопическая скорость на \gls{symb:Ttemp}:}
+ \gls{symb:auto:m1d742ca1} (с якорем CODATA после моста к СИ, \cref{def:si-bridge}).
+ \item \textbf{Continuum-упаковка:}
+ определение \gls{symb:auto:m7d2804fa} в рамке одной скорости \gls{symb:clight} на всех масштабах
+ и подстановка \gls{symb:tP} вместо \gls{symb:dt} при чтении \gls{symb:auto:m70752af4}.
+\end{itemize}
+\end{definition}
+
+\begin{proposition}[Каузальный предел одного такта на \gls{symb:Mlayer}]
+\label{prop:m-one-tick-cone}
+За один такт \gls{symb:auto:mc0180763} закон~\gls{symb:auto:m54fd1711} не переносит информацию за пределы каузальной звезды \gls{symb:auto:m41d5b68c}
+(аксиома~\gls{symb:auto:m86684571}, \cref{ax:A1}): для дискретного фронта
+\gls{symb:auto:m4eded49d}.
+Следовательно, максимальная скорость сигнала на \gls{symb:Mlayer} за такт равна \gls{symb:c0};
+превышение за один \gls{symb:dt} без нарушения \gls{symb:auto:m86684571} невозможно.
+\end{proposition}
+
+\begin{proposition}[Отношение \gls{symb:auto:mc7024d29} при FCC]
+\label{prop:c0-over-c}
+При \gls{symb:auto:maa4849d9} и \cref{def:si-bridge}:
+\[
+ \htick=\caKappaGeom\, t_P,\qquad
+ \speedC=\caKappaGeom\,\caSignalSpeed,\qquad
+ \frac{\caSignalSpeed}{\speedC}=\frac{1}{\caKappaGeom}=\sqrt{2}.
+\]
+Величина \gls{symb:auto:kappa} задаётся геометрией однотактового тела (\cref{sec:fcc-kappa}),
+не отношением \gls{symb:auto:ma33b3c1f} как свободным параметром.
+\end{proposition}
+
+\begin{proposition}[Предел скорости наблюдаемого фронта на \gls{symb:Ttemp}]
+\label{prop:t-speed-limit}
+Скорость распространения EM-вакуумного фронта, извлекаемая прибором на \gls{symb:Ttemp}
+после readout \gls{symb:auto:calB} на масштабах \gls{symb:auto:m639dc8b5},
+согласована с \gls{symb:clight} (\cref{sec:c-light-cone,ch:macro}; сверка --- CE-M-01).
+Утверждение \gls{symb:auto:m5cbd6f8c} в SI \emph{не} определяет на \gls{symb:Ttemp}
+состояние с групповой скоростью \gls{symb:auto:mfb62b40c}:
+\gls{symb:c0} относится к паре \gls{symb:auto:m4e574875} на \gls{symb:Mlayer},
+\gls{symb:clight} --- к изотропному макро-якорю \gls{symb:auto:me879922b}.
+\end{proposition}
+
+\begin{corollary}[Нет кинематического доступа к \gls{symb:Mlayer}]
+\label{cor:no-m-kinematic-access}
+По \cref{cor:no-continuum,sec:no-continuum-carrier} шаг \gls{symb:auto:me9ae47b1} не является
+пределом \gls{symb:auto:m65fa2ad4} для масштаба тела или прибора на \gls{symb:Ttemp}.
+Отображение «уменьшение линейного размера \gls{symb:auto:m4d97e684} замена \gls{symb:clight} на \gls{symb:c0}''
+не входит в класс допустимых морфизмов модели: наблюдатель остаётся на \gls{symb:Ttemp}
+с конусом \gls{symb:clight}; кинематика \gls{symb:c0} --- свойство обновления на \gls{symb:auto:m964b4e78}.
+\end{corollary}
+
+\begin{theorem}[Квантовая запутанность, отношение \gls{symb:auto:mc7024d29} и граница Цирельсона]
+\label{thm:entanglement-c0-tsirelson}
+\lean{quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound}
+Для любого \gls{symb:auto:m66ea2f7d} условие \gls{symb:auto:m7625813b} (\gls{symb:auto:m91a2b060}) эквивалентно системе следующих точных операторных соотношений на оболочке кубооктаэдра \gls{symb:auto:m995b90f3}:
+\begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
+\item \textbf{Оператор квадрата отношения тактовой скорости звена \gls{symb:c0} к скорости света \gls{symb:clight}:}
+ для каждого вектора смещения \gls{symb:auto:m97a7beec} квадрат евклидовой нормы ребра совпадает с оператором квадрата отношения скоростей \gls{symb:auto:m054ac5c2} и с отношением числа треугольных граней к числу вершин квадратной грани:
+ \begin{equation}
+ \label{eq:c0-over-c-sq-operator}
+ \forall e\in O_2(d),\qquad
+ \|e\|_2^2 \;=\; \mathrm{c0OverCSqOp}(d) \;=\; \caKappaGeom(d)^{-2} \;=\; \left(\frac{\caSignalSpeed}{\speedC}\right)^{\!2} \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}.
+ \end{equation}
+ Следовательно, фазовая связность вдоль звена кубооктаэдра на микроскопическом \gls{symb:Mlayer}-слое распространяется со строго конечной тактовой скоростью \gls{symb:auto:meb8b1fa1}, превышающей макроскопическую скорость электромагнитного фронта \gls{symb:auto:mb8f60f8d} на \gls{symb:Ttemp}-слое ровно в \gls{symb:auto:mb65c7ac1} раз --- без «мгновенного дальнодействия».
+\item \textbf{Операторная геометрическая прогрессия между неравенством Белла и границей Цирельсона со знаменателем \gls{symb:auto:mb7b07532}:}
+ операторы квадратов максимальных корреляторов CHSH для сепарабельной пары \gls{symb:auto:m027e32e1}, классического предела локальных скрытых параметров \gls{symb:auto:mcabd6965} (ограниченного макроскопическим конусом скорости света \gls{symb:clight} на \gls{symb:Ttemp}) и квантового границы Цирельсона \gls{symb:auto:mf62e3f50} (связанного тактовой голономией со скоростью \gls{symb:c0} на \gls{symb:Mlayer}) связаны точными операторными тождествами:
+ \begin{equation}
+ \label{eq:bell-tsirelson-c0-ladder}
+ \mathrm{bellLhvSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellSeparableSqOp}(d) \;=\; d_{\mathrm{in}}(\square),
+ \qquad
+ \mathrm{tsirelsonQmSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellLhvSqOp}(d) \;=\; |{\triangle}(d)|.
+ \end{equation}
+ Тем самым отношение квантового коррелятора для границы Цирельсона к классическому оператору Белла тождественно равно отношению тактовой скорости звена \gls{symb:c0} к скорости света \gls{symb:clight}:
+ \[
+ \frac{\mathrm{tsirelsonQmSqOp}(d)}{\mathrm{bellLhvSqOp}(d)}
+ \;=\; \frac{\mathrm{bellLhvSqOp}(d)}{\mathrm{bellSeparableSqOp}(d)}
+ \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}
+ \;=\; \mathrm{c0OverCSqOp}(d)
+ \;=\; \left(\frac{\caSignalSpeed}{\speedC}\right)^{\!2}.
+ \]
+\item \textbf{Антисимметричная синглетная корреляция Паули при строгом операторном запрете сверхсветовой сигнализации (\emph{no-signaling}):}
+ на операторе фазового полупериода противофазы \gls{symb:auto:mab9d1586} чётный оператор голономии антисимметричен относительно вакуумного максимума, а нечётный оператор тока переноса энергии и подпороговый оператор пороговых ворот обращаются в нуль:
+ \[
+ \mathcal{C}_d\bigl(\Phi_{\mathrm{Pauli}}(d)\bigr) \;=\; -\mathcal{C}_d(0) \;=\; -Q_\square(d),
+ \qquad
+ \mathcal{S}_d\bigl(\Phi_{\mathrm{Pauli}}(d)\bigr) \;=\; 0,
+ \]
+ \[
+ |\Phi_{\mathrm{raw}}| < \Delta\varphi_{\mathrm{disc}}(d)
+ \;\Longrightarrow\;
+ \mathrm{heisenbergDeadbandOp}(d,\Phi_{\mathrm{raw}}) = 0
+ \;\wedge\;
+ \mathrm{energyQuantumOperator}(d,0) = 0.
+ \]
+ Поэтому по тактовому каналу со скоростью \gls{symb:c0} передаётся исключительно безэнергетическая спинорная голономия синглета (защищённая от вакуумной декогеренции мёртвой зоной затвора), тогда как любой перенос кванта энергии или сигнала (\gls{symb:auto:m619dd7b6}) требует надпорогового пробоя \gls{symb:auto:m6acad87d} и ограничен на \gls{symb:Ttemp}-слое скоростью света~\gls{symb:clight}.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Сверка]
+\label{rem:two-c-burden}
+\cref{prop:c0-over-c} --- CE-M-00 (\texttt{Kappa\_bottom\_up});
+\cref{prop:t-speed-limit} --- CE-M-01 (suite \texttt{t\_macro}).
+Ложное тождество «\gls{symb:clight} на шаге \gls{symb:ellP} при \gls{symb:auto:mc6e66e97}'' есть частный случай
+неверной continuum-упаковки из \cref{def:two-speeds-formal}.
+\end{remark}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=2.1cm, y=2.1cm]
+ \def\tlim{1.25}
+ \def\xlim{1.35}
+ \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+ \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+ \draw[carrier object] (0,0) -- (\xlim,0) node[midway, below, inner sep=1pt] {$\caStepSpace$};
+ \draw[carrier object] (0,0) -- (0,\tlim) node[midway, left, inner sep=1pt] {$\caStepTime$};
+ \foreach \i in {0,1,2,3} {
+ \filldraw[carrier object] ({0.33*\i}, {0.33*\i}) circle (1.6pt);
+ }
+\end{tikzpicture}
+ \caption{Микро: дискретный шаг по решётке, тактовая скорость \gls{symb:c0}.}
+ \label{fig:carrier-two-speeds-micro}
+\end{figure}
+
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=2.1cm, y=2.1cm]
+ \def\tlim{1.25}
+ \def\xlim{1.35}
+ \def\caSignalSpeed{1.08}
+ \def\kappa{0.7071}
+ \pgfmathsetmacro{\cmacro}{\caSignalSpeed*\kappa}
+ \draw[carrier muted, dashed] (0,0) -- (\xlim,\tlim);
+ \draw[carrier muted, dashed] (0,0) -- (-\xlim,\tlim);
+ \draw[carrier muted, dashed, line width=0.7pt] (0,0) -- (\xlim,\xlim/\caSignalSpeed);
+ \draw[carrier object] (0,0) -- (\xlim,\xlim/\cmacro);
+ \node[anchor=west, carrier muted, inner sep=1pt] at (0.55,0.62) {$\caSignalSpeed$};
+ \node[anchor=west, inner sep=1pt] at (0.55,0.88) {$c=\symKappa \caSignalSpeed$};
+ \node[anchor=north west, carrier muted, font=\scriptsize, inner sep=1pt] at (0.05,0.95)
+ {$\symKappa=1/\sqrt{2}$};
+\end{tikzpicture}
+ \caption{Макро: осреднённый фронт, \gls{symb:auto:m713627a0}.}
+ \label{fig:carrier-two-speeds-macro}
+\end{figure}
+

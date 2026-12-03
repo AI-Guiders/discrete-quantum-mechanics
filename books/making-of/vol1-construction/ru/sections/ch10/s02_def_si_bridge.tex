@@ -1,0 +1,47 @@
+\section{Переход от естественных единиц ячейки к системе СИ}
+
+На микроуровне~\gls{symb:Mlayer} все механические величины выражаются через шаг решётки \gls{symb:auto:m54ef7188}, такт времени \gls{symb:auto:m3e0f543d}
+и первичный квант фазового действия \gls{symb:auto:m8236d27b} (\cref{ch:descent,ch:matter}).
+Связь этих внутренних единиц с лабораторной системой СИ полностью определяется геометрическим коэффициентом однотактового кубооктаэдра \gls{symb:auto:ma80b7459} (\cref{ch:carrier}).
+
+\begin{definition}[Планковская сшивка с системой СИ]
+\label{def:si-bridge}
+Положим шаг решётки равным планковской длине \gls{symb:auto:m087c0c76}. Тогда с учётом коэффициента вписанной сферы кубооктаэдра~\gls{symb:auto:kappa} основные масштабы микроуровня~\gls{symb:Mlayer} и макроуровня~\gls{symb:Ttemp} связаны соотношениями:
+\begin{align}
+ \htick &= \caKappaGeom\, t_P, \\
+ \ladderEnergy &= \caKappaGeom\, E_P, \\
+ c &= \caKappaGeom\, \caSignalSpeed.
+\end{align}
+\end{definition}
+
+В классической литературе планковское время вводят как \gls{symb:auto:mb9458ff0}, неявно отождествляя скорость переноса по ребру решётки~\gls{symb:c0} с макроскопической скоростью света~\gls{symb:clight} (что отвечало бы \gls{symb:auto:m8a427ae2}).
+На гранецентрированной кубической решётке изотропный сферический волновой фронт вписан в однотактовый кубооктаэдр с отношением радиусов \gls{symb:auto:m6f66e0ef},
+поэтому истинный такт автомата короче \gls{symb:tP} в \gls{symb:auto:m41787ae6} раз (\gls{symb:auto:ma9135e45}),
+а скорость звена равна \gls{symb:auto:ma4c33fcd} (\cref{sec:two-c}).
+
+В базовых размерностях длины~\gls{symb:auto:m6c52bedc}, массы~\gls{symb:auto:mfb0f04c0} и времени~\gls{symb:auto:m6d7e0b88} планковские величины имеют вид:
+\begin{align}
+ [t_P] &= \mathrm{T}, &
+ [\ell_P] &= [c\,t_P] = \mathrm{L}, \\
+ [m_P] &= \left[\frac{\planckHbar}{c^{2}t_P}\right] = \mathrm{M}.
+ \label{eq:si-dim-planck-base}
+\end{align}
+Безразмерный геометрический множитель~\gls{symb:auto:kappa} сохраняет размерности времени и скорости:
+\begin{align}
+ [\htick] &= \mathrm{T}, &
+ [\caSignalSpeed] &= \frac{\ell_P}{\htick} = \mathrm{L\,T^{-1}}, \\
+ [c] &= [\caKappaGeom\,\caSignalSpeed] = \mathrm{L\,T^{-1}}.
+ \label{eq:si-dim-speed}
+\end{align}
+Отсюда вся механическая лестница первичных квантов ячейки на паре \gls{symb:auto:mac485f50} однозначно воспроизводит размерности величин в системе СИ:
+\begin{align}
+ [\ladderAction] &= [\planckHbar] = \mathrm{M\,L^{2}T^{-1}}, \\
+ [\ladderEnergy] &= \left[\frac{\ladderAction}{\htick}\right] = \mathrm{M\,L^{2}T^{-2}}, \\
+ [\ladderMomentum] &= \left[\frac{\ladderAction}{\ell_P}\right] = \mathrm{M\,L\,T^{-1}}, \\
+ [\ladderForce] &= \left[\frac{\ladderMomentum}{\htick}\right] = \mathrm{M\,L\,T^{-2}}, \\
+ [u_P] &= \left[\frac{m_P c^{2}}{\ell_P^{3}}\right] = \mathrm{M\,L^{-1}T^{-2}}
+ \quad\text{($\NotationUnitJoulePerCubicMetre$, планковская плотность энергии).}
+ \label{eq:si-dim-ladder}
+\end{align}
+При этом постоянная тонкой структуры~\gls{symb:auto:alphaFs} с самого начала является чистым безразмерным числом решётки (\gls{symb:auto:m01d285d7}, \cref{ch:alpha}), а электрический заряд~\gls{symb:auto:m7d22d637} служит лишь переводом целого топологического инварианта вихря \gls{symb:auto:m3d000ca5} в кулоны.
+

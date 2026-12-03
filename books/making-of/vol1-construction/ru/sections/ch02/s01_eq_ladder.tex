@@ -1,0 +1,45 @@
+\section{Лестница}
+
+Ступени идут сверху вниз.
+На каждой перестаёт действовать одна идеализация предыдущей.
+\begin{equation}
+\label{eq:ladder}
+\begin{array}{rcl}
+c=\infty &\longrightarrow& \text{классическая механика}\\[0.45em]
+c\neq\infty &\longrightarrow& \text{релятивистская механика}\\[0.45em]
+\planckHbar\neq 0 &\longrightarrow& \text{квантовая механика}\\[0.45em]
+\text{рождение частиц} &\longrightarrow& \text{теория поля}\\[0.45em]
+\planckHbar,\,\constGrav,\,\speedC &\longrightarrow& \text{узлы.}
+\end{array}
+\end{equation}
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[carrier panel, x=1cm, y=0.72cm]
+ \def\xL{1.2}
+ \def\xR{8.4}
+ \def\LadderStep#1#2#3{
+ \draw[carrier object] (\xL,#1) -- (\xR,#1);
+ \node[anchor=east] at (\xL-0.15,#1) {#2};
+ \node[anchor=west] at (\xR+0.15,#1) {#3};
+ }
+ \LadderStep{9}{$c=\infty$}{классическая механика}
+ \LadderStep{7.4}{$c\neq\infty$}{СТО}
+ \LadderStep{5.8}{$\planckHbar\neq 0$}{квантовая механика}
+ \LadderStep{4.2}{рождение частиц}{теория поля}
+ \LadderStep{2.6}{$\planckHbar,\,G,\,c$}{узлы на решётке}
+ \foreach \yA/\yB in {9/7.4, 7.4/5.8, 5.8/4.2, 4.2/2.6} {
+ \draw[carrier arrow, carrier muted] (4.9,\yB+0.15) -- (4.9,\yA-0.15);
+ }
+ \node[carrier muted, anchor=north, font=\footnotesize] at (4.9,1.6)
+ {спуск: снимается одна идеализация};
+\end{tikzpicture}
+ \caption{Лестница физических идеализаций: на каждой ступени снимается одно упрощение.}
+ \label{fig:axiom-ladder}
+\end{figure}
+На нижней ступени существенны \gls{symb:hbar}, \gls{symb:Ggrav} и~\gls{symb:clight} сразу.
+Счёт \eqref{eq:state-count} оставляет поле \gls{symb:auto:me3a301f1}
+на узле счётного множества
+(носитель, \cref{def:carrier-sites}; поле и норма, \cref{def:field-a3}).
+Предел \gls{symb:auto:m011c5425} возвращает значение в каждую точку \gls{symb:auto:m658c2b1f}
+и этому счёту противоречит.
+

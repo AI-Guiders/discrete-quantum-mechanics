@@ -28,21 +28,35 @@ def load_gls_map() -> dict[str, str]:
     return gls_map
 
 
+def _read_tex_with_inputs(path: Path, base_dir: Path) -> str:
+    """Read a `.tex` file, stripping comments and recursively expanding relative `\\input{...}`."""
+    text = path.read_text(encoding="utf-8")
+    out_lines: list[str] = []
+    for line in text.splitlines():
+        if line.lstrip().startswith("%"):
+            continue
+        clean = re.sub(r"(?<!\\)%.*$", "", line)
+        m = re.match(r"^\s*\\input\{([^}]+)\}\s*$", clean)
+        if m:
+            rel_target = m.group(1).strip()
+            if not rel_target.endswith(".tex"):
+                rel_target += ".tex"
+            cand_local = (path.parent / rel_target).resolve()
+            cand_base = (base_dir / rel_target).resolve()
+            target_path = cand_local if cand_local.exists() else cand_base
+            if target_path.exists():
+                out_lines.append(_read_tex_with_inputs(target_path, base_dir))
+                continue
+        out_lines.append(clean)
+    return "\n".join(out_lines)
+
+
 def expand_inputs(chapter_dir: str) -> str:
-    """Concatenate all `ch*.tex` files in `books/<chapter_dir>`, stripping comments."""
+    """Concatenate all `ch*.tex` files in `books/<chapter_dir>`, recursively expanding section `\\input{...}`."""
     d = BOOKS_ROOT / chapter_dir
     if not d.exists():
         return ""
-    chapters = []
-    for p in sorted(d.glob("ch*.tex")):
-        text = p.read_text(encoding="utf-8")
-        lines = []
-        for line in text.splitlines():
-            if line.lstrip().startswith("%"):
-                continue
-            line = re.sub(r"(?<!\\)%.*$", "", line)
-            lines.append(line)
-        chapters.append("\n".join(lines))
+    chapters = [_read_tex_with_inputs(p, d) for p in sorted(d.glob("ch*.tex"))]
     return "\n\n".join(chapters)
 
 

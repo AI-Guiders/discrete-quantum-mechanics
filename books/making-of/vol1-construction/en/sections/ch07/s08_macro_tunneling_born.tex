@@ -1,0 +1,24 @@
+\section{Туннелирование на решётке и правило Борна}
+\label{sec:macro-tunneling-born}
+
+Туннелирование на~\gls{symb:Ttemp} есть макроскопическое описание детерминированного затухания эванесцентной моды внутри классически запрещённой области \gls{symb:auto:m61e0cad7} (\gls{symb:auto:mc016e3e9}), а правило Борна \gls{symb:auto:m1f18fb8b} --- статистика биномиального макрофильтра (\cref{prop:determinism}).
+Внутри барьера решёточное соотношение дисперсии первой зоны Бриллюэна переходит с вещественного волнового числа на мнимое \gls{symb:auto:m5211d026} (\gls{symb:auto:mddfdd22b}):
+\begin{gather}
+\label{eq:macro-lattice-tunneling-cosh}
+ \cosh\bigl(\kappa_{\mathrm{tun}}h_L(K)\bigr) - 1
+ = u(K)
+:= \frac{m_{\mathrm{floor}}(K)\,\bigl(V(K)-E(K)\bigr)\,h_L(K)^2}{\hbar^2},\\
+ \tau = \mathrm{e}^{-\kappa_{\mathrm{tun}}h_L(K)} = 1 + u - \sqrt{(1+u)^2 - 1} \in (0,1),\nonumber
+\end{gather}
+причём при переходе на любой когерентный этаж \gls{symb:auto:m3b8445d0} (\gls{symb:auto:mc3fbb38c}, \gls{symb:auto:m9bf3d8ee}) масштабный множитель \gls{symb:auto:mc58b57d2} в~\gls{symb:auto:m37b419c6} тождественно сокращается.
+При \gls{symb:auto:m52bfd8c4} (\gls{symb:auto:mdfd73414}) на цепочке из \gls{symb:Nscale} рёбер толщины \gls{symb:auto:md6eefbe8} формула~\eqref{eq:macro-lattice-tunneling-cosh} воспроизводит квазиклассический интеграл ВКБ:
+\[
+ \frac{\mathcal{A}_{\mathrm{out}}}{\mathcal{A}_{\mathrm{in}}} \;=\; \tau^N \;\simeq\; \exp\!\left(-\frac{1}{\hbar}\int_B\sqrt{2m(V-E)}\,\mathrm{d}x\right).
+\]
+При высоких барьерах \gls{symb:auto:m37ae6afb} декремент затухания \emph{на один элементарный шаг сетки} равен \gls{symb:auto:m8d89de0c} (устраняя градиентную сингулярность \gls{symb:auto:mf06531d2} на масштабе одного ребра), тогда как \emph{на всей толщине макроскопического барьера} \gls{symb:auto:m8add7f2f} полная вероятность прохождения жёстко подавляется по степенному закону:
+\[
+ \left|\frac{\mathcal{A}_{\mathrm{out}}}{\mathcal{A}_{\mathrm{in}}}\right|^2 \;=\; \tau^{2N} \;=\; \mathrm{e}^{-2N\operatorname{arccosh}(1+u)} \;\simeq\; (2u)^{-2N} \;\longrightarrow\; 0.
+\]
+
+Одиночный отсчёт многопиксельного детектора и правило Борна \gls{symb:auto:m66cf201d} следуют из той же локальной динамики: на фоне кипящего вакуума \texttt{VACUUM\_BOIL} (\gls{symb:auto:mcc9da46f} фазовых классов Гейзенберга с подпороговым преднатягом \gls{symb:auto:m1d85f21a} тик) при подлёте одноквантового (\gls{symb:auto:md3411761}) волнового пакета порог \gls{symb:auto:m0a59ef84} тик в такт~\gls{symb:auto:mda153078} первым преодолевает один резонансный узел~\gls{symb:auto:mb8202da0}. Волна разрядки от узла~\gls{symb:auto:mb8202da0} распространяется по детектору со скоростью~\gls{symb:c0} и снимает заряд с соседних узлов до достижения ими порога; при многоквантовом фронте (\gls{symb:auto:m40efc0dd}) порог в такт~\gls{symb:auto:mda153078} проходят сразу несколько узлов, давая многофотонное совпадение. Усреднение по такту прихода волны относительно \gls{symb:auto:mcc9da46f} фазовых классов вакуума воспроизводит распределение \gls{symb:auto:m66cf201d}.
+

@@ -1,0 +1,75 @@
+\section{Термодинамические потенциалы на \gls{symb:Ttemp}}
+\label{sec:thermo-potentials}
+
+Классические потенциалы относятся к макроуровню~\gls{symb:Ttemp}: на~\gls{symb:Mlayer} нет температуры прибора
+и нет гиббсовского ансамбля по~\gls{symb:auto:m54fd1711} (\cref{prop:determinism}).
+Их можно задать однозначно, если зафиксировать абсолютную энтропию по Планку
+(\cref{ch:axiom-rationale}) и связать макроскопические \gls{symb:auto:mb2c7c0ca}, \gls{symb:auto:m511993d3}, \gls{symb:auto:mc9ee5681} с лестницей
+Теорема~\ref{thm:51} после осреднения с биномиальным ядром (\cref{def:soft-readout}).
+
+\paragraph{Внутренняя энергия.}
+Из леммы~\ref{lem:51e} следует энергия на~\gls{symb:Mlayer} дискретна: \gls{symb:auto:m6dede352},
+\gls{symb:auto:m2187a21c}.
+На~\gls{symb:Ttemp} в объёме~\gls{symb:auto:mc9ee5681} прибор видит гладкую плотность возбуждений
+\gls{symb:auto:m16b212b1} и определяет
+\begin{equation}
+\label{eq:internal-energy}
+ U(V)=\int_V \mathscr{n}_E(X)\,\ladderEnergy\,\mathrm{d}^3X
+ = \int_V u(X)\,\mathrm{d}^3X,
+ \qquad u=\mathscr{n}_E \ladderEnergy.
+\end{equation}
+Вакуум (\gls{symb:auto:mff3a11de} везде) даёт \gls{symb:auto:m212d23d2}; это согласуется с \gls{symb:auto:m20182b4e} при \gls{symb:auto:m4b9df12b},
+если основное состояние невырождено (\gls{symb:auto:mfe44ded3} в формулировке Планка).
+
+\paragraph{Давление и модуль.}
+Модуль~\gls{symb:auto:m5b623fe0} (\cref{def:kp}) --- планковское давление несжимаемой решёточной жидкости:
+вращатель насыщается при \gls{symb:auto:m38bcb526}.
+В термодинамике объём~\gls{symb:auto:mc9ee5681} --- макрообъём прибора; давление~\gls{symb:auto:m511993d3} --- сопряжённая
+к~\gls{symb:auto:mc9ee5681} величина при медленных деформациях фона.
+В натуральных единицах (\gls{symb:auto:m69ead52c}) равновесный вакуум (\gls{symb:auto:m88851fb0})
+лежит у нижней границы насыщения; для малых отклонений \gls{symb:auto:mb6a16b68}
+\begin{equation}
+\label{eq:pressure-linear}
+ P \;\approx\; K_P\,\frac{\delta\rho}{K_P} = \delta\rho,
+ \qquad
+ \left.\frac{\partial P}{\partial V}\right|_{T}
+ \sim -\frac{K_P}{V}\quad\text{при фиксированной массе.}
+\end{equation}
+Полная нелинейная связь \gls{symb:auto:m22510d36} задаётся той же насыщающей фазой,
+из которого в \cref{sec:gl-free-energy} получен член \gls{symb:auto:m651def4a}
+(\gls{symb:auto:m31008fe7});
+\gls{symb:auto:mc5d7c41e} описывает \emph{поле}~\gls{symb:auto:Phi}, а \gls{symb:auto:m511993d3} и~\gls{symb:auto:mb2c7c0ca} --- скаляры
+субъекта наблюдения на~\gls{symb:Ttemp}.
+
+\paragraph{Энтропия.}
+На~\gls{symb:Mlayer} энтропия фазы --- мера смешения аргументов~\gls{symb:auto:m395df8f7}
+в пределах одной ячейки~\gls{symb:Vp} при фиксированном~\gls{symb:auto:mc3156e00}.
+После~\gls{symb:auto:calB} прибор не различает микрофазу внутри вокселя:
+макроэнтропия~\gls{symb:Scell} --- функция \gls{symb:Ttemp} и макропараметров, согласованная с
+\[
+ S = k_{\mathrm{B}}\ln W
+\]
+(Планк), где \gls{symb:auto:me2415cb7} --- число равновесных \emph{макро}состояний, неразличимых readout'ом.
+Условие \gls{symb:auto:md52a5f1d} задаёт нулевую точку шкалы и делает
+абсолютными потенциалы ниже.
+
+\paragraph{Функции Гельмгольца и Гиббса.}
+При фиксированных \gls{symb:Ttemp} и~\gls{symb:auto:mc9ee5681} (канонический ансамбль на~\gls{symb:Ttemp}) определяют
+\begin{equation}
+\label{eq:helmholtz}
+ F = U - TS.
+\end{equation}
+При фиксированных \gls{symb:Ttemp} и~\gls{symb:auto:m511993d3} вводят энтальпию \gls{symb:auto:mb49a5667} и
+\begin{equation}
+\label{eq:gibbs}
+ G = H - TS = U + PV - TS = F + PV.
+\end{equation}
+Связи \gls{symb:auto:m227d575c}, \gls{symb:auto:madb5a839} --- стандартные
+тождества при гладкости \gls{symb:auto:m36a461ce}; модель не подменяет их новыми аксиомами,
+а фиксирует \emph{микроскопические} якоря \gls{symb:E0} и~\gls{symb:KP}, из которых \gls{symb:auto:mb2c7c0ca} и~\gls{symb:auto:m511993d3}
+следуют после~\eqref{eq:internal-energy} и насыщения фазы.
+Полевая свободная энергия~\eqref{eq:gl-free-energy} --- другой уровень описания:
+\gls{symb:auto:m05ab2080} для неоднородного \gls{symb:auto:md02790fc}, тогда как \gls{symb:auto:me69f20e9} в~\eqref{eq:helmholtz}
+--- скаляр равновесного объёма~\gls{symb:auto:mc9ee5681}.
+Химический потенциал \gls{symb:auto:m257d8ac7}.
+

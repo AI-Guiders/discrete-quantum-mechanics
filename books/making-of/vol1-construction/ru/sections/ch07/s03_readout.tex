@@ -1,0 +1,72 @@
+\section{Оператор осреднения \gls{symb:auto:calB}}
+\label{sec:readout}
+
+Вопрос не в «вкусе сглаживания'', а в том, какой ответ даёт прибор,
+если микрошаг ограничен световым конусом (\cref{ax:A1}) и одна планковская ячейка
+не является наблюдаемой (\cref{ch:foundations}).
+Фиксируем четыре посылки прибора на~\gls{symb:Ttemp}:
+\begin{enumerate}[label=\textbf{C\arabic*:},leftmargin=*]
+\item \label{cond:C0}
+ прибор не разрешает одну ячейку~\gls{symb:Vp} --- только поле на многих узлах;
+\item \label{cond:C1}
+ до статистики \gls{symb:auto:meba1c310} осреднение линейно по~\gls{symb:auto:m395df8f7} (макро-линейность, \cref{ax:A8});
+\item \label{cond:C2}
+ веса ядра неотрицательны и нормированы: \gls{symb:auto:ma23dad9c}, \gls{symb:auto:mebbec1ce};
+\item \label{cond:C3}
+ за один такт~\gls{symb:dt} сигнал идёт только по светоподобным рёбрам длины~\gls{symb:a};
+ центральный узел за один такт в апертуру не попадает;
+\item \label{cond:C4}
+ вес узла в мягком поле пропорционален числу допустимых null-путей,
+ дошедших до события прибора (дискретный Green конуса), а не произвольной «шапке''.
+\end{enumerate}
+
+\begin{definition}[Осреднение с биномиальным ядром]
+\label{def:soft-readout}
+На ортогональном срезе произведения осей
+\[
+ \Phi(X,t)=\bigl(\tfrac14[1,2,1]\bigr)^{\otimes 2R} * z(x,t).
+\]
+Эквивалентно одному проходу свёртки \gls{symb:auto:m455948a7} с ядром \gls{symb:auto:m36b56e4d}.
+Параметр \gls{symb:auto:md58fad03} --- число проходов (ширина прибора), не планковский предел.
+\end{definition}
+
+\begin{proposition}[Вывод \gls{symb:auto:m0828722d} на цепи]
+\label{prop:kernel-121}
+Пусть на одномерной цепи~\gls{symb:auto:Z} выполнены \ref{cond:C3}--\ref{cond:C4}
+и глубина апертуры минимальна: ровно два такта (туда и обратно).
+Тогда линейное осреднение (\ref{cond:C1}) с весами по числу путей даёт ядро
+\gls{symb:auto:mea2d4641} на соседях \gls{symb:auto:m59af3d81}.
+\end{proposition}
+
+\begin{proof}
+\pusing{\ref{cond:C3}}
+за один такт из \gls{symb:auto:m11f6ad8e} достижимы только \gls{symb:auto:m5addc9ad}; центр \gls{symb:auto:m11f6ad8e} не входит в однотактовую апертуру.
+\pusing{\ref{cond:C4} и минимальной глубины~2}
+учитываем все пути длины~2 с возвратом в окрестность \gls{symb:auto:m11f6ad8e}.
+Один light-like шаг вдоль оси --- равновероятный выбор \gls{symb:auto:mb2e77e0a}:
+атом \gls{symb:auto:m15acf1a2}.
+Два независимых шага дают смещения \gls{symb:auto:m5baf84aa} с кратностями \gls{symb:auto:m01a8e1c7}.
+После переноса весов на support \gls{symb:auto:m59af3d81} относительно центра и нормировки (\ref{cond:C2})
+получаем \gls{symb:auto:m6845ee6d}.
+\end{proof}
+
+\begin{remark}[Ортогональный срез и \latGCKshort]
+На product-срезе (независимые null-шаги по осям) тот же аргумент по каждой оси
+и \ref{cond:C1} дают \gls{symb:auto:calB} из \cref{def:soft-readout}.
+На полном носителе \latGCKshort\ соседство~\gls{symb:N12} не является кубом \gls{symb:auto:m5f279bd7}:
+нативное ядро глубины~2 --- сумма по путям на графе~\gls{symb:N12}
+(в \cref{thm:t-cr}: \gls{symb:auto:m696d71e9}, изотропный второй момент \gls{symb:auto:m6c7daafc}).
+Сепарабельная формула в \cref{def:soft-readout} --- удобная запись на срезе;
+спектральные оценки T-CR переносятся на ядро Грина по \gls{symb:N12} с той же шкалой~\gls{symb:auto:m9e11e36d}.
+\end{remark}
+
+\begin{remark}[Что не следует]
+\begin{itemize}[nosep]
+\item \textbf{Не} утверждается единственность среди всех положительных ядер с тем же support:
+ выбран класс C0--C4 (Green путей), а не block-mean и не равномерный шар в решётке ---
+ они дают ложные края и не совпадают со счётом null-путей.
+\item При фиксированном \gls{symb:auto:md58fad03} оператор \gls{symb:auto:calB} не инъективен
+ (лемма «\gls{symb:auto:calB} необратима'', \cref{lem:236}): разные \gls{symb:auto:m395df8f7} могут давать одно~\gls{symb:auto:Phi}.
+\end{itemize}
+\end{remark}
+

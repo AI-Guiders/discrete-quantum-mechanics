@@ -1,0 +1,36 @@
+\section{Теорема об обратимости фолдинга и конструктивном синтезе белка и гена за \gls{symb:auto:m4b07d37b}}
+\label{sec:bio-constructive-inverse-folding}
+
+В континуальной биоинформатике обратная задача белковой инженерии (\emph{inverse folding / de novo protein design} --- построение аминокислотной последовательности и кодирующего гена по заданной функции и энергии стабильности) не имеет аналитического решения, так как прямое отображение аппроксимируется многомиллиардными нейросетевыми весами.
+На решётке~\latGCKshort\ все три звена прямого конвейера (\gls{symb:auto:m06237829}, \gls{symb:auto:mc232f43f}, \gls{symb:auto:m828a1085}) заданы конечными алгебраическими таблицами, благодаря чему обратная задача решается конструктивно за линейное время \gls{symb:auto:m4b07d37b}:
+
+\begin{theorem}[Конструктивный синтез белка и гена по заданным свойствам]
+\label{thm:bio-constructive-inverse-folding}
+Пусть на носителе~\gls{symb:Mlayer} задана спецификация
+\[
+ \mathcal{S} \;=\; \bigl(\{\mathbf{w}_m\}_{m=1}^{K},\; \sigma_{\mathrm{cat}},\; \sigma_{\mathrm{ATP}},\; \sigma_{\mathrm{TM}},\; \sigma_{\mathrm{Ig}},\; Q_{\mathrm{min}}\bigr),
+\]
+включающая \gls{symb:Kscale} целевых триплетов промотора \gls{symb:auto:m180bdab0}, флаги каталитической триады~\gls{symb:auto:m8fcf70a3}, АТФ-мотора Уокера~\gls{symb:auto:m08b2b0de}, трансмембранного стержня~\gls{symb:auto:mb7aac4f6}, синаптической полярности \gls{symb:auto:ma246b661} и минимальный порог термодинамической стабильности \gls{symb:auto:m5b8e20ad}. Тогда существует детерминированный алгоритм времени \gls{symb:auto:m4b07d37b}, строящий последовательность \gls{symb:auto:me54f480d} и кодирующий ген \gls{symb:auto:m8174d882}, для которых выполняются три точных свойства:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Точная обратимость чтения большой бороздки (\gls{symb:auto:m12b5c1e6}):}
+ отображение синтеза чтеца \gls{symb:auto:mde20834d}, заданное правилом
+ \begin{equation}
+ \label{eq:bio-inverse-groove-reader}
+ \mathrm{synth}(3) = 2\ (\text{Arg}),\quad
+ \mathrm{synth}(2) = 15\ (\text{Gln}),\quad
+ \mathrm{synth}(1) = 19\ (\text{Glu}),\quad
+ \mathrm{synth}(0) = 3\ (\text{Ala}),
+ \end{equation}
+ является правым обратным к оператору чтения большой бороздки (\gls{symb:auto:m9ff0d956} для всех \gls{symb:auto:m65489256}). Подстановка троек \gls{symb:auto:m94325385} на кубооктаэдрические смещения \gls{symb:auto:m6ba0876e} внутри петли длины \gls{symb:auto:m35877159} даёт \gls{symb:Kscale}-пальцевую кассету \texttt{C2H2}, гарантированно распознающую слово \gls{symb:auto:mfdbc8a53}.
+\item \textbf{Модульная аддитивность замков и энергии укладки (\gls{symb:auto:me4b98e9f}):}
+ последовательная конкатенация функциональных кассет (\gls{symb:auto:m8fcf70a3}: реле \gls{symb:auto:mcc3371eb}, \gls{symb:auto:m2ee429c9}; \gls{symb:auto:m08b2b0de}: зажим Уокера \texttt{6-3-3-3-3-6-17-1}, \gls{symb:auto:m9a47127a}; \gls{symb:auto:mb7aac4f6}: стержень длины \gls{symb:auto:m05a75c12}; \gls{symb:auto:m0b1c863d}: дисульфидный домен длины \gls{symb:auto:m06d280f2}) с добавлением \gls{symb:auto:alpha}-спиральных витков \texttt{3-19-0-3-17} (солевой мостик \gls{symb:auto:ma508d718}, \gls{symb:auto:m38f9ebf3} на виток) монотонно увеличивает число водородных квантов до выполнения \gls{symb:auto:ma8b2ef5d} при строгом сохранении самоизбегаемости на узлах~\latGCKshort.
+\item \textbf{Защита рамки считывания при обратной трансляции (\gls{symb:auto:m568b9955}):}
+ выбор для каждого из 20 кодирующих классов \gls{symb:auto:maf1273c2} канонического триплета \gls{symb:auto:m2bc794e4}, оканчивающегося исключительно на трёхсвязевое основание \gls{symb:auto:meabd0281} (\texttt{C} или \texttt{G}), гарантирует отсутствие внефазовых старт-кодонов \texttt{ATG} (\gls{symb:auto:m4e136687}) и сохраняет открытую рамку считывания длины~\gls{symb:L} при прямой верификации \gls{symb:Mlayer}-конвейером.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Прямой подстановкой четырёхслотовых профилей~\eqref{eq:bio-major-groove-code} проверяется, что вилки классов \gls{symb:auto:m5431d55f} дают максимум комплементарных квантов~\gls{symb:auto:m4c4489bc} именно на основаниях \gls{symb:auto:m7374a4d2}, откуда \gls{symb:auto:m7e96cc0f}.
+Поскольку каждый стабилизирующий 5-остаточный модуль \texttt{3-19-0-3-17} имеет строго положительный вклад \gls{symb:auto:m73886c10} и конечную длину, условие \gls{symb:auto:ma8b2ef5d} достигается не более чем за \gls{symb:auto:m30de3139} шагов.
+Наконец, для возникновения триплета \gls{symb:auto:mddc2df77} со сдвигом рамки +1 или +2 необходимо, чтобы предшествующий кодон оканчивался на \gls{symb:auto:mc016154f} либо на пару \gls{symb:auto:m60641ede}; однако в каноническом подкоде для всех \gls{symb:auto:maf1273c2} выполнено \gls{symb:auto:m78215bd5}, что делает внефазовую инициацию невозможной.
+\end{proof}
