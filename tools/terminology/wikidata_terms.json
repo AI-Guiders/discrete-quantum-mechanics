@@ -6453,5 +6453,208 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "матрица Якоби": {
+    "query": "матрица Якоби",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q506041",
+    "label_ru": "матрица Якоби",
+    "label_en": "Jacobian matrix",
+    "aliases_ru": [
+      "якобиан"
+    ],
+    "aliases_en": [
+      "Jacobi matrix",
+      "Jacobi system",
+      "Jacobian"
+    ],
+    "mathworld_id": "Jacobian",
+    "eom_id": "Jacobian",
+    "proofwiki_id": "",
+    "nlab_id": "Jacobian",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Кэли — Вейерштрасса": {
+    "query": "Кэли — Вейерштрасса",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "Arthur Cayley (Q159430)",
+      "Cayley (Q1051986)",
+      "Кэли",
+      "Кэли, Артур",
+      "Weierstrass M-test (Q1072412)"
+    ]
+  },
+  "тройка Кэли — Вейерштрасса": {
+    "query": "тройка Кэли — Вейерштрасса",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "ménage à trois (Q1159593)",
+      "trio (Q16145172)",
+      "Тройка",
+      "Тройка (транспортная карта)",
+      "Arthur Cayley (Q159430)"
+    ]
+  },
+  "Вейля — Швингера": {
+    "query": "Вейля — Швингера",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "Weyl equation (Q2566340)",
+      "Вейля уравнение",
+      "Верляйн, Паскаль",
+      "Schwinger–Dyson equation (Q1269302)",
+      "Швингера уравнения"
+    ]
+  },
+  "соотношение Вейля — Швингера": {
+    "query": "соотношение Вейля — Швингера",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "relation (Q930933)",
+      "relation (Q107223533)",
+      "Соотношение",
+      "Соотношение сторон экрана",
+      "Weyl equation (Q2566340)"
+    ]
+  },
+  "функционал Гинзбурга — Ландау": {
+    "query": "функционал Гинзбурга — Ландау",
+    "ok": true,
+    "source": "wikipedia_ru",
+    "qid": "",
+    "label_ru": "Скалярная теория поля",
+    "label_en": "",
+    "aliases_ru": [
+      "Скалярная теория поля"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "энергия Гинзбурга — Ландау": {
+    "query": "энергия Гинзбурга — Ландау",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "energy (Q11379)",
+      "S.P. Korolev Rocket and Space Corporation Energia (Q763402)",
+      "Энергия",
+      "Энергия — Буран",
+      "Ginzburg–Landau–Abrikosov–Gor'kov theory (Q900905)"
+    ]
+  },
+  "базис Вейля — Швингера": {
+    "query": "базис Вейля — Швингера",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "basis (Q189569)",
+      "base (Q11361359)",
+      "Базис",
+      "Базис циклов",
+      "Weyl equation (Q2566340)"
+    ]
+  },
+  "упаковка Вигнера — Зейтца": {
+    "query": "упаковка Вигнера — Зейтца",
+    "ok": false,
+    "source": "none",
+    "qid": "",
+    "label_ru": "",
+    "label_en": "",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": [
+      "data compression (Q2493)",
+      "product packaging (Q207822)",
+      "Упаковка",
+      "Упаковка кругов",
+      "Вигнера-Вилля преобразование"
+    ]
   }
 }
