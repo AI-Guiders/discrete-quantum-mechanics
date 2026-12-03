@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</title>
+<link rel="next" href="sect0002.html" title="Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии" />
+<link rel="prev" href="ch-eng-electrical-engineering.html" title="Теоретическая электротехника фазовой эстафеты на кубооктаэдрах O2(3)" />
+<link rel="up" href="index.html" title="Книга III. Инженерный справочник (Lean 4 Blueprint)" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class=" active current">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class="">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="ch:eng-silicon-architecture">3 Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</h1>
+
+<p>В то время как абстрактная информатика (полнота Поста и редукция 3-SAT) принадлежит чистой математике, её физическая реализация в аппаратуре без внешней ленты Тьюринга определяется пятью инженерными законами ДКМ: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Подпороговые обратимые вычисления без тепла Ландауэра:</b> двухтактовый симплектический шаг Верле: </p>
+<div class="displaymath" id="a0000000014">
+  \[  \varphi (t+1) \; =\;  \bigl(2\varphi (t) - \varphi (t-1) + \Phi _{\mathrm{gate}}\bigr) \bmod 512  \]
+</div>
+<p> биективен на 72-битном двухтактовом регистре ячейки&#160;\(B_2(3)\), поэтому любая логическая передача внутри мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (до 40 шагов фазы) излучает ровно нуль тепловых квантов, обходя тепловой предел необратимого стирания Ландауэра. </p>
+</li>
+  <li><p><b class="bfseries">Диагонализация взаимной индукции между двенадцатью катушками кубооктаэдра&#160;\(O_2(3)\):</b> вокруг любой выбранной оси катушки на оболочке&#160;\(O_2(3)\) остальные 11 катушек распадаются на 4 соседа под углом 60 градусов (скалярное произведение +1), 2 ортогональных соседа под углом 90 градусов (скалярное произведение 0), 4 тупоугольных соседа под углом 120 градусов (скалярное произведение -1) и 1 антиподальный партнёр под углом 180 градусов (скалярное произведение -2), так что внеосевая взаимная индукция сокращается тождественно: </p>
+<div class="displaymath" id="a0000000015">
+  \[  4\cdot (+1) + 2\cdot 0 + 4\cdot (-1) \; =\;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Безветвевой аппаратный стек:</b> </p>
+<ul class="itemize">
+  <li><p>\(\mathbb {Z}_{512}\): девятибитная модулярная арифметика на кольце&#160;\(\mathbb {Z}_{512}\) с бабочкой ротатора Грея&#160;\(\mathcal{C}_3\), \(\mathcal{S}_3\) и делением Безу; </p>
+</li>
+  <li><p>36-битной шины полушага: тридцатишестибитная четырёхполосная шина по основанию 512 без ошибок плавающей запятой; </p>
+</li>
+  <li><p>72-битной ячейки Верле: универсальное 72-битное ядро двухтактовой ячейки&#160;\(B_2(3)\) (8 девятибитных регистров, двенадцатилучевой затвор и фильтр Паули); </p>
+</li>
+  <li><p>Module&#160;17  18: безветвевое восстановление всех 512 фаз из акустического давления и кирального тока, однотактовая замкнутая фазовая автоподстройка частоты и четырёхканальный нильпотентный томограф Неймана: </p>
+<div class="displaymath" id="a0000000016">
+  \[  P_{\mathrm{sound}} \; =\;  \mu _0\mu _1\bigl(128 - \mathcal{C}_3(\Delta \varphi )\bigr), \qquad J_{\mathrm{rxn}} \; =\;  \mu _0\mu _1\, \mathcal{S}_3(\Delta \varphi ), \qquad (2I_4 + N_{\mathrm{nil}})^{-1} \; =\;  \frac{1}{24}\bigl(12 I_4 - 6 N_{\mathrm{nil}} + 3 N_{\mathrm{nil}}^2\bigr).  \]
+</div>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Трёхслойная градиентная и активная синфазная радиационная защита без вторичного тормозного рентгеновского ливня:</b> классические однородные свинцовые экраны (атомный номер 82) при попадании быстрых протонов и электронов создают резкий скачок оболочечного импеданса, порождающий тормозное рентгеновское излучение (6 ионизирующих квантов на удар), а быстрые нейтроны отражают упруго без потери кинетической энергии. Инженерный стандарт радиационной защиты ДКМ устраняет оба дефекта: </p>
+<ul class="itemize">
+  <li><p><em>Пассивный трёхслойный градиентный композит (снаружи внутрь):</em> </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Внешний согласующий и нейтронозахватный слой:</b> водородно-пассивированный алюмоборосиликатный слой (атомный номер тетраэдра 46, превышающий полупорог Паули&#160;\(P_{\mathrm{Pauli}}(3)\) 2048 с антиотражающим окном Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\) 288/289) замедляет быстрые нейтроны на водороде и захватывает их на боре с безнейтронным распадом в три замкнутых альфа-тетраэдра гелия; </p>
+</li>
+  <li><p><b class="bfseries">Средний двенадцатилучевой делитель фазового импульса:</b> изотропная гранецентрированная кубическая решётка алюминия и меди расщепляет надпороговый противофазный разворот&#160;\(\Phi _{\mathrm{Pauli}}\) (256) по 12 координационным лучам кубооктаэдра&#160;\(O_2(3)\) на подпороговые шаги&#160;\(\Delta \varphi _{\mathrm{seam}}\) (21), переводя энергию удара в мёртвую зону затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41) с нулевым выходом тормозного рентгена; </p>
+</li>
+  <li><p><b class="bfseries">Внутренний запорный слой высокой плотности:</b> замкнутые оболочки вольфрама, золота, свинца или висмута поглощают остаточный мягкий хвост. </p>
+</li>
+</ol>
+</li>
+  <li><p><em>Активный двенадцатилучевой синфазный купол противофазного стазиса:</em> включение синфазного режима на 12 катушках резонатора кубооктаэдра&#160;\(O_2(3)\) при максимальной мантиссе&#160;\(K_P\) (64) поднимает фазовый импеданс ворот в 833 раза относительно вакуумного пола&#160;\(\varepsilon (3)\) (8192): </p>
+<div class="displaymath" id="a0000000017">
+  \[  D_{\mathrm{shield,\max }} \; =\;  833\, \varepsilon (3) \; =\;  6\, 823\, 936, \qquad |z_{\mathrm{rad}}| \; {\lt}\;  \frac{41 \times 6\, 823\, 936}{64} \; =\;  4\, 371\, 584 \quad \Longrightarrow \quad \Phi _{\mathrm{scatter}} \; =\;  0,  \]
+</div>
+<p> так что внешний радиационный удар после деления на импеданс экрана падает ниже порога 41 и полностью гасится мёртвой зоной затвора. </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Четырёхрежимная теория упругости пружины, усталость авиационных конструкций&#160;\(\sigma _{-1}\) и нелинейный упругий маятник:</b>  на решётке металлов с координацией&#160;\(O_2(3)\) и кольцом&#160;\(\mathbb {Z}_{512}\) фазовая деформация связи проходит четыре точных режима: </p>
+<ul class="itemize">
+  <li><p><em>Режим&#160;I (Идеальная упругость Гука и бесконечный усталостный ресурс, деформация от 0 до 40 шагов фазы):</em> возвращающая сила строго линейна, а внутреннее решёточное трение тождественно равно нулю, поэтому накопленное усталостное повреждение равно нулю при любом числе циклов нагружения (физический предел неограниченной выносливости металла&#160;\(\sigma _{-1}\)); </p>
+</li>
+  <li><p><em>Режим&#160;II (Внутреннее трение с нагревом решётки и предел прочности&#160;\(\sigma _{\mathrm{B}}\), деформация от 41 до 128 шагов фазы):</em> начиная с порога 41 в концентраторах напряжений открывается квантовый сброс энергии в фононные колебания решётки (внутреннее трение и акустическая эмиссия даже в вакууме), а на четверть-периоде&#160;\(Q_\square \) (128) возвращающая сила достигает абсолютного потолка прочности связи; </p>
+</li>
+  <li><p><em>Режим&#160;III (Разупрочнение и образование шейки, от 129 до 255 шагов) и Режим&#160;IV (Противофазный потолок 256 и рождение дислокации Бюргерса):</em> за пиком 128 сила сопротивления убывает, а переход с 256 на 257 шаг фазы вызывает топологический скачок переноса ветви — рождение квантованной дислокации Бюргерса и зарождение усталостной микротрещины; </p>
+</li>
+  <li><p><em>Связанный упругий маятник на произвольных углах и пересчёт в предельные напряжения и критическую скорость удара фон Кармана&#160;\(v_{\mathrm{Karman}}\):</em> нормировка пороговых фаз (40, 128 и 256) на двумерный фазовый объём ячейки (65 536) через модуль Юнга&#160;\(E\) и продольную скорость звука&#160;\(c_s\) даёт предел выносливости&#160;\(\sigma _{-1}\), предел прочности&#160;\(\sigma _{\mathrm{B}}\) и критическую скорость ударного разрыва фон Кармана&#160;\(v_{\mathrm{Karman}}\): </p>
+<div class="displaymath" id="a0000000018">
+  \[  \sigma _{-1} \; =\;  \frac{5\, E}{8\, 192}, \qquad v_{-1} \; =\;  \frac{5\, c_s}{8\, 192}, \qquad \sigma _{\mathrm{B}} \; =\;  \frac{E}{512}, \qquad v_{\mathrm{Karman}} \; =\;  \frac{c_s}{256}.  \]
+</div>
+</li>
+  <li><p><em>Оговорка о стендовой верификации:</em> калибровка модельных порогов (41, 128, 256) к кривым усталости Вёлера конкретных поликристаллических авиационных и судостроительных сплавов требует независимых стендовых испытаний в вакууме с регистрацией акустической эмиссии. </p>
+</li>
+</ul>
+</li>
+</ol>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-eng-electrical-engineering.html" title="Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="index.html" title="Книга III. Инженерный справочник (Lean 4 Blueprint)"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0002.html" title="Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

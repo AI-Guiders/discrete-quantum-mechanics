@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Урок 7. Двухканальная логика Поста, семантический изоморфизм 3-SAT и встроенный шифр Вернама</title>
+<link rel="next" href="ch-course-stage3-quantum.html" title="Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла" />
+<link rel="prev" href="sect0008.html" title="Урок 6. Матанализ без континуума: точные интегралы Френеля, Якоби, Дирихле, Бесселя и пять лиц Единицы" />
+<link rel="up" href="ch-course-stage2-math.html" title="Ступень II. Математика и информатика внутри носителя" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга IV. Курс единого естествознания (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">«Физика курильщика» против «физики здорового человека»: три закона Ньютона в целых числах и пять следствий дискретности решётки</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage1-carrier.html"><span class="toc_ref">2</span> <span class="toc_entry">Ступень I. Устройство носителя и рождение трёхмерного пространства</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Урок 1. Задача о самозамкнутом автомате: почему пространство трёхмерно и откуда берётся единица</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Урок 2. Почему строительный блок Вселенной — это двенадцатилучевой кубооктаэдр \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Урок 3. Три родные системы счисления кольца \(\mathbb {Z}_{512}\): девятибитный провод, восьмеричный код и бабочка Грея</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-course-stage2-math.html"><span class="toc_ref">3</span> <span class="toc_entry">Ступень II. Математика и информатика внутри носителя</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Урок 4. Бабочка ротатора на проекциях \(\mathcal{C}_3\) и \(\mathcal{S}_3\), формула Эйлера и постоянный вронскиан \(\mathcal{W}_3\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Урок 5. Как отдать ротатору и шагу Верле всю арифметику (умножение без умножителей)</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Урок 6. Матанализ без континуума: точные интегралы Френеля, Якоби, Дирихле, Бесселя и пять лиц Единицы</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0009.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Урок 7. Двухканальная логика Поста, семантический изоморфизм 3-SAT и встроенный шифр Вернама</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage3-quantum.html"><span class="toc_ref">4</span> <span class="toc_entry">Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0010.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Урок 8. Мёртвая зона затвора \(\Delta \varphi _{\mathrm{disc}}\) и полное квантование всех наблюдаемых</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Урок 9. Корпускулярно-волновой дуализм и вывод правила Борна из пина переноса девятибитного сумматора</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0013.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Урок 11. Почему невозможен Демон Лапласа, но работает двенадцатилучевой Геометрический Демон Максвелла</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage4-particles-cosmos.html"><span class="toc_ref">5</span> <span class="toc_entry">Ступень IV. Элементарные частицы, ядра, гравитация и космология</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0014.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Урок 12. Запуск Вселенной из слова \(\mathrm{IV}(3)\): тишина октанта, храповик и рождение вихрей на втором такте</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Урок 13. Симплициальный атлас \(\mathcal{C}_{13}\), расшифровка «магических букв» групп симметрий, постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр частиц</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Урок 14. Гравитация без сингулярности, ядерная паста и вакуумное гало без тёмной материи</span></a>
+ </li>
+<li class="">
+  <a href="sect0017.html"><span class="toc_ref">5.4</span> <span class="toc_entry">Урок 15. Секунда без атома цезия, полупериодное горлышко и двухэпоховая космология</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage5-chemistry.html"><span class="toc_ref">6</span> <span class="toc_entry">Ступень V. Химия, таблица Менделеева и дизайн материалов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0018.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Урок 16. Вся таблица Менделеева из оболочек кубооктаэдра, остров стабильности и золото</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Урок 17. Химическая связь, седло реакции на четверть-периоде \(Q_\square \) и когерентное схлопывание барьера в 587 раз</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Урок 18. Куперовские пары, нитинол и высокотемпературные сверхпроводники</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage6-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Ступень VI. Биология, генетический код ДНК и морфогенез органов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0021.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Урок 19. Делитель водородной связи \(N_{\mathrm{HB}}(3)\) и три планетарных окна жизни</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Урок 20. Генетический код из 64 кодонов на 20 аминокислот, иммунитет к сдвигу рамки и фолдинг за линейное время</span></a>
+ </li>
+<li class="">
+  <a href="sect0023.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Урок 21. Четыре стадии морфогенеза органов и кортикальная колонка коры головного мозга</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage7-engineering.html"><span class="toc_ref">8</span> <span class="toc_entry">Ступень VII. Кремниевый чип и инженерные установки своими руками</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0024.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Урок 22. Как устроен девятибитный безветвевой чип и аналоговая трёхмерная резонансная решётка</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Урок 23. Баллистическая энергетика, противофазная вихревая батарея, фазовый инвертор и гравитационно-импедансный привод</span></a>
+ </li>
+<li class="">
+  <a href="sect0026.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Урок 24. Автономный синтез молекул жизнеобеспечения, стазис-телепортер и подпороговый фазовый модем</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Урок 25. Четырёхканальный голономный интерфейс и гомеостаз биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Урок 26. Теория взаимодействия систем: потеря информации в каскаде и автокалибровка неидеального стенда</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Урок 27. Дискретная теория возмущений, конечная калибровка и происхождение комбинаторных чисел 10, 11 и 26</span></a>
+ </li>
+<li class="">
+  <a href="sect0030.html"><span class="toc_ref">8.7</span> <span class="toc_entry">Урок 28. Сводная архитектура шести отраслей инженерии, четырёхслойный кремниевый гетеропереход и автокалибровка двенадцатилучевого резонатора</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">9</span> <span class="toc_entry">Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию</span></a>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000010">3.4 Урок 7. Двухканальная логика Поста, семантический изоморфизм 3-SAT и встроенный шифр Вернама</h1>
+<p>Как наш клеточный автомат вычисляет произвольные булевы функции? Возьмём два антиподальных полюса кольца&#160;\(\mathbb {Z}_{512}\) (0 и 256) и сопоставим им булевы значения: </p>
+<div class="displaymath" id="a0000000073">
+  \[  b = 1\  \; \longleftrightarrow \;  \psi = 0\  \bigl(\mathcal{C}_3(0)=+128\bigr), \qquad b = 0\  \; \longleftrightarrow \;  \psi = 256\  \bigl(\mathcal{C}_3(256)=-128\bigr).  \]
+</div>
+<p> На этих полюсах два канала треугольной грани кубооктаэдра&#160;\(K_3\) реализуют <b class="bfseries">функционально полный булев базис Эмиля Поста</b>: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Канал&#160;1 (обратимая линейная фазовая алгебра до ротатора — отрицание и сумма по модулю два):</b> инверсия бита — это сдвиг фазы на полупериод Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (+256), меняющий знак проекции&#160;\(\mathcal{C}_3\), а сложение по модулю два трёх битов — это сложение самих фаз на девятибитном проводе кольца&#160;\(\mathbb {Z}_{512}\). </p>
+</li>
+  <li><p><b class="bfseries">Канал&#160;2 (необратимое постротаторное деление со сбросом остатка — дизъюнкция и конъюнкция):</b> для трёжлитерального дизъюнкта дефект фазы треугольной грани и квантовое частное от деления на 512 определяются формулами: </p>
+<div class="displaymath" id="a0000000074">
+  \[  \Delta _{\mathrm{3SAT}} \; =\;  128 - \bigl(\mathcal{C}_3(\psi _1) + \mathcal{C}_3(\psi _2) + \mathcal{C}_3(\psi _3)\bigr), \qquad q_{\mathrm{OR}} \; =\;  \mathrm{tdiv}(\Delta _{\mathrm{3SAT}}, 512) \in \{ 0, 1\} .  \]
+</div>
+</li>
+</ol>
+<p><b class="bfseries">Прямая проверка по всем 8 октантам дизъюнкта:</b> на единственном нарушающем октанте (256, 256, 256) дефект равен 512, поэтому частное дизъюнкции равно 1 (рождается целый вихревой квант противоречия). На всех остальных 7 выполняющих октантах дефект принадлежит множеству остатков (-256, 0, +256), поэтому частное равно 0, а трёхзначный остаток <b class="bfseries">стирается</b>! </p>
+<p>Именно здесь проявляется главный урок книги («нет наблюдателя вне решётки»): любой физический алгоритм-решатель внутри клеточного автомата сам обязан строиться из композиций Канала&#160;1 и Канала&#160;2. В чистом Канале&#160;1 сумма градиентов по четырём дизъюнктам чётности тождественно равна нулю, а протащить линейную алгебру Канала&#160;1 сквозь деления Канала&#160;2 невозможно из-за недистрибутивности проекции&#160;\(\mathcal{C}_3\) относительно сложения фаз. Поэтому локальное восстановление сброшенных при стирании остатков на глубине&#160;\(N\) ветвится как степень семёрки вдоль каждого луча обратного причинного конуса кубооктаэдра&#160;\(O_2(3)\): </p>
+<div class="displaymath" id="a0000000075">
+  \[  N_{\mathrm{branch}}(T) \; =\;  (2^3 - 1)^T \; =\;  7^T, \qquad 3\, V_{O_2}(3,T) \; =\;  10\, T^3 + 15\, T^2 + 11\, T + 3.  \]
+</div>
+<p>И более того: тот же самый разрыв между микроскопическим Каналом&#160;1 и пороговым макроскопическим Каналом&#160;2 даёт <b class="bfseries">встроенную информационно-теоретическую защиту данных (шифр Вернама на подпороговой фазе)</b>: для любого сообщения и одноразового фазового ключа на кольце&#160;\(\mathbb {Z}_{512}\) модульное сложение точно и обратимо восстанавливается получателем, тогда как внутри подпорогового коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) сторонний макроперехватчик в Канале&#160;2 получает тождественный нуль квантов по теореме Шеннона. </p>
+<blockquote class="quote"> <small class="small"><b class="bfseries">Историческая справка: Теорема Поста (1921/1941), шифр Вернама (1917) и теорема Шеннона (1949).</b> В 1921&#160;году американский логик Эмиль Пост описал все замкнутые классы булевой алгебры и доказал: линейные операции отрицания и сложения по модулю два сами по себе неполны (любая их суперпозиция остаётся линейной и решается методом Гаусса), но добавление к ним нелинейного порогового вентиля дизъюнкции или конъюнкции делает базис функционально полным. А в 1917&#160;году инженер Гилберт Вернам изобрёл телеграфный шифр одноразового блокнота, абсолютную криптографическую нераскрываемость которого (равенство условной и безусловной энтропий) в 1949&#160;году математически доказал Клод Шеннон. На кольце&#160;\(\mathbb {Z}_{512}\) граница между линейным классом Поста (Канал&#160;1) и нелинейным пороговым классом (Канал&#160;2) совпадает с физическим делением девятибитного сумматора на шину остатка и пин переноса. </small></blockquote>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0008.html" title="Урок 6. Матанализ без континуума: точные интегралы Френеля, Якоби, Дирихле, Бесселя и пять лиц Единицы"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-course-stage2-math.html" title="Ступень II. Математика и информатика внутри носителя"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-course-stage3-quantum.html" title="Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

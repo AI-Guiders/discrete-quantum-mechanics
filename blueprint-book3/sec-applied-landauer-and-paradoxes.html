@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Адиабатический двухтактовый регистр Верле и сводная теорема разрешения классических парадоксов</title>
+<link rel="next" href="ch-computational-laboratory.html" title="Вычислительная лаборатория серии" />
+<link rel="prev" href="ch-applied-reversible-computing-and-paradoxes.html" title="Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов" />
+<link rel="up" href="ch-applied-reversible-computing-and-paradoxes.html" title="Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class=" active">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="sec:applied-landauer-and-paradoxes">12.1 Адиабатический двухтактовый регистр Верле и сводная теорема разрешения классических парадоксов</h1>
+
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:applied-landauer-and-seven-paradoxes">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">12.1</span>
+    <span class="theorem_thmtitle">Обратимые вычисления без тепла Ландауэра и разрешение классических парадоксов</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sec-applied-landauer-and-paradoxes.html#thm:applied-landauer-and-seven-paradoxes">#</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sec-applied-therapeutic-redifferentiation.html#thm:applied-bio-cad-and-therapy">Теорема 11.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean#L299" class="lean_decl">reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean#L146" class="lean_decl">laplace_demon_impossibility_and_geometric_maxwell_demon_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    На трёхмерном носителе&#160;\(\mathcal{M}\) с оболочкой кубооктаэдра&#160;\(O_2(3)\) и кольцом&#160;\(\mathbb {Z}_{512}\) при выполнении уравнения самозамкнутости регистра Каталана выполняются следующие операторные разрешения классических парадоксов: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Тепловой предел Ландауэра в вычислительной технике:</b> поскольку двухтактовый шаг Верле на 72-битном регистре&#160;\(B_2(3)\) обладает точным обратным оператором без стека истории (отсутствует необратимое стирание бит), в баллистическом канале внутри подпорогового коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) число рассеянных тепловых квантов на логический такт строго равно нулю. </p>
+</li>
+  <li><p><b class="bfseries">Парадокс стрелы Зенона и квантовый эффект Зенона:</b> полное динамическое фазовое пространство ячейки&#160;\(B_2(3)\) имеет удвоенную битовую ёмкость (72 бита), хранящую скорость как разность фаз двух последовательных тактов, тогда как частые подпороговые измерения с импульсом ниже порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41) обнуляются мёртвой зоной затвора, замораживая квантовый переход. </p>
+</li>
+  <li><p><b class="bfseries">Парадокс обратимости Лошмидта (термодинамическая стрела времени при биективном микрозаконе&#160;\(g{,}\, \Psi ^t\)):</b> при старте из состояния покоя макропроектор прибора&#160;\(\mathcal{B}_N\) склеивает 64 субквантовых состояния мантиссы&#160;\(K_P\) и 81 подпороговое фазовое состояние мёртвой зоны каждой ячейки: </p>
+<div class="displaymath" id="a0000000053">
+  \[  |\mathcal{E}_{\mathrm{Heis}}(3)| \; =\;  2\, \Delta \varphi _{\mathrm{disc}}(3) - \mu _{\mathrm{vac}}(3) \; =\;  81 \; =\;  3^4, \qquad K_P(3)\cdot |\mathcal{E}_{\mathrm{Heis}}(3)| \; =\;  64 \times 81 \; =\;  5\, 184 \; =\;  72^2  \]
+</div>
+<p> в один макрокласс нулевого рассеяния. </p>
+</li>
+  <li><p><b class="bfseries">Ультрафиолетовая катастрофа (Рэлея–Джинса и петлевых расходимостей):</b> фазовый импульс ограничен противофазным потолком Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256), число излучаемых квантов энергии за такт ограничено числом квадратных граней кубооктаэдра (6), а скачок решёточной функции Грина в центре конечен и равен размерности пространства (3). </p>
+</li>
+  <li><p><b class="bfseries">Парадокс нелокальности ЭПР и Белла и проблема космологического горизонта:</b> квадрат отношения тактовой скорости звена&#160;\(c_0\) к скорости света&#160;\(c\) равен 2, порождая геометрическую прогрессию между классическим неравенством Белла и квантовой границей Цирельсона при строгом равенстве нулю нечётного тока переноса энергии на синглетном антиподальном замке&#160;\(\Phi _{\mathrm{Pauli}}\) (256). </p>
+</li>
+  <li><p><b class="bfseries">Парадокс гравитационной сингулярности, проблема потери информации в чёрных дырах и проблема тёмной материи:</b> на противофазном потолке Паули&#160;\(\Phi _{\mathrm{Pauli}}\) знаменатель импеданса строго положителен и равен вакуумному полу&#160;\(\varepsilon (3)\) (8192), тёмный остаток тождественно равен нулю, а побитовая биективность шага Верле сохраняет всю информацию без потерь. </p>
+</li>
+  <li><p><b class="bfseries">Парадокс фолдинга Левинталя и космобиологический резонанс:</b> ко-трансляционная укладка на трёх локальных пазах тетраэдра&#160;\(K_4\) и обратный компилятор ДНК работают за линейное время относительно длины цепи&#160;\(L\), а фотонные резонансы трёх планетарных окон жизни кратны делителю водородной связи&#160;\(N_{\mathrm{HB}}(3)\) (63): </p>
+<div class="displaymath" id="a0000000054">
+  \[  \Bigl(\widehat{\Lambda }_{\mathrm{soft}}^{(-1)},\  \widehat{\Lambda }_{\mathrm{soft}}^{(0)},\  \widehat{\Lambda }_{\mathrm{soft}}^{(+1)}\Bigr) \; =\;  (7,\  2,\  1)\cdot N_{\mathrm{HB}}(3) \; =\;  (441,\  126,\  63).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Корпускулярно-волновой дуализм, операторный аппарат Дирака, Гейзенберга и Фейнмана и детерминированный вывод правила Борна:</b> в евклидовом делении разности фаз с остатком на кольце&#160;\(\mathbb {Z}_{512}\): </p>
+<div class="displaymath" id="a0000000055">
+  \[  (D_0\boldsymbol {\varphi })_{xy} \; =\;  512\, k_{xy} + A_{xy}, \qquad k_{xy} \in \{ -1, 0, +1\} , \qquad A_{xy} \in (-256, 256],  \]
+</div>
+<p> <b class="bfseries">волна</b> есть главный остаток деления, который свободно распределяется и интерферирует по 12 рёбрам кубооктаэдра&#160;\(O_2(3)\), тогда как <b class="bfseries">корпускула</b> есть целое неполное частное переноса ветви (и целочисленная обмотка плакеты), которое срабатывает исключительно как неделимый целый квант. При этом весь операторный аппарат квантовой механики реализуется в точных целых числах: </p>
+<ul class="itemize">
+  <li><p><em>Скалярное произведение Дирака:</em> </p>
+<div class="displaymath" id="a0000000056">
+  \[  \langle \psi _1|\psi _2\rangle _3 \; =\;  \mu _1\mu _2\bigl(\mathcal{C}_3(\varphi _2-\varphi _1),\, \mathcal{S}_3(\varphi _2-\varphi _1)\bigr) \in \mathbb {Z}^2,  \]
+</div>
+<p> где чётная компонента&#160;\(\mathcal{C}_3\) задаёт амплитуду интерференции (+128 в фазе, 0 при ортогональном четверть-обороте&#160;\(Q_\square \), -128 при противофазном гашении&#160;\(\Phi _{\mathrm{Pauli}}\)), а нечётная компонента&#160;\(\mathcal{S}_3\) — ток вероятности; </p>
+</li>
+  <li><p><em>Канонический коммутатор Гейзенберга:</em> тождественное постоянство разностного вронскиана&#160;\(\mathcal{W}_3\) (равного четверть-периоду&#160;\(Q_\square \) 128) во всех 512 точках кольца&#160;\(\mathbb {Z}_{512}\); </p>
+</li>
+  <li><p><em>Интеграл по траекториям Фейнмана:</em> конечная сумма по путям из 12 рёбер кубооктаэдра&#160;\(O_2(3)\), в которой 480 осциллирующих вычетов взаимно аннигилируют за счёт полупериода&#160;\(\Phi _{\mathrm{Pauli}}\), а 32 траектории стационарной фазы на биссектрисе&#160;\(K_P\) (64) дают точный конечный интеграл Френеля (2048); </p>
+</li>
+  <li><p><em>Детерминированный вывод правила Борна без вероятностного постулата коллапса:</em> при приходе волны с квадратичным фазовым импульсом на узел детектора с равномерно распределённой внутренней фазой фона на кольце&#160;\(\mathbb {Z}_{512}\) число фоновых фаз, при которых деление с остатком перебрасывает единицу в целое частное переноса, тождественно равно квадрату амплитуды: </p>
+<div class="displaymath" id="a0000000057">
+  \[  N_{\mathrm{clicks}}(\mu ) \; =\;  \bigl|\bigl\{ \varphi _{\mathrm{bg}} \in \mathbb {Z}_{512} \; \big|\;  \varphi _{\mathrm{bg}} + \mu ^2 \ge 512\bigr\} \bigr| \; \equiv \;  \mu ^2 \qquad (0 \le \mu \le 16);  \]
+</div>
+</li>
+  <li><p><em>Функционально полный базис Поста на двух каналах кольца&#160;\(\mathbb {Z}_{512}\) и барьеры обращения:</em> на булевых полюсах кольца&#160;\(\mathbb {Z}_{512}\) Канал&#160;1 (сложение фаз до оператора&#160;\(\mathcal{C}_3\)) реализует линейный класс Поста, а Канал&#160;2 (сложение проекций после&#160;\(\mathcal{C}_3\) с целочисленным делением на 512) реализует нелинейные вентили дизъюнкции и конъюнкции. В прямом ходе усечённое деление на 512 стирает трёхзначный остаток и склеивает 7 выполняющих октантов в один нулевой выход, порождая экспоненциальное ветвление прообраза вдоль каждого луча обратного причинного конуса: </p>
+<div class="displaymath" id="a0000000058">
+  \[  N_{\mathrm{branch}}(T) \; =\;  (2^3 - 1)^T \; =\;  7^T, \qquad 3\, V_{O_2}(3, T) \; =\;  10\, T^3 + 15\, T^2 + 11\, T + 3;  \]
+</div>
+</li>
+  <li><p><em>Алгебраическое определение секунды, оболочечная лестница золота и четырёхфазная архитектура 72-битной телепортации состояния:</em> число тактов в секунде определяется шестнадцатью оборотами кольца&#160;\(\mathbb {Z}_{512}\) с рациональным множителем двадцать семнадцатых: </p>
+<div class="displaymath" id="a0000000059">
+  \[  \mathcal{N}_{\mathrm{sec}}(3) \; =\;  \frac{20}{17}\cdot 512^{16} \; \approx \;  2{,}6236\times 10^{43}\text{ тактов/с}, \qquad N_{\mathrm{today}}^{\mathrm{alg}} \; =\;  \frac{11}{40}\left(\frac{E_0}{\Theta _{\mathrm{CMB}}}\right)^{\! 2}\sqrt{\frac{\alpha _{\mathrm{fs}}}{8}} \; \approx \;  1{,}1398\times 10^{61}.  \]
+</div>
+<p> Единственный стабильный изотоп золота-197 (заряд 79, число нейтронов 118) зажат на оболочечной лестнице кубооктаэдра&#160;\(O_2(3)\) между платиной (78) и триадой ртуть–таллий–свинец (80, 81, 82), а при противофазном возбуждении 12 лучей кубооктаэдра кулоновский барьер снижается в 587 раз до вакуумного пола&#160;\(\varepsilon (3)\) (8192). Побитово-точная передача 72-битного состояния ячейки&#160;\(B_2(3)\) между двумя камерами через противофазный синглет&#160;\(\Phi _{\mathrm{Pauli}}\) реализуется в четыре фазы: </p>
+<ol class="enumerate">
+  <li><p>включение фазового стазиса (833 вакуумных пола&#160;\(\varepsilon (3)\)) в обеих камерах для замораживания декогеренции внутри мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\); </p>
+</li>
+  <li><p>голономное считывание фазы четырёхканальным томографом и разрядка исходного узла в вакуумный пол&#160;\(\mu _{\mathrm{vac}}\) (1) с сохранением суммарной нормы (исключающим клонирование); </p>
+</li>
+  <li><p>баллистический перенос синдрома по экранированному волноводу со скоростью&#160;\(c_0\) без тепловых потерь; </p>
+</li>
+  <li><p>селективная запись в фокусное окно при противофазном снижении импеданса до вакуумного пола&#160;\(\varepsilon (3)\) (контраст 833 к 1); </p>
+</li>
+</ol>
+</li>
+  <li><p><em>Безнейтронный протон-борный синтез по трём плоскостям Эйлера, гравитационно-импедансный диполь и молекулярные оболочки жизнеобеспечения:</em> захват протона ядром бора-11 (заряд 5, 6 нейтронов) в двенадцатилучевом седле кубооктаэдра&#160;\(O_2(3)\) приводит к распаду возбуждённого углерода-12 ровно на 3 альфа-частицы гелия-4 вдоль трёх ортогональных плоскостей Эйлера&#160;\(xy\), \(xz\), \(yz\) при тождественно нулевом выходе свободных нейтронов: </p>
+<div class="displaymath" id="a0000000060">
+  \[  p + {}^{11}_{5}\mathrm{B} \; \longrightarrow \;  3\, {}^{4}_{2}\mathrm{He}, \qquad \Delta N_{\mathrm{free}} \; =\;  (1 + 6) - 3\times (4 - 2) - 1 \; =\;  0.  \]
+</div>
+<p> Асимметричное фазирование верхней (противофазной, импеданс&#160;\(\varepsilon (3)\)) и нижней (синфазной, импеданс 833 пола&#160;\(\varepsilon (3)\)) полусфер кубооктаэдра&#160;\(O_2(3)\) создаёт гравитационно-импедансный диполь с разностью 832 вакуумных пола. Все базовые молекулы жизнеобеспечения замыкают канонические оболочки кубооктаэдра (вода, аммиак и метан — 10; хлорид натрия — 28; мочевина — 32; глицин — 40; аланин — 48; аскорбиновая кислота — 92, третья сфера&#160;\(S_3(3)\); глюкоза — 96 при симметричном фотосинтетическом балансе 96 к 96 с шестью молекулами кислорода; пальмитиновая кислота — 144; АТФ — 260); </p>
+</li>
+  <li><p><em>Невозможность демона Лапласа внутри решётки, реализуемость двенадцатилучевого геометрического демона Максвелла без памяти и пять внутренних представлений единицы:</em> всеведущий демон Лапласа внутри решётки исключён барьером ёмкости Дирихле для любой собственной подсистемы причинного конуса: </p>
+<div class="displaymath" id="a0000000061">
+  \[  B_2(3)\, V_{\mathrm{demon}} \; {\lt}\;  B_2(3)\, V_{O_2}(3, T),  \]
+</div>
+<p> квадратичным законом проекционной слепоты прибора на слое&#160;\(\mathcal{T}\) (5184 скрытых микросостояний на ячейку) и горизонтом скорости связи&#160;\(c_0\). Напротив, двенадцатилучевая воронка кубооктаэдра&#160;\(O_2(3)\) без записи в память расщепляет максимальный шестиквантовый тепловой удар&#160;\(\Phi _{\mathrm{Pauli}}\) (256) по 12 лучам на подпороговый шаг&#160;\(\Delta \varphi _{\mathrm{seam}}\) (21), обращая излучение тепловых фононов в нуль и извлекая положительный выпрямленный ток (252). При этом сама фундаментальная единица носителя&#160;\(\mu _{\mathrm{vac}}\) выражается внутри модели пятью тождественными способами: </p>
+<div class="displaymath" id="a0000000062">
+  \[  1 \; =\;  d^2 - 2^d \; =\;  \frac{\mathcal{W}_3(\varphi )}{Q_\square (3)} \; =\;  \frac{X_T^2 + Y_T^2}{R_T^2} \; =\;  \chi (\mathcal{C}_{13}) \; =\;  25\cdot 41 - 2\cdot 512.  \]
+</div>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-applied-reversible-computing-and-paradoxes.html" title="Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-applied-reversible-computing-and-paradoxes.html" title="Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-computational-laboratory.html" title="Вычислительная лаборатория серии"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

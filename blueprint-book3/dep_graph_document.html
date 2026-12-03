@@ -1,0 +1,2091 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dependency graph</title>
+  <meta name="generator" content="plasTeX" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles/theme-white.css" />
+  <link rel="stylesheet" href="styles/dep_graph.css" />
+  
+  <script type="text/x-mathjax-config">
+  
+    MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+  
+  </script>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">  </script>
+
+
+</head>
+
+<body>
+<header>
+  <a class="toc" href="index.html">Home</a>
+  <h1 id="doc_title">Dependencies</h1>
+</header>
+<div class="wrapper">
+<div class="content">
+  <div id="Legend">
+    <span id="legend_title" class="title">Legend
+    <div class="btn">
+       <div class="bar"></div>
+       <div class="bar"></div>
+       <div class="bar"></div>
+    </div></span> 
+    <dl class="legend">
+      
+      <dt>Boxes</dt><dd>definitions</dd>
+      
+      <dt>Ellipses</dt><dd>theorems and lemmas</dd>
+      
+      <dt>Blue border</dt><dd>the <em>statement</em> of this result is ready to be formalized; all prerequisites are done</dd>
+      
+      <dt>Orange border</dt><dd>the <em>statement</em> of this result is not ready to be formalized; the blueprint needs more work</dd>
+      
+      <dt>Blue background</dt><dd>the <em>proof</em> of this result is ready to be formalized; all prerequisites are done</dd>
+      
+      <dt>Green border</dt><dd>the <em>statement</em> of this result is formalized</dd>
+      
+      <dt>Green background</dt><dd>the <em>proof</em> of this result is formalized</dd>
+      
+      <dt>Dark green background</dt><dd>the <em>proof</em> of this result and all its ancestors are formalized</dd>
+      
+      <dt>Dark green border</dt><dd>this is in Mathlib</dd>
+      
+    </dl>
+  </div>
+    <div id="graph"></div>
+<div id="statements">
+
+    
+    <div class="dep-modal-container" id="def:sample-stats_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:sample-stats" style="display: none">
+    <div class="thm_thmheading">
+      <span class="definition_thmcaption">
+      Определение
+      </span>
+      <span class="definition_thmlabel">14.4</span><span class="definition_thmtitle">Выборочные оценки среднего и стандартной ошибки</span></div>
+    <div class="thm_thmcontent"><p>   По конечной выборке наблюдений выборочное среднее, несмещённая выборочная дисперсия и стандартная ошибка среднего определяются формулами: </p>
+<div class="displaymath" id="a0000000072">
+  \[  \bar{x} \; =\;  \frac{1}{n}\sum _{i=1}^n x_i, \qquad s^2 \; =\;  \frac{1}{n-1}\sum _{i=1}^n (x_i - \bar{x})^2, \qquad \mathrm{SE}(\bar{x}) \; =\;  \frac{s}{\sqrt{n}}.  \]
+</div>
+</div>
+
+    <a class="latex_link" href="sec-student.html#def:sample-stats">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="exp:cerd01_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="exp:cerd01" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">15.1</span><span class="theorem_thmtitle">CE-RD-01 · Когерентное схлопывание импеданса барьера до вакуумного пола \(\varepsilon (3)\) в двенадцатилучевом кубооктаэдре</span></div>
+    <div class="thm_thmcontent">
+<p><b class="bfseries">Постановка.</b> </p>
+<p><b class="bfseries">Физический вопрос.</b> Во сколько раз когерентная противофазная накачка 12 вершин кубооктаэдра&#160;\(O_2(3)\) во втором квадранте фазового кольца&#160;\(\mathbb {Z}_{512}\) (от 139 до 256 шагов фазы, где чётная проекция&#160;\(\mathcal{C}_3\) не превышает -11) снижает реактивный знаменатель барьера по сравнению с некогерентным тепловым режимом первого квадранта (до 41 шага фазы, где чётная проекция не менее +87), и разрушается ли рождение вихревой пары на втором такте при отключении защитного вакуумного пола&#160;\(\varepsilon (3)\) (8192)? </p>
+<p><b class="bfseries">Что проверяем.</b> </p>
+<ol class="enumerate">
+  <li><p>Точные целочисленные значения теплового импеданса (206 260 при амплитуде 13, 4 808 704 при амплитуде 64 и синфазный потолок стазиса 6 823 936) в первом квадранте. </p>
+</li>
+  <li><p>Снижение знаменателя до вакуумного пола&#160;\(\varepsilon (3)\) (8192) при фазе 139 и коэффициенты подавления барьера (25, 587 и 833). </p>
+</li>
+  <li><p>Срабатывание защитного порога вакуумного пола при отрицательном сыром знаменателе (-113 826) в узле с координатами (-2, -1, -1) на первом такте эволюции из затравочного состояния&#160;\(\mathrm{IV}(3)\) (263). </p>
+</li>
+</ol>
+<p><b class="bfseries">Рабочая гипотеза.</b> Когерентная противофазная накачка по 12 направлениям кубооктаэдра&#160;\(O_2(3)\) снижает знаменатель барьера ровно в 25 раз при амплитуде 13 и в 587 раз при амплитуде 64 (в 833 раза относительно синфазного потолка), а снятие защитного пола снижает число рождённых вихрей в плоскости&#160;\(xy\) на втором такте с 26 до 24. </p>
+<p><b class="bfseries">Наблюдаемые.</b> Тепловой и когерентный знаменатели импеданса, коэффициенты редукции барьера и число рождённых вихрей на втором такте (Таблица&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-01">15.1</a>). </p>
+<p><b class="bfseries">Критерий согласия с теорией.</b> Точные целочисленные равенства коэффициентов редукции (25, 587, 833) и числа вихрей в плоскости&#160;\(xy\) (26). </p>
+<p><b class="bfseries">Теоретическая часть.</b> </p>
+<p>По Теореме&#160;<a href="sec-applied-thermal-vs-coherent.html#thm:applied-barrier-collapse">5.1</a> при фазе 139 чётная проекция грани&#160;\(\mathcal{C}_3\) равна -11, так что сумма по 12 соседям кубооктаэдра&#160;\(O_2(3)\) компенсирует собственный барьер узла, переводя знаменатель на вакуумный пол&#160;\(\varepsilon (3)\) (8192): </p>
+<div class="displaymath" id="a0000000075">
+  \[  \zeta _{\mathrm{real}} + 128\, \mu ^2 \; =\;  -132\, \mu ^2 + 128\, \mu ^2 \; =\;  -4\, \mu ^2 \quad \Longrightarrow \quad D_{\mathrm{coherent}}(64) \; =\;  \varepsilon (3) \; =\;  8\, 192.  \]
+</div>
+<p><b class="bfseries">Проверка размерностей.</b> В естественных единицах носителя&#160;\(\mathcal{M}\) все слагаемые знаменателя импеданса имеют одинаковую размерность произведения квадрата амплитуды на четверть-период&#160;\(Q_\square \), поэтому отношение теплового импеданса к когерентному строго безразмерно. </p>
+<p><b class="bfseries">Ход эксперимента.</b> </p>
+<p>Воспроизведение: lake build в lean/ и . </p>
+<ol class="enumerate">
+  <li><p>Вычислить в целочисленной арифметике тепловой импеданс при фазе 41 и когерентный импеданс при фазе 139 для амплитуд 13 и 64. </p>
+</li>
+  <li><p>Проверить срабатывание защиты вакуумного пола&#160;\(\varepsilon (3)\) (8192) на первом такте траектории из затравочного состояния&#160;\(\mathrm{IV}(3)\) (263) в узле (-2, -1, -1). </p>
+</li>
+  <li><p>Сравнить трёхмерную перепись вихревых плакетов на втором такте с защитным полом и при его отключении. </p>
+</li>
+</ol>
+<div class="table"  id="tab:exp-ce-rd-01">
+   <div class="centered"><small class="footnotesize"> <figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">15.1</span> 
+  <span class="caption_text">Верификация когерентного схлопывания барьера кубооктаэдра (CE-RD-01).</span> 
+</figcaption>  <table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Гейт / Наблюдаемое </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Теоретическая формула </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Значение (Lean 4 / Python) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Допуск </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Статус </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Тепловой барьер \(D_{\mathrm{thermal}}(13)\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(1172\cdot 13^2 + 8192\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(206\, 260\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Тепловой барьер \(D_{\mathrm{thermal}}(64)\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(1172\cdot 64^2 + 8192\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(4\, 808\, 704\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Когерентный пол \(D_{\mathrm{coherent}}(64)\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(|A|=139 \implies \varepsilon \) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(8\, 192\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Выигрыш барьера \((K_{13}, K_{64}, K_{\max })\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\lfloor D / 8192\rfloor \) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((25\times ,\  587\times ,\  833\times )\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Абляция защиты \(D{\gt}0\) на \(t=1\to 2\) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(N_{xy}(2)\colon 26 \to 24\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(D_{\mathrm{raw}}=-113\, 826,\  26\ne 24\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<p><b class="bfseries">Анализ, расчёт погрешности и выводы.</b> </p>
+<p>Все вычисления выполнены в точной целочисленной арифметике кольца&#160;\(\mathbb {Z}\) с нулевой погрешностью округления. Перевод 12 лучей кубооктаэдра&#160;\(O_2(3)\) во второй квадрант фазового кольца&#160;\(\mathbb {Z}_{512}\) (от 139 шагов фазы) компенсирует собственный барьер узла отрицательной продольной голономией и снижает порог топологического пробоя смены ветви в 25–587 раз без теплового разогрева числителя. <b class="bfseries">Статус записи:</b> опыт закрыт по Таблице&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-01">15.1</a>. </p>
+</div>
+
+    <a class="latex_link" href="sec-lab-series-ce-rd.html#exp:cerd01">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="exp:cerd02_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="exp:cerd02" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">15.2</span><span class="theorem_thmtitle">CE-RD-02 · Квантовый фазовый храповик на доменной стенке и топологический сброс потока</span></div>
+    <div class="thm_thmcontent">
+<p><b class="bfseries">Постановка.</b> </p>
+<p><b class="bfseries">Физический вопрос.</b> Порождает ли целочисленное деление с округлением вниз в законе ворот неустранимую киральную асимметрию (-1 шаг фазы) между противоположными берегами плоской доменной стенки при симметричном по модулю возбуждении, и сохраняется ли строго сумма топологических зарядов при каждом сбросе 512 шагов фазовой связности через общее ребро? </p>
+<p><b class="bfseries">Что проверяем.</b> </p>
+<ol class="enumerate">
+  <li><p>Асимметрию импульсов (+76 и -77 шагов фазы, сумма -1) на плоской доменной стенке затравочного состояния&#160;\(\mathrm{IV}(3)\) (263) на нулевом такте. </p>
+</li>
+  <li><p>Полное исчезновение кирального эффекта (+76 и -76, сумма 0) при замене деления с округлением вниз на усечение к нулю. </p>
+</li>
+  <li><p>Квантование плакетного потока периодом кольца (512) и сохранение суммарного топологического заряда смежных плакетов при перебросе общего ребра. </p>
+</li>
+</ol>
+<p><b class="bfseries">Рабочая гипотеза.</b> Деление с округлением вниз действует как точный квантовый храповик с шагом -1 за такт на любой доменной стенке с ненулевым остатком, а каждый переход ребра через разрез Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256) высвобождает или запасает ровно 512 шагов фазовой связности при нулевом изменении суммарного топологического заряда. </p>
+<p><b class="bfseries">Наблюдаемые.</b> Импульсы противоположных берегов стенки, сумма храповика, результат абляции с усечением к нулю и квант сброса потока (Таблица&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-02">15.2</a>). </p>
+<p><b class="bfseries">Критерий согласия с теорией.</b> Точные целочисленные равенства суммы храповика (-1), суммы при усечении к нулю (0) и кванта плакетного потока (512). </p>
+<p><b class="bfseries">Теоретическая часть.</b> </p>
+<p>Для любого целого числителя, не делящегося нацело на положительный знаменатель, округление вниз положительного и отрицательного отношения даёт: </p>
+<div class="displaymath" id="a0000000076">
+  \[  u \; =\;  q D + r \quad (0 {\lt} r {\lt} D) \quad \Longrightarrow \quad \left\lfloor \frac{+u}{D} \right\rfloor + \left\lfloor \frac{-u}{D} \right\rfloor \; =\;  q + (-q - 1) \; =\;  -1.  \]
+</div>
+<p><b class="bfseries">Проверка размерностей.</b> Фазовые импульсы, рёберная связность и плакетный поток измеряются в безразмерных шагах фазового кольца&#160;\(\mathbb {Z}_{512}\), которым на макроуровне отвечает элементарная ступень действия&#160;\(s_0\). </p>
+<p><b class="bfseries">Ход эксперимента.</b> </p>
+<p>Воспроизведение: lake build в lean/ и . </p>
+<ol class="enumerate">
+  <li><p>Вычислить чётную и нечётную голономии (134 862 и +70 980 / -70 980) на противоположных берегах плоской доменной стенки затравочного состояния&#160;\(\mathrm{IV}(3)\) (263). </p>
+</li>
+  <li><p>Сравнить выход ворот при делении с округлением вниз (+76 и -77) и при усечении к нулю (+76 и -76). </p>
+</li>
+  <li><p>Проверить рождение первого вихревого плакета с циркуляцией 512 в центральном треугольном углу&#160;\(K_3\) на втором такте. </p>
+</li>
+</ol>
+<div class="table"  id="tab:exp-ce-rd-02">
+   <div class="centered"><small class="footnotesize"> <figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">15.2</span> 
+  <span class="caption_text">Верификация квантового фазового храповика и топологического сброса потока (CE-RD-02).</span> 
+</figcaption>  <table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Гейт / Наблюдаемое </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Теоретическая формула </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Значение (Lean 4 / Python) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Допуск </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Статус </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Импульсы стенки \((\Phi _+, \Phi _-)\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\lfloor \pm 12\, 524\, 928 / 164\, 686\rfloor \) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((+76,\  -77)\) тиков </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Шаг фазового храповика \(\Phi _+ + \Phi _-\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\lfloor +u/D\rfloor + \lfloor -u/D\rfloor \) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-1\) тик </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Абляция \(\operatorname {trunc}(\cdot )\) (\(\Phi _+^{\mathrm{tdiv}} + \Phi _-^{\mathrm{tdiv}}\)) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(76 + (-76)\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) (эффект исчезает) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Квант плакетного потока \(B_f(t=2)\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \((d_1 A)_f = 512\, n_f\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(32+85+196+199 = 512\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Закон сохранения на общем ребре </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\Delta n_{f_+} + \Delta n_{f_-}\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) (тождественно) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<p><b class="bfseries">Анализ, расчёт погрешности и выводы.</b> </p>
+<p>Арифметика целочисленного деления с остатком точна и не зависит от дополнительных приближений. Сдвиг округления вниз на доменной стенке формирует точный однонаправленный фазовый храповик в -1 шаг фазы за такт, а переброс ребра через разрез Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256) квантует запас и сброс вихревого потока порциями ровно по 512 шагов. <b class="bfseries">Статус записи:</b> опыт закрыт по Таблице&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-02">15.2</a>. </p>
+</div>
+
+    <a class="latex_link" href="sec-lab-series-ce-rd.html#exp:cerd02">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="exp:cerd03_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="exp:cerd03" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">15.3</span><span class="theorem_thmtitle">CE-RD-03 · Четырёхканальная голономная томография под оператором \(\mathcal{B}_N\) и устойчивость геодинамо</span></div>
+    <div class="thm_thmcontent">
+<p><b class="bfseries">Постановка.</b> </p>
+<p><b class="bfseries">Физический вопрос.</b> Выполняются ли для замкнутого четырёхканального оператора макроскопического усреднения&#160;\(\mathcal{B}_N\) при любом конечном масштабе усреднения&#160;\(N\) точные тождества голономной томографии (формула дефицита Бома, антисимметрия тока, квантование плакетного потока, нулевая кубическая дивергенция магнитных монополей) и строгая положительность оптического знаменателя не ниже вакуумного пола&#160;\(\varepsilon (3)\) (8192), исключающая гравитационную сингулярность в сжатых ядрах планет? </p>
+<p><b class="bfseries">Что проверяем.</b> </p>
+<ol class="enumerate">
+  <li><p>Замкнутую линейную формулу для чётного дефицита Бома&#160;<a href="sec-applied-holonomic-tomography.html#eq:applied-bohm-tomography" class="eqref">7.1</a> и попарную антисимметрию тока на всех 512 углах кольца&#160;\(\mathbb {Z}_{512}\). </p>
+</li>
+  <li><p>Точную коммутацию оператора биномиального усреднения&#160;\(\mathcal{B}_N\) с дискретными уравнениями Максвелла и законом электромагнитной индукции Фарадея при любом конечном масштабе&#160;\(N\). </p>
+</li>
+  <li><p>Строгую нижнюю границу знаменателя импеданса (8192), тождество разложения без тёмного остатка&#160;<a href="sec-applied-holonomic-tomography.html#eq:applied-zero-dark-residual" class="eqref">7.3</a> с космологическим отношением гало к ядру (16/3) и нулевую кубическую дивергенцию на 86 вихревых плакетах трёхмерной решётки из затравочного состояния&#160;\(\mathrm{IV}(3)\) (263). </p>
+</li>
+</ol>
+<p><b class="bfseries">Рабочая гипотеза.</b> На любом конечном масштабе усреднения&#160;\(N\) все четыре канала измерения связаны безынтегральными алгебраическими тождествами с нулевой погрешностью. </p>
+<p><b class="bfseries">Наблюдаемые.</b> Погрешность линейной реконструкции дефицита Бома, невязка антисимметрии тока, максимальная кубическая дивергенция магнитных монополей, полный вихревой поток на втором такте и минимум знаменателя импеданса (Таблица&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-03">15.3</a>). </p>
+<p><b class="bfseries">Критерий согласия с теорией.</b> Точные нулевые невязки тождеств, полный вихревой поток 44 032 шага фазы (86 плакетов по 512) и минимум знаменателя не ниже 8192. </p>
+<p><b class="bfseries">Теоретическая часть.</b> </p>
+<p>Поскольку в первом квадранте сумма чётной проекции&#160;\(\mathcal{C}_3\) и модуля разности фаз тождественно равна четверть-периоду&#160;\(Q_\square \) (128): </p>
+<div class="displaymath" id="a0000000077">
+  \[  \mathcal{C}_3(d\varphi ) + |\mathrm{wrap}_{512}(d\varphi )| \; \equiv \;  128,  \]
+</div>
+<p> совместный замер продольной задержки&#160;<a href="sec-applied-holonomic-tomography.html#eq:applied-refraction-tomography" class="eqref">7.2</a> и дисперсионного дефицита Бома&#160;<a href="sec-applied-holonomic-tomography.html#eq:applied-bohm-tomography" class="eqref">7.1</a> однозначно разделяет плотностной множитель и фазовый уклон. </p>
+<p><b class="bfseries">Проверка размерностей.</b> Весовое ядро биномиальной свёртки оператора&#160;\(\mathcal{B}_N\) безразмерно и нормировано на единицу, поэтому все сглаженные наблюдаемые сохраняют точную физическую размерность исходных решёточных полей. </p>
+<p><b class="bfseries">Ход эксперимента.</b> </p>
+<p>Воспроизведение: lake build в lean/ и . </p>
+<ol class="enumerate">
+  <li><p>Проверить тождество дополнения чётной проекции&#160;\(\mathcal{C}_3\) до 128 и антисимметрию нечётной проекции&#160;\(\mathcal{S}_3\) по всем 512 вычетам кольца&#160;\(\mathbb {Z}_{512}\). </p>
+</li>
+  <li><p>Вычислить трёхмерную эволюцию под действием оператора&#160;\(\mathcal{G}_3\) из затравочного состояния&#160;\(\mathrm{IV}(3)\) (263) на первых двух тактах и измерить полный вихревой поток и кубическую дивергенцию во всех элементарных кубах. </p>
+</li>
+  <li><p>Проверить выполнение коммутационных тождеств оператора&#160;\(\mathcal{B}_N\) для произвольного конечного набора целочисленных весов. </p>
+</li>
+</ol>
+<div class="table"  id="tab:exp-ce-rd-03">
+   <div class="centered"><small class="footnotesize"> <figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">15.3</span> 
+  <span class="caption_text">Верификация четырёхканальной голономной томографии и регулярности ядра (CE-RD-03).</span> 
+</figcaption>  <table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Гейт / Наблюдаемое </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Теоретическая формула </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Значение (Lean 4 / Python) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Допуск </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Статус </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Линейная формула Бома \(\delta K_{xy}\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\mu _x\mu _y(128 - C) = \mu _x\mu _y|A|\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\Delta _{\mathrm{Bohm}} = 0\) (\(\forall \mu ,d\varphi \in \mathbb {Z}\)) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Антисимметрия тока \(J_{xy}+J_{yx}\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mu _x\mu _y(S(r)+S(-r))\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) (на всех \(512\) углах) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Поток вихревого ядра \(\sum |B_f(2)|\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(512\times (26+26+34)\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(44\, 032\) тика (\(86\) плакетов) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Дивергенция под прибором \(\mathcal{B}_N\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\operatorname {div}_{\mathrm{cube}}\mathcal{B}_N[n_f]\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) (\(\forall N\ge 1\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Нижняя грань импеданса \(\min D(x,t)\) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\max (D_{\mathrm{raw}}, \varepsilon )\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\ge 8\, 192 {\gt} 0\) (\(g_{00}^{(N)} {\gt} 0\)) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> PASS </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<p><b class="bfseries">Анализ, расчёт погрешности и выводы.</b> </p>
+<p>Все пять операторных тождеств выполняются для произвольных целочисленных входов без аппроксимаций. Замкнутая четырёхканальная формула под оператором&#160;\(\mathcal{B}_N\) обеспечивает точную алгебраическую реконструкцию внутренних профилей плотности и фазовой связности при любом конечном масштабе усреднения&#160;\(N\) и гарантирует отсутствие сингулярностей в сверхплотных ядрах. <b class="bfseries">Статус записи:</b> опыт закрыт по Таблице&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-03">15.3</a>. </p>
+</div>
+
+    <a class="latex_link" href="sec-lab-series-ce-rd.html#exp:cerd03">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="exp:cerd04_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="exp:cerd04" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">15.4</span><span class="theorem_thmtitle">CE-RD-04 · Аналитические операторы химических реакций, седловая точка четверть-периода \(Q_\square \), селективность по правилам Вудворда–Хоффмана и катализ на кубооктаэдре \(O_2(3)\)</span></div>
+    <div class="thm_thmcontent">
+<p><b class="bfseries">Постановка.</b> </p>
+<p><b class="bfseries">Физический вопрос.</b> Позволяет ли сквозная цепочка целочисленных операторов в трёхмерном пространстве выписать и аналитически доказать точные операторы энергии ковалентной связи, деформации Бома, реакционного тока переноса, седловой точки переходного состояния на четверть-периоде&#160;\(Q_\square \) (128), закона Гесса, стабильности трёхквантового валентного триплета (123), порога четырёхквантовой активации (164), селективности по правилам Вудворда–Хоффмана и открытия ворот реакции в кубооктаэдральной полости катализатора&#160;\(O_2(3)\) (Теорема&#160;<a href="sec-applied-chemical-operators.html#thm:applied-chemical-reactions-and-catalysis">8.1</a>)? </p>
+<p><b class="bfseries">Что проверяем.</b> </p>
+<ol class="enumerate">
+  <li><p>Точное сохранение полного бюджета связи и нормы&#160;\(L^1\)&#160;<a href="sec-applied-chemical-operators.html#eq:applied-bond-budget-and-l1" class="eqref">8.3</a> вдоль всей координаты реакции и обращение связывающей проекции&#160;\(\mathcal{C}_3\) в нуль в седловой точке переходного состояния (128) при максимуме реакционного тока&#160;\(\mathcal{S}_3\) (128). </p>
+</li>
+  <li><p>Независимость энтальпии многостадийной реакции от пути (закон Гесса) и нулевую суммарную энтальпию замкнутого каталитического цикла. </p>
+</li>
+  <li><p>Стабильность трёхквантового валентного сдвига (123 шага фазы, положительная связывающая проекция +5), прохождение седловой точки при четырёхквантовой активации (164 шага фазы, отрицательная проекция -36), совпадение шестицентрового кольца в реакции Дильса–Альдера с гексагональным сечением кубооктаэдра&#160;\(O_2(3)\) и фотохимический порог в 6 квантов для четырёхцентрового циклоприсоединения. </p>
+</li>
+  <li><p>Аналитическое открытие ворот реакции в кубооктаэдре катализатора&#160;\(O_2(3)\): переход от закрытого порогового затвора в некоординированной тепловой оболочке (импеданс 206 260, сырой сдвиг 25 ниже порога 41) к открытому надседловому импульсу (160 шагов фазы выше седла 128 при снижении импеданса до 7516). </p>
+</li>
+</ol>
+<p><b class="bfseries">Наблюдаемые.</b> Связывающая проекция&#160;\(\mathcal{C}_3\), реакционный ток&#160;\(\mathcal{S}_3\), трёхквантовый и четырёхквантовый пороги, знаменатели импеданса без катализатора и в полости катализатора и выходные импульсы ворот (Таблица&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-04">15.4</a>). </p>
+<p><b class="bfseries">Критерий согласия с теорией.</b> Точное выполнение всех четырёх аналитических соотношений без условных ветвлений и свободных параметров. </p>
+<p><b class="bfseries">Теоретическая часть.</b> </p>
+<p>По Теореме&#160;<a href="sec-applied-chemical-operators.html#thm:applied-chemical-reactions-and-catalysis">8.1</a> ковалентная связь вдоль клики кубооктаэдра&#160;\(O_2(3)\) определяется операторами&#160;<a href="sec-applied-chemical-operators.html#eq:applied-chem-bond-ops" class="eqref">8.1</a>–<a href="sec-applied-chemical-operators.html#eq:applied-chem-current-enthalpy-ops" class="eqref">8.2</a>, а каталитическое ускорение — снижением знаменателя импеданса за счёт отрицательной продольной голономии координационной полости кубооктаэдра&#160;\(O_2(3)\) во втором квадранте. </p>
+<p><b class="bfseries">Ход эксперимента.</b> </p>
+<p>Воспроизведение: lake build в lean/ и . </p>
+<div class="table"  id="tab:exp-ce-rd-04">
+   <div class="centered"><small class="footnotesize"> <figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">15.4</span> 
+  <span class="caption_text">Аналитические режимы химической связи, переходного состояния и катализа на кубооктаэдре \(O_2(3)\) (CE-RD-04).</span> 
+</figcaption>  <table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Режим / координата реакции </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(|A|\) (тики) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(C(A)\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(|S(A)|\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(\Phi _{\mathrm{gate}}\) (тики) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Физический статус связи </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Равновесная ковалентная яма </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+128\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Максимум связи \(\sigma /\pi \), ток \(0\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Тепловые ИК-колебания (\(|\Phi _{\mathrm{raw}}|{\lt}41\)) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(25\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+103\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(25\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Затвор Гейзенберга закрыт (\(\widehat{n}_E=0\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Валентный триплет (\(3\Delta \varphi _{\mathrm{disc}}\)) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(123\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+5\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(123\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> — </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Стабилен (\(123{\lt}128\), \(C=+d_{\mathrm{out}}(E){\gt}0\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Седловая точка \(TS^\ddagger \) (\(Q_\square \)) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(128\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(128\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> — </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Связь разблокирована (\(C=0\), \(\max |\mathcal{J}_{\mathrm{rxn}}|\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Каталитическая полость&#160;\(O_2\) (\(z_i=0\)) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(139\to 160\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-32\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(96\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(-160\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Пробой седла (\(160{\gt}128\), \(D_{\mathrm{cat}}=7\, 516\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(4\)-квантовая активация (\(4\Delta \varphi _{\mathrm{disc}}\)) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(164\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-36\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(92\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> — </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> Антисвязывающий разрыв \(\sigma ^*\) (\(C{\lt}0\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Фотохимический противофазный порог \([2+2]\) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(256\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(-128\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\pm 256\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Переворот ветви \(\Delta k_e=\pm 1\) (\(\widehat{n}_E=6\)) </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<p><b class="bfseries">Анализ и выводы.</b> </p>
+<p>Химическая кинетика, теория переходного состояния, правила орбитальной симметрии по правилам Вудворда–Хоффмана и гетерогенный и ферментативный катализ выводятся как замкнутые целочисленные следствия геометрии кубооктаэдра&#160;\(O_2(3)\) и фазового кольца&#160;\(\mathbb {Z}_{512}\). <b class="bfseries">Статус записи:</b> опыт закрыт по Таблице&#160;<a href="sec-lab-series-ce-rd.html#tab:exp-ce-rd-04">15.4</a>. </p>
+</div>
+
+    <a class="latex_link" href="sec-lab-series-ce-rd.html#exp:cerd04">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="lab:template_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="lab:template" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">13.2</span><span class="theorem_thmtitle">Шаблон записи лабораторного журнала</span></div>
+    <div class="thm_thmcontent"><p>   <b class="bfseries">Постановка.</b> </p>
+<p>Физический вопрос и место опыта на носителях&#160;\(\mathcal{M}\) и&#160;\(\mathcal{T}\). Рабочая гипотеза, измеряемые величины и количественный порог согласия. </p>
+<p><b class="bfseries">Теоретическая часть.</b> </p>
+<p>Определения, теоремы и расчётные формулы из книги с обязательной проверкой размерностей всех входящих и выходящих величин в системе СИ. </p>
+<p><b class="bfseries">Ход эксперимента.</b> </p>
+<p>Воспроизводимые шаги протокола и таблицы первичных измерений или побитовой трассировки. </p>
+<p><b class="bfseries">Анализ, расчёт погрешности и выводы.</b> </p>
+<p>Метрологическая обработка по Главе&#160;<a href="ch-measurement-processing.html">14</a>, разделение неопределённостей типа&#160;A и типа&#160;B, физический вывод и статус записи. </p>
+</div>
+
+    <a class="latex_link" href="sec-lab-protocol.html#lab:template">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-barrier-collapse_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-barrier-collapse" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">5.1</span><span class="theorem_thmtitle">Когерентное схлопывание барьера кубооктаэдра в 25–587 раз</span></div>
+    <div class="thm_thmcontent"><p>   Для центрального узла и его 12 соседей по оболочке кубооктаэдра&#160;\(O_2(3)\) с одинаковой целочисленной амплитудой от 1 до мантиссы&#160;\(K_P\) (64) при вакуумном поле&#160;\(\varepsilon (3)\) (8192) выполняются следующие соотношения: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Некогерентный тепловой режим первого квадранта (сдвиги фазы до порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) 41):</b> когда относительные фазы соседей лежат в первом квадранте на границе порога дискретности (41 шаг фазы, где чётная проекция&#160;\(\mathcal{C}_3\) равна +87), продольная голономия положительна и складывается с собственным барьером узла: </p>
+<div class="equation" id="eq:applied-d-thermal">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-d-thermal} D_{\mathrm{thermal}}(\mu ) \; =\;  12\cdot 87\, \mu ^2 + 128\, \mu ^2 + 8\, 192 \; =\;  1\, 172\, \mu ^2 + 8\, 192. \end{equation}
+  </div>
+  <span class="equation_label">5.5</span>
+</p>
+</div>
+<p> При амплитуде нуклеации 13 импеданс барьера равен 206 260, на потолке плотности 64 достигает 4 808 704, а в полном синфазном пределе нулевой разности фаз равен потолку стазиса 6 823 936. Преодоление такого знаменателя требует гигантской тепловой накачки числителя. </p>
+</li>
+  <li><p><b class="bfseries">Когерентный противофазный режим второго квадранта (сдвиги фазы от 139 до 256 шагов):</b> если все 12 направлений кубооктаэдра&#160;\(O_2(3)\) вокруг центрального узла возбуждены когерентной стоячей волной во втором квадранте фазового кольца&#160;\(\mathbb {Z}_{512}\) при фазе не менее 139 шагов, то каждая из 12 граневых проекций&#160;\(\mathcal{C}_3\) становится отрицательной: </p>
+<div class="displaymath" id="a0000000026">
+  \[  \mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \; =\;  128 - |A_{\mathbf{x}\mathbf{y}}| \; \le \;  128 - 139 \; =\;  -11 \; {\lt}\;  0.  \]
+</div>
+<p> Тогда отрицательная продольная голономия полностью компенсирует собственный барьер узла: </p>
+<div class="equation" id="eq:applied-d-coherent">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-d-coherent} D_{\mathrm{raw,coh}}(\mu ) \; \le \;  -132\, \mu ^2 + 128\, \mu ^2 + 8\, 192 \; =\;  8\, 192 - 4\, \mu ^2, \end{equation}
+  </div>
+  <span class="equation_label">5.6</span>
+</p>
+</div>
+<p> и при максимальной амплитуде&#160;\(K_P\) (64) знаменатель ворот&#160;<a href="ch-applied-coherent-barrier-collapse.html#eq:applied-denominator-impedance" class="eqref">5.2</a> снижается до минимального вакуумного пола&#160;\(\varepsilon (3)\): </p>
+<div class="displaymath" id="a0000000027">
+  \[  D_{\mathrm{coherent}}(64) \; =\;  \varepsilon (3) \; =\;  8\, 192.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Коэффициент параметрического просветления барьера:</b> отношение теплового импеданса барьера к когерентному импедансу в фокусе кубооктаэдра&#160;\(O_2(3)\) составляет: </p>
+<div class="equation" id="eq:applied-barrier-ratio">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-barrier-ratio} \begin{aligned}  \left\lfloor \frac{D_{\mathrm{thermal}}(13)}{\varepsilon (3)}\right\rfloor & = \left\lfloor \frac{206\, 260}{8\, 192}\right\rfloor = 25, \\ \frac{D_{\mathrm{thermal}}(64)}{\varepsilon (3)} & = \frac{4\, 808\, 704}{8\, 192} = 587, \qquad \frac{D_{\max }(64)}{\varepsilon (3)} = \frac{6\, 823\, 936}{8\, 192} = 833. \end{aligned} \end{equation}
+  </div>
+  <span class="equation_label">5.7</span>
+</p>
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-thermal-vs-coherent.html#thm:applied-barrier-collapse">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-bio-cad-and-therapy_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-bio-cad-and-therapy" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">11.1</span><span class="theorem_thmtitle">Прикладной Bio-CAD, противофазная терапия и селективный апоптоз</span></div>
+    <div class="thm_thmcontent"><p>    На трёхмерном носителе&#160;\(\mathcal{M}\) с оболочкой кубооктаэдра&#160;\(O_2(3)\) и порогом дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) выполняются следующие три биоинженерных свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Противофазное гашение патологического тока перегрузки на границе условной независимости:</b> для любого стрессового потока внешней среды подключение компенсирующего противофазного потока в силу аддитивной гомоморфности нечётной голономии тождественно обнуляет суммарный нечётный ток и запирает патологический затвор открытой клеточной системы: </p>
+<div class="displaymath" id="a0000000052">
+  \[  \mathcal{Z}_{\mathrm{imag}}\bigl(\mathcal{E}_{\mathrm{stress}} \mathbin {++} \mathcal{E}_{\mathrm{counter}}\bigr) \; =\;  \mathcal{Z}_{\mathrm{imag}}(\mathcal{E}_{\mathrm{stress}}) + \mathcal{Z}_{\mathrm{imag}}(\mathcal{E}_{\mathrm{counter}}) \; =\;  0 \quad \Longrightarrow \quad \Phi _{\mathrm{open}} \; =\;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Инволютивный сброс эпигенетического дрейфа и сквозная редифференцировка ткани из последовательности ДНК:</b> повторное действие инволютивного оператора дезаминирования первого основания тождественно возвращает смещённый стебель к исходному эпигенетическому состоянию, а выращивание ткани из скомпилированной последовательности нуклеотидов ДНК восстанавливает дифференцированный топологический инвариант органа, равный порогу дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41). </p>
+</li>
+  <li><p><b class="bfseries">Селективная кавитация запертого дефектного узла при нулевом повреждении здоровых клеток:</b> полное окружение дефектного узла по всем 12 каналам оболочки кубооктаэдра&#160;\(O_2(3)\) закрывает его граничный затвор свободной поверхности (запуская селективный апоптоз), тогда как для всех окружающих здоровых клеток внутри мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (при нулевом надпороговом импульсе среды) мутационный оператор тождественно сохраняет каждое нуклеотидное основание без повреждений. </p>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-therapeutic-redifferentiation.html#thm:applied-bio-cad-and-therapy">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/SuperconductorBioCad.lean#L92">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-c0-and-lossless-waveguide_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-c0-and-lossless-waveguide" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">9.1</span><span class="theorem_thmtitle">Опережение кулоновского разлёта скоростью \(c_0\) и баллистический волновод</span></div>
+    <div class="thm_thmcontent"><p>    Для трёхмерного носителя&#160;\(\mathcal{M}\) при выполнении уравнения самозамкнутости регистра Каталана выполняются следующие точные операторные свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Опережение электромагнитного разлёта тактовой скоростью звена&#160;\(c_0\) в двенадцатилучевом кубооктаэдре&#160;\(O_2(3)\) и гидродинамические пределы:</b> квадрат отношения тактовой скорости звена&#160;\(c_0\) на носителе&#160;\(\mathcal{M}\) к скорости электромагнитного фронта&#160;\(c\) на слое&#160;\(\mathcal{T}\) вдоль каждого из 12 диагональных лучей кубооктаэдра&#160;\(O_2(3)\) строго превышает единицу вакуума&#160;\(\mu _{\mathrm{vac}}\): </p>
+<div class="displaymath" id="a0000000043">
+  \[  \| \mathbf{e}\| _2^2 \; =\;  \left(\frac{c_0}{c}\right)^2 \; =\;  d - \mu _{\mathrm{vac}}(d) \; =\;  2 \; {\gt}\;  1,  \]
+</div>
+<p> благодаря чему в двенадцатилучевом фазовом концентраторе сходящийся вдоль диагональных звеньев&#160;\(O_2(3)\) импульс опережает поперечную электромагнитную волну кулоновского разлёта по квадрату скорости вдвое, квадрат критического числа Маха включения двухтактовой дисперсии Бома равен 2, а нижний квантовый предел отношения сдвиговой вязкости к плотности энтропии определяется отношением порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) к периоду кольца&#160;\(N_{\mathrm{ring}}\) (41/512). </p>
+</li>
+  <li><p><b class="bfseries">Передача энергии без потерь рассеяния в высокоимпедансном волноводе Гейзенберга:</b> в отличие от каталитического реактора (где оболочка переводится во второй квадрант для снижения импеданса до вакуумного пола&#160;\(\varepsilon (3)\)), в линии передачи энергии поперечная защитная оболочка волновода запирается в синфазном первом квадранте (при нулевой разности фаз и максимальной чётной проекции&#160;\(Q_\square \)), поднимая знаменатель импеданса оболочки до потолка стазиса: </p>
+<div class="displaymath" id="a0000000044">
+  \[  D_{\mathrm{shield,\max }}(d) \; =\;  \bigl(\mu _{\mathrm{vac}}(d) + N_\varphi (d)\cdot K_P(d)\bigr)\, \varepsilon (d) \; =\;  833\, \varepsilon (3).  \]
+</div>
+<p> При этом внешние тепловые возмущения среды подавляются этим знаменателем внутрь мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\), так что оператор рассеяния и оператор потерь энергии обращаются в тождественный нуль, тогда как продольный ток переноса энергии на седле&#160;\(Q_\square \) достигает полного потолка: </p>
+<div class="displaymath" id="a0000000045">
+  \[  \Phi _{\mathrm{scatter}} \; =\;  0, \qquad \hat{n}_{E,\mathrm{loss}} \; =\;  0, \qquad \mathcal{J}_{\mathrm{max}}(d) \; =\;  K_P(d)^2\, Q_\square (d).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Баллистическая передача информации без потерь и инкапсулированный автомат:</b> при нулевом рассеянии двухтактовый шаг Верле переносит фазовую скорость и относительную спинорную фазу на кольце&#160;\(\mathbb {Z}_{512}\) без затухания и с побитовой обратимостью. На уровне полного трёхмерного поля инкапсулированный оператор автомата&#160;\(\mathcal{G}_3\) воспроизводит неподвижную точку гомеостаза внутри октанта, киральный храповик доменной стенки, рождение вихря&#160;\(K_3\) на втором такте и каталитический переход через седло исключительно по соотношению входного и выходного трёхмерных полей. </p>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-c0-overdrive-and-waveguide.html#thm:applied-c0-and-lossless-waveguide">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L321" class="lean_decl">c0_superluminal_link_applications_and_lossless_ballistic_transmission_operator</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean#L61" class="lean_decl">encapsulated_automaton_input_output_theorem</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-chemical-reactions-and-catalysis_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-chemical-reactions-and-catalysis" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">8.1</span><span class="theorem_thmtitle">Химическая кинетика, переходное состояние на четверть-периоде \(Q_\square \) и катализ на \(O_2(3)\)</span></div>
+    <div class="thm_thmcontent"><p>    Все четыре операторных свойства химической реакции выводятся без свободных параметров: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Сохранение бюджета связи и седловая точка переходного состояния на четверть-периоде&#160;\(Q_\square \) (128):</b> вдоль координаты реакции выполняются точные инварианты бюджета связи и нормы&#160;\(L^1\): </p>
+<div class="equation" id="eq:applied-bond-budget-and-l1">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-bond-budget-and-l1} \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \; =\;  128\, b\, \mu _x\mu _y, \qquad |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi )| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi )| \; =\;  128. \end{equation}
+  </div>
+  <span class="equation_label">8.3</span>
+</p>
+</div>
+<p> В минимуме реагентов (нулевая разность фаз) связывающая энергия максимальна (+128), а реакционный ток равен нулю. В седловой точке переходного состояния на четверть-периоде&#160;\(Q_\square \) (128 шагов фазы) связывающая проекция&#160;\(\mathcal{C}_3\) разрываемой связи <em>обращается строго в нуль</em> (связь полностью разблокирована), тогда как реакционный ток переноса электронной плотности&#160;\(\mathcal{S}_3\) достигает абсолютного максимума (128), а при сдвигах свыше 128 связывающая проекция становится отрицательной (разрыхляющей) вплоть до спинового переворота Паули&#160;\(\Phi _{\mathrm{Pauli}}\) при фазе 256. </p>
+</li>
+  <li><p><b class="bfseries">Точный целочисленный закон Гесса и нулевая энтальпия каталитического цикла:</b> для любой многостадийной цепочки интермедиатов и переходных состояний сумма энтальпий стадий тождественно равна прямой энтальпии реакции: </p>
+<div class="displaymath" id="a0000000038">
+  \[  \Delta H_{\mathrm{rxn}}(H_0,H_1) + \Delta H_{\mathrm{rxn}}(H_1,H_2) + \Delta H_{\mathrm{rxn}}(H_2,H_3) \; \equiv \;  \Delta H_{\mathrm{rxn}}(H_0,H_3),  \]
+</div>
+<p> а для любого замкнутого каталитического цикла суммарное изменение энтальпии катализатора тождественно равно нулю. </p>
+</li>
+  <li><p><b class="bfseries">Стабильность валентного триплета, порог четырёхквантовой активации и правило Вудворда–Хоффмана:</b> для кратных порогов дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41) выполняются соотношения: </p>
+<ul class="itemize">
+  <li><p>трёхквантовый валентный сдвиг (123 шага фазы) лежит строго внутри связывающей ямы ниже седла&#160;\(Q_\square \) (128) с положительным остатком связывания (+5); </p>
+</li>
+  <li><p>добавление четвёртого порогового кванта (164 шага фазы) перебрасывает связь через седловую точку 128 в антисвязывающий режим разрыва (-36); </p>
+</li>
+  <li><p>шестицентровый перициклический переход в реакции Дильса–Альдера изоморфен плоскому шестивершинному гексагональному сечению кубооктаэдра&#160;\(O_2(3)\) с нулевым вихревым зарядом (термически разрешён без пересечения разреза Паули), тогда как четырёхцентровое циклоприсоединение на квадратной грани с перебросом ветви несёт топологический противофазный барьер полного кольца (512), требующий фотохимического поглощения 6 пороговых квантов. </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Аналитическое открытие ворот реакции в координационной полости кубооктаэдра катализатора&#160;\(O_2(3)\):</b> для реагирующего узла амплитуды 13 при нулевом внешнем токе: </p>
+<ul class="itemize">
+  <li><p>в некоординированной тепловой оболочке на пороге дискретности (41 шаг фазы, чётная проекция +87) высокий импеданс (206 260) удерживает сырой фазовый сдвиг (+25) строго ниже порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), поэтому затвор ворот закрыт и реакция заблокирована; </p>
+</li>
+  <li><p>в координационной полости кубооктаэдра&#160;\(O_2(3)\) катализатора (платина, палладий, никель, медь, золото или активный центр фермента, создающие противофазную поляризацию 139 шагов фазы с отрицательной проекцией -11) отрицательная голономия окружения снижает импеданс в 27,4 раза (до 7516), и затвор ворот открывается до 160 шагов фазы, за один такт перебрасывая связь через седловую точку переходного состояния 128 непосредственно в область разрыва и перестройки связей! </p>
+</li>
+</ul>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-chemical-operators.html#thm:applied-chemical-reactions-and-catalysis">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L204" class="lean_decl">catalan_lock_iff_d3</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L41" class="lean_decl">chemical_bond_holonomy_conservation_and_saddle_128</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L66" class="lean_decl">hess_law_and_catalytic_cycle_zero_enthalpy</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L79" class="lean_decl">woodward_hoffmann_and_valence_123_stability_from_d3</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L96" class="lean_decl">catalytic_reaction_gate_opening_on_cuboctahedron</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-landauer-and-seven-paradoxes_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-landauer-and-seven-paradoxes" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">12.1</span><span class="theorem_thmtitle">Обратимые вычисления без тепла Ландауэра и разрешение классических парадоксов</span></div>
+    <div class="thm_thmcontent"><p>    На трёхмерном носителе&#160;\(\mathcal{M}\) с оболочкой кубооктаэдра&#160;\(O_2(3)\) и кольцом&#160;\(\mathbb {Z}_{512}\) при выполнении уравнения самозамкнутости регистра Каталана выполняются следующие операторные разрешения классических парадоксов: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Тепловой предел Ландауэра в вычислительной технике:</b> поскольку двухтактовый шаг Верле на 72-битном регистре&#160;\(B_2(3)\) обладает точным обратным оператором без стека истории (отсутствует необратимое стирание бит), в баллистическом канале внутри подпорогового коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) число рассеянных тепловых квантов на логический такт строго равно нулю. </p>
+</li>
+  <li><p><b class="bfseries">Парадокс стрелы Зенона и квантовый эффект Зенона:</b> полное динамическое фазовое пространство ячейки&#160;\(B_2(3)\) имеет удвоенную битовую ёмкость (72 бита), хранящую скорость как разность фаз двух последовательных тактов, тогда как частые подпороговые измерения с импульсом ниже порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41) обнуляются мёртвой зоной затвора, замораживая квантовый переход. </p>
+</li>
+  <li><p><b class="bfseries">Парадокс обратимости Лошмидта (термодинамическая стрела времени при биективном микрозаконе&#160;\(g{,}\, \Psi ^t\)):</b> при старте из состояния покоя макропроектор прибора&#160;\(\mathcal{B}_N\) склеивает 64 субквантовых состояния мантиссы&#160;\(K_P\) и 81 подпороговое фазовое состояние мёртвой зоны каждой ячейки: </p>
+<div class="displaymath" id="a0000000053">
+  \[  |\mathcal{E}_{\mathrm{Heis}}(3)| \; =\;  2\, \Delta \varphi _{\mathrm{disc}}(3) - \mu _{\mathrm{vac}}(3) \; =\;  81 \; =\;  3^4, \qquad K_P(3)\cdot |\mathcal{E}_{\mathrm{Heis}}(3)| \; =\;  64 \times 81 \; =\;  5\, 184 \; =\;  72^2  \]
+</div>
+<p> в один макрокласс нулевого рассеяния. </p>
+</li>
+  <li><p><b class="bfseries">Ультрафиолетовая катастрофа (Рэлея–Джинса и петлевых расходимостей):</b> фазовый импульс ограничен противофазным потолком Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256), число излучаемых квантов энергии за такт ограничено числом квадратных граней кубооктаэдра (6), а скачок решёточной функции Грина в центре конечен и равен размерности пространства (3). </p>
+</li>
+  <li><p><b class="bfseries">Парадокс нелокальности ЭПР и Белла и проблема космологического горизонта:</b> квадрат отношения тактовой скорости звена&#160;\(c_0\) к скорости света&#160;\(c\) равен 2, порождая геометрическую прогрессию между классическим неравенством Белла и квантовой границей Цирельсона при строгом равенстве нулю нечётного тока переноса энергии на синглетном антиподальном замке&#160;\(\Phi _{\mathrm{Pauli}}\) (256). </p>
+</li>
+  <li><p><b class="bfseries">Парадокс гравитационной сингулярности, проблема потери информации в чёрных дырах и проблема тёмной материи:</b> на противофазном потолке Паули&#160;\(\Phi _{\mathrm{Pauli}}\) знаменатель импеданса строго положителен и равен вакуумному полу&#160;\(\varepsilon (3)\) (8192), тёмный остаток тождественно равен нулю, а побитовая биективность шага Верле сохраняет всю информацию без потерь. </p>
+</li>
+  <li><p><b class="bfseries">Парадокс фолдинга Левинталя и космобиологический резонанс:</b> ко-трансляционная укладка на трёх локальных пазах тетраэдра&#160;\(K_4\) и обратный компилятор ДНК работают за линейное время относительно длины цепи&#160;\(L\), а фотонные резонансы трёх планетарных окон жизни кратны делителю водородной связи&#160;\(N_{\mathrm{HB}}(3)\) (63): </p>
+<div class="displaymath" id="a0000000054">
+  \[  \Bigl(\widehat{\Lambda }_{\mathrm{soft}}^{(-1)},\  \widehat{\Lambda }_{\mathrm{soft}}^{(0)},\  \widehat{\Lambda }_{\mathrm{soft}}^{(+1)}\Bigr) \; =\;  (7,\  2,\  1)\cdot N_{\mathrm{HB}}(3) \; =\;  (441,\  126,\  63).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Корпускулярно-волновой дуализм, операторный аппарат Дирака, Гейзенберга и Фейнмана и детерминированный вывод правила Борна:</b> в евклидовом делении разности фаз с остатком на кольце&#160;\(\mathbb {Z}_{512}\): </p>
+<div class="displaymath" id="a0000000055">
+  \[  (D_0\boldsymbol {\varphi })_{xy} \; =\;  512\, k_{xy} + A_{xy}, \qquad k_{xy} \in \{ -1, 0, +1\} , \qquad A_{xy} \in (-256, 256],  \]
+</div>
+<p> <b class="bfseries">волна</b> есть главный остаток деления, который свободно распределяется и интерферирует по 12 рёбрам кубооктаэдра&#160;\(O_2(3)\), тогда как <b class="bfseries">корпускула</b> есть целое неполное частное переноса ветви (и целочисленная обмотка плакеты), которое срабатывает исключительно как неделимый целый квант. При этом весь операторный аппарат квантовой механики реализуется в точных целых числах: </p>
+<ul class="itemize">
+  <li><p><em>Скалярное произведение Дирака:</em> </p>
+<div class="displaymath" id="a0000000056">
+  \[  \langle \psi _1|\psi _2\rangle _3 \; =\;  \mu _1\mu _2\bigl(\mathcal{C}_3(\varphi _2-\varphi _1),\, \mathcal{S}_3(\varphi _2-\varphi _1)\bigr) \in \mathbb {Z}^2,  \]
+</div>
+<p> где чётная компонента&#160;\(\mathcal{C}_3\) задаёт амплитуду интерференции (+128 в фазе, 0 при ортогональном четверть-обороте&#160;\(Q_\square \), -128 при противофазном гашении&#160;\(\Phi _{\mathrm{Pauli}}\)), а нечётная компонента&#160;\(\mathcal{S}_3\) — ток вероятности; </p>
+</li>
+  <li><p><em>Канонический коммутатор Гейзенберга:</em> тождественное постоянство разностного вронскиана&#160;\(\mathcal{W}_3\) (равного четверть-периоду&#160;\(Q_\square \) 128) во всех 512 точках кольца&#160;\(\mathbb {Z}_{512}\); </p>
+</li>
+  <li><p><em>Интеграл по траекториям Фейнмана:</em> конечная сумма по путям из 12 рёбер кубооктаэдра&#160;\(O_2(3)\), в которой 480 осциллирующих вычетов взаимно аннигилируют за счёт полупериода&#160;\(\Phi _{\mathrm{Pauli}}\), а 32 траектории стационарной фазы на биссектрисе&#160;\(K_P\) (64) дают точный конечный интеграл Френеля (2048); </p>
+</li>
+  <li><p><em>Детерминированный вывод правила Борна без вероятностного постулата коллапса:</em> при приходе волны с квадратичным фазовым импульсом на узел детектора с равномерно распределённой внутренней фазой фона на кольце&#160;\(\mathbb {Z}_{512}\) число фоновых фаз, при которых деление с остатком перебрасывает единицу в целое частное переноса, тождественно равно квадрату амплитуды: </p>
+<div class="displaymath" id="a0000000057">
+  \[  N_{\mathrm{clicks}}(\mu ) \; =\;  \bigl|\bigl\{ \varphi _{\mathrm{bg}} \in \mathbb {Z}_{512} \; \big|\;  \varphi _{\mathrm{bg}} + \mu ^2 \ge 512\bigr\} \bigr| \; \equiv \;  \mu ^2 \qquad (0 \le \mu \le 16);  \]
+</div>
+</li>
+  <li><p><em>Функционально полный базис Поста на двух каналах кольца&#160;\(\mathbb {Z}_{512}\) и барьеры обращения:</em> на булевых полюсах кольца&#160;\(\mathbb {Z}_{512}\) Канал&#160;1 (сложение фаз до оператора&#160;\(\mathcal{C}_3\)) реализует линейный класс Поста, а Канал&#160;2 (сложение проекций после&#160;\(\mathcal{C}_3\) с целочисленным делением на 512) реализует нелинейные вентили дизъюнкции и конъюнкции. В прямом ходе усечённое деление на 512 стирает трёхзначный остаток и склеивает 7 выполняющих октантов в один нулевой выход, порождая экспоненциальное ветвление прообраза вдоль каждого луча обратного причинного конуса: </p>
+<div class="displaymath" id="a0000000058">
+  \[  N_{\mathrm{branch}}(T) \; =\;  (2^3 - 1)^T \; =\;  7^T, \qquad 3\, V_{O_2}(3, T) \; =\;  10\, T^3 + 15\, T^2 + 11\, T + 3;  \]
+</div>
+</li>
+  <li><p><em>Алгебраическое определение секунды, оболочечная лестница золота и четырёхфазная архитектура 72-битной телепортации состояния:</em> число тактов в секунде определяется шестнадцатью оборотами кольца&#160;\(\mathbb {Z}_{512}\) с рациональным множителем двадцать семнадцатых: </p>
+<div class="displaymath" id="a0000000059">
+  \[  \mathcal{N}_{\mathrm{sec}}(3) \; =\;  \frac{20}{17}\cdot 512^{16} \; \approx \;  2{,}6236\times 10^{43}\text{ тактов/с}, \qquad N_{\mathrm{today}}^{\mathrm{alg}} \; =\;  \frac{11}{40}\left(\frac{E_0}{\Theta _{\mathrm{CMB}}}\right)^{\! 2}\sqrt{\frac{\alpha _{\mathrm{fs}}}{8}} \; \approx \;  1{,}1398\times 10^{61}.  \]
+</div>
+<p> Единственный стабильный изотоп золота-197 (заряд 79, число нейтронов 118) зажат на оболочечной лестнице кубооктаэдра&#160;\(O_2(3)\) между платиной (78) и триадой ртуть–таллий–свинец (80, 81, 82), а при противофазном возбуждении 12 лучей кубооктаэдра кулоновский барьер снижается в 587 раз до вакуумного пола&#160;\(\varepsilon (3)\) (8192). Побитово-точная передача 72-битного состояния ячейки&#160;\(B_2(3)\) между двумя камерами через противофазный синглет&#160;\(\Phi _{\mathrm{Pauli}}\) реализуется в четыре фазы: </p>
+<ol class="enumerate">
+  <li><p>включение фазового стазиса (833 вакуумных пола&#160;\(\varepsilon (3)\)) в обеих камерах для замораживания декогеренции внутри мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\); </p>
+</li>
+  <li><p>голономное считывание фазы четырёхканальным томографом и разрядка исходного узла в вакуумный пол&#160;\(\mu _{\mathrm{vac}}\) (1) с сохранением суммарной нормы (исключающим клонирование); </p>
+</li>
+  <li><p>баллистический перенос синдрома по экранированному волноводу со скоростью&#160;\(c_0\) без тепловых потерь; </p>
+</li>
+  <li><p>селективная запись в фокусное окно при противофазном снижении импеданса до вакуумного пола&#160;\(\varepsilon (3)\) (контраст 833 к 1); </p>
+</li>
+</ol>
+</li>
+  <li><p><em>Безнейтронный протон-борный синтез по трём плоскостям Эйлера, гравитационно-импедансный диполь и молекулярные оболочки жизнеобеспечения:</em> захват протона ядром бора-11 (заряд 5, 6 нейтронов) в двенадцатилучевом седле кубооктаэдра&#160;\(O_2(3)\) приводит к распаду возбуждённого углерода-12 ровно на 3 альфа-частицы гелия-4 вдоль трёх ортогональных плоскостей Эйлера&#160;\(xy\), \(xz\), \(yz\) при тождественно нулевом выходе свободных нейтронов: </p>
+<div class="displaymath" id="a0000000060">
+  \[  p + {}^{11}_{5}\mathrm{B} \; \longrightarrow \;  3\, {}^{4}_{2}\mathrm{He}, \qquad \Delta N_{\mathrm{free}} \; =\;  (1 + 6) - 3\times (4 - 2) - 1 \; =\;  0.  \]
+</div>
+<p> Асимметричное фазирование верхней (противофазной, импеданс&#160;\(\varepsilon (3)\)) и нижней (синфазной, импеданс 833 пола&#160;\(\varepsilon (3)\)) полусфер кубооктаэдра&#160;\(O_2(3)\) создаёт гравитационно-импедансный диполь с разностью 832 вакуумных пола. Все базовые молекулы жизнеобеспечения замыкают канонические оболочки кубооктаэдра (вода, аммиак и метан — 10; хлорид натрия — 28; мочевина — 32; глицин — 40; аланин — 48; аскорбиновая кислота — 92, третья сфера&#160;\(S_3(3)\); глюкоза — 96 при симметричном фотосинтетическом балансе 96 к 96 с шестью молекулами кислорода; пальмитиновая кислота — 144; АТФ — 260); </p>
+</li>
+  <li><p><em>Невозможность демона Лапласа внутри решётки, реализуемость двенадцатилучевого геометрического демона Максвелла без памяти и пять внутренних представлений единицы:</em> всеведущий демон Лапласа внутри решётки исключён барьером ёмкости Дирихле для любой собственной подсистемы причинного конуса: </p>
+<div class="displaymath" id="a0000000061">
+  \[  B_2(3)\, V_{\mathrm{demon}} \; {\lt}\;  B_2(3)\, V_{O_2}(3, T),  \]
+</div>
+<p> квадратичным законом проекционной слепоты прибора на слое&#160;\(\mathcal{T}\) (5184 скрытых микросостояний на ячейку) и горизонтом скорости связи&#160;\(c_0\). Напротив, двенадцатилучевая воронка кубооктаэдра&#160;\(O_2(3)\) без записи в память расщепляет максимальный шестиквантовый тепловой удар&#160;\(\Phi _{\mathrm{Pauli}}\) (256) по 12 лучам на подпороговый шаг&#160;\(\Delta \varphi _{\mathrm{seam}}\) (21), обращая излучение тепловых фононов в нуль и извлекая положительный выпрямленный ток (252). При этом сама фундаментальная единица носителя&#160;\(\mu _{\mathrm{vac}}\) выражается внутри модели пятью тождественными способами: </p>
+<div class="displaymath" id="a0000000062">
+  \[  1 \; =\;  d^2 - 2^d \; =\;  \frac{\mathcal{W}_3(\varphi )}{Q_\square (3)} \; =\;  \frac{X_T^2 + Y_T^2}{R_T^2} \; =\;  \chi (\mathcal{C}_{13}) \; =\;  25\cdot 41 - 2\cdot 512.  \]
+</div>
+</li>
+</ul>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-landauer-and-paradoxes.html#thm:applied-landauer-and-seven-paradoxes">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean#L299" class="lean_decl">reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean#L146" class="lean_decl">laplace_demon_impossibility_and_geometric_maxwell_demon_operator</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-materials-and-superconductors_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-materials-and-superconductors" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">10.1</span><span class="theorem_thmtitle">Куперовский возврат на полупериоде \(\Phi _{\mathrm{Pauli}}\) и синтез сплавов</span></div>
+    <div class="thm_thmcontent"><p>    Для трёхмерного носителя&#160;\(\mathcal{M}\) при выполнении уравнения самозамкнутости регистра Каталана выполняются следующие операторные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Удвоение фазового отклика куперовской пары:</b> операторы чётной&#160;\(\mathcal{C}_3\) и нечётной&#160;\(\mathcal{S}_3\) голономии спин-синглетной пары Купера с удвоенным зарядом достигают деструктивного минимума уже на четверть-периодном седле&#160;\(Q_\square \) (128) и полного конструктивного возврата фазы в эффекте Ааронова–Бома на полупериоде противофазы&#160;\(\Phi _{\mathrm{Pauli}}\) (256): </p>
+<div class="displaymath" id="a0000000046">
+  \[  \mathcal{C}_3\bigl(2\, Q_\square (3)\bigr) \; =\;  -Q_\square (3), \qquad \mathcal{S}_3\bigl(2\, Q_\square (3)\bigr) \; =\;  0,  \]
+</div>
+<div class="displaymath" id="a0000000047">
+  \[  \mathcal{C}_3\bigl(2\, \Phi _{\mathrm{Pauli}}(3)\bigr) \; =\;  +Q_\square (3) \; =\;  \mathcal{C}_3(0), \qquad \mathcal{S}_3\bigl(2\, \Phi _{\mathrm{Pauli}}(3)\bigr) \; =\;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Генеративное замыкание оболочек функциональных сплавов и сверхпроводящих фаз:</b> условие оболочечной замкнутости формульных единиц выделяет без перебора: </p>
+<ul class="itemize">
+  <li><p>интерметаллид с памятью формы нитинол (титан–никель), замыкающий магическую оболочку 50 (перовскита и корунда): </p>
+<div class="displaymath" id="a0000000048">
+  \[  Z(\mathrm{TiNi}) \; =\;  Z(\mathrm{Ti}) + Z(\mathrm{Ni}) \; =\;  22 + 28 \; =\;  50;  \]
+</div>
+</li>
+  <li><p>сверхпроводящий диборид магния, сумма атомных номеров которого равна атомному номеру титана (22): </p>
+<div class="displaymath" id="a0000000049">
+  \[  Z(\mathrm{MgB_2}) \; =\;  12 + 2\times 5 \; =\;  22 \; =\;  Z(\mathrm{Ti});  \]
+</div>
+</li>
+  <li><p>купратную сверхпроводящую плоскость (45 электронов) и бесконечнослоевую родительскую фазу высокотемпературных сверхпроводников (65 электронов): </p>
+<div class="displaymath" id="a0000000050">
+  \[  Z(\mathrm{CuO_2}) \; =\;  \mathrm{mod\_ bits}(3)\cdot d_{\mathrm{out}}(E) \; =\;  9\times 5 \; =\;  45, \qquad Z(\mathrm{CaCuO_2}) \; =\;  K_P(3) + \mu _{\mathrm{vac}}(3) \; =\;  65;  \]
+</div>
+</li>
+  <li><p>халькогенидный сверхпроводящий слой сульфида железа, замыкающий вторую координационную сферу кубооктаэдра&#160;\(S_2(3)\) (42): </p>
+<div class="displaymath" id="a0000000051">
+  \[  Z(\mathrm{FeS}) \; =\;  26 + 16 \; =\;  42 \; =\;  S_2(3).  \]
+</div>
+</li>
+</ul>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-cooper-and-alloys.html#thm:applied-materials-and-superconductors">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/SuperconductorBioCad.lean#L47">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:applied-scale-invariance_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:applied-scale-invariance" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">4.1</span><span class="theorem_thmtitle">Масштабная инвариантность лапласиана на \(O_2(3)\) и четырёхканального измерения</span></div>
+    <div class="thm_thmcontent"><p>    Для масштабированной кубооктаэдральной оболочки с макроскопическим шагом&#160;\(L\) при масштабе усреднения&#160;\(N\): </p>
+<div class="displaymath" id="a0000000019">
+  \[  O_2(L) \; :=\;  L\cdot O_2(3) \; =\;  \bigl\{ L\, \mathbf{e}: \mathbf{e}\in O_2(3)\bigr\} , \qquad L \; =\;  N\, dh,  \]
+</div>
+<p> на любом масштабе&#160;\(L\) выполняются три точных операторных свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Инвариантность тензора второго момента:</b> для всех лучей масштабированной оболочки матрица вторых моментов строго скалярна и кратна единичной матрице&#160;\(I_3\): </p>
+<div class="equation" id="eq:applied-second-moment-L">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-second-moment-L} E_L^{\mathsf{T}}E_L \; =\;  \sum _{\mathbf{e}\in O_2(L)} \mathbf{e}\, \mathbf{e}^{\mathsf{T}} \; =\;  8L^2\, I_3 \; =\;  |\triangle (3)|\, L^2\, I_3, \qquad \sum _{\mathbf{e}\in O_2(L)} \frac{\mathbf{e}\, \mathbf{e}^{\mathsf{T}}}{\| \mathbf{e}\| _2^2} \; =\;  4\, I_3 \; =\;  d_{\mathrm{in}}(\square )\, I_3, \end{equation}
+  </div>
+  <span class="equation_label">4.2</span>
+</p>
+</div>
+<p> а дискретный лапласиан на оболочке на любом трёхмерном квадратичном полиноме тождественно аннулирует все смешанные перекрёстные члены в плоскостях&#160;\(xy\), \(xz\), \(yz\) и точно воспроизводит непрерывный оператор Лапласа: </p>
+<div class="displaymath" id="a0000000020">
+  \[  \bigl(\Delta _{O_2(L)} f\bigr)(\mathbf{x}) \; =\;  \sum _{\mathbf{e}\in O_2(L)}\bigl(f(\mathbf{x}+\mathbf{e}) - f(\mathbf{x})\bigr) \; =\;  4L^2\, \Delta f(\mathbf{x}).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Точное сохранение калибровочных и топологических законов при любом масштабе усреднения&#160;\(N\):</b> под действием оператора биномиального усреднения&#160;\(\mathcal{B}_N\) квантование плакетного потока, закон отсутствия изолированных магнитных монополей и закон электромагнитной индукции Фарадея выполняются с нулевой погрешностью при любом конечном масштабе&#160;\(N\): </p>
+<div class="displaymath" id="a0000000021">
+  \[  \bigl(D_1\mathcal{B}_N[\mathbf{r}]\bigr)_f \; =\;  512\, \mathcal{B}_N[n_f], \qquad \bigl(D_2\mathcal{B}_N[\mathbf{n}]\bigr)_{\square ^3} \; \equiv \;  0, \qquad \Delta _t B_f^{(N)} + \bigl(D_1\mathbf{E}^{(N)}\bigr)_f \; \equiv \;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Иерархия физических реализаций кубооктаэдра&#160;\(O_2(3)\):</b> поскольку функционал свободной энергии и голономный потенциал достигают минимума на изотропной оболочке&#160;<a href="sec-applied-self-similarity.html#eq:applied-second-moment-L" class="eqref">4.2</a>, одна и та же двенадцативершинная геометрия&#160;\(O_2(3)\) реализуется на четырёх макроскопических этажах: </p>
+<ul class="itemize">
+  <li><p><em>Кристаллический этаж (шаг 0,25–0,4 нм):</em> атомные гранецентрированные кубические решётки переходных и благородных металлов (никель, палладий, платина, медь, серебро, золото, алюминий), в которых каждый узел окружён 12 ближайшими соседями по вершинам кубооктаэдра&#160;\(O_2(3)\); </p>
+</li>
+  <li><p><em>Мезоскопический и кавитационный этаж (шаг от 1 мкм до 1 мм):</em> стоячие акустические и плазмонные моды в сферических и додекаэдральных микрополостях; </p>
+</li>
+  <li><p><em>Лабораторный резонаторный этаж (шаг от 1 см до 1 м):</em> двенадцатилучевые фазированные акустико-электромагнитные концентраторы с расположением излучателей в вершинах кубооктаэдра&#160;\(O_2(3)\); </p>
+</li>
+  <li><p><em>Планетарный геофизический этаж (шаг от 1000 до 10 000 км):</em> внутреннее железо-никелевое ядро и силикатная мантия планет земной группы. </p>
+</li>
+</ul>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sec-applied-self-similarity.html#thm:applied-scale-invariance">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L64" class="lean_decl">cuboctahedron_second_moment_isotropy_tensor</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L127" class="lean_decl">laplacian_O2_exact_on_quadratic_polynomial</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean#L176" class="lean_decl">instrument_convolution_plaquette_flux_exact</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean#L213" class="lean_decl">instrument_convolution_gauss_monopole_free_exact</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean#L231" class="lean_decl">instrument_convolution_faraday_law_exact</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:auto-001_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:auto-001" style="display: none">
+    <div class="thm_thmheading">
+      <span class="definition_thmcaption">
+      Определение
+      </span>
+      <span class="definition_thmlabel">14.2</span><span class="definition_thmtitle">Результат прямого измерения</span></div>
+    <div class="thm_thmcontent"><p>   Если физическая величина измерена многократно в воспроизводимых условиях, то её выборочная оценка и <em>стандартная неопределённость</em> описывают наилучшую оценку центра и разброс, согласованный с протоколом (неопределённость типа&#160;A — по статистике повторных наблюдений; неопределённость типа&#160;B — по паспортной модели прибора, калибровке и систематическим поправкам). </p>
+</div>
+
+    <a class="latex_link" href="sec-direct-measurement.html#thm:auto-001">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:eng-ac-rlc_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:eng-ac-rlc" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.3</span><span class="theorem_thmtitle">Ортогональность реактивной мощности переменного тока и гашение в резонансе</span></div>
+    <div class="thm_thmcontent"><p>    Ёмкостный и индуктивный сдвиги фазы на четверть периода&#160;\(Q_\square \) (128 шагов в противоположные стороны на кольце&#160;\(\mathbb {Z}_{512}\)) удовлетворяют точным суммам: </p>
+<div class="equation" id="eq:eng-ac-rlc">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:eng-ac-rlc} \sum _{\varphi =0}^{511} \mathcal{C}_3(\varphi )\, \mathcal{S}_3(\varphi ) = 0, \qquad \sum _{\varphi =0}^{511} \mathcal{C}_3(\varphi )^2 = 2\, 796\, 288, \qquad \mathcal{C}_3(\varphi + 128) + \mathcal{C}_3(\varphi + 384) \; \equiv \;  0 \quad (\forall \varphi \in \mathbb {Z}_{512}), \end{equation}
+  </div>
+  <span class="equation_label">2.2</span>
+</p>
+</div>
+<p> доказывая равенство нулю работы реактивной мощности за период и поточечную взаимную аннигиляцию реактивных напряжений индуктивности и ёмкости в резонансе. </p>
+</div>
+
+    <a class="latex_link" href="ch-eng-electrical-engineering.html#thm:eng-ac-rlc">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:eng-dc-ohm-mppt_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:eng-dc-ohm-mppt" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.1</span><span class="theorem_thmtitle">Нагрузочная прямая постоянного тока, согласование импеданса и порог джоулева нагрева</span></div>
+    <div class="thm_thmcontent"><p>   Стационарный сдвиг фазы между соседними узлами кубооктаэдра&#160;\(O_2(3)\) в первом квадранте делит бюджет четверти кольца&#160;\(Q_\square \) (128) между напряжением и током фазовой эстафеты: </p>
+<div class="equation" id="eq:eng-dc-ohm-mppt">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:eng-dc-ohm-mppt} V(k) + I(k) \; \equiv \;  128, \qquad P(k) \; =\;  V(k)\, I(k) \; =\;  64^2 - (64 - k)^2 \; \le \;  4\, 096 \; =\;  K_P(3)^2, \end{equation}
+  </div>
+  <span class="equation_label">2.1</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000008">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (суммарный бюджет грани 128) (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000009">
+  \[ K_P \]
+</div>
+<p> — биссектриса согласования импеданса (64) (1, шаг фазы);</p>
+</li>
+</ul>
+<p>достигая максимума передачи мощности на биссектрисе&#160;\(K_P\) (при равенстве напряжения и тока 64). Внутри подпорогового беспотерьного коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (до 40 шагов фазы) излучение фононов тождественно равно нулю (баллистический и сверхпроводящий режим), тогда как при сдвигах от 41 шага и выше на дефектах решётки излучается от 1 до 6 фононных квантов (закон Джоуля–Ленца) с рождением вихревых магнитных плакетов. </p>
+</div>
+
+    <a class="latex_link" href="ch-eng-electrical-engineering.html#thm:eng-dc-ohm-mppt">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:eng-kirchhoff-faraday_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:eng-kirchhoff-faraday" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.2</span><span class="theorem_thmtitle">Законы Кирхгофа и индукции Фарадея из нильпотентности матричной кограницы де&#160;Рама</span></div>
+    <div class="thm_thmcontent"><p>    На ориентированном клеточном комплексе кубооктаэдра&#160;\(O_2(3)\) матричные тождества нильпотентности для кограничных операторов&#160;\(D_0\), \(D_1\) и&#160;\(D_2\): </p>
+<div class="displaymath" id="a0000000010">
+  \[  D_1 D_0\boldsymbol {\varphi } \; =\;  \mathbf{0}, \qquad D_1\mathbf{r} \; =\;  -512\, D_1\mathbf{q} \; =\;  512\, \mathbf{n}, \qquad D_2 D_1 \; =\;  0, \qquad \sum _{k=0}^{11}\mathbf{e}_k \; =\;  \mathbf{0}  \]
+</div>
+<p> дают второй закон Кирхгофа в потенциальных цепях, закон электромагнитной индукции Фарадея при сцеплении с вихревым магнитным потоком и первый закон Кирхгофа баланса токов в каждом узле. </p>
+</div>
+
+    <a class="latex_link" href="ch-eng-electrical-engineering.html#thm:eng-kirchhoff-faraday">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:eng-rectifiers_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:eng-rectifiers" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.4</span><span class="theorem_thmtitle">Выпрямители Гретца и бесконденсаторный квадратурный выпрямитель без пульсаций</span></div>
+    <div class="thm_thmcontent"><p>    Безветвевой однополупериодный выпрямитель и двухполупериодный четырёхдиодный мост Гретца дают точные целочисленные заряды и средние токи на кольце&#160;\(\mathbb {Z}_{512}\) без участия трансцендентного числа&#160;\(\pi \): </p>
+<div class="equation" id="eq:eng-rectifiers">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:eng-rectifiers} \sum _{\varphi =0}^{511}\mathrm{rect}_{1/2}\bigl(\mathcal{S}_3(\varphi )\bigr) = 16\, 384 = 128^2 \; \; (\bar{I}_{1/2} = 32), \qquad \sum _{\varphi =0}^{511}\bigl|\mathcal{S}_3(\varphi )\bigr| = 32\, 768 = 2\times 128^2 \; \; (\bar{I}_{\mathrm{Graetz}} = 64 = K_P), \end{equation}
+  </div>
+  <span class="equation_label">2.3</span>
+</p>
+</div>
+<p> а двухфазный квадратурный мостовой выпрямитель (со сдвигом фаз на четверть кольца&#160;\(Q_\square \)) обеспечивает постоянный выход без сглаживающего конденсатора с нулевыми пульсациями на каждом такте благодаря инвариантности нормы&#160;\(L^1\): </p>
+<div class="displaymath" id="a0000000011">
+  \[  |\mathcal{C}_3(\varphi )| + |\mathcal{S}_3(\varphi )| \; \equiv \;  128 \; =\;  Q_\square (3).  \]
+</div>
+</div>
+
+    <a class="latex_link" href="ch-eng-electrical-engineering.html#thm:eng-rectifiers">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:eng-transformer_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:eng-transformer" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.5</span><span class="theorem_thmtitle">Идеальный трансформатор и квадратичное преобразование импеданса</span></div>
+    <div class="thm_thmcontent"><p>   Для первичной и вторичной обмоток на общем замкнутом магнитопроводе с квантованным вихревым потоком при пропорциональности напряжений числам витков и обратной пропорциональности токов: </p>
+<div class="displaymath" id="a0000000012">
+  \[  V_1 \; =\;  N_1\, \varepsilon _1, \qquad V_2 \; =\;  N_2\, \varepsilon _1, \qquad I_1 \; =\;  N_2\, i_0, \qquad I_2 \; =\;  N_1\, i_0,  \]
+</div>
+<p> выполняются баланс напряжений, баланс магнитодвижущих сил, сохранение передаваемой мощности и квадратичный закон трансформирования импеданса: </p>
+<div class="displaymath" id="a0000000013">
+  \[  N_2 V_1 - N_1 V_2 \; \equiv \;  0, \qquad N_1 I_1 - N_2 I_2 \; \equiv \;  0, \qquad V_1 I_1 \; \equiv \;  V_2 I_2, \qquad Z_{\mathrm{in}} \; =\;  \left(\frac{N_1}{N_2}\right)^2 Z_{\mathrm{load}}.  \]
+</div>
+</div>
+
+    <a class="latex_link" href="ch-eng-electrical-engineering.html#thm:eng-transformer">LaTeX</a>
+    
+    
+  
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+</div>
+</div> <!-- content -->
+</div> <!-- wrapper -->
+<script src="js/jquery.min.js" type="text/javascript"></script>
+
+<script src="js/d3.min.js"></script>
+<script src="js/hpcc.min.js"></script>
+<script src="js/d3-graphviz.js"></script>
+
+<script type="text/javascript">
+const graphContainer = d3.select("#graph");
+const width = graphContainer.node().clientWidth;
+const height = graphContainer.node().clientHeight;
+
+
+graphContainer.graphviz({useWorker: true})
+    .width(width)
+    .height(height)
+    .fit(true)
+    .renderDot(`strict digraph "" {	graph [bgcolor=transparent];	node [label="\N",		penwidth=1.8	];	edge [arrowhead=vee];	"thm:applied-barrier-collapse"	[color=green,		fillcolor="#9CEC8B",		label="applied-barrier-collapse",		shape=ellipse,		style=filled];	"thm:applied-chemical-reactions-and-catalysis"	[color=green,		fillcolor="#9CEC8B",		label="applied-chemical-reactions-and-catalysis",		shape=ellipse,		style=filled];	"thm:applied-barrier-collapse" -> "thm:applied-chemical-reactions-and-catalysis"	[style=dashed];	"thm:applied-c0-and-lossless-waveguide"	[color=green,		label="applied-c0-and-lossless-waveguide",		shape=ellipse];	"thm:applied-chemical-reactions-and-catalysis" -> "thm:applied-c0-and-lossless-waveguide"	[style=dashed];	"thm:applied-materials-and-superconductors"	[color=green,		label="applied-materials-and-superconductors",		shape=ellipse];	"thm:applied-c0-and-lossless-waveguide" -> "thm:applied-materials-and-superconductors"	[style=dashed];	"exp:cerd02"	[color=green,		label=cerd02,		shape=ellipse];	"exp:cerd03"	[color=green,		label=cerd03,		shape=ellipse];	"exp:cerd02" -> "exp:cerd03"	[style=dashed];	"exp:cerd04"	[color=green,		label=cerd04,		shape=ellipse];	"exp:cerd03" -> "exp:cerd04"	[style=dashed];	"thm:applied-bio-cad-and-therapy"	[color=green,		label="applied-bio-cad-and-therapy",		shape=ellipse];	"thm:applied-landauer-and-seven-paradoxes"	[color=green,		label="applied-landauer-and-seven-paradoxes",		shape=ellipse];	"thm:applied-bio-cad-and-therapy" -> "thm:applied-landauer-and-seven-paradoxes"	[style=dashed];	"lab:template"	[color=green,		label=template,		shape=ellipse];	"thm:applied-landauer-and-seven-paradoxes" -> "lab:template"	[style=dashed];	"thm:auto-001"	[color=green,		fillcolor="#B0ECA3",		label="auto-001",		shape=box,		style=filled];	"lab:template" -> "thm:auto-001"	[style=dashed];	"thm:eng-kirchhoff-faraday"	[color=green,		label="eng-kirchhoff-faraday",		shape=ellipse];	"thm:eng-ac-rlc"	[color=green,		label="eng-ac-rlc",		shape=ellipse];	"thm:eng-kirchhoff-faraday" -> "thm:eng-ac-rlc"	[style=dashed];	"thm:eng-rectifiers"	[color=green,		label="eng-rectifiers",		shape=ellipse];	"thm:eng-ac-rlc" -> "thm:eng-rectifiers"	[style=dashed];	"thm:eng-transformer"	[color=green,		label="eng-transformer",		shape=ellipse];	"thm:eng-rectifiers" -> "thm:eng-transformer"	[style=dashed];	"def:sample-stats"	[color=green,		fillcolor="#B0ECA3",		label="sample-stats",		shape=box,		style=filled];	"exp:cerd01"	[color=green,		label=cerd01,		shape=ellipse];	"def:sample-stats" -> "exp:cerd01"	[style=dashed];	"exp:cerd01" -> "exp:cerd02"	[style=dashed];	"thm:auto-001" -> "def:sample-stats"	[style=dashed];	"thm:applied-materials-and-superconductors" -> "thm:applied-bio-cad-and-therapy"	[style=dashed];	"thm:applied-scale-invariance"	[color=green,		label="applied-scale-invariance",		shape=ellipse];	"thm:eng-transformer" -> "thm:applied-scale-invariance"	[style=dashed];	"thm:eng-dc-ohm-mppt"	[color=green,		label="eng-dc-ohm-mppt",		shape=ellipse];	"thm:eng-dc-ohm-mppt" -> "thm:eng-kirchhoff-faraday"	[style=dashed];	"thm:applied-scale-invariance" -> "thm:applied-barrier-collapse"	[style=dashed];}`)
+    .on("end", interactive);
+
+latexLabelEscaper = function(label) {
+  return label.replace(/\./g, '\\.').replace(/:/g, '\\:')
+}
+
+clickNode = function() {
+  $("#statements div").hide()
+  var node_id = $('text', this).text();
+  $('.thm').hide();
+  $('#'+latexLabelEscaper(node_id)).show().children().show();
+}
+function interactive() {
+    $("span#legend_title").on("click", function () {
+           $(this).siblings('dl').toggle();
+        })
+
+    d3.selectAll('.node')
+        .attr('pointer-events', 'fill')
+        .on('click', function () {
+           var title = d3.select(this).selectAll('title').text().trim();
+           $('#statements > div').hide()
+           $('.thm').hide();
+           $('#'+latexLabelEscaper(title)+'_modal').show().children().show().children().show();
+           $('#statements').show()
+        });
+
+    d3.selectAll('.dep-closebtn').on('click', function() {
+        var modal =
+            d3.select(this).node().parentNode.parentNode.parentNode ;
+        d3.select(modal).style('display', 'none');
+    });
+}
+
+</script>
+
+</body>
+</html>

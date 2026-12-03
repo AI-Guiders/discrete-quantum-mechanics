@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора</title>
+<link rel="next" href="sec-applied-permitted-vs-forbidden.html" title="Жёсткая демаркация: что запрещено законами сохранения, а что разрешено" />
+<link rel="prev" href="ch-applied-scale-invariance-and-bounds.html" title="Масштабная инвариантность кубооктаэдра O2(3): что физически разрешено и что запрещено законами сохранения" />
+<link rel="up" href="ch-applied-scale-invariance-and-bounds.html" title="Масштабная инвариантность кубооктаэдра O2(3): что физически разрешено и что запрещено законами сохранения" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class=" active">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="sec:applied-self-similarity">4.1 Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора</h1>
+
+<p>Ключевое свойство гранецентрированной кубической решётки и её первой координационной оболочки&#160;\(O_2(3)\) состоит в том, что под действием оператора биномиального усреднения&#160;\(\mathcal{B}_N\) тензорная структура операторов переноса и волнового оператора остаётся инвариантной на любом макроскопическом масштабе&#160;\(L\). </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:applied-scale-invariance">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">4.1</span>
+    <span class="theorem_thmtitle">Масштабная инвариантность лапласиана на \(O_2(3)\) и четырёхканального измерения</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sec-applied-self-similarity.html#thm:applied-scale-invariance">#</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="ch-eng-electrical-engineering.html#thm:eng-transformer">Теорема 2.5</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L64" class="lean_decl">cuboctahedron_second_moment_isotropy_tensor</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L127" class="lean_decl">laplacian_O2_exact_on_quadratic_polynomial</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean#L176" class="lean_decl">instrument_convolution_plaquette_flux_exact</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean#L213" class="lean_decl">instrument_convolution_gauss_monopole_free_exact</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean#L231" class="lean_decl">instrument_convolution_faraday_law_exact</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для масштабированной кубооктаэдральной оболочки с макроскопическим шагом&#160;\(L\) при масштабе усреднения&#160;\(N\): </p>
+<div class="displaymath" id="a0000000019">
+  \[  O_2(L) \; :=\;  L\cdot O_2(3) \; =\;  \bigl\{ L\, \mathbf{e}: \mathbf{e}\in O_2(3)\bigr\} , \qquad L \; =\;  N\, dh,  \]
+</div>
+<p> на любом масштабе&#160;\(L\) выполняются три точных операторных свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Инвариантность тензора второго момента:</b> для всех лучей масштабированной оболочки матрица вторых моментов строго скалярна и кратна единичной матрице&#160;\(I_3\): </p>
+<div class="equation" id="eq:applied-second-moment-L">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-second-moment-L} E_L^{\mathsf{T}}E_L \; =\;  \sum _{\mathbf{e}\in O_2(L)} \mathbf{e}\, \mathbf{e}^{\mathsf{T}} \; =\;  8L^2\, I_3 \; =\;  |\triangle (3)|\, L^2\, I_3, \qquad \sum _{\mathbf{e}\in O_2(L)} \frac{\mathbf{e}\, \mathbf{e}^{\mathsf{T}}}{\| \mathbf{e}\| _2^2} \; =\;  4\, I_3 \; =\;  d_{\mathrm{in}}(\square )\, I_3, \end{equation}
+  </div>
+  <span class="equation_label">4.2</span>
+</p>
+</div>
+<p> а дискретный лапласиан на оболочке на любом трёхмерном квадратичном полиноме тождественно аннулирует все смешанные перекрёстные члены в плоскостях&#160;\(xy\), \(xz\), \(yz\) и точно воспроизводит непрерывный оператор Лапласа: </p>
+<div class="displaymath" id="a0000000020">
+  \[  \bigl(\Delta _{O_2(L)} f\bigr)(\mathbf{x}) \; =\;  \sum _{\mathbf{e}\in O_2(L)}\bigl(f(\mathbf{x}+\mathbf{e}) - f(\mathbf{x})\bigr) \; =\;  4L^2\, \Delta f(\mathbf{x}).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Точное сохранение калибровочных и топологических законов при любом масштабе усреднения&#160;\(N\):</b> под действием оператора биномиального усреднения&#160;\(\mathcal{B}_N\) квантование плакетного потока, закон отсутствия изолированных магнитных монополей и закон электромагнитной индукции Фарадея выполняются с нулевой погрешностью при любом конечном масштабе&#160;\(N\): </p>
+<div class="displaymath" id="a0000000021">
+  \[  \bigl(D_1\mathcal{B}_N[\mathbf{r}]\bigr)_f \; =\;  512\, \mathcal{B}_N[n_f], \qquad \bigl(D_2\mathcal{B}_N[\mathbf{n}]\bigr)_{\square ^3} \; \equiv \;  0, \qquad \Delta _t B_f^{(N)} + \bigl(D_1\mathbf{E}^{(N)}\bigr)_f \; \equiv \;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Иерархия физических реализаций кубооктаэдра&#160;\(O_2(3)\):</b> поскольку функционал свободной энергии и голономный потенциал достигают минимума на изотропной оболочке&#160;<a href="sec-applied-self-similarity.html#eq:applied-second-moment-L" class="eqref">4.2</a>, одна и та же двенадцативершинная геометрия&#160;\(O_2(3)\) реализуется на четырёх макроскопических этажах: </p>
+<ul class="itemize">
+  <li><p><em>Кристаллический этаж (шаг 0,25–0,4 нм):</em> атомные гранецентрированные кубические решётки переходных и благородных металлов (никель, палладий, платина, медь, серебро, золото, алюминий), в которых каждый узел окружён 12 ближайшими соседями по вершинам кубооктаэдра&#160;\(O_2(3)\); </p>
+</li>
+  <li><p><em>Мезоскопический и кавитационный этаж (шаг от 1 мкм до 1 мм):</em> стоячие акустические и плазмонные моды в сферических и додекаэдральных микрополостях; </p>
+</li>
+  <li><p><em>Лабораторный резонаторный этаж (шаг от 1 см до 1 м):</em> двенадцатилучевые фазированные акустико-электромагнитные концентраторы с расположением излучателей в вершинах кубооктаэдра&#160;\(O_2(3)\); </p>
+</li>
+  <li><p><em>Планетарный геофизический этаж (шаг от 1000 до 10 000 км):</em> внутреннее железо-никелевое ядро и силикатная мантия планет земной группы. </p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-applied-scale-invariance-and-bounds.html" title="Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-applied-scale-invariance-and-bounds.html" title="Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sec-applied-permitted-vs-forbidden.html" title="Жёсткая демаркация: что запрещено законами сохранения, а что разрешено"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

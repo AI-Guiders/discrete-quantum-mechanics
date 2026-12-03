@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</title>
+<link rel="next" href="sect0015.html" title="Разложение Хегора и структурные пороги трёхмерного носителя" />
+<link rel="prev" href="sect0013.html" title="Естественные координаты, расщепление времени и механическая лестница Ландау" />
+<link rel="up" href="ch-mono-seed-trajectory.html" title="Естественная система единиц, расщепление времени и полевой Гамильтониан" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000015">3.2 Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</h1>
+<p>В естественных полярных координатах двухшаговый оператор эволюции&#160;\(\mathcal{G}_3\) действует на пятёрку целочисленных полей: </p>
+<div class="equation" id="eq:mono-field-state-tuple">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-state-tuple} \Psi ^{(t)}(\mathbf{x}) \; =\;  \Bigl(\mu (\mathbf{x}),\  \varphi _0^{(t)}(\mathbf{x}),\  \varphi _1^{(t)}(\mathbf{x}),\  \varphi _0^{(t-1)}(\mathbf{x}),\  \varphi _1^{(t-1)}(\mathbf{x})\Bigr). \end{equation}
+  </div>
+  <span class="equation_label">3.12</span>
+</p>
+</div>
+<p> Прежде чем записывать пошаговые уравнения оператора&#160;\(\mathcal{G}_3\), поясним физический смысл каждого слагаемого в числителе и знаменателе фазового затвора ячейки: </p>
+<ul class="itemize">
+  <li><p><b class="bfseries">Почему знаменатель импеданса ворот имеет вид суммы чётной голономии соседей, собственной инерции ячейки и вакуумного пола&#160;\(\varepsilon (3)\) (8192):</b> как будет строго показано ниже в Теореме&#160;<a href="sec-mono-world-lagrangian-hamiltonian.html#thm:mono-world-lagrangian-hamiltonian">3.2</a>, сумма чётной голономии по 12 соседям оболочки&#160;\(O_2(3)\) и собственного члена центральной ячейки (у которой разность фаз с самой собой равна нулю, а чётная проекция в нуле равна четверть-периоду&#160;\(Q_\square \) 128) образует полную чётную голономию тринадцатиузлового причинного ядра&#160;\(\mathcal{C}_{13}\): </p>
+<div class="displaymath" id="a0000000132">
+  \[  \mathcal{Z}_{\mathrm{real},c}^{\mathcal{C}_{13}}(\mathbf{x}) \; =\;  \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) + Q_\square (3)\, \mu (\mathbf{x})^2 \; =\;  \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) + 128\, \mu (\mathbf{x})^2.  \]
+</div>
+<p> К этой полной голономии ядра прибавляется фундаментальный двудорожечный вакуумный пол&#160;\(\varepsilon (3)\), равный удвоенному квадрату шага биссектрисы стационарной фазы&#160;\(K_P\) (или произведению мантиссы 64 на четверть-период 128): </p>
+<div class="displaymath" id="a0000000133">
+  \[  \varepsilon (3) \; =\;  2\, K_P(3)^2 \; =\;  K_P(3)\, Q_\square (3) \; =\;  64 \times 128 \; =\;  8\, 192.  \]
+</div>
+<p> Физическая роль вакуумного пола&#160;\(\varepsilon (3)\) состоит в том, что даже при полной противофазной интерференции со стороны соседей (когда чётная голономия оболочки отрицательна) защищённый знаменатель (эффективный момент инерции узла) никогда не обращается в нуль и не меняет знак, удерживаясь на положительном вакуумном полу 8192. </p>
+</li>
+  <li><p><b class="bfseries">Почему ведущий числитель момента объединяет нечётный ток и чётный дефицит Бома с множителем биссектрисы&#160;\(K_P\) (64):</b> нечётная голономия оболочки задаёт направленный транспортный ток между ячейками, а дефицит чётной голономии относительно синфазного максимума играет роль дискретного квантового потенциала Бома, выталкивающего фазу из области противофазного сжатия в сторону направления тока. Умножение суммарного ведущего момента на шаг биссектрисы стационарной фазы&#160;\(K_P\) (64, отвечающий середине первого квадранта) и деление на знаменатель импеданса переводят безразмерное отношение момента к инерции узла в целочисленные шаги фазового кольца&#160;\(\mathbb {Z}_{512}\). </p>
+</li>
+</ul>
+<p>С учётом этого физического устройства оператор эволюции поля&#160;\(\mathcal{G}_3\) определяется тремя блоками целочисленных формул: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Начальное затравочное поле&#160;\(\mathrm{IV}(3)\) в состоянии покоя:</b> затравочное число Каталана&#160;\(\mathrm{IV}(3)\) (равное 263) определяет для каждого узла&#160;\(\mathbf{x}\) решётки&#160;\(\mathbb {Z}^3\) индикатор шара нуклеации радиуса 6, номер октанта, спинорные биты маски, амплитуду и начальные фазы двух спинорных дорожек по формулам: </p>
+<div class="equation" id="eq:mono-iv263-inball">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-inball} \mathrm{inBall}(\mathbf{x}) = \mathbf{1}_{\{ z^2 + y^2 + x^2 \le 36\} } \in \{ 0, 1\} , \end{equation}
+  </div>
+  <span class="equation_label">3.13</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-iv263-mu">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-mu} \mu (\mathbf{x}) = \mu _{\mathrm{vac}}(3) + |O_2(3)|\, \mathrm{inBall}(\mathbf{x}) \; =\;  1 + 12\, \mathrm{inBall}(\mathbf{x}) \in \{ 1, 13\} , \end{equation}
+  </div>
+  <span class="equation_label">3.14</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-iv263-bg">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-bg} \varphi _{\mathrm{bg}}(x) = \Bigl(\bigl((x + 12) \bmod 13\bigr) \times 41\Bigr) \bmod 512, \end{equation}
+  </div>
+  <span class="equation_label">3.15</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-iv263-oct">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-oct} \mathrm{oct}(\mathbf{x}) = 4\, \mathbf{1}_{\{ z \ge 0\} } + 2\, \mathbf{1}_{\{ y \ge 0\} } + \mathbf{1}_{\{ x \ge 0\} } \in \{ 0, \dots , 7\} , \end{equation}
+  </div>
+  <span class="equation_label">3.16</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-iv263-bits">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-bits} b_0(\mathbf{x}) = \bigl\lfloor 7 / 2^{\mathrm{oct}(\mathbf{x})} \bigr\rfloor \bmod 2, \qquad b_1(\mathbf{x}) \; =\;  \bigl\lfloor 7 / 2^{\mathrm{oct}(\mathbf{x}) \oplus 3} \bigr\rfloor \bmod 2, \end{equation}
+  </div>
+  <span class="equation_label">3.17</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-iv263-phi0">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-phi0} \varphi _c^{(0)}(\mathbf{x}) = \bigl(\varphi _{\mathrm{bg}}(x) + 3 \times 41\, \mathrm{inBall}(\mathbf{x})\, b_c(\mathbf{x})\bigr) \bmod 512 \qquad (c \in \{ 0, 1\} ). \end{equation}
+  </div>
+  <span class="equation_label">3.18</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Операторы чётной и нечётной голономии оболочки&#160;\(O_2(3)\) и защищённого фазового импеданса ворот:</b> для каждой спинорной дорожки вектор амплитуд двенадцати соседей на оболочке&#160;\(O_2(3)\) и векторы чётных&#160;\(\mathcal{C}_3\) и нечётных&#160;\(\mathcal{S}_3\) проекций разностей фаз в модуле&#160;\(\mathbb {Z}^{12}\) задают сумму амплитуд соседей, чётную голономию и нечётный ток голономии через скалярные произведения: </p>
+<div class="equation" id="eq:mono-field-summu">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-summu} \Sigma _\mu (\mathbf{x}) = \mathbf{1}_{12}^{\mathsf{T}}\boldsymbol {\mu }(\mathbf{x}), \end{equation}
+  </div>
+  <span class="equation_label">3.19</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-zr">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-zr} \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) = \mu (\mathbf{x})\, \boldsymbol {\mu }(\mathbf{x})^{\mathsf{T}}\boldsymbol {\mathcal{C}}_{3,c}(\mathbf{x}), \end{equation}
+  </div>
+  <span class="equation_label">3.20</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-zi">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-zi} \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) = \mu (\mathbf{x})\, \boldsymbol {\mu }(\mathbf{x})^{\mathsf{T}}\boldsymbol {\mathcal{S}}_{3,c}(\mathbf{x}). \end{equation}
+  </div>
+  <span class="equation_label">3.21</span>
+</p>
+</div>
+<p> Дефицит чётной голономии, ведущий числитель момента, сырой знаменатель и защищённый вакуумным полом&#160;\(\varepsilon (3)\) знаменатель импеданса имеют вид: </p>
+<div class="equation" id="eq:mono-field-deficit">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-deficit} \delta \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) = 128\, \mu (\mathbf{x})\, \Sigma _\mu (\mathbf{x}) - \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}), \end{equation}
+  </div>
+  <span class="equation_label">3.22</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-zdrive">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-zdrive} z_{\mathrm{drive},c}(\mathbf{x}) = \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) + \mathrm{sgn}\bigl(\mathcal{Z}_{\mathrm{imag},c}(\mathbf{x})\bigr)\, \delta \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}), \end{equation}
+  </div>
+  <span class="equation_label">3.23</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-draw">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-draw} D_{\mathrm{raw},c}(\mathbf{x}) = \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) + 128\, \mu (\mathbf{x})^2 + 8\, 192, \end{equation}
+  </div>
+  <span class="equation_label">3.24</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-dguard">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-dguard} D_c(\mathbf{x}) = \mathbf{1}_{\{ D_{\mathrm{raw},c}(\mathbf{x}) \ge 1\} }\, D_{\mathrm{raw},c}(\mathbf{x}) + \mathbf{1}_{\{ D_{\mathrm{raw},c}(\mathbf{x}) \le 0\} }\, 8\, 192. \end{equation}
+  </div>
+  <span class="equation_label">3.25</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Целочисленное деление с округлением вниз, мёртвая зона затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) и шаг Верле&#160;\(\mathcal{G}_3\):</b> сырая фаза ворот вычисляется делением с округлением вниз со свёрткой в полуинтервал полупериода, проходит через фильтр мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (порог 41) и обновляет поле по схеме Верле: </p>
+<div class="equation" id="eq:mono-field-phiraw">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-phiraw} \Phi _{\mathrm{raw},c}(\mathbf{x}) = \mathrm{wrap}_{512}\! \left(\left\lfloor \frac{64\, z_{\mathrm{drive},c}(\mathbf{x})}{D_c(\mathbf{x})} \right\rfloor \right), \end{equation}
+  </div>
+  <span class="equation_label">3.26</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-philane">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-philane} \Phi _{\mathrm{lane},c}(\mathbf{x}) = \mathbf{1}_{\{ |\Phi _{\mathrm{raw},c}(\mathbf{x})| \ge 41\} }\, \Phi _{\mathrm{raw},c}(\mathbf{x}), \end{equation}
+  </div>
+  <span class="equation_label">3.27</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-phifield">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-phifield} \Phi _{\mathrm{field}}(\mathbf{x}) = \mathbf{1}_{\{ |\Phi _{\mathrm{lane},1}| {\gt} |\Phi _{\mathrm{lane},0}|\} }\, \Phi _{\mathrm{lane},1}(\mathbf{x}) + \mathbf{1}_{\{ |\Phi _{\mathrm{lane},1}| \le |\Phi _{\mathrm{lane},0}|\} }\, \Phi _{\mathrm{lane},0}(\mathbf{x}), \end{equation}
+  </div>
+  <span class="equation_label">3.28</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-field-step-g3">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-field-step-g3} \varphi _c^{(t+1)}(\mathbf{x}) = \bigl(2\varphi _c^{(t)}(\mathbf{x}) - \varphi _c^{(t-1)}(\mathbf{x}) + \Phi _{\mathrm{field}}^{(t)}(\mathbf{x})\bigr) \bmod 512. \end{equation}
+  </div>
+  <span class="equation_label">3.29</span>
+</p>
+</div>
+</li>
+</ol>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-first-vortex-birth-iv263">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">3.1</span>
+    <span class="theorem_thmtitle">Затравочное состояние \(\mathrm{IV}(3)\), первое рождение вихря и бариогенезис</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0014.html#thm:mono-first-vortex-birth-iv263">#</a>
+    
+    <a class="icon proof" href="sect0014.html#a0000000134"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0012.html#thm:mono-cuboct-uniqueness">Теорема 2.4</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L345" class="lean_decl">a15_iv263_unique_9bit_catalan_seed_decomposition</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L246" class="lean_decl">iv263_interior_octant_silence_t0</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L261" class="lean_decl">iv263_flat_domain_wall_asymmetry_t0</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L276" class="lean_decl">iv263_central_k3_plaquette_birth_t0_t1_t2</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L384" class="lean_decl">iv263_full_3d_lattice_t0_t1_t2_census</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L403" class="lean_decl">t2_vortex_loop_census_and_eta_b_rational</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L416" class="lean_decl">ablation_heisenberg_threshold_15_breaks_octant_silence</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L435" class="lean_decl">ablation_tdiv_destroys_domain_wall_chiral_asymmetry</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L449" class="lean_decl">ablation_no_denom_guard_corrupts_t2_vortex_pair</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    На трёхмерной решётке&#160;\(\mathbb {Z}^3\) под действием оператора эволюции поля&#160;\(\mathcal{G}_3\), заданного системой&#160;<a href="sect0014.html#eq:mono-iv263-inball" class="eqref">3.13</a>–<a href="sect0014.html#eq:mono-field-step-g3" class="eqref">3.29</a>, выполняются следующие законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Единственное девятибитное затравочное число Каталана&#160;\(\mathrm{IV}(3)\) на нулевом такте:</b> сумма противофазного потолка&#160;\(\Phi _{\mathrm{Pauli}}\) и числа октантов за вычетом вакуумного кванта центра&#160;\(\mu _{\mathrm{vac}}\) определяет простое девятибитное затравочное число: </p>
+<div class="equation" id="eq:mono-iv263-seed-def">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-iv263-seed-def} \mathrm{IV}(3) \; =\;  \Phi _{\mathrm{Pauli}}(3) + |{\triangle }(3)| - \mu _{\mathrm{vac}}(3) \; =\;  256 + 8 - 1 \; =\;  263, \end{equation}
+  </div>
+  <span class="equation_label">3.30</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000135">
+  \[ \mathrm{IV}(3) \]
+</div>
+<p> — затравочное простое число Каталана (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000136">
+  \[ \Phi _{\mathrm{Pauli}} \]
+</div>
+<p> — полупериодный противофазный потолок Паули (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000137">
+  \[ \mu _{\mathrm{vac}} \]
+</div>
+<p> — неделимый вакуумный квант амплитуды (1, безразм.);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Тишина внутри октантов, киральный храповик доменной стенки на нулевом такте и три теоремы абляции:</b> для начального поля&#160;<a href="sect0014.html#eq:mono-iv263-inball" class="eqref">3.13</a>–<a href="sect0014.html#eq:mono-iv263-phi0" class="eqref">3.18</a> выполняются следующие условия: </p>
+<ul class="itemize">
+  <li><p>внутри однородного октанта в узле с координатами (2, 2, 2) нечётный ток голономии равен нулю, а сырая фаза ворот меньше порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\), вследствие чего мёртвая зона затвора обращает шаг ворот в точный нуль: </p>
+<div class="displaymath" id="a0000000138">
+  \[  \mathcal{Z}_{\mathrm{imag},0}(2,2,2) \; =\;  0, \qquad \Phi _{\mathrm{raw},0}(2,2,2) \; =\;  +15 \; {\lt}\;  41 \quad \Longrightarrow \quad \Phi _{\mathrm{field}}^{(0)}(2,2,2) \; =\;  0;  \]
+</div>
+</li>
+  <li><p>поперёк плоской доменной стенки в паре соседних узлов (0, 2, 2) и (-1, 2, 2) чётные голономии совпадают, нечётные токи противоположны, а целочисленное деление с округлением вниз даёт асимметричную пару импульсов и ненулевую киральную сумму: </p>
+<div class="equation" id="eq:mono-domain-wall-chiral">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-domain-wall-chiral} \Phi _{\mathrm{field}}^{(0)}(0, 2, 2) + \Phi _{\mathrm{field}}^{(0)}(-1, 2, 2) \; =\;  76 + (-77) \; =\;  -1 \; \ne \;  0. \end{equation}
+  </div>
+  <span class="equation_label">3.31</span>
+</p>
+</div>
+</li>
+</ul>
+<p> Три теоремы абляции доказывают необходимость каждого из трёх защитных механизмов: </p>
+<ul class="itemize">
+  <li><p>снижение порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) с 41 до 15 пропускает подпороговый импульс и разрушает тишину внутри октантов; </p>
+</li>
+  <li><p>замена деления с округлением вниз на усечение к нулю обнуляет сумму&#160;<a href="sect0014.html#eq:mono-domain-wall-chiral" class="eqref">3.31</a> и уничтожает киральную асимметрию; </p>
+</li>
+  <li><p>удаление защиты вакуумного пола&#160;\(\varepsilon (3)\) в&#160;<a href="sect0014.html#eq:mono-field-dguard" class="eqref">3.25</a> приводит на первом такте к делению на отрицательный сырой знаменатель и разрушает рождение вихревой пары. </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Первое рождение вихревого плакета&#160;\(K_3\) на втором такте, перепись 86 вихревых плакетов, бариогенезис&#160;\(\eta _B\) и первичный нуклеосинтез&#160;\(Y_p\):</b> на центральном трёхоктантном плакете вихревое число обмотки равно нулю на нулевом и первом тактах, а на втором такте скачок смены ветви рождает первый единичный квантовый вихрь: </p>
+<div class="equation" id="eq:mono-first-vortex-t01">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-first-vortex-t01} w_{xy}^{(0)}(-1,-1,0) = 0, \qquad w_{xy}^{(1)}(-1,-1,0) \; =\;  0, \end{equation}
+  </div>
+  <span class="equation_label">3.32</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-first-vortex-t2">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-first-vortex-t2} w_{xy}^{(2)}(-1,-1,0) = +1, \qquad \mathcal{B}_{xy}^{(2)}(-1,-1,0) \; =\;  512. \end{equation}
+  </div>
+  <span class="equation_label">3.33</span>
+</p>
+</div>
+<p> Полная трёхмерная перепись решётки на втором такте фиксирует рождение 26 вихревых плакетов в плоскости&#160;\(xy\), 26 в плоскости&#160;\(yz\) и 34 в плоскости&#160;\(xz\) — суммарно 86 вихревых плакетов с тождественно нулевой кубической дивергенцией магнитных монополей во всех узлах решётки: </p>
+<div class="equation" id="eq:mono-t2-86-plaquettes">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-t2-86-plaquettes} N_{\mathrm{vortex}}^{(t=2)}(3) \; =\;  26 + 26 + 34 \; =\;  86 \; =\;  |\square (3)|\, N_\varphi (3) + |{\triangle }(3)| \; =\;  Z(\mathrm{Rn}). \end{equation}
+  </div>
+  <span class="equation_label">3.34</span>
+</p>
+</div>
+<p> На 208 спинор-октантных каналах и 45 активных модах барионная асимметрия&#160;\(\eta _B\) и первичная массовая доля гелия-4&#160;\(Y_p\) определяются соотношениями: </p>
+<div class="equation" id="eq:mono-eta-b">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-eta-b} \eta _B = \frac{45}{208}\, \alpha _{\mathrm{fs}}^4 \; \approx \;  6{,}12\times 10^{-10}, \end{equation}
+  </div>
+  <span class="equation_label">3.35</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-bbn-div">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bbn-div} 208 = 4 \times 45 + 28, \end{equation}
+  </div>
+  <span class="equation_label">3.36</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-eta-b-bbn-yp">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-eta-b-bbn-yp} Y_p = \frac{45}{208 - 26} \; =\;  \frac{45}{182} \; \approx \;  0{,}24725. \end{equation}
+  </div>
+  <span class="equation_label">3.37</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000139">
+  \[ \eta _B \]
+</div>
+<p> — барионная асимметрия (отношение числа барионов к числу фотонов) (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000140">
+  \[ \alpha _{\mathrm{fs}} \]
+</div>
+<p> — постоянная тонкой структуры (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000141">
+  \[ Y_p \]
+</div>
+<p> — первичная массовая доля гелия-4 (1, безразм.);</p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000134">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Проведём явный пошаговый расчёт по формулам&#160;<a href="sect0014.html#eq:mono-iv263-inball" class="eqref">3.13</a>–<a href="sect0014.html#eq:mono-field-step-g3" class="eqref">3.29</a> (сводка промежуточных величин приведена в Таблице&#160;<a href="sect0014.html#tab:mono-iv263-step-trace">3.2</a>): </p>
+<ol class="enumerate">
+  <li><p><em>Тишина внутри октанта на нулевом такте и первая абляция:</em> узел с координатами (2, 2, 2) и все его 12 соседей лежат внутри шара нуклеации в одном и том же седьмом положительном октанте (где амплитуда равна 13, а сумма амплитуд 12 соседей равна 156). Вдоль первой координатной оси фоновая фаза&#160;<a href="sect0014.html#eq:mono-iv263-bg" class="eqref">3.15</a> линейна с шагом 41: у 4 соседей без смещения вдоль первой оси разность фаз равна нулю, у 4 соседей с положительным смещением разность фаз равна +41, а у 4 соседей с отрицательным смещением разность фаз равна -41. Поэтому вклады соседей по нечётной проекции&#160;\(\mathcal{S}_3\) взаимно сокращаются, а по чётной проекции&#160;\(\mathcal{C}_3\) дают: </p>
+<div class="displaymath" id="a0000000142">
+  \[  \mathcal{Z}_{\mathrm{imag},0}(2,2,2) \; =\;  0, \qquad \mathcal{Z}_{\mathrm{real},0}(2,2,2) \; =\;  13 \times \bigl(4\cdot 13\cdot 87 + 4\cdot 13\cdot 128 + 4\cdot 13\cdot 87\bigr) \; =\;  204\, 152.  \]
+</div>
+<p> По формулам&#160;<a href="sect0014.html#eq:mono-field-deficit" class="eqref">3.22</a>–<a href="sect0014.html#eq:mono-field-phiraw" class="eqref">3.26</a> дефицит чётной голономии, ведущий числитель, знаменатель и сырая фаза ворот равны: </p>
+<div class="displaymath" id="a0000000143">
+  \begin{align*}  \delta \mathcal{Z}_{\mathrm{real},0}(2,2,2) & = 128 \cdot 13 \cdot 156 - 204\, 152 \; =\;  259\, 584 - 204\, 152 \; =\;  55\, 432, \\ z_{\mathrm{drive},0}(2,2,2) & = +55\, 432, \qquad D_0(2,2,2) \; =\;  204\, 152 + 128\cdot 169 + 8\, 192 \; =\;  233\, 976, \\ \Phi _{\mathrm{raw},0}(2,2,2) & = \left\lfloor \frac{64 \times 55\, 432}{233\, 976} \right\rfloor \; =\;  \left\lfloor \frac{3\, 547\, 648}{233\, 976} \right\rfloor \; =\;  +15. \end{align*}
+</div>
+<p> Поскольку модуль сырой фазы (15) строго меньше порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), пороговый фильтр&#160;<a href="sect0014.html#eq:mono-field-philane" class="eqref">3.27</a> обращает шаг ворот в нуль. При снижении порога дискретности до 15 фильтр пропускает этот импульс и нарушает покой внутри октанта. </p>
+</li>
+  <li><p><em>Киральный храповик доменной стенки на нулевом такте и вторая абляция:</em> при переходе через координатную плоскость смены знака из седьмого октанта в третий октант для узла (0, 2, 2) ровно 8 из 12 соседей кубооктаэдра лежат в его собственном полупространстве (2 соседа с нулевой разностью фаз, 3 соседа с разностью +41 и 3 соседа с разностью -41), а 4 соседа лежат по другую сторону доменной стенки, где к фоновой рампе прибавляется октантный скачок в 123 шага фазы (2 соседа с разностью +123, 1 сосед с разностью +164 и 1 сосед с разностью +82). Суммирование по всем 12 соседям даёт: </p>
+<div class="displaymath" id="a0000000144">
+  \begin{align*}  \varphi _1^{(0)}(0,2,2) & = 41, \qquad \varphi _1^{(0)}(-1,2,2) \; =\;  164, \\ \mathcal{Z}_{\mathrm{real},1}(0,2,2) & = \mathcal{Z}_{\mathrm{real},1}(-1,2,2) \; =\;  13^2\bigl(2\cdot 128 + 3\cdot 87 + 3\cdot 87 + 1\cdot 46 + 2\cdot 5 - 36\bigr) \; =\;  134\, 862, \\ D_1 & = 134\, 862 + 21\, 632 + 8\, 192 \; =\;  164\, 686, \qquad \delta \mathcal{Z}_{\mathrm{real},1} \; =\;  259\, 584 - 134\, 862 \; =\;  124\, 722, \\ \mathcal{Z}_{\mathrm{imag},1}(\pm ) & = \pm 13^2\bigl(1\cdot 82 + 2\cdot 123 + 1\cdot 92\bigr) \; =\;  \pm 70\, 980, \qquad 64\, z_{\mathrm{drive},1}(\pm ) \; =\;  \pm 12\, 524\, 928. \end{align*}
+</div>
+<p> Деление с остатком и округление вниз дают: </p>
+<div class="displaymath" id="a0000000145">
+  \begin{align*}  12\, 524\, 928 & = 76 \times 164\, 686 + 8\, 792, \qquad -12\, 524\, 928 \; =\;  (-77) \times 164\, 686 + 155\, 894, \\ \Phi _{\mathrm{field}}^{(0)}(0,2,2) & = \left\lfloor \frac{+12\, 524\, 928}{164\, 686} \right\rfloor \; =\;  +76, \qquad \Phi _{\mathrm{field}}^{(0)}(-1,2,2) \; =\;  \left\lfloor \frac{-12\, 524\, 928}{164\, 686} \right\rfloor \; =\;  -77, \end{align*}
+</div>
+<p> откуда следует киральная асимметрия&#160;<a href="sect0014.html#eq:mono-domain-wall-chiral" class="eqref">3.31</a>. При замене округления вниз на усечение к нулю отрицательное частное становится равным -76, и киральная сумма обращается в нуль. </p>
+</li>
+  <li><p><em>Защита знаменателя на первом такте и третья абляция:</em> на первом такте в узле с координатами (-2, -1, -1) противофазная интерференция приводит к отрицательному сырому знаменателю&#160;<a href="sect0014.html#eq:mono-field-draw" class="eqref">3.24</a>: </p>
+<div class="displaymath" id="a0000000146">
+  \[  D_{\mathrm{raw},0}(-2,-1,-1) \; =\;  -143\, 650 + 21\, 632 + 8\, 192 \; =\;  -113\, 826 \; {\lt}\;  0.  \]
+</div>
+<p> Защитный оператор&#160;<a href="sect0014.html#eq:mono-field-dguard" class="eqref">3.25</a> удерживает знаменатель на положительном вакуумном полу&#160;\(\varepsilon (3)\) (8192), тогда как без защиты деление на отрицательный знаменатель инвертирует знак фазы ворот. </p>
+</li>
+  <li><p><em>Рождение первого вихря на центральном плакете на втором такте:</em> четыре вершины ориентированного плакета плоскости&#160;\(xy\) проходят по формуле Верле&#160;<a href="sect0014.html#eq:mono-field-step-g3" class="eqref">3.29</a> траекторию, приведённую в нижней части Таблицы&#160;<a href="sect0014.html#tab:mono-iv263-step-trace">3.2</a>. На нулевом и первом тактах сумма главных остатков вдоль четырёх рёбер контура равна нулю: </p>
+<div class="displaymath" id="a0000000147">
+  \begin{align*}  \mathcal{B}_{xy}^{(0)}(-1,-1,0) & = (+20) + (-123) + (-20) + (+123) \; =\;  0 \quad (w_{xy}^{(0)} = 0), \\ \mathcal{B}_{xy}^{(1)}(-1,-1,0) & = (+13) + (-48) + (-56) + (+91) \; =\;  0 \quad (w_{xy}^{(1)} = 0), \end{align*}
+</div>
+<p> а на втором такте на замыкающем четвёртом ребре прямая разность фаз (-313) пересекает антиподальную границу смены ветви кольца&#160;\(\mathbb {Z}_{512}\), перебрасывая единицу в частное переноса (-1) и превращая остаток в +199: </p>
+<div class="displaymath" id="a0000000148">
+  \[  \mathcal{B}_{xy}^{(2)}(-1,-1,0) \; =\;  32 + 85 + 196 + 199 \; =\;  512 \; =\;  512 \times (+1), \qquad w_{xy}^{(2)}(-1,-1,0) \; =\;  +1.  \]
+</div>
+</li>
+</ol>
+<p> Суммирование по всем плакетам трёхмерной решётки&#160;\(\mathbb {Z}^3\) на втором такте даёт&#160;<a href="sect0014.html#eq:mono-t2-86-plaquettes" class="eqref">3.34</a> (86 вихревых плакетов, замкнутых в 10 вихревых колец без свободных концов), а отношение произведения разрядности регистра (9) и числа внешних лучей ребра (5) к произведению удвоенного ядра (26) и числа октантов (8) доказывает&#160;<a href="sect0014.html#eq:mono-eta-b" class="eqref">3.35</a>–<a href="sect0014.html#eq:mono-eta-b-bbn-yp" class="eqref">3.37</a>. </p>
+
+  </div>
+</div>
+<div class="table"  id="tab:mono-iv263-step-trace">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">3.2</span> 
+  <span class="caption_text">Пошаговая трассировка оператора эволюции поля \(\mathcal{G}_3\) из затравочного состояния \(\mathrm{IV}(3)\): тишина октанта, киральный храповик доменной стенки, защита знаменателя и рождение вихря на втором такте.</span> 
+</figcaption>
+
+<table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Узел \((z,y,x)\) и такт</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\mu ,\  \varphi _c^{(t)}\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\mathcal{Z}_{\mathrm{real},c}\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\mathcal{Z}_{\mathrm{imag},c}\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(z_{\mathrm{drive},c} / D_c\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\Phi _{\mathrm{raw}} \to \Phi _{\mathrm{field}}\)</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>\((2,2,2)\), \(t=0\) (дор. 0) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(13,\  41\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+204\, 152\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+55\, 432 / 233\, 976\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+15 \to 0\) (\(|15|{\lt}41\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\((0,2,2)\), \(t=0\) (дор. 1) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(13,\  41\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+134\, 862\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+70\, 980\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+195\, 702 / 164\, 686\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+76 \to +76\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\((-1,2,2)\), \(t=0\) (дор. 1) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(13,\  164\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+134\, 862\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-70\, 980\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-195\, 702 / 164\, 686\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-77 \to -77\) (\(\Sigma = -1\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>\((-2,-1,-1)\), \(t=1\) (дор. 0) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(13,\  239\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(-143\, 650\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(-57\, 460\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(-460\, 694 / 8\, 192^*\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(-16 \to 0\) (\(D_{\mathrm{raw}}{\lt}0\)) </p>
+
+    </td>
+  </tr>
+</table>
+
+<table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Такт плакета \((-1,-1,0)\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Фазы 4 вершин \((A, B, C, D)\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Импульсы ворот \(\Phi _{\mathrm{field}}^{(t)}\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Остатки \(r_e^{(t)}\) и вихрь \(w_{xy}^{(t)}\)</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Такт \(t = 0\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \((103,\  123,\  0,\  492)\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((-131,\  -138,\  -63,\  -99)\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((20, -123, -20, 123),\  w_{xy}^{(0)} = 0\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Такт \(t = 1\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \((484,\  497,\  449,\  393)\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((+198,\  +224,\  -230,\  +58)\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((13, -48, -56, 91),\  w_{xy}^{(1)} = 0\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Такт \(t = 2\) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \((39,\  71,\  156,\  352)\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> перенос \(q_{DA}^{(2)} = -1\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \((32, 85, 196, 199),\  \mathcal{B}_{xy}^{(2)} = 512\) </p>
+
+    </td>
+  </tr>
+</table>
+</div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0013.html" title="Естественные координаты, расщепление времени и механическая лестница Ландау"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-seed-trajectory.html" title="Естественная система единиц, расщепление времени и полевой Гамильтониан"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0015.html" title="Разложение Хегора и структурные пороги трёхмерного носителя"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

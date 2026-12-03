@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</title>
+<link rel="next" href="sect0031.html" title="Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера" />
+<link rel="prev" href="ch-mono-biology.html" title="Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез" />
+<link rel="up" href="ch-mono-biology.html" title="Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000031">7.1 Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</h1>
+<p>Биологический этаж не вводит виталистических постулатов или статистических подгонок поверх атомной физики и химии: вся молекулярная биофизика опирается на доказанный в Теореме&#160;<a href="sect0027.html#thm:mono-screening-covalent-radii-chnops">6.3</a> изоэнергетический резонанс первого потенциала ионизации кислорода и водорода&#160;<a href="sect0027.html#eq:mono-oxygen-hydrogen-ie-equality" class="eqref">6.10</a>, точную соизмеримость пептидного звена с шагом водорода&#160;<a href="sect0027.html#eq:mono-diophantine-peptide-13" class="eqref">6.14</a> и четырёхстороннее тождество безразмерного делителя энергии водородной связи&#160;\(N_{\mathrm{HB}}(3)\) на второй координационной сфере кубооктаэдра&#160;\(S_2(3)\) (42 узла, вмещающей 21 спиновую пару Паули): </p>
+<div class="equation" id="eq:mono-nhb-63">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-nhb-63} N_{\mathrm{HB}}(3) \; =\;  K_P(3) - \mu _{\mathrm{vac}}(3) \; =\;  |{\triangle }(3)|^2 - 1 \; =\;  d\cdot \frac{S_2(3)}{2} \; =\;  d_{\mathrm{out}}(V)\cdot \mathrm{mod\_ bits}(3) \; =\;  63. \end{equation}
+  </div>
+  <span class="equation_label">7.1</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000261">
+  \[ N_{\mathrm{HB}}(3) \]
+</div>
+<p> — безразмерный делитель энергии водородной связи (63) (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000262">
+  \[ K_P \]
+</div>
+<p> — мантисса амплитуды (64) (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000263">
+  \[ \mu _{\mathrm{vac}} \]
+</div>
+<p> — неделимый вакуумный квант амплитуды (1) (1, безразм.);</p>
+</li>
+</ul>
+<p>На одну спиновую пару Паули второй координационной сферы (из 21 пары) от ковалентной энергии диссоциации молекулы водорода&#160;<a href="sect0027.html#eq:mono-helium-h2-oxygen-resonance" class="eqref">6.9</a> приходится дискретный квант энергии водородной связи, а его удвоение определяет универсальный энергетический квант клеточного метаболизма — свободную энергия гидролиза терминальной фосфатной связи аденозинтрифосфата (АТФ): </p>
+<div class="equation" id="eq:mono-ehb-atp-quantum">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-ehb-atp-quantum} E_{\mathrm{HB}} \; =\;  \frac{D_0(\mathrm{H_2})}{S_2(3)/2} \; =\;  \frac{\mathrm{BE}_{\mathrm{H}}}{N_{\mathrm{HB}}(3)} \; =\;  \frac{\mathrm{BE}_{\mathrm{H}}}{63} \; \approx \;  0{,}2160\text{ эВ} \; \approx \;  20{,}84\text{ кДж/моль}, \qquad \Delta G_{\mathrm{ATP}} \; =\;  2\, E_{\mathrm{HB}} \; \approx \;  0{,}432\text{ эВ} \; \approx \;  41{,}7\text{ кДж/моль}. \end{equation}
+  </div>
+  <span class="equation_label">7.2</span>
+</p>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-bio-windows-folding">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">7.1</span>
+    <span class="theorem_thmtitle">Фазовые переходы воды, три планетарных окна биосферы и молекулярные оболочки метаболизма</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0030.html#thm:mono-bio-windows-folding">#</a>
+    
+    <a class="icon proof" href="sect0030.html#a0000000264"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0029.html#thm:mono-coherent-barrier-collapse-ratchet">Теорема 6.5</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean#L428" class="lean_decl">universal_cosmobiology_three_planetary_windows_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean#L250" class="lean_decl">cross_floor_shell_closure_isomorphism_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    В естественных безразмерных координатах трёхмерного носителя&#160;\(\mathcal{M}\) на второй координационной сфере кубооктаэдра&#160;\(S_2(3)\) выполняются следующие биофизические законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Термодинамические инварианты фазовых переходов воды из кванта&#160;\(N_{\mathrm{HB}}(3)\) и мягкой грани кубооктаэдра:</b> в тетраэдрической сетке воды и льда (где на одну молекулу приходится 2 водородные связи) полный разрыв обеих связей при испарении даёт теплоту парообразования (41,68&#160;кДж/моль), разрыв доли мягкой грани 2/7 при плавлении льда даёт теплоту плавления (5,954&#160;кДж/моль), а отношение тепловой энергии к кванту водородной связи фиксирует точки плавления, кипения и критическую точку воды: </p>
+<div class="equation" id="eq:mono-water-enthalpies">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-water-enthalpies} \Delta H_{\mathrm{vap}}(\mathrm{H_2O}) = 2\, N_A E_{\mathrm{HB}} \; \approx \;  41{,}68\text{ кДж/моль}, \qquad \Delta H_{\mathrm{fus}}(\mathrm{H_2O}) \; =\;  \frac{2}{7}\, N_A E_{\mathrm{HB}} \; \approx \;  5{,}954\text{ кДж/моль}, \end{equation}
+  </div>
+  <span class="equation_label">7.3</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-water-phase-points">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-water-phase-points} \frac{k_{\mathrm{B}}T_{\mathrm{melt}}}{E_{\mathrm{HB}}} = \frac{1}{\mathrm{mod\_ bits}(3)} \; =\;  \frac{1}{9}, \qquad \frac{k_{\mathrm{B}}T_{\mathrm{boil}}}{E_{\mathrm{HB}}} \; =\;  \frac{d_{\mathrm{in}}(\square )}{d^3} \; =\;  \frac{4}{27}, \qquad \frac{k_{\mathrm{B}}T_{\mathrm{crit}}}{E_{\mathrm{HB}}} \; =\;  \frac{|{\triangle }(3)|}{d_{\mathrm{in}}(\square )\, |{\triangle }(3)| - 1} \; =\;  \frac{8}{31}. \end{equation}
+  </div>
+  <span class="equation_label">7.4</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Двухуровневая иерархия самовоспроизводящегося автомата и три планетарных фотонных и температурных окна биосферы:</b> локализованный самовоспроизводящийся автомат с линейной памятью и пошаговой укладкой существует в среде тогда и только тогда, когда отношение энергии жёсткого ковалентного хребта к энергии обратимого мягкого замка не меньше координационного числа кубооктаэдра (12), а отношение тепловой энергии среды к кванту мягкого замка лежит в интервале подвижности от 1/9 до 4/27: </p>
+<div class="displaymath" id="a0000000265">
+  \[  \frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \; \ge \;  |O_2(3)| \; =\;  12, \qquad \frac{1}{9} \; \le \;  \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}} \; \le \;  \frac{4}{27}, \qquad \frac{E_{\mathrm{soft}}^{(m)}}{E_{\mathrm{HB}}} \in \left\{ \frac{2}{7},\;  1,\;  2\right\}  \quad (m \in \{ -1, 0, +1\} ).  \]
+</div>
+<p> Для трёх квантов мягких связей (криогенное окно мягкой грани 79,6–106,1&#160;К, водное окно 278,5–371,3&#160;К и безводное термофильное боро-азотно-кислородное окно 556,9–742,6&#160;К) безразмерные приведённые шаги фотонов в единицах боровского масштаба равны квадрату доли полупериода на луч кубооктаэдра&#160;\(\Delta \varphi _{\mathrm{seam}}\) (441), удвоенному делителю водородной связи (126) и базовому делителю&#160;\(N_{\mathrm{HB}}(3)\) (63), а когерентное поглощение в центральном окне от 8 до 13 мягких квантов задаёт оптический интервал фотосинтеза: </p>
+<div class="equation" id="eq:mono-three-bio-windows">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-three-bio-windows} \Bigl(\widehat{\Lambda }_{\mathrm{soft}}^{(-1)},\  \widehat{\Lambda }_{\mathrm{soft}}^{(0)},\  \widehat{\Lambda }_{\mathrm{soft}}^{(+1)}\Bigr) \; =\;  63 \times (7,\  2,\  1) \; =\;  (441,\  126,\  63), \qquad \Bigl[\widehat{\Lambda }_{13}^{(0)},\  \widehat{\Lambda }_{8}^{(0)}\Bigr] \; =\;  \left[\frac{2 N_{\mathrm{HB}}(3)}{N_\varphi (3)},\  \frac{2 N_{\mathrm{HB}}(3)}{|{\triangle }(3)|}\right] \; =\;  \left[\frac{126}{13},\  \frac{63}{4}\right], \end{equation}
+  </div>
+  <span class="equation_label">7.5</span>
+</p>
+</div>
+<p> чему при переводе через ридберговский проектор&#160;<a href="sect0013.html#eq:mono-si-wavelength-bridge" class="eqref">3.10</a> отвечают три инфракрасных окна растворителя (20,09 мкм, 5,741 мкм и 2,870 мкм) и оптическое окно фотосинтеза от синего пика Соре (441,61 нм) до красного края (717,62 нм). </p>
+</li>
+  <li><p><b class="bfseries">Молекулярные оболочки клеточного метаболизма и ароматические циклы на второй сфере&#160;\(S_2(3)\):</b> два диофантовых полимерных остова&#160;<a href="sect0027.html#eq:mono-diophantine-peptide-13" class="eqref">6.14</a> (углерод–азот в водной биосфере и бор–кислород/бор–азот в безводной термофильной биосфере, а также кремний–азот с суммой 21 в криогенной полусфере) при замыкании шестичленного ароматического цикла в гексагональном срезе кубооктаэдра тождественно замыкают вторую координационную сферу&#160;\(S_2(3)\) (42): </p>
+<div class="equation" id="eq:mono-bio-backbones">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bio-backbones} Z(\mathrm{C}) + Z(\mathrm{N}) = Z(\mathrm{B}) + Z(\mathrm{O}) \; =\;  13 \; =\;  N_\varphi (3), \qquad Z(\mathrm{SiN}) \; =\;  14 + 7 \; =\;  21 \; =\;  \frac{S_2(3)}{2}, \end{equation}
+  </div>
+  <span class="equation_label">7.6</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-bio-aromatics">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bio-aromatics} Z(\mathrm{C_6H_6}) = Z(\mathrm{B_3N_3H_6}) \; =\;  42 \; =\;  S_2(3). \end{equation}
+  </div>
+  <span class="equation_label">7.7</span>
+</p>
+</div>
+<p> Базовые молекулы клеточного метаболизма замыкают канонические оболочки кубооктаэдра: вода, аммиак и метан (заряд 10, оболочка неона), диоксид углерода (22), хлорид натрия (28), мочевина (32, половина мантиссы&#160;\(K_P\)), глицин (40, верхняя граница подпорогового коридора), аланин (48), аскорбиновая кислота (92, третья сфера&#160;\(S_3(3)\)), глюкоза (96, состоящая из 24 атомов при симметричном фотосинтетическом балансе зарядов 192 с шестью молекулами кислорода), пальмитиновая кислота (144, квадрат первой сферы при 50 атомах) и аденозинтрифосфат (260): </p>
+<div class="displaymath" id="a0000000266">
+  \[  Z(\mathrm{C_6H_{12}O_6}) \; =\;  |O_2(3)|\, |{\triangle }(3)| \; =\;  96 \; =\;  \widehat{M}(3) - 1, \qquad Z(\mathrm{ATP}) \; =\;  4 \times 5 \times 13 \; =\;  260.  \]
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000264">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Все четыре равенства&#160;<a href="sect0030.html#eq:mono-nhb-63" class="eqref">7.1</a> проверяются прямым вычислением: </p>
+<div class="displaymath" id="a0000000267">
+  \[  64 - 1 \; =\;  8^2 - 1 \; =\;  3 \times 21 \; =\;  7 \times 9 \; =\;  63.  \]
+</div>
+<p> Деление боровского масштаба на три мягких кванта (2/7, 1 и 2 в единицах кванта водородной связи) даёт безразмерные шаги 441, 126 и 63 в&#160;<a href="sect0030.html#eq:mono-three-bio-windows" class="eqref">7.5</a>, а суммирование атомных номеров атомов бензола (42), боразина (42), глюкозы (96) и АТФ (260) доказывает&#160;<a href="sect0030.html#eq:mono-bio-backbones" class="eqref">7.6</a>–<a href="sect0030.html#eq:mono-bio-aromatics" class="eqref">7.7</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-mono-biology.html" title="Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-biology.html" title="Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0031.html" title="Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

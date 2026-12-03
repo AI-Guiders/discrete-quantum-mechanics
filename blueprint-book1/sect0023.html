@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</title>
+<link rel="next" href="sect0024.html" title="Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс" />
+<link rel="prev" href="ch-mono-sm-particles.html" title="Причинное ядро C13, постоянная тонкой структуры αfs и спектр элементарных частиц" />
+<link rel="up" href="ch-mono-sm-particles.html" title="Причинное ядро C13, постоянная тонкой структуры αfs и спектр элементарных частиц" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000024">5.1 Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</h1>
+<p>На макроскопическом носителе&#160;\(\mathcal{T}\) постоянная тонкой структуры&#160;\(\alpha _{\mathrm{fs}}\) традиционно вводится как производное безразмерное отношение Зоммерфельда, составленное из четырёх лабораторных эталонов СИ. На дискретном носителе&#160;\(\mathcal{M}\), где нет ни кулонов, ни метров, ни секунд, физическая соподчинённость обратна: константа&#160;\(\alpha _{\mathrm{fs}}\) является первичным алгебраическим числом из квадратичного поля&#160;\(\mathbb {Q}(\sqrt{2})\) — безразмерной долей первичного силового кванта ячейки&#160;\(F_0\), передаваемой между двумя элементарными топологическими вихрями вдоль одного канала кубооктаэдра&#160;\(O_2(3)\) по дискретному закону Кулона: </p>
+<div class="displaymath" id="a0000000220">
+  \[  F_{12} \; =\;  n_1\, n_2\, \frac{F_0}{\widehat{M}(3)\, N^2}, \qquad \alpha _{\mathrm{fs}} \; =\;  \frac{e^2}{4\pi \varepsilon _0\hbar c},  \]
+</div>
+<p> тогда как элементарный заряд в системе СИ служит лишь переводным коэффициентом от целого вихревого числа обмотки к кулону. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-c13-lie-alpha-fs">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">5.1</span>
+    <span class="theorem_thmtitle">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли и вывод постоянной тонкой структуры</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0023.html#thm:mono-c13-lie-alpha-fs">#</a>
+    
+    <a class="icon proof" href="sect0023.html#a0000000221"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0022.html#thm:mono-nilpotent-cascade-gas-dynamics">Теорема 4.7</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L471" class="lean_decl">sm_and_cosmology_closed_rational_operators</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L285" class="lean_decl">gaussian_coulomb_lock_iff_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L393" class="lean_decl">alpha_fs_exact_z_sqrt2_canonical_form_and_floor_137</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    На тринадцатиузловом причинном ядре кубооктаэдра&#160;\(B_1(3)\) выполняются следующие точные структурные законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Перепись клик комплекса&#160;\(\mathcal{C}_{13}\) и единичная эйлерова характеристика:</b> числа полных подграфов (клик&#160;\(K_1\), \(K_2\), \(K_3\), \(K_4\)) в причинном ядре&#160;\(B_1(3)\) и знакопеременная эйлерова характеристика комплекса&#160;\(\mathcal{C}_{13}\) равны: </p>
+<div class="equation" id="eq:mono-c13-cliques">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-c13-cliques} \bigl(K_1(3),\  K_2(3),\  K_3(3),\  K_4(3),\  K_{\ge 5}(3)\bigr) = (13,\  36,\  32,\  8,\  0), \end{equation}
+  </div>
+  <span class="equation_label">5.1</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-c13-euler">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-c13-euler} \chi (\mathcal{C}_{13}) \; =\;  K_1 - K_2 + K_3 - K_4 = 13 - 36 + 32 - 8 \; =\;  1 \; =\;  \mu _{\mathrm{vac}}(3). \end{equation}
+  </div>
+  <span class="equation_label">5.2</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000222">
+  \[ \mathcal{C}_{13} \]
+</div>
+<p> — тринадцатиузловой кликовый комплекс причинного ядра (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000223">
+  \[ K_1 \]
+</div>
+<p> — число вершинных 1-клик ядра (13) (1, вершин); </p>
+</li>
+  <li><div class="displaymath" id="a0000000224">
+  \[ K_2 \]
+</div>
+<p> — число рёберных 2-клик ядра (36) (1, рёбер); </p>
+</li>
+  <li><div class="displaymath" id="a0000000225">
+  \[ K_3 \]
+</div>
+<p> — число треугольных 3-клик ядра (32) (1, граней); </p>
+</li>
+  <li><div class="displaymath" id="a0000000226">
+  \[ K_4 \]
+</div>
+<p> — число тетраэдральных 4-клик ядра (8) (1, тетраэдров);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Явные целочисленные матричные коммутаторы алгебры Ли&#160;\(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\):</b> пространство независимых циклов голономии расщепляется в прямую сумму размерности 12 (по числу вершин кубооктаэдра&#160;\(O_2(3)\)): </p>
+<div class="equation" id="eq:mono-sm-gauge">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-sm-gauge} \dim \bigl(\mathfrak {u}(1) \oplus \mathfrak {su}(2) \oplus \mathfrak {su}(3)\bigr) \; =\;  1 + 3 + 8 \; =\;  12 \; =\;  |N(3)|, \end{equation}
+  </div>
+  <span class="equation_label">5.3</span>
+</p>
+</div>
+<p> состоящую из трёх ортогональных секторов: </p>
+<ul class="itemize">
+  <li><p>один центральный фазовый генератор (единичная матрица&#160;\(I_3\) на кольце&#160;\(\mathbb {Z}_{512}\)) коммутирует со всеми генераторами и порождает абелеву подалгебру&#160;\(\mathfrak {u}(1)\); </p>
+</li>
+  <li><p>три антисимметричные матрицы инфинитезимальных поворотов в трёх координатных плоскостях&#160;\(yz\), \(zx\) и&#160;\(xy\), пересекающихся исключительно в центральном узле, удовлетворяют коммутационным соотношениям подалгебры&#160;\(\mathfrak {su}(2)\): </p>
+<div class="equation" id="eq:mono-su2-comm">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-su2-comm} [L_1, L_2] \; =\;  L_3, \qquad [L_2, L_3] \; =\;  L_1, \qquad [L_3, L_1] \; =\;  L_2; \end{equation}
+  </div>
+  <span class="equation_label">5.4</span>
+</p>
+</div>
+</li>
+  <li><p>на восьми тетраэдрических кликах&#160;\(K_4\) три цветовые плоскости каждого радиального треугольника&#160;\(K_3\) порождают 8 бесследовых матричных генераторов подалгебры&#160;\(\mathfrak {su}(3)\) (6 корневых переходов и 2 диагональных генератора Картана), удовлетворяющих соотношениям Серра в базисе Шевалле: </p>
+<div class="equation" id="eq:mono-su3-comm">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-su3-comm} [E_{12}, E_{23}] = E_{13}, \qquad [E_{12}, E_{21}] \; =\;  H_1, \qquad [E_{23}, E_{32}] \; =\;  H_2, \end{equation}
+  </div>
+  <span class="equation_label">5.5</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-su3-cartan">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-su3-cartan} [H_1, H_2] = 0, \qquad \operatorname {Tr}(H_1) \; =\;  \operatorname {Tr}(H_2) \; =\;  0. \end{equation}
+  </div>
+  <span class="equation_label">5.6</span>
+</p>
+</div>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Пятёрка расщепляющихся гауссовых простых в поле&#160;\(\mathbb {Q}(i)\), точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры&#160;\(\alpha _{\mathrm{fs}}\) в поле&#160;\(\mathbb {Q}(\sqrt{2})\):</b> по теореме Ферма–Эйлера пятёрка фундаментальных простых порогов и знаменателей лестницы кубооктаэдра (5, 13, 41, 97 и 137) состоит из простых чисел, дающих остаток 1 при делении на 4, каждое из которых однозначно расщепляется в кольце гауссовых целых чисел поля&#160;\(\mathbb {Q}(i)\) в произведение сопряжённых гауссовых простых по внутренним степеням каналов кубооктаэдра: </p>
+<div class="equation" id="eq:mono-five-gaussian-primes-12">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-five-gaussian-primes-12} d_{\mathrm{out}}(E) = 5 = 1^2 + 2^2 = (1+2i)(1-2i), \qquad N_\varphi (3) = 13 = 2^2 + 3^2 = (2+3i)(2-3i), \end{equation}
+  </div>
+  <span class="equation_label">5.7</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-five-gaussian-primes-34">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-five-gaussian-primes-34} \Delta \varphi _{\mathrm{disc}}(3) = 41 = 4^2 + 5^2 = (4+5i)(4-5i), \qquad \widehat{M}(3) = 97 = 4^2 + 9^2 = (4+9i)(4-9i), \end{equation}
+  </div>
+  <span class="equation_label">5.8</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-alpha-fs">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-fs} \bigl\lfloor \alpha _{\mathrm{fs}}^{-1}(3) \bigr\rfloor = \widehat{M}(3) + \bigl(\Delta \varphi _{\mathrm{disc}}(3) - 1\bigr) \; =\;  97 + 40 \; =\;  137 \; =\;  4^2 + 11^2 \; =\;  Q_\square (3) + \mathrm{mod\_ bits}(3), \end{equation}
+  </div>
+  <span class="equation_label">5.9</span>
+</p>
+</div>
+<p> причём произведение первых двух гауссовых простых по тождеству Брахмагупты двояко связывает знаменатель рекомбинации (65 как сумму квадратов 4 и 7 и как сумму квадратов 8 и 1). Поскольку по первому утверждению&#160;<a href="sect0023.html#eq:mono-c13-cliques" class="eqref">5.1</a> кликовый комплекс&#160;\(\mathcal{C}_{13}\) исчерпывается симплексами первых четырёх порядков (\(K_1\), \(K_2\), \(K_3\), \(K_4\)) и не содержит симплексов пятого и более высоких порядков, разложение статического кулоновского пропагатора по невырожденным симплициальным путям внутри&#160;\(\mathcal{C}_{13}\) <b class="bfseries">обрывается строго на четвёртом порядке</b>. На четырёх этажах симплициальной фильтрации вдоль диагонального ребра кубооктаэдра с проекционным фактором&#160;\(\kappa \) знаменатель прямой проводимости звена (порядки 1 и 2) и числитель вакуумной экранировки (порядки 3 и 4) имеют вид: </p>
+<div class="equation" id="eq:mono-alpha-4loop-den">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-4loop-den} \mathcal{D}_\alpha (d) = \underbrace{\frac{\kappa _{\mathrm{geom}}}{\widehat{M}(d)}}_{k=1\  (K_2\text{-ребро})} \; +\;  \underbrace{\frac{\kappa _{\mathrm{geom}}^2}{d_{\mathrm{out}}(V)\, \widehat{M}(d)^2}}_{k=2\  (K_3\text{-возвратный клин})} \; =\;  \frac{\sqrt{2}}{2\, \widehat{M}(d)} + \frac{1}{2\bigl(|{\triangle }(d)|-1\bigr)\widehat{M}(d)^2}, \end{equation}
+  </div>
+  <span class="equation_label">5.10</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-alpha-4loop-num">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-4loop-num} \begin{aligned}  \mathcal{N}_\alpha (d) & = 1 \; -\;  \underbrace{\frac{2\kappa _{\mathrm{geom}}}{d_{\mathrm{in}}(\square )\, d_{\mathrm{out}}(V)\, \widehat{M}(d)^3}}_{k=3\  (\square \to K_4\text{ экранировка грани})} \; -\;  \underbrace{\frac{|K_4(d)|}{d_{\mathrm{out}}(V)^2\, \widehat{M}(d)^4}}_{k=4\  (\text{замыкание }K_4)} \\ & = 1 - \frac{\sqrt{2}}{d_{\mathrm{in}}(\square )\bigl(|{\triangle }(d)|-1\bigr)\widehat{M}(d)^3} - \frac{|{\triangle }(d)|}{\bigl(|{\triangle }(d)|-1\bigr)^2\widehat{M}(d)^4}, \end{aligned} \end{equation}
+  </div>
+  <span class="equation_label">5.11</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-alpha-4loop-fraction">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-4loop-fraction} \alpha _{\mathrm{fs}}^{-1}(d) = \frac{\mathcal{N}_\alpha (d)}{\mathcal{D}_\alpha (d)}. \end{equation}
+  </div>
+  <span class="equation_label">5.12</span>
+</p>
+</div>
+<p> Приведение системы&#160;<a href="sect0023.html#eq:mono-alpha-4loop-den" class="eqref">5.10</a>–<a href="sect0023.html#eq:mono-alpha-4loop-fraction" class="eqref">5.12</a> к общему целому знаменателю определяет целочисленные коэффициенты: </p>
+<div class="equation" id="eq:mono-alpha-zsqrt2-coeffs">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-zsqrt2-coeffs} A_{\mathrm{num}}(3) = \tfrac {1}{2}d_{\mathrm{in}}(\square )\bigl(|{\triangle }(3)|-1\bigr)\widehat{M}(3)^2 \; =\;  131\, 726, \end{equation}
+  </div>
+  <span class="equation_label">5.13</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-alpha-bnum">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-bnum} B_{\mathrm{num}}(3) = \tfrac {1}{2}d_{\mathrm{in}}(\square )\bigl(|{\triangle }(3)|-1\bigr)^2\widehat{M}(3)^3 \; =\;  89\, 441\, 954, \end{equation}
+  </div>
+  <span class="equation_label">5.14</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-alpha-aden">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-aden} A_{\mathrm{den}}(3) = d_{\mathrm{in}}(\square )\Bigl(\bigl(|{\triangle }(3)|-1\bigr)^2\widehat{M}(3)^4 - |{\triangle }(3)|\Bigr) \; =\;  17\, 351\, 739\, 044, \end{equation}
+  </div>
+  <span class="equation_label">5.15</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-alpha-bden">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-bden} B_{\mathrm{den}}(3) = -\bigl(|{\triangle }(3)|-1\bigr)\widehat{M}(3) \; =\;  -679, \end{equation}
+  </div>
+  <span class="equation_label">5.16</span>
+</p>
+</div>
+<p> и замкнутую алгебраическую формулу обратной постоянной тонкой структуры в квадратичном поле&#160;\(\mathbb {Q}(\sqrt{2})\) без участия трансцендентного числа&#160;\(\pi \): </p>
+<div class="equation" id="eq:mono-alpha-codata">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-alpha-codata} \alpha _{\mathrm{fs}}^{-1}(3) \; =\;  \frac{A_{\mathrm{den}}(3) + B_{\mathrm{den}}(3)\sqrt{2}}{A_{\mathrm{num}}(3) + B_{\mathrm{num}}(3)\sqrt{2}} \; =\;  \frac{17\, 351\, 739\, 044 - 679\sqrt{2}}{131\, 726 + 89\, 441\, 954\sqrt{2}} \; =\;  137{,}035\, 999\, 187\dots \end{equation}
+  </div>
+  <span class="equation_label">5.17</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000227">
+  \[ \alpha _{\mathrm{fs}} \]
+</div>
+<p> — постоянная тонкой структуры электромагнитного взаимодействия (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000228">
+  \[ \widehat{M}(3) \]
+</div>
+<p> — гауссов кулоновский модуль причинного ядра (97) (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000229">
+  \[ \kappa  \]
+</div>
+<p> — геометрический фактор проекции диагонального ребра (1, безразм.);</p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000221">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В первом утверждении перепись полных подграфов причинного ядра&#160;\(B_1(3)\) даёт 13 вершин&#160;\(K_1\), 12 радиальных и 24 поверхностных ребра (36 клик&#160;\(K_2\)), 24 радиальных и 8 поверхностных треугольников (32 клики&#160;\(K_3\)) и 8 правильных тетраэдров&#160;\(K_4\) по восьми октантам. Любая пятая вершина из оболочки&#160;\(O_2(3)\) находится на квадрате евклидова расстояния не менее 4 хотя бы от одной из вершин тетраэдра, поэтому полных подграфов из 5 и более вершин в ядре не существует, что доказывает&#160;<a href="sect0023.html#eq:mono-c13-cliques" class="eqref">5.1</a>–<a href="sect0023.html#eq:mono-c13-euler" class="eqref">5.2</a>. </p>
+<p>Во втором утверждении прямое матричное перемножение целочисленных матриц третьего порядка проверяет коммутационные соотношения&#160;<a href="sect0023.html#eq:mono-su2-comm" class="eqref">5.4</a>–<a href="sect0023.html#eq:mono-su3-cartan" class="eqref">5.6</a>. </p>
+<p>В третьем утверждении диофантово равенство для гауссова модуля: </p>
+<div class="displaymath" id="a0000000230">
+  \[  1 + 2d(d-1)\cdot 2^d \; =\;  \bigl(2(d-1)\bigr)^2 + (d^2)^2  \]
+</div>
+<p> выполняется исключительно в трёхмерном пространстве, давая&#160;<a href="sect0023.html#eq:mono-five-gaussian-primes-34" class="eqref">5.8</a>. Так как в комплексе&#160;\(\mathcal{C}_{13}\) отсутствуют клики порядка 5 и выше, ряд кулоновского пропагатора по цепочкам вложенных симплексов содержит ровно четыре ненулевых этажа: </p>
+<ul class="itemize">
+  <li><p><em>Первый симплициальный этаж (прямой перенос вдоль ребра&#160;\(K_2\) в знаменателе проводимости):</em> шаг вдоль диагонального ребра кубооктаэдра&#160;\(O_2(3)\) проектируется на координатную ось с множителем&#160;\(\kappa \), давая главный вклад первого порядка в&#160;<a href="sect0023.html#eq:mono-alpha-4loop-den" class="eqref">5.10</a>; </p>
+</li>
+  <li><p><em>Второй симплициальный этаж (однократное возвратное рассеяние на треугольнике&#160;\(K_3\) в знаменателе проводимости):</em> возвратный переход по двум рёбрам треугольной грани имеет квадрат проекционного фактора 1/2 и равномерно распределяется между 7 открытыми внешними октантами вершины оболочки; </p>
+</li>
+  <li><p><em>Третий симплициальный этаж (экранирующая петля вокруг квадратной грани в числителе):</em> трёхзвенное замыкание вокруг квадратной грани из 4 вершин, нормированное на 28 пар входа-выхода, вычитает из единицы вакуумную экранировку третьего порядка в&#160;<a href="sect0023.html#eq:mono-alpha-4loop-num" class="eqref">5.11</a>; </p>
+</li>
+  <li><p><em>Четвёртый симплициальный этаж (терминальное замыкание всех 8 тетраэдров&#160;\(K_4\) в числителе):</em> полный обход всех 8 четырёхвершинных тетраэдров ядра, нормированный на квадрат числа открытых внешних октантов (49), вычитает терминальный вклад четвёртого порядка. </p>
+</li>
+</ul>
+<p> Приведение отношения&#160;<a href="sect0023.html#eq:mono-alpha-4loop-fraction" class="eqref">5.12</a> к общему знаменателю даёт целочисленные коэффициенты&#160;<a href="sect0023.html#eq:mono-alpha-zsqrt2-coeffs" class="eqref">5.13</a>–<a href="sect0023.html#eq:mono-alpha-bden" class="eqref">5.16</a> и формулу&#160;<a href="sect0023.html#eq:mono-alpha-codata" class="eqref">5.17</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-mono-sm-particles.html" title="Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-sm-particles.html" title="Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0024.html" title="Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

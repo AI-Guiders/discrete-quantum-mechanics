@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</title>
+<link rel="next" href="ch-mono-seed-trajectory.html" title="Естественная система единиц, расщепление времени и полевой Гамильтониан" />
+<link rel="prev" href="sect0011.html" title="Вывод трёхмерности пространства, кольца Z512 и кубооктаэдра O2(3)" />
+<link rel="up" href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000013">2.4 Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</h1>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-d3-uniqueness">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.2</span>
+    <span class="theorem_thmtitle">Четыре диофантова замка трёхмерности пространства и кольцо \(\mathbb {Z}_{512}\)</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0012.html#thm:mono-d3-uniqueness">#</a>
+    
+    <a class="icon proof" href="sect0012.html#a0000000093"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0010.html#thm:mono-no-external-memory">Теорема 2.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L192" class="lean_decl">catalan_lock_eq_branching_axis_cardinalities</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L204" class="lean_decl">catalan_lock_iff_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L361" class="lean_decl">star_boolean_density_lock_iff_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L285" class="lean_decl">gaussian_coulomb_lock_iff_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L330" class="lean_decl">heisenberg_divisibility_lock_unique_d3_up_to_8</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L237" class="lean_decl">canonical_d3_constants</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Каждое из следующих четырёх диофантовых условий самозамкнутости дискретного носителя&#160;\(\mathcal{M}\) в произвольной пространственной размерности&#160;\(d\): </p>
+<ol class="enumerate">
+  <li><p><em>Замок битового регистра ячейки Каталана</em> (равенство мощности множества неделимых состояний ветвления ячейки и размерности матричной алгебры осевых переходов&#160;\(M_d(\mathbb {Q})\)): </p>
+<div class="equation" id="eq:mono-lock1-catalan">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-lock1-catalan} \mathrm{mod\_ bits}(d) \; :=\;  1 + 2^d \; =\;  d^2 \; =\;  d + d(d-1); \end{equation}
+  </div>
+  <span class="equation_label">2.23</span>
+</p>
+</div>
+</li>
+  <li><p><em>Замок булеана звезды потолка плотности</em> (совпадение квадрата потолка мантиссы амплитуды&#160;\(K_P\) с числом всех подмножеств связей координационной оболочки&#160;\(O_2(d)\) при положительной размерности пространства): </p>
+<div class="equation" id="eq:mono-lock2-star-boolean">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-lock2-star-boolean} 2\, |\square (d)| \; =\;  4d \; =\;  2d(d-1) \; =\;  |O_2(d)| \qquad \Longleftrightarrow \qquad K_P(d)^2 \; =\;  2^{2|\square (d)|} \; =\;  2^{|O_2(d)|} \; =\;  2^{12} \; =\;  4\, 096; \end{equation}
+  </div>
+  <span class="equation_label">2.24</span>
+</p>
+</div>
+</li>
+  <li><p><em>Замок гауссовой факторизации кулоновского модуля&#160;\(\widehat{M}(3)\)</em> (разложение числа направленных вершин-октантов причинного ядра плюс центральный узел в сумму квадратов числа вершин квадратной грани и битовой разрядности регистра): </p>
+<div class="equation" id="eq:mono-lock3-gaussian-coulomb">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-lock3-gaussian-coulomb} \widehat{M}(d) \; :=\;  1 + 2d(d-1)\cdot 2^d \; =\;  \bigl(2(d-1)\bigr)^2 + \bigl(1 + 2^d\bigr)^2; \end{equation}
+  </div>
+  <span class="equation_label">2.25</span>
+</p>
+</div>
+</li>
+  <li><p><em>Замок целочисленной делимости фазового бюджета причинного ядра</em> (точная делимость суммы кольца&#160;\(\mathbb {Z}_{N_{\mathrm{ring}}(d)}\), числа узлов ядра&#160;\(N_\phi \) и числа октантов на число узлов ядра в диапазоне размерностей от 2 до 7): </p>
+<div class="equation" id="eq:mono-lock4-heisenberg-div">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-lock4-heisenberg-div} \Delta \varphi _{\mathrm{disc}}(d) \; :=\;  \frac{2^{1+2^d} + \bigl(1 + 2d(d-1)\bigr) + 2^d}{1 + 2d(d-1)} \; \in \;  \mathbb {Z} \end{equation}
+  </div>
+  <span class="equation_label">2.26</span>
+</p>
+</div>
+</li>
+</ol>
+<p> выполняется тогда и только тогда, когда размерность пространства&#160;\(d\) равна 3. При этом все структурные константы носителя определяются однозначно без свободных параметров: </p>
+<div class="equation" id="eq:mono-d3-constants">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-constants} d = 3, \end{equation}
+  </div>
+  <span class="equation_label">2.27</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-squares">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-squares} |\square (3)| = 2d = 6, \end{equation}
+  </div>
+  <span class="equation_label">2.28</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-triangles">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-triangles} |{\triangle }(3)| = 2^d = 8, \end{equation}
+  </div>
+  <span class="equation_label">2.29</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-modbits">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-modbits} \mathrm{mod\_ bits}(3) = d^2 = 9, \end{equation}
+  </div>
+  <span class="equation_label">2.30</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-nring">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-nring} N_{\mathrm{ring}}(3) = 2^9 = 8^3 = 512, \end{equation}
+  </div>
+  <span class="equation_label">2.31</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-muvac">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-muvac} \mu _{\mathrm{vac}}(3) = d^2 - 2^d = 1, \end{equation}
+  </div>
+  <span class="equation_label">2.32</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-qsquare">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-qsquare} Q_\square (3) = 2^{d^2-2} = 128, \end{equation}
+  </div>
+  <span class="equation_label">2.33</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-pauli">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-pauli} \Phi _{\mathrm{Pauli}}(3) = 2 Q_\square (3) = 256, \end{equation}
+  </div>
+  <span class="equation_label">2.34</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-kp">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-kp} K_P(3) = 2^{2d} = 64, \end{equation}
+  </div>
+  <span class="equation_label">2.35</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-mhat">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-mhat} \widehat{M}(3) = 4^2 + 9^2 = 97, \end{equation}
+  </div>
+  <span class="equation_label">2.36</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-d3-dphidisc">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-d3-dphidisc} \Delta \varphi _{\mathrm{disc}}(3) = \frac{512 + 13 + 8}{13} = 41. \end{equation}
+  </div>
+  <span class="equation_label">2.37</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000094">
+  \[ d \]
+</div>
+<p> — пространственная размерность решётки (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000095">
+  \[ N_{\mathrm{ring}} \]
+</div>
+<p> — модуль однооборотного фазового кольца (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000096">
+  \[ \mu _{\mathrm{vac}} \]
+</div>
+<p> — неделимый вакуумный квант амплитуды (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000097">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000098">
+  \[ \Phi _{\mathrm{Pauli}} \]
+</div>
+<p> — полупериодный противофазный потолок Паули (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000099">
+  \[ K_P \]
+</div>
+<p> — мантисса амплитуды и шаг стационарной фазы (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000100">
+  \[ \widehat{M}(3) \]
+</div>
+<p> — гауссов кулоновский модуль причинного ядра (97) (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000101">
+  \[ \Delta \varphi _{\mathrm{disc}} \]
+</div>
+<p> — целочисленный порог квантования (мёртвая зона затвора, 41) (1, шаг фазы);</p>
+</li>
+</ul>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000093">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Докажем единственность решения (размерность 3) для каждого из четырёх диофантовых замков&#160;<a href="sect0012.html#eq:mono-lock1-catalan" class="eqref">2.23</a>–<a href="sect0012.html#eq:mono-lock4-heisenberg-div" class="eqref">2.26</a>: </p>
+<ol class="enumerate">
+  <li><p>Для уравнения Каталана&#160;<a href="sect0012.html#eq:mono-lock1-catalan" class="eqref">2.23</a> прямое вычисление для первых пяти натуральных размерностей даёт: </p>
+<div class="displaymath" id="a0000000102">
+  \begin{align*}  1 + 2^0 & = 2 \ne 0^2, \qquad 1 + 2^1 = 3 \ne 1^2, \qquad 1 + 2^2 = 5 \ne 2^2, \\ 1 + 2^3 & = 9 = 3^2, \qquad 1 + 2^4 = 17 {\gt} 4^2. \end{align*}
+</div>
+<p> Для всех размерностей&#160;\(d\) от 4 и выше индукцией по&#160;\(d\) выполняется строгое неравенство: </p>
+<div class="displaymath" id="a0000000103">
+  \[  2^{d+1} \; =\;  2\cdot 2^d \; \ge \;  2d^2 \; =\;  d^2 + d\cdot d \; \ge \;  d^2 + 4d \; {\gt}\;  d^2 + 2d + 1 \; =\;  (d+1)^2 \quad \Longrightarrow \quad 1 + 2^d \; {\gt}\;  d^2 \quad (d \ge 4).  \]
+</div>
+</li>
+  <li><p>Для замка булеана звезды&#160;<a href="sect0012.html#eq:mono-lock2-star-boolean" class="eqref">2.24</a> при положительной размерности&#160;\(d\) сокращение на положительный удвоенный множитель размерности даёт линейное уравнение, единственным решением которого является размерность 3: </p>
+<div class="displaymath" id="a0000000104">
+  \[  4d \; =\;  2d(d-1) \quad \Longleftrightarrow \quad d - 1 \; =\;  2 \quad \Longleftrightarrow \quad d \; =\;  3, \qquad K_P(3)^2 \; =\;  64^2 \; =\;  4\, 096 \; =\;  2^{12}.  \]
+</div>
+</li>
+  <li><p>Для гауссова кулоновского замка&#160;<a href="sect0012.html#eq:mono-lock3-gaussian-coulomb" class="eqref">2.25</a> раскрытие квадрата разрядности в правой части и вычитание единицы из обеих частей приводят уравнение к виду: </p>
+<div class="displaymath" id="a0000000105">
+  \[  2^d\bigl(2d(d-1) - 2 - 2^d\bigr) \; =\;  4(d-1)^2.  \]
+</div>
+<p> Прямая подстановка первых шести натуральных размерностей показывает, что при размерности 3 обе части равны 16, тогда как при размерностях 0, 1, 2, 4 и 5 равенство нарушается; для всех размерностей от 6 и выше по индукции выполняется строгое неравенство: </p>
+<div class="displaymath" id="a0000000106">
+  \[  2^d \; {\gt}\;  2d(d-1) - 2 \qquad (d \ge 6),  \]
+</div>
+<p> вследствие чего левая часть строго отрицательна, тогда как правая часть строго положительна. Следовательно, размерность 3 — единственный корень&#160;<a href="sect0012.html#eq:mono-lock3-gaussian-coulomb" class="eqref">2.25</a> во всём множестве натуральных чисел&#160;\(\mathbb {N}\). </p>
+</li>
+  <li><p>Для замка делимости фазового бюджета&#160;<a href="sect0012.html#eq:mono-lock4-heisenberg-div" class="eqref">2.26</a> прямая проверка остатка от деления числителя на число узлов ядра для размерностей от 2 до 7 даёт нулевой остаток исключительно при размерности 3, где частное равно 41. </p>
+</li>
+</ol>
+<p> Подстановка размерности 3 непосредственно даёт все структурные инварианты&#160;<a href="sect0012.html#eq:mono-d3-constants" class="eqref">2.27</a>–<a href="sect0012.html#eq:mono-d3-dphidisc" class="eqref">2.37</a>. </p>
+
+  </div>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-verlet-uniqueness">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.3</span>
+    <span class="theorem_thmtitle">Единственность симплектического закона Верле</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0012.html#thm:mono-verlet-uniqueness">#</a>
+    
+    <a class="icon proof" href="sect0012.html#a0000000107"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0012.html#thm:mono-d3-uniqueness">Теорема 2.2</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean#L130" class="lean_decl">verlet_coefficients_uniqueness_from_a13</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean#L163" class="lean_decl">a13_verlet_from_clock_shift_and_unit_symplectic_det</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean#L228" class="lean_decl">polar_step_reverse_exact</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Среди всех линейных двухшаговых рекурсий на фазовом кольце&#160;\(\mathbb {Z}_{N_{\mathrm{ring}}(d)}\) вида: </p>
+<div class="equation" id="eq:mono-verlet-general-candidate">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-general-candidate} \varphi (t+1) \; \equiv \;  \alpha \, \varphi (t) + \beta \, \varphi (t-1) + \Phi _{\mathrm{gate}} \pmod{N_{\mathrm{ring}}(d)} \end{equation}
+  </div>
+  <span class="equation_label">2.38</span>
+</p>
+</div>
+<p> при выполнении следующих физических условий: </p>
+<ul class="itemize">
+  <li><p>обратимости во времени без внешней памяти (единичный симплектический якобиан двухтактового отображения): </p>
+<div class="equation" id="eq:mono-verlet-cond-jacobian">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-cond-jacobian} \det J \; =\;  -\beta \; =\;  1, \end{equation}
+  </div>
+  <span class="equation_label">2.39</span>
+</p>
+</div>
+</li>
+  <li><p>отсутствия внешней точки отсчёта на кольце (инвариантности относительно глобального сдвига фазы): </p>
+<div class="equation" id="eq:mono-verlet-cond-shift">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-cond-shift} \varphi \; \mapsto \;  \varphi + c \qquad \Longrightarrow \qquad \alpha + \beta \; =\;  1, \end{equation}
+  </div>
+  <span class="equation_label">2.40</span>
+</p>
+</div>
+</li>
+</ul>
+<p> коэффициенты и двухшаговый закон эволюции определяются единственным образом: </p>
+<div class="equation" id="eq:mono-verlet-alpha">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-alpha} \alpha = 2 = \left(\frac{c_0}{c}\right)^2, \end{equation}
+  </div>
+  <span class="equation_label">2.41</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-verlet-beta">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-beta} \beta = -1, \end{equation}
+  </div>
+  <span class="equation_label">2.42</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-verlet-law">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-law} \varphi (t+1) \equiv \bigl(2\varphi (t) - \varphi (t-1) + \Phi _{\mathrm{gate}}\bigr) \bmod 512. \end{equation}
+  </div>
+  <span class="equation_label">2.43</span>
+</p>
+</div>
+<p> Отображение&#160;<a href="sect0012.html#eq:mono-verlet-law" class="eqref">2.43</a> является биекцией на 72-битном двухтактовом фазовом пространстве ячейки&#160;\(B_2(3)\) и обращается без потери истории тем же самым оператором при перестановке текущего и прошлого регистров: </p>
+<div class="equation" id="eq:mono-verlet-reverse">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-verlet-reverse} \varphi (t-1) \; \equiv \;  \bigl(2\varphi (t) - \varphi (t+1) + \Phi _{\mathrm{gate}}\bigr) \bmod 512. \end{equation}
+  </div>
+  <span class="equation_label">2.44</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000108">
+  \[ \alpha  \]
+</div>
+<p> — коэффициент удвоения текущей фазы в рекурсии Верле (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000109">
+  \[ \beta  \]
+</div>
+<p> — коэффициент возврата прошлой фазы (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000110">
+  \[ c_0 \]
+</div>
+<p> — тактовая скорость связи вдоль ребра кубооктаэдра (м/с); </p>
+</li>
+  <li><div class="displaymath" id="a0000000111">
+  \[ c \]
+</div>
+<p> — фазовая скорость фронта в координатных осях (м/с);</p>
+</li>
+</ul>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000107">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Матрица перехода одного шага двухтактового регистра имеет вид и определитель: </p>
+<div class="displaymath" id="a0000000112">
+  \[  J \; =\;  \begin{pmatrix}  \alpha 
+
+&  \beta 
+
+\\ 1 
+
+&  0 
+
+\end{pmatrix}, \qquad \det J \; =\;  \alpha \cdot 0 - \beta \cdot 1 \; =\;  -\beta .  \]
+</div>
+<p> Из условия сохранения фазового объёма&#160;<a href="sect0012.html#eq:mono-verlet-cond-jacobian" class="eqref">2.39</a> и условия трансляционной инвариантности на кольце&#160;<a href="sect0012.html#eq:mono-verlet-cond-shift" class="eqref">2.40</a> получаем&#160;<a href="sect0012.html#eq:mono-verlet-alpha" class="eqref">2.41</a>–<a href="sect0012.html#eq:mono-verlet-beta" class="eqref">2.42</a>. При обращении направления времени симметричная сумма крайних тактов: </p>
+<div class="displaymath" id="a0000000113">
+  \[  \varphi (t+1) + \varphi (t-1) \; \equiv \;  2\varphi (t) + \Phi _{\mathrm{gate}} \pmod{512}  \]
+</div>
+<p> остаётся инвариантной, откуда непосредственно следует формула обращения&#160;<a href="sect0012.html#eq:mono-verlet-reverse" class="eqref">2.44</a>. </p>
+
+  </div>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-cuboct-uniqueness">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.4</span>
+    <span class="theorem_thmtitle">Единственность изотропной кубооктаэдрической оболочки \(O_2(3)\)</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0012.html#thm:mono-cuboct-uniqueness">#</a>
+    
+    <a class="icon proof" href="sect0012.html#a0000000114"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0012.html#thm:mono-verlet-uniqueness">Теорема 2.3</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L433" class="lean_decl">cubic_orbits_partition_26</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L465" class="lean_decl">cuboctahedron_unique_isotropic_shell_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L64" class="lean_decl">cuboctahedron_second_moment_isotropy_tensor</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean#L127" class="lean_decl">laplacian_O2_exact_on_quadratic_polynomial</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Среди трёх непустых сферических орбит&#160;\(O_1(3)\), \(O_2(3)\) и&#160;\(O_3(3)\) трёхмерного куба Мура под действием группы&#160;\(O_h\) при следующих физических условиях: </p>
+<ul class="itemize">
+  <li><p>скалярной изотропии тензора второго момента&#160;<a href="sect0011.html#eq:mono-isotropy-tensor" class="eqref">2.19</a>, </p>
+</li>
+  <li><p>планарной замкнутости четырёхциклов в трёх координатных плоскостях&#160;\(xy\), \(yz\) и&#160;\(zx\), </p>
+</li>
+  <li><p>точного воспроизведения непрерывного оператора Лапласа на всех квадратичных полиномах: </p>
+<div class="equation" id="eq:mono-cuboct-laplacian-cond">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-cuboct-laplacian-cond} \Delta f(\mathbf{0}) \; =\;  \frac{1}{4}\sum _{\mathbf{e}\in O_2(3)}\bigl(f(\mathbf{e}) - f(\mathbf{0})\bigr), \end{equation}
+  </div>
+  <span class="equation_label">2.45</span>
+</p>
+</div>
+</li>
+</ul>
+<p> единственной минимальной координационной оболочкой является двенадцативершинный <b class="bfseries">кубооктаэдр</b>&#160;\(O_2(3)\): </p>
+<div class="equation" id="eq:mono-cuboct-def">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-cuboct-def} O_2(3) = \bigl\{ \mathbf{e} \in \{ -1, 0, +1\} ^3 \; \big|\;  e_x^2 + e_y^2 + e_z^2 = 2\bigr\} , \end{equation}
+  </div>
+  <span class="equation_label">2.46</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-cuboct-card">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-cuboct-card} |N(3)| = |O_2(3)| \; =\;  12. \end{equation}
+  </div>
+  <span class="equation_label">2.47</span>
+</p>
+</div>
+<p> Вместе с центральным узлом покоя оболочка&#160;<a href="sect0012.html#eq:mono-cuboct-def" class="eqref">2.46</a> образует тринадцатиузловое причинное ядро&#160;\(B_1(3)\), а мощности его радиальных координационных сфер растут по квадратичному закону: </p>
+<div class="equation" id="eq:mono-cuboct-shells">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-cuboct-shells} S_k(3) = 10k^2 + 2 \quad (k \ge 1), \end{equation}
+  </div>
+  <span class="equation_label">2.48</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-cuboct-shells-1234">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-cuboct-shells-1234} (S_1, S_2, S_3, S_4) = (12, 42, 92, 162). \end{equation}
+  </div>
+  <span class="equation_label">2.49</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000115">
+  \[ O_2(3) \]
+</div>
+<p> — двенадцативершинная координационная оболочка кубооктаэдра (1, узлов); </p>
+</li>
+  <li><div class="displaymath" id="a0000000116">
+  \[ B_1(3) \]
+</div>
+<p> — тринадцатиузловое причинное ядро кубооктаэдра (1, узлов); </p>
+</li>
+  <li><div class="displaymath" id="a0000000117">
+  \[ S_1 \]
+</div>
+<p> — первая координационная сфера кубооктаэдра (1, узлов);</p>
+</li>
+</ul>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000114">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В элементарном трёхмерном кубе Мура 26 ненулевых соседей под действием октаэдрической группы&#160;\(O_h\) распадаются на три сферические орбиты по квадрату длины связи: </p>
+<ul class="itemize">
+  <li><p><em>Орбита граневых центров&#160;\(O_1(3)\) (6 вершин):</em> имеет диагональный второй момент, но все смешанные четвёртые моменты на ней тождественно равны нулю: </p>
+<div class="displaymath" id="a0000000118">
+  \[  \sum _{\mathbf{e}\in O_1(3)} e_\alpha e_\beta \; =\;  2\, \delta _{\alpha \beta }, \qquad \sum _{\mathbf{e}\in O_1(3)} e_x^2 e_y^2 \; =\;  0,  \]
+</div>
+<p> вследствие чего осевые волны не сцепляются между различными координатными осями; </p>
+</li>
+  <li><p><em>Орбита угловых вершин октантов&#160;\(O_3(3)\) (8 вершин):</em> во всех 8 вершинах все три координаты ненулевые: </p>
+<div class="displaymath" id="a0000000119">
+  \[  e_x^2 \; =\;  e_y^2 \; =\;  e_z^2 \; =\;  1, \qquad \sum _{\mathbf{e}\in O_3(3)} e_x^4 \; =\;  \sum _{\mathbf{e}\in O_3(3)} e_x^2 e_y^2 \; =\;  8,  \]
+</div>
+<p> поэтому данная орбита не содержит ни одного вектора с нулевой координатой и не образует планарных четырёхциклов в координатных плоскостях&#160;\(xy\), \(yz\) и&#160;\(zx\); </p>
+</li>
+  <li><p><em>Кубооктаэдрическая орбита рёберных диагональных соседей&#160;\(O_2(3)\) (12 вершин):</em> содержит три экваториальных квадрата по 4 вершины в координатных плоскостях и имеет моменты: </p>
+<div class="displaymath" id="a0000000120">
+  \[  \sum _{\mathbf{e}\in O_2(3)} e_i^2 \; =\;  8, \qquad \sum _{\mathbf{e}\in O_2(3)} e_i^2 e_j^2 \; =\;  4 \; =\;  \frac{1}{2}\sum _{\mathbf{e}\in O_2(3)} e_i^4 \quad (i \ne j),  \]
+</div>
+<p> обеспечивая скалярную изотропию&#160;<a href="sect0011.html#eq:mono-isotropy-tensor" class="eqref">2.19</a> и точное воспроизведение непрерывного лапласиана&#160;<a href="sect0012.html#eq:mono-cuboct-laplacian-cond" class="eqref">2.45</a> на всех квадратичных формах. </p>
+</li>
+</ul>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0011.html" title="Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-mono-seed-trajectory.html" title="Естественная система единиц, расщепление времени и полевой Гамильтониан"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</title>
+<link rel="next" href="sect0047.html" title="Баллистический волновод Гейзенберга и четырёхканальная голономная томография" />
+<link rel="prev" href="sect0045.html" title="Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек" />
+<link rel="up" href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000047">10.4 Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</h1>
+<p>В классической полупроводниковой фотовольтаике поглощение высокоэнергетического фотона в кремнии сопровождается необратимым сбросом избытка энергии выше ширины запрещённой зоны в тепловые колебания решётки (однопереходный термодинамический предел У.&#160;Шокли и Г.&#160;Квайссера). На дискретном носителе&#160;\(\mathcal{M}\) четырёхслойный гетеропереход «Кварц – Тетрацен – Пассивирующий оксидный мост – Кремний» переводит синглетное деление экситона в седловую точку четверти оборота&#160;\(Q_\square \) (128), расщепляя фазовый удар по 12 лучам кубооктаэдра&#160;\(O_2(3)\) внутрь беспотерьного коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41). </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-silicon-photocascade-128">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">10.6</span>
+    <span class="theorem_thmtitle">Резонансный замок четверти оборота, окно Френеля, безветвевой стек и радиационный щит</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0046.html#thm:mono-silicon-photocascade-128">#</a>
+    
+    <a class="icon proof" href="sect0046.html#a0000000332"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0045.html#thm:mono-internal-barriers-vernam">Теорема 10.5</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main" class="lean_decl">complete_silicon_hetero_engineering_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main" class="lean_decl">singlet_fission_tetracene_silicon_saddle_128_resonance</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean#L299" class="lean_decl">reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L289" class="lean_decl">waveguideShieldMaxDenomOp</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L295" class="lean_decl">waveguideNoiseScatterGateOp</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean#L169" class="lean_decl">stasisToWriteImpedanceContrastOp</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    В естественных безразмерных координатах носителя&#160;\(\mathcal{M}\) на четырёхслойной гетероструктуре «Кварц – Тетрацен – Пассивирующий оксидный мост – Кремний» выполняются следующие точные квантово-инженерные законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Резонансный замок седла четверти оборота&#160;\(Q_\square \), барьер пассивации тетраэдра Паули&#160;\(P_{\mathrm{Pauli}}(3)\) и антиотражающее окно Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\):</b> молекула тетрацена содержит 120 электронов и в сопряжении с координатным кислородным мостом (8 электронов) попадает точно в седло четверти оборота&#160;\(Q_\square \) (128): </p>
+<div class="equation" id="eq:mono-tetracene-128-lock">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-tetracene-128-lock} Z(\mathrm{C_{18}H_{12}}) + Z(\mathrm{O}) = 120 + 8 \; =\;  128 \; =\;  Q_\square (3), \end{equation}
+  </div>
+  <span class="equation_label">10.15</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-tetracene-128-cs">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-tetracene-128-cs} \bigl(\mathcal{C}_3(128),\  \mathcal{S}_3(128)\bigr) = (0,\  +128). \end{equation}
+  </div>
+  <span class="equation_label">10.16</span>
+</p>
+</div>
+<p> При равномерном расщеплении максимального полупериодного противофазного импульса&#160;\(\Phi _{\mathrm{Pauli}}\) (256) по 12 лучам звезды кубооктаэдра&#160;\(O_2(3)\) фазовый шаг на один луч равен&#160;\(\Delta \varphi _{\mathrm{seam}}\) (21) и лежит строго ниже порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), обращая число излучаемых тепловых квантов в точный нуль: </p>
+<div class="displaymath" id="a0000000333">
+  \[  \Delta \varphi _{\mathrm{ray}}(3) \; =\;  \left\lfloor \frac{256}{12} \right\rfloor \; =\;  21 \; =\;  \Delta \varphi _{\mathrm{seam}}(3) \; {\lt}\;  41 \; =\;  \Delta \varphi _{\mathrm{disc}}(3) \quad \Longrightarrow \quad \hat{n}_E(21) \; =\;  \left\lfloor \frac{21}{41} \right\rfloor \; =\;  0.  \]
+</div>
+<p> На интерфейсе оксидной пассивации квадрат числа электронов непассивированного алюмосиликатного тетраэдра (45) лежит строго ниже полупорога плотности состояний Паули&#160;\(P_{\mathrm{Pauli}}(3)\) (2048), тогда как тетраэдр кремнезёма (46) и водородно-пассивированный алюмосиликатный тетраэдр (46, полусфера третьей оболочки&#160;\(S_3(3)\)) запирают противофазный барьер при безразмерном коэффициенте прохождения согласованного окна Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\): </p>
+<div class="equation" id="eq:mono-882-masons-stothers">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-882-masons-stothers} Z(\mathrm{AlO_4})^2 = 2\, 025 \; {\lt}\;  P_{\mathrm{Pauli}}(3) = 2\, 048 \; {\lt}\;  2\, 116 = Z(\mathrm{SiO_4})^2, \qquad T_{\mathrm{Fresnel}}(3) = \frac{|{\triangle }(3)|\, d_{\mathrm{in}}(\square )\, \mathrm{mod\_ bits}(3)}{\bigl(\mathrm{mod\_ bits}(3) + |{\triangle }(3)|\bigr)^2} = \frac{288}{289}. \end{equation}
+  </div>
+  <span class="equation_label">10.17</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000334">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (седло 128) (1, электронов); </p>
+</li>
+  <li><div class="displaymath" id="a0000000335">
+  \[ P_{\mathrm{Pauli}}(3) \]
+</div>
+<p> — полупорог плотности состояний тетраэдра Паули (2048) (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000336">
+  \[ T_{\mathrm{Fresnel}}(3) \]
+</div>
+<p> — коэффициент прохождения согласованного окна Френеля (1, безразм.);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Двухканальный критерий противофазного порога (атомные номера 45 и 46) и безветвевой кремниевый вычислительный стек:</b> в каталитическом и твердотельном проверочном тесте родий (атомный номер 45) лежит строго ниже полуоболочки третьей сферы кубооктаэдра&#160;\(S_3(3)\) и сохраняет открытый канал переноса, тогда как палладий (атомный номер 46) замыкает полуоболочку Паули. Аппаратный стек на девятибитных, тридцатишестибитных и семидесятидвухбитных регистрах&#160;\(B_2(3)\) выполняет биективный шаг Верле&#160;<a href="sect0012.html#eq:mono-verlet-law" class="eqref">2.43</a> без условных ветвлений и при работе внутри подпорогового коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) выделяет ровно нуль квантов тепла Ландауэра. </p>
+</li>
+  <li><p><b class="bfseries">Трёхступенчатая градиентная и активная синфазная радиационная защита без вторичного тормозного излучения:</b> прямое торможение высокоэнергетических заряженных частиц и быстрых нейтронов тяжёлым ядром на несогласованном скачке импеданса порождает вторичный каскад тормозного излучения (6 ионизирующих квантов на удар). Согласованный радиационный экран на решётке кубооктаэдра&#160;\(O_2(3)\) гасит ионизирующий поток без вторичного ливня по двум контурам: </p>
+<ol class="enumerate">
+  <li><p><em>Пассивный трёхслойный градиентный каскад согласования оболочечного импеданса:</em> </p>
+<ul class="itemize">
+  <li><p><b class="bfseries">Слой&#160;I (Внешнее окно Френеля и захват нейтронов):</b> водородно-пассивированный боросиликатный тетраэдр Паули (46 электронов) с окном прохождения Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\) впускает быстрые частицы без поверхностного отражения, упруго замедляет нейтроны на водороде и захватывает их на ядрах бора с безнейтронным распадом в три замкнутых альфа-тетраэдра гелия; </p>
+</li>
+  <li><p><b class="bfseries">Слой&#160;II (Двенадцатилучевой делитель фазового удара ниже порога ионизации):</b> гранецентрированная кубическая решётка алюминия и меди, где первая координационная сфера совпадает с кубооктаэдром&#160;\(O_2(3)\), изотропно делит надпороговый полупериодный удар&#160;\(\Phi _{\mathrm{Pauli}}\) (256) на 12 лучей с пошаговым сдвигом&#160;\(\Delta \varphi _{\mathrm{seam}}\) (21), переводя удар в подпороговую мёртвую зону затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41) с нулевым выходом вторичных тормозных квантов; </p>
+</li>
+  <li><p><b class="bfseries">Слой&#160;III (Внутренний запорный экран высокой плотности):</b> замкнутые тяжёлые оболочки вольфрама, золота, свинца и висмута поглощают остаточный подпороговый хвост. </p>
+</li>
+</ul>
+</li>
+  <li><p><em>Активный двенадцатилучевой синфазный экран противофазного стазиса:</em> при синфазном запирании всех 12 поперечных портов оболочки&#160;\(O_2(3)\) при максимальной мантиссе&#160;\(K_P\) (64) фазовый импеданс ворот возрастает в 833 раза относительно вакуумного пола&#160;\(\varepsilon (3)\) (8192): </p>
+<div class="equation" id="eq:mono-radiation-shield-833">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-radiation-shield-833} D_{\mathrm{shield,\max }}(3) \; =\;  833\, \varepsilon (3) \; =\;  6\, 823\, 936, \qquad \left\lfloor \frac{K_P(3)\, z_{\mathrm{rad}}}{D_{\mathrm{shield,\max }}(3)}\right\rfloor \; {\lt}\;  41 \; \; \Longrightarrow \; \;  \Phi _{\mathrm{scatter}}(z_{\mathrm{rad}}) \; =\;  0, \quad \hat{n}_E\bigl(\Phi _{\mathrm{scatter}}(z_{\mathrm{rad}})\bigr) \; =\;  0, \end{equation}
+  </div>
+  <span class="equation_label">10.18</span>
+</p>
+</div>
+<p> обеспечивая полное рефракционное экранирование защищаемого объёма. </p>
+</li>
+</ol>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000332">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В первом утверждении сумма 120 электронов тетрацена и 8 электронов кислорода равна четверть-периоду 128&#160;<a href="sect0046.html#eq:mono-tetracene-128-lock" class="eqref">10.15</a>, а деление 256 на 12 лучей даёт подпороговый шаг 21. Сравнение квадратов зарядов тетраэдров (2025 и 2116) с полупорогом Паули (2048) и вычисление произведения 8, 4 и 9, делённого на квадрат 17 (289), доказывают&#160;<a href="sect0046.html#eq:mono-882-masons-stothers" class="eqref">10.17</a>. </p>
+<p>Во втором утверждении половина мощности третьей сферы&#160;\(S_3(3)\) (92) равна 46, разделяя родий (45) и палладий (46). В третьем утверждении подстановка максимального импеданса стазиса&#160;<a href="sect0040.html#eq:mono-stasis-833" class="eqref">9.7</a> в пороговый фильтр&#160;<a href="sect0014.html#eq:mono-field-philane" class="eqref">3.27</a> обращает рассеянный импульс в нуль при всех подпороговых частных&#160;<a href="sect0046.html#eq:mono-radiation-shield-833" class="eqref">10.18</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0045.html" title="Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0047.html" title="Баллистический волновод Гейзенберга и четырёхканальная голономная томография"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

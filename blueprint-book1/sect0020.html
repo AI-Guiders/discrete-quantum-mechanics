@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</title>
+<link rel="next" href="sect0021.html" title="Матричный комплекс когомологий деРама и квантование потока Черна" />
+<link rel="prev" href="sect0019.html" title="Матричная алгебра над Q(i,d-1), гипербола Минковского и кубатура Симпсона" />
+<link rel="up" href="ch-mono-rotator-calculus.html" title="Дискретное исчисление на фазовом кольце Z512, когомологии деРама и каскад сфер" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000021">4.4 Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</h1>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-scale-hausdorff-log-pow">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">4.4</span>
+    <span class="theorem_thmtitle">Сокращение масштаба \(K\), размерность Хаусдорфа \(D_H\) и проективный логарифм</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0020.html#thm:mono-scale-hausdorff-log-pow">#</a>
+    
+    <a class="icon proof" href="sect0020.html#a0000000202"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0019.html#thm:mono-projective-fields-c-infinity-simpson">Теорема 4.3</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean#L175" class="lean_decl">scale_invariance_of_holonomy_and_gate_operators</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean#L353" class="lean_decl">scale_cancellation_voronoi_hausdorff_and_fractal_subcascades</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean#L243" class="lean_decl">rotatorLog2HomogQOp</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean#L295" class="lean_decl">rotatorLogBaseRatQOp</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean#L317" class="lean_decl">rotatorPowRatQOp</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    При переходе от элементарного шага решётки&#160;\(a\) к любому когерентному макроэтажу с целочисленным коэффициентом масштабирования&#160;\(K\) из&#160;\(\mathbb {N}\) выполняются следующие законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Тождественное сокращение квадрата масштаба в операторе ворот и инвариантность кванта действия&#160;\(s_0\):</b> при однородном перемасштабировании амплитуд и голономий на коэффициент&#160;\(K\): </p>
+<div class="displaymath" id="a0000000203">
+  \[  (\mu , \Sigma _\mu ) \; \mapsto \;  (K\mu , K\Sigma _\mu ), \qquad (\mathcal{Z}_{\mathrm{real}}, \mathcal{Z}_{\mathrm{imag}}) \; \mapsto \;  (K^2\mathcal{Z}_{\mathrm{real}}, K^2\mathcal{Z}_{\mathrm{imag}}), \qquad \Delta p(K) \; =\;  \frac{p_0}{K},  \]
+</div>
+<p> числитель момента и знаменатель инерции однородны второй степени по&#160;\(K\), а сопряжённый шаг импульса сохраняет квант действия этажа&#160;\(s_0\): </p>
+<div class="equation" id="eq:mono-scale-gate-cancel">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-scale-gate-cancel} z_{\mathrm{drive}}^{(K)}\, D^{(1)} \equiv z_{\mathrm{drive}}^{(1)}\, D^{(K)}, \end{equation}
+  </div>
+  <span class="equation_label">4.27</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-scale-action-inv">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-scale-action-inv} s_{\mathrm{floor}}(K) = \Delta p(K)\cdot (K\, dh) \; =\;  p_0\, dh \; =\;  s_0. \end{equation}
+  </div>
+  <span class="equation_label">4.28</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000204">
+  \[ K \]
+</div>
+<p> — целочисленный коэффициент масштабирования макроэтажа (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000205">
+  \[ p_0 \]
+</div>
+<p> — элементарный импульсный квант лестницы (кг·м/с); </p>
+</li>
+  <li><div class="displaymath" id="a0000000206">
+  \[ s_0 \]
+</div>
+<p> — элементарная ступень действия (Дж·с);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Сплошное самоподобие ячеек Вороного вакуума и подкубические фрактальные каскады с размерностью Хаусдорфа&#160;\(D_H\):</b> макро-ячейка Вигнера–Зейтца (ромбический додекаэдр) содержит число упаковки&#160;\(N_{\mathrm{pack}}\) элементарных ячеек, удовлетворяющее закону мультипликативного самоподобия с целой объёмной размерностью Хаусдорфа&#160;\(D_H\): </p>
+<div class="displaymath" id="a0000000207">
+  \[  N_{\mathrm{pack}}(d, K) \; =\;  K^d, \qquad N_{\mathrm{pack}}(d, K_1 K_2) \; =\;  N_{\mathrm{pack}}(d, K_1)\, N_{\mathrm{pack}}(d, K_2), \qquad D_H^{(\mathrm{bulk})} \; =\;  \frac{\ln (K^3)}{\ln K} \; =\;  3.  \]
+</div>
+<p> Если же правила отбора автомата оставляют на шаге масштаба&#160;\(K\) активное подмножество узлов меньшей мощности, то итерация порождает дискретный фрактал с дробной размерностью Хаусдорфа&#160;\(D_H\): </p>
+<ul class="itemize">
+  <li><p>октантную губку второго канала: </p>
+<div class="displaymath" id="a0000000208">
+  \[  K \; =\;  2, \qquad N_{\mathrm{sub}} \; =\;  7, \qquad D_H \; =\;  \frac{\ln 7}{\ln 2} \; \approx \;  2{,}807,  \]
+</div>
+</li>
+  <li><p>кубооктаэдрическую губку причинного ядра&#160;\(\mathcal{C}_{13}\) в кубе Мура: </p>
+<div class="displaymath" id="a0000000209">
+  \[  K \; =\;  3, \qquad N_{\mathrm{sub}} \; =\;  13, \qquad D_H \; =\;  \frac{\ln 13}{\ln 3} \; \approx \;  2{,}335,  \]
+</div>
+</li>
+  <li><p>сосудистые деревья с ветвлением по квадратной грани и показателем метаболической аллометрии Клейбера: </p>
+<div class="displaymath" id="a0000000210">
+  \[  k \; =\;  d_{\mathrm{in}}(\square ) \; =\;  4 \qquad \Longrightarrow \qquad \frac{k - 1}{k} \; =\;  \frac{3}{4}.  \]
+</div>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Проективные операторы логарифма и рациональной степени на кольце&#160;\(\mathbb {Z}_{4Q}\):</b> для любого четверть-периода&#160;\(Q_\square \) двоичное разложение аргумента на характеристику и фазу мантиссы первого квадранта: </p>
+<div class="displaymath" id="a0000000211">
+  \[  x \; =\;  2^k + m, \qquad k \; =\;  \lfloor \log _2 x\rfloor , \qquad \mu \; =\;  \left\lfloor \frac{m\, Q}{2^k} \right\rfloor \in [0, Q]  \]
+</div>
+<p> определяет однородные кубические по четверть-периоду&#160;\(Q_\square \) операторы двоичного логарифма и мантиссы экспоненты: </p>
+<div class="equation" id="eq:mono-rotator-log2-homog">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-rotator-log2-homog} \begin{aligned}  \operatorname {Log2}_{d,Q}(k,\mu ) & := d_{\mathrm{in}}(\square ) |{\triangle }(d)|\, Q^2\bigl(k Q + \mathcal{S}_Q(\mu )\bigr) \\ & \quad + \mathcal{C}_Q(\mu )\mathcal{S}_Q(\mu )\Bigl(\bigl(|O_2(d)| - \mu _{\mathrm{vac}}(d)\bigr)Q + d\bigl(\mathcal{C}_Q(\mu ) - \mathcal{S}_Q(\mu )\bigr)\Bigr), \end{aligned} \end{equation}
+  </div>
+  <span class="equation_label">4.29</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-rotator-exp2-homog">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-rotator-exp2-homog} \begin{aligned}  \operatorname {Exp2Mant}_{d,Q}(r) & := d_{\mathrm{in}}(\square ) |{\triangle }(d)|\, Q^2\, \mathcal{S}_Q(r) \\ & \quad - \mathcal{C}_Q(r)\mathcal{S}_Q(r)\Bigl(\bigl(|O_2(d)| - \mu _{\mathrm{vac}}(d)\bigr)Q - d\bigl(\mathcal{C}_Q(r) - \mathcal{S}_Q(r)\bigr)\Bigr). \end{aligned} \end{equation}
+  </div>
+  <span class="equation_label">4.30</span>
+</p>
+</div>
+<p> Операторы&#160;<a href="sect0020.html#eq:mono-rotator-log2-homog" class="eqref">4.29</a>–<a href="sect0020.html#eq:mono-rotator-exp2-homog" class="eqref">4.30</a> удовлетворяют закону кубической однородности, сокращающему куб четверть-периода в отношении логарифма по произвольному основанию, и на трёхмерном кольце&#160;\(\mathbb {Z}_{512}\) дают точные рациональные аппроксимации и обращение размерностей Хаусдорфа&#160;\(D_H\): </p>
+<div class="equation" id="eq:mono-rotator-log-cubic-homog">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-rotator-log-cubic-homog} \operatorname {Log2}_{d,KQ}(k, K\mu ) \equiv K^3\operatorname {Log2}_{d,Q}(k,\mu ), \qquad \log _a(b) \; =\;  \frac{\operatorname {Log2}_{d,Q}(b)}{\operatorname {Log2}_{d,Q}(a)}, \end{equation}
+  </div>
+  <span class="equation_label">4.31</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-rotator-log-pow-values">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-rotator-log-pow-values} \bigl(\log _2 3,\  \log _2 7,\  \log _3 13\bigr) = \left(\frac{203}{128},\  \frac{359}{128},\  \frac{474}{203}\right), \qquad \bigl(\sqrt{2},\  \sqrt{3},\  16^{3/4}\bigr) \; =\;  \left(\frac{181}{128},\  \frac{111}{64},\  8\right), \end{equation}
+  </div>
+  <span class="equation_label">4.32</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-rotator-hausdorff-inversion">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-rotator-hausdorff-inversion} \bigl(2^{203/128},\  \operatorname {round}(2^{359/128}),\  3^{474/203}\bigr) = (3,\  7,\  13). \end{equation}
+  </div>
+  <span class="equation_label">4.33</span>
+</p>
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000202">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В пункте&#160;(1) при перемасштабировании на множитель&#160;\(K\) общий квадратичный множитель выносится из числителя и знаменателя оператора ворот: </p>
+<div class="displaymath" id="a0000000212">
+  \[  z_{\mathrm{drive}}^{(K)} \; =\;  K^2\, z_{\mathrm{drive}}^{(1)}, \qquad D^{(K)} \; =\;  K^2\, D^{(1)},  \]
+</div>
+<p> доказывая&#160;<a href="sect0020.html#eq:mono-scale-gate-cancel" class="eqref">4.27</a>–<a href="sect0020.html#eq:mono-scale-action-inv" class="eqref">4.28</a>. В пункте&#160;(2) мультипликативность следует из степенного тождества для объёма куба. В пункте&#160;(3) растяжение четверть-периода и фазы мантиссы на множитель&#160;\(K\) линейно масштабирует обе проекции Эйлера, вынося куб масштаба из каждого слагаемого в&#160;<a href="sect0020.html#eq:mono-rotator-log2-homog" class="eqref">4.29</a>–<a href="sect0020.html#eq:mono-rotator-exp2-homog" class="eqref">4.30</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0019.html" title="Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-rotator-calculus.html" title="Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де Рама и каскад сфер"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0021.html" title="Матричный комплекс когомологий де Рама и квантование потока Черна"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

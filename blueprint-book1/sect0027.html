@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</title>
+<link rel="next" href="sect0028.html" title="Седло химической связи на четверть-периоде Q, закон Гесса и катализ" />
+<link rel="prev" href="sect0026.html" title="Периодическая система до восьмого периода, магические числа и графовый оператор Дирака" />
+<link rel="up" href="ch-mono-chemistry-nuclear.html" title="Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000028">6.2 Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</h1>
+<p>На первой и второй координационных сферах кубооктаэдра&#160;\(O_2(3)\) (12 и 42 узла) эффективный заряд ядра, потенциалы ионизации и ковалентные радиусы определяются долей открытых каналов звезды без вариационных интегралов метода Хартри–Фока. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-screening-covalent-radii-chnops">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">6.3</span>
+    <span class="theorem_thmtitle">Поузловое экранирование, закон ковалентных радиусов и правило двойных связей</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0027.html#thm:mono-screening-covalent-radii-chnops">#</a>
+    
+    <a class="icon proof" href="sect0027.html#a0000000250"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0026.html#thm:mono-periodic-planetogenesis-bezout">Теорема 6.2</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>   На первой и второй координационных сферах кубооктаэдра&#160;\(O_2(3)\) выполняются три точных закона: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Поузловое экранирование гелия, молекула водорода и изоэнергетический резонанс кислорода с водородом:</b> в атоме гелия второй электрон на первой сфере из 12 узлов внутри 13-узлового ядра перекрывает одну двенадцатую долю потока звезды и один кластерный шов из 156, оставляя открытой долю 71/78, а в двухатомной молекуле водорода равновесная длина связи и энергия диссоциации определяются описанным радиусом и одной из трёх осей кубооктаэдра: </p>
+<div class="equation" id="eq:mono-helium-h2-oxygen-resonance">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-helium-h2-oxygen-resonance} \mathrm{IE}_1(\mathrm{He}) \; =\;  \frac{71}{39}\, \mathrm{BE}_{\mathrm{H}} \; \approx \;  24{,}77\text{ эВ}, \qquad R_e(\mathrm{H_2}) \; =\;  \frac{a_0}{\kappa _{\mathrm{geom}}} \; =\;  \sqrt{2}\, a_0, \qquad D_0(\mathrm{H_2}) \; =\;  \frac{\mathrm{BE}_{\mathrm{H}}}{d} \; =\;  \frac{\mathrm{BE}_{\mathrm{H}}}{3}. \end{equation}
+  </div>
+  <span class="equation_label">6.9</span>
+</p>
+</div>
+<p> На второй сфере шаг эффективного заряда вдоль квадратной грани равен 10/39, а в атоме кислорода (заряд 8) при первом спаривании Паули шесть квадратных граней кубооктаэдра экранируют ровно 6 единиц заряда (оставляя эффективный заряд 2), что делает первый потенциал ионизации кислорода тождественно равным энергии ионизации водорода: </p>
+<div class="equation" id="eq:mono-oxygen-hydrogen-ie-equality">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-oxygen-hydrogen-ie-equality} \mathrm{IE}_1(\mathrm{O}) \; =\;  \left(\frac{Z_{\mathrm{eff}}(\mathrm{O})}{2}\right)^{\! 2}\mathrm{BE}_{\mathrm{H}} \; =\;  \mathrm{BE}_{\mathrm{H}} \; =\;  \mathrm{IE}_1(\mathrm{H}) \; \approx \;  13{,}61\text{ эВ}. \end{equation}
+  </div>
+  <span class="equation_label">6.10</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Линейный закон ковалентных радиусов второго и третьего периодов и кратные связи гексагонального среза:</b> ковалентный радиус водорода равен проекции боровского радиуса на вписанную сферу кубооктаэдра, а для элементов второго и третьего периодов ковалентные радиусы одинарных и кратных связей (с фактором вписанной окружности гексагонального среза) задаются линейными формулами по числу узлов причинного ядра&#160;\(N_\phi \) (13): </p>
+<div class="equation" id="eq:mono-covalent-radius-period2">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-covalent-radius-period2} r_{\mathrm{cov}}^{(1)}(Z) = \left(d - \frac{2Z}{N_\varphi (3)}\right)\kappa _{\mathrm{geom}}\, a_0 \; =\;  \frac{39 - 2Z}{13}\, \kappa _{\mathrm{geom}}\, a_0 \qquad (Z \in \{ 4,\dots ,9\} ), \end{equation}
+  </div>
+  <span class="equation_label">6.11</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-covalent-radius-period3">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-covalent-radius-period3} r_{\mathrm{cov}}^{(n=3)}(Z_3) = r_{\mathrm{cov}}^{(1)}(Z_3 - 8) + \frac{|O_2(3)|}{N_\varphi (3)}\, \kappa _{\mathrm{geom}}\, a_0 \qquad (Z_3 \in \{ 14, 15, 16\} ), \end{equation}
+  </div>
+  <span class="equation_label">6.12</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-multiple-bond-radius">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-multiple-bond-radius} r_{\mathrm{cov}}^{(b)}(Z) = \kappa _{\mathrm{hex}}^{b-1}\, r_{\mathrm{cov}}^{(1)}(Z) \qquad \bigl(b \in \{ 1,\  \tfrac {3}{2},\  2,\  3\} \bigr). \end{equation}
+  </div>
+  <span class="equation_label">6.13</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Диофантова соизмеримость пептидного звена с шагом водорода и правило двойных связей (углерод против кремния):</b> сумма ковалентных радиусов двух элементов второго периода&#160;<a href="sect0027.html#eq:mono-covalent-radius-period2" class="eqref">6.11</a> целочисленно соизмерима с ковалентным радиусом водорода тогда и только тогда, когда сумма их атомных номеров равна числу узлов причинного ядра&#160;\(N_\phi \) (13): </p>
+<div class="equation" id="eq:mono-diophantine-peptide-13">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-diophantine-peptide-13} \frac{r_{\mathrm{cov}}^{(1)}(Z_1) + r_{\mathrm{cov}}^{(1)}(Z_2)}{r_{\mathrm{cov}}(\mathrm{H})} \; =\;  6 - \frac{2(Z_1 + Z_2)}{13} \in \mathbb {Z} \quad \Longleftrightarrow \quad Z_1 + Z_2 \; =\;  N_\varphi (3) \; =\;  13, \end{equation}
+  </div>
+  <span class="equation_label">6.14</span>
+</p>
+</div>
+<p> что выделяет ровно два соизмеримых полимерных остова: углерод–азот (сумма 6 и 7 равна 13, длина пептидной связи равна удвоенной длине связи молекулы водорода) и бор–кислород (сумма 5 и 8 равна 13). При переходе же от углерода к кремнию добавление замкнутой двенадцатиузловой оболочки ослабляет относительную энергию бокового перекрывания кратной связи более чем вдвое: </p>
+<div class="equation" id="eq:mono-carbon-vs-silicon-pi">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-carbon-vs-silicon-pi} \frac{E_\pi (\mathrm{Si})/E_\sigma (\mathrm{Si})}{E_\pi (\mathrm{C})/E_\sigma (\mathrm{C})} \; =\;  \left(\frac{r_{\mathrm{cov}}^{(1)}(\mathrm{C})}{r_{\mathrm{cov}}^{(1)}(\mathrm{Si})}\right)^{\! 2} \; =\;  \left(\frac{27}{39}\right)^{\! 2} \; =\;  \left(\frac{9}{13}\right)^{\! 2} \; =\;  \frac{81}{169} \; {\lt}\;  \frac{1}{2}, \end{equation}
+  </div>
+  <span class="equation_label">6.15</span>
+</p>
+</div>
+<p> вследствие чего углерод образует устойчивые плоские кратные связи и летучий диоксид углерода, тогда как кремний полимеризуется в трёхмерную тетраэдрическую решётку кварца&#160;\(K_4\), а фосфор и сера специализируются как энергоёмкие одинарные шарниры (фосфатный хребет АТФ и дисульфидные мосты). </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000250">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В первом утверждении открытая доля потока на сфере из 12 вершин за вычетом одной вершины (1/12) и одного кластерного шва (1/156) равна 71/78, что при умножении на заряд ядра гелия (2) даёт 71/39 энергии Ридберга в&#160;<a href="sect0027.html#eq:mono-helium-h2-oxygen-resonance" class="eqref">6.9</a>, а при заряде кислорода (8) вычитание числа квадратных граней кубооктаэдра (6) оставляет эффективный заряд 2 и даёт&#160;<a href="sect0027.html#eq:mono-oxygen-hydrogen-ie-equality" class="eqref">6.10</a>. </p>
+<p>Во втором и третьем утверждениях сложение формул&#160;<a href="sect0027.html#eq:mono-covalent-radius-period2" class="eqref">6.11</a> для двух элементов второго периода даёт числитель, который делится на простое число 13 тогда и только тогда, когда сумма атомных номеров кратна 13; на интервале многовалентных элементов второго периода от 4 до 8 единственная сумма, кратная 13, равна 13, что выделяет пары углерод–азот (6 и 7) и бор–кислород (5 и 8) в&#160;<a href="sect0027.html#eq:mono-diophantine-peptide-13" class="eqref">6.14</a>. Подстановка заряда углерода (6) в&#160;<a href="sect0027.html#eq:mono-covalent-radius-period2" class="eqref">6.11</a> и заряда кремния (14) в&#160;<a href="sect0027.html#eq:mono-covalent-radius-period3" class="eqref">6.12</a> даёт отношение радиусов 27/39 (равное 9/13), квадрат которого равен 81/169 (меньше одной второй) в&#160;<a href="sect0027.html#eq:mono-carbon-vs-silicon-pi" class="eqref">6.15</a>. </p>
+
+  </div>
+</div>
+<div class="table"  id="tab:mono-chem-ie-z1-10">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">6.1</span> 
+  <span class="caption_text">Первые потенциалы ионизации элементов первых двух периодов из геометрии каналов кубооктаэдра \(O_2(3)\) в сопоставлении со справочником NIST (при нуле подгоночных параметров).</span> 
+</figcaption>  <small class="small"><table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(Z\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Элемент</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Канал оболочки</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(Z_{\mathrm{eff}}\) (ДКМ)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\mathrm{IE}_1\) (ДКМ), эВ</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\mathrm{IE}_1\) (NIST), эВ</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Отклонение</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>\(1\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{H}\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(V_{k=1}\) (\(1s^1\)) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}0000\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(13{,}6057\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(13{,}5984\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(+0{,}05\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(2\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{He}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(V_{k=1}\) (\(1s^2\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}3493\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(24{,}7693\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(24{,}5874\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(+0{,}74\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(3\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{Li}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(V_{k=2}\) (\(2s^1\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}2564\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(5{,}3694\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(5{,}3917\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(-0{,}41\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(4\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{Be}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(V_{k=2}\) (\(2s^2\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}6603\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(9{,}3759\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(9{,}3227\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(+0{,}57\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(5\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{B}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(\square _{k=2}\) (\(2p^1\), 1 ось) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}5625\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(8{,}3043\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(8{,}2980\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(+0{,}08\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(6\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{C}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(\square _{k=2}\) (\(2p^2\), 2 оси) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}8189\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(11{,}2534\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(11{,}2603\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(-0{,}06\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(7\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{N}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(\square _{k=2}\) (\(2p^3\), 3 оси) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}0753\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(14{,}6498\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(14{,}5341\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(+0{,}80\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(8\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{O}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(\square _{k=2}\) (\(2p^4\), \(\sigma =|\square |=6\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}0000\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(13{,}6057\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(13{,}6181\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(-0{,}09\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(9\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{F}\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(\square _{k=2}\) (\(2p^5\), 2 пары) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}2564\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(17{,}3180\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(17{,}4228\) </p>
+
+    </td>
+    <td  style="text-align:right" 
+        rowspan=""
+        colspan="">
+      <p> \(-0{,}60\% \) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>\(10\) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{Ne}\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\square _{k=2}\) (\(2p^6\), октет) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}5128\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(21{,}4775\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(21{,}5645\) </p>
+
+    </td>
+    <td  style="text-align:right; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(-0{,}40\% \) </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0026.html" title="Периодическая система до восьмого периода, магические числа и графовый оператор Дирака"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-chemistry-nuclear.html" title="Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0028.html" title="Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Пошаговый протокол изготовления в чистой комнате и контрольный двухканальный эксперимент</title>
+<link rel="next" href="sect0006.html" title="Четыре сигнатуры фальсификации и упреждающая матрица коррекции" />
+<link rel="prev" href="sect0004.html" title="Согласование оболочечного и фазового импеданса на границе «Тетрацен – Пассивирующий оксид – Кремний»" />
+<link rel="up" href="ch-lab-solar-photovoltaics.html" title="Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга II. Лабораторный практикум (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Лабораторный арбитраж в едином Естествознании и связь томов серии</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-lab-solar-photovoltaics.html"><span class="toc_ref">2</span> <span class="toc_entry">Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Физическая причина стагнации однопороговой солнечной энергетики: несогласованная фононная термализация</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Бесфононное деление синего кванта (Singlet Fission)</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Согласование оболочечного и фазового импеданса на границе «Тетрацен – Пассивирующий оксид – Кремний»</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Пошаговый протокол изготовления в чистой комнате и контрольный двухканальный эксперимент</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">2.5</span> <span class="toc_entry">Четыре сигнатуры фальсификации и упреждающая матрица коррекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">2.6</span> <span class="toc_entry">Интерактивная диагностика и верифицированные репозитории</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-lab-critical-experiments-registry.html"><span class="toc_ref">3</span> <span class="toc_entry">Сводный реестр критических экспериментов и лабораторно-вычислительных гейтов</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">4</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sec-metrology-layer.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Где живёт метрология в серии</span></a>
+ </li>
+<li class="">
+  <a href="sec-direct-measurement.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Прямые измерения</span></a>
+ </li>
+<li class="">
+  <a href="sec-indirect-gum.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Косвенные измерения и перенос неопределённости</span></a>
+ </li>
+<li class="">
+  <a href="sec-student.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Выборка, стандартная ошибка и распределение Стьюдента</span></a>
+ </li>
+<li class="">
+  <a href="sec-compare-reference.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Сравнение с эталоном</span></a>
+ </li>
+<li class="">
+  <a href="sec-multiple-observables.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Совместная проверка нескольких наблюдаемых</span></a>
+ </li>
+<li class="">
+  <a href="sec-metrology-critical.html"><span class="toc_ref">4.7</span> <span class="toc_entry">Связь с журналом критических экспериментов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">5</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sec-lab-role.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Затянувшаяся лаборатория, а не только теоремы</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-burden-of-proof.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Бремя доказательства</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-protocol.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Единый протокол записи опыта</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-metrology-link.html"><span class="toc_ref">5.4</span> <span class="toc_entry">Связь с метрологией и критическими экспериментами</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-classes.html"><span class="toc_ref">5.5</span> <span class="toc_entry">Классы вычислительных опытов</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-lean4-operator-kernel.html"><span class="toc_ref">5.6</span> <span class="toc_entry">Формальное операторное ядро в Lean&#160;4</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000006">2.4 Пошаговый протокол изготовления в чистой комнате и контрольный двухканальный эксперимент</h1>
+<div class="table"  id="tab:lab-solar-cascade">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">2.1</span> 
+  <span class="caption_text">Четырёхслойный бесфононный каскад солнечной ячейки с согласованным импедансом.</span> 
+</figcaption>  <small class="small"><table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Слой каскада</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Материал и геометрия</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Инвариант ДКМ</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Физическая функция</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>1. Входная оптика </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Кварцевый микрорельеф \(O_2(3)\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(n_1/n_2 = 9/8\), \(T = 288/289\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Просветление \(99{,}65\% \) и захват 12 лучей </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>2. Делитель кванта </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Кристаллический тетрацен \(\mathrm{C_{18}H_{12}}\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Z = 120\), \(441\text{ нм} \to 2\times 882\text{ нм}\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Деление синего фотона \(S_1 \to T_1 + T_1\) (\(\hat{n}_E=0\)) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>3. Седловой мост </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Оксид/силанол \(\mathrm{SiO_4} / [\mathrm{AlO_4H}]\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(120 + 8 = 128 = Q_\square \), \(Z = 46\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Барьер Паули \(46^2 {\gt} 2048\) для \(S_1\), окно для \(T_1\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>4. Базовый переход </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Кремний IBC-\(\mathrm{Si}\) (тыльные контакты) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(Z = 14\), \(\lambda _{\mathrm{Si}} = 27\times 41 = 1107\text{ нм}\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Приём \(2\times 882\text{ нм}\) с запасом \(15^2 = 225\text{ нм}\) </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Базовая подложка (Слой&#160;4):</b> пластина кристаллического кремния электронного типа проводимости ориентации (100) со встречно-штыревыми тыльными контактами (край поглощения 1107 нм, удельное сопротивление 1–5 Ом·см), химическая очистка до атомарно гладкой поверхности. </p>
+</li>
+  <li><p><b class="bfseries">Седловой пассивирующий мост и контрольный двухканальный тест противофазного порога (Слой&#160;3):</b> выращивание ультратонкого (0,8–1,2 нм, 2–3 координационных монослоя) туннельного диэлектрического моста на передней грани кремния в двух режимах: </p>
+<ul class="itemize">
+  <li><p><em>Контрольный образец&#160;A (атомный номер тетраэдра 45, затвор Паули открыт для утечки):</em> дегидрированный сухой алюмосиликатный оксид после вакуумного отжига выше 670 К, квадрат заряда которого (2025) ниже полупорога Паули&#160;\(P_{\mathrm{Pauli}}(3)\) (2048), что допускает сброс неразделённого синглета; </p>
+</li>
+  <li><p><em>Целевой образец&#160;B (атомный номер тетраэдра 46, седловой противофазный замок):</em> тетраэдрический силанол/кремнезём либо водородно-пассивированный оксид алюминия после отжига в форминг-газе при 520–570 К, квадрат заряда которого (2116) превышает полупорог Паули&#160;\(P_{\mathrm{Pauli}}(3)\) (2048), запирая неразделённый синглет и выводя тетрацен (120 электронов) через терминальный атом кислорода (8 электронов) точно на седло четверти кольца&#160;\(Q_\square \) (128). </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Нанесение слоя деления синглетов (Слой&#160;2):</b> термическое напыление в глубоком вакууме (не выше 1 мкПа) сублимированного тетрацена (толщина 30–70 нм, скорость 0,02–0,05 нм/с при температуре подложки 295–300 К) на седловой мост с ориентацией осей вдоль ортогональных лучей кубооктаэдра&#160;\(O_2(3)\). </p>
+</li>
+  <li><p><b class="bfseries">Входная просветляющая инкапсуляция (Слой&#160;1):</b> кварцевое покрытие с двенадцатилучевым микрорельефом кубооктаэдра&#160;\(O_2(3)\) и окном прохождения Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\) (288/289), наносимое в едином вакуумном цикле без выноса образца на воздух. </p>
+</li>
+</ol>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0004.html" title="Согласование оболочечного и фазового импеданса на границе «Тетрацен – Пассивирующий оксид – Кремний»"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-lab-solar-photovoltaics.html" title="Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0006.html" title="Четыре сигнатуры фальсификации и упреждающая матрица коррекции"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

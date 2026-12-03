@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</title>
+<link rel="next" href="sect0004.html" title="Биекция полярных и декартовых координат и гиперболическая параметризация" />
+<link rel="prev" href="sect0002.html" title="Характер Эйлера на алмазе L1, постоянный вронскиан и параметризация Вейерштрасса" />
+<link rel="up" href="ch-math-rotator-calculus.html" title="Дискретный ротатор на Z4Q, матричная алгебра над Q(i,d-1) и анализ без делений" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга V. Математика проективного многообразия (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\)</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-math-rotator-calculus.html"><span class="toc_ref">2</span> <span class="toc_entry">Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Биекция полярных и декартовых координат и гиперболическая параметризация</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-pade-sl2-towers.html"><span class="toc_ref">3</span> <span class="toc_entry">Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Матричное представление ступеней, изотропный конус и жордановы матрицы в \(\mathrm{SL}_2(\mathbb {Z})\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-planetary-differentials.html"><span class="toc_ref">4</span> <span class="toc_entry">Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0007.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Ортогональный репер дифференциала \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и теорема Мейсона–Стотерса</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-multiscrew-and-holonomy.html"><span class="toc_ref">5</span> <span class="toc_entry">Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0008.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000004">2.2 Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</h1>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:math-c-infinity-simpson-derham">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.2</span>
+    <span class="theorem_thmtitle">Башня производных частного, кубатура Симпсона на \(O_2(d)\) и когомологии де&#160;Рама</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0003.html#thm:math-c-infinity-simpson-derham">#</a>
+    
+    <a class="icon proof" href="sect0003.html#a0000000023"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0002.html#thm:math-wronskian-weierstrass-quadratures">Теорема 2.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L301" class="lean_decl">thm3_continuum_integration_from_cuboctahedron_archimedes_layers</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean#L42" class="lean_decl">thm35_general_field_derivative_operator_quotient_wronskian_and_variational_euler_lagrange</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean#L135" class="lean_decl">thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean#L212" class="lean_decl">thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для любых целочисленных функций на решётке&#160;\(\mathbb {Z}\) с разностным оператором первого порядка: </p>
+<div class="displaymath" id="a0000000024">
+  \[  (Df)(x) \; =\;  f(x+1) - f(x)  \]
+</div>
+<p> выполняются следующие законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Рекуррентная башня производных отношения во всех порядках без полюсов:</b> однородный вектор числителя и знаменателя производной частного произвольного порядка: </p>
+<div class="equation" id="eq:math-quot-numer-tower">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-quot-numer-tower} N_0(x) := f(x), \qquad N_{n+1}(x) \; :=\;  N_n(x+1)\, g(x) - N_n(x)\, g(x+n+1), \end{equation}
+  </div>
+  <span class="equation_label">2.8</span>
+</p>
+</div>
+<div class="equation" id="eq:math-quot-denom-tower">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-quot-denom-tower} G_n(x) := \prod _{j=0}^n g(x+j) \end{equation}
+  </div>
+  <span class="equation_label">2.9</span>
+</p>
+</div>
+<p> удовлетворяет точному шаговому тождеству: </p>
+<div class="displaymath" id="a0000000025">
+  \[  \bigl(N_n(x+1)\, G_n(x) - N_n(x)\, G_n(x+1)\bigr)\, g(x) \; \equiv \;  N_{n+1}(x)\, G_n(x),  \]
+</div>
+<p> причём для однородного знаменателя Вейерштрасса&#160;<a href="sect0002.html#eq:math-no-zero-divisors" class="eqref">2.5</a> во всех порядках дифференцирования и во всех узлах знаменатель остаётся строго положительным. </p>
+</li>
+  <li><p><b class="bfseries">Матрица инцидентности и кубатура Симпсона на оболочке&#160;\(O_2(d)\):</b> направляющие лучи оболочки&#160;\(O_2(d)\) образуют матрицу инцидентности со скалярным изотропным граммианом: </p>
+<div class="displaymath" id="a0000000026">
+  \[  E^{\mathsf{T}}E \; =\;  4(d-1)\, I_d.  \]
+</div>
+<p> Сечение оболочки&#160;\(O_2(d)\) вдоль любой координатной оси образует три пояса, которые в сумме с центральным весом покоя дают параболические веса кубатуры Симпсона: </p>
+<div class="equation" id="eq:math-simpson-weights-d">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-simpson-weights-d} \bigl(|Z_{-1}(d)|,\;  |Z_0(d)| + w_0(d),\;  |Z_{+1}(d)|\bigr) \; \equiv \;  2(d-1)\times (1,\;  4,\;  1), \end{equation}
+  </div>
+  <span class="equation_label">2.10</span>
+</p>
+</div>
+<p> воспроизводя точный трёхмерный интеграл Римана на произвольном кубическом многочлене. </p>
+</li>
+  <li><p><b class="bfseries">Матричный комплекс когомологий де&#160;Рама и обращение нильпотентных матриц в&#160;\(M_n(\mathbb {Z})\):</b> граничные матрицы инцидентности&#160;\(D_0\) (на рёбрах), \(D_1\) (на гранях) и&#160;\(D_2\) (на трёхмерных ячейках) удовлетворяют условиям нильпотентности, а любая унипотентная матрица с нильпотентной добавкой третьей степени обращается в кольце&#160;\(M_n(\mathbb {Z})\) без деления: </p>
+<div class="displaymath" id="a0000000027">
+  \[  D_1 D_0 \; =\;  0, \qquad D_2 D_1 \; =\;  0, \qquad (I_n + N_{\mathrm{nil}})^{-1} \; =\;  I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \quad (N_{\mathrm{nil}}^3 = 0).  \]
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000023">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Из определения произведения&#160;<a href="sect0003.html#eq:math-quot-denom-tower" class="eqref">2.9</a> следует сдвиговое соотношение: </p>
+<div class="displaymath" id="a0000000028">
+  \[  G_n(x+1)\, g(x) \; =\;  g(x+n+1)\, G_n(x) \; =\;  G_{n+1}(x),  \]
+</div>
+<p> откуда вынесение общего множителя доказывает рекуррентный шаг&#160;<a href="sect0003.html#eq:math-quot-numer-tower" class="eqref">2.8</a>. Тождество весов Симпсона&#160;<a href="sect0003.html#eq:math-simpson-weights-d" class="eqref">2.10</a> и обращение унипотентной матрицы проверяются раскрытием скобок. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0002.html" title="Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-math-rotator-calculus.html" title="Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0004.html" title="Биекция полярных и декартовых координат и гиперболическая параметризация"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

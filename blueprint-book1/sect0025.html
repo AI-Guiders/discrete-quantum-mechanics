@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</title>
+<link rel="next" href="ch-mono-chemistry-nuclear.html" title="Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи" />
+<link rel="prev" href="sect0024.html" title="Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс" />
+<link rel="up" href="ch-mono-sm-particles.html" title="Причинное ядро C13, постоянная тонкой структуры αfs и спектр элементарных частиц" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000026">5.3 Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</h1>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-electron-rotor-quantization">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">5.2</span>
+    <span class="theorem_thmtitle">Одетый тринадцатиузловой ротор электрона и квантование восьми наблюдаемых</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0025.html#thm:mono-electron-rotor-quantization">#</a>
+    
+    <a class="icon proof" href="sect0025.html#a0000000232"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0023.html#thm:mono-c13-lie-alpha-fs">Теорема 5.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L232" class="lean_decl">complete_quantization_of_phase_space_and_all_observables_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L146" class="lean_decl">elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    На причинном ядре&#160;\(B_1(3)\) с однотактовым спинорным бюджетом ячейки 36 бит и двухтактовым динамическим бюджетом фазового пространства&#160;\(B_2(3)\) (72 бита) выполняются следующие законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Минимальный радиус одетого ореола и разбиение тринадцатиузлового ротора электрона:</b> поскольку средний фазовый шаг полного оборота по 12 соседям первой сферы равен 42 и превышает порог дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), элементарный единичный заряд не может быть локализован в одной изолированной вершине и неизбежно возбуждает всю первую координационную сферу&#160;\(O_2(3)\) из 12 соседей. Относительно любой опорной вершины оболочки&#160;\(O_2(3)\) все 13 узлов одетого кластера электрона&#160;\(B_1(3)\) разбиваются по квадрату евклидова расстояния на четыре слоя: </p>
+<div class="equation" id="eq:mono-electron-13-partition">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-electron-13-partition} N_\varphi (3) \; =\;  1_{\mathrm{core}} \; +\;  d_{\mathrm{in}}(V) \; +\;  d_{\mathrm{same}}(V) \; +\;  d_{\mathrm{out}}(V) \; =\;  1 + 1 + 4 + 7 \; =\;  13, \end{equation}
+  </div>
+  <span class="equation_label">5.22</span>
+</p>
+</div>
+<p> состоящие из 1 центрального узла, 1 самой опорной вершины, 4 смежных вершин оболочки и 7 несмежных внешних вершин оболочки. </p>
+</li>
+  <li><p><b class="bfseries">Октантное расслоение кольца&#160;\(\mathbb {Z}_{512}\) и полное квантование восьми физических наблюдаемых:</b> каждая фаза кольца&#160;\(\mathbb {Z}_{512}\) взаимно-однозначно раскладывается в прямое произведение кольца октантных уровней&#160;\(\mathbb {Z}_8\) и кольца мантиссы&#160;\(\mathbb {Z}_{64}\): </p>
+<div class="displaymath" id="a0000000233">
+  \[  \varphi \; =\;  64\, R + q, \qquad R \in \mathbb {Z}_8, \qquad q \in \mathbb {Z}_{64}, \qquad \mathbb {Z}_{512} \; \cong \;  \mathbb {Z}_8 \times \mathbb {Z}_{64},  \]
+</div>
+<p> причём на дискретном носителе&#160;\(\mathcal{M}\) все восемь фундаментальных физических наблюдаемых строго квантованы: </p>
+<div class="equation" id="eq:mono-quant-obs-12">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quant-obs-12} \bigl(B_1(3),\  B_2(3)\bigr) = \bigl(36 = K_2(\mathcal{C}_{13}),\  72\bigr), \qquad \bigl(\mu _{\mathrm{vac}}(3),\  K_P(3)^2\bigr) \; =\;  (1,\  4\, 096), \end{equation}
+  </div>
+  <span class="equation_label">5.23</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-quant-obs-34">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quant-obs-34} \hat{n}_E(\Phi ) = \lfloor |\Phi |/41\rfloor \in \{ 0,\dots ,6\} , \qquad q_e \in \{ -1, 0, +1\} , \end{equation}
+  </div>
+  <span class="equation_label">5.24</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-quant-obs-56">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quant-obs-56} (d_1 r)_f = 512\, w_f, \qquad T_{\mathrm{spinor}} \; =\;  2\, N_{\mathrm{ring}}(3) \; =\;  1\, 024 \leftrightarrow 4\pi , \end{equation}
+  </div>
+  <span class="equation_label">5.25</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-quant-obs-78">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quant-obs-78} (q_u,\  q_d) = \left(+\frac{2}{3},\  -\frac{1}{3}\right), \qquad D(\mathbf{x}) \in [8\, 192,\  833\times 8\, 192], \qquad N_{\mathrm{pack}}(K) = K^3. \end{equation}
+  </div>
+  <span class="equation_label">5.26</span>
+</p>
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000232">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В первом утверждении при полном периоде кольца 512 целочисленное отношение к 12 лучам оболочки равно 42, что превышает порог 41, поэтому для удержания вихря необходима вся первая сфера&#160;\(O_2(3)\). Распределение квадратов расстояний от опорной вершины по 12 узлам кубооктаэдра даёт 1 вершину на нулевом расстоянии, 4 смежные вершины на квадрате расстояния 2 и 7 несмежных вершин на квадратах расстояния 4, 6 и 8, что вместе с центром даёт разбиение&#160;<a href="sect0025.html#eq:mono-electron-13-partition" class="eqref">5.22</a>. </p>
+<p>Во втором утверждении деление с остатком на мантиссу&#160;\(K_P\) (64) задаёт биекцию между&#160;\(\mathbb {Z}_{512}\) и прямым произведением&#160;\(\mathbb {Z}_8\) на&#160;\(\mathbb {Z}_{64}\). Для спинорного периода&#160;<a href="sect0025.html#eq:mono-quant-obs-56" class="eqref">5.25</a> сдвиг на полуоборот Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256) инвертирует знак дискретной экспоненты&#160;\(\mathcal{E}_3\), а повторный сдвиг возвращает исходное состояние, поэтому полный двулистный спинорный цикл на двухтактовой ячейке Верле составляет 1024 такта. Наконец, на барионном треугольнике&#160;\(K_3\) из трёх вершин распределение целочисленного числа обмотки по трём вершинам в спиновой пропорции два к минус одному определяет дробные партонные доли&#160;<a href="sect0025.html#eq:mono-quant-obs-78" class="eqref">5.26</a>, которые на любом замкнутом барионном треугольнике суммируются в строго целые электрические заряды: </p>
+<div class="displaymath" id="a0000000234">
+  \begin{align*}  Q(p = uud) & = \frac{2}{3} + \frac{2}{3} - \frac{1}{3} \; =\;  +1, \qquad Q(n = udd) \; =\;  \frac{2}{3} - \frac{1}{3} - \frac{1}{3} \; =\;  0, \\ Q(\Delta ^{++} = uuu) & = +2, \qquad Q(\Delta ^- = ddd) \; =\;  -1. \end{align*}
+</div>
+
+  </div>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-complete-sm-particle-atlas">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">5.3</span>
+    <span class="theorem_thmtitle">Вихревой атлас Стандартной модели на кликовом комплексе \(\mathcal{C}_{13}\)</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0025.html#thm:mono-complete-sm-particle-atlas">#</a>
+    
+    <a class="icon proof" href="sect0025.html#a0000000235"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0025.html#thm:mono-electron-rotor-quantization">Теорема 5.2</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L146" class="lean_decl">elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean#L399" class="lean_decl">complete_particle_spectrum_quarks_bosons_hadrons_and_cosmology_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    В естественной механической шкале ячейки&#160;<a href="sect0013.html#eq:mono-natural-scale-ladder" class="eqref">3.4</a> на тринадцатиузловом кликовом комплексе&#160;\(\mathcal{C}_{13}\) при следующих геометрических инвариантах кубооктаэдра&#160;\(O_2(3)\): </p>
+<div class="equation" id="eq:mono-sm-atlas-preconditions">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-sm-atlas-preconditions} \kappa _{\mathrm{geom}}^2 \; =\;  \frac{1}{2}, \qquad \delta _{\mathrm{pack}} \; =\;  \frac{\kappa _{\mathrm{geom}}^2}{|O_2(3)|} \; =\;  \frac{1}{24}, \qquad r_{\mathcal{M}} \; =\;  \frac{\Delta \varphi _{\mathrm{disc}}(3)}{N_{\mathrm{ring}}(3)} \; =\;  \frac{41}{512}, \qquad \frac{v}{E_0} \; =\;  r_{\mathcal{M}}^{-1/2}\, \alpha _{\mathrm{fs}}^{|{\triangle }(3)|}, \end{equation}
+  </div>
+  <span class="equation_label">5.27</span>
+</p>
+</div>
+<p> выполняются следующие точные соотношения спектра элементарных частиц: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Три поколения заряженных лептонов, точный инвариант Койде и матрица смешивания нейтрино:</b> на трёх пространственных стеках поколений с начальным спинорным сдвигом две девятых амплитуды масс заряженных лептонов тождественно удовлетворяют инварианту Койде (две трети), давая отношения масс мюона и тау-лептона к массе электрона&#160;\(m_e\) (206,7703 и 3477,47): </p>
+<div class="displaymath" id="a0000000236">
+  \[  \frac{m_e}{m_H} \; =\;  \frac{\alpha _{\mathrm{fs}}^2}{N_\varphi (3)} \; =\;  \frac{\alpha _{\mathrm{fs}}^2}{13}, \qquad \sqrt{m_g} \; \propto \;  1 + \sqrt{2}\cos \! \left(\frac{2\pi g}{3} + \frac{2}{9}\right) \quad \Longrightarrow \quad Q_{\mathrm{Koide}}(3) \; =\;  \frac{d - 1}{d} \; =\;  \frac{2}{3},  \]
+</div>
+<p> а доли слоёв разбиения ротора электрона&#160;<a href="sect0025.html#eq:mono-electron-13-partition" class="eqref">5.22</a> в причинном ядре&#160;\(B_1(3)\) (13 узлов) и в третьей координационной сфере&#160;\(S_3(3)\) (92 узла) определяют три угла смешивания нейтрино: </p>
+<div class="equation" id="eq:mono-pmns-angles">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-pmns-angles} \sin ^2\theta _{12}^{\mathrm{PMNS}} = \frac{d_{\mathrm{same}}(V)}{N_\varphi (3)} \; =\;  \frac{4}{13}, \end{equation}
+  </div>
+  <span class="equation_label">5.28</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-pmns-23">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-pmns-23} \sin ^2\theta _{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi (3)} \; =\;  \frac{7}{13}, \end{equation}
+  </div>
+  <span class="equation_label">5.29</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-pmns-13">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-pmns-13} \sin ^2\theta _{13}^{\mathrm{PMNS}} = \frac{1_{\mathrm{core}} + d_{\mathrm{in}}(V)}{S_3(3)} \; =\;  \frac{2}{92} \; =\;  \frac{1}{46}. \end{equation}
+  </div>
+  <span class="equation_label">5.30</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Три ортогональные плоскости цвета на клике&#160;\(K_3\), шесть кварковых ступеней масс, матрица смешивания кварков и размерности адронных мультиплетов:</b> в каждом радиальном барионном треугольнике&#160;\(K_3\) три его ребра лежат в трёх взаимно перпендикулярных координатных плоскостях&#160;\(yz\), \(xz\) и&#160;\(xy\), образуя три цветовых канала&#160;\(N_c\). Безразмерные отношения масс всех шести ароматов кварков, параметры Вольфенштейна матрицы смешивания кварков и размерности барионного октета (8), барионного декуплета (10) и мезонного нонета (9) равны: </p>
+<div class="equation" id="eq:mono-quarks-ud">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quarks-ud} \frac{m_u}{m_e} = d_{\mathrm{in}}(\square ) = 4, \qquad \frac{m_d}{m_e} = \mathrm{mod\_ bits}(3) = 9, \qquad \left(\frac{m_u}{m_e}\right)^2 + \left(\frac{m_d}{m_e}\right)^2 = 97 = \widehat{M}(3), \end{equation}
+  </div>
+  <span class="equation_label">5.31</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-quarks-sc">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quarks-sc} \frac{m_p}{m_s} = S_1(3) - 2 = 10, \qquad \frac{m_c}{m_p} = \frac{d_{\mathrm{in}}(\square )}{d} = \frac{4}{3}, \end{equation}
+  </div>
+  <span class="equation_label">5.32</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-quarks-scbt">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-quarks-scbt} \frac{m_b}{\alpha _{\mathrm{fs}}\, v} = \frac{d_{\mathrm{out}}(V)}{d} = \frac{7}{3}, \qquad \left(\frac{m_t^{(\mathrm{bare})}}{v}\right)^2 = \frac{1}{2}, \end{equation}
+  </div>
+  <span class="equation_label">5.33</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-ckm-params">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-ckm-params} \lambda _{\mathrm{CKM}} = \frac{d_{\mathrm{out}}(E)\, d_{\mathrm{out}}(V)}{|O_2(3)|\, N_\varphi (3)} = \frac{35}{156}, \qquad A_{\mathrm{CKM}} = \frac{10}{12} = \frac{5}{6}, \qquad \bar{\rho } + i\bar{\eta } = \frac{4 + 9i}{26}, \end{equation}
+  </div>
+  <span class="equation_label">5.34</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-hadron-multiplets">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-hadron-multiplets} \dim \mathcal{B}_{1/2} = |{\triangle }(3)| = 8, \qquad \dim \mathcal{B}_{3/2} = S_1(3) - 2 = 10, \qquad \dim \mathcal{M}_{\mathrm{nonet}} = \mathrm{mod\_ bits}(3) = 9. \end{equation}
+  </div>
+  <span class="equation_label">5.35</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона&#160;\(m_e\), электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода:</b> потеря одного кванта упаковки ребра&#160;<a href="sect0025.html#eq:mono-sm-atlas-preconditions" class="eqref">5.27</a> на каждой из трёх вершин треугольника&#160;\(K_3\) определяет магнитные моменты протона и нейтрона, отношение разности масс нейтрона и протона к массе электрона&#160;\(m_e\), аксиальную константу слабого тока, числа открытых каналов распада мюона и нейтрона, древесный и однопетлевой угол Вайнберга, отношение квадратов масс промежуточных векторных бозонов, константу сильного взаимодействия на электрослабом полюсе (и её инфракрасный порог на двухвитковом спинорном периоде 1024) и безразмерную энергию связи атома водорода: </p>
+<div class="equation" id="eq:mono-nucleon-moments">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-nucleon-moments} \frac{\mu _p}{\mu _N} = 3 - 5\delta _{\mathrm{pack}} = \frac{67}{24}, \qquad \frac{\mu _n}{\mu _N} = -2 + 2\delta _{\mathrm{pack}} = -\frac{23}{12}, \qquad \frac{\mu _p + \mu _n}{\mu _N} = 1 - 3\delta _{\mathrm{pack}} = \frac{7}{8}, \end{equation}
+  </div>
+  <span class="equation_label">5.36</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-weak-decays">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-weak-decays} \frac{m_n - m_p}{m_e} = \frac{2\, |\mathcal{E}_{\mathrm{Heis}}(3)|}{K_P(3)} = \frac{81}{32} = 2{,}53125, \qquad g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square )} + \frac{1}{d\, N_\varphi (3)} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156}, \end{equation}
+  </div>
+  <span class="equation_label">5.37</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-muon-channels">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-muon-channels} N_{\mathrm{open}}(\mu ) = |O_2(3)|\cdot \bigl(N_{\mathrm{ring}}(3) - N_\varphi (3)\bigr) = 12 \times 499 = 5\, 988, \end{equation}
+  </div>
+  <span class="equation_label">5.38</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-neutron-channels">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-neutron-channels} N_{\mathrm{open}}^{(\mathrm{tot})}(n) = N_{\mathrm{HB}}(3)\cdot \bigl(|O_2(3)| - 1\bigr) = 63 \times 11 = 693, \qquad w_{\mathrm{ray}}(n) = \frac{N_{\mathrm{open}}^{(\mathrm{tot})}(n)}{|O_2(3)|} = \frac{693}{12} = \frac{231}{4}, \end{equation}
+  </div>
+  <span class="equation_label">5.39</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-weinberg-dressed">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-weinberg-dressed} \sin ^2\theta _W^{(0)} = \frac{d}{N_\varphi (3)} = \frac{3}{13}, \qquad \frac{m_W^2}{m_Z^2}\bigg|^{(0)} = \cos ^2\theta _W^{(0)} = \frac{10}{13}, \qquad \sin ^2\theta _W(M_Z) = \frac{3}{13} + \frac{\alpha _{\mathrm{fs}}}{16}, \end{equation}
+  </div>
+  <span class="equation_label">5.40</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-strong-coupling">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-strong-coupling} \alpha _s^{(\mathrm{IR})} = \frac{d\, \Delta \varphi _{\mathrm{disc}}(3)}{2\, N_{\mathrm{ring}}(3)} = \frac{123}{1\, 024}, \qquad \alpha _s(M_Z) = \frac{d}{|{\triangle }(3)|\, \pi }\left(1 - \frac{1}{|{\triangle }(3)|\, N_\varphi (3)}\right) = \frac{3}{8\pi }\cdot \frac{103}{104} \approx 0{,}1182, \end{equation}
+  </div>
+  <span class="equation_label">5.41</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-bosons-hydrogen">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bosons-hydrogen} \frac{m_H^{(\mathrm{bare})}}{v} = \frac{1}{2}, \qquad \frac{\mathrm{BE}_{\mathrm{H}}}{E_0} = \frac{\alpha _{\mathrm{fs}}^2}{2}\, \frac{m_e}{E_0} = \frac{\alpha _{\mathrm{fs}}^{11}}{4\, N_\varphi (3)\, r_{\mathcal{M}}^{1/2}}. \end{equation}
+  </div>
+  <span class="equation_label">5.42</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000237">
+  \[ m_e \]
+</div>
+<p> — масса покоя одетого электрона (кг); </p>
+</li>
+  <li><div class="displaymath" id="a0000000238">
+  \[ \alpha _{\mathrm{fs}} \]
+</div>
+<p> — постоянная тонкой структуры (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000239">
+  \[ E_0 \]
+</div>
+<p> — элементарный энергетический квант лестницы (Дж);</p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000235">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Проведём вывод всех трёх утверждений теоремы: </p>
+<ol class="enumerate">
+  <li><p>Для трёх поколений лептонов тригонометрические суммы по корням третьей степени из единицы: </p>
+<div class="displaymath" id="a0000000240">
+  \[  f(g) \; =\;  1 + \sqrt{2}\cos \! \left(\frac{2\pi g}{3} + \delta _0\right), \qquad \sum _{g=0}^2 f(g) \; =\;  3, \qquad \sum _{g=0}^2 f(g)^2 \; =\;  6, \qquad Q_{\mathrm{Koide}}(3) \; =\;  \frac{6}{3^2} \; =\;  \frac{2}{3}  \]
+</div>
+<p> дают отношение Койде две трети тождественно при любом начальном сдвиге фазы. В разбиении тринадцатиузлового ротора электрона&#160;<a href="sect0025.html#eq:mono-electron-13-partition" class="eqref">5.22</a> доля 4 смежных вершин квадратной грани даёт солнечный угол&#160;<a href="sect0025.html#eq:mono-pmns-angles" class="eqref">5.28</a>, доля 7 внешних несмежных вершин — атмосферный угол&#160;<a href="sect0025.html#eq:mono-pmns-23" class="eqref">5.29</a>, а отношение 2 осевых узлов к мощности третьей сферы&#160;\(S_3(3)\) (92) — реакторный угол&#160;<a href="sect0025.html#eq:mono-pmns-13" class="eqref">5.30</a>. </p>
+</li>
+  <li><p>Для кварков первого поколения гауссов кулоновский модуль&#160;<a href="sect0023.html#eq:mono-five-gaussian-primes-34" class="eqref">5.8</a> однозначно раскладывается в сумму двух квадратов (16 и 81), определяя отношения масс верхнего и нижнего кварков к массе электрона&#160;<a href="sect0025.html#eq:mono-quarks-ud" class="eqref">5.31</a>. На следующих ступенях отношения масс, углы смешивания и размерности адронных мультиплетов&#160;<a href="sect0025.html#eq:mono-quarks-sc" class="eqref">5.32</a>–<a href="sect0025.html#eq:mono-hadron-multiplets" class="eqref">5.35</a> определяются отношениями комбинаторных индексов граней и вершин кубооктаэдра&#160;\(O_2(3)\) к мощности ядра&#160;\(B_1(3)\) (причём сумма размерностей барионного октета и декуплета равна 18, то есть атомному номеру аргона). </p>
+</li>
+  <li><p>На барионном треугольнике&#160;\(K_3\) вычет одного кванта упаковки ребра&#160;<a href="sect0025.html#eq:mono-sm-atlas-preconditions" class="eqref">5.27</a> на каждой из трёх вершин даёт магнитные моменты нуклонов&#160;<a href="sect0025.html#eq:mono-nucleon-moments" class="eqref">5.36</a>. Отношение удвоенного числа состояний беспотерьного коридора (162) к мантиссе&#160;\(K_P\) (64) даёт отношение разности масс нуклонов к массе электрона в&#160;<a href="sect0025.html#eq:mono-weak-decays" class="eqref">5.37</a>. В распаде мюона каждый из 12 выходных лучей кубооктаэдра&#160;\(O_2(3)\) располагает 499 свободными состояниями кольца&#160;\(\mathbb {Z}_{512}\) вне 13-узлового ядра&#160;\(B_1(3)\), давая&#160;<a href="sect0025.html#eq:mono-muon-channels" class="eqref">5.38</a>, а в распаде нейтрона 63 ненулевых подуровня мантиссы по 11 свободным лучам оболочки дают&#160;<a href="sect0025.html#eq:mono-neutron-channels" class="eqref">5.39</a>. Наконец, отношение числа пространственных осей (3) к числу узлов причинного ядра (13) с однопетлевой поправкой диагонального ребра по восьми октантам даёт электрослабый угол Вайнберга&#160;<a href="sect0025.html#eq:mono-weinberg-dressed" class="eqref">5.40</a>, константу сильного взаимодействия&#160;<a href="sect0025.html#eq:mono-strong-coupling" class="eqref">5.41</a> и энергию связи водорода&#160;<a href="sect0025.html#eq:mono-bosons-hydrogen" class="eqref">5.42</a>. </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="table"  id="tab:mono-sm-codata-pdg-atlas">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">5.2</span> 
+  <span class="caption_text">Сводный атлас безразмерных теоретических значений ДКМ на оболочке \(O_2(3)\) и кольце \(\mathbb {Z}_{512}\) в сопоставлении с экспериментальными данными CODATA-2022 и PDG (при нуле подгоночных параметров).</span> 
+</figcaption>
+
+<table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Безразмерная наблюдаемая</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Структура на \(O_2(3)\times \mathbb {Z}_{512}\)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Замкнутая формула ДКМ</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Теория ДКМ</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">CODATA / PDG</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Постоянная \(\alpha _{\mathrm{fs}}^{-1}\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(4\) симплекса \(K_1\dots K_4\), \(\widehat{M}=97\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \((A_{\mathrm{den}} + B_{\mathrm{den}}\sqrt{2}) / (A_{\mathrm{num}} + B_{\mathrm{num}}\sqrt{2})\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(137{,}035999187\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(137{,}035999177\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Угол Вайнберга \(\sin ^2\theta _W(M_Z)\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(d=3\) оси в \(N_\varphi (3)=13\), 1-петля </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3/13 + \alpha _{\mathrm{fs}}/16\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}231225\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}23122(4)\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Константа \(\alpha _s(M_Z)\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(|{\triangle }(3)|=8\) граней \(K_3\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Бегунок от \(\frac{3}{2}\cdot \frac{41}{512}\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}11788\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}1179(9)\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Койде \(Q_{\mathrm{Koide}}\) и \(m_{\mu ,\tau }/m_e\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(3\) стека, \(\delta _0=2/9\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Q_{\mathrm{Koide}} = 2/3\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(206{,}77;\  3477{,}5\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(206{,}77;\  3477{,}2\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Углы PMNS \(\sin ^2\theta _{12,23,13}\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Слои \((1,4,7)\) в \(13\) и \(92\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(4/13,\quad 7/13,\quad 1/46\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}308;\  0{,}538\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}307;\  0{,}546\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Параметры CKM \((\lambda ,\  A)\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(\widehat{M}=4^2+9^2=97\) на \(156\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\lambda = 35/156,\quad A = 5/6\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}224;\  0{,}833\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}225;\  0{,}826\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Апекс CKM \((\bar{\rho },\  \bar{\eta })\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \((4 + 9i)\) на \(2 N_\varphi = 26\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\bar{\rho } = 2/13,\quad \bar{\eta } = 9/26\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}154;\  0{,}346\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}159;\  0{,}348\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Разность масс \((m_n - m_p)/m_e\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Коридор \(2|\mathcal{E}_{\mathrm{Heis}}|=162\) к \(K_P=64\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(162 / 64 = 81 / 32\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}53125\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}53099\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Момент протона \(\mu _p/\mu _N\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Треугольник \(K_3\), \(\delta _{\mathrm{pack}}=1/24\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3 - 5/24 = 67/24\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+2{,}7917\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(+2{,}7928\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Момент нейтрона \(\mu _n/\mu _N\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Треугольник \(K_3\) (\(Q=0\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-2 + 2/24 = -23/12\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-1{,}9167\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(-1{,}9130\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Изоскаляр \((\mu _p+\mu _n)/\mu _N\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Вычет \(3\delta _{\mathrm{pack}} = 1/8\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1 - 1/8 = 7/8\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}8750\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}8798\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Аксиальная константа \(g_A\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(d_{\mathrm{out}}(E)/d_{\mathrm{in}}(\square ) + 1/39\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(5/4 + 1/39 = 199/156\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}27564\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}2754(13)\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Первичная доля гелия-4 \(Y_p\) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(208 = 4\times 45 + 28\) на \(t=2\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(45 / (208 - 26) = 45/182\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}24725\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(0{,}245(3)\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Гало к барионам \(\Omega _{\mathrm{halo}}/\Omega _b\) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Куб грани \(2^4\) к \(d=3\) осям </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(16 / 3\) (\(\Omega _{\mathrm{tot}}/\Omega _b = 19/3\)) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(5{,}333\) (\(6{,}333\)) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(5{,}36(5)\) (\(6{,}36\)) </p>
+
+    </td>
+  </tr>
+</table>
+</div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0024.html" title="Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-sm-particles.html" title="Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-mono-chemistry-nuclear.html" title="Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

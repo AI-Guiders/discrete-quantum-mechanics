@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</title>
+<link rel="next" href="sect0040.html" title="Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд" />
+<link rel="prev" href="ch-mono-sm-gravity.html" title="Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён" />
+<link rel="up" href="ch-mono-sm-gravity.html" title="Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000040">9.1 Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</h1>
+<p>Геохимическая дифференциация протопланетного диска, расслоение всех типов планетных ядер и мантий и циклическая генерация магнитного поля планет подчиняются тому же закону замыкания оболочек кубооктаэдра&#160;\(O_2(3)\). </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-planetogenesis-geodynamo-bezout">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">9.1</span>
+    <span class="theorem_thmtitle">Закон планетогенеза по шести зонам, фазовое геодинамо и четыре замка Безу</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0039.html#thm:mono-planetogenesis-geodynamo-bezout">#</a>
+    
+    <a class="icon proof" href="sect0039.html#a0000000303"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sec-mono-mechanics-elasticity-fatigue.html#thm:mono-mechanics-elasticity-four-regimes">Теорема 8.8</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean#L171" class="lean_decl">planetogenesis_all_planetary_cores_and_mantle_invariants_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean#L250" class="lean_decl">cross_floor_shell_closure_isomorphism_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    На координационных сферах кубооктаэдра&#160;\(O_2(3)\) и фазовом кольце&#160;\(\mathbb {Z}_{512}\) выполняются следующие законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Полная классификация шести радиальных зон конденсации планетных ядер и мантий (Таблица&#160;<a href="sect0039.html#tab:mono-planetogenesis-zones">9.1</a>):</b> </p>
+<ul class="itemize">
+  <li><p><em>Зона&#160;I (газовые гиганты и коричневые карлики):</em> водородно-гелиевая пара замыкает размерность пространства 3, а литий-борный синтез — кислородный октант 8; </p>
+</li>
+  <li><p><em>Зона&#160;II (суперионные ледяные гиганты и криогенные льды):</em> гидриды метана, аммиака и воды замыкают неоновую оболочку 10, а молекулярный азот и монооксид углерода — кремниевую оболочку 14; </p>
+</li>
+  <li><p><em>Зона&#160;III (карбидные экзопланеты при избытке углерода над кислородом):</em> карбид кремния замыкает кальциевую оболочку 20; </p>
+</li>
+  <li><p><em>Зона&#160;IV (сидерофильные железо-никелевые ядра и дифференциация силикатной мантии):</em> железо (26, удвоенное причинное ядро&#160;\(B_1(3)\)) и никель (28, удвоенный кремний) находятся в точном балансе с парами магний–кремний, удвоенным алюминием и магний–сера: </p>
+<div class="displaymath" id="a0000000304">
+  \[  Z(\mathrm{Fe}) \; =\;  26 \; =\;  2\, N_\varphi (3) \; =\;  Z(\mathrm{Mg}) + Z(\mathrm{Si}) \; =\;  2\, Z(\mathrm{Al}), \qquad Z(\mathrm{Ni}) \; =\;  28 \; =\;  2\, Z(\mathrm{Si}) \; =\;  Z(\mathrm{Mg}) + Z(\mathrm{S});  \]
+</div>
+</li>
+  <li><p><em>Зона&#160;V (эвтектические сульфидно-силицидные ядра и карбонаты глубокой мантии на второй сфере&#160;\(S_2(3)\)):</em> сульфид железа, силицид никеля и карбонат магния тождественно замыкают вторую координационную сферу&#160;\(S_2(3)\) (42): </p>
+<div class="displaymath" id="a0000000305">
+  \[  Z(\mathrm{FeS}) \; =\;  Z(\mathrm{NiSi}) \; =\;  Z(\mathrm{MgCO_3}) \; =\;  42 \; =\;  S_2(3);  \]
+</div>
+</li>
+  <li><p><em>Зона&#160;VI (тугоплавкие корундовые ядра, перовскитовая мантия, оливин и радиогенное геодинамо):</em> корунд и силикатный перовскит замыкают магическую оболочку 50, форстеритовый оливин — оболочку 70 (сумму мантиссы&#160;\(K_P\) и 6 квадратных граней), а распад урана-238 (заряд 92, третья сфера&#160;\(S_3(3)\)) в дважды магический свинец-208 поддерживает тепловой двигатель геодинамо. При сжатии гранецентрированного железо-никелевого внутреннего ядра выше полупорога плотности Паули&#160;\(P_{\mathrm{Pauli}}(3)\) (2048, при амплитуде от 46 квантов из 64) срабатывает антиподальный затвор Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256), выбрасывающий дипольно-квадрупольные вихревые кольца магнитного потока на границе внутреннего и внешнего ядра и вызывающий квазипериодические геомагнитные инверсии. </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Оболочечная лестница благородных металлов и четыре канонических мультипликативных замка Безу на кольце&#160;\(\mathbb {Z}_{512}\):</b> единственный стабильный изотоп золота-197 (79 протонов и 118 нейтронов) зажат на оболочечной лестнице кубооктаэдра между платиной (78 протонов, шесть тринадцатиузловых ядер) и триадой ртуть (80), таллий (81) и свинец (82): </p>
+<div class="displaymath" id="a0000000306">
+  \[  Z(\mathrm{Pt}) \; =\;  6\, N_\varphi (3) \; =\;  78, \qquad {}^{197}_{79}\mathrm{Au}_{118}: \quad Z \; =\;  79, \quad N \; =\;  128 - 10 \; =\;  118, \quad A \; =\;  2\widehat{M}(3) + 3 \; =\;  197,  \]
+</div>
+<p> а фундаментальная единица носителя&#160;\(\mu _{\mathrm{vac}}\) (равная 1) связывает порог дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), число узлов ядра&#160;\(N_\phi \) (13), гауссов модуль&#160;\(\widehat{M}(3)\) (97) и затравочное число&#160;\(\mathrm{IV}(3)\) (263) с ядерными оболочками золота и плутония: </p>
+<div class="equation" id="eq:mono-four-bezout">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-four-bezout} 25 \times 41 - 2 \times 512 = 1025 - 1024 = 1, \end{equation}
+  </div>
+  <span class="equation_label">9.1</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-bezout-au197">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bezout-au197} 197 \times 13 - 5 \times 512 = 2561 - 2560 = 1, \end{equation}
+  </div>
+  <span class="equation_label">9.2</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-bezout-au79">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bezout-au79} 417 \times 97 - 79 \times 512 = 40\, 449 - 40\, 448 = 1, \end{equation}
+  </div>
+  <span class="equation_label">9.3</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-bezout-pu94">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-bezout-pu94} 183 \times 263 - 94 \times 512 = 48\, 129 - 48\, 128 = 1. \end{equation}
+  </div>
+  <span class="equation_label">9.4</span>
+</p>
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000303">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Покоординатное суммирование атомных номеров формульных единиц проверяет оболочечные балансы всех шести зон конденсации (в частности, равенство 42 для сульфида железа, силицида никеля и карбоната магния и равенство 50 для корунда и перовскита). Включение предиката Паули при квадрате амплитуды 2116 (превышающем полупорог Паули 2048) перебрасывает рёберную фазу на 256 шагов, рождая квантованный вихревой поток Черна&#160;<a href="sect0021.html#eq:mono-chern-flux-512" class="eqref">4.35</a> при нулевой кубической дивергенции&#160;<a href="sect0021.html#eq:mono-gauss-d2d1" class="eqref">4.36</a>. Наконец, прямая целочисленная проверка доказывает тождества Безу&#160;<a href="sect0039.html#eq:mono-four-bezout" class="eqref">9.1</a>–<a href="sect0039.html#eq:mono-bezout-pu94" class="eqref">9.4</a>. </p>
+
+  </div>
+</div>
+<div class="table"  id="tab:mono-planetogenesis-zones">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">9.1</span> 
+  <span class="caption_text">Закон планетогенеза ДКМ: классификация шести зон конденсации планетных ядер и мантий по замкнутым оболочкам кубооктаэдра \(O_2(3)\).</span> 
+</figcaption>
+
+<table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Зона диска</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Планетный класс</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Ядро / мантия / летучие фазы</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Оболочечный инвариант ДКМ</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Зона I </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Газовые гиганты и кор. карлики </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{H+He}\), синтез \(\mathrm{Li+B}\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Z=1+2=3=d\);&#8195;\(3+5=8=Z(\mathrm{O})\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Зона II </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Ледяные гиганты и крио-льды </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{CH_4},\  \mathrm{NH_3},\  \mathrm{H_2O}\) и \(\mathrm{N_2},\  \mathrm{CO}\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Z=10=Z(\mathrm{Ne})\);&#8195;\(Z=14=Z(\mathrm{Si})\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Зона III </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Карбидные планеты (\(n(\mathrm{C}){\gt}n(\mathrm{O})\)) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Карбид кремния \(\mathrm{SiC}\) и графит </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Z(\mathrm{SiC})=14+6=20=Z(\mathrm{Ca})\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Зона IV </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Земные планеты (\(\mathrm{Fe}\)–\(\mathrm{Ni}\) ядро) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{Fe}_{26},\  \mathrm{Ni}_{28} \leftrightarrow \mathrm{Mg+Si},\  \mathrm{Mg+S}\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Z(\mathrm{Fe})=26=2 N_\varphi \); \(Z(\mathrm{Ni})=28\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Зона V </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Сульфидно-силицидные ядра </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{FeS},\  \mathrm{NiSi}\) и карбонат \(\mathrm{MgCO_3}\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(Z=26+16=28+14=42=S_2(3)\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Зона VI </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Сверхземли, перовскит, геодинамо </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(\mathrm{Al_2O_3},\  \mathrm{MgSiO_3}\) (\(50\)); \(\mathrm{Mg_2SiO_4}\) (\(70\)) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Магич. \(50\); \(70=K_P+6\); \(\mathrm{U}_{92}\to \mathrm{Pb}_{82}\) </p>
+
+    </td>
+  </tr>
+</table>
+</div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-mono-sm-gravity.html" title="Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-sm-gravity.html" title="Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0040.html" title="Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

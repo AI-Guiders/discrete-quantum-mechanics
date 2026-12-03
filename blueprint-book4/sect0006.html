@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Урок 4. Бабочка ротатора на проекциях \(\mathcal{C}_3\) и \(\mathcal{S}_3\), формула Эйлера и постоянный вронскиан \(\mathcal{W}_3\)</title>
+<link rel="next" href="sect0007.html" title="Урок 5. Как отдать ротатору и шагу Верле всю арифметику (умножение без умножителей)" />
+<link rel="prev" href="ch-course-stage2-math.html" title="Ступень II. Математика и информатика внутри носителя" />
+<link rel="up" href="ch-course-stage2-math.html" title="Ступень II. Математика и информатика внутри носителя" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга IV. Курс единого естествознания (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">«Физика курильщика» против «физики здорового человека»: три закона Ньютона в целых числах и пять следствий дискретности решётки</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage1-carrier.html"><span class="toc_ref">2</span> <span class="toc_entry">Ступень I. Устройство носителя и рождение трёхмерного пространства</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Урок 1. Задача о самозамкнутом автомате: почему пространство трёхмерно и откуда берётся единица</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Урок 2. Почему строительный блок Вселенной — это двенадцатилучевой кубооктаэдр \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Урок 3. Три родные системы счисления кольца \(\mathbb {Z}_{512}\): девятибитный провод, восьмеричный код и бабочка Грея</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-course-stage2-math.html"><span class="toc_ref">3</span> <span class="toc_entry">Ступень II. Математика и информатика внутри носителя</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Урок 4. Бабочка ротатора на проекциях \(\mathcal{C}_3\) и \(\mathcal{S}_3\), формула Эйлера и постоянный вронскиан \(\mathcal{W}_3\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Урок 5. Как отдать ротатору и шагу Верле всю арифметику (умножение без умножителей)</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Урок 6. Матанализ без континуума: точные интегралы Френеля, Якоби, Дирихле, Бесселя и пять лиц Единицы</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Урок 7. Двухканальная логика Поста, семантический изоморфизм 3-SAT и встроенный шифр Вернама</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage3-quantum.html"><span class="toc_ref">4</span> <span class="toc_entry">Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0010.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Урок 8. Мёртвая зона затвора \(\Delta \varphi _{\mathrm{disc}}\) и полное квантование всех наблюдаемых</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Урок 9. Корпускулярно-волновой дуализм и вывод правила Борна из пина переноса девятибитного сумматора</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0013.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Урок 11. Почему невозможен Демон Лапласа, но работает двенадцатилучевой Геометрический Демон Максвелла</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage4-particles-cosmos.html"><span class="toc_ref">5</span> <span class="toc_entry">Ступень IV. Элементарные частицы, ядра, гравитация и космология</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0014.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Урок 12. Запуск Вселенной из слова \(\mathrm{IV}(3)\): тишина октанта, храповик и рождение вихрей на втором такте</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Урок 13. Симплициальный атлас \(\mathcal{C}_{13}\), расшифровка «магических букв» групп симметрий, постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр частиц</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Урок 14. Гравитация без сингулярности, ядерная паста и вакуумное гало без тёмной материи</span></a>
+ </li>
+<li class="">
+  <a href="sect0017.html"><span class="toc_ref">5.4</span> <span class="toc_entry">Урок 15. Секунда без атома цезия, полупериодное горлышко и двухэпоховая космология</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage5-chemistry.html"><span class="toc_ref">6</span> <span class="toc_entry">Ступень V. Химия, таблица Менделеева и дизайн материалов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0018.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Урок 16. Вся таблица Менделеева из оболочек кубооктаэдра, остров стабильности и золото</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Урок 17. Химическая связь, седло реакции на четверть-периоде \(Q_\square \) и когерентное схлопывание барьера в 587 раз</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Урок 18. Куперовские пары, нитинол и высокотемпературные сверхпроводники</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage6-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Ступень VI. Биология, генетический код ДНК и морфогенез органов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0021.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Урок 19. Делитель водородной связи \(N_{\mathrm{HB}}(3)\) и три планетарных окна жизни</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Урок 20. Генетический код из 64 кодонов на 20 аминокислот, иммунитет к сдвигу рамки и фолдинг за линейное время</span></a>
+ </li>
+<li class="">
+  <a href="sect0023.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Урок 21. Четыре стадии морфогенеза органов и кортикальная колонка коры головного мозга</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage7-engineering.html"><span class="toc_ref">8</span> <span class="toc_entry">Ступень VII. Кремниевый чип и инженерные установки своими руками</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0024.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Урок 22. Как устроен девятибитный безветвевой чип и аналоговая трёхмерная резонансная решётка</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Урок 23. Баллистическая энергетика, противофазная вихревая батарея, фазовый инвертор и гравитационно-импедансный привод</span></a>
+ </li>
+<li class="">
+  <a href="sect0026.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Урок 24. Автономный синтез молекул жизнеобеспечения, стазис-телепортер и подпороговый фазовый модем</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Урок 25. Четырёхканальный голономный интерфейс и гомеостаз биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Урок 26. Теория взаимодействия систем: потеря информации в каскаде и автокалибровка неидеального стенда</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Урок 27. Дискретная теория возмущений, конечная калибровка и происхождение комбинаторных чисел 10, 11 и 26</span></a>
+ </li>
+<li class="">
+  <a href="sect0030.html"><span class="toc_ref">8.7</span> <span class="toc_entry">Урок 28. Сводная архитектура шести отраслей инженерии, четырёхслойный кремниевый гетеропереход и автокалибровка двенадцатилучевого резонатора</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">9</span> <span class="toc_entry">Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию</span></a>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000007">3.1 Урок 4. Бабочка ротатора на проекциях \(\mathcal{C}_3\) и \(\mathcal{S}_3\), формула Эйлера и постоянный вронскиан \(\mathcal{W}_3\)</h1>
+<p>В обычной вычислительной математике для поворота вектора вызывают бесконечные ряды Тейлора для косинуса и синуса в числах с плавающей точкой, теряя обратимость из-за ошибок округления. А как поворачивает сам кубооктаэдр&#160;\(O_2(3)\)? </p>
+<p>Проекция ребра кубооктаэдра на его квадратную грань со стороной четверть-периода&#160;\(Q_\square \) (128) задаётся кусочно-линейными чётным&#160;\(\mathcal{C}_3\) и нечётным&#160;\(\mathcal{S}_3\) операторами ротатора: </p>
+<div class="equation" id="eq:course-rotator-def">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:course-rotator-def} \mathcal{C}_3(\varphi ) \; :=\;  128 - |\mathrm{wrap}_{512}(\varphi )|, \qquad \mathcal{S}_3(\varphi ) \; :=\;  \mathcal{C}_3(\varphi - 128). \end{equation}
+  </div>
+  <span class="equation_label">3.1</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000055">
+  \[ \mathcal{C}_3 \]
+</div>
+<p> — чётная проекция дискретной экспоненты Эйлера (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000056">
+  \[ \mathcal{S}_3 \]
+</div>
+<p> — нечётная проекция дискретной экспоненты Эйлера (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000057">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (128) (1, шаг фазы);</p>
+</li>
+</ul>
+<p>Раскроем&#160;<a href="sect0006.html#eq:course-rotator-def" class="eqref">3.1</a> в нашей родной квадрантно-мантиссовой системе из Урока&#160;3. Вычислим <b class="bfseries">одно-единственное семибитное дополнение мантиссы до 128</b>: </p>
+<div class="displaymath" id="a0000000058">
+  \[  \overline{m}_7 \; :=\;  128 - m_7 \qquad (\overline{m}_7 + m_7 \equiv 128).  \]
+</div>
+<p> Тогда во всех 512 точках кольца&#160;\(\mathbb {Z}_{512}\) обе проекции&#160;\(\mathcal{C}_3\) и&#160;\(\mathcal{S}_3\) одновременно получаются из пары мантисс двумя элементарными действиями: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Перекрёстный переключатель (бабочка) по младшему биту квадранта:</b> </p>
+<div class="displaymath" id="a0000000059">
+  \[  |\mathcal{C}_3(\varphi )| \; =\;  (1 - q_0)\, \overline{m}_7 + q_0\, m_7, \qquad |\mathcal{S}_3(\varphi )| \; =\;  (1 - q_0)\, m_7 + q_0\, \overline{m}_7.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Двухбитный рефлексивный код Грея для знаков квадранта:</b> </p>
+<div class="displaymath" id="a0000000060">
+  \[  \mathcal{C}_3(\varphi ) \; =\;  (1 - 2c_{\mathrm{neg}})\, |\mathcal{C}_3(\varphi )|, \qquad \mathcal{S}_3(\varphi ) \; =\;  (1 - 2s_{\mathrm{neg}})\, |\mathcal{S}_3(\varphi )|.  \]
+</div>
+</li>
+</ol>
+<p>Проверим руками, какие тождества мгновенно следуют из этой бабочки: </p>
+<ul class="itemize">
+  <li><p><b class="bfseries">Тождество ромба грани в норме&#160;\(L^1\):</b> сумма модулей проекций равна четверть-периоду&#160;\(Q_\square \) (128) в каждой из 512 точек кольца&#160;\(\mathbb {Z}_{512}\): </p>
+<div class="displaymath" id="a0000000061">
+  \[  |\mathcal{C}_3(\varphi )| + |\mathcal{S}_3(\varphi )| \; \equiv \;  128 \; =\;  Q_\square (3).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Дискретная экспонента Эйлера&#160;\(\mathcal{E}_3\) и антиподальное тождество Эйлера:</b> сдвиг на четверть-оборот (+128) поворачивает вектор ровно на 90 градусов, а сдвиг на полупериод противофазы Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (+256) меняет оба знака кода Грея на противоположные: </p>
+<div class="displaymath" id="a0000000062">
+  \[  \mathcal{E}_3(\varphi + 256) + \mathcal{E}_3(\varphi ) \; \equiv \;  (0, 0) \qquad \forall \, \varphi \in \mathbb {Z}_{512}.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Универсальный постоянный разностный вронскиан&#160;\(\mathcal{W}_3\):</b> вычислим матричный дискретный вронскиан внутри первого квадранта: </p>
+<div class="displaymath" id="a0000000063">
+  \[  \mathcal{W}_3(\varphi ) \; =\;  \det \bigl[\mathbf{u}_3(\varphi ),\, \mathbf{u}_3(\varphi +1)\bigr] \; =\;  (128 - m_7)(m_7 + 1) - m_7(128 - m_7 - 1) \; \equiv \;  128 \; =\;  Q_\square (3).  \]
+</div>
+<p> Во всех 512 точках кольца (включая все 4 угла ромба!) симплектическая площадь одного шага ротатора <b class="bfseries">строго постоянна и равна 128</b>, а её сумма по всему кольцу равна 65 536! </p>
+</li>
+</ul>
+<blockquote class="quote"> <small class="small"><b class="bfseries">Историческая справка: Юзеф Мария Вронский (1812) и физический смысл вронскиана.</b> В 1812&#160;году польский математик Юзеф Мария Гёне-Вронский ввёл определитель матрицы из двух функций и их производных. В курсе дифференциальных уравнений определитель Вронского часто дают как алгебраический тест на линейную независимость, не объясняя его физического смысла. А геометрически и механически разностный вронскиан&#160;\(\mathcal{W}_3\) — это <b class="bfseries">удвоенная площадь треугольника</b>, который заметает радиус-вектор за один такт вращения (то есть <b class="bfseries">момент импульса</b> или секториальная скорость по второму закону Кеплера!). То, что на кольце&#160;\(\mathbb {Z}_{512}\) квадратичные члены взаимно уничтожаются и дают постоянный вронскиан 128 в каждом из 512 тактов, означает, что дискретный ротатор вращается с абсолютно постоянным моментом импульса без биения площади. </small></blockquote>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-course-stage2-math.html" title="Ступень II. Математика и информатика внутри носителя"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-course-stage2-math.html" title="Ступень II. Математика и информатика внутри носителя"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0007.html" title="Урок 5. Как отдать ротатору и шагу Верле всю арифметику (умножение без умножителей)"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

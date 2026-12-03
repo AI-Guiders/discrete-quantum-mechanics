@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Лестница масштабов естествознания и границы континуальной записи</title>
+<link rel="next" href="sect0010.html" title="Отсутствие внешней памяти у природы и конечность регистра ячейки" />
+<link rel="prev" href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана" />
+<link rel="up" href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000010">2.1 Лестница масштабов естествознания и границы континуальной записи</h1>
+<p>Здание физики и естественных наук в целом можно представить себе, в духе Р. Ф.&#160;Фейнмана, как многоэтажную лестницу описания природы. На каждом этаже исследователь работает в рамках некоторого упрощающего приближения, которое отлично сходится с опытом внутри своей области, но перестаёт работать, как только прибор подходит к границе этого приближения. Тогда приходится спускаться на один этаж глубже и снимать очередную идеализацию — однако при одном железном условии: <em>нижний этаж не свободен, после усреднения по макроскопическому числу степеней свободы он обязан без подгонки вернуть все проверенные опытом законы и запреты верхнего этажа</em>. </p>
+<p>Если пройти по этой лестнице сверху вниз, хорошо видно, какое именно ограничение снимается на каждой ступени: </p>
+<ul class="itemize">
+  <li><p>На <b class="bfseries">этаже классической макрофизики</b> (механика Ньютона, гидродинамика, электродинамика Максвелла, равновесная термодинамика) вещество и поле рассматриваются как сплошная непрерывная среда, а отдельное срабатывание счётчика ещё неразличимо. </p>
+</li>
+  <li><p>Спуск на <b class="bfseries">этаж квантовой механики</b> снимает классическое допущение о сколь угодно слабом непрерывном обмене действием: появляется неделимый квант действия&#160;\(\hbar \), состояния приобретают фазу и спинорную двузначность при поворотах, а траектория точечной частицы уступает место гидродинамике фазовой амплитуды. </p>
+</li>
+  <li><p>Спуск на <b class="bfseries">этаж квантовой теории поля и Стандартной модели</b> снимает ограничение фиксированного числа частиц, объединяя квантовую фазу с релятивистским световым конусом и калибровочными симметриями, но всё ещё сохраняет последнюю классическую идеализацию — гладкий пространственно-временной континуум&#160;\(\mathbb {R}^{d,1}\), в каждой геометрической точке которого поле задаётся вещественными или комплексными числами бесконечной точности. </p>
+</li>
+  <li><p>Наконец, на <b class="bfseries">планковском этаже</b>, где одновременно существенны квант действия&#160;\(\hbar \), предельная скорость&#160;\(c\) и гравитационная постоянная&#160;\(G\), перестаёт работать и сама эта континуальная идеализация точки: запись бесконечного хвоста двоичных разрядов в каждом сколь угодно малом объёме вступает в прямое противоречие с конечной информационной ёмкостью пространства. </p>
+</li>
+</ul>
+<p>А после того как на этом самом нижнем этаже найдена неделимая дискретная ячейка и её обратимый закон шага, начинается обратное восхождение <b class="bfseries">снизу вверх по этажам усложнения материи</b>: от квантовой электродинамики и спектра элементарных частиц к оболочкам атомного ядра, периодической системе химических элементов, планетогенезу, катализу, молекулярной биологии и макроскопической инженерии. Именно так устроена и эта монография, и вся серия книг в целом. </p>
+<p>Пройдём сначала спуск по четырём этажам до фундамента ячейки и посмотрим, какие именно обязательства каждый этаж передаёт следующему. </p>
+<h2 id="a0000000054">2.1.1 Обязательства перед макроскопическим опытом и происхождение второго порядка по времени</h2>
+<p>На макроскопическом масштабе прямо и независимо от гипотез о микроскопическом строении вещества установлены четыре фундаментальных факта: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Конечность скорости распространения взаимодействий и локальность.</b> Никакое физическое возмущение не передаётся мгновенно: за интервал времени сигнал со скоростью света&#160;\(c\) проходит конечный путь внутри причинного светового конуса: </p>
+<div class="equation" id="eq:mono-intro-light-cone">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-light-cone} \| \Delta \mathbf{x}\|  \; \le \;  c\, \Delta t, \qquad \mathrm{d}s^2 \; =\;  c^2\, \mathrm{d}t^2 - \| \mathrm{d}\mathbf{x}\| ^2 \; \ge \;  0. \end{equation}
+  </div>
+  <span class="equation_label">2.1</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(\Delta \mathbf{x}\) — вектор пространственного перемещения сигнала (м); </p>
+</li>
+  <li><div class="displaymath" id="a0000000055">
+  \[ c \]
+</div>
+<p> — скорость света вдоль координатных осей (м/с); </p>
+</li>
+  <li><p>\(\Delta t\) — интервал времени распространения сигнала (с); </p>
+</li>
+  <li><p>\(\mathrm{d}s^2\) — квадрат релятивистского интервала пространства-времени (м²);</p>
+</li>
+</ul>
+<p>Из конечности скорости непосредственно следует локальность полевых законов: новое состояние в данной области пространства формируется исключительно из состояний её ближайшей окрестности. Именно так устроены уравнения электродинамики Максвелла и уравнение непрерывности электрического заряда, где производная по времени в точке определяется пространственными ротором и дивергенцией в примыкающей окрестности: </p>
+<div class="equation" id="eq:mono-intro-continuity">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-continuity} \nabla \times \mathbf{E} \; =\;  -\frac{\partial \mathbf{B}}{\partial t}, \qquad \nabla \cdot \mathbf{B} \; =\;  0, \qquad \frac{\partial \rho }{\partial t} + \nabla \cdot \mathbf{J} \; =\;  0. \end{equation}
+  </div>
+  <span class="equation_label">2.2</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(\mathbf{E}\) — вектор напряжённости электрического поля (В/м); </p>
+</li>
+  <li><p>\(\mathbf{B}\) — вектор магнитной индукции (Тл); </p>
+</li>
+  <li><p>\(\rho \) — объёмная плотность электрического заряда (Кл/м³); </p>
+</li>
+  <li><p>\(\mathbf{J}\) — вектор плотности электрического тока (А/м²);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Второй порядок уравнений движения по времени и обратимость.</b> Механическое состояние системы в классической динамике всецело исчерпывается координатами и скоростями (импульсами&#160;\(\mathbf{p}\)). Второй закон Ньютона связывает скорость изменения импульса с действующей силой&#160;\(\mathbf{F}\): </p>
+<div class="equation" id="eq:mono-intro-newton-second">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-newton-second} \mathbf{F} \; =\;  \frac{\mathrm{d}\mathbf{p}}{\mathrm{d}t_{\mathrm{SI}}}, \qquad \mathbf{v} \; =\;  \frac{\mathrm{d}\mathbf{x}}{\mathrm{d}t_{\mathrm{SI}}}. \end{equation}
+  </div>
+  <span class="equation_label">2.3</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000056">
+  \[ \mathbf{F} \]
+</div>
+<p> — результирующая сила, действующая на узел (Н); </p>
+</li>
+  <li><div class="displaymath" id="a0000000057">
+  \[ \mathbf{p} \]
+</div>
+<p> — вектор импульса частицы (возбуждения) (кг·м/с); </p>
+</li>
+  <li><p>\(\mathbf{v}\) — вектор макроскопической скорости (м/с); </p>
+</li>
+  <li><p>\(\mathbf{x}\) — вектор пространственных координат (м); </p>
+</li>
+  <li><div class="displaymath" id="a0000000058">
+  \[ t_{\mathrm{SI}} \]
+</div>
+<p> — макроскопическое время (с);</p>
+</li>
+</ul>
+<p>Принципиальное физическое содержание уравнения&#160;<a href="sect0009.html#eq:mono-intro-newton-second" class="eqref">2.3</a> состоит в том, что это дифференциальное уравнение <em>второго порядка по времени</em>: задание положения в два последовательных близких момента времени (или положения и скорости в один момент) однозначно восстанавливает как будущее, так и прошлое движение системы без привлечения третьих и старших производных. Любой микроскопический закон, который не требует внешней памяти для хранения предыстории траектории, обязан сохранять эту двухшаговую обратимость второго порядка. </p>
+</li>
+  <li><p><b class="bfseries">Термодинамический запрет на макроскопическое вырождение вакуума.</b> В адиабатически замкнутой системе макроскопическая энтропия не убывает, а при стремлении абсолютной температуры к нулю по теореме Нернста в формулировке Планка энтропия равновесного состояния обращается в нуль: </p>
+<div class="equation" id="eq:mono-intro-nernst-planck">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-nernst-planck} \mathrm{d}S \; \ge \;  0, \qquad \lim _{T\to 0} S \; =\;  0. \end{equation}
+  </div>
+  <span class="equation_label">2.4</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(S\) — термодинамическая энтропия замкнутой системы (Дж/К); </p>
+</li>
+  <li><p>\(T\) — абсолютная термодинамическая температура (К);</p>
+</li>
+</ul>
+<p>Это означает, что основное (вакуумное) состояние физической среды не может обладать макроскопическим произволом равноправных покоящихся конфигураций и в то же время не может «замерзать» с обнулением внутренней фазовой динамики. </p>
+</li>
+</ol>
+<h2 id="a0000000059">2.1.2 Квантовая механика, гидродинамическая запись Маделунга и единство квантовой фазы с механикой Ньютона</h2>
+<p>Переход к атомным и субатомным явлениям обнаруживает три свойства, которые классическая механика точечной частицы объяснить не могла: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Дискретность устойчивых состояний и интерференция амплитуд.</b> Связанные состояния атома обладают дискретным линейчатым спектром энергий, а в опытах с дифракцией и интерференцией складываются не вероятности отдельных исходов, а комплексные амплитуды, тогда как наблюдаемая частота срабатывания детектора определяется квадратичным правилом Борна: </p>
+<div class="equation" id="eq:mono-intro-schrodinger-born">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-schrodinger-born} i\hbar \, \frac{\partial \psi }{\partial t} \; =\;  \hat{H}\psi , \qquad \hat{H}^\dagger \; =\;  \hat{H}, \qquad w(a) \; =\;  \bigl|\langle a \mid \psi \rangle \bigr|^2. \end{equation}
+  </div>
+  <span class="equation_label">2.5</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000060">
+  \[ \hbar  \]
+</div>
+<p> — приведённая постоянная Планка (Дж·с); </p>
+</li>
+  <li><p>\(\psi \) — комплексная волновая функция квантового состояния (1, нормир.); </p>
+</li>
+  <li><p>\(\hat{H}\) — самосопряжённый оператор Гамильтона (полной энергии) (Дж); </p>
+</li>
+  <li><p>\(w(a)\) — вероятность (относительная частота) регистрации исхода \(a\) (1, безразм.);</p>
+</li>
+</ul>
+<p>Унитарность эволюции&#160;<a href="sect0009.html#eq:mono-intro-schrodinger-born" class="eqref">2.5</a> выражает в точности ту же обратимость во времени и сохранение полной нормы, которые в классической механике обеспечиваются симплектической структурой уравнений Ньютона&#160;<a href="sect0009.html#eq:mono-intro-newton-second" class="eqref">2.3</a>. </p>
+</li>
+  <li><p><b class="bfseries">Спинорная двузначность при поворотах.</b> Измерение проекции собственного момента электрона даёт два дискретных исхода, а оператор конечного поворота двухкомпонентного спинора меняет знак при повороте на один полный оборот и возвращается в исходное состояние лишь после двойного полного оборота: </p>
+<div class="equation" id="eq:mono-intro-spinor-4pi">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-spinor-4pi} U(2\pi ) \; =\;  -I_2, \qquad U(4\pi ) \; =\;  +I_2. \end{equation}
+  </div>
+  <span class="equation_label">2.6</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(U(\theta )\) — унитарный спинорный оператор поворота на угол \(\theta \) (1, безразм.); </p>
+</li>
+  <li><p>\(I_2\) — единичная матрица второго порядка в спинорном пространстве (1, безразм.);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Уравнения Маделунга (почему квантовая механика и механика Ньютона имеют общий корень).</b> Запишем комплексную волновую функцию в гидродинамической полярной форме через вещественную плотность и фазу (действие в единицах&#160;\(\hbar \)), как предложил Э.&#160;Маделунг&#160;<span class="cite">
+	[
+</span>: </p>
+<div class="equation" id="eq:mono-intro-madelung">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-madelung} \psi (\mathbf{x}, t) \; =\;  \sqrt{\rho (\mathbf{x}, t)}\, \exp \! \left(\frac{i\, \varphi (\mathbf{x}, t)}{\hbar }\right), \qquad \mathbf{p} \; =\;  \nabla \varphi . \end{equation}
+  </div>
+  <span class="equation_label">2.7</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(\rho (\mathbf{x}, t)\) — плотность вероятности (квадрат модуля амплитуды) (1/м³); </p>
+</li>
+  <li><p>\(\varphi (\mathbf{x}, t)\) — фаза волновой функции (действие) (Дж·с); </p>
+</li>
+  <li><div class="displaymath" id="a0000000061">
+  \[ \mathbf{p} \]
+</div>
+<p> — импульс элемента фазовой жидкости (кг·м/с);</p>
+</li>
+</ul>
+<p>Подстановка&#160;<a href="sect0009.html#eq:mono-intro-madelung" class="eqref">2.7</a> в уравнение Шрёдингера&#160;<a href="sect0009.html#eq:mono-intro-schrodinger-born" class="eqref">2.5</a> расщепляет его на уравнение непрерывности плотности и уравнение движения фазы, имеющее вид классического уравнения Гамильтона–Якоби (и второго закона Ньютона&#160;<a href="sect0009.html#eq:mono-intro-newton-second" class="eqref">2.3</a> для элемента фазовой среды) с добавкой внутреннего квантового потенциала кривизны амплитуды. Тем самым квантовая механика не отменяет механику Ньютона: <em>квантовая динамика представляет собой механику второго порядка по времени для фазы (действия), в которой стационарные орбиты отвечают замкнутому целочисленному набегу фазы на периоде без излучения</em>. </p>
+</li>
+</ol>
+<h2 id="a0000000062">2.1.3 Три фундаментальных предела континуальной полевой записи</h2>
+<p>Когда те же требования локальности, унитарности и спинорной структуры переносятся в непрерывную квантовую теорию поля и Стандартную модель на гладком пространственно-временном фоне&#160;\(\mathbb {R}^{d,1}\), континуальный формализм сталкивается с тремя неразрешимыми внутри него противоречиями: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Информационный предел Бекенштейна и парадокс бесконечной плотности записи в континууме.</b> При одновременном учёте квантового кванта действия&#160;\(\hbar \), скорости света&#160;\(c\) и гравитационной постоянной&#160;\(G\) возникает фундаментальный планковский масштаб длины&#160;\(\ell _P\), а термодинамическая энтропия и полный битовый бюджет любой причинно связанной области с заданной площадью ограничивающей поверхности ограничены сверху пределом Бекенштейна&#160;<span class="cite">
+	[
+</span>: </p>
+<div class="equation" id="eq:mono-intro-bekenstein">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-bekenstein} \ell _P^2 \; =\;  \frac{\hbar G}{c^3}, \qquad B \; =\;  \frac{S}{k_B \ln 2} \; \le \;  \frac{A}{4\, \ell _P^2\, \ln 2}. \end{equation}
+  </div>
+  <span class="equation_label">2.8</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000063">
+  \[ \ell _P \]
+</div>
+<p> — планковская длина (м); </p>
+</li>
+  <li><div class="displaymath" id="a0000000064">
+  \[ G \]
+</div>
+<p> — гравитационная постоянная Ньютона (м³/(кг·с²)); </p>
+</li>
+  <li><div class="displaymath" id="a0000000065">
+  \[ k_B \]
+</div>
+<p> — постоянная Больцмана (Дж/К); </p>
+</li>
+  <li><p>\(B\) — полный информационный (битовый) бюджет области (1, бит); </p>
+</li>
+  <li><p>\(A\) — площадь поверхности причинной границы области (м²);</p>
+</li>
+</ul>
+<p>Согласно&#160;<a href="sect0009.html#eq:mono-intro-bekenstein" class="eqref">2.8</a>, максимальное число независимых бит информации в конечном объёме конечно и растёт не быстрее площади его ограничивающей поверхности. Между тем задание хотя бы одного непрерывного вещественного или комплексного числа в каждой точке гладкого континуума&#160;\(\mathbb {R}^{d,1}\) требует актуально бесконечной последовательности двоичных разрядов в каждом сколь угодно малом объёме пространства, напрямую нарушая границу&#160;<a href="sect0009.html#eq:mono-intro-bekenstein" class="eqref">2.8</a>. </p>
+</li>
+  <li><p><b class="bfseries">Ультрафиолетовые расходимости и гравитационные сингулярности.</b> В континуальной теории поля стремление пространственного шага к нулю превращает точечное взаимодействие и энергию вакуумных флуктуаций в расходящиеся интегралы. Процедура перенормировки позволяет вычитать эти бесконечности из ответов для отдельных наблюдаемых, но оставляет открытым вопрос о реальном устройстве взаимодействия на малых расстояниях, а в общей теории относительности приводит к нефизическим сингулярностям деления на ноль внутри чёрных дыр. </p>
+</li>
+  <li><p><b class="bfseries">Свободные безразмерные константы, вписанные рукой.</b> Безразмерная постоянная тонкой структуры&#160;\(\alpha _{\mathrm{fs}}\), отношения масс лептонов и кварков, углы смешивания поколений и калибровочные константы связи входят в континуальный лагранжиан Стандартной модели как девятнадцать с лишним внешних эмпирических параметров: </p>
+<div class="equation" id="eq:mono-intro-alpha-def">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-alpha-def} \alpha \; =\;  \frac{e^2}{4\pi \varepsilon _0 \hbar c}, \qquad [\alpha ] \; =\;  1. \end{equation}
+  </div>
+  <span class="equation_label">2.9</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(\alpha \) — безразмерная постоянная тонкой структуры (1, безразм.); </p>
+</li>
+  <li><p>\(e\) — элементарный электрический заряд (Кл); </p>
+</li>
+  <li><p>\(\varepsilon _0\) — электрическая постоянная вакуума (Ф/м);</p>
+</li>
+</ul>
+<p>Непрерывная группа симметрий континуума&#160;\(\mathbb {R}^{d,1}\) допускает любые вещественные значения этих чисел и принципиально не способна их вычислить. </p>
+</li>
+</ol>
+<h2 id="a0000000066">2.1.4 Историческая линия: от клеточных автоматов и обратимых вычислений к причине неустойчивости декартовой сетки</h2>
+<p>Попытки устранить противоречия континуума путём перехода к дискретному счётному множеству ячеек и тактов предпринимались на протяжении семи десятилетий и образуют чёткую преемственную линию: </p>
+<ul class="itemize">
+  <li><p><b class="bfseries">Самовоспроизводящиеся клеточные автоматы Дж.&#160;фон&#160;Неймана&#160;<span class="cite">
+	[
+</span> и «Вычисляющее пространство» К.&#160;Цузе&#160;<span class="cite">
+	[
+</span>:</b> физическая динамика была впервые поставлена как локальная детерминированная процедура обновления состояний на регулярной пространственной сетке, где время выступает целочисленным счётчиком тактов (см. также&#160;<span class="cite">
+	[
+</span>). </p>
+</li>
+  <li><p><b class="bfseries">Физика обратимых вычислений Р.&#160;Ландауэра&#160;<span class="cite">
+	[
+</span>, Ч.&#160;Беннета&#160;<span class="cite">
+	[
+</span>, Э.&#160;Фредкина и Т.&#160;Тоффоли&#160;<span class="cite">
+	[
+</span>:</b> было доказано, что термодинамическое рассеяние тепла связано не с самим актом логического вычисления, а исключительно со стиранием информации (схлопыванием нескольких входных состояний в одно). Взаимно-однозначный (обратимый по времени) логический автомат способен вести вычисления с нулевым производством энтропии. </p>
+</li>
+  <li><p><b class="bfseries">Программа клеточного автомата квантовой механики Г.&#160;’т&#160;Хоофта&#160;<span class="cite">
+	[
+</span>:</b> квантовая эволюция в гильбертовом пространстве была интерпретирована как линейное статистическое представление детерминированных перестановок конечного множества базовых состояний без фундаментальных суперпозиций и без нарушения локальной причинности. </p>
+</li>
+</ul>
+<p>Однако все предшествующие модели решёточных автоматов останавливались перед пятью нерешёнными проблемами, которые сам Г.&#160;’т&#160;Хоофт&#160;<span class="cite">
+	[
+</span> явно сформулировал как открытые: </p>
+<ol class="enumerate">
+  <li><p>отсутствие вывода самой геометрии решётки и размера конечного кольца состояний; </p>
+</li>
+  <li><p>экспоненциальный разгон высокочастотных мод на краю зоны Бриллюэна; </p>
+</li>
+  <li><p>расходимость ряда в формуле Бейкера–Кэмпбелла–Хаусдорфа при склейке некоммутирующих шагов; </p>
+</li>
+  <li><p>природа информационной потери и порога квантования; </p>
+</li>
+  <li><p>отсутствие конструктивного вывода калибровочной группы, спектра масс и констант Стандартной модели. </p>
+</li>
+</ol>
+<p>Ключевая математическая причина, по которой эти модели упирались в неустойчивость на краю зоны Бриллюэна, заключалась в <b class="bfseries">некритическом выборе простой декартовой кубической сетки</b>&#160;\(\mathbb {Z}^d\) с шестью осевыми соседями. На простой кубической сетке в трёхмерном пространстве безразмерный оператор квадрата разностной частоты на углу зоны Бриллюэна достигает значения 12 (что строго превышает порог устойчивости 4): </p>
+<div class="equation" id="eq:mono-intro-cartesian-runaway">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-intro-cartesian-runaway} \hat{\omega }_{\mathrm{cubic}}^2(\pi , \pi , \pi ) \; =\;  4d \; =\;  12 \; {\gt}\;  4 \quad \Longrightarrow \quad \cos \omega \; =\;  1 - \frac{\hat{\omega }_{\mathrm{cubic}}^2}{2} \; =\;  -5 \; {\lt}\;  -1, \end{equation}
+  </div>
+  <span class="equation_label">2.10</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><p>\(\hat{\omega }_{\mathrm{cubic}}^2\) — безразмерный оператор квадрата разностной частоты простой кубической сетки (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000067">
+  \[ d \]
+</div>
+<p> — пространственная размерность решётки (1, безразм.);</p>
+</li>
+</ul>
+<p>что выводит двухшаговую рекурсию за пределы единичной окружности устойчивости, превращает тригонометрический косинус в гиперболический и вызывает экспоненциальный разгон мод, а кроме того лишает решётку однотактовых поворотных связей между ортогональными осями. </p>
+<p>Следовательно, ни размерность пространства, ни координационный многогранник ячейки, ни модуль её фазового регистра нельзя постулировать наугад. В следующих разделах этой главы мы покажем, что все они <b class="bfseries">однозначно и без единого свободного параметра выводятся</b> из двух элементарных физических условий: отсутствия внешней памяти у физической природы и неделимости элементарного объёма ячейки. </p>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0010.html" title="Отсутствие внешней памяти у природы и конечность регистра ячейки"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

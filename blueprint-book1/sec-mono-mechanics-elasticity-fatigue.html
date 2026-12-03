@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</title>
+<link rel="next" href="ch-mono-sm-gravity.html" title="Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён" />
+<link rel="prev" href="sect0038.html" title="Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока" />
+<link rel="up" href="ch-mono-qm-maxwell.html" title="Макроскопическое приборное усреднение BN, квантовая механика, электродинамика и сплошные среды" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class=" active current">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="sec:mono-mechanics-elasticity-fatigue">8.6 Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</h1>
+
+<p>В классической механике и сопротивлении материалов задачи о маятнике и пружине традиционно разделяются двумя искусственными линеаризациями: для маятника постулируется нерастяжимая нить и малость угла отклонения, а для пружины — линейный закон Гука, не содержащий ни предела прочности, ни внутреннего трения, ни порога усталостной долговечности металла. На дискретном носителе&#160;\(\mathcal{M}\) с оболочкой&#160;\(O_2(3)\) и кольцом&#160;\(\mathbb {Z}_{512}\) обе задачи описываются единым вектором ротатора без малых приближений. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-mechanics-elasticity-four-regimes">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">8.8</span>
+    <span class="theorem_thmtitle">Четыре режима упругости, предел выносливости и упругий маятник</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sec-mono-mechanics-elasticity-fatigue.html#thm:mono-mechanics-elasticity-four-regimes">#</a>
+    
+    <a class="icon proof" href="sec-mono-mechanics-elasticity-fatigue.html#a0000000294"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0038.html#thm:mono-heisenberg-maxwell-tsirelson-ee">Теорема 8.7</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MechanicsElasticity.lean#L56" class="lean_decl">nonlinear_elasticity_four_regimes_metal_fatigue_and_coupled_pendulum_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean#L39" class="lean_decl">heisenbergDeadbandOp</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    В трёхмерном пространстве для любой межатомной связи или упругого подвеса с возвращающей силой, потенциальной энергией деформации и пороговым оператором внутреннего решёточного трения вида: </p>
+<div class="equation" id="eq:mono-spring-force-potential-defs">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-spring-force-potential-defs} F_{\mathrm{spring}}(k, \Delta \varphi ) \; =\;  k\, \mathcal{S}_3(\Delta \varphi ), \qquad U_{\mathrm{spring}}(k, \Delta \varphi ) \; =\;  k\bigl(Q_\square (3) - \mathcal{C}_3(\Delta \varphi )\bigr), \qquad \Phi _{\mathrm{fric}}(\Delta \varphi ) \; =\;  \mathbf{1}_{\{ |\Delta \varphi | \ge 41\} }\, \Delta \varphi , \end{equation}
+  </div>
+  <span class="equation_label">8.27</span>
+</p>
+</div>
+<p> выполняются следующие законы по четырём фазовым режимам деформации: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Режим&#160;I — Идеально упругий коридор Гука и предел неограниченной усталостной выносливости&#160;\(\sigma _{-1}\) (деформация от 0 до 40 шагов фазы):</b> внутри мёртвой зоны затвора&#160;\(\Delta \varphi _{\mathrm{disc}}\) возвращающая сила и потенциальная энергия строго линейны без приближения Тейлора, а внутреннее трение и накопленное усталостное повреждение тождественно равны нулю при любом числе циклов нагружения: </p>
+<div class="equation" id="eq:mono-hooke-lossless">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-hooke-lossless} F_{\mathrm{spring}}(1, \Delta \varphi ) = \Delta \varphi , \qquad U_{\mathrm{spring}}(1, \Delta \varphi ) \; =\;  \Delta \varphi , \qquad \Phi _{\mathrm{fric}}(\Delta \varphi ) \; \equiv \;  0, \end{equation}
+  </div>
+  <span class="equation_label">8.28</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-infinite-fatigue-endurance">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-infinite-fatigue-endurance} D_{\mathrm{fatigue}}(N_{\mathrm{cycles}}, 40) := N_{\mathrm{cycles}}\cdot |\Phi _{\mathrm{fric}}(40)| \; \equiv \;  0 \qquad (\forall \, N_{\mathrm{cycles}} \in \mathbb {N}), \end{equation}
+  </div>
+  <span class="equation_label">8.29</span>
+</p>
+</div>
+<p> что определяет строгий модельный порог неограниченной усталостной выносливости&#160;\(\sigma _{-1}\). </p>
+</li>
+  <li><p><b class="bfseries">Режим&#160;II — Неупругое внутреннее трение и абсолютный предел прочности&#160;\(\sigma _{\mathrm{B}}\) на четверти оборота (деформация от 41 до 128 шагов фазы):</b> начиная с порога 41 открывается пороговый вентиль внутреннего трения, переводящий часть энергии каждого цикла качания в фононные колебания кристаллической решётки (внутреннее трение и акустическую эмиссию в металле даже в глубоком вакууме), а в седловой точке четверть-периода&#160;\(Q_\square \) (128) возвращающая сила достигает глобального максимума по всему кольцу&#160;\(\mathbb {Z}_{512}\): </p>
+<div class="equation" id="eq:mono-uts-peak-128">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-uts-peak-128} F_{\mathrm{spring}}(1, 128) \; =\;  Q_\square (3) \; =\;  128 \; \ge \;  F_{\mathrm{spring}}(1, \varphi ) \quad (\forall \, \varphi \in \mathbb {Z}_{512}), \qquad \mathcal{C}_3(128) \; =\;  0. \end{equation}
+  </div>
+  <span class="equation_label">8.30</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Режим&#160;III — Зона разупрочнения и образования шейки (деформация от 129 до 255 шагов фазы):</b> за перевалом четверти оборота чётная проекция&#160;\(\mathcal{C}_3\) становится отрицательной (антисвязывающая ветвь), а наклон возвращающей силы меняет знак на отрицательный, вследствие чего сила сопротивления монотонно убывает от 127 до 1: </p>
+<div class="displaymath" id="a0000000295">
+  \[  \mathcal{C}_3(\Delta \varphi ) \; {\lt}\;  0, \qquad \Delta \mathcal{S}_3(\Delta \varphi ) \; =\;  -1 \; {\lt}\;  0 \qquad (128 {\lt} \Delta \varphi {\lt} 256).  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Режим&#160;IV — Полупериодный потолок разрыва связи и рождение квантованной дислокации Бюргерса (переход с 256 на 257 шаг фазы):</b> на антиподальном потолке Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256) возвращающая сила обращается в нуль, а переход через границу ветви на шаг 257 вызывает скачок частного переноса и рождение в плакете решётки топологического вихря (дислокации с целочисленным вектором Бюргерса): </p>
+<div class="equation" id="eq:mono-burgers-dislocation-jump">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-burgers-dislocation-jump} q_e(256) \; =\;  0 \; \longrightarrow \;  q_e(257) \; =\;  +1, \qquad w_f(0, 128, 256, 257) \; =\;  +1, \qquad \mathcal{B}_f \; =\;  512. \end{equation}
+  </div>
+  <span class="equation_label">8.31</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Связанный упругий маятник на произвольных углах и масштабирование предельных напряжений и скоростей удара:</b> продольное натяжение упругого подвеса и поперечная возвращающая сила при любом угле отклонения на кольце&#160;\(\mathbb {Z}_{512}\) сохраняют сумму модулей&#160;\(L^1\) (равную 128) с полным двумерным фазовым объёмом ячейки 65 536, что определяет безразмерные пороги предела выносливости&#160;\(\sigma _{-1}\), предела прочности&#160;\(\sigma _{\mathrm{B}}\) и критической скорости ударного разрыва фон Кармана&#160;\(v_{\mathrm{Karman}}\) через модуль Юнга&#160;\(E\) и продольную скорость звука&#160;\(c_s\): </p>
+<div class="equation" id="eq:mono-metal-velocity-scaling">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-metal-velocity-scaling} \sigma _{-1} = \frac{5\, E}{8\, 192}, \qquad v_{-1} = \frac{5\, c_s}{8\, 192}, \qquad \sigma _{\mathrm{B}} = \frac{E}{512}, \qquad v_{128} = \frac{c_s}{512}, \qquad v_{\mathrm{Karman}} = \frac{c_s}{256}. \end{equation}
+  </div>
+  <span class="equation_label">8.32</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000296">
+  \[ \sigma _{-1} \]
+</div>
+<p> — предел неограниченной усталостной выносливости материала (Па); </p>
+</li>
+  <li><div class="displaymath" id="a0000000297">
+  \[ \sigma _{\mathrm{B}} \]
+</div>
+<p> — предел прочности материала на растяжение (Па); </p>
+</li>
+  <li><div class="displaymath" id="a0000000298">
+  \[ E \]
+</div>
+<p> — модуль упругости Юнга (Па); </p>
+</li>
+  <li><div class="displaymath" id="a0000000299">
+  \[ c_s \]
+</div>
+<p> — продольная скорость звука в материале (м/с); </p>
+</li>
+  <li><div class="displaymath" id="a0000000300">
+  \[ v_{\mathrm{Karman}} \]
+</div>
+<p> — критическая скорость ударного разрыва фон Кармана (м/с);</p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000294">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В первом квадранте кольца&#160;\(\mathbb {Z}_{512}\) из определения&#160;<a href="sect0017.html#eq:mono-rotator-def" class="eqref">4.1</a> имеем: </p>
+<div class="displaymath" id="a0000000301">
+  \[  \mathcal{S}_3(\Delta \varphi ) \; =\;  \Delta \varphi , \qquad Q_\square (3) - \mathcal{C}_3(\Delta \varphi ) \; =\;  128 - (128 - \Delta \varphi ) \; =\;  \Delta \varphi \qquad (0 \le \Delta \varphi \le 128),  \]
+</div>
+<p> а при деформациях не более 40 индикатор порога в&#160;<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-spring-force-potential-defs" class="eqref">8.27</a> равен нулю, что доказывает&#160;<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-hooke-lossless" class="eqref">8.28</a>–<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-infinite-fatigue-endurance" class="eqref">8.29</a>. Глобальный максимум&#160;<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-uts-peak-128" class="eqref">8.30</a> достигается в вершине алмаза при фазе 128. Во втором квадранте (от 128 до 256) нечётная проекция убывает как дополнение до 256, обращаясь в нуль на полупериоде 256, а при переходе к 257 деление с остатком&#160;<a href="sect0034.html#eq:mono-quotient-remainder" class="eqref">8.1</a> меняет частное переноса с 0 на +1, доказывая&#160;<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-burgers-dislocation-jump" class="eqref">8.31</a>. Наконец, деление пороговых фаз (40, 128 и 256) на полный фазовый объём ячейки: </p>
+<div class="displaymath" id="a0000000302">
+  \[  \mathcal{K}_{\mathrm{ell}}(1, 1) \; =\;  N_{\mathrm{ring}}(3)\cdot Q_\square (3) \; =\;  512 \times 128 \; =\;  65\, 536, \qquad \left(\frac{40}{65\, 536},\;  \frac{128}{65\, 536},\;  \frac{256}{65\, 536}\right) \; =\;  \left(\frac{5}{8\, 192},\;  \frac{1}{512},\;  \frac{1}{256}\right)  \]
+</div>
+<p> непосредственно даёт соотношения масштабирования&#160;<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-metal-velocity-scaling" class="eqref">8.32</a>. </p>
+
+  </div>
+</div>
+<div class="table"  id="tab:mono-eight-metals-karman">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">8.2</span> 
+  <span class="caption_text">Масштабирование предела усталости \(\sigma _{-1}\), предела прочности чистых поликристаллических металлов \(\sigma _{\mathrm{B}}\) (правило Эшби), скорости упругого удара и критической скорости ударного разрыва фон Кармана \(v_{\mathrm{Karman}}\) по восьми металлам.</span> 
+</figcaption>  <small class="small"><table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Металл</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(E\) (ГПа)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(c_s\) (м/с)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\sigma _{-1}\) мод.</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\sigma _{-1}\) эксп.</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(\sigma _{\mathrm{B}}\) мод.</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(v_{-1}\) (м/с)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">\(v_{\mathrm{Karman}}\) мод. / эксп.</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Pb}\) (ГЦК) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(16\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2\, 160\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(9{,}8\) МПа </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(7\text{--}9\) МПа </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(31{,}2\) МПа </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(1{,}32\) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(8{,}44\) / \(\sim 8{,}4\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Al}\) (ГЦК) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(70\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(6\, 420\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(42{,}7\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(34\text{--}45\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(136{,}7\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3{,}92\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(25{,}08\) / \(\sim 25{,}0\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Ti}\) (ГПУ) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(116\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(6\, 070\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(70{,}8\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(75\text{--}100\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(226{,}6\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3{,}70\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(23{,}71\) / \(\sim 24{,}0\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Cu}\) (ГЦК) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(130\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(4\, 760\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(79{,}3\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(70\text{--}80\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(253{,}9\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(2{,}91\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(18{,}59\) / \(\sim 18{,}5\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Ni}\) (ГЦК) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(200\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(6\, 040\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(122{,}1\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(110\text{--}125\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(390{,}6\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3{,}69\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(23{,}59\) / \(\sim 23{,}5\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Fe}\) (ОЦК) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(211\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(5\, 960\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(128{,}8\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(130\text{--}140\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(412{,}1\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3{,}64\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(23{,}28\) / \(\sim 23{,}0\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{Mo}\) (ОЦК) </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> \(329\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(6\, 250\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(200{,}8\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(200\text{--}220\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(642{,}6\) МПа </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(3{,}81\) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> \(24{,}41\) / \(\sim 24{,}5\) м/с </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>\(\mathrm{W}\) (ОЦК) </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(411\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(5\, 220\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(250{,}9\) МПа </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(250\text{--}270\) МПа </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(802{,}7\) МПа </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(3{,}19\) </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(20{,}39\) / \(\sim 20{,}4\) м/с </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<blockquote class="quote"> <small class="small"><b class="bfseries">Методологическое примечание о границе между формальной моделью и натурными испытаниями материалов.</b> Соотношения&#160;<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-hooke-lossless" class="eqref">8.28</a>–<a href="sec-mono-mechanics-elasticity-fatigue.html#eq:mono-metal-velocity-scaling" class="eqref">8.32</a> строго доказаны как точные алгебраические свойства дискретной модели на оболочке&#160;\(O_2(3)\) и фазовом кольце&#160;\(\mathbb {Z}_{512}\). При этом прямой пересчёт модельных порогов одной связи (порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\), четверть-периода&#160;\(Q_\square \) и полупериодного потолка&#160;\(\Phi _{\mathrm{Pauli}}\)) в макроскопические инженерные напряжения&#160;\(\sigma _{-1}\) и&#160;\(\sigma _{\mathrm{B}}\) и кривые усталости Вёлера конкретных поликристаллических авиационных, судостроительных и конструкционных сплавов (с учётом границ зёрен, легирования и концентрации напряжений) <b class="bfseries">ещё не проходил независимой внешней экспериментальной проверки</b> и составляет открытую программу стендовых испытаний на вибростендах в вакууме с синхронной регистрацией акустической эмиссии и тепловыделения. </small></blockquote>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0038.html" title="Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-qm-maxwell.html" title="Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-mono-sm-gravity.html" title="Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

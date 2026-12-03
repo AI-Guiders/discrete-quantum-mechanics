@@ -1,0 +1,5937 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Constructive 12-Ray Cuboctahedral Lattice Physics, Engineering CAD, and Lean 4 Verified Projective Manifold Mathematics">
+      
+      
+      
+        <link rel="canonical" href="https://ai-guiders.github.io/discrete-quantum-mechanics/ru/making-of/vol3-cosmology/ch03/">
+      
+      
+        <link rel="prev" href="../ch02/">
+      
+      
+        <link rel="next" href="../ch04/">
+      
+      
+        
+          <link rel="alternate" href="../../../../making-of/vol3-cosmology/ch03/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="ru">
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>3. Структура космологического горизонта: $\Lambda_{\mathrm{bubble}}$, отношение тёмного ореола к барионам $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$ и тепловой спектр пузыря - Дискретная квантовая механика и проективная математика</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ch:cosmo-horizon-dm-cmb" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../../../" title="Дискретная квантовая механика и проективная математика" class="md-header__button md-logo" aria-label="Дискретная квантовая механика и проективная математика" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Дискретная квантовая механика и проективная математика
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Структура космологического горизонта: $\Lambda_{\mathrm{bubble}}$, отношение тёмного ореола к барионам $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$ и тепловой спектр пузыря
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Выберите язык">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../../../making-of/vol3-cosmology/ch03/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="ru" class="md-select__link">
+              Русский
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AI-Guiders/discrete-quantum-mechanics" title="Перейти к репозиторию" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AI-Guiders/discrete-quantum-mechanics
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Вкладки" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Обзор и книги
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../engineering/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Инженерам и САПР
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../mathematics/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Математикам и Lean 4
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../physics/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Физикам
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../books/book1-monograph/ch00/" class="md-tabs__link">
+          
+  
+  
+  Книга I. Монография
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../books/book2-laboratory/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга II. Практикум
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../books/book3-engineering/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга III. Инженерия
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../books/book4-course/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга IV. Курс
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../books/book5-mathematics/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга V. Математика
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../papers/p01-foundations-maxwell-fine-structure/" class="md-tabs__link">
+          
+  
+  
+  Статьи (11)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../vol1-construction/ch01/" class="md-tabs__link">
+          
+  
+  
+  Making-Of (8 томов)
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../" title="Дискретная квантовая механика и проективная математика" class="md-nav__button md-logo" aria-label="Дискретная квантовая механика и проективная математика" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Дискретная квантовая механика и проективная математика
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AI-Guiders/discrete-quantum-mechanics" title="Перейти к репозиторию" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AI-Guiders/discrete-quantum-mechanics
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обзор и книги
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Инженерам и САПР
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Математикам и Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Физикам
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга I. Монография
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга I. Монография
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch00/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Посвящение и благодарности
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 1. Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 2. Естественная система единиц, расщепление времени и полевой Гамильтониан
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 3. Дискретное исчисление на фазовом кольце $\mathbb{Z}_{512}$, когомологии де Рама и каскад сфер
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 4. Причинное ядро $\mathcal{C}_{13}$, постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ и спектр элементарных частиц
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 5. Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 6. Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 7. Макроскопическое приборное усреднение $\mathcal{B}_N$, квантовая механика, электродинамика и сплошные среды
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 8. Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Глава 9. Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book1-monograph/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга II. Практикум
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга II. Практикум
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book2-laboratory/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Введение. Лабораторный арбитраж в едином Естествознании и связь четырёх книг
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book2-laboratory/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Бесфононная кремниевая фотовольтаика ($441\text{ нм} \to 2\times 882\text{ нм} < 1107\text{ нм}$): протокол чистой комнаты и матрица диагностики
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book2-laboratory/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Сводный реестр критических экспериментов и лабораторно-вычислительных гейтов (`CE-M`, `CE-F`, `CE-A`, `CE-RD`)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book2-laboratory/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book2-laboratory/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book2-laboratory/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга III. Инженерия
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга III. Инженерия
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца $\mathbb{Z}_{512}$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Теоретическая электротехника фазовой эстафеты на ГЦК-кубооктаэдрах ($V=\mathcal{C}_3,\ I=\mathcal{S}_3$)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура (`Ring9` / `Bus36` / `VerletCell72`)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Масштабная инвариантность кубооктаэдра $O_2$: что физически разрешено и что запрещено законами сохранения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Когерентное схлопывание импеданса барьера в 12-лучевом кубооктаэдре: решёточный синтез против теплового нагрева
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Квантовый фазовый храповик на доменной стенке и топологический аккумулятор $B_f = 512\,n_f$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Аналитические операторы химических реакций, седловая точка переходного состояния $|A^\ddagger|=128$, селективность Вудворда--Хоффмана и гетерогенный катализ на кубооктаэдре $O_2$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Практическое применение тактовой скорости звена $c_0= \kappa(d)^{-1}c$, баллистическая передача энергии и информации без потерь и инкапсулированный автомат
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Генеративное материаловедение, куперовский возврат $2e$ на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Прикладная биоинженерия (*Bio-CAD*), сквозной компилятор ДНК и терапевтическое управление клеточной средой
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Обратимая вычислительная техника без теплового предела Ландауэра ($A_{13}$) и разрешение фундаментальных парадоксов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/ch15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. Критические эксперименты и инженерные гейты верификации (серия CE-RD)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book3-engineering/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга IV. Курс
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга IV. Курс
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Ступень I. Устройство носителя и рождение трёхмерного пространства ($1 + 2^d = d^2$)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Ступень II. Математика и информатика внутри носителя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Ступень IV. Элементарные частицы, ядра, гравитация и космология
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Ступень V. Химия, таблица Менделеева и дизайн материалов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Ступень VI. Биология, генетический код ДНК и морфогенез органов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Ступень VII. Кремниевый чип и инженерные установки своими руками
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book4-course/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга V. Математика
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга V. Математика
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book5-mathematics/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Предисловие. Отделение чистой проективной математики от физики носителя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book5-mathematics/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Дискретный ротатор $\mathbb{Z}_{4Q}$, однородные проективные поля $\mathbb{Q}(i,\sqrt{d-1})$ и анализ без делений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book5-mathematics/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Изотропный дискриминантный конус в $\mathrm{SL}_2(\mathbb{Z})$, моноид башни аппроксимантов Паде и бескорневое кубическое сжатие
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book5-mathematics/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Трёхшахтные планетарные дифференциалы $\mathcal{A} + \mathcal{B} = \mathcal{C}$, вронскиан Мейсона--Стотерса и проекторы Лагранжа--Вандермонда
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book5-mathematics/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Алгебра многовинтовых планетарных каскадов и встречно-волновая суперпозиция на сфере Римана $\mathbb{P}^1$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../books/book5-mathematics/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Статьи (11)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Статьи (11)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p01-foundations-maxwell-fine-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Основания ДКМ: Единственность d=3, динамика Верле на Z_512, правило Борна и α⁻¹
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p02-gravity-halo-nuclear-collapse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Рефракционная гравитация, гало вакуумной голономии (16/3), ядерные оболочки и 587-кратный коллапс барьера
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p03-model-theoretic-limit-godel-arbitration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Двусортный модельно-теоретический предел Мальцева (M ≃ T) и гёделевский лабораторный арбитраж
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p04-rotator-calculus-omnibus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Проективное исчисление ротатора над Q(i, √(d-1)): башня C^∞ без делений и резольвенты Стилтьеса–Паде
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p05-rotator-quadrature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Точные дискретные квадратуры (Френель, Якоби, Дирихле, Парсеваль, Бессель) и кубатура на O_2(d)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p06-pillai-exponential-diophantine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Экспоненциальные диофантовы уравнения Пиллаи–Каталана и изотропный конус в SL_2(Z)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p07-abc-planetary-differential-wronskian/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Трёхшахтные планетарные дифференциалы A + B = C, вронскиан Мейсона–Стотерса и проекторы Вандермонда
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p08-collatz-natural-ring-wronskian/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Алгебра многовинтовых планетарных каскадов и суперпозиция встречных волн на сфере Римана P^1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p09-logic-cohomology-barriers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Булева полнота Поста, редукция 3-SAT, конструктивные когомологии де Рама и барьеры решателей
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p10-electrical-engineering-and-silicon-hardware/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Теоретическая электротехника фазовой эстафеты на кубооктаэдрах и кремниевая архитектура без тепла Ландауэра
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../papers/p11-phonon-free-silicon-photovoltaics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Бесфононная кремниевая фотовольтаика (441 нм → 2×882 нм < 1107 нм): протокол чистой комнаты и матрица диагностики
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Making-Of (8 томов)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Making-Of (8 томов)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_1" id="__nav_11_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 1. Построение (лестница квантов, закон g и SI-замыкание)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 1. Построение (лестница квантов, закон g и SI-замыкание)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. От требований физики к планковскому миру
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Физическое обоснование абсолютных условий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Абсолютные условия $A_1$--$A_{16}$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Геометрия носителя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Дискретность микроуровня
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Закон эволюции
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. От микроуровня к макроописанию
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Элементарный объём и материя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Постоянная тонкой структуры и закон Кулона на решётке
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Система СИ, иерархия масс и Стандартная модель
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Что именно сохраняется: биекция, $\mathbb{Z}_4$ и предел $U(1)$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Критические эксперименты (построение)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. Клеточные автоматы, обратимость и представление Маделунга
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. Литература
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/ch17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. Журнал опытов: SI, PDG и реестр сверок
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol1-construction/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_2" id="__nav_11_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 2. Этажи вверх (этажи 0–2 и критические эксперименты)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 2. Этажи вверх (этажи 0–2 и критические эксперименты)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. С планковского пола вверх
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Этаж 0. Планковский пол
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Этаж 1. Чуть выше: облако и $\varepsilon$-оболочки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Этаж 2. Составной узел: кварки и квантовые числа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Критические эксперименты (этажи)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol2-floors/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_11_3" id="__nav_11_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 3. Космология и наблюдаемый макромир (IV=263)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 3. Космология и наблюдаемый макромир (IV=263)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Два времени: вечно кипящий океан микроуровня $M$ и эволюция каузального пузыря на макроуровне $T$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Девятибитный начальный вектор Вселенной ($\mathrm{IV}\in\mathbb{Z}_{512}$), механизм Киббла--Зурека и барионная асимметрия
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Структура космологического горизонта: $\Lambda_{\mathrm{bubble}}$, отношение тёмного ореола к барионам $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$ и тепловой спектр пузыря
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Структура космологического горизонта: $\Lambda_{\mathrm{bubble}}$, отношение тёмного ореола к барионам $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$ и тепловой спектр пузыря
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-lambda-solution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Решение проблемы космологической постоянной: \(\Lambda_{ M} \equiv 0\) и кривизна горизонта \(\Lambda_{\mathrm{bubble}}\)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-dark-matter-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрет частиц «тёмной материи» (\(D_{\mathrm{dark}} \equiv 0\)) и вакуумно-голономный ореол \(\Omega_{\mathrm{halo}}/\Omega_b = 16/3\)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-two-baths" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без \(k_{\mathrm{B}}\))
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-two-epoch-bottleneck" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Двухкаскадная эволюция сида \(\mathrm{IV}=263\) через полупериодное горлышко \(\tau_{\mathrm{neck}} = N_{\mathrm{ring}}/2 = 256\) и природа ранних ядер JWST
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Критические эксперименты и фальсификация космологического тома
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_4" id="__nav_11_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 4. Наблюдатель и живые масштабы восприятия
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 4. Наблюдатель и живые масштабы восприятия
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Физика когерентного макро-узла $(M, R_{\mathrm{eff}})$: системные кванты $(\Delta x_{\mathrm{sys}}, \Delta t_{\mathrm{sys}})$ и закон масштабирования
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Межвидовой закон темпа восприятия $\tau_1/\tau_2 = R_1/R_2$ и порог слияния мельканий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Эпистемология наблюдателя внутри автомата: вычислительная несжимаемость и правило Борна
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Критические эксперименты и фальсификация тома наблюдателя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol4-observer/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_5" id="__nav_11_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 5. Химия, периодическая система и катализ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 5. Химия, периодическая система и катализ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. От кубооктаэдра ГЦК к атому, экранированию и ковалентной связи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Второй период ($\text{Li}\ldots\text{Ne}$), ковалентные радиусы и четвёрка жизни $\text{H, C, N, O}$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Водородная связь, вода $\text{H}_2\text{O}$, замок Уотсона--Крика и ключ к геному
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Критические эксперименты и фальсификация химического тома
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol5-chemistry/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_6" id="__nav_11_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 6. Биология, генетический код ДНК и онтогенез
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 6. Биология, генетический код ДНК и онтогенез
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Цифровая геометрия ДНК/РНК, замок Уотсона--Крика и штрихкод большой бороздки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Геометрический вывод генетического кода: почему $64\to 20+1=21$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Ко-трансляционный фолдинг белка за $O(1)$ на шаг без парадокса Левинталя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. От молекулярных замков к клеточному автомату и 3D-онтогенезу
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Геометрическая фрустрация кубооктаэдра, законы генетики на $\mathbb{Z}_4$ и архитектура трёх планетарных типов жизни
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Критические эксперименты и верификация биологического тома
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol6-biology/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_7" id="__nav_11_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 7. Вычислительная архитектура и обратимые регистры
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 7. Вычислительная архитектура и обратимые регистры
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Введение
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. От физического закона $g$ к архитектуре вычислителя: почему числа с плавающей запятой нарушают физику
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Побитовый паспорт элементарной ячейки $V_P$ и целочисленное кольцо $\mathbb{Z}_{512}[i]^2$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Обратимая схема второго порядка («лягушка») в модулярной арифметике $\mathbb{Z}_{512}[i]^2$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Аппаратная реализация: отличие от архитектуры фон Неймана и отображение на GPU/FPGA/ASIC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Критические тесты и верификация вычислительной архитектуры
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol7-compute/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_8" id="__nav_11_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 8. Прикладная механика кубооктаэдра и фазовые технологии
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 8. Прикладная механика кубооктаэдра и фазовые технологии
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Масштабная инвариантность кубооктаэдра $O_2$: что физически разрешено и что запрещено законами сохранения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Когерентное схлопывание импеданса барьера в 12-лучевом кубооктаэдре: решёточный синтез против теплового нагрева
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Квантовый фазовый храповик на доменной стенке и топологический аккумулятор $B_f = 512\,n_f$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Аналитические операторы химических реакций, седловая точка переходного состояния $|A^\ddagger|=128$, селективность Вудворда--Хоффмана и гетерогенный катализ на кубооктаэдре $O_2$
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Практическое применение тактовой скорости звена $c_0= \kappa(d)^{-1}c$, баллистическая передача энергии и информации без потерь и инкапсулированный автомат
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Генеративное материаловедение, куперовский возврат $2e$ на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Прикладная биоинженерия (*Bio-CAD*), сквозной компилятор ДНК и терапевтическое управление клеточной средой
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Обратимая вычислительная техника без теплового предела Ландауэра ($A_{13}$) и разрешение фундаментальных парадоксов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/ch12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Критические эксперименты и инженерные гейты верификации (серия CE-RD)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vol8-applied/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-lambda-solution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Решение проблемы космологической постоянной: \(\Lambda_{ M} \equiv 0\) и кривизна горизонта \(\Lambda_{\mathrm{bubble}}\)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-dark-matter-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрет частиц «тёмной материи» (\(D_{\mathrm{dark}} \equiv 0\)) и вакуумно-голономный ореол \(\Omega_{\mathrm{halo}}/\Omega_b = 16/3\)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-two-baths" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без \(k_{\mathrm{B}}\))
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:cosmo-two-epoch-bottleneck" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Двухкаскадная эволюция сида \(\mathrm{IV}=263\) через полупериодное горлышко \(\tau_{\mathrm{neck}} = N_{\mathrm{ring}}/2 = 256\) и природа ранних ядер JWST
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="ch:cosmo-horizon-dm-cmb">Структура космологического горизонта: <span class="arithmatex">\(\Lambda_{\mathrm{bubble}}\)</span>, отношение тёмного ореола к барионам <span class="arithmatex">\(\Omega_{\mathrm{DM}}/\Omega_b = 16/3\)</span> и тепловой спектр пузыря<a class="headerlink" href="#ch:cosmo-horizon-dm-cmb" title="Permanent link">&para;</a></h1>
+<h2 id="sec:cosmo-lambda-solution">Решение проблемы космологической постоянной: <span class="arithmatex">\(\Lambda_{ M} \equiv 0\)</span> и кривизна горизонта <span class="arithmatex">\(\Lambda_{\mathrm{bubble}}\)</span><a class="headerlink" href="#sec:cosmo-lambda-solution" title="Permanent link">&para;</a></h2>
+<p>В главе § тома «Построение» (§) установлено, что макроскопическая гравитация представляет собой упругую деформацию Редже <span class="arithmatex">\(\varepsilon_e = (\rho_e - \rho_{\mathrm{vac}})/\rho_{\mathrm{vac}}\)</span> длин связей относительно однородного кипящего фона <span class="arithmatex">\(A_5\)</span>. Отсюда вытекают два фундаментальных космологических следствия:</p>
+<ol>
+<li>
+<p><strong>Тождественное зануление вклада вакуумного океана (<span class="arithmatex">\(\Lambda_{ M} \equiv 0\)</span>):</strong> в однородном кипящем океане</p>
+<div class="arithmatex">\[
+\rho_e \equiv \rho_{\mathrm{vac}} \;\Longrightarrow\; \varepsilon_e \equiv 0 \;\Longrightarrow\; \delta_e \equiv 0 \;\Longrightarrow\; G_{\mu\nu} \equiv 0.
+\]</div>
+<p>Фоновая плотность энергии кипения <span class="arithmatex">\(\rho_{E,\mathrm{vac}} = 2z_{\min}^2 u_P\)</span> является точкой отсчёта ненапряжённой решётки и не искривляет макроскопическую метрику, что полностью устраняет ошибку в <span class="arithmatex">\(10^{122}\)</span> раз континуальной квантовой теории поля.</p>
+</li>
+<li>
+<p><strong>Горизонтная кривизна конечного каузального пузыря <span class="arithmatex">\(\Lambda_{\mathrm{bubble}}\)</span> и сферический фактор проектора <span class="arithmatex">\(\mathcal{B}\)</span>:</strong> на такте <span class="arithmatex">\(N_{\mathrm{today}} \approx 1{,}141\times 10^{61}\)</span> от момента нуклеации свет со скоростью <span class="arithmatex">\(c = \kappa c_0\)</span> прошёл конечный каузальный радиус <span class="arithmatex">\(R_H = \kappa N_{\mathrm{today}}\ell_P\)</span>. Неизотропный кубический потолок по <span class="arithmatex">\(|\square| = d/\kappa^2 = 6\)</span> квадратным граням даёт <span class="arithmatex">\(\Lambda_{\mathrm{raw}}\,\ell_P^2 = |\square|/N_{\mathrm{today}}^2 \approx 4{,}61\times 10^{-122}\)</span>. При переходе через макропроектор <span class="arithmatex">\(\mathcal{B}\)</span> от гранёного однотактового кубооктаэдра (полная площадь граней которого складывается из <span class="arithmatex">\(|\square|=6\)</span> квадратов площади <span class="arithmatex">\(a^2\)</span> и <span class="arithmatex">\(|\triangle|=8\)</span> правильных треугольников площади <span class="arithmatex">\(\frac{\sqrt{3}}{4}a^2\)</span>, то есть <span class="arithmatex">\(A_{\mathrm{cuboct}} = (6 + 2\sqrt{3})a^2 = 2(d+\sqrt{d})a^2\)</span>) к изотропной сфере горизонта радиуса <span class="arithmatex">\(R_{\mathrm{in}} = \kappa a = a/\sqrt{2}\)</span> (площадь <span class="arithmatex">\(A_{\mathrm{sphere}} = 4\pi R_{\mathrm{in}}^2 = 2\pi a^2\)</span>) действует точный геометрический коэффициент сферической проекции:</p>
+<div class="arithmatex">\[
+\eta_{\mathrm{surf}} = \frac{A_{\mathrm{sphere}}}{A_{\mathrm{cuboct}}} = \frac{2\pi a^2}{2(d+\sqrt{d})a^2} = \frac{\pi}{d + \sqrt{d}} = \frac{\pi}{3 + \sqrt{3}} \approx 0{,}6639,
+\]</div>
+<p>откуда наблюдаемая горизонтная кривизна пузыря в планковских единицах равна:</p>
+<p><a id="eq:cosmo-lambda-bubble"></a></p>
+<div class="arithmatex">\[
+\Lambda_{\mathrm{bubble}}\,\ell_P^2
+ = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2}
+ = \frac{3 - \sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2}
+ \approx 3{,}06\times 10^{-122} \tag{5}
+\]</div>
+<p>(наблюдаемое значение Planck 2018: <span class="arithmatex">\(\Lambda_{\mathrm{obs}}\,\ell_P^2 \approx (2{,}89 \pm 0{,}09)\times 10^{-122}\)</span>, <span class="arithmatex">\(E_n \approx 0{,}94 &lt; 2\)</span>).</p>
+</li>
+</ol>
+<h2 id="sec:cosmo-dark-matter-ratio">Запрет частиц «тёмной материи» (<span class="arithmatex">\(D_{\mathrm{dark}} \equiv 0\)</span>) и вакуумно-голономный ореол <span class="arithmatex">\(\Omega_{\mathrm{halo}}/\Omega_b = 16/3\)</span><a class="headerlink" href="#sec:cosmo-dark-matter-ratio" title="Permanent link">&para;</a></h2>
+<p>В астрофизических наблюдениях (плоские кривые вращения галактик <span class="arithmatex">\(v(r)\to\mathrm{const}\)</span>, гравитационное линзирование скоплений и акустические пики реликтового излучения Planck 2018) полная гравитационная деформация вокруг барионных скоплений систематически превышает ньютоновский вклад локализованных светящихся барионов в <span class="arithmatex">\(\Omega_{\mathrm{DM}}/\Omega_b = \Omega_c h^2 / \Omega_b h^2 = 0{,}1200 / 0{,}02237 \approx 5{,}364 \pm 0{,}06\)</span> раза. В континуальной космологии <span class="arithmatex">\(\Lambda\mathrm{CDM}\)</span> этот избыток приписывается гипотетическим калибровочно-стерильным частицам «тёмной материи» (WIMP, аксионам, скрытому сектору). На дискретном носителе, однозначно определяемом единственным корнем уравнения Каталана <span class="arithmatex">\(1+2^d=d^2 \iff d=3\)</span>, существование подобных частиц математически невозможно, а сам эффект гало и отношение <span class="arithmatex">\(16/3\)</span> выводятся как строгое целочисленное тождество:</p>
+<p><a id="thm:cosmo-no-dark-matter-and-halo-ratio"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 3.1 (Тождество <span class="arithmatex">\(D_{\mathrm{dark}}\equiv 0\)</span>, голономия гало и отношение <span class="arithmatex">\(16/3\)</span>)</p>
+<p>Пусть носитель фиксирован единственным решением уравнения Каталана <span class="arithmatex">\(d=3\)</span> (9-битное кольцо <span class="arithmatex">\(\mathbb{Z}_{512}\)</span>, кубооктаэдр <span class="arithmatex">\(O_2\)</span>, пол вакуума <span class="arithmatex">\(\mu_{\mathrm{vac}}=1\)</span>, потолок <span class="arithmatex">\(K_P=64\)</span>, <span class="arithmatex">\(\varepsilon=8192\)</span>). Тогда выполняются четыре точных свойства: <a id="prop:cosmo-dm-baryon-ratio"></a><a id="prop:cosmo-dm-baryon-ratio"></a>[]{#prop:cosmo-dm-baryon-ratio label="prop:cosmo-dm-baryon-ratio"}</p>
+<ol>
+<li>
+<p><strong>Тождество полноты 4-канальной ДКМ и отсутствие «тёмного остатка» (<span class="arithmatex">\(D_{\mathrm{dark}}\equiv 0\)</span>):</strong> в силу тождества чётной голономии <span class="arithmatex">\(C(d\varphi_{xy}) + |A_{xy}| = 128\)</span> (где <span class="arithmatex">\(A_{xy} = \mathrm{wrap}_{512}(\varphi_y - \varphi_x)\)</span>) для любых целочисленных амплитуд <span class="arithmatex">\(\mu_x,\mu_y\in\mathbb{Z}\)</span> и любых фаз гравитационный знаменатель преломления фазовых часов <span class="arithmatex">\(D(x) = \zeta_{\mathrm{real}}(x) + 128\,\mu_x^2 + 8192\)</span> раскладывается <em>тождественно и без остатка</em> на чисто барионный член и наблюдаемый в дисперсионном канале дефицит Бома <span class="arithmatex">\(\delta K_{xy} = \mu_x\mu_y|A_{xy}|\)</span>:</p>
+<p><a id="eq:cosmo-zero-dark-residual"></a></p>
+<div class="arithmatex">\[
+D(x) \;-\; \Bigl(\underbrace{8192 + 128\,\mu_x^2 + 128\,\mu_x\sum_{y\in x+O_2}\mu_y}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{y\in x+O_2}\mu_x\mu_y\,|A_{xy}|}_{\delta K(x)}\Bigr) \;\equiv\; 0. \tag{6}
+\]</div>
+<p>В 9-битном регистре Каталана <span class="arithmatex">\(\mathbb{Z}_{512}\)</span> не существует ни одного калибровочно-стерильного («тёмного») бита: остаток <span class="arithmatex">\(D_{\mathrm{dark}}(x) \equiv 0\)</span> на всех конфигурациях решётки.</p>
+</li>
+<li>
+<p><strong>Необходимость единичного пола вакуума <span class="arithmatex">\(A_5\)</span> (<span class="arithmatex">\(\mu_{\mathrm{vac}}=1\)</span>) и бесчастичная природа галактических гало:</strong> в гипотетическом классическом пустом вакууме (<span class="arithmatex">\(\mu_x=\mu_y=0\)</span>) знаменатель <span class="arithmatex">\(D(0,0,A) \equiv 8192\)</span> вообще не зависит от фазовой связности <span class="arithmatex">\(A_{xy}\)</span> (<span class="arithmatex">\(\delta K_{xy}\equiv 0\)</span>). Напротив, на доказанном в теореме единичном полу вакуума (<span class="arithmatex">\(\mu_x=\mu_y=\mu_{\mathrm{vac}}=1\)</span>, отсутствие барионного вещества) знаменатель импеданса равен:</p>
+<p><a id="eq:cosmo-vacuum-halo-impedance"></a></p>
+<div class="arithmatex">\[
+D_{\mathrm{vac}}(x) \;=\; 9856 \;-\; \sum_{y\in x+O_2} |A_{xy}|,
+ \qquad
+ D_{\mathrm{vac}}(x) \ne 9856 \;\Longleftrightarrow\; \sum_{y\in x+O_2} |A_{xy}| &gt; 0. \tag{7}
+\]</div>
+<p>Таким образом, любое гравитационное линзирование и центростремительное преломление <span class="arithmatex">\(\Delta_t A_e = (d_0\Phi)_e\)</span> в безбарионном ореоле галактик (<span class="arithmatex">\(\mu=1\)</span>) порождается не «облаком тёмных частиц», а чисто фазовым натяжением <span class="arithmatex">\(|A_{xy}| &gt; 0\)</span> единичного вакуумного пола <span class="arithmatex">\(A_5\)</span> вокруг барионного вихревого ядра (на пороге дискретности <span class="arithmatex">\(|A_{xy}|=41\)</span> тик дающим <span class="arithmatex">\(D_{\mathrm{vac}}=9364\)</span> и выход кривых вращения на плато <span class="arithmatex">\(v^2(r)=\mathrm{const}\)</span>, а при столкновении скоплений типа Bullet Cluster проходящим сквозь заторможенный потолком <span class="arithmatex">\(A_7/A_{16}\)</span> горячий газ <span class="arithmatex">\(\mu&gt;1\)</span> вместе с вихревыми ядрами галактик).</p>
+</li>
+<li>
+<p><strong>Точное отношение ёмкости кубооктаэдрального ореола к <span class="arithmatex">\(3\mathrm{D}\)</span>-ядру Вороного <span class="arithmatex">\(\Omega_{\mathrm{halo}}/\Omega_b = 16/3\)</span> из одного корня <span class="arithmatex">\(d=3\)</span>:</strong> целочисленная голономная ёмкость 12-лучевого кубооктаэдрального ореола деформации равна <span class="arithmatex">\(W_{\mathrm{halo}} = 2\,|\triangle(3)|\,Q_\square(3) = 2\cdot 2^3\cdot 128 = 2048\)</span> (чему в геометрической мере при ребре <span class="arithmatex">\(a=\ell_P\)</span> отвечает объём кубооктаэдра <span class="arithmatex">\(V_{\mathrm{cuboct}} = \frac{8\sqrt{2}}{3}a^3 = \frac{2 N_{\mathrm{hier}}}{d}\kappa a^3\)</span>), тогда как ёмкость локализованного <span class="arithmatex">\(3\mathrm{D}\)</span>-ядра Вороного равна <span class="arithmatex">\(W_{\mathrm{core}} = d\,Q_\square(3) = 3\cdot 128 = 384\)</span> (объём ячейки Вигнера–Зейтца <span class="arithmatex">\(dV_{\mathrm{Voronoi}} = a^3/\sqrt{2} = \kappa a^3\)</span>). Их отношение есть точная несократимая константа корня <span class="arithmatex">\(d=3\)</span>:</p>
+<p><a id="eq:cosmo-dm-baryon-16-over-3"></a></p>
+<div class="arithmatex">\[
+\frac{\Omega_{\mathrm{DM}}}{\Omega_b}
+ = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}}
+ = \frac{2048}{384}
+ = \frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}
+ = \frac{2\, N_{\mathrm{hier}} }{d}
+ = \frac{16}{3} \approx 5{,}3333 \tag{8}
+\]</div>
+<p>(Planck 2018: <span class="arithmatex">\(5{,}364 \pm 0{,}06\)</span>, отклонение 0,58%), а отношение полной гравитационной деформации (ядро <span class="arithmatex">\(+\)</span> ореол) к барионной равно <span class="arithmatex">\((W_{\mathrm{halo}}+W_{\mathrm{core}})/W_{\mathrm{core}} = 2432/384 = (2 N_{\mathrm{hier}} + d)/d = 19/3 \approx 6{,}333\)</span> (Planck 2018: 6,364, откл. 0,48%).</p>
+</li>
+<li>
+<p><strong>Точный нулевой прогноз для детекторов частиц тёмной материи (<span class="arithmatex">\(N_{\mathrm{DM\text{-}particles}} \equiv 0\)</span>):</strong> поскольку в ореоле галактик <span class="arithmatex">\(\mu = \mu_{\mathrm{vac}} = 1\)</span> и <span class="arithmatex">\(D_{\mathrm{dark}} \equiv 0\)</span>, в природе не существует корпускулярных носителей тёмной материи (<span class="arithmatex">\(\mu &gt; 1\)</span>, <span class="arithmatex">\(\delta K_{xy} = 0\)</span>), способных вызывать ядерную или электронную отдачу в подземных, коллайдерных и аксионных детекторах; прямое детектирование гало возможно исключительно через фазово-голономный канал в эффекте Ааронова–Бома <span class="arithmatex">\(\delta K_{\mathrm{vac}} = |A_{xy}| = 9856 - D_{\mathrm{vac}}\)</span>.</p>
+</li>
+</ol>
+</div>
+<h2 id="sec:cosmo-two-baths">Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без <span class="arithmatex">\(k_{\mathrm{B}}\)</span>)<a class="headerlink" href="#sec:cosmo-two-baths" title="Permanent link">&para;</a></h2>
+<p>Разделение уровней <span class="arithmatex">\(M\)</span> и <span class="arithmatex">\(T\)</span> устраняет смешение микроскопического кипения носителя с макроскопическим фотонным фоном пузыря и позволяет вычислить тепловой квант реликтового излучения непосредственно в безразмерной энергетической шкале лестницы (где постоянная Больцмана <span class="arithmatex">\(k_{\mathrm{B}}\)</span> выступает исключительно коэффициентом перевода энергетических единиц в градусы Кельвина на приборном слое <span class="arithmatex">\(T\)</span>):</p>
+<ul>
+<li>
+<p><strong>Микроскопический тепловой квант кипящего пола <span class="arithmatex">\(A_5\)</span> в шкале ДКМ (<span class="arithmatex">\(\Theta_{ M,\mathrm{vac}}/E_0\)</span> без <span class="arithmatex">\(\pi\)</span>):</strong> при минимальном кванте амплитуды <span class="arithmatex">\(z_{\min} = a_Q = 2^{-\mathrm{frac\_bits}}\)</span> на каждой из <span class="arithmatex">\(d-1\)</span> компонент спинора фоновая плотность энергии океана равна <span class="arithmatex">\(\rho_{E,\mathrm{vac}} = (d-1)a_Q^2 u_P = \frac{1}{d_{\mathrm{in}}(\square)\, N_{\mathrm{ring}}}\,u_P\)</span>. Поскольку тактовый квант носителя равен <span class="arithmatex">\(E_0 = s_0/\Delta t = \kappa E_P\)</span> (<span class="arithmatex">\(E_P^{d_{\mathrm{in}}(\square)} = d_{\mathrm{in}}(\square)\,E_0^{d_{\mathrm{in}}(\square)}\)</span>), в естественной шкале <span class="arithmatex">\(E_0\)</span> множитель <span class="arithmatex">\(d_{\mathrm{in}}(\square)\)</span> сокращается нацело, давая чисто алгебраический инвариант кольца без <span class="arithmatex">\(\pi\)</span>:</p>
+<div class="arithmatex">\[
+\frac{\rho_{E,\mathrm{vac}}}{E_0^{d_{\mathrm{in}}(\square)}/( \hbar c)^d} = \frac{1}{ N_{\mathrm{ring}} }
+ \quad\Longrightarrow\quad
+ \frac{\Theta_{ M ,\mathrm{vac}}}{E_0} =  N_{\mathrm{ring}} ^{-1/d_{\mathrm{in}}(\square)} \approx 0{,}2102
+\]</div>
+<p>(круговой множитель <span class="arithmatex">\(\pi^2\)</span> возникает только при переходе к континуальному интегралу закона Стефана–Больцмана на <span class="arithmatex">\(T\)</span>, где <span class="arithmatex">\(T_{ M,\mathrm{bath}} \sim 10^{31}\ \mathrm{К}\)</span>). Эта энергия удерживается на собственной частоте носителя <span class="arithmatex">\(\nu_0 = 1/\Delta t\)</span> на границе зоны Бриллюэна.</p>
+</li>
+<li>
+<p><strong>Естественный тепловой квант рекомбинации (<span class="arithmatex">\(\Theta_{\mathrm{rec}}\)</span>) и современного реликтового фона (<span class="arithmatex">\(\Theta_{\mathrm{CMB}}\)</span>):</strong> длинноволновый бозевский газ свободных фотонов (<span class="arithmatex">\(n=0\)</span>, <span class="arithmatex">\(\omega = c|\mathbf{k}| \ll \omega_{\max}\)</span>) отделяется от барионной плазмы на такте рекомбинации <span class="arithmatex">\(N_{\mathrm{CMB}}\)</span> и остывает при расширении каузального фронта пузыря до современного такта <span class="arithmatex">\(N_{\mathrm{today}}\)</span>.</p>
+</li>
+</ul>
+<p><a id="thm:cosmo-cmb-natural-scale"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 3.2 (Алгебраический вывод квантов <span class="arithmatex">\(\Theta_{\mathrm{rec}}\)</span> и <span class="arithmatex">\(\Theta_{\mathrm{CMB}}\)</span>)</p>
+<p>В естественной энергетической шкале ДКМ <span class="arithmatex">\(T_{P, M} := E_0 = s_0/\Delta t\)</span> (без переводного коэффициента <span class="arithmatex">\(k_{\mathrm{B}}\)</span>, без <span class="arithmatex">\(\pi\)</span> и без голых численных констант) тепловой квант отцепления фотонов при рекомбинации водорода <span class="arithmatex">\(\Theta_{\mathrm{rec}}\)</span> и современный тепловой квант реликтового излучения <span class="arithmatex">\(\Theta_{\mathrm{CMB}}\)</span> однозначно определяются комбинаторикой кубооктаэдра и постоянной тонкой структуры <span class="arithmatex">\(\alpha_{\mathrm{fs}}\)</span>:</p>
+<ol>
+<li>
+<p><strong>Алгебраический порог отцепления Лайман-<span class="arithmatex">\(\alpha\)</span> и квант рекомбинации <span class="arithmatex">\(\Theta_{\mathrm{rec}}\)</span>:</strong> энергия главного дипольного перехода водорода равна <span class="arithmatex">\(E_{\mathrm{Ly}\alpha} = \frac{d}{d_{\mathrm{in}}(\square)}\,E_{\mathrm{Ry}}\)</span>, где <span class="arithmatex">\(E_{\mathrm{Ry}} = \frac{\alpha_{\mathrm{fs}}^{d-1}}{d-1}\,m_e c^2\)</span>. На дискретном носителе отцепление фотонной бани от нейтрального водорода наступает тогда, когда квант Лайман-<span class="arithmatex">\(\alpha\)</span> распределяется по <span class="arithmatex">\(d_{\mathrm{out}}(E)\, N_{\mathrm{hier}}\)</span> внешним иерархическим рёберным каналам кубооктаэдра (<span class="arithmatex">\(E=(2,5,5)\)</span>, <span class="arithmatex">\(d_{\mathrm{out}}(E)=5\)</span>):</p>
+<p><a id="eq:cosmo-theta-rec-natural"></a></p>
+<div class="arithmatex">\[
+\frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ly}\alpha}}
+ = \frac{1}{d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} }
+ \quad\Longleftrightarrow\quad
+ \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}}
+ = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} }
+ \approx 0{,}01875 \tag{9}
+\]</div>
+<p>(в континуальном описании Саха на <span class="arithmatex">\(T\)</span> тому же отношению отвечает логарифм барион-фотонного отношения <span class="arithmatex">\(\bigl[\frac{d_{\mathrm{out}}(E)}{d-1}\ln(1/\eta_B)\bigr]^{-1} \approx 0{,}018857\)</span> при <span class="arithmatex">\(\eta_B = \frac{45}{208}\alpha_{\mathrm{fs}}^4\)</span>, сходящийся с алгебраическим отношением ДКМ <a href="#eq:cosmo-theta-rec-natural">(9)</a> с точностью 0,57%). При переводе в шкалу Кельвина на приборном слое <span class="arithmatex">\(T\)</span> через <span class="arithmatex">\(T_{\mathrm{Ry}} = E_{\mathrm{Ry}}/k_{\mathrm{B}}\)</span> алгебраическая формула <a href="#eq:cosmo-theta-rec-natural">(9)</a> даёт <span class="arithmatex">\(T_{\mathrm{rec}}^{\mathrm{alg}} = 2960{,}39\ \mathrm{К}\)</span>, а логарифмическая проекция Саха — <span class="arithmatex">\(T_{\mathrm{rec}} = 2977{,}35\ \mathrm{К}\)</span> (наблюдение Planck 2018: <span class="arithmatex">\(T_* = 2972{,}98\ \mathrm{К}\)</span>, отклонение 0,42% и 0,15%).</p>
+</li>
+<li>
+<p><strong>Коэффициент космологического остывания <span class="arithmatex">\(1 + z_{\mathrm{CMB}}\)</span> и современный квант <span class="arithmatex">\(\Theta_{\mathrm{CMB}}\)</span>:</strong> при расширении пузыря от такта <span class="arithmatex">\(N_{\mathrm{CMB}}\)</span> до такта <span class="arithmatex">\(N_{\mathrm{today}}\)</span> в размерности <span class="arithmatex">\(d\)</span> тактовый фактор растяжения совпадает с отношением ступеней башни <span class="arithmatex">\(N_{\mathrm{hier}}\)</span> к <span class="arithmatex">\(\alpha_{\mathrm{fs}}\)</span>:</p>
+<p><a id="eq:cosmo-redshift-dilation"></a></p>
+<div class="arithmatex">\[
+1 + z_{\mathrm{CMB}}
+ = \left(\frac{N_{\mathrm{today}}}{N_{\mathrm{CMB}}}\right)^{(d-1)/d}
+ \approx 1095{,}95
+ \;\longleftrightarrow\;
+ \frac{ N_{\mathrm{hier}} }{\alpha_{\mathrm{fs}}}
+ \approx 1096{,}29 \tag{10}
+\]</div>
+<p>(совпадение с точностью 0,031%; наблюдение Planck 2018: <span class="arithmatex">\(1 + z_* = 1090{,}80 \pm 0{,}21\)</span>). Отсюда современный тепловой квант реликтового излучения в единицах <span class="arithmatex">\(E_{\mathrm{Ry}}\)</span>, <span class="arithmatex">\(m_e c^2\)</span> и сверхтонкого кванта водорода <span class="arithmatex">\(E_{\mathrm{HI}}\)</span> равен:</p>
+<p><a id="eq:cosmo-theta-cmb-natural"></a></p>
+<div class="arithmatex">\[
+\begin{aligned}
+ \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{Ry}}}
+ &amp;= \frac{d\,\alpha_{\mathrm{fs}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d-1}},\\
+ \frac{\Theta_{\mathrm{CMB}}}{m_e c^2}
+ &amp;= \frac{d\,\alpha_{\mathrm{fs}}^{d}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d-1}},
+ \qquad
+ \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{HI}}}
+ \approx d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} .
+ \end{aligned} \tag{11}
+\]</div>
+</li>
+<li>
+<p><strong>Запись в собственной единице такта носителя <span class="arithmatex">\(T_{P, M} := E_0 = s_0/\Delta t\)</span> через чисто геометрический инвариант <span class="arithmatex">\(r_{\mathrm{disc}} = \Delta\varphi_{\mathrm{disc}}/ N_{\mathrm{ring}}\)</span> (без <span class="arithmatex">\(\pi\)</span> и без <span class="arithmatex">\(\ln 2\)</span>):</strong> все целочисленные параметры регистра ячейки задаются непосредственно комбинаторикой граней и каналов однотактового кубооктаэдра (<span class="arithmatex">\(|\square|=2d=6\)</span>, <span class="arithmatex">\(|\triangle|=2^d=8\)</span>, <span class="arithmatex">\(|\mathrm{N12}|=12\)</span>, <span class="arithmatex">\(N_\varphi=1+|\mathrm{N12}|=13\)</span>, <span class="arithmatex">\(d_{\mathrm{in}}(\square)=d+1=4\)</span>, <span class="arithmatex">\(d_{\mathrm{out}}(E)=5\)</span>):</p>
+<div class="arithmatex">\[
+\begin{aligned}
+ \mathrm{frac\_bits} &amp;= |\square| = 6, &amp;
+  N_{\mathrm{hier}} &amp;= |\triangle| = 8,\\
+ \mathrm{mod\_bits} &amp;= 1 + |\triangle| = d^2 = 9, &amp;
+  N_{\mathrm{ring}} &amp;= |\triangle|^d = 2^{1+|\triangle|} = 512,
+ \end{aligned}
+\]</div>
+<p>а порог дискретности <span class="arithmatex">\(\Delta\varphi_{\mathrm{disc}} = 41\)</span> определяется четырьмя тождественно совпадающими геометрическими соотношениями без участия <span class="arithmatex">\(\pi\)</span>:</p>
+<p><a id="eq:cosmo-rdisc-geometric"></a></p>
+<div class="arithmatex">\[
+\begin{aligned}
+ \Delta\varphi_{\mathrm{disc}}
+ &amp;= 1 + d_{\mathrm{out}}(E)\,|\triangle|
+ = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2
+ = N_{\mathrm{shell}}(2) - 1
+ = \frac{ N_{\mathrm{ring}} + N_\varphi + |\triangle|}{N_\varphi}
+ = 41,\\
+ r_{\mathrm{disc}}
+ &amp;= \frac{\Delta\varphi_{\mathrm{disc}}}{ N_{\mathrm{ring}} }
+ = \frac{1 + d_{\mathrm{out}}(E)\,|\triangle|}{|\triangle|^d}
+ = \frac{41}{512} \approx 0{,}0800781
+ \end{aligned} \tag{12}
+\]</div>
+<p>(тогда как континуальная величина <span class="arithmatex">\(1/(4\pi) \approx 0{,}0795775\)</span>, отличающаяся на фиксированный сдвиг +0,63%, представляет собой лишь длинноволновое приближение <span class="arithmatex">\(r_{\mathrm{disc}}\)</span> при сферическом усреднении на <span class="arithmatex">\(T\)</span>). Подстановка <span class="arithmatex">\(r_{\mathrm{disc}}\)</span> (<span class="arithmatex">\(v/E_0 = \alpha_{\mathrm{fs}}^{ N_{\mathrm{hier}}}/\sqrt{r_{\mathrm{disc}}}\)</span>, <span class="arithmatex">\(\lambda_H = 1/ N_{\mathrm{hier}} +  N_{\mathrm{hier}} r_{\mathrm{disc}}\alpha_{\mathrm{fs}}\)</span>, <span class="arithmatex">\(m_H/E_0 = \sqrt{(d-1)\lambda_H}\,v/E_0\)</span> и <span class="arithmatex">\(E_{\mathrm{Ry}}/E_0 = \frac{\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)N_\varphi}\sqrt{(d-1)\lambda_H/r_{\mathrm{disc}}}\)</span>) выражает оба космологических тепловых кванта через точные структурные показатели <span class="arithmatex">\(|\mathrm{N12}|\)</span> и <span class="arithmatex">\(N_\varphi = |\mathrm{N12}| + 1\)</span>:</p>
+<p><a id="eq:cosmo-theta-cmb-in-e0"></a></p>
+<div class="arithmatex">\[
+\begin{aligned}
+ \frac{\Theta_{\mathrm{rec}}}{E_0}
+ &amp;= \frac{d\,\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} \,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+ \approx 2{,}959\times 10^{-29},\\
+ \frac{\Theta_{\mathrm{CMB}}}{E_0}
+ &amp;= \frac{d\,\alpha_{\mathrm{fs}}^{N_\varphi}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\, N_{\mathrm{hier}} ^{d}\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+ \approx 2{,}699\times 10^{-32}.
+ \end{aligned} \tag{13}
+\]</div>
+<p>На приборном слое <span class="arithmatex">\(T\)</span> эти соотношения дают <span class="arithmatex">\(T_{\mathrm{CMB}}^{\mathrm{alg}} = 2{,}7004\ \mathrm{К}\)</span> и <span class="arithmatex">\(T_{\mathrm{CMB}}^{\mathrm{Saha}} = 2{,}7158\ \mathrm{К}\)</span> (эталон COBE/FIRAS: <span class="arithmatex">\(2{,}72548 \pm 0{,}00057\ \mathrm{К}\)</span>, отклонение <span class="arithmatex">\(0{,}35\%\text{--}0{,}92\%\)</span>).</p>
+</li>
+</ol>
+</div>
+<p><a id="lem:cosmo-five-splitting-primes-zi"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Лемма 3.1 (Пятёрка простых чисел <span class="arithmatex">\(\{5, 13, 41, 97, 137\}\)</span> как нормы в <span class="arithmatex">\(\mathbb{Z}[i]\)</span>)</p>
+<p>Поскольку спинорный регистр носителя <span class="arithmatex">\(M\)</span> построен над кольцом гауссовых целых чисел <span class="arithmatex">\(\mathbb{Z}[i]\)</span> (<span class="arithmatex">\(\mathbb{Z}_{ N_{\mathrm{ring}}}[i]^2\)</span>), фундаментальные простые инварианты кубооктаэдра разделяются по закону взаимности по теореме Ферма–Эйлера: инертные простые вида <span class="arithmatex">\(q \equiv 3 \pmod{d_{\mathrm{in}}(\square)}\)</span> (<span class="arithmatex">\(d = d_{\mathrm{in}}(\triangle) = 3\)</span>, <span class="arithmatex">\(d_{\mathrm{out}}(V) = d_{\mathrm{soft}} = 7\)</span>, <span class="arithmatex">\(|\mathrm{N12}| - 1 = 11\)</span>) сохраняют простоту в <span class="arithmatex">\(\mathbb{Z}[i]\)</span>, тогда как пятёрка ключевых простых знаменателей и порогов лестницы</p>
+<div class="arithmatex">\[
+\bigl\{d_{\mathrm{out}}(E),\; N_\varphi,\; \Delta\varphi_{\mathrm{disc}},\; \hat M,\; \alpha_{\mathrm{geom}}^{-1}\bigr\}
+ = \bigl\{5,\; 13,\; 41,\; 97,\; 137\bigr\} \subset \mathbb{Z}
+\]</div>
+<p>состоит из рациональных простых вида <span class="arithmatex">\(p \equiv 1 \pmod{d_{\mathrm{in}}(\square)}\)</span>, каждое из которых расщепляется в <span class="arithmatex">\(\mathbb{Z}[i]\)</span> в произведение пары сопряжённых гауссовых простых <span class="arithmatex">\(p = \pi_p\bar\pi_p = N_{\mathbb{Z}[i]/\mathbb{Z}}(\pi_p)\)</span>, порождённых внутренними степенями четырёх каналов кубооктаэдра <span class="arithmatex">\(d_{\mathrm{in}}(V,E,\triangle,\square) = (1,2,3,4)\)</span>:</p>
+<p><a id="eq:cosmo-five-splitting-primes-zi"></a></p>
+<div class="arithmatex">\[
+\begin{aligned}
+ d_{\mathrm{out}}(E) &amp;= 5 = (1+2i)(1-2i) = d_{\mathrm{in}}(V)^2 + d_{\mathrm{in}}(E)^2,\\
+ N_\varphi &amp;= 13 = (2+3i)(2-3i) = d_{\mathrm{in}}(E)^2 + d_{\mathrm{in}}(\triangle)^2,\\
+ \Delta\varphi_{\mathrm{disc}} &amp;= 41 = (4+5i)(4-5i) = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2,\\
+ \hat M &amp;= 97 = (4+9i)(4-9i) = d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}^2,\\
+ \alpha_{\mathrm{geom}}^{-1} &amp;= 137 = (4+11i)(4-11i) = d_{\mathrm{in}}(\square)^2 + \bigl(|\mathrm{N12}| - 1\bigr)^2.
+\end{aligned} \tag{14}
+\]</div>
+<p>При этом два способа умножения первых двух гауссовых простых <span class="arithmatex">\(\pi_5 = 1 + 2i\)</span> и <span class="arithmatex">\(\pi_{13} = 2 \pm 3i\)</span> в <span class="arithmatex">\(\mathbb{Z}[i]\)</span> (<span class="arithmatex">\(\pi_5\pi_{13} = -4 + 7i\)</span> и <span class="arithmatex">\(\pi_5\bar\pi_{13} = 8 + i\)</span>) тождественно связывают знаменатель рекомбинации <span class="arithmatex">\(d_{\mathrm{out}}(E)\,N_\varphi = 65\)</span> с внешним вершинным каналом <span class="arithmatex">\(d_{\mathrm{out}}(V) = 7\)</span> и высотой башни <span class="arithmatex">\(N_{\mathrm{hier}} = |\triangle| = 8\)</span>:</p>
+<p><a id="eq:cosmo-brahmagupta-65"></a></p>
+<div class="arithmatex">\[
+d_{\mathrm{out}}(E)\,N_\varphi
+ = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(V)^2
+ =  N_{\mathrm{hier}} ^2 + d_{\mathrm{in}}(V)^2
+ = 65. \tag{15}
+\]</div>
+</div>
+<h2 id="sec:cosmo-two-epoch-bottleneck">Двухкаскадная эволюция сида <span class="arithmatex">\(\mathrm{IV}=263\)</span> через полупериодное горлышко <span class="arithmatex">\(\tau_{\mathrm{neck}} =  N_{\mathrm{ring}}/2 = 256\)</span> и природа ранних ядер JWST<a class="headerlink" href="#sec:cosmo-two-epoch-bottleneck" title="Permanent link">&para;</a></h2>
+<p>Длинный побитово-точный прогон канонического 9-битного сида <span class="arithmatex">\(\mathrm{IV} = 263\)</span> на трёхмерной решётке ГЦК (при фиксированном фазовом классе центра <span class="arithmatex">\(\mathrm{center\_class} = 11\)</span> траектория вплоть до <span class="arithmatex">\(\tau = 512\)</span> идентична на кубах <span class="arithmatex">\(36^3\)</span>, <span class="arithmatex">\(48^3\)</span>, <span class="arithmatex">\(54^3\)</span> и <span class="arithmatex">\(60^3\)</span> за счёт гашения подпороговой периферии затвором Гейзенберга <span class="arithmatex">\(\Delta\varphi_{\mathrm{disc}} = 41\)</span>) выявляет двухкаскадную структуру рождения материи и излучения (CE-C-04):</p>
+<ol>
+<li>
+<p><strong>Первичный фотонный шар на внутреннем горлышке <span class="arithmatex">\(\tau_1 =  N_{\mathrm{hier}} = 8\)</span>:</strong> на такте <span class="arithmatex">\(\tau = 8\)</span> число барионных вихрей обращается в ноль (<span class="arithmatex">\(b_{\mathrm{hits}} = 0\)</span>), тогда как надпороговое фазовое поле содержит 1307 фотонных пороговых квантов (<span class="arithmatex">\(n_E = \lfloor|\Phi|/41\rfloor \ge 1\)</span>) при максимальном контрасте плотности <span class="arithmatex">\(\rho_{\max}/\langle\rho\rangle = 256{,}8\)</span>. Из этого первичного фотонного шара на тактах <span class="arithmatex">\(\tau = 16\ldots 64\)</span> конденсируется первая волна из <span class="arithmatex">\(b_{\mathrm{hits}} = 6\)</span> единичных барионных вихрей (<span class="arithmatex">\(w_{\max} = 1\)</span>).</p>
+</li>
+<li>
+<p><strong>Полупериодное горлышко отцепления <span class="arithmatex">\(\tau_{\mathrm{neck}} =  N_{\mathrm{ring}}/2 = 256\)</span> (срез реликтового излучения и одиночного зерна):</strong> к полупериоду фазового кольца <span class="arithmatex">\(\tau = 256\)</span> пять из шести вихрей первой волны сбрасывают фазу в излучение. Каузальный пузырь (1047 активных ячеек радиуса <span class="arithmatex">\(R_{\mathrm{causal}} \approx 9{,}06\)</span>) заполняется однородной фотонной баней из 2733 пороговых квантов (с отделившимся внешним фотонным гало из 65 квантов в безбарионной оболочке <span class="arithmatex">\(r \in [8, 14)\)</span> и стабильностью средней плотности <span class="arithmatex">\(\Delta\langle\rho\rangle/\langle\rho\rangle &lt; 0{,}2\%\)</span>). Посреди этой фотонной бани выживает ровно один локализованный барионный реликт (<span class="arithmatex">\(b_{\mathrm{hits}} = 1\)</span>, <span class="arithmatex">\(w = -1\)</span>) со смещением <span class="arithmatex">\(\Delta\mathbf{x}_{\mathrm{relic}} = (-2, -3, +2)\)</span> от центра пузыря (<span class="arithmatex">\(r = \sqrt{17} \approx 4{,}12\)</span>).</p>
+</li>
+<li>
+<p><strong>Рождение трёхквантового ядра (<span class="arithmatex">\(w_{\max} = 3 = d\)</span>) на соседнем ребре ГЦК во Второй Эпохе и следствие для JWST:</strong> после прохождения горлышка <span class="arithmatex">\(\tau_{\mathrm{neck}} = 256\)</span> выживший реликтовый узел служит готовым центром конденсации для окружающей фотонной бани. На такте <span class="arithmatex">\(\tau = 336\)</span> буквально в одном шаге ближайшего соседа решётки <span class="arithmatex">\(N_{12}\)</span> от реликтового зерна — в узле со смещением <span class="arithmatex">\((-1, -3, +3) = \Delta\mathbf{x}_{\mathrm{relic}} + (+1, 0, +1)\)</span> — формируется тяжёлое трёхквантовое ядро с индексом намотки <span class="arithmatex">\(|w| = 3 = d\)</span> (и парное двухквантовое ядро <span class="arithmatex">\(|w| = 2\)</span> на втором соседнем ребре <span class="arithmatex">\(\Delta\mathbf{x}_{\mathrm{relic}} + (-1, +1, 0)\)</span>), после чего на такте <span class="arithmatex">\(\tau = 352\)</span> вспыхивает кластер из <span class="arithmatex">\(b_{\mathrm{hits}} = 8 =  N_{\mathrm{hier}}\)</span> барионных узлов. В макроскопической космологии это объясняет одновременное выполнение трёх наблюдаемых фактов:</p>
+<ol>
+<li>
+<p>отсутствие крупномасштабных анизотропных колец в карте Planck CMB (поскольку к моменту <span class="arithmatex">\(\tau_{\mathrm{neck}}\)</span> фотонная баня полностью термализована с вариацией <span class="arithmatex">\(&lt; 0{,}2\%\)</span>);</p>
+</li>
+<li>
+<p>раннее появление зрелых массивных ядер и галактик, регистрируемых телескопом JWST на <span class="arithmatex">\(z \sim 10\text{--}15\)</span> (поскольку конденсация Второй Эпохи идёт непосредственно на соседних рёбрах <span class="arithmatex">\(N_{12}\)</span> вокруг выживших с Первой Эпохи точечных топологических зёрен);</p>
+</li>
+<li>
+<p>различие между видимым возрастом разлёта текущей барионной волны после горлышка (<span class="arithmatex">\(\tau_{\mathrm{wave}} = \tau - \tau_{\mathrm{neck}} \leftrightarrow 13{,}77\text{--}13{,}79\ \mathrm{млрд\ лет}\)</span>) и полным двухэпоховым каузальным возрастом пузыря от момента нуклеации сида <span class="arithmatex">\(\mathrm{IV}=263\)</span>:</p>
+<div class="arithmatex">\[
+\tau_{\mathrm{total}} \;=\; \tau_{\mathrm{neck}} + \tau_{\mathrm{wave}} \;=\; \left(\frac{c_0}{c}\right)^2\tau_{\mathrm{wave}} \;\sim\; 26\text{--}27{,}54\ \mathrm{млрд\ лет},
+\]</div>
+<p>что естественным образом снимает космологический парадокс реликтовых малометалличных звёзд гало старше <span class="arithmatex">\(13{,}8\ \mathrm{млрд\ лет}\)</span> (таких как субгигант «Мафусаил» <code>HD 140283</code> с измеренным по параллаксу возрастом <span class="arithmatex">\(14{,}46 \pm 0{,}8\ \mathrm{млрд\ лет}\)</span>), чьи ядра зародились на зёрнах Первой Эпохи до прохождения горлышка <span class="arithmatex">\(\tau_{\mathrm{neck}} = 256\)</span>.</p>
+</li>
+</ol>
+</li>
+<li>
+<p><strong>Первичный нуклеосинтез (BBN: массовая доля гелия-4 <span class="arithmatex">\(Y_p\)</span> и отношение <span class="arithmatex">\(n_{\mathrm{D}}/n_{\mathrm{H}}\)</span>) и перепись намоток <span class="arithmatex">\(|w|\in\{1,2,3\}\)</span> во Второй Эпохе:</strong> на пороге замораживания слабых переходов отношение числа нейтронов к протонам равно <span class="arithmatex">\(n/p = 1/d_{\mathrm{soft}} = 1/d_{\mathrm{out}}(V)\)</span> (один канал из <span class="arithmatex">\(d_{\mathrm{soft}} =  N_{\mathrm{hier}} - 1 = 7\)</span> вершинных каналов), откуда древесная массовая доля первичного гелия-4 составляет <span class="arithmatex">\(Y_p^{(0)} = \frac{(d-1)(n/p)}{1 + n/p} = \frac{d-1}{ N_{\mathrm{hier}}} = \frac{1}{d_{\mathrm{in}}(\square)} = 0{,}25\)</span>, а с учётом распада свободных нейтронов на шве кластера <span class="arithmatex">\(d_{\mathrm{in}}(\square)N_\varphi\)</span> и квадратичного ветвления по <span class="arithmatex">\(d_{\mathrm{out}}(E)=5\)</span> внешним рёберным каналам:</p>
+<p><a id="eq:cosmo-bbn-yp-dh"></a></p>
+<div class="arithmatex">\[
+Y_p = \frac{1}{d_{\mathrm{in}}(\square)}\!\left(1 - \frac{1}{d_{\mathrm{in}}(\square)\,N_\varphi}\right) \approx 0{,}24519,
+ \qquad
+ \frac{n_{\mathrm{D}}}{n_{\mathrm{H}}} = \frac{d_{\mathrm{out}}(E)^{d-1}}{d_{\mathrm{in}}(\square)\,N_\varphi}\,\alpha_{\mathrm{fs}}^{d-1} \approx 2{,}560\times 10^{-5} \tag{16}
+\]</div>
+<p>(наблюдения PDG / Planck 2018: <span class="arithmatex">\(Y_p = 0{,}245 \pm 0{,}003\)</span>, откл. 0,08%; <span class="arithmatex">\(n_{\mathrm{D}}/n_{\mathrm{H}} = (2{,}547 \pm 0{,}025)\times 10^{-5}\)</span>, откл. 0,52%). Прямой подсчёт вихревых узлов по индексам намотки <span class="arithmatex">\(|w|\in\{1,2,3\}\)</span> во Второй Эпохе прогона <span class="arithmatex">\(\mathrm{IV}=263\)</span> (<span class="arithmatex">\(\tau = 272\ldots 512\)</span> с шагом <span class="arithmatex">\((d-1) N_{\mathrm{hier}} = 16\)</span>) фиксирует 61 одноквантовый узел <span class="arithmatex">\(|w|=1\)</span>, 11 двухквантовых узлов <span class="arithmatex">\(|w|=2\)</span> и 1 трёхквантовый узел <span class="arithmatex">\(|w|=d\)</span>. На этой конечной выборке доля суммарной массы намотки <span class="arithmatex">\(\sum |w|\,N_{|w|}\)</span>, приходящаяся на двухквантовый гелиевый канал <span class="arithmatex">\(|w|=2\)</span>, равна <span class="arithmatex">\(22/86 \approx 0{,}2558\)</span>, что совпадает с древесным порогом <span class="arithmatex">\(1/d_{\mathrm{in}}(\square) = 0{,}2500\)</span> с точностью <span class="arithmatex">\(|22/86 - 1/4| = 1/172 \approx 0{,}0058\)</span>, то есть глубоко внутри одного дискретного кванта вихревой массы <span class="arithmatex">\(\Delta w / \sum |w|N_{|w|} = 2/86 \approx 0{,}0233\)</span> (и пуассоновского сдвига <span class="arithmatex">\(\pm 1\)</span> узел <span class="arithmatex">\(\approx \pm 0{,}017\)</span>).</p>
+</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  К началу
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
