@@ -1,0 +1,133 @@
+% Тематическая группа формул: Глава 6. Водородная связь, молекулярная биофизика, ДНК и морфогенез
+\setformulasection{g06-biology}{g06-000}{Глава 6. Водородная связь, молекулярная биофизика, ДНК и морфогенез}
+
+\newformulaentry{mono-nhb-63}{g06-001}{Делитель водородной связи \gls{symb:NHB}, фазовые переходы воды и фотонные окна биосферы}{
+  N_{\mathrm{HB}}(3) \;=\; K_P(3) - \mu_{\mathrm{vac}}(3) \;=\; |{\triangle}(3)|^2 - 1 \;=\; d\cdot\frac{S_2(3)}{2} \;=\; d_{\mathrm{out}}(V)\cdot \mathrm{mod\_bits}(3) \;=\; 63.
+}{
+  \whereitem{\gls{symb:NHB}}{безразмерный делитель энергии водородной связи (63)}{1, безразм.}
+ \whereitem{\gls{symb:KP}}{мантисса амплитуды (64)}{1, состояний}
+ \whereitem{\gls{symb:muVac}}{неделимый вакуумный квант амплитуды (1)}{1, безразм.}
+}
+
+\newformulaentry{mono-ehb-atp-quantum}{g06-002}{Делитель водородной связи \gls{symb:NHB}, фазовые переходы воды и фотонные окна биосферы}{
+  E_{\mathrm{HB}} \;=\; \frac{D_0(\mathrm{H_2})}{S_2(3)/2} \;=\; \frac{\mathrm{BE}_{\mathrm{H}}}{N_{\mathrm{HB}}(3)} \;=\; \frac{\mathrm{BE}_{\mathrm{H}}}{63} \;\approx\; 0{,}2160\text{ эВ} \;\approx\; 20{,}84\text{ кДж/моль}, \qquad
+ \Delta G_{\mathrm{ATP}} \;=\; 2\,E_{\mathrm{HB}} \;\approx\; 0{,}432\text{ эВ} \;\approx\; 41{,}7\text{ кДж/моль}.
+}{
+}
+
+\newformulaentry{mono-water-enthalpies}{g06-003}{Термодинамические инварианты фазовых переходов воды из кванта~\gls{symb:NHB} и мягкой грани кубооктаэдра}{
+  \Delta H_{\mathrm{vap}}(\mathrm{H_2O}) = 2\,N_A E_{\mathrm{HB}} \;\approx\; 41{,}68\text{ кДж/моль}, \qquad
+ \Delta H_{\mathrm{fus}}(\mathrm{H_2O}) \;=\; \frac{2}{7}\,N_A E_{\mathrm{HB}} \;\approx\; 5{,}954\text{ кДж/моль},
+}{
+}
+
+\newformulaentry{mono-water-phase-points}{g06-004}{Термодинамические инварианты фазовых переходов воды из кванта~\gls{symb:NHB} и мягкой грани кубооктаэдра}{
+  \frac{k_{\mathrm{B}}T_{\mathrm{melt}}}{E_{\mathrm{HB}}} = \frac{1}{\mathrm{mod\_bits}(3)} \;=\; \frac{1}{9}, \qquad
+ \frac{k_{\mathrm{B}}T_{\mathrm{boil}}}{E_{\mathrm{HB}}} \;=\; \frac{d_{\mathrm{in}}(\square)}{d^3} \;=\; \frac{4}{27}, \qquad
+ \frac{k_{\mathrm{B}}T_{\mathrm{crit}}}{E_{\mathrm{HB}}} \;=\; \frac{|{\triangle}(3)|}{d_{\mathrm{in}}(\square)\,|{\triangle}(3)| - 1} \;=\; \frac{8}{31}.
+}{
+}
+
+\newformulaentry{mono-three-bio-windows}{g06-005}{Двухуровневая иерархия самовоспроизводящегося автомата и три планетарных фотонных и температурных окна биосферы}{
+  \Bigl(\widehat{\Lambda}_{\mathrm{soft}}^{(-1)},\ \widehat{\Lambda}_{\mathrm{soft}}^{(0)},\ \widehat{\Lambda}_{\mathrm{soft}}^{(+1)}\Bigr)
+ \;=\; 63 \times (7,\ 2,\ 1) \;=\; (441,\ 126,\ 63),
+ \qquad
+ \Bigl[\widehat{\Lambda}_{13}^{(0)},\ \widehat{\Lambda}_{8}^{(0)}\Bigr]
+ \;=\; \left[\frac{2 N_{\mathrm{HB}}(3)}{N_\varphi(3)},\ \frac{2 N_{\mathrm{HB}}(3)}{|{\triangle}(3)|}\right]
+ \;=\; \left[\frac{126}{13},\ \frac{63}{4}\right],
+}{
+}
+
+\newformulaentry{mono-bio-backbones}{g06-006}{Молекулярные оболочки клеточного метаболизма и ароматические циклы на второй сфере~\gls{symb:S2_3}}{
+  Z(\mathrm{C}) + Z(\mathrm{N}) = Z(\mathrm{B}) + Z(\mathrm{O}) \;=\; 13 \;=\; N_\varphi(3), \qquad
+ Z(\mathrm{SiN}) \;=\; 14 + 7 \;=\; 21 \;=\; \frac{S_2(3)}{2},
+}{
+}
+
+\newformulaentry{mono-bio-aromatics}{g06-007}{Молекулярные оболочки клеточного метаболизма и ароматические циклы на второй сфере~\gls{symb:S2_3}}{
+  Z(\mathrm{C_6H_6}) = Z(\mathrm{B_3N_3H_6}) \;=\; 42 \;=\; S_2(3).
+}{
+}
+
+\newformulaentry{mono-major-groove-barcode}{g06-008}{Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера}{
+  \mathrm{A\text{--}T} \longrightarrow [-,\ +,\ -,\ M], \qquad
+ \mathrm{T\text{--}A} \longrightarrow [M,\ -,\ +,\ -], \qquad
+ \mathrm{G\text{--}C} \longrightarrow [-,\ -,\ +,\ 0], \qquad
+ \mathrm{C\text{--}G} \longrightarrow [0,\ +,\ -,\ -].
+}{
+}
+
+\newformulaentry{mono-dna-stacking-turn}{g06-009}{Геометрические размеры двойной спирали B-ДНК и замки факторов транскрипции}{
+  h_{\mathrm{stack}} = \mathrm{mod\_bits}(3)\,\kappa_{\mathrm{geom}}\,a_0 \;=\; 9\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 3{,}368\text{ \AA}, \qquad
+ n_{\mathrm{turn}} \;=\; |O_2(3)| - 2 \;=\; 10\text{ п.н./виток},
+}{
+}
+
+\newformulaentry{mono-dna-c1-c1}{g06-010}{Геометрические размеры двойной спирали B-ДНК и замки факторов транскрипции}{
+  R(\mathrm{C1'\text{--}C1'}) = \bigl(1 + d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(V)\bigr)\kappa_{\mathrm{geom}}\,a_0 \;=\; 29\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 10{,}851\text{ \AA},
+}{
+}
+
+\newformulaentry{mono-dna-diameter}{g06-011}{Геометрические размеры двойной спирали B-ДНК и замки факторов транскрипции}{
+  D_{\mathrm{DNA}} = \bigl(S_2(3) + |O_2(3)|\bigr)\kappa_{\mathrm{geom}}\,a_0 \;=\; 54\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 20{,}21\text{ \AA}.
+}{
+}
+
+\newformulaentry{mono-z4-watson-crick-rumer-splicing}{g06-012}{Двухбитный регистр основания, побитовая комплементарность по Дж.~Уотсону и Ф.~Крику, инволюция Румера и окно сплайсинга интронов}{
+  b \;=\; 2 b_{\mathrm{ring}} + b_{\mathrm{keto}} \in \mathbb{Z}_4, \qquad
+ \mathrm{comp}(b) \;=\; b \oplus 2 \pmod{4}, \qquad
+ \mathcal{R}(s) \;=\; s \oplus 15 \;=\; 15 - s, \qquad
+ j - S_2(3) \;\le\; i_{\mathrm{branch}} \;\le\; j - S_1(3).
+}{
+}
+
+\newformulaentry{mono-rumer-8-plus-13-eq-21}{g06-013}{Вывод 64 кодонов, разбиения Румера на 21 класс и нуклеосомного витка 147 пар оснований}{
+  |{\triangle}(3)| \;+\; \bigl(|O_2(3)| + 1_{\mathrm{core}}\bigr) \;=\; 8 + (12 + 1) \;=\; 20 + 1 \;=\; 21 \;=\; \frac{S_2(3)}{2} \;=\; \frac{N_{\mathrm{HB}}(3)}{d},
+}{
+}
+
+\newformulaentry{mono-nucleosome-147}{g06-014}{Вывод 64 кодонов, разбиения Румера на 21 класс и нуклеосомного витка 147 пар оснований}{
+  N_{\mathrm{nuc}}(3) \;=\; V_{O_2}(3, 3) \;=\; 1 + 12 + 42 + 92 \;=\; 147\text{ пар оснований}.
+}{
+}
+
+\newformulaentry{mono-linear-protein-folding}{g06-015}{Ко-трансляционная укладка за детерминированное линейное время}{
+  T_{\mathrm{fold}}(L) \;\le\; 3L \;=\; O(L).
+}{
+}
+
+\newformulaentry{mono-pauling-alpha-step}{g06-016}{Геометрические параметры правой спирали и складчатого листа по Л.~Полингу и Р.~Кори из констант кубооктаэдра}{
+  n_\alpha = \frac{|O_2(3)| + |\square(3)|}{d_{\mathrm{out}}(E)} \;=\; \frac{18}{5} \;=\; 3{,}6\text{ ост./виток}, \qquad
+ h_\alpha \;=\; d_{\mathrm{in}}(\square)\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 1{,}497\text{ \AA},
+}{
+}
+
+\newformulaentry{mono-pauling-alpha-pitch-tm}{g06-017}{Геометрические параметры правой спирали и складчатого листа по Л.~Полингу и Р.~Кори из констант кубооктаэдра}{
+  P_\alpha = n_\alpha\,h_\alpha \;=\; \frac{72}{5}\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 5{,}388\text{ \AA}, \qquad
+ L_{\mathrm{TM}} \;=\; 18\,h_\alpha \;=\; 72\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 26{,}94\text{ \AA},
+}{
+}
+
+\newformulaentry{mono-pauling-beta-step}{g06-018}{Геометрические параметры правой спирали и складчатого листа по Л.~Полингу и Р.~Кори из констант кубооктаэдра}{
+  h_\beta = \left(\mathrm{mod\_bits}(3) + \frac{1}{d}\right)\kappa_{\mathrm{geom}}\,a_0 \;=\; \frac{28}{3}\,\kappa_{\mathrm{geom}}\,a_0 \;\approx\; 3{,}492\text{ \AA}.
+}{
+}
+
+\newformulaentry{mono-cortical-column-chi}{g06-019}{Четыре топологические фазы морфогенеза и инварианты шестислойной кортикальной колонки мозга (42, 41, 147)}{
+  \chi_{\mathrm{col}}(3) \;=\; E - V - K_P(3) \;=\; 147 - 42 - 64 \;=\; 41 \;=\; \Delta\varphi_{\mathrm{disc}}(3), \qquad
+ \chi_{\mathrm{2D}}(\mathrm{Col}_6) \;=\; 42 - 147 + 146 \;=\; 41.
+}{
+}
+
+\newformulaentry{mono-env-homomorphism-therapy}{g06-020}{Аддитивный гомоморфизм многокомпонентной внешней среды, предсказуемый мутагенез и противофазная терапия}{
+  \mathcal{Z}\bigl(\mathcal{E}_1 \mathbin{++} \mathcal{E}_2\bigr) \;=\; \mathcal{Z}(\mathcal{E}_1) + \mathcal{Z}(\mathcal{E}_2), \qquad
+ \mathcal{Z}_{\mathrm{imag}}\bigl(\mathcal{E}_{\mathrm{stress}} \mathbin{++} \mathcal{E}_{\mathrm{counter}}\bigr) \;=\; 0 \quad\Longrightarrow\quad \Phi_{\mathrm{open}} \;=\; 0.
+}{
+}
+
+\newformulaentry{mono-observer-frame-mass-cancel}{g06-021}{Точное сокращение массы в длительности кадра восприятия когерентного наблюдателя и межвидовой закон слияния мельканий}{
+  \tau_{\mathrm{frame}} \;:=\; I_{\max}\,\Delta t_{\mathrm{sys}} \;=\; B_V\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{c_0} \;=\; B_V\,\kappa_{\mathrm{geom}}\,\frac{R_{\mathrm{eff}}}{c}, \qquad
+ \frac{f_{\mathrm{CFF}}^{(1)}}{f_{\mathrm{CFF}}^{(2)}} \;=\; \frac{\tau_{\mathrm{frame}}^{(2)}}{\tau_{\mathrm{frame}}^{(1)}} \;\approx\; \frac{R_{\mathrm{eff}}^{(2)}}{R_{\mathrm{eff}}^{(1)}}
+}{
+}
+

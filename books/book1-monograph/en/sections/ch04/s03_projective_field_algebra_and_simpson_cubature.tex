@@ -1,0 +1,91 @@
+\section{Матричная алгебра над \gls{symb:Qisqrtd}, гипербола Минковского и кубатура Симпсона}
+
+\begin{theorem}[Матричная алгебра над \gls{symb:Qisqrtd}, гипербола Минковского и кубатура Симпсона]
+\label{thm:mono-projective-fields-c-infinity-simpson}
+\lean{thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields, thm35_general_field_derivative_operator_quotient_wronskian_and_variational_euler_lagrange, thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients, thm39_multidimensional_cuboctahedron_simpson_cubature_and_riemann_convergence, minkowski_hyperbola_poly_identity, exact_inverse_trig_and_rootfree_hyperbolic_calculus}
+На фазовом кольце~\gls{symb:Z4Q} и координационной оболочке~\gls{symb:O2_d} выполняются следующие алгебраические и аналитические законы:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Отсутствие делителей нуля на алмазе~\gls{symb:L1} и матричное обращение в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}:}
+ на алмазе нормы~\gls{symb:L1} при положительном четверть-периоде~\gls{symb:Qsquare} квадрат евклидовой нормы строго положителен, а регулярные матрицы умножения квадратичного поля в кольце~\gls{symb:M2Z} и кругового поля~\gls{symb:Qisqrt2} в кольце целочисленных матриц четвёртого порядка:
+ \[
+ L_{a+b\sqrt{m}} \;=\;
+ \begin{pmatrix}
+ a & m b \\
+ b & a
+ \end{pmatrix},
+ \qquad m \;=\; d - 1, \qquad
+ [L_z : D]^{-1} \;=\; \bigl[D\,\operatorname{adj}(L_z) \;:\; \det(L_z)\bigr]
+ \]
+ обращаются без деления через присоединённую матрицу и определитель:
+ \useformulashort{mono-diamond-no-zero-div}
+\useformulashort{mono-gauss-inv}
+\useformulashort{mono-quad-inv}
+ В трёхмерном пространстве первообразный корень восьмой степени из единицы~\gls{symb:zeta8} из поля~\gls{symb:Qisqrt2} отвечает биссектрисе стационарной фазы Френеля~\gls{symb:KP} (равной 64):
+ \[
+ \zeta_8 \;=\; \frac{\sqrt{2} + i\sqrt{2}}{2} \in \mathbb{Q}(i, \sqrt{2}), \qquad
+ \zeta_8^2 \;=\; i, \qquad \zeta_8^4 \;=\; -1, \qquad \zeta_8^8 \;=\; +1, \qquad \zeta_8\bar{\zeta}_8 \;=\; +1.
+ \]
+\item \textbf{Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций на гиперболе Минковского без корней и логарифмов:}
+ для декартова вектора на алмазе нормы~\gls{symb:L1}:
+ \[
+ \mathbf{x} \;=\; (X, Y)^{\mathsf{T}} \;=\; M\,\mathbf{u}_Q(\varphi), \qquad
+ \|\mathbf{x}\|_1 \;=\; |X| + |Y| \;=\; M\,Q,
+ \]
+ полярный радиус и угол в первом квадранте восстанавливаются точно без рядов Тейлора:
+ \useformulashort{mono-atan-acot-l1}
+ а проективная гиперболическая тройка Минковского:
+ \useformulashort{mono-minkowski-hyperbolic-triple}
+ тождественно лежит на инвариантной гиперболе светового конуса и обращается в первом квадранте одним делением на удвоенный четверть-период~\gls{symb:Qsquare} без извлечения корней и без логарифмов:
+ \useformulashort{mono-minkowski-hyperbola-id}
+\useformulashort{mono-invhyp-exact}
+\item \textbf{Замкнутая башня производных отношения во всех порядках, безусловная обратимость знаменателя Вейерштрасса и вариационное уравнение Эйлера--Лагранжа:}
+ для разностного оператора производной отношения двух решёточных функций:
+ \[
+ (Df)(x) \;=\; f(x+1) - f(x), \qquad D^n\!\left(\frac{f}{g}\right)(x) \;=\; \frac{N_n(x)}{G_n(x)},
+ \]
+ индуктивный числитель и знаменатель задаются рекуррентными формулами, причём для однородного знаменателя Вейерштрасса безусловно (во всех порядках дифференцирования и во всех узлах) знаменатель остаётся строго положительным:
+ \useformulashort{mono-quotient-numer-rec}
+\useformulashort{mono-quotient-denom-prod}
+\useformulashort{mono-quotient-deriv-step}
+ На составной трёхзвенной траектории функционал действия имеет первую вариацию:
+ \useformulashort{mono-action-variation}
+\item \textbf{Многомерное разбиение на пояса и кубатура Симпсона на оболочке~\gls{symb:O2_d}:}
+ на многомерной кубооктаэдрической оболочке~\gls{symb:O2_d}:
+ \[
+ O_2(d) \;=\; \Bigl\{\mathbf{e} \in \{-1,0,+1\}^d \;\Big|\; \sum_{i=1}^d e_i^2 = 2\Bigr\}, \qquad
+ |V_{O_2}(d)| \;=\; 2d(d-1),
+ \]
+ сечение вдоль любой координатной оси образует три пояса, которые в сумме с центральным весом покоя:
+ \[
+ w_0(d) \;=\; 2(d-1)(6-d)
+ \]
+ дают параболические веса кубатуры Симпсона:
+ \useformulashort{mono-belt-partition-d}
+\useformulashort{mono-simpson-weights-d}
+ В трёхмерном пространстве пояса на оболочке~\gls{symb:O2_3} становятся равновеликими (по 4 вершины в каждом поясе при центральном весе 12) и воспроизводят точный трёхмерный интеграл Римана на любом кубическом многочлене:
+ \[
+ 3\iiint_{[-1,1]^3} P\,\mathrm{d}V \;=\; 24\,c_0 + 8(c_x + c_y + c_z).
+ \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+В первом утверждении на алмазе~\gls{symb:L1} одно из чисел суммы или разности проекций по модулю равно четверть-периоду, откуда следует оценка~\eqref{eq:mono-diamond-no-zero-div}, а тождества обращения~\eqref{eq:mono-gauss-inv}--\eqref{eq:mono-quad-inv} проверяются прямым матричным умножением:
+\[
+ (a, b, D)\otimes_{\sqrt{m}}(Da, -Db, a^2 - m b^2) \;=\; \bigl(D(a^2 - m b^2),\; 0,\; D(a^2 - m b^2)\bigr) \;\sim\; (1, 0, 1).
+\]
+Во втором утверждении раскрытие квадратов в~\eqref{eq:mono-minkowski-hyperbolic-triple} даёт полиномиальную факторизацию:
+\[
+ \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \;\equiv\; 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr) \;=\; 2\,Q\,\varphi,
+\]
+доказывающую~\eqref{eq:mono-minkowski-hyperbola-id}--\eqref{eq:mono-invhyp-exact}. В третьем утверждении индукцией по порядку производной доказывается сдвиговое тождество знаменателя:
+\[
+ G_n(x+1)\,g(x) \;=\; g(x+n+1)\,G_n(x) \;=\; G_{n+1}(x),
+\]
+подстановка которого в левую часть~\eqref{eq:mono-quotient-deriv-step} выносит общий множитель. В четвёртом утверждении сложение экваториального пояса с центральным весом:
+\[
+ 2(d-1)(d-2) + 2(d-1)(6-d) \;=\; 2(d-1)(d - 2 + 6 - d) \;=\; 8(d-1)
+\]
+доказывает распределение весов Симпсона~\eqref{eq:mono-simpson-weights-d}.
+\end{proof}
+

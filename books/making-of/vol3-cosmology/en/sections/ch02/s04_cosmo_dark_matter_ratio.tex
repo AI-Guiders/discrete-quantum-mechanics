@@ -13,32 +13,16 @@
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Тождество полноты 4-канальной ДКМ и отсутствие «тёмного остатка» (\gls{symb:auto:mf8ebc5db}):}
  в силу тождества чётной голономии \gls{symb:auto:m3bde9e20} (где \gls{symb:auto:m8e865bbb}) для любых целочисленных амплитуд \gls{symb:auto:m08cf9c61} и любых фаз гравитационный знаменатель преломления фазовых часов \gls{symb:auto:m970e7af6} раскладывается \emph{тождественно и без остатка} на чисто барионный член и наблюдаемый в дисперсионном канале дефицит Бома \gls{symb:auto:maba6aee3}:
- \begin{equation}
- \label{eq:cosmo-zero-dark-residual}
- D(x) \;-\; \Bigl(\underbrace{8192 + 128\,\mu_x^2 + 128\,\mu_x\sum_{y\in x+O_2}\mu_y}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{y\in x+O_2}\mu_x\mu_y\,|A_{xy}|}_{\delta K(x)}\Bigr) \;\equiv\; 0.
- \end{equation}
+ \useformulashort{cosmo-zero-dark-residual}
  В 9-битном регистре Каталана \gls{symb:Z512} не существует ни одного калибровочно-стерильного («тёмного») бита: остаток \gls{symb:auto:m92ee8758} на всех конфигурациях решётки.
 \item \textbf{Необходимость единичного пола вакуума~\gls{symb:auto:m24390d79} (\gls{symb:auto:m2a9f921f}) и бесчастичная природа галактических гало:}
  в гипотетическом классическом пустом вакууме (\gls{symb:auto:m91924730}) знаменатель \gls{symb:auto:m5eb13f66} вообще не зависит от фазовой связности~\gls{symb:auto:m210c5828} (\gls{symb:auto:m6b451846}).
  Напротив, на доказанном в теореме единичном полу вакуума (\gls{symb:auto:me951ac3f}, отсутствие барионного вещества) знаменатель импеданса равен:
- \begin{equation}
- \label{eq:cosmo-vacuum-halo-impedance}
- D_{\mathrm{vac}}(x) \;=\; 9856 \;-\; \sum_{y\in x+O_2} |A_{xy}|,
- \qquad
- D_{\mathrm{vac}}(x) \ne 9856 \;\Longleftrightarrow\; \sum_{y\in x+O_2} |A_{xy}| > 0.
- \end{equation}
+ \useformulashort{cosmo-vacuum-halo-impedance}
  Таким образом, любое гравитационное линзирование и центростремительное преломление \gls{symb:auto:m898d0dbe} в безбарионном ореоле галактик (\gls{symb:auto:m5a909b02}) порождается не «облаком тёмных частиц», а чисто фазовым натяжением \gls{symb:auto:m3e6c184d} единичного вакуумного пола~\gls{symb:auto:m24390d79} вокруг барионного вихревого ядра (на пороге дискретности \gls{symb:auto:m903fe2f6} тик дающим \gls{symb:auto:mf784787b} и выход кривых вращения на плато \gls{symb:auto:me14cc024}, а при столкновении скоплений типа Bullet Cluster проходящим сквозь заторможенный потолком \gls{symb:auto:m1c165256} горячий газ \gls{symb:auto:m36b7e056} вместе с вихревыми ядрами галактик).
 \item \textbf{Точное отношение ёмкости кубооктаэдрального ореола к \gls{symb:auto:mf18c31fc}-ядру Вороного \gls{symb:auto:m03753d7a} из одного корня \gls{symb:auto:m6e65bd21}:}
  целочисленная голономная ёмкость 12-лучевого кубооктаэдрального ореола деформации равна \gls{symb:auto:m03ccfa34} (чему в геометрической мере при ребре \gls{symb:auto:me9ae47b1} отвечает объём кубооктаэдра \gls{symb:auto:m769e8225}), тогда как ёмкость локализованного \gls{symb:auto:mf18c31fc}-ядра Вороного равна \gls{symb:auto:ma6e50111} (объём ячейки Вигнера--Зейтца \gls{symb:auto:me73f8075}). Их отношение есть точная несократимая константа корня \gls{symb:auto:m6e65bd21}:
- \begin{equation}
- \label{eq:cosmo-dm-baryon-16-over-3}
- \frac{\Omega_{\mathrm{DM}}}{\Omega_b}
- = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}}
- = \frac{2048}{384}
- = \frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}
- = \frac{2\,\vevHierarchySteps}{d}
- = \frac{16}{3} \approx 5{,}3333
- \end{equation}
+ \useformulashort{cosmo-dm-baryon-16-over-3}
  (Planck~2018: \gls{symb:auto:mc47ffc38}, отклонение~0,58\%), а отношение полной гравитационной деформации (ядро \gls{symb:auto:ma979ef10} ореол) к барионной равно \gls{symb:auto:md4305e53} (Planck~2018: 6,364, откл.~0,48\%).
 \item \textbf{Точный нулевой прогноз для детекторов частиц тёмной материи (\gls{symb:auto:m8a010727}):}
  поскольку в ореоле галактик \gls{symb:auto:m9e2ee05c} и \gls{symb:auto:m2ecd78d1}, в природе не существует корпускулярных носителей тёмной материи (\gls{symb:auto:m444280e8}, \gls{symb:auto:m6eb4b1ef}), способных вызывать ядерную или электронную отдачу в подземных, коллайдерных и аксионных детекторах; прямое детектирование гало возможно исключительно через фазово-голономный канал в эффекте Ааронова--Бома \gls{symb:auto:m0492b55b}.

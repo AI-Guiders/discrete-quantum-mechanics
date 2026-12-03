@@ -8,15 +8,9 @@
 \label{thm:compute-modular-leapfrog}
 Пусть \gls{symb:auto:m65963348} --- четырёхдорожечные целочисленные состояния спинора на текущем и предыдущем тактах, а \gls{symb:auto:mee92ac3b} --- целочисленный импульс столкновения, зависящий \emph{только} от текущего среза \gls{symb:auto:m9752af40} на звезде кубооктаэдра~\gls{symb:N12}.
 Тогда прямое правило обновления
-\begin{equation}
-\label{eq:compute-leapfrog-forward}
- Z(\tau + \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau - \htick)\bigr) \pmod{\phaseRingCount}
-\end{equation}
+\useformulashort{compute-leapfrog-forward}
 обладает точным побитовым обратным оператором \gls{symb:auto:m975dd5c3}, восстанавливающим прошлое состояние \gls{symb:auto:m948afa0b} по паре \gls{symb:auto:ma04d076b} без какой-либо потери информации:
-\begin{equation}
-\label{eq:compute-leapfrog-inverse}
- Z(\tau - \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau + \htick)\bigr) \pmod{\phaseRingCount}.
-\end{equation}
+\useformulashort{compute-leapfrog-inverse}
 \end{theorem}
 
 \begin{proof}

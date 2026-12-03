@@ -1,0 +1,261 @@
+% Тематическая группа формул: Глава 4. Причинное ядро, постоянная тонкой структуры и спектр элементарных частиц
+\setformulasection{g04-particles}{g04-000}{Глава 4. Причинное ядро, постоянная тонкой структуры и спектр элементарных частиц}
+
+\newformulaentry{mono-c13-cliques}{g04-001}{Перепись клик комплекса~\gls{symb:C13} и единичная эйлерова характеристика}{
+  \bigl(K_1(3),\ K_2(3),\ K_3(3),\ K_4(3),\ K_{\ge 5}(3)\bigr) = (13,\ 36,\ 32,\ 8,\ 0),
+}{
+}
+
+\newformulaentry{mono-c13-euler}{g04-002}{Перепись клик комплекса~\gls{symb:C13} и единичная эйлерова характеристика}{
+  \chi(\mathcal{C}_{13}) \;=\; K_1 - K_2 + K_3 - K_4 = 13 - 36 + 32 - 8 \;=\; 1 \;=\; \mu_{\mathrm{vac}}(3).
+}{
+  \whereitem{\gls{symb:C13}}{тринадцатиузловой кликовый комплекс причинного ядра}{1, безразм.}
+ \whereitem{\gls{symb:K1}}{число вершинных 1-клик ядра (13)}{1, вершин}
+ \whereitem{\gls{symb:K2}}{число рёберных 2-клик ядра (36)}{1, рёбер}
+ \whereitem{\gls{symb:K3}}{число треугольных 3-клик ядра (32)}{1, граней}
+ \whereitem{\gls{symb:K4}}{число тетраэдральных 4-клик ядра (8)}{1, тетраэдров}
+}
+
+\newformulaentry{mono-sm-gauge}{g04-003}{Явные целочисленные матричные коммутаторы алгебры Ли~\gls{symb:gSM}}{
+  \dim\bigl(\mathfrak{u}(1) \oplus \mathfrak{su}(2) \oplus \mathfrak{su}(3)\bigr) \;=\; 1 + 3 + 8 \;=\; 12 \;=\; |N(3)|,
+}{
+}
+
+\newformulaentry{mono-su2-comm}{g04-004}{Явные целочисленные матричные коммутаторы алгебры Ли~\gls{symb:gSM}}{
+  [L_1, L_2] \;=\; L_3, \qquad
+ [L_2, L_3] \;=\; L_1, \qquad
+ [L_3, L_1] \;=\; L_2;
+}{
+}
+
+\newformulaentry{mono-su3-comm}{g04-005}{Явные целочисленные матричные коммутаторы алгебры Ли~\gls{symb:gSM}}{
+  [E_{12}, E_{23}] = E_{13}, \qquad
+ [E_{12}, E_{21}] \;=\; H_1, \qquad
+ [E_{23}, E_{32}] \;=\; H_2,
+}{
+}
+
+\newformulaentry{mono-su3-cartan}{g04-006}{Явные целочисленные матричные коммутаторы алгебры Ли~\gls{symb:gSM}}{
+  [H_1, H_2] = 0, \qquad
+ \operatorname{Tr}(H_1) \;=\; \operatorname{Tr}(H_2) \;=\; 0.
+}{
+}
+
+\newformulaentry{mono-five-gaussian-primes-12}{g04-007}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  d_{\mathrm{out}}(E) = 5 = 1^2 + 2^2 = (1+2i)(1-2i), \qquad
+ N_\varphi(3) = 13 = 2^2 + 3^2 = (2+3i)(2-3i),
+}{
+}
+
+\newformulaentry{mono-five-gaussian-primes-34}{g04-008}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  \Delta\varphi_{\mathrm{disc}}(3) = 41 = 4^2 + 5^2 = (4+5i)(4-5i), \qquad
+ \widehat{M}(3) = 97 = 4^2 + 9^2 = (4+9i)(4-9i),
+}{
+}
+
+\newformulaentry{mono-alpha-fs}{g04-009}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  \bigl\lfloor \alpha_{\mathrm{fs}}^{-1}(3) \bigr\rfloor = \widehat{M}(3) + \bigl(\Delta\varphi_{\mathrm{disc}}(3) - 1\bigr) \;=\; 97 + 40 \;=\; 137 \;=\; 4^2 + 11^2 \;=\; Q_\square(3) + \mathrm{mod\_bits}(3),
+}{
+}
+
+\newformulaentry{mono-alpha-4loop-den}{g04-010}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  \mathcal{D}_\alpha(d) = \underbrace{\frac{\kappa_{\mathrm{geom}}}{\widehat{M}(d)}}_{k=1\ (K_2\text{-ребро})} \;+\; \underbrace{\frac{\kappa_{\mathrm{geom}}^2}{d_{\mathrm{out}}(V)\,\widehat{M}(d)^2}}_{k=2\ (K_3\text{-возвратный клин})} \;=\; \frac{\sqrt{2}}{2\,\widehat{M}(d)} + \frac{1}{2\bigl(|{\triangle}(d)|-1\bigr)\widehat{M}(d)^2},
+}{
+}
+
+\newformulaentry{mono-alpha-4loop-num}{g04-011}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  \begin{aligned}
+  \mathcal{N}_\alpha(d) &= 1 \;-\; \underbrace{\frac{2\kappa_{\mathrm{geom}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(V)\,\widehat{M}(d)^3}}_{k=3\ (\square\to K_4\text{ экранировка грани})} \;-\; \underbrace{\frac{|K_4(d)|}{d_{\mathrm{out}}(V)^2\,\widehat{M}(d)^4}}_{k=4\ (\text{замыкание }K_4)} \\
+  &= 1 - \frac{\sqrt{2}}{d_{\mathrm{in}}(\square)\bigl(|{\triangle}(d)|-1\bigr)\widehat{M}(d)^3} - \frac{|{\triangle}(d)|}{\bigl(|{\triangle}(d)|-1\bigr)^2\widehat{M}(d)^4},
+\end{aligned}
+}{
+}
+
+\newformulaentry{mono-alpha-4loop-fraction}{g04-012}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  \alpha_{\mathrm{fs}}^{-1}(d) = \frac{\mathcal{N}_\alpha(d)}{\mathcal{D}_\alpha(d)}.
+}{
+}
+
+\newformulaentry{mono-alpha-zsqrt2-coeffs}{g04-013}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  A_{\mathrm{num}}(3) = \tfrac{1}{2}d_{\mathrm{in}}(\square)\bigl(|{\triangle}(3)|-1\bigr)\widehat{M}(3)^2 \;=\; 131\,726,
+}{
+}
+
+\newformulaentry{mono-alpha-bnum}{g04-014}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  B_{\mathrm{num}}(3) = \tfrac{1}{2}d_{\mathrm{in}}(\square)\bigl(|{\triangle}(3)|-1\bigr)^2\widehat{M}(3)^3 \;=\; 89\,441\,954,
+}{
+}
+
+\newformulaentry{mono-alpha-aden}{g04-015}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  A_{\mathrm{den}}(3) = d_{\mathrm{in}}(\square)\Bigl(\bigl(|{\triangle}(3)|-1\bigr)^2\widehat{M}(3)^4 - |{\triangle}(3)|\Bigr) \;=\; 17\,351\,739\,044,
+}{
+}
+
+\newformulaentry{mono-alpha-bden}{g04-016}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  B_{\mathrm{den}}(3) = -\bigl(|{\triangle}(3)|-1\bigr)\widehat{M}(3) \;=\; -679,
+}{
+}
+
+\newformulaentry{mono-alpha-codata}{g04-017}{Пятёрка расщепляющихся гауссовых простых в поле~\gls{symb:Qi}, точный обрыв симплициального ряда на четвёртом порядке и вывод постоянной тонкой структуры~\gls{symb:auto:alphaFs} в поле~\gls{symb:Qsqrt2}}{
+  \alpha_{\mathrm{fs}}^{-1}(3) \;=\; \frac{A_{\mathrm{den}}(3) + B_{\mathrm{den}}(3)\sqrt{2}}{A_{\mathrm{num}}(3) + B_{\mathrm{num}}(3)\sqrt{2}} \;=\; \frac{17\,351\,739\,044 - 679\sqrt{2}}{131\,726 + 89\,441\,954\sqrt{2}} \;=\; 137{,}035\,999\,187\dots
+}{
+  \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры электромагнитного взаимодействия}{1, безразм.}
+ \whereitem{\gls{symb:Mhat}}{гауссов кулоновский модуль причинного ядра (97)}{1, состояний}
+ \whereitem{\gls{symb:kgeom}}{геометрический фактор проекции диагонального ребра}{1, безразм.}
+}
+
+\newformulaentry{mono-electroweak-vev-hierarchy}{g04-018}{Восьмибитная башня электрослабого ослабления, барионный треугольник и комптоновский якорь электрона (ступени с шестой по восьмую, Этаж~2)}{
+  \frac{v}{E_0} \;=\; r_{\mathcal{M}}^{-1/2}\,\alpha_{\mathrm{fs}}^{|{\triangle}(3)|} \;=\; \sqrt{\frac{512}{41}}\,\alpha_{\mathrm{fs}}^8 \qquad
+ \bigl(v \;\approx\; \alpha_{\mathrm{fs}}^8\,E_P\sqrt{2\pi} \;\approx\; 246{,}09\text{ ГэВ}\bigr).
+}{
+}
+
+\newformulaentry{mono-higgs-mass-ladder}{g04-019}{Восьмибитная башня электрослабого ослабления, барионный треугольник и комптоновский якорь электрона (ступени с шестой по восьмую, Этаж~2)}{
+  m_H^{(\mathrm{bare})} = \kappa_{\mathrm{geom}}^2\,v \;=\; \frac{v}{2} \;\approx\; 123{,}04\text{ ГэВ}, \qquad
+ m_H \;=\; m_H^{(\mathrm{bare})}\sqrt{1 + \frac{|{\triangle}(3)|\,\alpha_{\mathrm{fs}}}{\pi\,\kappa_{\mathrm{geom}}^2}} \;\approx\; 125{,}31\text{ ГэВ},
+}{
+}
+
+\newformulaentry{mono-top-mass-ladder}{g04-020}{Восьмибитная башня электрослабого ослабления, барионный треугольник и комптоновский якорь электрона (ступени с шестой по восьмую, Этаж~2)}{
+  m_t^{(\mathrm{bare})} = \kappa_{\mathrm{geom}}\,v \;=\; \frac{v}{\sqrt{2}} \;\approx\; 174{,}01\text{ ГэВ}.
+}{
+}
+
+\newformulaentry{mono-proton-electron-mass-ladder}{g04-021}{Восьмибитная башня электрослабого ослабления, барионный треугольник и комптоновский якорь электрона (ступени с шестой по восьмую, Этаж~2)}{
+  m_p \;=\; \alpha_{\mathrm{fs}}\,m_H^{(\mathrm{bare})}\bigl(1 + \delta_{\mathrm{pack}}\bigr) \;=\; \frac{25}{48}\,\alpha_{\mathrm{fs}}\,v \;\approx\; 935{,}30\text{ МэВ}, \qquad
+ m_e \;=\; \frac{\alpha_{\mathrm{fs}}^2\,m_H}{N_\varphi(3)} \;=\; \frac{\alpha_{\mathrm{fs}}^2\,m_H}{13} \;\approx\; 0{,}5133\text{ МэВ}.
+}{
+}
+
+\newformulaentry{mono-electron-13-partition}{g04-022}{Минимальный радиус одетого ореола и разбиение тринадцатиузлового ротора электрона}{
+  N_\varphi(3) \;=\; 1_{\mathrm{core}} \;+\; d_{\mathrm{in}}(V) \;+\; d_{\mathrm{same}}(V) \;+\; d_{\mathrm{out}}(V) \;=\; 1 + 1 + 4 + 7 \;=\; 13,
+}{
+}
+
+\newformulaentry{mono-quant-obs-12}{g04-023}{Октантное расслоение кольца~\gls{symb:Z512} и полное квантование восьми физических наблюдаемых}{
+  \bigl(B_1(3),\ B_2(3)\bigr) = \bigl(36 = K_2(\mathcal{C}_{13}),\ 72\bigr), \qquad
+ \bigl(\mu_{\mathrm{vac}}(3),\ K_P(3)^2\bigr) \;=\; (1,\ 4\,096),
+}{
+}
+
+\newformulaentry{mono-quant-obs-34}{g04-024}{Октантное расслоение кольца~\gls{symb:Z512} и полное квантование восьми физических наблюдаемых}{
+  \hat{n}_E(\Phi) = \lfloor|\Phi|/41\rfloor \in \{0,\dots,6\}, \qquad
+ q_e \in \{-1, 0, +1\},
+}{
+}
+
+\newformulaentry{mono-quant-obs-56}{g04-025}{Октантное расслоение кольца~\gls{symb:Z512} и полное квантование восьми физических наблюдаемых}{
+  (d_1 r)_f = 512\,w_f, \qquad
+ T_{\mathrm{spinor}} \;=\; 2\,\phaseRingCount(3) \;=\; 1\,024 \leftrightarrow 4\pi,
+}{
+}
+
+\newformulaentry{mono-quant-obs-78}{g04-026}{Октантное расслоение кольца~\gls{symb:Z512} и полное квантование восьми физических наблюдаемых}{
+  (q_u,\ q_d) = \left(+\frac{2}{3},\ -\frac{1}{3}\right), \qquad
+ D(\mathbf{x}) \in [8\,192,\ 833\times 8\,192], \qquad
+ N_{\mathrm{pack}}(K) = K^3.
+}{
+}
+
+\newformulaentry{mono-sm-atlas-preconditions}{g04-027}{Вихревой атлас Стандартной модели на кликовом комплексе \gls{symb:C13}}{
+  \kappa_{\mathrm{geom}}^2 \;=\; \frac{1}{2}, \qquad
+ \delta_{\mathrm{pack}} \;=\; \frac{\kappa_{\mathrm{geom}}^2}{|O_2(3)|} \;=\; \frac{1}{24}, \qquad
+ r_{\mathcal{M}} \;=\; \frac{\Delta\varphi_{\mathrm{disc}}(3)}{\phaseRingCount(3)} \;=\; \frac{41}{512}, \qquad
+ \frac{v}{E_0} \;=\; r_{\mathcal{M}}^{-1/2}\,\alpha_{\mathrm{fs}}^{|{\triangle}(3)|},
+}{
+}
+
+\newformulaentry{mono-pmns-angles}{g04-028}{Три поколения заряженных лептонов, точный инвариант Койде и матрица смешивания нейтрино}{
+  \sin^2\theta_{12}^{\mathrm{PMNS}} = \frac{d_{\mathrm{same}}(V)}{N_\varphi(3)} \;=\; \frac{4}{13},
+}{
+}
+
+\newformulaentry{mono-pmns-23}{g04-029}{Три поколения заряженных лептонов, точный инвариант Койде и матрица смешивания нейтрино}{
+  \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi(3)} \;=\; \frac{7}{13},
+}{
+}
+
+\newformulaentry{mono-pmns-13}{g04-030}{Три поколения заряженных лептонов, точный инвариант Койде и матрица смешивания нейтрино}{
+  \sin^2\theta_{13}^{\mathrm{PMNS}} = \frac{1_{\mathrm{core}} + d_{\mathrm{in}}(V)}{S_3(3)} \;=\; \frac{2}{92} \;=\; \frac{1}{46}.
+}{
+}
+
+\newformulaentry{mono-quarks-ud}{g04-031}{Три ортогональные плоскости цвета на клике~\gls{symb:K3}, шесть кварковых ступеней масс, матрица смешивания кварков и размерности адронных мультиплетов}{
+  \frac{m_u}{m_e} = d_{\mathrm{in}}(\square) = 4, \qquad
+ \frac{m_d}{m_e} = \mathrm{mod\_bits}(3) = 9, \qquad
+ \left(\frac{m_u}{m_e}\right)^2 + \left(\frac{m_d}{m_e}\right)^2 = 97 = \widehat{M}(3),
+}{
+}
+
+\newformulaentry{mono-quarks-sc}{g04-032}{Три ортогональные плоскости цвета на клике~\gls{symb:K3}, шесть кварковых ступеней масс, матрица смешивания кварков и размерности адронных мультиплетов}{
+  \frac{m_p}{m_s} = S_1(3) - 2 = 10, \qquad
+ \frac{m_c}{m_p} = \frac{d_{\mathrm{in}}(\square)}{d} = \frac{4}{3},
+}{
+}
+
+\newformulaentry{mono-quarks-scbt}{g04-033}{Три ортогональные плоскости цвета на клике~\gls{symb:K3}, шесть кварковых ступеней масс, матрица смешивания кварков и размерности адронных мультиплетов}{
+  \frac{m_b}{\alpha_{\mathrm{fs}}\,v} = \frac{d_{\mathrm{out}}(V)}{d} = \frac{7}{3}, \qquad
+ \left(\frac{m_t^{(\mathrm{bare})}}{v}\right)^2 = \frac{1}{2},
+}{
+}
+
+\newformulaentry{mono-ckm-params}{g04-034}{Три ортогональные плоскости цвета на клике~\gls{symb:K3}, шесть кварковых ступеней масс, матрица смешивания кварков и размерности адронных мультиплетов}{
+  \lambda_{\mathrm{CKM}} = \frac{d_{\mathrm{out}}(E)\,d_{\mathrm{out}}(V)}{|O_2(3)|\,N_\varphi(3)} = \frac{35}{156}, \qquad
+ A_{\mathrm{CKM}} = \frac{10}{12} = \frac{5}{6}, \qquad
+ \bar{\rho} + i\bar{\eta} = \frac{4 + 9i}{26},
+}{
+}
+
+\newformulaentry{mono-hadron-multiplets}{g04-035}{Три ортогональные плоскости цвета на клике~\gls{symb:K3}, шесть кварковых ступеней масс, матрица смешивания кварков и размерности адронных мультиплетов}{
+  \dim\mathcal{B}_{1/2} = |{\triangle}(3)| = 8, \qquad
+ \dim\mathcal{B}_{3/2} = S_1(3) - 2 = 10, \qquad
+ \dim\mathcal{M}_{\mathrm{nonet}} = \mathrm{mod\_bits}(3) = 9.
+}{
+}
+
+\newformulaentry{mono-nucleon-moments}{g04-036}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  \frac{\mu_p}{\mu_N} = 3 - 5\delta_{\mathrm{pack}} = \frac{67}{24}, \qquad
+ \frac{\mu_n}{\mu_N} = -2 + 2\delta_{\mathrm{pack}} = -\frac{23}{12}, \qquad
+ \frac{\mu_p + \mu_n}{\mu_N} = 1 - 3\delta_{\mathrm{pack}} = \frac{7}{8},
+}{
+}
+
+\newformulaentry{mono-weak-decays}{g04-037}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  \frac{m_n - m_p}{m_e} = \frac{2\,|\mathcal{E}_{\mathrm{Heis}}(3)|}{K_P(3)} = \frac{81}{32} = 2{,}53125, \qquad
+ g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi(3)} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156},
+}{
+}
+
+\newformulaentry{mono-muon-channels}{g04-038}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  N_{\mathrm{open}}(\mu) = |O_2(3)|\cdot\bigl(\phaseRingCount(3) - N_\varphi(3)\bigr) = 12 \times 499 = 5\,988,
+}{
+}
+
+\newformulaentry{mono-neutron-channels}{g04-039}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  N_{\mathrm{open}}^{(\mathrm{tot})}(n) = N_{\mathrm{HB}}(3)\cdot\bigl(|O_2(3)| - 1\bigr) = 63 \times 11 = 693, \qquad
+ w_{\mathrm{ray}}(n) = \frac{N_{\mathrm{open}}^{(\mathrm{tot})}(n)}{|O_2(3)|} = \frac{693}{12} = \frac{231}{4},
+}{
+}
+
+\newformulaentry{mono-weinberg-dressed}{g04-040}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  \sin^2\theta_W^{(0)} = \frac{d}{N_\varphi(3)} = \frac{3}{13}, \qquad
+ \frac{m_W^2}{m_Z^2}\bigg|^{(0)} = \cos^2\theta_W^{(0)} = \frac{10}{13}, \qquad
+ \sin^2\theta_W(M_Z) = \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16},
+}{
+}
+
+\newformulaentry{mono-strong-coupling}{g04-041}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  \alpha_s^{(\mathrm{IR})} = \frac{d\,\Delta\varphi_{\mathrm{disc}}(3)}{2\,\phaseRingCount(3)} = \frac{123}{1\,024}, \qquad
+ \alpha_s(M_Z) = \frac{d}{|{\triangle}(3)|\,\pi}\left(1 - \frac{1}{|{\triangle}(3)|\,N_\varphi(3)}\right) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}1182,
+}{
+}
+
+\newformulaentry{mono-bosons-hydrogen}{g04-042}{Магнитные моменты нуклонов, отношение разности масс нуклонов к массе электрона~\gls{symb:me}, электрослабый угол Вайнберга, константа сильного взаимодействия, каналы слабых распадов и энергия связи атома водорода}{
+  \frac{m_H^{(\mathrm{bare})}}{v} = \frac{1}{2}, \qquad
+ \frac{\mathrm{BE}_{\mathrm{H}}}{E_0} = \frac{\alpha_{\mathrm{fs}}^2}{2}\,\frac{m_e}{E_0} = \frac{\alpha_{\mathrm{fs}}^{11}}{4\,N_\varphi(3)\,r_{\mathcal{M}}^{1/2}}.
+}{
+  \whereitem{\gls{symb:me}}{масса покоя одетого электрона}{кг}
+ \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры}{1, безразм.}
+ \whereitem{\gls{symb:E0}}{элементарный энергетический квант лестницы}{Дж}
+}
+

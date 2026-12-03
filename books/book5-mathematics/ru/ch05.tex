@@ -5,11 +5,7 @@
 \section{Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа}
 
 Рассмотрим произвольный каскад линейных передач (винтов), где каждая ступень связывает входной и выходной валы линейным диофантовым соотношением и представляется верхнетреугольной матрицей переноса в кольце~\gls{symb:M2Z}:
-\begin{equation}
- \label{eq:math-multiscrew-d-rec}
- M_{(P,Q,D)} \;=\; \begin{pmatrix} P & D \\ 0 & Q \end{pmatrix} \in M_2(\mathbb{Z}), \qquad
- M_L \;=\; M_{(P_M,Q_M,D_M)}\cdots M_{(P_1,Q_1,D_1)} \;=\; \begin{pmatrix} P_{\mathrm{tot}}(L) & D_{\mathrm{tot}}(L) \\ 0 & Q_{\mathrm{tot}}(L) \end{pmatrix},
-\end{equation}
+\useformulashort{math-multiscrew-d-rec}
 с мультипликативными передаточными числами, модулем зазора и рекуррентным накопленным дрейфом:
 \[
  P_{\mathrm{tot}}(L) \;=\; \prod_{k=1}^M P_k, \qquad
@@ -36,39 +32,25 @@
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана:}
  при конкатенации двух каскадов умножение верхнетреугольных матриц в~\gls{symb:M2Z} даёт:
- \begin{align}
- P_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_1)\,P_{\mathrm{tot}}(L_2), \qquad
- Q_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) \;=\; Q_{\mathrm{tot}}(L_1)\,Q_{\mathrm{tot}}(L_2), \label{eq:math-multiscrew-pq-hom} \\
- D_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= Q_{\mathrm{tot}}(L_2)\,D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\,D_{\mathrm{tot}}(L_2), \label{eq:math-multiscrew-d-hom} \\
- C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2), \label{eq:math-multiscrew-c-hom}
- \end{align}
+ \useformulashort{math-multiscrew-pq-hom}
+\useformulashort{math-multiscrew-d-hom}
+\useformulashort{math-multiscrew-c-hom}
  а на любой замкнутой двухдуговой траектории хордовый сдвиг между начальной и промежуточной точками удовлетворяет тождеству вронскиана:
  \[
  (P_1 P_2 - Q_1 Q_2)(n_{\mathrm{mid}} - n_{\mathrm{start}}) \;\equiv\; (P_2 - Q_2)\,D_1 - (P_1 - Q_1)\,D_2.
  \]
 \item \textbf{Экстремальная перестановочная вилка дрейфа и строгая положительность коммутатора соседних ступеней:}
  для любого бинарного слова шестерён накопленный дрейф заключён в двусторонней перестановочно-инвариантной вилке:
- \begin{equation}
- \label{eq:math-binary-word-extremal-envelope}
- Q_w - P_{\mathrm{odd}} \;\le\; R_w \;\le\; P_{\mathrm{even}}\,(Q_w - P_{\mathrm{odd}}) \;=\; P_{\mathrm{even}} Q_w - P_w,
- \end{equation}
+ \useformulashort{math-binary-word-extremal-envelope}
  а поскольку матричный коммутатор нечётной и чётной ступеней является единичной верхнетреугольной жордановой клеткой:
  \[
  [M_{\mathrm{odd}}, M_{\mathrm{even}}] \;=\; M_{\mathrm{odd}}M_{\mathrm{even}} - M_{\mathrm{even}}M_{\mathrm{odd}} \;=\; \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix},
  \]
  элементарная транспозиция двух соседних разноимённых ступеней внутри каскада имеет строго положительное приращение дрейфа:
- \begin{equation}
- \label{eq:math-swap-variational-derivative}
- R_{w_1 \mathbin{+\!+} [0, 1] \mathbin{+\!+} w_2} - R_{w_1 \mathbin{+\!+} [1, 0] \mathbin{+\!+} w_2}
- \;\equiv\;
- P_{\mathrm{tot}}(L(w_1))\,Q_{\mathrm{tot}}(L(w_2)) \;\ge\; 1.
- \end{equation}
+ \useformulashort{math-swap-variational-derivative}
 \item \textbf{Сохранение двойственного дрейфа нечётного ядра и отражение граничных неподвижных точек:}
  для списка макроступеней нечётного ядра прямой дрейф и двойственный верхний дефект удовлетворяют закону сохранения:
- \begin{equation}
- \label{eq:math-dual-core-drift-conservation}
- D_L + E_L \;\equiv\; (U_L - Q_L)\,q_0,
- \end{equation}
+ \useformulashort{math-dual-core-drift-conservation}
  а на любом замкнутом цикле и для граничных неподвижных точек чисто нечётного и чисто чётного режимов выполняются соотношения:
  \[
  (U_L - P_L)\,D_L \;=\; (P_L - Q_L)\,E_L, \qquad
@@ -100,26 +82,13 @@
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Сокращение чётной части матрицы Грама и выделение евклидова скалярного произведения:}
  квадраты евклидовых норм прямой и встречной волн удовлетворяют тождеству параллелограмма и поляризационному тождеству:
- \begin{align}
- U_{\mathrm{vec}}(\delta) + V_{\mathrm{vec}}(\delta) &\equiv 2\,\mathrm{MainAmount}_{\mathrm{vec}}(\delta)
- \;=\; 2\,\Bigl(\|\mathbf{C}_\Sigma\|_2^2 + \delta^2\|\mathbf{A}_\Sigma\|_2^2\Bigr), \label{eq:math-vec-ocean-sum} \\
- U_{\mathrm{vec}}(\delta) - V_{\mathrm{vec}}(\delta) &\equiv 4\,\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta
- \;=\; 4\,\bigl(C_\Sigma A_\Sigma + S_\Sigma B_\Sigma\bigr)\,\delta. \label{eq:math-vec-ocean-diff}
- \end{align}
+ \useformulashort{math-vec-ocean-sum}
+\useformulashort{math-vec-ocean-diff}
 \item \textbf{Тройная дихотомия многоэтажного матричного каскада:}
  после прохождения вектора квадратов норм прямой и встречной волн через матричную башню Паде Главы~\ref{ch:math-pade-sl2-towers} разность выходных компонент по формуле~\eqref{eq:math-pade-diff-factor} равна:
- \begin{equation}
- \label{eq:math-cascade-diff-trichotomy}
- P_R - Q_R \;=\; \mathbf{e}_-^{\mathsf{T}} T_R \begin{pmatrix} U_{\mathrm{vec}}(\delta) \\ V_{\mathrm{vec}}(\delta) \end{pmatrix} \;\equiv\; 4\,\Pi_-(R)\,\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta,
- \end{equation}
+ \useformulashort{math-cascade-diff-trichotomy}
  а при положительных выходных компонентах обращение в нуль квадратичной формы деструктивной интерференции эквивалентно тройной дихотомии:
- \begin{equation}
- \label{eq:math-counterwave-zero-iff-trichotomy}
- I_q\bigl(P_R,\, Q_R,\, \mathcal{C}_q(\Delta\varphi)\bigr) = 0
- \;\Longleftrightarrow\;
- \Bigl(\Pi_-(R) = 0 \;\lor\; \langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 0 \;\lor\; \delta = 0\Bigr)
- \;\land\; \operatorname{pauliPhaseDistNat}(q, \Delta\varphi) = 0.
- \end{equation}
+ \useformulashort{math-counterwave-zero-iff-trichotomy}
 \item \textbf{Две конструктивные модели и модельно-теоретическая независимость условия нулевого сдвига:}
  \begin{itemize}[noitemsep]
  \item \textbf{Модель~1 (коллинеарная модель):} базовый вектор и вектор производной коллинеарны, их скалярное произведение равно единице, поэтому при невырожденном множителе каскада равенство выходных компонент эквивалентно нулевому сдвигу:
@@ -167,30 +136,15 @@
  \Delta(p_L, q_L, p_R, q_R) \;:=\; \det\begin{pmatrix} p_R & p_L \\ q_R & q_L \end{pmatrix} \;=\; p_R q_L - p_L q_R \;\ge\; 0.
  \]
  Деление интервала медиантой в дереве Штерна--Броко тождественно сохраняет определитель обоих дочерних интервалов:
- \begin{equation}
- \label{eq:math-stern-brocot-wronskian}
- \Delta(p_L, q_L, p_M, q_M) \;=\; \Delta(p_M, q_M, p_R, q_R) \;\equiv\; \Delta(p_L, q_L, p_R, q_R),
- \end{equation}
+ \useformulashort{math-stern-brocot-wronskian}
  а под действием любой целочисленной матрицы уточнения из~\gls{symb:M2Z} определитель интервала умножается на определитель матрицы:
- \begin{equation}
- \label{eq:math-sl2-interval-wronskian}
- \Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R).
- \end{equation}
+ \useformulashort{math-sl2-interval-wronskian}
 \item \textbf{Биективный стереографический изоморфизм алмаза кольца~\gls{symb:Z4Q} и единичной окружности~\gls{symb:S1C}:}
  для любого вектора ротатора на первом квадранте алмаза нормы~\gls{symb:L1} параметризация Вейерштрасса~\eqref{eq:math-weierstrass-circle} лежит на единичной окружности~\gls{symb:S1C} и биективно обращается без извлечения квадратных корней по линейной матричной системе:
- \begin{equation}
- \label{eq:math-weierstrass-bijection-inverse}
- \begin{pmatrix} Q^2 + X \\ Q^2 - X \end{pmatrix} \;\equiv\; 2\,Q \begin{pmatrix} C \\ S \end{pmatrix}.
- \end{equation}
+ \useformulashort{math-weierstrass-bijection-inverse}
 \item \textbf{Теорема Мальцева о фактор-системе и совпадение элементарной теории:}
  для любой счётной проективной башни носителей сквозная проекция на базовый носитель сохраняет все согласованные наблюдаемые, а для любого сюръективного гомоморфизма алгебраических систем с сечением фактор по конгруэнции ядра~\gls{symb:kerPi} изоморфен базовому носителю, и их элементарные теории первого порядка тождественно совпадают:
- \begin{equation}
- \label{eq:math-malcev-elementary-equivalence}
- \forall\,\phi \in \mathrm{Formula}, \qquad
- \Bigl(\forall\,y \in M_{\mathrm{ext}},\ M_{\mathrm{ext}}, y \models \phi\Bigr)
- \;\Longleftrightarrow\;
- \Bigl(\forall\,m \in M_{\mathrm{base}},\ M_{\mathrm{base}}, m \models \phi\Bigr).
- \end{equation}
+ \useformulashort{math-malcev-elementary-equivalence}
 \end{enumerate}
 \end{theorem}
 

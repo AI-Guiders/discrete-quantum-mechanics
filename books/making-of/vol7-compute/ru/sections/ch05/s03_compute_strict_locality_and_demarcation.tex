@@ -12,31 +12,17 @@
 \item \textbf{Одновременная определённость \gls{symb:auto:ma9827ba9} на \gls{symb:Mlayer}-слое и мёртвая зона затвора--Ньютона из \gls{symb:auto:m8e64a98c} состояний:}
  в каждый такт~\gls{symb:auto:tau} в каждой ячейке \gls{symb:auto:m9ac043fd} как пространственная координата~\gls{symb:auto:m11f6ad8e}, так и дискретная разностная скорость (импульс) \gls{symb:auto:md5c1b017} заданы однозначно и детерминированно при нулевой побитовой ошибке обращения (\gls{symb:auto:m7ef96ee1}).
  При этом локальный фазовый затвор переводит в тождественный нуль (\gls{symb:auto:mcfba30b7}) все подпороговые фазовые сдвиги \gls{symb:auto:md75806f8}, образующие в кольце \gls{symb:Z512} мёртвую зону (deadband) мощности
- \begin{equation}
- \label{eq:compute-heisenberg-deadband-81}
- \begin{aligned}
- N_{\mathrm{deadband}} &= 2\Delta\varphi_{\mathrm{disc}} - 1 = 2\times 41 - 1 = 81 = 3^4 = d^{\,d_{\mathrm{in}}(\square)},\\
- N_{\mathrm{active}} &= \phaseRingCount - N_{\mathrm{deadband}} = 512 - 81 = 431.
- \end{aligned}
- \end{equation}
+ \useformulashort{compute-heisenberg-deadband-81}
  Внутри мёртвой зоны \gls{symb:auto:mcda696db} импульс рассеяния равен нулю (\gls{symb:auto:m69e0d889}), и ячейка движется строго баллистически по первому закону Ньютона (\gls{symb:auto:mccec1ec9}), обеспечивая прозрачность кипящего вакуума~\gls{symb:auto:m24390d79} (\gls{symb:auto:m9c5af31e} баллистических ячеек из 4096 на каноническом 3D-сиде против вырождения до 2 ячеек за 8 тактов при отключении порога \gls{symb:auto:m4b0cf55d}).
  Для любого внешнего \gls{symb:Ttemp}-прибора (или перехватчика в квантовом канале связи), регистрирующего только надпороговое рассеяние \gls{symb:auto:m09edfd61}, все \gls{symb:auto:m44e0a5b6} микросостояний мёртвой зоны неразличимы (81-кратная неинъективная склейка в каждой ячейке), а попытка пробить порог зондом (\gls{symb:auto:m09edfd61}) поворачивает скорость \gls{symb:auto:md58a1a92} минимум на 41 такт (\gls{symb:auto:mf82887bb}).
  При этом синхронизация двух узлов по общему начальному вектору \gls{symb:auto:m612ba237} из их общего прошлого светового конуса позволяет им предвычислять детерминированную эволюцию траекторий \gls{symb:auto:mf5f4876b} внутри мёртвой зоны в режиме разделённого потокового ключа на~\gls{symb:Mlayer} без возмущения состояния, тогда как передача любого нового бита сообщения от отправителя к приёмнику требует внесения надпорогового импульса \gls{symb:auto:m09edfd61}, распространяющегося по решётке~\latGCKshort\ со скоростью светового конуса \gls{symb:auto:m65212c32} шаг за такт в строгом согласии с релятивистской причинностью.
 \item \textbf{Тождество локального фазового зеркала Паули (\gls{symb:auto:m471aae30}) и двухтактовая задержка светового конуса на сфере~\gls{symb:S1}:}
  при локальном перекрытии двух сонаправленных спинорных компонент с плотностью \gls{symb:auto:m05bad0d8} в одной ячейке~\gls{symb:Vp} противофазный импульс \gls{symb:auto:m3b6b4974} тактов (\gls{symb:auto:mb5811e50}) даёт в таблице поворотов \gls{symb:auto:ma2a658df}, что в уравнении чехарды тождественно уничтожает член прямого переноса \gls{symb:auto:mf8e6adb1} и превращает ячейку в локальное фазово-сопряжённое зеркало обращения времени:
- \begin{equation}
- \label{eq:compute-pauli-local-mirror}
- Z_{\mathrm{next}}(x) = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) + \delta Z_{\mathrm{Pauli}}(x)
- = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) - 2Z_{\mathrm{curr}}(x) \equiv -Z_{\mathrm{past}}(x).
- \end{equation}
+ \useformulashort{compute-pauli-local-mirror}
  Если два фермиона с параллельными спинами размещены на непересекающихся полусферах первой координационной сферы~\gls{symb:S1} (12 узлов вокруг~\gls{symb:auto:mefbda784}), то в такты \gls{symb:auto:mb162c8e7} и \gls{symb:auto:m2d765f39} локальный затвор Паули равен нулю во всём 13-узловом кластере~\gls{symb:C13} (\gls{symb:auto:m684ef016} срабатываний), и лишь на такте \gls{symb:auto:m51073f04}, когда встречные световые конусы сходятся в ядре~\gls{symb:auto:mefbda784} и квадратных циклах~\gls{symb:S1}, срабатывает зеркало \gls{symb:auto:m59cb1192} (\gls{symb:auto:m8011f430} узлов при \gls{symb:auto:mcdd820a9} и \gls{symb:auto:m21163b6f} узлов при \gls{symb:auto:mc41a3f86}), выталкивая второй фермион на внешнюю оболочку \gls{symb:auto:m95f486ab}.
 \item \textbf{Упругость Коши и дробные плато Лафлина и Джейна на решётке~\latGCKshort:}
  отношение входных ёмкостей каналов \gls{symb:auto:mc23617bf}, \gls{symb:auto:m1ef4ad21}, \gls{symb:auto:m2979e3c4} и внешних весов \gls{symb:auto:md7a6468f} фиксирует упругие отношения изотропной центральной решётки Коши (коэффициент Пуассона \gls{symb:auto:mb990f361}, \gls{symb:auto:m58cfbb6d}, \gls{symb:auto:mcbadae7c}), предел теплоёмкости по закону Дюлонга--Пти \gls{symb:auto:mde9a3bf2} (с законом Дебая \gls{symb:auto:m440c3b5b} при \gls{symb:auto:mf64e4ac7}) и главную серию факторов заполнения дробного квантового эффекта Холла в гексагональном срезе \gls{symb:auto:m1778cd99}:
- \begin{equation}
- \label{eq:compute-cauchy-and-fqhe}
- \nu_{\mathrm{FQHE}} = \frac{p}{2p+1} \in \left\{\frac{d_{\mathrm{in}}(V)}{d},\; \frac{d-1}{d_{\mathrm{out}}(E)},\; \frac{d}{d_{\mathrm{out}}(V)}\right\}
- = \left\{\frac{1}{3},\; \frac{2}{5},\; \frac{3}{7}\right\}.
- \end{equation}
+ \useformulashort{compute-cauchy-and-fqhe}
 \end{enumerate}
 \end{theorem}
 

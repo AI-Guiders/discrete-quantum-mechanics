@@ -28,34 +28,50 @@
 % Регистрация паспортной формулы в едином каталоге:
 % #1 = id (ключ формулы, метка будет eq:#1)
 % #2 = sort key
-% #3 = название формулы
+% #3 = название формулы (может быть пустым)
 % #4 = тело уравнения (LaTeX math)
-% #5 = список \whereitem{символ}{смысл}{размерность}
+% #5 = список \whereitem{символ}{смысл}{размерность} (может быть пустым)
 \makeatletter
 \newcommand{\newformulaentry}[5]{%
   \expandafter\gdef\csname FormulaTitle@#1\endcsname{#3}%
   \expandafter\gdef\csname FormulaEq@#1\endcsname{#4}%
   \expandafter\gdef\csname FormulaWhere@#1\endcsname{#5}%
+  \expandafter\gdef\csname FormulaSort@#1\endcsname{#2}%
+  \expandafter\xdef\csname FormulaSecOf@#1\endcsname{\CurrentFormulaSecId}%
   \newglossaryentry{form:#1}{%
     type=formulas,
     sort={#2},
     name={\eqref{eq:#1}},
     description={%
-      \textbf{#3}\par\nopagebreak
-      \vspace{0.2em}%
-      $\displaystyle #4$\par\nopagebreak
-      \vspace{0.2em}%
-      \emph{где:}%
-      \begin{itemize}[nosep,leftmargin=1.5em,label={\textbullet}]
-        #5
-      \end{itemize}%
+      \ifstrempty{#3}{}{\textbf{#3}\par\vspace{0.2em}}%
+      $\displaystyle #4$%
+      \ifblank{#5}{}{%
+        \par\vspace{0.2em}%
+        \emph{где:}%
+        \begin{itemize}[nosep,leftmargin=1.5em,label={\textbullet}]
+          #5
+        \end{itemize}%
+      }%
     }%
   }%
 }
 
+% Привязка тематической группы ко всем последующим формулам в файле группы
+\def\CurrentFormulaSecId{}
+\newcommand{\setformulasection}[3]{%
+  \newformulasection{#1}{#2}{#3}%
+  \gdef\CurrentFormulaSecId{#1}%
+}
+
 % Вызов формулы в главе вместе с её экспликацией «где:»
 \newcommand{\useformula}[1]{%
-  \glsadd{form:#1}%
+  \ifglsentryexists{form:#1}{%
+    \glsadd{form:#1}%
+    \ifcsdef{FormulaSecOf@#1}{%
+      \edef\@secid{\csname FormulaSecOf@#1\endcsname}%
+      \ifglsentryexists{formsec:\@secid}{\glsadd{formsec:\@secid}}{}%
+    }{}%
+  }{}%
   \begin{equation}\label{eq:#1}
     \csname FormulaEq@#1\endcsname
   \end{equation}%
@@ -64,7 +80,13 @@
 
 % Короткий вызов формулы в главе без повтора легенды
 \newcommand{\useformulashort}[1]{%
-  \glsadd{form:#1}%
+  \ifglsentryexists{form:#1}{%
+    \glsadd{form:#1}%
+    \ifcsdef{FormulaSecOf@#1}{%
+      \edef\@secid{\csname FormulaSecOf@#1\endcsname}%
+      \ifglsentryexists{formsec:\@secid}{\glsadd{formsec:\@secid}}{}%
+    }{}%
+  }{}%
   \begin{equation}\label{eq:#1}
     \csname FormulaEq@#1\endcsname
   \end{equation}%
@@ -81,8 +103,20 @@
   \midrule
 }
 
+% Подзаголовок тематической группы в Указателе формул (по образцу \newnotationsectionM)
+\newcommand{\newformulasection}[3]{%
+  \newglossaryentry{formsec:#1}{%
+    type=formulas,
+    sort={#2},
+    name={#3},
+    description={}%
+  }%
+}
+
+\newif\ifformulatablehasbody
 \newglossarystyle{formulalong}{%
   \renewenvironment{theglossary}{%
+    \formulatablehasbodyfalse
     \small
     \setlength{\tabcolsep}{5pt}%
     \renewcommand{\arraystretch}{1.25}%
@@ -99,10 +133,19 @@
   \renewcommand*{\glossaryheader}{}%
   \renewcommand*{\glsgroupheading}[1]{}%
   \renewcommand{\glossentry}[2]{%
-    \glstarget{##1}{\textbf{\glossentryname{##1}}} &
-    \glossentrydesc{##1} &
-    ##2\tabularnewline
-    \midrule
+    \ifglshasdesc{##1}{%
+      \formulatablehasbodytrue
+      \glstarget{##1}{\textbf{\glossentryname{##1}}} &
+      \glossentrydesc{##1} &
+      ##2\tabularnewline
+      \midrule
+    }{%
+      \ifformulatablehasbody
+        \noalign{\vspace{0.35em}}%
+      \fi
+      & \textbf{\itshape\glossentryname{##1}} & \tabularnewline
+      \midrule
+    }%
   }%
   \renewcommand{\subglossentry}[3]{}%
   \renewcommand*{\glsgroupskip}{}%

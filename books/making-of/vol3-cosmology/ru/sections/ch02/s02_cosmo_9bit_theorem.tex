@@ -12,30 +12,15 @@
  2^d = 2^3 = 8 = \vevHierarchySteps\text{ пространственных октантов.}
  \]
  Бинарная маска начального фазового сдвига Гейзенберга \gls{symb:auto:m92d2ac61} на этих \gls{symb:auto:m711f6a0b} октантах в сочетании с одним старшим битом хиральности спинора \gls{symb:auto:m865e1831} (знак относительного фазового сдвига между компонентами \gls{symb:auto:me454a1a4} и~\gls{symb:auto:m71f0e21b}) образует \textbf{9-битный начальный вектор зародыша Вселенной}:
- \begin{equation}
- \label{eq:cosmo-9bit-iv-def}
- \begin{aligned}
- \mathrm{IV} &= (b_{\mathrm{chir}} \ll 8) \;\big|\; \mathrm{mask}_8 \;\in\; \bigl\{0, 1, \ldots, \phaseRingCount - 1\bigr\},\\
- 1_{\mathrm{chir}} + 2^d_{\mathrm{octants}} &= 1 + \vevHierarchySteps = \lfloor\caBitBudget\rfloor = 9\text{ бит}\quad(\phaseRingCount = 2^9 = 512).
- \end{aligned}
- \end{equation}
+ \useformulashort{cosmo-9bit-iv-def}
 \item \textbf{Трёхгранный вихревой узел по Т.~Кибблу и В.~Зуреку и канонический сид нашего пузыря (\gls{symb:auto:mcef044a8}):}
  при однородной маске (\gls{symb:auto:meb746140} или 255) либо плоской одномерной стенке контурный интеграл фазы вокруг любой замкнутой петли равен нулю (\gls{symb:auto:m0ec0d727}), и вихри материи не рождаются (\gls{symb:auto:maefd60eb}).
  Нетривиальная топологическая голономия возникает тогда и только тогда, когда вокруг общей вершины сходятся три ортогональных октанта барионного угла~\gls{symb:K3} (\gls{symb:auto:m26dd3eb3}) при положительном бите хиральности \gls{symb:auto:m68fe6d88}:
- \begin{equation}
- \label{eq:cosmo-canonical-seed-263}
- \mathrm{IV}_{\mathrm{bubble}} = 2^{\vevHierarchySteps} + d_{\mathrm{soft}} = 256 + 7 = 263 = \texttt{0b1\_00000111}.
- \end{equation}
+ \useformulashort{cosmo-canonical-seed-263}
  Прямое численное интегрирование обратимого шага~\gls{symb:auto:m54fd1711} на трёхмерной решётке~\latGCKshort\ с начальным вектором \gls{symb:auto:maea8b7e0} из состояния без посаженных вихрей (\gls{symb:auto:ma28b07d1}) детерминированно рождает устойчивые вихревые солитоны материи (\gls{symb:auto:m0434f649}) с чистым положительным топологическим зарядом \gls{symb:auto:mb6b92637}, тогда как инверсия старшего бита (\gls{symb:auto:m3f6d9850}, \gls{symb:auto:m92de6e29}) зеркально меняет знак рождающегося мира на антиматерию (\gls{symb:auto:ma6152aed}).
 \item \textbf{Количественный вывод барион-фотонного отношения \gls{symb:auto:m3ce906dd}:}
  при прохождении фронта нуклеации через \gls{symb:auto:m711f6a0b} ступеней электрослабой башни доля выживших барионных узлов~\gls{symb:K3} по отношению к числу родившихся безмассовых квантов излучения (\gls{symb:auto:mbfbd617a}, фотонов реликтовой ванны) определяется четвёртой степенью константы сцепления~\gls{symb:auto:mfd0df551}, умноженной на CP-нечётную мнимую часть вершины треугольника унитарности \gls{symb:auto:m7b290837} и долю внешних рёберных каналов \gls{symb:auto:meb1095ff}:
- \begin{equation}
- \label{eq:cosmo-baryon-to-photon}
- \eta_B:= \frac{n_B}{n_\gamma}
- = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{\vevHierarchySteps}\,\alpha_{\mathrm{fs}}^4
- = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4
- \approx 6{,}135\times 10^{-10}
- \end{equation}
+ \useformulashort{cosmo-baryon-to-photon}
  (наблюдение Planck~2018: \gls{symb:auto:m623ce570}, откл.~0,24\%).
 \end{enumerate}
 \end{theorem}

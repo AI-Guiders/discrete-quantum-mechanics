@@ -10,11 +10,7 @@
  \|\mathbf{u}_Q(\varphi)\|_1 \;=\; |\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)| \;\equiv\; Q,
 \]
 где в первом квадранте координаты линейны, а продолжение на остальные квадранты задаётся действием симплектической матрицы поворота из группы~\gls{symb:SL2Z}:
-\begin{equation}
- \label{eq:math-rotator-quarter-shift}
- \mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}, \qquad
- J \;=\; \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 \;=\; -I_2.
-\end{equation}
+\useformulashort{math-rotator-quarter-shift}
 
 \begin{theorem}[Постоянный разностный вронскиан и матричное представление полей \gls{symb:Qisqrtd}]
 \label{thm:math-wronskian-weierstrass-quadratures}
@@ -24,39 +20,21 @@
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Тождественное постоянство определителя вронскиана и формула Ньютона--Лейбница:}
  для единичного шага приращения вектора состояния вдоль кольца~\gls{symb:Z4Q} дискретный вронскиан равен определителю матрицы двух соседних состояний и тождественно равен четверть-периоду~\gls{symb:Qsquare} в каждой точке кольца (включая угловые вершины смены наклона), а конечный интеграл первой разности любой целочисленной функции телескопически точен:
- \begin{align}
- \mathcal{W}_Q(\varphi) &:= \det\bigl[\mathbf{u}_Q(\varphi),\; \mathbf{u}_Q(\varphi+1)\bigr] \;=\; \mathbf{u}_Q(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_Q(\varphi) \;\equiv\; Q, \label{eq:math-const-wronskian} \\
- \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) &\equiv F(a + N) - F(a). \label{eq:math-newton-leibniz}
- \end{align}
- \wherelegend{
- \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца}{1, шаг фазы}
- \whereitem{\gls{symb:Z4Q}}{циклическое фазовое кольцо диаметра $4Q$}{1, состояний}
- \whereitem{\gls{symb:Nscale}}{число шагов суммирования}{1, шагов}
- }
+ \useformulashort{math-const-wronskian}
+\useformula{math-newton-leibniz}
 \item \textbf{Рациональная параметризация окружности~\gls{symb:S1Q} по формулам Вейерштрасса и отсутствие делителей нуля:}
  однородный вектор Вейерштрасса:
  \[
  (X_T, Y_T, R_T)^{\mathsf{T}} \;=\; \bigl(\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\ 2\mathcal{C}_Q\mathcal{S}_Q,\ \|\mathbf{u}_Q\|_2^2\bigr)^{\mathsf{T}}
  \]
  по тождеству Брахмагупты тождественно лежит на евклидовой окружности~\gls{symb:S1Q}, а квадрат евклидовой нормы строго положителен во всех точках алмаза нормы~\gls{symb:L1}:
- \begin{align}
- X_T^2 + Y_T^2 &= (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 \;\equiv\; (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 \;=\; R_T^2, \label{eq:math-weierstrass-circle} \\
- 2\,R_T &= 2\,\|\mathbf{u}_Q\|_2^2 \;\equiv\; (\mathcal{C}_Q + \mathcal{S}_Q)^2 + (\mathcal{C}_Q - \mathcal{S}_Q)^2 \;\ge\; Q^2 \;\ge\; 1. \label{eq:math-no-zero-divisors}
- \end{align}
+ \useformulashort{math-weierstrass-circle}
+\useformulashort{math-no-zero-divisors}
 \item \textbf{Матричное представление и обращение без деления в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}:}
  каждый однородный элемент квадратичного поля~\gls{symb:Qsqrtm} изоморфно представляется регулярной матрицей умножения в кольце~\gls{symb:M2Z}, а в круговом поле~\gls{symb:Qisqrt2} --- блочной матрицей четвёртого порядка. Мультипликативное обращение без деления задаётся присоединённой матрицей и определителем:
- \begin{equation}
- \label{eq:math-gauss-inv}
- [L_z: D]^{-1} \;=\; \bigl[D\,\operatorname{adj}(L_z) \;:\; \det(L_z)\bigr], \qquad
- \operatorname{adj}\begin{pmatrix} a & m b \\ b & a \end{pmatrix} \;=\; \begin{pmatrix} a & -m b \\ -b & a \end{pmatrix}, \qquad
- \det(L_{a+b\sqrt{m}}) \;=\; a^2 - m b^2,
- \end{equation}
+ \useformulashort{math-gauss-inv}
  что для гауссова поля~\gls{symb:Qi} и квадратичного поля~\gls{symb:Qsqrtm} даёт:
- \begin{equation}
- \label{eq:math-quad-inv}
- \operatorname{gaussFieldInv}(X, Y, R) \;:=\; \bigl(R X,\; -R Y,\; X^2 + Y^2\bigr), \qquad
- \operatorname{quadFieldInv}_m(a, b, D) \;:=\; \bigl(D a,\; -D b,\; a^2 - m b^2\bigr),
- \end{equation}
+ \useformulashort{math-quad-inv}
  причём первообразный корень восьмой степени из единицы~\gls{symb:zeta8} из поля~\gls{symb:Qisqrt2} удовлетворяет точным круговым тождествам:
  \[
  \zeta_8 \;=\; \frac{1+i}{\sqrt{2}} \in \mathbb{Q}(i,\sqrt{2}), \qquad
@@ -92,11 +70,8 @@
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
 \item \textbf{Рекуррентная башня производных отношения во всех порядках без полюсов:}
  однородный вектор числителя и знаменателя производной частного произвольного порядка:
- \begin{align}
- N_0(x) &:= f(x), \qquad
- N_{n+1}(x) \;:=\; N_n(x+1)\,g(x) - N_n(x)\,g(x+n+1), \label{eq:math-quot-numer-tower} \\
- G_n(x) &:= \prod_{j=0}^n g(x+j) \label{eq:math-quot-denom-tower}
- \end{align}
+ \useformulashort{math-quot-numer-tower}
+\useformulashort{math-quot-denom-tower}
  удовлетворяет точному шаговому тождеству:
  \[
  \bigl(N_n(x+1)\,G_n(x) - N_n(x)\,G_n(x+1)\bigr)\,g(x) \;\equiv\; N_{n+1}(x)\,G_n(x),
@@ -108,10 +83,7 @@
  E^{\mathsf{T}}E \;=\; 4(d-1)\,I_d.
  \]
  Сечение оболочки~\gls{symb:O2_d} вдоль любой координатной оси образует три пояса, которые в сумме с центральным весом покоя дают параболические веса кубатуры Симпсона:
- \begin{equation}
- \label{eq:math-simpson-weights-d}
- \bigl(|Z_{-1}(d)|,\; |Z_0(d)| + w_0(d),\; |Z_{+1}(d)|\bigr) \;\equiv\; 2(d-1)\times(1,\; 4,\; 1),
- \end{equation}
+ \useformulashort{math-simpson-weights-d}
  воспроизводя точный трёхмерный интеграл Римана на произвольном кубическом многочлене.
 \item \textbf{Матричный комплекс когомологий де~Рама и обращение нильпотентных матриц в~\gls{symb:MnZ}:}
  граничные матрицы инцидентности~\gls{symb:D0} (на рёбрах), \gls{symb:D1} (на гранях) и~\gls{symb:D2} (на трёхмерных ячейках) удовлетворяют условиям нильпотентности, а любая унипотентная матрица с нильпотентной добавкой третьей степени обращается в кольце~\gls{symb:MnZ} без деления:
@@ -149,36 +121,18 @@
  \|\mathbf{x}\|_1 \;=\; |X| + |Y| \;=\; M\,Q,
  \]
  полярный радиус и полярный угол в первом квадранте восстанавливаются с нулевой погрешностью:
- \begin{equation}
- \label{eq:math-atan-acot-l1}
- M \;=\; \frac{\|\mathbf{x}\|_1}{Q}, \qquad
- \operatorname{atan}_{L^1}(Y, X) \;:=\; \frac{Q\,Y}{\|\mathbf{x}\|_1} \;\equiv\; \varphi, \qquad
- \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi.
- \end{equation}
+ \useformulashort{math-atan-acot-l1}
 \item \textbf{Проективная гиперболическая тройка и инвариант светового конуса:}
  перестановка горизонтального катета и гипотенузы в параметризации Вейерштрасса определяет целочисленные гиперболический косинус, гиперболический синус и гиперболический знаменатель:
- \begin{equation}
- \label{eq:math-gudermann-hyperbolic-triple}
- \mathcal{Ch}_Q(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 + \mathcal{S}_Q(\varphi)^2, \qquad
- \mathcal{Sh}_Q(\varphi) \;:=\; 2\,\mathcal{C}_Q(\varphi)\,\mathcal{S}_Q(\varphi), \qquad
- D_{\mathrm{hyp}}(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 - \mathcal{S}_Q(\varphi)^2,
- \end{equation}
+ \useformulashort{math-gudermann-hyperbolic-triple}
  которые тождественно лежат на инвариантной гиперболе Минковского и сохраняют сумму светового конуса по всему кольцу~\gls{symb:Z4Q}:
- \begin{align}
- \mathcal{Ch}_Q(\varphi)^2 - \mathcal{Sh}_Q(\varphi)^2 &\equiv D_{\mathrm{hyp}}(\varphi)^2, \label{eq:math-minkowski-hyperbola-id} \\
- \mathcal{Ch}_Q(\varphi) + \bigl|\mathcal{Sh}_Q(\varphi)\bigr| &\equiv \bigl(|\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)|\bigr)^2 \;\equiv\; Q^2. \label{eq:math-hyperbolic-lightcone-const}
- \end{align}
+ \useformulashort{math-minkowski-hyperbola-id}
+\useformulashort{math-hyperbolic-lightcone-const}
 \item \textbf{Обращение гиперболических функций без корней и без логарифмов:}
  в силу точной полиномиальной факторизации:
- \begin{equation}
- \label{eq:math-invhyp-factorization}
- \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \;\equiv\; 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr),
- \end{equation}
+ \useformulashort{math-invhyp-factorization}
  в первом квадранте оператор обратного гиперболического синуса восстанавливает точный фазовый угол одним делением на удвоенный четверть-период~\gls{symb:Qsquare} без извлечения корней и без логарифмов:
- \begin{equation}
- \label{eq:math-invhyp-exact}
- \operatorname{invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi),\, \mathcal{Sh}_Q(\varphi),\, D_{\mathrm{hyp}}(\varphi)\bigr) \;:=\; \frac{\mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi)}{2\,Q} \;\equiv\; \varphi,
- \end{equation}
+ \useformulashort{math-invhyp-exact}
  а проективные гиперболический тангенс и котангенс на координатах светового конуса обращаются линейным преобразованием Кэли:
  \[
  \tanh_{\mathrm{Cayley}}(U, V) \;=\; (U - V: U + V)
@@ -217,32 +171,18 @@
  \varphi(b, k) \;=\; b(2k + 1) \qquad (k \in \mathbb{Z})
  \]
  выполняется точное сравнение:
- \begin{equation}
- \label{eq:math-fresnel-four-shells-zero}
- \varphi(b, k)^2 - K_P(b) \;\equiv\; \Phi_{\mathrm{half}}(b)\,k(k+1),
- \end{equation}
+ \useformulashort{math-fresnel-four-shells-zero}
  откуда при всех чётных и нечётных индексах квадрат тождественно попадает в точку биссектрисы~\gls{symb:KP} по модулю полного периода кольца:
- \begin{align}
- \varphi(b, 2m)^2 &\equiv K_P(b) + N_{\mathrm{ring}}(b)\,m(2m+1), \label{eq:math-discrete-fresnel-even} \\
- \varphi(b, 2m+1)^2 &\equiv K_P(b) + N_{\mathrm{ring}}(b)\,(m+1)(2m+1), \label{eq:math-discrete-fresnel-odd} \\
- \mathcal{C}_{\mathrm{Fresnel}}(b) &= \mathcal{S}_{\mathrm{Fresnel}}(b) \;:=\; (4b)\,K_P(b) \;=\; 4\,b^3 \qquad \bigl(\text{при } b = 8:\; 32 \times 64 = 2\,048\bigr). \label{eq:math-discrete-fresnel-symmetry}
- \end{align}
+ \useformulashort{math-discrete-fresnel-even}
+\useformulashort{math-discrete-fresnel-odd}
+\useformulashort{math-discrete-fresnel-symmetry}
 \item \textbf{Символьное равенство Парсеваля для квадратичной суммы Гаусса:}
  квадраты компонент вектора суммы Френеля связаны с полупериодом, полным периодом кольца и квадратом четверть-периода~\gls{symb:Qsquare} точными полиномиальными тождествами:
- \begin{align}
- \mathcal{C}_{\mathrm{Fresnel}}(b)^2 \;=\; \mathcal{S}_{\mathrm{Fresnel}}(b)^2 &\equiv \Phi_{\mathrm{half}}(b)\,Q(b)^2 \;=\; \frac{N_{\mathrm{ring}}(b)}{2}\,Q(b)^2 \;=\; 16\,b^6, \label{eq:math-fresnel-halfperiod-norm} \\
- \|\mathbf{I}_{\mathrm{Fresnel}}(b)\|_2^2 = \mathcal{C}_{\mathrm{Fresnel}}(b)^2 + \mathcal{S}_{\mathrm{Fresnel}}(b)^2 &\equiv N_{\mathrm{ring}}(b)\,Q(b)^2 \;=\; 32\,b^6. \label{eq:math-fresnel-plancherel-norm}
- \end{align}
+ \useformulashort{math-fresnel-halfperiod-norm}
+\useformulashort{math-fresnel-plancherel-norm}
 \item \textbf{Переход к непрерывным интегралам Френеля через спрямление многоугольника без рядов Тейлора:}
  при нормировке на четверть-период и четыре квадранта кольца и спрямлении многоугольника с квадратичным шагом времени период кольца сокращается тождественно при любом масштабе:
- \begin{equation}
- \label{eq:math-fresnel-pi-over-8}
- \left(\frac{\mathcal{C}_{\mathrm{Fresnel}}(b)}{4\,Q(b)}\,\Delta t\right)^2
- \;=\; \frac{N_{\mathrm{ring}}(b)}{16}\cdot\frac{2\pi}{N_{\mathrm{ring}}(b)}
- \;\equiv\; \frac{\pi}{8}
- \quad\Longrightarrow\quad
- \int_0^\infty \cos(x^2)\,\mathrm{d}x \;=\; \int_0^\infty \sin(x^2)\,\mathrm{d}x \;=\; \sqrt{\frac{\pi}{8}} \;=\; \frac{1}{2}\sqrt{\frac{\pi}{2}},
- \end{equation}
+ \useformulashort{math-fresnel-pi-over-8}
  где число~\gls{symb:auto:pi} зажимается рациональными периметрами вписанных и описанных многоугольников на окружности~\eqref{eq:math-weierstrass-circle}, а квадратный корень извлекается матричной башней аппроксимантов Паде Главы~\ref{ch:math-pade-sl2-towers} без рядов Тейлора.
 \end{enumerate}
 \end{theorem}

@@ -2,14 +2,8 @@
 \label{sec:compare-reference}
 
 При сопоставлении модельного предсказания на слое~\gls{symb:Tcal} с независимым справочным эталоном (PDG, CODATA) суммарная стандартная неопределённость разности и нормированный метрологический индекс согласия определяются формулами:
-\begin{equation}
-\label{eq:combined-unc}
- u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2},
-\end{equation}
-\begin{equation}
-\label{eq:en-score}
- E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}.
-\end{equation}
+\useformulashort{combined-unc}
+\useformulashort{en-score}
 Критерий согласия (индекс~\eqref{eq:en-score} не превосходит единицы для стандартного интервала или двух для 95\%-го охвата) является метрологическим условием непротиворечивости модели эталону.
 
 \begin{remark}[Исключение круговой калибровки входов]

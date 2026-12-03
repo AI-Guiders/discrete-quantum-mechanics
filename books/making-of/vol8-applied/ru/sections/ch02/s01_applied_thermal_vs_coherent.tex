@@ -7,10 +7,7 @@
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Некогерентный тепловой режим первого квадранта (сдвиги фазы до порога дискретности~\gls{symb:dphiDisc} 41):}
  когда относительные фазы соседей лежат в первом квадранте на границе порога дискретности (41 шаг фазы, где чётная проекция~\gls{symb:C3} равна +87), продольная голономия положительна и складывается с собственным барьером узла:
- \begin{equation}
- \label{eq:applied-d-thermal}
- D_{\mathrm{thermal}}(\mu) \;=\; 12\cdot 87\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 1\,172\,\mu^2 + 8\,192.
- \end{equation}
+ \useformulashort{applied-d-thermal}
  При амплитуде нуклеации 13 импеданс барьера равен 206\,260, на потолке плотности 64 достигает 4\,808\,704, а в полном синфазном пределе нулевой разности фаз равен потолку стазиса 6\,823\,936. Преодоление такого знаменателя требует гигантской тепловой накачки числителя.
 \item \textbf{Когерентный противофазный режим второго квадранта (сдвиги фазы от 139 до 256 шагов):}
  если все 12 направлений кубооктаэдра~\gls{symb:O2_3} вокруг центрального узла возбуждены когерентной стоячей волной во втором квадранте фазового кольца~\gls{symb:Z512} при фазе не менее 139 шагов, то каждая из 12 граневых проекций~\gls{symb:C3} становится отрицательной:
@@ -18,25 +15,14 @@
  \mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; 128 - |A_{\mathbf{x}\mathbf{y}}| \;\le\; 128 - 139 \;=\; -11 \;<\; 0.
  \]
  Тогда отрицательная продольная голономия полностью компенсирует собственный барьер узла:
- \begin{equation}
- \label{eq:applied-d-coherent}
- D_{\mathrm{raw,coh}}(\mu) \;\le\; -132\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 8\,192 - 4\,\mu^2,
- \end{equation}
+ \useformulashort{applied-d-coherent}
  и при максимальной амплитуде~\gls{symb:KP} (64) знаменатель ворот~\eqref{eq:applied-denominator-impedance} снижается до минимального вакуумного пола~\gls{symb:epsFloor}:
  \[
  D_{\mathrm{coherent}}(64) \;=\; \varepsilon(3) \;=\; 8\,192.
  \]
 \item \textbf{Коэффициент параметрического просветления барьера:}
  отношение теплового импеданса барьера к когерентному импедансу в фокусе кубооктаэдра~\gls{symb:O2_3} составляет:
- \begin{equation}
- \label{eq:applied-barrier-ratio}
- \begin{aligned}
- \left\lfloor\frac{D_{\mathrm{thermal}}(13)}{\varepsilon(3)}\right\rfloor &= \left\lfloor\frac{206\,260}{8\,192}\right\rfloor = 25, \\
- \frac{D_{\mathrm{thermal}}(64)}{\varepsilon(3)} &= \frac{4\,808\,704}{8\,192} = 587,
- \qquad
- \frac{D_{\max}(64)}{\varepsilon(3)} = \frac{6\,823\,936}{8\,192} = 833.
- \end{aligned}
- \end{equation}
+ \useformulashort{applied-barrier-ratio}
 \end{enumerate}
 \end{theorem}
 

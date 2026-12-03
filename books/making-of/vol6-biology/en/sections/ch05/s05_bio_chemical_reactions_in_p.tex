@@ -14,10 +14,7 @@
  \item \emph{Канал \gls{symb:auto:mc9ee5681} (2-клика \gls{symb:K2}, \gls{symb:auto:mc23617bf} --- радикальные и одноэлектронные редокс-реакции \gls{symb:auto:m89cd42c1}):} гомолитическое размыкание или спаривание спиноров вдоль одного ребра \gls{symb:K2}, управляемое локальным затвором Паули (\gls{symb:auto:m9b402244} синглетный сдвиг фаз \gls{symb:auto:m9cb0c245} образует ковалентную пару, триплетный \gls{symb:auto:me92a4ec4} вызывает отталкивание);
  \item \emph{Канал \gls{symb:auto:energyE} (3-клика \gls{symb:K3}, \gls{symb:auto:m1ef4ad21} --- бимолекулярное замещение \gls{symb:auto:m93dd6912} и эстафетный перенос протона):} синхронная замена одного ребра на противоположное вдоль 3-узловой цепи (\gls{symb:auto:m41b32b53}) с инверсией Валдена либо эстафетным перескоком протона с барьером \gls{symb:auto:m73c222b5};
  \item \emph{Канал \gls{symb:auto:ma4fdf592} (4-клика \gls{symb:K4}, \gls{symb:auto:ma23b1596} --- нуклеофильное присоединение--отщепление через тетраэдрический интермедиат):} атака нуклеофила на плоский тригональный узел \gls{symb:K3} (\gls{symb:auto:mf8632adc}, \gls{symb:auto:mf609c185}, \gls{symb:auto:m23512c53} в срезе \gls{symb:auto:m1778cd99}) вдоль четвёртой вершины тетраэдра \gls{symb:K4} строго под двугранным углом октаэдра (траектория Бюрги и Дюница, рентгеноструктурный опыт: \gls{symb:auto:m2c799f74}):
- \begin{equation}
- \label{eq:bio-burgi-dunitz-angle}
- \theta_{\mathrm{BD}} = \theta_{\mathrm{oct}} = \arccos\!\left(-\frac{1}{d}\right) = \arccos\!\left(-\frac{1}{3}\right) \approx 109{,}47^\circ,
- \end{equation}
+ \useformulashort{bio-burgi-dunitz-angle}
  по которому протекают все реакции синтеза и гидролиза пептидных и фосфодиэфирных связей;
  \item \emph{Канал \gls{symb:auto:m7d166ea0} (четырёхчленный цикл \gls{symb:auto:m7d166ea0} и гексагональное кольцо \gls{symb:auto:md50773e7}, \gls{symb:auto:m2979e3c4} --- согласованные перициклические реакции):} циклический сдвиг связей без ионных и радикальных интермедиатов по правилам симметрии по правилам Вудворда--Хоффмана (\gls{symb:auto:mc76bf177} на 6-узловом кольце \gls{symb:auto:m1778cd99} и фотохимическое \gls{symb:auto:mbd3fe338} на 4-узловом квадрате \gls{symb:auto:m7d166ea0}).
  \end{itemize}
@@ -28,93 +25,35 @@
  d + (d - 1) + d = 3 + 2 + 3 \equiv 8 = \vevHierarchySteps,
  \]
  последовательное включение \gls{symb:auto:m22e481a2} модулей активного центра ступенчато снижает барьер реакции во всех трёх мирах \gls{symb:auto:mfe0e9c0a} вплоть до однотактового протонного скорости протонного переноса по механизму Гротгуса \gls{symb:auto:m534f0493}:
- \begin{equation}
- \label{eq:bio-catalytic-barrier-ladder}
- \begin{aligned}
- E_a^{(0\text{ замков})} &= \vevHierarchySteps E_{\mathrm{soft}}^{(m)} = \mathbf{8\,E_{\mathrm{soft}}^{(m)}}
- \approx \bigl\{47{,}6,\ \mathbf{166{,}7},\ 333{,}4\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{без фермента}),\\
- E_a^{(1\text{ замок})} &= (\vevHierarchySteps - d)E_{\mathrm{soft}}^{(m)} = \mathbf{5\,E_{\mathrm{soft}}^{(m)}}
- \approx \bigl\{29{,}8,\ \mathbf{104{,}2},\ 208{,}4\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{одна триада}),\\
- E_a^{(2\text{ замка})} &= d\,E_{\mathrm{soft}}^{(m)} = \mathbf{3\,E_{\mathrm{soft}}^{(m)}}
- \approx \bigl\{17{,}9,\ \mathbf{62{,}5},\ 125{,}0\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{протеазы и рибосома}),\\
- E_a^{(3\text{ замка})} &= s_0 E_{\mathrm{soft}}^{(m)} = \mathbf{\frac{1}{2}\,E_{\mathrm{soft}}^{(m)}}
- \approx \bigl\{2{,}98,\ \mathbf{10{,}42},\ 20{,}84\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{металлоферменты}).
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-catalytic-barrier-ladder}
 \item \textbf{Четыре режима связности графа \gls{symb:C13} (агрегатные состояния) и универсальные безразмерные инварианты фазовых переходов:}
  при любом выборе вещества с межмолекулярным квантом сцепления \gls{symb:auto:mbf1b6c09} доля размороженных фазовых слотов \gls{symb:auto:md103066c} в 81-состоянии порогового затвора делит динамику графа связей под действием оператора \gls{symb:auto:m54fd1711} на \gls{symb:auto:m90e69aad} универсальных режима:
  \begin{enumerate}[label=(\roman*),leftmargin=*,noitemsep]
  \item \emph{Режим~I (фиксированный граф соседей \gls{symb:auto:m84a93aec}, твёрдая фаза):} порог срыва решётки равен \gls{symb:auto:m42a8be55}, а цена разрыва доли \gls{symb:auto:m25526170} связей мягкой грани на одну (\gls{symb:auto:mc23617bf}) или две (\gls{symb:auto:m870de6ee}, тетраэдр \gls{symb:K4}) поляризационные моды даёт инвариантный скачок Ричардса:
- \begin{equation}
- \label{eq:bio-richards-fusion-invariants}
- \Sigma_{\mathrm{I\to II}}^{(\mathrm{iso})} = \frac{\mathrm{mod\_bits}}{d_{\mathrm{out}}(V)} = \mathbf{\frac{9}{7} \approx 1{,}286},\qquad
- \Sigma_{\mathrm{I\to II}}^{(K_4)} = \frac{(d-1)\,\mathrm{mod\_bits}}{d_{\mathrm{out}}(V)} = \mathbf{\frac{18}{7} \approx 2{,}571}
- \end{equation}
+ \useformulashort{bio-richards-fusion-invariants}
  (на макроуровне~\Tlayer\ скачок \gls{symb:auto:mda8f3511} опыт для ГЦК-кристаллов \gls{symb:auto:m9d774e5a}, для воды 2,64);
  \item \emph{Режим~II (перколяционный кластер с переключением рёбер \gls{symb:auto:mcd84d2e7}, жидкая фаза):} порог разрыва гигантской связной компоненты звезды \gls{symb:N12} равен \gls{symb:auto:m60e0a1e8}, а полное гашение \gls{symb:auto:m450062f1} удерживающих связей даёт универсальные инварианты Трутона для ассоциированных и простых жидкостей (за вычетом \gls{symb:auto:m6e65bd21} вращательных мод):
- \begin{equation}
- \label{eq:bio-trouton-vaporization-invariants}
- \Sigma_{\mathrm{II\to III}}^{(\mathrm{assoc})} = \frac{d-1}{4/27} = \frac{d^3}{d_{\mathrm{in}}(E)} = \mathbf{\frac{27}{2} = 13{,}5},\qquad
- \Sigma_{\mathrm{II\to III}}^{(\mathrm{iso})} = \frac{27}{2} - d = \mathbf{\frac{21}{2} = 10{,}5}
- \end{equation}
+ \useformulashort{bio-trouton-vaporization-invariants}
  (опыт \gls{symb:auto:md67854f4} вода и спирты \gls{symb:auto:m43a5fd43}, простые жидкости 10,5);
  \item \emph{Режим~III (баллистический пролёт \gls{symb:auto:mccf59052}, газовая фаза, критическая точка и квантование ацентрического фактора Питцера \gls{symb:auto:omega} на кластере \gls{symb:C13}):} граница между связным кластером и баллистическим газом исчезает при заполнении всех \gls{symb:auto:m711f6a0b} октантов куба в \gls{symb:auto:m1f7813e1} ненулевом состоянии полурегистра, \gls{symb:auto:m30f518d4}, откуда универсальное отношение Гульдберга и лестница критических факторов упаковки \gls{symb:auto:m29ed68d7} равны:
- \begin{equation}
- \label{eq:bio-guldberg-and-critical-z}
- \frac{\theta_{\mathrm{lock}}^{(2)}}{\theta_{\mathrm{crit}}} = \mathbf{\frac{31}{54} \approx 0{,}574},\qquad
- Z_c \in \left\{\frac{d}{\vevHierarchySteps},\; \frac{d_{\mathrm{out}}(V)}{2\geomNeighborTwelve},\; \frac{d}{N_\varphi}\right\}
- = \left\{\mathbf{\frac{3}{8}},\; \mathbf{\frac{7}{24} \approx 0{,}2917},\; \mathbf{\frac{3}{13} \approx 0{,}2308}\right\}
- \end{equation}
+ \useformulashort{bio-guldberg-and-critical-z}
  (опыт: \gls{symb:auto:m5bc779dc} для \gls{symb:auto:m4744d556}; \gls{symb:auto:m7d1650bd} для \gls{symb:auto:m5003646b} и \gls{symb:auto:mce979c91} для \gls{symb:auto:m4744d556}).
  При выходе геометрии молекулы за пределы сферически-симметричной оболочки \gls{symb:S1} каждый открытый ориентированный полуканал \gls{symb:auto:m8b694b2d} из \gls{symb:auto:mc07c08d7} спинорных состояний кластера \gls{symb:C13} вносит в ацентрический фактор Питцера квант \gls{symb:auto:m9112cd94}:
- \begin{equation}
- \label{eq:bio-pitzer-acentric-and-lee-kesler}
- \begin{aligned}
- \omega(k_{\mathrm{open}}) &= \frac{k_{\mathrm{open}}}{2\,N_\varphi} = \frac{k_{\mathrm{open}}}{26},\quad
- \omega(\mathrm{H_2O}) = \frac{\mathrm{mod\_bits}}{2\,N_\varphi} = \mathbf{\frac{9}{26} \approx 0{,}3462},\quad
- \frac{Z_c(\mathrm{H_2O})}{\omega(\mathrm{H_2O})} \equiv \mathbf{\frac{2}{3}},\\
- Z_c(\omega) &= \frac{d_{\mathrm{out}}(V)}{2\geomNeighborTwelve} - \frac{1}{\geomNeighborTwelve}\,\omega
- = \mathbf{\frac{7}{24} - \frac{1}{12}\,\omega} \approx 0{,}2917 - 0{,}0833\,\omega
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-pitzer-acentric-and-lee-kesler}
  (опыт NIST: \gls{symb:auto:m9d3723aa}; \gls{symb:auto:me3c38893} при опыте 0,037; \gls{symb:auto:m635ae54b} при опыте 0,152; \gls{symb:auto:m9c4388de} при опыте 0,224; \gls{symb:auto:m982b1e73} при опыте 0,301; \gls{symb:auto:m89f86bb8} при опыте 0,344 и \gls{symb:auto:m770833f8}; \gls{symb:auto:m9b6837d6} при опыте 0,565; эмпирическая прямая Ли--Кеслера: \gls{symb:auto:m23f3cd98}).
  Сами универсальные критические показатели 3D-перехода жидкость--пар в точке \gls{symb:auto:m30f518d4} являются точными рациональными дробями двухсферного шара Маккея \gls{symb:auto:m7cd5860c} и разрядности регистра \gls{symb:auto:mfdd9ea72}: индекс теплоёмкости равен первому порогу затвора \gls{symb:auto:m5ddf1eba}, индекс корреляционного радиуса из \gls{symb:auto:m0dd51fef} равен отношению полуцелых квантов \gls{symb:auto:m2e4bb249}, а аномальная размерность Фишера равна доле одной спиновой пары на \gls{symb:auto:m81cdd123} узлах, \gls{symb:auto:mc9b39743} (при подстановке в \gls{symb:auto:m3ad643fe} куб размерности \gls{symb:auto:mfed466f4} сокращается с \gls{symb:auto:m2ed3c997} нацело!):
- \begin{equation}
- \label{eq:bio-3d-critical-exponents}
- \begin{aligned}
- \alpha_{\mathrm{crit}} &= \mathbf{\frac{1}{9} \approx 0{,}1111},\quad
- \nu = \mathbf{\frac{17}{27} \approx 0{,}6296},\quad
- \eta = \mathbf{\frac{2}{55} \approx 0{,}03636},\\
- \beta &= \mathbf{\frac{323}{990} \approx 0{,}3263},\quad
- \gamma = \mathbf{\frac{68}{55} \approx 1{,}2364},\quad
- \delta = \mathbf{\frac{91}{19} \approx 4{,}7895}
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-3d-critical-exponents}
  (численный 3D-бутстрап класса Изинга: \gls{symb:auto:m56a3334f} --- согласие до \gls{symb:auto:m0407cac2} без единого подгоночного параметра);
  \item \emph{Режим~IV (пробой сферы \gls{symb:S1} при \gls{symb:auto:ma9af2ab8} мягких квантах, ионизованная плазма):} отрыв 13-узловой спинорной оболочки от центрального ядра при энергии \gls{symb:auto:m11c41f1f}.
  \end{enumerate}
 \item \textbf{Сквозной спуск по лестнице масштабов \gls{symb:auto:ma1fa3d4b} в \texttt{VACUUM\_BOIL} и термохимия распада пероксида \gls{symb:auto:m4b0e42b5}:}
  в силу теоремы о сокращении масштаба \gls{symb:Kscale} (\bcref{ch:si-sm}) спуск молекулярного графа с макроэтажа \gls{symb:auto:m90270e7b} на неизменный фон \texttt{VACUUM\_BOIL} (\gls{symb:auto:m02f5d048}) переводит чередующуюся синглетную цепь \gls{symb:auto:m0619e082} со знаками \gls{symb:auto:mc75d35b4} в стационарно связанный 4-узловой кластер под действием оператора \gls{symb:auto:m54fd1711}, тогда как фрустрированный пероксидный мостик \gls{symb:auto:mb73df921} со знаками \gls{symb:auto:mc5fad8b8} самопроизвольно размыкается затвором Паули (\gls{symb:auto:m9cd39f9c}) с разгрузкой внутренней фазовой активности \gls{symb:auto:m8e0908b4}, баллистическим выбросом триплетного пакета \gls{symb:auto:mf42e5316} и выделением тепла в океан (\gls{symb:auto:m908795b4}).
  В газовой фазе разрыв пероксидного ребра высвобождает ровно \gls{symb:auto:m88a68a64} мягких квантов на моль \gls{symb:auto:m36796603}, а при переходе в жидкую фазу разность теплот испарения пероксида (\gls{symb:auto:m4f7be794}, опыт NIST: 51,6) и воды (\gls{symb:auto:m3de734fe}, опыт: \gls{symb:auto:mf3322be5}), равная полукванту \gls{symb:auto:m0257b1c4}, сдвигает тепловой эффект реакции до \gls{symb:auto:mf1ad5c55}:
- \begin{equation}
- \label{eq:bio-peroxide-disproportionation-enthalpy}
- \begin{aligned}
- -\Delta H_{\mathrm{rxn}}^{\circ}(\text{г}) &= d_{\mathrm{out}}(E)\,E_{\mathrm{HB}} = \mathbf{5\,E_{\mathrm{HB}}} \approx 104{,}19\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{NIST: } 105{,}52),\\
- -\Delta H_{\mathrm{rxn}}^{\circ}(\text{ж}) &= \left(d_{\mathrm{out}}(E) - s_0\right)E_{\mathrm{HB}} = \mathbf{\frac{9}{2}\,E_{\mathrm{HB}}} \approx 93{,}77\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{NIST: } 98{,}05).
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-peroxide-disproportionation-enthalpy}
 \item \textbf{Планетарная атмосферная оболочка \gls{symb:auto:m3a237400} и радиационное отношение \gls{symb:auto:mdb0fd4a5}:}
  при наложении газового одеяла поверх океана \texttt{VACUUM\_BOIL} (подобно покрову МЗВ) \gls{symb:auto:m8e64a98c} фазовых слотов порогового затвора делят сухой воздух в окне \gls{symb:auto:m5e49227d} на три канонические доли: синглетный диамагнитный азот \gls{symb:auto:mf5ad46d5} (\gls{symb:auto:m7ec14f28}, \gls{symb:auto:m023afe2b}) занимает \gls{symb:auto:mc66e6694} слота (\gls{symb:auto:me8d41406}, опыт: 78,08\%), триплетный парамагнитный кислород \gls{symb:auto:m8411205e} (\gls{symb:auto:mf66bdf89}, \gls{symb:auto:m90f50c69}) занимает \gls{symb:auto:m28295d29} слотов (\gls{symb:auto:m22eb06f4}, опыт: 20,95\%), а сферически замкнутый аргон \gls{symb:auto:m9a4c4efd} (\gls{symb:auto:mdbb7d78e}) и малые примеси занимают \gls{symb:auto:mc492cee1} слот (\gls{symb:auto:m07a7178c}, опыт: 0,97\%; сумма \gls{symb:auto:m5c3a4c5e}, средняя молярная масса \gls{symb:auto:m73fa641b} против стандарта ISA \gls{symb:auto:mcf919ba6}, откл.\ 0,11\%).
  На верхней кромке конвективного одеяла из \gls{symb:auto:mbd638444} слоёв (тропопаузе) открыты ровно \gls{symb:auto:md3ddb4a9} слотов вершинного канала из 81, а отношение потока теплового излучения у поверхности планеты \gls{symb:auto:m992ba626} к потоку на тропопаузе \gls{symb:auto:m0ab25c04} равно отношению числа Паули \gls{symb:auto:m8c534fd1} к ёмкости мёртвой зоны затвора \gls{symb:auto:m4d405169}:
- \begin{equation}
- \label{eq:bio-planetary-blanket-pauli-heisenberg}
- \begin{aligned}
- \frac{F_{\mathrm{surf}}}{F_{\mathrm{trop}}} &= \frac{\Phi_{\mathrm{Pauli}}}{|\mathcal{E}_{\mathrm{Heis}}|} = \frac{256}{81} = \left(\frac{4}{3}\right)^{\!4}
- \implies \frac{T_{\mathrm{surf}}^{(m)}}{T_{\mathrm{trop}}^{(m)}} = \frac{d_{\mathrm{in}}(\square)}{d} = \mathbf{\frac{4}{3}},\\
- T_{\mathrm{trop}}^{(m)} &= \mathbf{\frac{7}{81}\,T_{\mathrm{soft}}^{(m)}} \approx \bigl\{61{,}9,\ \mathbf{216{,}58},\ 433{,}2\bigr\}\ \text{К},\\
- T_{\mathrm{surf}}^{(m)} &= \mathbf{\frac{28}{243}\,T_{\mathrm{soft}}^{(m)}} \approx \bigl\{82{,}5,\ \mathbf{288{,}77},\ 577{,}5\bigr\}\ \text{К}
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-planetary-blanket-pauli-heisenberg}
  (при \gls{symb:auto:m5e49227d} на Земле в Международной стандартной атмосфере ISA: \gls{symb:auto:m744c1328}, откл.\ \gls{symb:auto:m8d3a4e62} или 0,03\%; средняя приземная температура \gls{symb:auto:m3deb8041}, откл.\ \gls{symb:auto:md4c16e1e} или 0,21\%; перепад по тропосфере \gls{symb:auto:m9c2664a7} против \gls{symb:auto:m45ed62aa} в ISA, а середина 6-слойного одеяла \gls{symb:auto:mb650f578} на \gls{symb:auto:me7c2f831} имеет температуру эффективного излучения в космос \gls{symb:auto:m3558aa3b}).
 \end{enumerate}
 \end{theorem}

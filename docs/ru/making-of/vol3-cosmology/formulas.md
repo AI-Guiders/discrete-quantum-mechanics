@@ -14,9 +14,11 @@ $$
 
 ---
 
-## [Девятибитный начальный вектор Вселенной ($\mathrm{IV}\in\mathbb{Z}_{512}$), механизм Киббла–Зурека и барионная асимметрия](ch02.md)
+## [Девятибитный начальный вектор Вселенной ($\mathrm{IV}\in\mathbb{Z}_{512}$), рождение топологических дефектов по Т. Кибблу и В. Зуреку и барионная асимметрия](ch02.md)
 
-**[(2)](ch02.md#eq:cosmo-9bit-iv-def)** · §2.2 — *Теорема о 9-битном начальном векторе зародыша ($\mathrm{IV}=263$) и барионной асимметрии $\eta_B$* · `eq:cosmo-9bit-iv-def`
+### §2.2. Теорема о 9-битном начальном векторе зародыша ($\mathrm{IV}=263$) и барионной асимметрии $\eta_B$
+
+**[(2)](ch02.md#eq:cosmo-9bit-iv-def)** · §2.2 · `eq:cosmo-9bit-iv-def`
 
 $$
 \begin{aligned}
@@ -27,7 +29,7 @@ $$
 
 ---
 
-**[(3)](ch02.md#eq:cosmo-canonical-seed-263)** · §2.2 — *Теорема о 9-битном начальном векторе зародыша ($\mathrm{IV}=263$) и барионной асимметрии $\eta_B$* · `eq:cosmo-canonical-seed-263`
+**[(3)](ch02.md#eq:cosmo-canonical-seed-263)** · §2.2 · `eq:cosmo-canonical-seed-263`
 
 $$
 \mathrm{IV}_{\mathrm{bubble}} = 2^{ N_{\mathrm{hier}} } + d_{\mathrm{soft}} = 256 + 7 = 263 = \texttt{0b1\_00000111}. \tag{3}
@@ -35,7 +37,7 @@ $$
 
 ---
 
-**[(4)](ch02.md#eq:cosmo-baryon-to-photon)** · §2.2 — *Теорема о 9-битном начальном векторе зародыша ($\mathrm{IV}=263$) и барионной асимметрии $\eta_B$* · `eq:cosmo-baryon-to-photon`
+**[(4)](ch02.md#eq:cosmo-baryon-to-photon)** · §2.2 · `eq:cosmo-baryon-to-photon`
 
 $$
 \eta_B:= \frac{n_B}{n_\gamma}
@@ -48,7 +50,9 @@ $$
 
 ## [Структура космологического горизонта: $\Lambda_{\mathrm{bubble}}$, отношение тёмного ореола к барионам $\Omega_{\mathrm{DM}}/\Omega_b = 16/3$ и тепловой спектр пузыря](ch03.md)
 
-**[(5)](ch03.md#eq:cosmo-lambda-bubble)** · §3.1 — *Решение проблемы космологической постоянной: $\Lambda_{ M} \equiv 0$ и кривизна горизонта $\Lambda_{\mathrm{bubble}}$* · `eq:cosmo-lambda-bubble`
+### §3.1. Решение проблемы космологической постоянной: $\Lambda_{ M} \equiv 0$ и кривизна горизонта $\Lambda_{\mathrm{bubble}}$
+
+**[(5)](ch03.md#eq:cosmo-lambda-bubble)** · §3.1 · `eq:cosmo-lambda-bubble`
 
 $$
 \Lambda_{\mathrm{bubble}}\,\ell_P^2
@@ -59,7 +63,9 @@ $$
 
 ---
 
-**[(6)](ch03.md#eq:cosmo-zero-dark-residual)** · §3.2 — *Запрет частиц «тёмной материи» ($D_{\mathrm{dark}} \equiv 0$) и вакуумно-голономный ореол $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$* · `eq:cosmo-zero-dark-residual`
+### §3.2. Запрет частиц «тёмной материи» ($D_{\mathrm{dark}} \equiv 0$) и вакуумно-голономный ореол $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$
+
+**[(6)](ch03.md#eq:cosmo-zero-dark-residual)** · §3.2 · `eq:cosmo-zero-dark-residual`
 
 $$
 D(x) \;-\; \Bigl(\underbrace{8192 + 128\,\mu_x^2 + 128\,\mu_x\sum_{y\in x+O_2}\mu_y}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{y\in x+O_2}\mu_x\mu_y\,|A_{xy}|}_{\delta K(x)}\Bigr) \;\equiv\; 0. \tag{6}
@@ -67,7 +73,7 @@ $$
 
 ---
 
-**[(7)](ch03.md#eq:cosmo-vacuum-halo-impedance)** · §3.2 — *Запрет частиц «тёмной материи» ($D_{\mathrm{dark}} \equiv 0$) и вакуумно-голономный ореол $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$* · `eq:cosmo-vacuum-halo-impedance`
+**[(7)](ch03.md#eq:cosmo-vacuum-halo-impedance)** · §3.2 · `eq:cosmo-vacuum-halo-impedance`
 
 $$
 D_{\mathrm{vac}}(x) \;=\; 9856 \;-\; \sum_{y\in x+O_2} |A_{xy}|,
@@ -77,7 +83,7 @@ $$
 
 ---
 
-**[(8)](ch03.md#eq:cosmo-dm-baryon-16-over-3)** · §3.2 — *Запрет частиц «тёмной материи» ($D_{\mathrm{dark}} \equiv 0$) и вакуумно-голономный ореол $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$* · `eq:cosmo-dm-baryon-16-over-3`
+**[(8)](ch03.md#eq:cosmo-dm-baryon-16-over-3)** · §3.2 · `eq:cosmo-dm-baryon-16-over-3`
 
 $$
 \frac{\Omega_{\mathrm{DM}}}{\Omega_b}
@@ -90,7 +96,9 @@ $$
 
 ---
 
-**[(9)](ch03.md#eq:cosmo-theta-rec-natural)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-theta-rec-natural`
+### §3.3. Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)
+
+**[(9)](ch03.md#eq:cosmo-theta-rec-natural)** · §3.3 · `eq:cosmo-theta-rec-natural`
 
 $$
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ly}\alpha}}
@@ -103,7 +111,7 @@ $$
 
 ---
 
-**[(10)](ch03.md#eq:cosmo-redshift-dilation)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-redshift-dilation`
+**[(10)](ch03.md#eq:cosmo-redshift-dilation)** · §3.3 · `eq:cosmo-redshift-dilation`
 
 $$
 1 + z_{\mathrm{CMB}}
@@ -116,7 +124,7 @@ $$
 
 ---
 
-**[(11)](ch03.md#eq:cosmo-theta-cmb-natural)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-theta-cmb-natural`
+**[(11)](ch03.md#eq:cosmo-theta-cmb-natural)** · §3.3 · `eq:cosmo-theta-cmb-natural`
 
 $$
 \begin{aligned}
@@ -132,7 +140,7 @@ $$
 
 ---
 
-**[(12)](ch03.md#eq:cosmo-rdisc-geometric)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-rdisc-geometric`
+**[(12)](ch03.md#eq:cosmo-rdisc-geometric)** · §3.3 · `eq:cosmo-rdisc-geometric`
 
 $$
 \begin{aligned}
@@ -151,7 +159,7 @@ $$
 
 ---
 
-**[(13)](ch03.md#eq:cosmo-theta-cmb-in-e0)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-theta-cmb-in-e0`
+**[(13)](ch03.md#eq:cosmo-theta-cmb-in-e0)** · §3.3 · `eq:cosmo-theta-cmb-in-e0`
 
 $$
 \begin{aligned}
@@ -166,7 +174,7 @@ $$
 
 ---
 
-**[(14)](ch03.md#eq:cosmo-five-splitting-primes-zi)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-five-splitting-primes-zi`
+**[(14)](ch03.md#eq:cosmo-five-splitting-primes-zi)** · §3.3 · `eq:cosmo-five-splitting-primes-zi`
 
 $$
 \begin{aligned}
@@ -180,7 +188,7 @@ $$
 
 ---
 
-**[(15)](ch03.md#eq:cosmo-brahmagupta-65)** · §3.3 — *Две тепловые ванны и замкнутый вывод теплового кванта реликтового излучения в естественной шкале (без $k_{\mathrm{B}}$)* · `eq:cosmo-brahmagupta-65`
+**[(15)](ch03.md#eq:cosmo-brahmagupta-65)** · §3.3 · `eq:cosmo-brahmagupta-65`
 
 $$
 d_{\mathrm{out}}(E)\,N_\varphi
@@ -191,7 +199,9 @@ $$
 
 ---
 
-**[(16)](ch03.md#eq:cosmo-bbn-yp-dh)** · §3.4 — *Двухкаскадная эволюция сида $\mathrm{IV}=263$ через полупериодное горлышко $\tau_{\mathrm{neck}} = N_{\mathrm{ring}}/2 = 256$ и природа ранних ядер JWST* · `eq:cosmo-bbn-yp-dh`
+### §3.4. Двухкаскадная эволюция сида $\mathrm{IV}=263$ через полупериодное горлышко $\tau_{\mathrm{neck}} = N_{\mathrm{ring}}/2 = 256$ и природа ранних ядер JWST
+
+**[(16)](ch03.md#eq:cosmo-bbn-yp-dh)** · §3.4 · `eq:cosmo-bbn-yp-dh`
 
 $$
 Y_p = \frac{1}{d_{\mathrm{in}}(\square)}\!\left(1 - \frac{1}{d_{\mathrm{in}}(\square)\,N_\varphi}\right) \approx 0{,}24519,
@@ -203,7 +213,9 @@ $$
 
 ## [Обработка результатов измерений](ch05.md)
 
-**[(17)](ch05.md#eq:expanded-uncertainty)** · §5.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §5.2. Прямые измерения
+
+**[(17)](ch05.md#eq:expanded-uncertainty)** · §5.2 · `eq:expanded-uncertainty`
 
 $$
 U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{17}
@@ -211,7 +223,9 @@ $$
 
 ---
 
-**[(18)](ch05.md#eq:indirect-func-def)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
+### §5.3. Косвенные измерения и перенос неопределённости
+
+**[(18)](ch05.md#eq:indirect-func-def)** · §5.3 · `eq:indirect-func-def`
 
 $$
 y \;=\; f(x_1, \dots, x_n) \tag{18}
@@ -219,7 +233,7 @@ $$
 
 ---
 
-**[(19)](ch05.md#eq:gum-linear)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(19)](ch05.md#eq:gum-linear)** · §5.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
@@ -228,7 +242,7 @@ $$
 
 ---
 
-**[(20)](ch05.md#eq:gum-relative)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(20)](ch05.md#eq:gum-relative)** · §5.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
@@ -238,7 +252,7 @@ $$
 
 ---
 
-**[(21)](ch05.md#eq:para-ps-tau)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(21)](ch05.md#eq:para-ps-tau)** · §5.3 · `eq:para-ps-tau`
 
 $$
 \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{21}
@@ -256,7 +270,7 @@ $$
 
 ---
 
-**[(22)](ch05.md#eq:tau-relative-unc)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(22)](ch05.md#eq:tau-relative-unc)** · §5.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
@@ -265,7 +279,9 @@ $$
 
 ---
 
-**[(23)](ch05.md#eq:student-ci)** · §5.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §5.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(23)](ch05.md#eq:student-ci)** · §5.4 · `eq:student-ci`
 
 $$
 \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{23}
@@ -273,7 +289,9 @@ $$
 
 ---
 
-**[(24)](ch05.md#eq:combined-unc)** · §5.5 — *Сравнение с эталоном* · `eq:combined-unc`
+### §5.5. Сравнение с эталоном
+
+**[(24)](ch05.md#eq:combined-unc)** · §5.5 · `eq:combined-unc`
 
 $$
 u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{24}
@@ -281,7 +299,7 @@ $$
 
 ---
 
-**[(25)](ch05.md#eq:en-score)** · §5.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(25)](ch05.md#eq:en-score)** · §5.5 · `eq:en-score`
 
 $$
 E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{25}
@@ -289,7 +307,9 @@ $$
 
 ---
 
-**[(26)](ch05.md#eq:chi2-cov-metric)** · §5.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+### §5.6. Совместная проверка нескольких наблюдаемых
+
+**[(26)](ch05.md#eq:chi2-cov-metric)** · §5.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}

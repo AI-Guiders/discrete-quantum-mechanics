@@ -1,58 +1,41 @@
-\chapter{Discrete Rotator on \gls{symb:Z4Q}, Matrix Algebra over \gls{symb:Qisqrtd}, and Division-Free Calculus}
+\chapter{Дискретный ротатор на \gls{symb:Z4Q}, матричная алгебра над \gls{symb:Qisqrtd} и анализ без делений}
 
 \label{ch:math-rotator-calculus}
 
-\section{Euler Character on the \gls{symb:L1}-Diamond, Constant Wronskian, and Weierstrass Parameterization}
+\section{Характер Эйлера на алмазе \gls{symb:L1}, постоянный вронскиан и параметризация Вейерштрасса}
 
-Consider an arbitrary positive integer quarter-period~\gls{symb:Qsquare} in~\gls{symb:Nset}. On the cyclic ring~\gls{symb:Z4Q}, the rotator state vector is defined by the piecewise-linear traversal of the four quadrants of the~\gls{symb:L1}-diamond:
+Рассмотрим произвольный положительный целочисленный четверть-период~\gls{symb:Qsquare} из~\gls{symb:Nset}. На циклическом кольце~\gls{symb:Z4Q} вектор состояния ротатора определяется кусочно-линейным обходом четырёх квадрантов алмаза нормы~\gls{symb:L1}:
 \[
  \mathbf{u}_Q(\varphi) \;=\; \bigl(\mathcal{C}_Q(\varphi),\; \mathcal{S}_Q(\varphi)\bigr)^{\mathsf{T}} \in [-Q, +Q]^2, \qquad
  \|\mathbf{u}_Q(\varphi)\|_1 \;=\; |\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)| \;\equiv\; Q,
 \]
-where the coordinates are linear in the first quadrant and extended to all four quadrants by the action of the symplectic rotation matrix in~\gls{symb:SL2Z}:
-\begin{equation}
- \label{eq:math-rotator-quarter-shift}
- \mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}, \qquad
- J \;=\; \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 \;=\; -I_2.
-\end{equation}
+где в первом квадранте координаты линейны, а продолжение на остальные квадранты задаётся действием симплектической матрицы поворота из группы~\gls{symb:SL2Z}:
+\useformulashort{math-rotator-quarter-shift}
 
-\begin{theorem}[Constant Difference Wronskian and Matrix Representation of \gls{symb:Qisqrtd}]
+\begin{theorem}[Постоянный разностный вронскиан и матричное представление полей \gls{symb:Qisqrtd}]
 \label{thm:math-wronskian-weierstrass-quadratures}
 \lean{thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz, thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals, thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields}
 \leanok
-For every positive quarter-period~\gls{symb:Qsquare} on the ring~\gls{symb:Z4Q}, the following unconditional constructive identities hold:
+Для любого положительного четверть-периода~\gls{symb:Qsquare} на кольце~\gls{symb:Z4Q} выполняются следующие безусловные конструктивные тождества:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Identically Constant Wronskian Determinant and Discrete Fundamental Theorem of Calculus:}
- for the unit forward difference of the state vector along the ring~\gls{symb:Z4Q}, the discrete Wronskian equals the determinant of two adjacent state vectors and is identically equal to the quarter-period~\gls{symb:Qsquare} at every point of the ring (including the corner vertices), while the finite sum of the first difference of any integer function telescopes exactly:
- \begin{align}
- \mathcal{W}_Q(\varphi) &:= \det\bigl[\mathbf{u}_Q(\varphi),\; \mathbf{u}_Q(\varphi+1)\bigr] \;=\; \mathbf{u}_Q(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_Q(\varphi) \;\equiv\; Q, \label{eq:math-const-wronskian} \\
- \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) &\equiv F(a + N) - F(a). \label{eq:math-newton-leibniz}
- \end{align}
-\item \textbf{Rational Parameterization of the Unit Circle~\gls{symb:S1Q} via the Weierstrass Substitution and Absence of Zero Divisors:}
- the homogeneous Weierstrass vector:
+\item \textbf{Тождественное постоянство определителя вронскиана и формула Ньютона--Лейбница:}
+ для единичного шага приращения вектора состояния вдоль кольца~\gls{symb:Z4Q} дискретный вронскиан равен определителю матрицы двух соседних состояний и тождественно равен четверть-периоду~\gls{symb:Qsquare} в каждой точке кольца (включая угловые вершины смены наклона), а конечный интеграл первой разности любой целочисленной функции телескопически точен:
+ \useformulashort{math-const-wronskian}
+\useformula{math-newton-leibniz}
+\item \textbf{Рациональная параметризация окружности~\gls{symb:S1Q} по формулам Вейерштрасса и отсутствие делителей нуля:}
+ однородный вектор Вейерштрасса:
  \[
  (X_T, Y_T, R_T)^{\mathsf{T}} \;=\; \bigl(\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\ 2\mathcal{C}_Q\mathcal{S}_Q,\ \|\mathbf{u}_Q\|_2^2\bigr)^{\mathsf{T}}
  \]
- lies identically on the Euclidean circle~\gls{symb:S1Q} by Brahmagupta's identity, and the squared Euclidean norm is strictly positive at all points of the~\gls{symb:L1}-diamond:
- \begin{align}
- X_T^2 + Y_T^2 &= (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 \;\equiv\; (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 \;=\; R_T^2, \label{eq:math-weierstrass-circle} \\
- 2\,R_T &= 2\,\|\mathbf{u}_Q\|_2^2 \;\equiv\; (\mathcal{C}_Q + \mathcal{S}_Q)^2 + (\mathcal{C}_Q - \mathcal{S}_Q)^2 \;\ge\; Q^2 \;\ge\; 1. \label{eq:math-no-zero-divisors}
- \end{align}
-\item \textbf{Matrix Representation and Division-Free Inversion in~\gls{symb:Qi}, \gls{symb:Qsqrtm}, and~\gls{symb:Qisqrt2}:}
- every homogeneous element of a quadratic field~\gls{symb:Qsqrtm} is isomorphically represented by its regular multiplication matrix in~\gls{symb:M2Z}, and in the cyclotomic field~\gls{symb:Qisqrt2} by a fourth-order block matrix. Division-free multiplicative inversion is given by the adjugate matrix and determinant:
- \begin{equation}
- \label{eq:math-gauss-inv}
- [L_z: D]^{-1} \;=\; \bigl[D\,\operatorname{adj}(L_z) \;:\; \det(L_z)\bigr], \qquad
- \operatorname{adj}\begin{pmatrix} a & m b \\ b & a \end{pmatrix} \;=\; \begin{pmatrix} a & -m b \\ -b & a \end{pmatrix}, \qquad
- \det(L_{a+b\sqrt{m}}) \;=\; a^2 - m b^2,
- \end{equation}
- yielding for the Gaussian field~\gls{symb:Qi} and quadratic field~\gls{symb:Qsqrtm}:
- \begin{equation}
- \label{eq:math-quad-inv}
- \operatorname{gaussFieldInv}(X, Y, R) \;:=\; \bigl(R X,\; -R Y,\; X^2 + Y^2\bigr), \qquad
- \operatorname{quadFieldInv}_m(a, b, D) \;:=\; \bigl(D a,\; -D b,\; a^2 - m b^2\bigr),
- \end{equation}
- while the primitive eighth root of unity~\gls{symb:zeta8} in~\gls{symb:Qisqrt2} satisfies the exact cyclotomic relations:
+ по тождеству Брахмагупты тождественно лежит на евклидовой окружности~\gls{symb:S1Q}, а квадрат евклидовой нормы строго положителен во всех точках алмаза нормы~\gls{symb:L1}:
+ \useformulashort{math-weierstrass-circle}
+\useformulashort{math-no-zero-divisors}
+\item \textbf{Матричное представление и обращение без деления в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}:}
+ каждый однородный элемент квадратичного поля~\gls{symb:Qsqrtm} изоморфно представляется регулярной матрицей умножения в кольце~\gls{symb:M2Z}, а в круговом поле~\gls{symb:Qisqrt2} --- блочной матрицей четвёртого порядка. Мультипликативное обращение без деления задаётся присоединённой матрицей и определителем:
+ \useformulashort{math-gauss-inv}
+ что для гауссова поля~\gls{symb:Qi} и квадратичного поля~\gls{symb:Qsqrtm} даёт:
+ \useformulashort{math-quad-inv}
+ причём первообразный корень восьмой степени из единицы~\gls{symb:zeta8} из поля~\gls{symb:Qisqrt2} удовлетворяет точным круговым тождествам:
  \[
  \zeta_8 \;=\; \frac{1+i}{\sqrt{2}} \in \mathbb{Q}(i,\sqrt{2}), \qquad
  \zeta_8^2 \;=\; i, \qquad \zeta_8^4 \;=\; -1, \qquad \zeta_8^8 \;=\; +1, \qquad \zeta_8\bar{\zeta}_8 \;=\; +1.
@@ -62,54 +45,48 @@ For every positive quarter-period~\gls{symb:Qsquare} on the ring~\gls{symb:Z4Q},
 
 \begin{proof}
 \leanok
-In item~(1), inside the first quadrant direct determinant evaluation gives:
+В пункте~(1) внутри первого квадранта прямое вычисление определителя даёт:
 \[
  \det\begin{pmatrix} Q-m & Q-m-1 \\ m & m+1 \end{pmatrix} \;=\; (Q - m)(m + 1) - m(Q - m - 1) \;=\; Q,
 \]
-and the unimodular rotation~\eqref{eq:math-rotator-quarter-shift} in~\gls{symb:SL2Z} preserves the determinant across all four quadrants. Item~(2) follows by expanding the squares, and item~(3) follows from the adjugate matrix identity in~\gls{symb:MnZ}:
+а унимодулярный поворот~\eqref{eq:math-rotator-quarter-shift} из группы~\gls{symb:SL2Z} сохраняет определитель во всех четырёх квадрантах. В пункте~(2) равенства~\eqref{eq:math-weierstrass-circle}--\eqref{eq:math-no-zero-divisors} следуют из раскрытия скобок, а в пункте~(3) --- из матричного тождества для присоединённой матрицы в кольце~\gls{symb:MnZ}:
 \[
  L_z\,\operatorname{adj}(L_z) \;=\; \det(L_z)\,I_n.
 \]
 \end{proof}
 
-\section{Quotient Derivative Tower, Multidimensional Simpson Cubature, and de~Rham Cohomology}
+\section{Башня производных частного, многомерная кубатура Симпсона и когомологии де~Рама}
 
-\begin{theorem}[Quotient Derivative Tower, Simpson Cubature on \gls{symb:O2_d}, and de~Rham Cohomology]
+\begin{theorem}[Башня производных частного, кубатура Симпсона на \gls{symb:O2_d} и когомологии де~Рама]
 \label{thm:math-c-infinity-simpson-derham}
 \lean{thm3_continuum_integration_from_cuboctahedron_archimedes_layers, thm35_general_field_derivative_operator_quotient_wronskian_and_variational_euler_lagrange, thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients, thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure}
 \uses{thm:math-wronskian-weierstrass-quadratures}
 \leanok
-For any integer functions on the lattice~\gls{symb:auto:Z} with first-order forward difference operator:
+Для любых целочисленных функций на решётке~\gls{symb:auto:Z} с разностным оператором первого порядка:
 \[
- (Df)(x) \;=\; f(x+1) - f(x),
+ (Df)(x) \;=\; f(x+1) - f(x)
 \]
-the following laws hold:
+выполняются следующие законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Pole-Free Recursive Quotient Derivative Tower of All Orders:}
- the homogeneous numerator-denominator vector of the quotient difference of arbitrary order:
- \begin{align}
- N_0(x) &:= f(x), \qquad
- N_{n+1}(x) \;:=\; N_n(x+1)\,g(x) - N_n(x)\,g(x+n+1), \label{eq:math-quot-numer-tower} \\
- G_n(x) &:= \prod_{j=0}^n g(x+j) \label{eq:math-quot-denom-tower}
- \end{align}
- satisfies the exact step identity:
+\item \textbf{Рекуррентная башня производных отношения во всех порядках без полюсов:}
+ однородный вектор числителя и знаменателя производной частного произвольного порядка:
+ \useformulashort{math-quot-numer-tower}
+\useformulashort{math-quot-denom-tower}
+ удовлетворяет точному шаговому тождеству:
  \[
  \bigl(N_n(x+1)\,G_n(x) - N_n(x)\,G_n(x+1)\bigr)\,g(x) \;\equiv\; N_{n+1}(x)\,G_n(x),
  \]
- and for the homogeneous Weierstrass denominator~\eqref{eq:math-no-zero-divisors} the denominator remains strictly positive for all orders and at all lattice sites.
-\item \textbf{Incidence Matrix and Simpson Cubature on the Shell~\gls{symb:O2_d}:}
- the direction rays of the shell~\gls{symb:O2_d} form an incidence matrix with scalar isotropic Gram matrix:
+ причём для однородного знаменателя Вейерштрасса~\eqref{eq:math-no-zero-divisors} во всех порядках дифференцирования и во всех узлах знаменатель остаётся строго положительным.
+\item \textbf{Матрица инцидентности и кубатура Симпсона на оболочке~\gls{symb:O2_d}:}
+ направляющие лучи оболочки~\gls{symb:O2_d} образуют матрицу инцидентности со скалярным изотропным граммианом:
  \[
  E^{\mathsf{T}}E \;=\; 4(d-1)\,I_d.
  \]
- Slicing~\gls{symb:O2_d} along any coordinate axis yields three belts which together with the central rest weight produce Simpson's parabolic weights:
- \begin{equation}
- \label{eq:math-simpson-weights-d}
- \bigl(|Z_{-1}(d)|,\; |Z_0(d)| + w_0(d),\; |Z_{+1}(d)|\bigr) \;\equiv\; 2(d-1)\times(1,\; 4,\; 1),
- \end{equation}
- reproducing the exact three-dimensional Riemann integral on any cubic polynomial.
-\item \textbf{Matrix de~Rham Cochain Complex and Unipotent Matrix Inversion in~\gls{symb:MnZ}:}
- the coboundary incidence matrices~\gls{symb:D0} (on edges), \gls{symb:D1} (on faces), and~\gls{symb:D2} (on 3-cells) satisfy nilpotency, and any unipotent matrix with third-order nilpotent perturbation is inverted in~\gls{symb:MnZ} without division:
+ Сечение оболочки~\gls{symb:O2_d} вдоль любой координатной оси образует три пояса, которые в сумме с центральным весом покоя дают параболические веса кубатуры Симпсона:
+ \useformulashort{math-simpson-weights-d}
+ воспроизводя точный трёхмерный интеграл Римана на произвольном кубическом многочлене.
+\item \textbf{Матричный комплекс когомологий де~Рама и обращение нильпотентных матриц в~\gls{symb:MnZ}:}
+ граничные матрицы инцидентности~\gls{symb:D0} (на рёбрах), \gls{symb:D1} (на гранях) и~\gls{symb:D2} (на трёхмерных ячейках) удовлетворяют условиям нильпотентности, а любая унипотентная матрица с нильпотентной добавкой третьей степени обращается в кольце~\gls{symb:MnZ} без деления:
  \[
  D_1 D_0 \;=\; 0, \qquad D_2 D_1 \;=\; 0, \qquad
  (I_n + N_{\mathrm{nil}})^{-1} \;=\; I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \quad (N_{\mathrm{nil}}^3 = 0).
@@ -119,62 +96,44 @@ the following laws hold:
 
 \begin{proof}
 \leanok
-From product definition~\eqref{eq:math-quot-denom-tower} we have the shift relation:
+Из определения произведения~\eqref{eq:math-quot-denom-tower} следует сдвиговое соотношение:
 \[
  G_n(x+1)\,g(x) \;=\; g(x+n+1)\,G_n(x) \;=\; G_{n+1}(x),
 \]
-so factoring out the common denominator proves recursive step~\eqref{eq:math-quot-numer-tower}. Simpson's weight identity~\eqref{eq:math-simpson-weights-d} and unipotent inversion follow by direct expansion.
+откуда вынесение общего множителя доказывает рекуррентный шаг~\eqref{eq:math-quot-numer-tower}. Тождество весов Симпсона~\eqref{eq:math-simpson-weights-d} и обращение унипотентной матрицы проверяются раскрытием скобок.
 \end{proof}
 
-\section{Polar-Cartesian Bijection and Hyperbolic Parameterization}
+\section{Биекция полярных и декартовых координат и гиперболическая параметризация}
 
-In natural polar coordinates on the ring~\gls{symb:Z4Q}, the mapping to the Cartesian vector and the inverse recovery of the polar radius and angle, as well as hyperbolic functions and their inversion, are performed in pure integers without infinite series, square roots, or logarithms.
+В естественных полярных координатах на кольце~\gls{symb:Z4Q} переход к декартову вектору и обратное восстановление полярного радиуса и угла, а также гиперболические функции и их обращение выполняются в целых числах без бесконечных рядов, квадратных корней и логарифмов.
 
-\begin{theorem}[Integer Polar-Cartesian Bijection and Inversion of Hyperbolic Functions]
+\begin{theorem}[Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций]
 \label{thm:math-inverse-trig-hyperbolic}
 \lean{minkowski_hyperbola_poly_identity, exact_inverse_trig_and_rootfree_hyperbolic_calculus}
 \uses{thm:math-wronskian-weierstrass-quadratures}
 \leanok
-For every positive quarter-period~\gls{symb:Qsquare}, positive polar radius, polar angle on~\gls{symb:Z4Q}, and integer light-cone coordinates, the following unconditional identities hold:
+Для любого положительного четверть-периода~\gls{symb:Qsquare}, произвольного положительного полярного радиуса, полярного угла на кольце~\gls{symb:Z4Q} и целочисленных координат светового конуса выполняются следующие безусловные тождества:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Exact Integer Polar-Cartesian Bijection without Roots or Series:}
- for the Cartesian vector on the~\gls{symb:L1}-diamond:
+\item \textbf{Точная целочисленная биекция полярных и декартовых координат без корней и рядов:}
+ для декартова вектора на алмазе нормы~\gls{symb:L1}:
  \[
  \mathbf{x} \;=\; (X, Y)^{\mathsf{T}} \;=\; M\,\mathbf{u}_Q(\varphi), \qquad
  \|\mathbf{x}\|_1 \;=\; |X| + |Y| \;=\; M\,Q,
  \]
- the polar radius and first-quadrant polar angle are recovered with zero error:
- \begin{equation}
- \label{eq:math-atan-acot-l1}
- M \;=\; \frac{\|\mathbf{x}\|_1}{Q}, \qquad
- \operatorname{atan}_{L^1}(Y, X) \;:=\; \frac{Q\,Y}{\|\mathbf{x}\|_1} \;\equiv\; \varphi, \qquad
- \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi.
- \end{equation}
-\item \textbf{Projective Hyperbolic Triple and Light-Cone Invariant:}
- interchanging the horizontal leg and hypotenuse in the Weierstrass parameterization defines the integer hyperbolic cosine, hyperbolic sine, and hyperbolic denominator:
- \begin{equation}
- \label{eq:math-gudermann-hyperbolic-triple}
- \mathcal{Ch}_Q(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 + \mathcal{S}_Q(\varphi)^2, \qquad
- \mathcal{Sh}_Q(\varphi) \;:=\; 2\,\mathcal{C}_Q(\varphi)\,\mathcal{S}_Q(\varphi), \qquad
- D_{\mathrm{hyp}}(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 - \mathcal{S}_Q(\varphi)^2,
- \end{equation}
- which lie identically on the invariant hyperbola in Minkowski space and preserve the light-cone sum across~\gls{symb:Z4Q}:
- \begin{align}
- \mathcal{Ch}_Q(\varphi)^2 - \mathcal{Sh}_Q(\varphi)^2 &\equiv D_{\mathrm{hyp}}(\varphi)^2, \label{eq:math-minkowski-hyperbola-id} \\
- \mathcal{Ch}_Q(\varphi) + \bigl|\mathcal{Sh}_Q(\varphi)\bigr| &\equiv \bigl(|\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)|\bigr)^2 \;\equiv\; Q^2. \label{eq:math-hyperbolic-lightcone-const}
- \end{align}
-\item \textbf{Root-Free and Logarithm-Free Inversion of Hyperbolic Functions:}
- by virtue of the exact polynomial factorization:
- \begin{equation}
- \label{eq:math-invhyp-factorization}
- \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \;\equiv\; 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr),
- \end{equation}
- in the first quadrant the inverse hyperbolic operator recovers the exact phase angle by a single division by twice the quarter-period~\gls{symb:Qsquare} without roots or logarithms:
- \begin{equation}
- \label{eq:math-invhyp-exact}
- \operatorname{invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi),\, \mathcal{Sh}_Q(\varphi),\, D_{\mathrm{hyp}}(\varphi)\bigr) \;:=\; \frac{\mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi)}{2\,Q} \;\equiv\; \varphi,
- \end{equation}
- while on light-cone coordinates the projective hyperbolic tangent and cotangent are inverted by the linear Cayley transform:
+ полярный радиус и полярный угол в первом квадранте восстанавливаются с нулевой погрешностью:
+ \useformulashort{math-atan-acot-l1}
+\item \textbf{Проективная гиперболическая тройка и инвариант светового конуса:}
+ перестановка горизонтального катета и гипотенузы в параметризации Вейерштрасса определяет целочисленные гиперболический косинус, гиперболический синус и гиперболический знаменатель:
+ \useformulashort{math-gudermann-hyperbolic-triple}
+ которые тождественно лежат на инвариантной гиперболе Минковского и сохраняют сумму светового конуса по всему кольцу~\gls{symb:Z4Q}:
+ \useformulashort{math-minkowski-hyperbola-id}
+\useformulashort{math-hyperbolic-lightcone-const}
+\item \textbf{Обращение гиперболических функций без корней и без логарифмов:}
+ в силу точной полиномиальной факторизации:
+ \useformulashort{math-invhyp-factorization}
+ в первом квадранте оператор обратного гиперболического синуса восстанавливает точный фазовый угол одним делением на удвоенный четверть-период~\gls{symb:Qsquare} без извлечения корней и без логарифмов:
+ \useformulashort{math-invhyp-exact}
+ а проективные гиперболический тангенс и котангенс на координатах светового конуса обращаются линейным преобразованием Кэли:
  \[
  \tanh_{\mathrm{Cayley}}(U, V) \;=\; (U - V: U + V)
  \quad\Longleftrightarrow\quad
@@ -185,68 +144,54 @@ For every positive quarter-period~\gls{symb:Qsquare}, positive polar radius, pol
 
 \begin{proof}
 \leanok
-In item~(1), substituting the first-quadrant coordinates into~\eqref{eq:math-atan-acot-l1} cancels the radius and quarter-period. In item~(2), expanding squares in~\eqref{eq:math-gudermann-hyperbolic-triple} yields~\eqref{eq:math-minkowski-hyperbola-id}--\eqref{eq:math-hyperbolic-lightcone-const}. In item~(3), combining terms in~\eqref{eq:math-invhyp-factorization} factors out the projection sum (equal to the quarter-period~\gls{symb:Qsquare}), which upon division by twice the quarter-period proves~\eqref{eq:math-invhyp-exact}.
+В пункте~(1) подстановка координат первого квадранта в~\eqref{eq:math-atan-acot-l1} сокращает радиус и четверть-период. В пункте~(2) раскрытие квадратов в~\eqref{eq:math-gudermann-hyperbolic-triple} даёт~\eqref{eq:math-minkowski-hyperbola-id}--\eqref{eq:math-hyperbolic-lightcone-const}. В пункте~(3) сложение квадратов в~\eqref{eq:math-invhyp-factorization} выносит сумму проекций (равную четверть-периоду~\gls{symb:Qsquare}), что после деления на удвоенный четверть-период доказывает~\eqref{eq:math-invhyp-exact}.
 \end{proof}
 
-\section{Quadratic Gauss Sums on \gls{symb:Z4Q} and Fresnel Integrals on \gls{symb:auto:R} and \gls{symb:auto:C}}
+\section{Квадратичные суммы Гаусса на кольце \gls{symb:Z4Q} и интегралы Френеля на полях \gls{symb:auto:R} и \gls{symb:auto:C}}
 
-The classical Fresnel integral value follows geometrically from the discrete quadratic Gauss sum on the ring~\gls{symb:Z4Q} via the binary shell decomposition of the ring, Parseval's identity, and polygon rectification on the circle, without Taylor series or lookup tables.
+Классическое значение интегралов Френеля выводится из дискретной квадратичной суммы Гаусса на кольце~\gls{symb:Z4Q} чисто геометрически --- через двоичное разложение кольца на оболочки, равенство Парсеваля и спрямление многоугольника на окружности, без использования бесконечных степенных рядов Тейлора и таблиц.
 
-\begin{theorem}[Quadratic Gauss Sums, Parseval's Identity, and Fresnel Integrals]
+\begin{theorem}[Квадратичные суммы Гаусса, равенство Парсеваля и вычисление интегралов Френеля]
 \label{thm:math-fresnel-cornu-continuum-bridge}
 \lean{thm40_table_free_continuum_fresnel_cornu_brackets_and_gauss_sum_bridge}
 \uses{thm:math-wronskian-weierstrass-quadratures, thm:math-c-infinity-simpson-derham}
 \leanok
-For any integer scale and phase ring with period, quarter-period~\gls{symb:Qsquare}, half-period, and first-quadrant bisector~\gls{symb:KP} given by:
+Для произвольного целочисленного масштаба и фазового кольца со следующими параметрами периода, четверть-периода~\gls{symb:Qsquare}, полупериода и точки биссектрисы первого квадранта~\gls{symb:KP}:
 \[
  N_{\mathrm{ring}}(b) \;=\; 8b^2, \qquad
  Q(b) \;=\; 2b^2, \qquad
  \Phi_{\mathrm{half}}(b) \;=\; 4b^2, \qquad
  K_P(b) \;=\; \frac{Q(b)}{2} \;=\; b^2,
 \]
-the following unconditional symbolic identities hold:
+выполняются следующие безусловные символьные тождества:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Concentration of the Surviving Binary Shell on the First-Quadrant Bisector~\gls{symb:KP}:}
- on all non-bisector binary shells of the ring, the quadratic residues are invariant under the half-period shift and cancel pairwise, whereas every element of the surviving odd shell:
+\item \textbf{Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта~\gls{symb:KP}:}
+ на всех небиссекторных двоичных оболочках кольца квадратичные образы инвариантны относительно полупериодного сдвига и взаимно аннулируются, тогда как для любого элемента выживающей нечётной оболочки:
  \[
  \varphi(b, k) \;=\; b(2k + 1) \qquad (k \in \mathbb{Z})
  \]
- satisfies the exact congruence:
- \begin{equation}
- \label{eq:math-fresnel-four-shells-zero}
- \varphi(b, k)^2 - K_P(b) \;\equiv\; \Phi_{\mathrm{half}}(b)\,k(k+1),
- \end{equation}
- so for all even and odd indices the square lands identically on the bisector~\gls{symb:KP} modulo the full ring period:
- \begin{align}
- \varphi(b, 2m)^2 &\equiv K_P(b) + N_{\mathrm{ring}}(b)\,m(2m+1), \label{eq:math-discrete-fresnel-even} \\
- \varphi(b, 2m+1)^2 &\equiv K_P(b) + N_{\mathrm{ring}}(b)\,(m+1)(2m+1), \label{eq:math-discrete-fresnel-odd} \\
- \mathcal{C}_{\mathrm{Fresnel}}(b) &= \mathcal{S}_{\mathrm{Fresnel}}(b) \;:=\; (4b)\,K_P(b) \;=\; 4\,b^3 \qquad \bigl(\text{at } b = 8:\; 32 \times 64 = 2\,048\bigr). \label{eq:math-discrete-fresnel-symmetry}
- \end{align}
-\item \textbf{Symbolic Parseval Identity for the Quadratic Gauss Sum:}
- the squared components of the Fresnel sum vector are related to the half-period, full ring period, and squared quarter-period~\gls{symb:Qsquare} by exact polynomial identities:
- \begin{align}
- \mathcal{C}_{\mathrm{Fresnel}}(b)^2 \;=\; \mathcal{S}_{\mathrm{Fresnel}}(b)^2 &\equiv \Phi_{\mathrm{half}}(b)\,Q(b)^2 \;=\; \frac{N_{\mathrm{ring}}(b)}{2}\,Q(b)^2 \;=\; 16\,b^6, \label{eq:math-fresnel-halfperiod-norm} \\
- \|\mathbf{I}_{\mathrm{Fresnel}}(b)\|_2^2 = \mathcal{C}_{\mathrm{Fresnel}}(b)^2 + \mathcal{S}_{\mathrm{Fresnel}}(b)^2 &\equiv N_{\mathrm{ring}}(b)\,Q(b)^2 \;=\; 32\,b^6. \label{eq:math-fresnel-plancherel-norm}
- \end{align}
-\item \textbf{Transition to the Continuum Fresnel Integrals via Polygon Rectification without Taylor Series:}
- normalizing by the quarter-period and four quadrants of the ring under polygon rectification with quadratic time step cancels the ring period identically at every scale:
- \begin{equation}
- \label{eq:math-fresnel-pi-over-8}
- \left(\frac{\mathcal{C}_{\mathrm{Fresnel}}(b)}{4\,Q(b)}\,\Delta t\right)^2
- \;=\; \frac{N_{\mathrm{ring}}(b)}{16}\cdot\frac{2\pi}{N_{\mathrm{ring}}(b)}
- \;\equiv\; \frac{\pi}{8}
- \quad\Longrightarrow\quad
- \int_0^\infty \cos(x^2)\,\mathrm{d}x \;=\; \int_0^\infty \sin(x^2)\,\mathrm{d}x \;=\; \sqrt{\frac{\pi}{8}} \;=\; \frac{1}{2}\sqrt{\frac{\pi}{2}},
- \end{equation}
- where~\gls{symb:auto:pi} is bracketed by rational perimeters of inscribed and circumscribed polygons on the circle~\eqref{eq:math-weierstrass-circle}, and the square root is extracted by the matrix Pad\'e approximant tower of Chapter~\ref{ch:math-pade-sl2-towers} without Taylor series.
+ выполняется точное сравнение:
+ \useformulashort{math-fresnel-four-shells-zero}
+ откуда при всех чётных и нечётных индексах квадрат тождественно попадает в точку биссектрисы~\gls{symb:KP} по модулю полного периода кольца:
+ \useformulashort{math-discrete-fresnel-even}
+\useformulashort{math-discrete-fresnel-odd}
+\useformulashort{math-discrete-fresnel-symmetry}
+\item \textbf{Символьное равенство Парсеваля для квадратичной суммы Гаусса:}
+ квадраты компонент вектора суммы Френеля связаны с полупериодом, полным периодом кольца и квадратом четверть-периода~\gls{symb:Qsquare} точными полиномиальными тождествами:
+ \useformulashort{math-fresnel-halfperiod-norm}
+\useformulashort{math-fresnel-plancherel-norm}
+\item \textbf{Переход к непрерывным интегралам Френеля через спрямление многоугольника без рядов Тейлора:}
+ при нормировке на четверть-период и четыре квадранта кольца и спрямлении многоугольника с квадратичным шагом времени период кольца сокращается тождественно при любом масштабе:
+ \useformulashort{math-fresnel-pi-over-8}
+ где число~\gls{symb:auto:pi} зажимается рациональными периметрами вписанных и описанных многоугольников на окружности~\eqref{eq:math-weierstrass-circle}, а квадратный корень извлекается матричной башней аппроксимантов Паде Главы~\ref{ch:math-pade-sl2-towers} без рядов Тейлора.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \leanok
-Expanding the square of an odd multiple gives:
+Раскрытие квадрата нечётного кратного даёт:
 \[
  \bigl(b(2k+1)\bigr)^2 - b^2 \;=\; 4b^2\,k(k+1) \;=\; \Phi_{\mathrm{half}}(b)\,k(k+1),
 \]
-and the product of two consecutive integers is always even, yielding congruences~\eqref{eq:math-discrete-fresnel-even}--\eqref{eq:math-discrete-fresnel-symmetry}. Squaring yields Parseval's identities~\eqref{eq:math-fresnel-halfperiod-norm}--\eqref{eq:math-fresnel-plancherel-norm} and continuum limit~\eqref{eq:math-fresnel-pi-over-8}.
+а произведение двух последовательных целых чисел всегда чётно, откуда следуют сравнения~\eqref{eq:math-discrete-fresnel-even}--\eqref{eq:math-discrete-fresnel-symmetry}. Возведение в квадрат даёт равенство Парсеваля~\eqref{eq:math-fresnel-halfperiod-norm}--\eqref{eq:math-fresnel-plancherel-norm} и непрерывный предел~\eqref{eq:math-fresnel-pi-over-8}.
 \end{proof}

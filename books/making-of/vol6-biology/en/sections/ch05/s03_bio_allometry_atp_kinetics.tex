@@ -13,42 +13,12 @@
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Универсальный закон метаболической аллометрии Клейбера \gls{symb:auto:m2c09af5a} и уставка гомеостаза \gls{symb:auto:m404accc8} в трёх мирах:}
  в любом трёхмерном мире (\gls{symb:auto:m27b324b0}) питание объёма ткани через иерархическое симплициальное ветвление сосудистых трубок (\texttt{Tube}\gls{symb:auto:m2489da43} с входной ёмкостью квадратного канала \gls{symb:auto:m79be9b00}) задаёт показатели степени базового метаболизма \gls{symb:auto:maed0a3c1}, физиологических частот \gls{symb:auto:mc0c01295} и продолжительности жизни \gls{symb:auto:m4ef5f63b}:
- \begin{equation}
- \label{eq:bio-kleiber-allometry-exponents}
- \begin{aligned}
- \alpha_{\mathrm{Kleiber}} &= \frac{d}{d_{\mathrm{in}}(\square)} = \frac{3}{4} = 0{,}75,\qquad
- \beta_{\mathrm{freq}} = -\frac{d_{\mathrm{in}}(V)}{d_{\mathrm{in}}(\square)} = -\frac{1}{4},\\
- \gamma_{\mathrm{life}} &= +\frac{d_{\mathrm{in}}(V)}{d_{\mathrm{in}}(\square)} = +\frac{1}{4},\qquad
- \beta_{\mathrm{freq}} + \gamma_{\mathrm{life}} \equiv 0 \implies f\cdot \tau_{\mathrm{life}} \propto M^0 = \mathrm{const}.
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-kleiber-allometry-exponents}
  В каждом окне \gls{symb:auto:mfe0e9c0a} жидкая фаза растворителя ограничена точкой плавления \gls{symb:auto:m8cce6a4e} и точкой кипения \gls{symb:auto:m64f14641}, а устойчивая рабочая точка клеточного гомеостаза лежит ровно на одну треть (\gls{symb:auto:m6ce1f166}) выше точки плавления:
- \begin{equation}
- \label{eq:bio-homeothermy-setpoint}
- \begin{aligned}
- T_{\mathrm{homeo}}^{(m)} &= T_{\mathrm{melt}}^{(m)} + \frac{T_{\mathrm{boil}}^{(m)} - T_{\mathrm{melt}}^{(m)}}{d}
- = \frac{\geomNeighborTwelve - 2}{d^4}\,T_{\mathrm{soft}}^{(m)}
- = \frac{10}{81}\,T_{\mathrm{soft}}^{(m)}\\[0.3em]
- &\approx \begin{cases}
- 88{,}40\ \text{К}\ (-184{,}8\,^\circ\text{C}), & m = -1\ (\text{Титан: моря } \mathrm{CH_4}\text{--}\mathrm{C_2H_6},\ 90{,}6\text{--}93{,}7\ \text{К}),\\
- 309{,}40\ \text{К}\ (+36{,}25\,^\circ\text{C}), & m = 0\ (\text{Земля: гомойотермия } 36\text{--}38\,^\circ\text{C}),\\
- 618{,}81\ \text{К}\ (+345{,}7\,^\circ\text{C}), & m = +1\ (\text{Венера / конденсированные расплавы}).
- \end{cases}
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-homeothermy-setpoint}
 \item \textbf{Универсальная биоэнергетическая валюта \gls{symb:auto:m4b3a0e72} и инвариант глубины необратимости \gls{symb:auto:m276b46e1}:}
  соотношение восьмиступенчатого мембранного каскада (\gls{symb:auto:m711f6a0b}) и трёхтактной каталитической головки (\gls{symb:auto:m92d322b1}, шаг \gls{symb:auto:m5769d2a4}) задаёт в любом мире \gls{symb:auto:mfe0e9c0a} стандартный и рабочий клеточный кванты энерговалюты (на Земле при \gls{symb:auto:m5e49227d} опыт для АТФ: \gls{symb:auto:m78550652} и \gls{symb:auto:m7ebe29bb}), а также универсальное безразмерное отношение к тепловому кванту гомеостаза \gls{symb:auto:m9650cedf}:
- \begin{equation}
- \label{eq:bio-atp-synthase-stoichiometry-energy}
- \begin{aligned}
- \bigl|\Delta G_{0}^{(m)}\bigr| &= d\,s_0\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{3}{2}E_{\mathrm{soft}}^{(m)} \;\approx\; \{8{,}93,\ 31{,}26,\ 62{,}51\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
- \bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr| &= \frac{\vevHierarchySteps}{d}\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{8}{3}E_{\mathrm{soft}}^{(m)} \;\approx\; \{15{,}88,\ 55{,}57,\ 111{,}13\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
- \frac{\bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr|}{\Theta_{\mathrm{homeo}}^{(m)}}
- &= \frac{\vevHierarchySteps / d}{(\geomNeighborTwelve - 2)/d^4}
- = \frac{8/3}{10/81}
- \equiv \frac{108}{5} = 21{,}6.
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-atp-synthase-stoichiometry-energy}
 \item \textbf{Эстафетный барьер переноса заряда \gls{symb:auto:m534f0493} и ионное равновесие растворителя:}
  эстафетный перескок протона или полярона по цепи мягких связей требует переключения ровно половины мягкого кванта (на Земле при \gls{symb:auto:m5e49227d} барьер Гротгуса в воде: \gls{symb:auto:m0fd4386d}):
  \[

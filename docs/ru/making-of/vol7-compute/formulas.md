@@ -17,7 +17,9 @@ $$
 
 ---
 
-**[(2)](ch03.md#eq:compute-16bit-word)** · §3.1 — *Разбиение 9-битного регистра и 16-битное слово полуспинора* · `eq:compute-16bit-word`
+### §3.1. Разбиение 9-битного регистра и 16-битное слово полуспинора
+
+**[(2)](ch03.md#eq:compute-16bit-word)** · §3.1 · `eq:compute-16bit-word`
 
 $$
 \mathrm{mod\_bits} + \mathrm{frac\_bits} + 1_{\mathrm{occupancy}} = 9 + 6 + 1 = 16\ \mathrm{бит} = 2\, N_{\mathrm{hier}} . \tag{2}
@@ -45,7 +47,9 @@ $$
 
 ## [Аппаратная реализация: отличие от архитектуры фон Неймана и отображение на GPU/FPGA/ASIC](ch05.md)
 
-**[(5)](ch05.md#eq:compute-kernel-degeneracy)** · §5.1 — *Разделение классов сложности $\mathrm{P}$ и $\mathrm{NP}$ между микроуровнем $M$ и проектором $\mathcal{B}$: почему криптографическая стойкость не зависит от гипотезы $\mathrm{P}\neq\mathrm{NP}$* · `eq:compute-kernel-degeneracy`
+### §5.1. Разделение классов сложности $\mathrm{P}$ и $\mathrm{NP}$ между микроуровнем $M$ и проектором $\mathcal{B}$: почему криптографическая стойкость не зависит от гипотезы $\mathrm{P}\neq\mathrm{NP}$
+
+**[(5)](ch05.md#eq:compute-kernel-degeneracy)** · §5.1 · `eq:compute-kernel-degeneracy`
 
 $$
 \bigl|\mathcal{B}^{-1}(Y)\bigr| \;\sim\; 2^{\lfloor B_V \rfloor R^3} = 512^{R^3} \gg 1. \tag{5}
@@ -53,7 +57,9 @@ $$
 
 ---
 
-**[(6)](ch05.md#eq:compute-cascade-det-and-inverse)** · §5.2 — *Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике* · `eq:compute-cascade-det-and-inverse`
+### §5.2. Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике
+
+**[(6)](ch05.md#eq:compute-cascade-det-and-inverse)** · §5.2 · `eq:compute-cascade-det-and-inverse`
 
 $$
 T_{\mathrm{cascade}} =
@@ -71,7 +77,7 @@ $$
 
 ---
 
-**[(7)](ch05.md#eq:compute-nilpotent-generator)** · §5.2 — *Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике* · `eq:compute-nilpotent-generator`
+**[(7)](ch05.md#eq:compute-nilpotent-generator)** · §5.2 · `eq:compute-nilpotent-generator`
 
 $$
 N_{\mathrm{nil}} =
@@ -95,7 +101,7 @@ $$
 
 ---
 
-**[(8)](ch05.md#eq:compute-forward-inverse-channel-polynomials)** · §5.2 — *Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике* · `eq:compute-forward-inverse-channel-polynomials`
+**[(8)](ch05.md#eq:compute-forward-inverse-channel-polynomials)** · §5.2 · `eq:compute-forward-inverse-channel-polynomials`
 
 $$
 \begin{aligned}
@@ -118,7 +124,7 @@ $$
 
 ---
 
-**[(9)](ch05.md#eq:compute-shell-channel-partition-sum)** · §5.2 — *Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике* · `eq:compute-shell-channel-partition-sum`
+**[(9)](ch05.md#eq:compute-shell-channel-partition-sum)** · §5.2 · `eq:compute-shell-channel-partition-sum`
 
 $$
 \begin{aligned}
@@ -129,7 +135,7 @@ $$
 
 ---
 
-**[(10)](ch05.md#eq:compute-vortex-cascade-23)** · §5.2 — *Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике* · `eq:compute-vortex-cascade-23`
+**[(10)](ch05.md#eq:compute-vortex-cascade-23)** · §5.2 · `eq:compute-vortex-cascade-23`
 
 $$
 \bigl(N_{\mathrm{nil}}^2\bigr)_{V\to\triangle} = N_{V\to E}\,N_{E\to\triangle} = 2\times\frac{1}{3} = \frac{2}{3} = \frac{d-1}{d}, \tag{10}
@@ -137,7 +143,7 @@ $$
 
 ---
 
-**[(11)](ch05.md#eq:compute-gas-gamma-prandtl)** · §5.2 — *Четырёхканальный нильпотентный каскад кубооктаэдра $M_{\mathrm{chan}} = I_4 + N_{\mathrm{nil}}$ ($N_{\mathrm{nil}}^3 \equiv 0$) в приборостроении и газовой динамике* · `eq:compute-gas-gamma-prandtl`
+**[(11)](ch05.md#eq:compute-gas-gamma-prandtl)** · §5.2 · `eq:compute-gas-gamma-prandtl`
 
 $$
 \begin{aligned}
@@ -149,7 +155,9 @@ $$
 
 ---
 
-**[(12)](ch05.md#eq:compute-heisenberg-deadband-81)** · §5.3 — *Строгая локализация квантовой механики на $M$-слое: мёртвая зона затвора–Ньютона $81 = 3^4$, фазовое зеркало Паули $256$ тактов и демаркация границ применимости* · `eq:compute-heisenberg-deadband-81`
+### §5.3. Строгая локализация квантовой механики на $M$-слое: мёртвая зона затвора–Ньютона $81 = 3^4$, фазовое зеркало Паули $256$ тактов и демаркация границ применимости
+
+**[(12)](ch05.md#eq:compute-heisenberg-deadband-81)** · §5.3 · `eq:compute-heisenberg-deadband-81`
 
 $$
 \begin{aligned}
@@ -160,7 +168,7 @@ $$
 
 ---
 
-**[(13)](ch05.md#eq:compute-pauli-local-mirror)** · §5.3 — *Строгая локализация квантовой механики на $M$-слое: мёртвая зона затвора–Ньютона $81 = 3^4$, фазовое зеркало Паули $256$ тактов и демаркация границ применимости* · `eq:compute-pauli-local-mirror`
+**[(13)](ch05.md#eq:compute-pauli-local-mirror)** · §5.3 · `eq:compute-pauli-local-mirror`
 
 $$
 Z_{\mathrm{next}}(x) = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) + \delta Z_{\mathrm{Pauli}}(x)
@@ -169,7 +177,7 @@ $$
 
 ---
 
-**[(14)](ch05.md#eq:compute-cauchy-and-fqhe)** · §5.3 — *Строгая локализация квантовой механики на $M$-слое: мёртвая зона затвора–Ньютона $81 = 3^4$, фазовое зеркало Паули $256$ тактов и демаркация границ применимости* · `eq:compute-cauchy-and-fqhe`
+**[(14)](ch05.md#eq:compute-cauchy-and-fqhe)** · §5.3 · `eq:compute-cauchy-and-fqhe`
 
 $$
 \nu_{\mathrm{FQHE}} = \frac{p}{2p+1} \in \left\{\frac{d_{\mathrm{in}}(V)}{d},\; \frac{d-1}{d_{\mathrm{out}}(E)},\; \frac{d}{d_{\mathrm{out}}(V)}\right\}
@@ -178,7 +186,9 @@ $$
 
 ---
 
-**[(15)](ch05.md#eq:compute-weyl-schwinger-pq)** · §5.4 — *Конструктивное разрешение пяти открытых проблем программы Г. ’т Хоофта (CAI/CAT) в модели ГЦК на кольце $\mathbb{Z}_{512}[i]^2$* · `eq:compute-weyl-schwinger-pq`
+### §5.4. Конструктивное разрешение пяти открытых проблем программы Г. ’т Хоофта (CAI/CAT) в модели ГЦК на кольце $\mathbb{Z}_{512}[i]^2$
+
+**[(15)](ch05.md#eq:compute-weyl-schwinger-pq)** · §5.4 · `eq:compute-weyl-schwinger-pq`
 
 $$
 \hat{U}_Q \hat{V}_P = e^{-2\pi i / K_P}\, \hat{V}_P \hat{U}_Q, \qquad K_P = 2^{\mathrm{frac\_bits}} = 64, \tag{15}
@@ -188,7 +198,9 @@ $$
 
 ## [Обработка результатов измерений](ch07.md)
 
-**[(16)](ch07.md#eq:expanded-uncertainty)** · §7.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §7.2. Прямые измерения
+
+**[(16)](ch07.md#eq:expanded-uncertainty)** · §7.2 · `eq:expanded-uncertainty`
 
 $$
 U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{16}
@@ -196,7 +208,9 @@ $$
 
 ---
 
-**[(17)](ch07.md#eq:indirect-func-def)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
+### §7.3. Косвенные измерения и перенос неопределённости
+
+**[(17)](ch07.md#eq:indirect-func-def)** · §7.3 · `eq:indirect-func-def`
 
 $$
 y \;=\; f(x_1, \dots, x_n) \tag{17}
@@ -204,7 +218,7 @@ $$
 
 ---
 
-**[(18)](ch07.md#eq:gum-linear)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(18)](ch07.md#eq:gum-linear)** · §7.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
@@ -213,7 +227,7 @@ $$
 
 ---
 
-**[(19)](ch07.md#eq:gum-relative)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(19)](ch07.md#eq:gum-relative)** · §7.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
@@ -223,7 +237,7 @@ $$
 
 ---
 
-**[(20)](ch07.md#eq:para-ps-tau)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(20)](ch07.md#eq:para-ps-tau)** · §7.3 · `eq:para-ps-tau`
 
 $$
 \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{20}
@@ -241,7 +255,7 @@ $$
 
 ---
 
-**[(21)](ch07.md#eq:tau-relative-unc)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(21)](ch07.md#eq:tau-relative-unc)** · §7.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
@@ -250,7 +264,9 @@ $$
 
 ---
 
-**[(22)](ch07.md#eq:student-ci)** · §7.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §7.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(22)](ch07.md#eq:student-ci)** · §7.4 · `eq:student-ci`
 
 $$
 \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{22}
@@ -258,7 +274,9 @@ $$
 
 ---
 
-**[(23)](ch07.md#eq:combined-unc)** · §7.5 — *Сравнение с эталоном* · `eq:combined-unc`
+### §7.5. Сравнение с эталоном
+
+**[(23)](ch07.md#eq:combined-unc)** · §7.5 · `eq:combined-unc`
 
 $$
 u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{23}
@@ -266,7 +284,7 @@ $$
 
 ---
 
-**[(24)](ch07.md#eq:en-score)** · §7.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(24)](ch07.md#eq:en-score)** · §7.5 · `eq:en-score`
 
 $$
 E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{24}
@@ -274,7 +292,9 @@ $$
 
 ---
 
-**[(25)](ch07.md#eq:chi2-cov-metric)** · §7.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+### §7.6. Совместная проверка нескольких наблюдаемых
+
+**[(25)](ch07.md#eq:chi2-cov-metric)** · §7.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}

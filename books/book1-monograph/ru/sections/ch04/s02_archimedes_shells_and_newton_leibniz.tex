@@ -1,0 +1,43 @@
+\section{Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона--Лейбница}
+
+Покажем, что классический континуальный математический анализ не противоречит дискретному носителю~\gls{symb:Mcal}, а возникает из него как точная макроскопическая асимптотика при суммировании по архимедовым оболочкам кубооктаэдра~\gls{symb:O2_3}.
+
+\begin{theorem}[Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра]
+\label{thm:mono-riemann-emergence}
+Для полного числа узлов в~\gls{symb:Nscale}-слойном причинном шаре кубооктаэдра~\gls{symb:O2_3}, заданного суммой по координационным сферам~\eqref{eq:mono-cuboct-shells}:
+\[
+ V_{O_2}(3, N) \;=\; 1 + \sum_{k=1}^{N} S_k(3) \;=\; 1 + \sum_{k=1}^{N} (10k^2 + 2),
+\]
+выполняются следующие свойства:
+\begin{enumerate}[noitemsep]
+\item Точный целочисленный объём шара удовлетворяет полиномиальному тождеству третьей степени без остатка:
+ \useformulashort{mono-ball-polynomial}
+\useformulashort{mono-ball-123}
+\item При неограниченном росте масштаба усреднения~\gls{symb:Nscale} нормированная сумма по сферическим слоям кубооктаэдра сходится к непрерывному радиальному интегралу Римана с точным главным коэффициентом 10:
+ \useformula{mono-archimedes-limit}
+\item Для любой дискретной первообразной на кольце~\gls{symb:Z512} вида:
+ \[
+ F(\Phi) \;=\; \sum_{\varphi=0}^{\Phi-1} f(\varphi)
+ \]
+ выполняется точная формула Ньютона--Лейбница без ошибки округления:
+ \useformulashort{mono-newton-leibniz}
+\useformulashort{mono-newton-leibniz-loop}
+\item В силу биномиального подсчёта числа допустимых замкнутых путей чётной длины на кубооктаэдрической решётке трансцендентная константа окружности~\gls{symb:auto:pi} рождается на макрослое~\gls{symb:Tcal} не как аксиоматическая континуальная константа микроуровня, а как асимптотический предел комбинаторной плотности возврата петель по формуле Валлиса с убыванием погрешности обратно пропорционально масштабу усреднения~\gls{symb:Nscale}:
+ \useformulashort{mono-wallis-pi-emergence}
+\end{enumerate}
+\lean{thm3_continuum_integration_from_cuboctahedron_archimedes_layers, thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure}
+\end{theorem}
+
+\begin{proof}
+Подставляя классическую формулу суммы квадратов в утроенный объём шара:
+\[
+ 6\sum_{k=1}^N k^2 \;=\; N(N+1)(2N+1) \;=\; 2N^3 + 3N^2 + N, \qquad
+ 3\,V_{O_2}(3, N) \;=\; 3 + 5\bigl(2N^3 + 3N^2 + N\bigr) + 6N,
+\]
+получаем полином~\eqref{eq:mono-ball-polynomial}. Почленное деление на куб масштаба~\gls{symb:Nscale}:
+\[
+ \frac{V_{O_2}(3,N) - 1}{10\,N^3} \;=\; \frac{1}{3} + \frac{1}{2N} + \frac{11}{30N^2} \;\xrightarrow[N\to\infty]{}\; \frac{1}{3}
+\]
+доказывает предел~\eqref{eq:mono-archimedes-limit}. Равенства~\eqref{eq:mono-newton-leibniz}--\eqref{eq:mono-newton-leibniz-loop} следуют из телескопического сокращения конечных разностей на замкнутом кольце~\gls{symb:Z512}, а разложение центрального биномиального коэффициента по формуле Стирлинга доказывает асимптотику Валлиса~\eqref{eq:mono-wallis-pi-emergence}.
+\end{proof}
+

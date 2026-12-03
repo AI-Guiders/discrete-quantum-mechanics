@@ -1,0 +1,1599 @@
+% Тематическая группа формул: Серия Making-Of: исторические выводы и сверки
+\setformulasection{g12-makingof}{g12-000}{Серия Making-Of: исторические выводы и сверки}
+
+\newformulaentry{light-cone}{g12-001}{Требования физики}{
+  |\symCapitalDelta\vecX| \le \speedC\,\caStepTime.
+}{
+}
+
+\newformulaentry{maxwell-hom}{g12-002}{Требования физики}{
+  \opNabla\times\fieldE = -\opPartialT\fieldB, \qquad \opNabla\cdot\fieldB = 0,
+}{
+}
+
+\newformulaentry{maxwell-inh}{g12-003}{Требования физики}{
+  \opNabla\times\fieldB = \constMuZero\fieldJ + \constMuZero\constEpsZero\,\opPartialT\fieldE, \qquad \opNabla\cdot\fieldE = \chargeRho/\constEpsZero.
+}{
+}
+
+\newformulaentry{euler}{g12-004}{Требования физики}{
+  \opPartialT\fieldV + (\fieldV\cdot\opNabla)\fieldV
+ = -\frac{1}{\massDensity}\opNabla \pressureP.
+}{
+}
+
+\newformulaentry{velocity}{g12-005}{Требования физики}{
+  \fieldV = \dot{\fieldR}.
+}{
+}
+
+\newformulaentry{newton}{g12-006}{Требования физики}{
+  \massBody\ddot{\fieldR} = \fieldF(\fieldR,\dot{\fieldR}).
+}{
+}
+
+\newformulaentry{second-law}{g12-007}{Требования физики}{
+  \mathrm{d}\entropyS \ge 0.
+}{
+}
+
+\newformulaentry{third-law}{g12-008}{Требования физики}{
+  \Bigl(\frac{\partial \entropyS}{\partial \symEll}\Bigr)_{\tempT}
+ \xrightarrow[\tempT\to 0]{} 0,
+ \qquad
+ \entropyS \xrightarrow[\tempT\to 0]{} 0.
+}{
+}
+
+\newformulaentry{interval}{g12-009}{Требования физики}{
+  \mathrm{d}s^2 = \speedC^2\,\mathrm{d}t^2 - \mathrm{d}\vecX^2,
+}{
+}
+
+\newformulaentry{continuity}{g12-010}{Требования физики}{
+  \opPartialT\chargeRho + \opNabla\cdot\fieldJ = 0,
+}{
+}
+
+\newformulaentry{temperature}{g12-011}{Макромир}{
+  \tempT = \Bigl(\frac{\partial \energyE}{\partial \entropyS}\Bigr)_{V,N},
+}{
+}
+
+\newformulaentry{four-momentum}{g12-012}{Макромир}{
+  p^{\mu} = (\energyE/\speedC,\,\vecP).
+}{
+}
+
+\newformulaentry{alpha-fs}{g12-013}{Микромир}{
+  \alphaFs = \frac{\chargeE^2}{4\symPi\constEpsZero\planckHbar \speedC}.
+}{
+}
+
+\newformulaentry{alpha-fs-dim}{g12-014}{Микромир}{
+  \begin{aligned}
+[\alphaFs]
+ &= \left[\frac{\chargeE^2}{4\symPi\constEpsZero\planckHbar \speedC}\right]
+ = \frac{\mathrm{Кл}^2}{\bigl(\NotationUnitFaradPerMetre\bigr)\,(\mathrm{Дж\cdot с})\,\bigl(\NotationUnitMetrePerSecond\bigr)}
+ \notag\\
+ &= \frac{\mathrm{Кл}^2}{\bigl(\NotationUnitFarad\bigr)\,(\mathrm{В\cdot Кл})}
+ = 1.
+\end{aligned}
+}{
+}
+
+\newformulaentry{bekenstein-S}{g12-015}{Неравенства Бекенштейна}{
+  \entropyS \le \frac{2\symPi\,\constBoltzmann\, R\,\energyE}{\planckHbar\,\speedC},
+}{
+}
+
+\newformulaentry{bekenstein-bits}{g12-016}{Неравенства Бекенштейна}{
+  B \le \frac{2\symPi\, R\,\energyE}{\planckHbar\,\speedC\,\ln 2},
+}{
+}
+
+\newformulaentry{state-count}{g12-017}{Неравенства Бекенштейна}{
+  \ln\opNormN \le \frac{\entropyS}{\constBoltzmann}
+ \le \frac{A}{4\lengthPlanck^2}.
+}{
+}
+
+\newformulaentry{bh-entropy}{g12-018}{Неравенства Бекенштейна}{
+  \entropyS = \frac{\constBoltzmann A}{4\lengthPlanck^2}.
+}{
+}
+
+\newformulaentry{bh-entropy-dim}{g12-019}{Неравенства Бекенштейна}{
+  \left[\frac{\constBoltzmann A}{4\lengthPlanck^2}\right]
+ = \NotationUnitJoulePerKelvin
+ = [\entropyS].
+}{
+}
+
+\newformulaentry{energy-bound}{g12-020}{Неравенства Бекенштейна}{
+  \energyE \le \frac{R\,\speedC^4}{2\constGrav},
+ \qquad
+ R_s=\frac{2\constGrav\,\energyE}{\speedC^4}.
+}{
+}
+
+\newformulaentry{hydrogen}{g12-021}{Квантовая механика}{
+  \Bigl(-\frac{\planckHbar^2}{2\massElectron}\opNabla^2 - \frac{\chargeE^2}{4\symPi\constEpsZero r}\Bigr)\wavePsi = \energyE\wavePsi,
+}{
+}
+
+\newformulaentry{rydberg}{g12-022}{Квантовая механика}{
+  E_n = -\frac{\massElectron \speedC^2\alphaFs^2}{2n^2},
+ \qquad n=1,2,\ldots
+}{
+}
+
+\newformulaentry{interference}{g12-023}{Квантовая механика}{
+  w \propto |\wavePsi_1+\wavePsi_2|^2,
+}{
+}
+
+\newformulaentry{born}{g12-024}{Квантовая механика}{
+  w(a) = |\langle a|\wavePsi\rangle|^2.
+}{
+}
+
+\newformulaentry{schrodinger}{g12-025}{Квантовая механика}{
+  i\planckHbar\,\opPartialT\wavePsi = \hamiltonianH\wavePsi,
+ \qquad \hamiltonianH^\dagger = \hamiltonianH,
+}{
+}
+
+\newformulaentry{norm}{g12-026}{Квантовая механика}{
+  \langle\wavePsi|\wavePsi\rangle = \mathrm{const}
+}{
+}
+
+\newformulaentry{spin-z}{g12-027}{Квантовая механика}{
+  s_z = \pm\frac{\planckHbar}{2},
+}{
+}
+
+\newformulaentry{spin-rotation}{g12-028}{Квантовая механика}{
+  U(\mathbf{n},\symTheta)
+ = \exp\bigl(-i\symTheta\,\mathbf{n}\cdot\boldsymbol{\sigma}/2\bigr).
+}{
+}
+
+\newformulaentry{spin-4pi}{g12-029}{Квантовая механика}{
+  U(2\symPi)=-\mathbb{1},
+ \qquad
+ U(4\symPi)=+\mathbb{1}.
+}{
+}
+
+\newformulaentry{observable}{g12-030}{Квантовая механика}{
+  \langle\wavePsi|O|\wavePsi\rangle.
+}{
+}
+
+\newformulaentry{charge-quantum}{g12-031}{Теория поля}{
+  Q = n \chargeE, \qquad n\in\spaceZ.
+}{
+}
+
+\newformulaentry{cpt}{g12-032}{Теория поля}{
+  (\mathrm{CPT})\,\mathcal{L}\,(\mathrm{CPT})^{-1} = \mathcal{L};
+}{
+}
+
+\newformulaentry{planck-energy}{g12-033}{Теория поля}{
+  E_P = \sqrt{\frac{\planckHbar \speedC^5}{\constGrav}}
+}{
+}
+
+\newformulaentry{ladder}{g12-034}{Лестница}{
+  \begin{array}{rcl}
+c=\infty &\longrightarrow& \text{классическая механика}\\[0.45em]
+c\neq\infty &\longrightarrow& \text{релятивистская механика}\\[0.45em]
+\planckHbar\neq 0 &\longrightarrow& \text{квантовая механика}\\[0.45em]
+\text{рождение частиц} &\longrightarrow& \text{теория поля}\\[0.45em]
+\planckHbar,\,\constGrav,\,\speedC &\longrightarrow& \text{узлы.}
+\end{array}
+}{
+}
+
+\newformulaentry{A14-U1}{g12-035}{\gls{symb:Ttemp} (time reversal)}{
+  g(U(1)_\theta\symCapitalPsi) = U(1)_\theta\,g(\symCapitalPsi),
+}{
+}
+
+\newformulaentry{A14-P}{g12-036}{\gls{symb:Ttemp} (time reversal)}{
+  g(P\symCapitalPsi) = P\,g(\symCapitalPsi),
+}{
+}
+
+\newformulaentry{A14-C}{g12-037}{\gls{symb:Ttemp} (time reversal)}{
+  g(C\symCapitalPsi) = C\,g(\symCapitalPsi),
+}{
+}
+
+\newformulaentry{A14-T}{g12-038}{\gls{symb:Ttemp} (time reversal)}{
+  g(T\symCapitalPsi) = T\,g^{-1}(\symCapitalPsi)
+}{
+}
+
+\newformulaentry{hex-bridge-constants}{g12-039}{Гексагональный срез \gls{symb:auto:m7d643fa8}}{
+  \begin{aligned}
+\htick &= \caKappaGeom_{\mathrm{hex}}\,t_P, \\
+ \caSignalSpeed &= \frac{2}{\sqrt{3}}\,c, \\
+ \kappa_{\mathrm{link}} &= \frac{1}{|N|} = \frac{1}{6}.
+\end{aligned}
+}{
+}
+
+\newformulaentry{catalan-from-edges}{g12-040}{Откуда берётся уравнение Каталана \gls{symb:auto:m7625813b} и размерность \gls{symb:auto:m6e65bd21}}{
+  1 + 2^d \;=\; d^2 \quad\Longleftrightarrow\quad d = 3 \qquad \bigl(1 + 2^3 = 9 = 3^2\bigr).
+}{
+}
+
+\newformulaentry{turn-edge-cuboct}{g12-041}{Почему поворот обязан быть ребром \gls{symb:auto:m6dfbc9ee} (\gls{symb:auto:m3395bb00} рёбер кубооктаэдра)}{
+  e \;=\; \pm\mathbf{e}_i \pm\mathbf{e}_j \qquad (1\le i < j \le d).
+}{
+}
+
+\newformulaentry{cuboct-moments-2-4}{g12-042}{Точная сферическая изотропия во втором порядке \gls{symb:auto:m05f05507} и точный закон анизотропии в четвёртом порядке \gls{symb:auto:m8f8ec37d}}{
+  \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^2 \;=\; 8\,|\mathbf{k}|^2,\qquad
+ \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^4 \;=\; 12\,|\mathbf{k}|^4 - 4\sum_{i=1}^3 k_i^4,
+}{
+}
+
+\newformulaentry{cuboct-dispersion-2-4}{g12-043}{Точная сферическая изотропия во втором порядке \gls{symb:auto:m05f05507} и точный закон анизотропии в четвёртом порядке \gls{symb:auto:m8f8ec37d}}{
+  \sum_{j=1}^{12}\bigl(1 - \cos(\mathbf{k}\cdot e_j)\bigr)
+ \;=\; \underbrace{4\,|\mathbf{k}|^2}_{\text{сферический фронт }O(|\mathbf{k}|^2)}
+ \;-\; \underbrace{\left(\frac{1}{2}\,|\mathbf{k}|^4 - \frac{1}{6}\sum_{i=1}^3 k_i^4\right)}_{\text{кубическая анизотропия }O(|\mathbf{k}|^4)}
+ \;+\; O(|\mathbf{k}|^6)
+}{
+}
+
+\newformulaentry{hull-speed-bridge}{g12-044}{Точная сферическая изотропия во втором порядке \gls{symb:auto:m05f05507} и точный закон анизотропии в четвёртом порядке \gls{symb:auto:m8f8ec37d}}{
+  \begin{aligned}
+c &= \caKappaGeom \caSignalSpeed, \\
+ \htick &= \caKappaGeom\, t_P, \\
+ \caSignalSpeed &= \sqrt{2}\,c,
+\end{aligned}
+}{
+}
+
+\newformulaentry{c0-over-c-sq-operator}{g12-045}{Оператор квадрата отношения тактовой скорости звена \gls{symb:c0} к скорости света \gls{symb:clight}}{
+  \forall e\in O_2(d),\qquad
+ \|e\|_2^2 \;=\; \mathrm{c0OverCSqOp}(d) \;=\; \caKappaGeom(d)^{-2} \;=\; \left(\frac{\caSignalSpeed}{\speedC}\right)^{\!2} \;=\; \frac{|{\triangle}(d)|}{d_{\mathrm{in}}(\square)}.
+}{
+}
+
+\newformulaentry{bell-tsirelson-c0-ladder}{g12-046}{Операторная геометрическая прогрессия между неравенством Белла и границей Цирельсона со знаменателем \gls{symb:auto:mb7b07532}}{
+  \mathrm{bellLhvSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellSeparableSqOp}(d) \;=\; d_{\mathrm{in}}(\square),
+ \qquad
+ \mathrm{tsirelsonQmSqOp}(d) \;=\; \mathrm{c0OverCSqOp}(d)\cdot\mathrm{bellLhvSqOp}(d) \;=\; |{\triangle}(d)|.
+}{
+}
+
+\newformulaentry{gl-free-energy}{g12-047}{Свободная энергия теории Гинзбурга--Ландау}{
+  \mathcal{F}_{\mathrm{GL}}[\Phi]
+ = \mathcal{F}_0
+ + \int_V \Bigl(
+ \alpha\,|\Phi|^2
+ + \frac{\beta}{2}\,|\Phi|^4
+ + \frac{\planckHbar^2}{2m}\,|\nabla\Phi|^2
+ \Bigr)\,\mathrm{d}^3x.
+}{
+}
+
+\newformulaentry{gl-variation}{g12-048}{Свободная энергия теории Гинзбурга--Ландау}{
+  \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}
+ = \alpha\,\Phi
+ - \frac{\planckHbar^2}{2m}\,\nabla^2\Phi
+ + \beta\,|\Phi|^2\Phi.
+}{
+}
+
+\newformulaentry{gl-dynamics}{g12-049}{Свободная энергия теории Гинзбурга--Ландау}{
+  i\planckHbar\,\frac{\partial\Phi}{\partial t}
+ = \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}.
+}{
+}
+
+\newformulaentry{nlse-gl}{g12-050}{Нелинейное уравнение Шрёдингера и гидродинамика}{
+  i\planckHbar\,\frac{\partial\Phi}{\partial t}
+ = \alpha\,\Phi
+ - \frac{\planckHbar^2}{2m}\,\nabla^2\Phi
+ + \beta\,|\Phi|^2\Phi.
+}{
+}
+
+\newformulaentry{nlse-gl-real}{g12-051}{Нелинейное уравнение Шрёдингера и гидродинамика}{
+  \frac{\partial\Phi}{\partial t}
+ = \frac{i\planckHbar}{2m}\,\nabla^2\Phi
+ - \frac{i\,\beta}{\planckHbar}\,|\Phi|^2\Phi.
+}{
+}
+
+\newformulaentry{internal-energy}{g12-052}{Термодинамические потенциалы на \gls{symb:Ttemp}}{
+  U(V)=\int_V \mathscr{n}_E(X)\,\ladderEnergy\,\mathrm{d}^3X
+ = \int_V u(X)\,\mathrm{d}^3X,
+ \qquad u=\mathscr{n}_E \ladderEnergy.
+}{
+}
+
+\newformulaentry{pressure-linear}{g12-053}{Термодинамические потенциалы на \gls{symb:Ttemp}}{
+  P \;\approx\; K_P\,\frac{\delta\rho}{K_P} = \delta\rho,
+ \qquad
+ \left.\frac{\partial P}{\partial V}\right|_{T}
+ \sim -\frac{K_P}{V}\quad\text{при фиксированной массе.}
+}{
+}
+
+\newformulaentry{helmholtz}{g12-054}{Термодинамические потенциалы на \gls{symb:Ttemp}}{
+  F = U - TS.
+}{
+}
+
+\newformulaentry{gibbs}{g12-055}{Термодинамические потенциалы на \gls{symb:Ttemp}}{
+  G = H - TS = U + PV - TS = F + PV.
+}{
+}
+
+\newformulaentry{fcc-exact-dispersion}{g12-056}{Структурный фактор звезды и изотропный световой конус}{
+  \begin{gathered}
+ \cos\!\bigl(\omega(\mathbf{k})\,\htick\bigr) = \frac{d\,S(\mathbf{k}) - 1}{d - 1},
+ \qquad
+ \sin^2\!\left(\frac{\omega(\mathbf{k})\,\htick}{2}\right) = \frac{d}{2(d-1)}\bigl(1 - S(\mathbf{k})\bigr),\\
+ \xrightarrow{|\mathbf{k}|a\ll 1}\quad
+ \omega(\mathbf{k}) = \caKappaGeom\,\caSignalSpeed\,|\mathbf{k}| = c\,|\mathbf{k}|,
+ \end{gathered}
+}{
+}
+
+\newformulaentry{ir-hop-ladder}{g12-057}{Безразмерный пространственный масштаб и комптоновский якорь}{
+  \lambda_{k+1} = \frac{\lambda_k}{\alpha_{\mathrm{fs}}},\qquad
+ \lambda_{-1} = \alpha_{\mathrm{fs}}\,\lambda_C\quad(r_e),\quad
+ \lambda_0 = \lambda_C,\quad
+ \lambda_1 = \frac{\lambda_C}{\alpha_{\mathrm{fs}}}\quad(a_0),\quad
+ \lambda_k = \frac{\lambda_C}{\alpha_{\mathrm{fs}}^{k}}\ \ (k\ge 0).
+}{
+}
+
+\newformulaentry{si-dim-planck-base}{g12-058}{Планковская сшивка с системой СИ}{
+  \begin{aligned}
+[t_P] &= \mathrm{T}, &
+ [\ell_P] &= [c\,t_P] = \mathrm{L}, \\
+ [m_P] &= \left[\frac{\planckHbar}{c^{2}t_P}\right] = \mathrm{M}.
+\end{aligned}
+}{
+}
+
+\newformulaentry{si-dim-speed}{g12-059}{Планковская сшивка с системой СИ}{
+  \begin{aligned}
+[\htick] &= \mathrm{T}, &
+ [\caSignalSpeed] &= \frac{\ell_P}{\htick} = \mathrm{L\,T^{-1}}, \\
+ [c] &= [\caKappaGeom\,\caSignalSpeed] = \mathrm{L\,T^{-1}}.
+\end{aligned}
+}{
+}
+
+\newformulaentry{si-dim-ladder}{g12-060}{Планковская сшивка с системой СИ}{
+  \begin{aligned}
+[\ladderAction] &= [\planckHbar] = \mathrm{M\,L^{2}T^{-1}}, \\
+ [\ladderEnergy] &= \left[\frac{\ladderAction}{\htick}\right] = \mathrm{M\,L^{2}T^{-2}}, \\
+ [\ladderMomentum] &= \left[\frac{\ladderAction}{\ell_P}\right] = \mathrm{M\,L\,T^{-1}}, \\
+ [\ladderForce] &= \left[\frac{\ladderMomentum}{\htick}\right] = \mathrm{M\,L\,T^{-2}}, \\
+ [u_P] &= \left[\frac{m_P c^{2}}{\ell_P^{3}}\right] = \mathrm{M\,L^{-1}T^{-2}}
+ \quad\text{($\NotationUnitJoulePerCubicMetre$, планковская плотность энергии).}
+\end{aligned}
+}{
+}
+
+\newformulaentry{sin2-bare}{g12-061}{Слабый канал и угол Вайнберга из геометрии одетого кластера}{
+  \sin^2\theta_W^{(\mathrm{bare})}
+ = \frac{d}{\geomNeighborTwelve + 1}
+ = \frac{d}{N_\varphi}
+ = \frac{3}{13} \approx 0{,}23077.
+}{
+}
+
+\newformulaentry{alpha-s-seed}{g12-062}{Сильный канал и константа связи \gls{symb:auto:m66ff45b7}}{
+  \alpha_s^{(0)} = \frac{d}{\vevHierarchySteps\,\pi} = \frac{3}{8\pi} \approx 0{,}119366,
+ \qquad
+ \alpha_s(M_Z) = \frac{d}{\vevHierarchySteps\,\pi}\!\left(1 - \frac{1}{\vevHierarchySteps\,N_\varphi}\right)
+ = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218,
+}{
+}
+
+\newformulaentry{holonomy-split}{g12-063}{Ортогональное расщепление голономии и точное уравнение непрерывности}{
+  i\,(\partial_t z)\,z^*
+ \;=\;
+ \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
+ \;+\;
+ i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
+ \;=\;
+ -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr).
+}{
+}
+
+\newformulaentry{even-holonomy-phase}{g12-064}{Чётный дефицит голономии задаёт положительную угловую частоту фазы \gls{symb:auto:m318bafff} при фиксированном \gls{symb:auto:mu}}{
+  \begin{aligned}
+ -\mu^2\,\partial_t\varphi
+ &\;=\;
+ \mu^2\,\omega(x)
+ \;=\;
+ \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
+ \delta\zeta_{\mathrm{real}}(x)
+ &\;:=\;
+ |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
+ \;=\;
+ \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{odd-holonomy-continuity}{g12-065}{Нечётная голономия \gls{symb:auto:m51795385} есть дивергенция антисимметричного реберного потока и переносит вес \gls{symb:auto:mf4112594} между соседями}{
+  \frac{1}{2}\,\partial_t\bigl(\mu^2(x)\bigr)
+ \;=\;
+ -\gamma\,\zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\sum_{y\in N(x)} J(x\to y)
+ \;=\;
+ -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x),
+}{
+}
+
+\newformulaentry{edge-flux}{g12-066}{Нечётная голономия \gls{symb:auto:m51795385} есть дивергенция антисимметричного реберного потока и переносит вес \gls{symb:auto:mf4112594} между соседями}{
+  J(x\to y) \;:=\; \gamma\,\mu(x)\mu(y)\sin\bigl(\varphi(x)-\varphi(y)\bigr) \;=\; -J(y\to x).
+}{
+}
+
+\newformulaentry{zero-global-source}{g12-067}{Источник тождественно равен нулю}{
+  \sum_{x\in\carrierLattice} \zeta_{\mathrm{imag}}(x)
+ \;=\;
+ -\frac{1}{\gamma}\sum_{x\in\carrierLattice}\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
+ \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{discrete-mu-step}{g12-068}{Перенос веса при столкновениях и стационарность уединённых структур}{
+  q(x,t+1) \;=\; q(x,t) \;-\; \sum_{y\in N(x)} J_{\mathrm{disc}}(x\to y),
+ \qquad
+ J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y),
+}{
+}
+
+\newformulaentry{discrete-edge-connection}{g12-069}{Дискретные уравнения Максвелла без внешних источников}{
+  A_{xy} \;:=\; \mathrm{wrap}\bigl(\varphi(y)-\varphi(x)\bigr)
+ \;=\; \bigl(\varphi(y)-\varphi(x)\bigr) - \phaseRingCount\,k_{xy},
+ \qquad
+ k_{xy}\in\{-1,0,+1\},
+}{
+}
+
+\newformulaentry{discrete-plaquette-flux}{g12-070}{Дискретные уравнения Максвелла без внешних источников}{
+  B_f \;:=\; (d_1 A)_f \;=\; \sum_{e\in\partial f} A_e \;=\; -\phaseRingCount\,(d_1 k)_f \;=\; \phaseRingCount\,n_f,
+ \qquad
+ n_f \;:=\; -(d_1 k)_f \in \mathbb{Z}.
+}{
+}
+
+\newformulaentry{discrete-faraday}{g12-071}{Дискретный закон Фарадея на каждой грани \gls{symb:auto:mde6de8bf}}{
+  \Delta_t B_f + (d_1 E)_f \;=\; \Delta_t(d_1 A)_f - (d_1\,\Delta_t A)_f \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{discrete-gauss-b}{g12-072}{Дискретный закон Гаусса для магнитного потока на замкнутой оболочке \gls{symb:auto:m985f59ce}}{
+  (d_2 B)_{\PlanckCell} \;=\; \sum_{f\in\partial\PlanckCell} B_f \;=\; (d_2 d_1 A)_{\PlanckCell} \;\equiv\; 0,
+ \qquad
+ \sum_{f\in 8\triangle\cup 6\square} n_f \;\equiv\; 0
+ \qquad (d_2\circ d_1 \equiv 0).
+}{
+}
+
+\newformulaentry{discrete-ampere-gauss}{g12-073}{Вторая пара Максвелла как тождество скачков ветви \gls{symb:auto:m9f3432de}}{
+  (d_0^\dagger E)_x \;=\; -(d_0^\dagger d_0\,\Delta_t\varphi)_x + \phaseRingCount\,\Delta_t(d_0^\dagger k)_x,
+ \qquad
+ (d_1^\dagger B - \Delta_t E)_{xy}
+ \;=\;
+ \phaseRingCount\,(d_1^\dagger n)_{xy} + (\Delta_t^2 A)_{xy}.
+}{
+}
+
+\newformulaentry{discrete-charge-conservation}{g12-074}{Тождественное сохранение заряда без внешних источников}{
+  d_0^\dagger\bigl(d_1^\dagger B\bigr) \;=\; \phaseRingCount\,(d_0^\dagger d_1^\dagger n) \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{quotient-remainder-512}{g12-075}{Единство природы заряда и волны: частное и остаток деления на \gls{symb:auto:mc1444f7b}}{
+  \begin{aligned}
+ (d_0\varphi)_{xy} &\;=\; 512\,k_{xy} + A_{xy},\\
+ k_{xy} &\;=\; \left\lfloor \frac{(d_0\varphi)_{xy} + 255}{512} \right\rfloor \in \{-1,0,+1\},
+ \qquad
+ A_{xy} \;=\; (d_0\varphi)_{xy} - 512\,k_{xy} \in (-256,+256],
+\end{aligned}
+}{
+}
+
+\newformulaentry{explicit-gate-formula-step0}{g12-076}{Пошаговый арифметический расчёт тактов \gls{symb:auto:m3a9ed93b} из начального вектора \gls{symb:auto:mb7fd7bce} и рождение 26 (86 в 3D) вихревых плакетов без симулятора}{
+  \Phi_{\mathrm{raw}}(x)
+ \;=\;
+ \left\lfloor
+ \frac{K_P\cdot\bigl(\zeta_{\mathrm{imag}} + \mathrm{sgn}(\zeta_{\mathrm{imag}})\,\delta\zeta_{\mathrm{real}}\bigr)}{\zeta_{\mathrm{real}} + R^2 + \varepsilon}
+ \right\rfloor,
+ \qquad
+ K_P = 64,\quad Q_\square = 128,\quad \mathrm{sgn}(0):= +1,
+}{
+}
+
+\newformulaentry{t2-26-vortex-plaquettes}{g12-077}{Пошаговый арифметический расчёт тактов \gls{symb:auto:m3a9ed93b} из начального вектора \gls{symb:auto:mb7fd7bce} и рождение 26 (86 в 3D) вихревых плакетов без симулятора}{
+  \begin{aligned}
+ \sum_{f\in\square_{xy}}|n_f(2)| &= \sum_{f\in\square_{yz}}|n_f(2)| = 2N_\varphi = 26,\qquad
+ \sum_{f\in\square_{xz}}|n_f(2)| = 2N_\varphi + |\triangle| = 34,\\
+ \sum_{f\in\square_{\mathrm{all}}}|n_f(2)| &= 6N_\varphi + |\triangle| = 86.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{explicit-plaquette-law-of-motion}{g12-078}{Явный закон движения вихревых плакетов \gls{symb:auto:me2c0ae80} и вихревых петель через дефект аддитивности целой части}{
+  n_f(t)
+ \;=\;
+ -\sum_{e\in\partial f}
+ \left\lfloor
+ \frac{(d_0\varphi)_e(0) + \sum_{\tau=0}^{t-1}(t-\tau)\bigl(d_0\Phi(\tau)\bigr)_e + \Phi_{\mathrm{Pauli}} - 1}{\phaseRingCount}
+ \right\rfloor
+ \;\in\; \mathbb{Z}.
+}{
+}
+
+\newformulaentry{eta-b-from-quotient-remainder}{g12-079}{Однозначность барион-фотонного отношения \gls{symb:etaB} как отношения выходов частного и остатка деления~\eqref{eq:quotient-remainder-512}}{
+  \eta_B \;=\; \frac{\mathrm{mod\_bits}}{2\,N_\varphi}\cdot\frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^{d_{\mathrm{in}}(\square)}
+ \;=\; \frac{9}{26}\cdot\frac{5}{8}\,\alpha_{\mathrm{fs}}^4
+ \;=\; \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}135\times 10^{-10}.
+}{
+}
+
+\newformulaentry{local-edge-refraction}{g12-080}{Гравитация (локальное замедление такта, знак градиента фазовой скорости и преломление Редже)}{
+  \Delta_t A_\perp(x_{\mathrm{out}}\to x_{\mathrm{in}})
+ \;=\;
+ (d_0\Phi)_{x_{\mathrm{out}}\to x_{\mathrm{in}}}
+ \;=\;
+ \Phi(x_{\mathrm{in}}) - \Phi(x_{\mathrm{out}})
+ \;<\; 0.
+}{
+}
+
+\newformulaentry{cubocta-face-invariants}{g12-081}{Закрытая алгебра реберных проекций на гранях кубооктаэдра без тригонометрических функций}{
+  |N_{12}| = 2d(d-1) = 12,\quad
+ |\triangle| = 2^d = 8,\quad
+ |\square| = 2d = 6,\quad
+ d_{\mathrm{in}}(\square) = \frac{|N_{12}|}{d} = 2(d-1) = 4.
+}{
+}
+
+\newformulaentry{quadrant-pauli-closed}{g12-082}{Закрытая алгебра реберных проекций на гранях кубооктаэдра без тригонометрических функций}{
+  \begin{aligned}
+ Q_\square &\;:=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} \;=\; 2^{|\triangle|-1} \;=\; 2\,K_P \;=\; 128,\\
+ \Phi_{\mathrm{Pauli}} &\;=\; \frac{\phaseRingCount}{2} \;=\; 2\,Q_\square \;=\; 2^{|\triangle|} \;=\; d_{\mathrm{in}}(\square)\,K_P \;=\; 256.
+\end{aligned}
+}{
+}
+
+\newformulaentry{discrete-cos-closed}{g12-083}{Чётная проекция ребра (когерентность) и чётное натяжение ребра}{
+  \begin{aligned}
+ C(A_{xy}) &\;:=\; Q_\square - |A_{xy}| \;=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} - |A_{xy}| \;\in\; [-Q_\square,\,+Q_\square],\\
+ T(A_{xy}) &\;:=\; Q_\square - C(A_{xy}) \;=\; |A_{xy}| \;\ge\; 0.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{discrete-sin-closed}{g12-084}{Нечётная проекция ребра (поток, сдвинутый на квадрант \gls{symb:Qsquare})}{
+  \begin{aligned}
+ S(A_{xy}) &\;:=\; C\bigl(\mathrm{wrap}(A_{xy} - Q_\square)\bigr)
+ \;=\; \operatorname{sgn}(A_{xy})\cdot\Bigl(Q_\square - \bigl||A_{xy}| - Q_\square\bigr|\Bigr)\\
+ &\;=\; -S(A_{yx}) \;\in\; [-Q_\square,\,+Q_\square].
+ \end{aligned}
+}{
+}
+
+\newformulaentry{l1-face-identity}{g12-085}{Метрическое тождество на квадратной грани (\gls{symb:L1}-инвариант) и точный пифагоров ротатор (\gls{symb:auto:mf1aae083}-инвариант без \gls{symb:auto:pi})}{
+  \bigl|C(A_{xy})\bigr| + \bigl|S(A_{xy})\bigr| \;\equiv\; Q_\square \;=\; \frac{\phaseRingCount}{d_{\mathrm{in}}(\square)} \;=\; 2\,K_P,
+}{
+}
+
+\newformulaentry{pythagorean-rotator-int}{g12-086}{Метрическое тождество на квадратной грани (\gls{symb:L1}-инвариант) и точный пифагоров ротатор (\gls{symb:auto:mf1aae083}-инвариант без \gls{symb:auto:pi})}{
+  P_x(A):= \operatorname{sgn}(C(A))\bigl(Q_\square^2 - S(A)^2\bigr),\quad
+ P_y(A):= 2\,Q_\square\,S(A),\quad
+ P_r(A):= Q_\square^2 + S(A)^2
+}{
+}
+
+\newformulaentry{pythagorean-identity-int}{g12-087}{Метрическое тождество на квадратной грани (\gls{symb:L1}-инвариант) и точный пифагоров ротатор (\gls{symb:auto:mf1aae083}-инвариант без \gls{symb:auto:pi})}{
+  P_x(A)^2 + P_y(A)^2 \;\equiv\; P_r(A)^2
+ \quad\Longleftrightarrow\quad
+ \left(\frac{Q_\square^2 - S^2}{Q_\square^2 + S^2}\right)^{\!2} + \left(\frac{2\,Q_\square\,S}{Q_\square^2 + S^2}\right)^{\!2} \;\equiv\; 1
+ \quad\forall\,A\in\mathbb{Z}_{\phaseRingCount}.
+}{
+}
+
+\newformulaentry{catalan-lock}{g12-088}{Замок битового регистра (самодвойственность выборов бинарной занятости планковской ячейки по единичным векторам и пар переходов \gls{symb:auto:m75797717})}{
+  \mathrm{mod\_bits}(d) \;:=\; 1 + 2^d \;=\; d^2 \;=\; d + d(d-1).
+}{
+}
+
+\newformulaentry{heisenberg-divisibility-lock}{g12-089}{Замок целочисленности сектора Гейзенберга на кольце}{
+  \Delta\varphi_{\mathrm{disc}}(d) \;:=\; \frac{2^{1+2^d} + \bigl(1 + 2d(d-1)\bigr) + 2^d}{1 + 2d(d-1)} \;\in\; \mathbb{Z}
+}{
+}
+
+\newformulaentry{gaussian-coulomb-lock}{g12-090}{Замок гауссовой факторизации кулоновского канала в \gls{symb:auto:m2b33a423}}{
+  \hat M(d) \;:=\; 1 + 2d(d-1)\cdot 2^d \;=\; \bigl(2(d-1)\bigr)^2 + \bigl(1 + 2^d\bigr)^2.
+}{
+}
+
+\newformulaentry{star-boolean-density-lock}{g12-091}{Замок булеана звезды потолка плотности \gls{symb:auto:m3064121e}}{
+  2\,|\square(d)| = 4d = 2d(d-1) = |N(d)|
+ \iff
+ K_P(d)^2 = 2^{2|\square(d)|} = 2^{|N(d)|} = 2^{12} = 4096.
+}{
+}
+
+\newformulaentry{unique-initial-vector-d3}{g12-092}{Замок булеана звезды потолка плотности \gls{symb:auto:m3064121e}}{
+  \mathrm{IV}(d) \;:=\; 2^{2^d} + \bigl(2^d - 1\bigr) \;=\; 2^{8} + \bigl(2^{3} - 1\bigr) \;=\; 256 + 7 \;=\; \mathbf{263} \;=\; \texttt{0b1\_00000111},
+}{
+}
+
+\newformulaentry{closed-universe-trajectory}{g12-093}{Замок булеана звезды потолка плотности \gls{symb:auto:m3064121e}}{
+  \symCapitalPsi^{t} \;=\; g^{t}\bigl(\mathrm{IV}(3)\bigr),
+ \qquad
+ d = 3,\quad \mathrm{IV}(3) = 263,\quad t\in\mathbb{Z}.
+}{
+}
+
+\newformulaentry{exact-trajectory-quadrature}{g12-094}{Единая обратимая траектория Вселенной \gls{symb:auto:m57f0564f}, её явная квадратура через треугольное ядро Грина и замкнутый световой конус из \gls{symb:auto:mb7fd7bce}}{
+  \varphi_c(x,t)
+ \;=\;
+ \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512.
+}{
+}
+
+\newformulaentry{stationary-gate-parabola}{g12-095}{Единая обратимая траектория Вселенной \gls{symb:auto:m57f0564f}, её явная квадратура через треугольное ядро Грина и замкнутый световой конус из \gls{symb:auto:mb7fd7bce}}{
+  \varphi_c(x,t)
+ \;=\;
+ \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512.
+}{
+}
+
+\newformulaentry{closed-form-measurement-b-n}{g12-096}{Единая замкнутая формула результата любого измерения \gls{symb:auto:m49faff0a} во всех четырёх объединённых взаимодействиях при любом масштабе усреднения \gls{symb:auto:m30058cbc}}{
+  \begin{aligned}
+ U(1)\colon\;\;
+ B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
+ \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
+ SU(2)\colon\;\;
+ J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
+ \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
+ SU(3)\colon\;\;
+ \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
+ \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
+ g_{00}\colon\;\;
+ g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{navier-stokes-regularity-bound}{g12-097}{Инвариант предельной завихренности \gls{symb:auto:m70490a83} и граница применимости уравнений Навье--Стокса на масштабе Колмогорова \gls{symb:auto:me2cd6437}}{
+  \omega_{\max}\cdot dh = c_0
+ \iff
+ \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
+ \quad
+ \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1.
+}{
+}
+
+\newformulaentry{sm-gauge-group-from-cuboctahedron}{g12-098}{Калибровочный сектор: точность кограницы, комбинаторное совпадение размерностей и условие размерной трансмутации по окну~\gls{symb:Nscale}}{
+  1_{\mathrm{core}} = 1 = \dim U(1),
+ \quad
+ \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
+ \quad
+ |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3).
+}{
+}
+
+\newformulaentry{yang-mills-mass-gap}{g12-099}{Калибровочный сектор: точность кограницы, комбинаторное совпадение размерностей и условие размерной трансмутации по окну~\gls{symb:Nscale}}{
+  \frac{\partial g_{\mathrm{eff}}(N)}{\partial\ln N} \;\ne\; 0
+ \quad\Longrightarrow\quad
+ \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0,
+}{
+}
+
+\newformulaentry{floor1-channel-ceiling}{g12-100}{Возбуждённые состояния и релаксация}{
+  n_{\mathrm{ticks}}^{\max}(d_{\mathrm{out}})
+ = \left\lceil\frac{\geomNeighborTwelve}{d_{\mathrm{out}}}\cdot\frac{N_{\mathrm{ring}}/2}{\Delta\varphi_{\mathrm{disc}}}\right\rceil
+ = \left\lceil\frac{12}{d_{\mathrm{out}}}\cdot\frac{256}{41}\right\rceil
+ =
+ \begin{cases}
+ 11, & V\ (d_{\mathrm{out}}=7),\\
+ 15, & E\ (d_{\mathrm{out}}=5),\\
+ 19, & \square\ (d_{\mathrm{out}}=4),\\
+ 25, & \triangle\ (d_{\mathrm{out}}=3).
+ \end{cases}
+}{
+}
+
+\newformulaentry{floor2-pmns-exact-fractions}{g12-101}{Лептонный ротор без треугольной клики (\gls{symb:K1}, \gls{symb:auto:m200f2a25}, спин \gls{symb:auto:mee2caa07}) и матрица PMNS}{
+  \begin{aligned}
+ \sin^2\theta_{12}^{\mathrm{PMNS}} &= \frac{d_{\mathrm{same}}(V)}{N_\varphi} = \frac{4}{13},\qquad
+ \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{d_{\mathrm{out}}(V)}{N_\varphi} = \frac{7}{13},\\
+ \sin^2\theta_{13}^{\mathrm{PMNS}} &= \frac{1 + d_{\mathrm{in}}(V)}{N_{\mathrm{shell}}(3)} = \frac{2}{92} = \frac{1}{46}.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{floor2-ckm-gaussian-97}{g12-102}{Барионная клика~\gls{symb:K3}, тетраэдр~\gls{symb:K4} и матрица кваркового смешивания CKM из гауссова разложения \gls{symb:auto:mdcd0c3a8}}{
+  \begin{aligned}
+ \lambda &= \frac{d}{N_\varphi}\!\left(1 - \frac{d-1}{d}\delta_{\mathrm{pack}}\right) = \frac{35}{156},\qquad
+ A = \frac{\geomNeighborTwelve - 2}{\geomNeighborTwelve} = \frac{5}{6},\\
+ \bar\rho + i\bar\eta &= \frac{d_{\mathrm{in}}(\square) + i\,\mathrm{mod\_bits}}{2N_\varphi} = \frac{4 + 9i}{26},\qquad
+ \eta_B = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{\vevHierarchySteps}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{cosmo-9bit-iv-def}{g12-103}{Точное совпадение размерности начального вектора с битовым бюджетом ячейки (\gls{symb:auto:m2641f841})}{
+  \begin{aligned}
+ \mathrm{IV} &= (b_{\mathrm{chir}} \ll 8) \;\big|\; \mathrm{mask}_8 \;\in\; \bigl\{0, 1, \ldots, \phaseRingCount - 1\bigr\},\\
+ 1_{\mathrm{chir}} + 2^d_{\mathrm{octants}} &= 1 + \vevHierarchySteps = \lfloor\caBitBudget\rfloor = 9\text{ бит}\quad(\phaseRingCount = 2^9 = 512).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{cosmo-canonical-seed-263}{g12-104}{Трёхгранный вихревой узел по Т.~Кибблу и В.~Зуреку и канонический сид нашего пузыря (\gls{symb:auto:mcef044a8})}{
+  \mathrm{IV}_{\mathrm{bubble}} = 2^{\vevHierarchySteps} + d_{\mathrm{soft}} = 256 + 7 = 263 = \texttt{0b1\_00000111}.
+}{
+}
+
+\newformulaentry{cosmo-baryon-to-photon}{g12-105}{Количественный вывод барион-фотонного отношения \gls{symb:auto:m3ce906dd}}{
+  \eta_B:= \frac{n_B}{n_\gamma}
+ = \bar\eta\,\frac{d_{\mathrm{out}}(E)}{\vevHierarchySteps}\,\alpha_{\mathrm{fs}}^4
+ = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4
+ \approx 6{,}135\times 10^{-10}
+}{
+}
+
+\newformulaentry{cosmo-lambda-bubble}{g12-106}{Горизонтная кривизна конечного каузального пузыря \gls{symb:auto:ma78394db} и сферический фактор проектора~\gls{symb:auto:calB}}{
+  \Lambda_{\mathrm{bubble}}\,\ell_P^2
+ = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2}
+ = \frac{3 - \sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2}
+ \approx 3{,}06\times 10^{-122}
+}{
+}
+
+\newformulaentry{cosmo-zero-dark-residual}{g12-107}{Тождество полноты 4-канальной ДКМ и отсутствие «тёмного остатка» (\gls{symb:auto:mf8ebc5db})}{
+  D(x) \;-\; \Bigl(\underbrace{8192 + 128\,\mu_x^2 + 128\,\mu_x\sum_{y\in x+O_2}\mu_y}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{y\in x+O_2}\mu_x\mu_y\,|A_{xy}|}_{\delta K(x)}\Bigr) \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{cosmo-vacuum-halo-impedance}{g12-108}{Необходимость единичного пола вакуума~\gls{symb:auto:m24390d79} (\gls{symb:auto:m2a9f921f}) и бесчастичная природа галактических гало}{
+  D_{\mathrm{vac}}(x) \;=\; 9856 \;-\; \sum_{y\in x+O_2} |A_{xy}|,
+ \qquad
+ D_{\mathrm{vac}}(x) \ne 9856 \;\Longleftrightarrow\; \sum_{y\in x+O_2} |A_{xy}| > 0.
+}{
+}
+
+\newformulaentry{cosmo-dm-baryon-16-over-3}{g12-109}{Точное отношение ёмкости кубооктаэдрального ореола к \gls{symb:auto:mf18c31fc}-ядру Вороного \gls{symb:auto:m03753d7a} из одного корня \gls{symb:auto:m6e65bd21}}{
+  \frac{\Omega_{\mathrm{DM}}}{\Omega_b}
+ = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}}
+ = \frac{2048}{384}
+ = \frac{V_{\mathrm{cuboct}}}{dV_{\mathrm{Voronoi}}}
+ = \frac{2\,\vevHierarchySteps}{d}
+ = \frac{16}{3} \approx 5{,}3333
+}{
+}
+
+\newformulaentry{cosmo-theta-rec-natural}{g12-110}{Алгебраический порог отцепления Лайман-\gls{symb:auto:alpha} и квант рекомбинации \gls{symb:auto:m5affe87d}}{
+  \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ly}\alpha}}
+ = \frac{1}{d_{\mathrm{out}}(E)\,\vevHierarchySteps}
+ \quad\Longleftrightarrow\quad
+ \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}}
+ = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps}
+ \approx 0{,}01875
+}{
+}
+
+\newformulaentry{cosmo-redshift-dilation}{g12-111}{Коэффициент космологического остывания \gls{symb:auto:m25faeb82} и современный квант \gls{symb:auto:mc82a4147}}{
+  1 + z_{\mathrm{CMB}}
+ = \left(\frac{N_{\mathrm{today}}}{N_{\mathrm{CMB}}}\right)^{(d-1)/d}
+ \approx 1095{,}95
+ \;\longleftrightarrow\;
+ \frac{\vevHierarchySteps}{\alpha_{\mathrm{fs}}}
+ \approx 1096{,}29
+}{
+}
+
+\newformulaentry{cosmo-theta-cmb-natural}{g12-112}{Коэффициент космологического остывания \gls{symb:auto:m25faeb82} и современный квант \gls{symb:auto:mc82a4147}}{
+  \begin{aligned}
+ \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{Ry}}}
+ &= \frac{d\,\alpha_{\mathrm{fs}}}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps^{d-1}},\\
+ \frac{\Theta_{\mathrm{CMB}}}{m_e c^2}
+ &= \frac{d\,\alpha_{\mathrm{fs}}^{d}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps^{d-1}},
+ \qquad
+ \frac{\Theta_{\mathrm{CMB}}}{E_{\mathrm{HI}}}
+ \approx d_{\mathrm{out}}(E)\,\vevHierarchySteps.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{cosmo-rdisc-geometric}{g12-113}{Запись в собственной единице такта носителя \gls{symb:auto:m3a5fb643} через чисто геометрический инвариант \gls{symb:auto:mdcd88bdc} (без \gls{symb:auto:pi} и без \gls{symb:auto:m7c121b87})}{
+  \begin{aligned}
+ \Delta\varphi_{\mathrm{disc}}
+ &= 1 + d_{\mathrm{out}}(E)\,|\triangle|
+ = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2
+ = N_{\mathrm{shell}}(2) - 1
+ = \frac{\phaseRingCount + N_\varphi + |\triangle|}{N_\varphi}
+ = 41,\\
+ r_{\mathrm{disc}}
+ &= \frac{\Delta\varphi_{\mathrm{disc}}}{\phaseRingCount}
+ = \frac{1 + d_{\mathrm{out}}(E)\,|\triangle|}{|\triangle|^d}
+ = \frac{41}{512} \approx 0{,}0800781
+ \end{aligned}
+}{
+}
+
+\newformulaentry{cosmo-theta-cmb-in-e0}{g12-114}{Запись в собственной единице такта носителя \gls{symb:auto:m3a5fb643} через чисто геометрический инвариант \gls{symb:auto:mdcd88bdc} (без \gls{symb:auto:pi} и без \gls{symb:auto:m7c121b87})}{
+  \begin{aligned}
+ \frac{\Theta_{\mathrm{rec}}}{E_0}
+ &= \frac{d\,\alpha_{\mathrm{fs}}^{|\mathrm{N12}|}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+ \approx 2{,}959\times 10^{-29},\\
+ \frac{\Theta_{\mathrm{CMB}}}{E_0}
+ &= \frac{d\,\alpha_{\mathrm{fs}}^{N_\varphi}}{(d-1)\,d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,\vevHierarchySteps^{d}\,N_\varphi}\sqrt{\frac{(d-1)\lambda_H}{r_{\mathrm{disc}}}}
+ \approx 2{,}699\times 10^{-32}.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{cosmo-five-splitting-primes-zi}{g12-115}{{Пятёрка простых чисел \gls{symb:auto:m99f563f5} как нормы в \gls{symb:auto:m2b33a423}}}{
+  \begin{aligned}
+ d_{\mathrm{out}}(E) &= 5 = (1+2i)(1-2i) = d_{\mathrm{in}}(V)^2 + d_{\mathrm{in}}(E)^2,\\
+ N_\varphi &= 13 = (2+3i)(2-3i) = d_{\mathrm{in}}(E)^2 + d_{\mathrm{in}}(\triangle)^2,\\
+ \Delta\varphi_{\mathrm{disc}} &= 41 = (4+5i)(4-5i) = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(E)^2,\\
+ \hat M &= 97 = (4+9i)(4-9i) = d_{\mathrm{in}}(\square)^2 + \mathrm{mod\_bits}^2,\\
+ \alpha_{\mathrm{geom}}^{-1} &= 137 = (4+11i)(4-11i) = d_{\mathrm{in}}(\square)^2 + \bigl(|\mathrm{N12}| - 1\bigr)^2.
+\end{aligned}
+}{
+}
+
+\newformulaentry{cosmo-brahmagupta-65}{g12-116}{{Пятёрка простых чисел \gls{symb:auto:m99f563f5} как нормы в \gls{symb:auto:m2b33a423}}}{
+  d_{\mathrm{out}}(E)\,N_\varphi
+ = d_{\mathrm{in}}(\square)^2 + d_{\mathrm{out}}(V)^2
+ = \vevHierarchySteps^2 + d_{\mathrm{in}}(V)^2
+ = 65.
+}{
+}
+
+\newformulaentry{cosmo-bbn-yp-dh}{g12-117}{Первичный нуклеосинтез (BBN: массовая доля гелия-4~\gls{symb:Yp} и отношение \gls{symb:auto:md9ce1110}) и перепись намоток \gls{symb:auto:m305a0059} во Второй Эпохе}{
+  Y_p = \frac{1}{d_{\mathrm{in}}(\square)}\!\left(1 - \frac{1}{d_{\mathrm{in}}(\square)\,N_\varphi}\right) \approx 0{,}24519,
+ \qquad
+ \frac{n_{\mathrm{D}}}{n_{\mathrm{H}}} = \frac{d_{\mathrm{out}}(E)^{d-1}}{d_{\mathrm{in}}(\square)\,N_\varphi}\,\alpha_{\mathrm{fs}}^{d-1} \approx 2{,}560\times 10^{-5}
+}{
+}
+
+\newformulaentry{chem-electron-13node-partition}{g12-118}{Состав электрона (\gls{symb:auto:md087c8e1}) как 13-узлового ротора и три поколения лептонов (\gls{symb:auto:md31b2493})}{
+  N_\varphi
+ = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V)
+ = 1 + 1 + 4 + 7 = 13,
+ \qquad
+ m_e = \frac{\alpha_{\mathrm{fs}}^{d-1}}{N_\varphi}\,m_H.
+}{
+}
+
+\newformulaentry{chem-madelung-periods}{g12-119}{Четыре блока \gls{symb:auto:mb418ad92}, правило Маделунга \gls{symb:auto:m55be002b} и длины 7 электронных периодов}{
+  \begin{aligned}
+ L_p &= (d-1)\!\left\lfloor\frac{p + (d-1)}{d-1}\right\rfloor^{\!d-1} \in \bigl\{2,\; 8,\; 8,\; 18,\; 18,\; 32,\; 32\bigr\},\\
+ Z_{\mathrm{noble}}(p) &= \sum_{m=1}^p L_m \in \bigl\{2,\; 10,\; 18,\; 36,\; 54,\; 86,\; 118\bigr\}.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{chem-nuclear-magic-polynomials}{g12-120}{Все 7 ядерных магических чисел \gls{symb:auto:ma43059e1} и остров стабильности при \gls{symb:auto:m76ada1fa}}{
+  \begin{aligned}
+ M_{\mathrm{magic}}^{(\mathrm{low})}(k) &= \frac{k(k+1)(k+2)}{d} \in \bigl\{2,\; 8,\; 20\bigr\} &&(k = 1,2,3),\\
+ M_{\mathrm{magic}}^{(\mathrm{high})}(k) &= \frac{k\bigl(k^2 + d_{\mathrm{out}}(E)\bigr)}{d} \in \bigl\{28,\; 50,\; 82,\; 126\bigr\} &&(k = 4,5,6,7),
+ \end{aligned}
+}{
+}
+
+\newformulaentry{chem-island-of-stability-184}{g12-121}{Все 7 ядерных магических чисел \gls{symb:auto:ma43059e1} и остров стабильности при \gls{symb:auto:m76ada1fa}}{
+  N_{\mathrm{island}} = M_{\mathrm{magic}}^{(\mathrm{high})}(\vevHierarchySteps) = \frac{\vevHierarchySteps\bigl(\vevHierarchySteps^2 + d_{\mathrm{out}}(E)\bigr)}{d} = \frac{8(64 + 5)}{3} = 184,
+}{
+}
+
+\newformulaentry{chem-lead208-terminal-identity}{g12-122}{Тождество терминального абсолютно стабильного ядра \gls{symb:auto:m62d3b46f} и фейнмановский потолок \gls{symb:auto:m1b3b3c2c}}{
+  \begin{aligned}
+ Z_{\max}^{\mathrm{stable}} &= (d-1)\Delta\varphi_{\mathrm{disc}} = 82,\qquad
+ N_{\max}^{\mathrm{stable}} = (d-1)N_{\mathrm{HB}} = 126,\\
+ A_{\max}^{\mathrm{stable}} &= Z_{\max}^{\mathrm{stable}} + N_{\max}^{\mathrm{stable}} = (d-1)\vevHierarchySteps N_\varphi = 208
+ \end{aligned}
+}{
+}
+
+\newformulaentry{chem-period8-19-partition}{g12-123}{Отсутствие фундаментального 5-го канала (\gls{symb:auto:mfcbb8298}) на кубооктаэдре и разбиение 19 элементов 8-го периода (\gls{symb:auto:mf092985e})}{
+  \begin{aligned}
+ \Delta Z_{\mathrm{rem}} &= Z_{\mathrm{point}}^{\mathrm{EM}} - Z_{\mathrm{noble}}(7) = 137 - 118 = 19\\
+ &= N_\varphi + |\square| = \geomNeighborTwelve + d_{\mathrm{out}}(V) = \underbrace{2}_{C_0(V)} + \underbrace{14}_{C_3(\triangle)} + \underbrace{3}_{d(\square)}\ \text{элементов}:
+ \end{aligned}
+}{
+}
+
+\newformulaentry{chem-finite-nucleus-qed-diving}{g12-124}{Разграничение точечного фейнмановского предела (\gls{symb:auto:ma7ae7231}), порога спонтанного деления (\gls{symb:auto:m130ef758}) и сверхкритического пробоя для ядра конечного радиуса (\gls{symb:auto:m0aadb904})}{
+  Z_{\mathrm{crit}}^{\mathrm{QED}} \in \bigl\{Z_{\mathrm{point}}^{\mathrm{EM}} + d_{\mathrm{out}}(E)d_{\mathrm{out}}(V),\; Z_{\mathrm{point}}^{\mathrm{EM}} + |\square|^2\bigr\} = \bigl\{172,\; 173\bigr\},
+}{
+}
+
+\newformulaentry{chem-fcc-discrete-gauss-edges}{g12-125}{Дискретная теорема Гаусса и конечность потенциала в центре кубооктаэдра (\gls{symb:auto:m0ee254ab})}{
+  \begin{aligned}
+ E(k-1 \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{in}}(x) = \geomNeighborTwelve\,\bigl(k^d - (k-1)^d\bigr) = 12(3k^2 - 3k + 1),\\
+ E(k \leftrightarrow k) &= \sum_{x\in S_k} d_{\mathrm{same}}(x) = d_{\mathrm{in}}(\square)\,\geomNeighborTwelve\,k^2 = 48k^2.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{chem-fcc-harmonic-green}{g12-126}{Дискретная теорема Гаусса и конечность потенциала в центре кубооктаэдра (\gls{symb:auto:m0ee254ab})}{
+  G_{\mathrm{FCC}}(k) = \sum_{m=k+1}^{\infty} \frac{d}{m^d - (m-1)^d} = \sum_{m=k+1}^{\infty} \frac{3}{3m^2 - 3m + 1},
+}{
+}
+
+\newformulaentry{chem-fcc-graph-dirac-matrix}{g12-127}{Эрмитов графовый оператор Дирака \gls{symb:auto:mcf7c4549} и регулярность \gls{symb:auto:m0d3af63f}-оболочки при \gls{symb:auto:m6decd06b}}{
+  \begin{aligned}
+ D_{k,k} &= \sqrt{\frac{\geomNeighborTwelve - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k)}},\qquad
+ D_{k,k-1} = -\sqrt{\frac{\geomNeighborTwelve - 2}{d}\,\frac{k^d - (k-1)^d}{N_{\mathrm{shell}}(k-1)}},\\
+ \mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(Z) &=
+ \begin{pmatrix}
+ I - Z\alpha_{\mathrm{fs}}\,G_{\mathrm{FCC}} & D^\dagger \\
+ D & -I - Z\alpha_{\mathrm{fs}}\,\overline{G}_{\mathrm{FCC}}
+ \end{pmatrix}.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{chem-lone-pair-angle}{g12-128}{Тетраэдрическая связь \gls{symb:auto:m68269864} (\gls{symb:auto:m3dc82033}, \gls{symb:auto:md5f26432}) и сжатие угла неподелёнными парами (\gls{symb:auto:m3a96f2b2})}{
+  \cos\theta(m_{\mathrm{LP}})
+ = -\frac{1}{d} + m_{\mathrm{LP}}\,\delta_{\mathrm{pack}}
+ = -\frac{8 - m_{\mathrm{LP}}}{24},
+}{
+}
+
+\newformulaentry{chem-covalent-radius-law}{g12-129}{Линейный закон ковалентных радиусов второго периода и длина пептидной связи}{
+  r_{\mathrm{cov}}(Z)
+ = \left(d - \frac{2Z}{N_\varphi}\right)\caKappaGeom\,a_0
+ = \frac{39 - 2Z}{13}\,\caKappaGeom\,a_0,
+ \qquad Z\in\{4,5,6,7,8,9\}.
+}{
+}
+
+\newformulaentry{chem-multiple-bond-radius}{g12-130}{Линейный закон ковалентных радиусов второго периода и длина пептидной связи}{
+  r_{\mathrm{cov}}^{(b)}(Z) = \caKappaGeom_{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
+ \qquad b\in\bigl\{1,\ \tfrac{3}{2},\ 2,\ 3\bigr\}.
+}{
+}
+
+\newformulaentry{chem-period3-covalent-radius}{g12-131}{Переход к третьему периоду (\gls{symb:auto:m3278bccd}): фосфатный хребет ДНК и дисульфидные мосты}{
+  r_{\mathrm{cov}}^{(n=3)}(Z_3)
+ = r_{\mathrm{cov}}^{(n=2)}(Z_3-\vevHierarchySteps) + \frac{\geomNeighborTwelve}{N_\varphi}\,\caKappaGeom\,a_0
+ = \frac{39 - 2(Z_3-\vevHierarchySteps) + \geomNeighborTwelve}{N_\varphi}\,\caKappaGeom\,a_0,
+ \qquad Z_3\in\{14,15,16\}.
+}{
+}
+
+\newformulaentry{chem-pi-suppression-si}{g12-132}{Ослабление бокового \gls{symb:auto:pi}-перекрывания в третьем периоде и полимеризация \gls{symb:auto:mf35edabf}}{
+  \frac{E_\pi(\text{Si}) / E_\sigma(\text{Si})}{E_\pi(\text{C}) / E_\sigma(\text{C})}
+ = \left(\frac{r_{\mathrm{cov}}^{(1)}(\text{C})}{r_{\mathrm{cov}}^{(1)}(\text{Si})}\right)^{\!2}
+ = \left(\frac{27}{39}\right)^{\!2}
+ = \left(\frac{9}{13}\right)^{\!2}
+ = \frac{81}{169} \approx 0{,}479 < \frac{1}{2}.
+}{
+}
+
+\newformulaentry{chem-diophantine-backbone-13}{g12-133}{Диофантов отбор полимерных хребтов (\gls{symb:auto:me2351fae}) и два класса биосфер}{
+  \frac{r_{\mathrm{cov}}^{(1)}(Z_1) + r_{\mathrm{cov}}^{(1)}(Z_2)}{r_{\mathrm{cov}}(\text{H})}
+ = \frac{78 - 2(Z_1 + Z_2)}{13}
+ = 6 - \frac{2(Z_1 + Z_2)}{13} \in \mathbb{Z}
+ \quad\Longleftrightarrow\quad
+ Z_1 + Z_2 = N_\varphi = 13.
+}{
+}
+
+\newformulaentry{chem-hbond-quantum}{g12-134}{Изоэнергетический резонанс кислорода и водорода и квант водородной связи}{
+  E_{\mathrm{HB}}
+ = \frac{D_0(\text{H}_2)}{\caKappaGeom^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
+ \approx 0{,}2160\ \mathrm{эВ}
+ \approx 20{,}84\ \SiFrac{кДж}{моль}
+}{
+}
+
+\newformulaentry{chem-hard-soft-hierarchy-12}{g12-135}{Двухуровневая иерархия по координационному числу кубооктаэдра}{
+  \frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \;\ge\; \geomNeighborTwelve = 12.
+}{
+}
+
+\newformulaentry{chem-universal-mobility-window}{g12-136}{Универсальное фазовое окно подвижности мягких замков}{
+  \frac{1}{\lfloor\caBitBudget\rfloor} = \frac{1}{9}
+ \;\le\; \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}}
+ \;\le\; \frac{d_{\mathrm{in}}(\square)}{d^3} = \frac{4}{27}.
+}{
+}
+
+\newformulaentry{chem-three-soft-quanta-ladder}{g12-137}{Наследование трёх квантов \gls{symb:auto:m3217cbdc} из фазовых переходов кубооктаэдра}{
+  E_{\mathrm{soft}}^{(m)} \in \left\{
+ \frac{d-1}{d_{\mathrm{soft}}}\,E_{\mathrm{HB}},\quad
+ 1\cdot E_{\mathrm{HB}},\quad
+ (d-1)\,E_{\mathrm{HB}}
+ \right\}
+ = \left\{\frac{2}{7},\ 1,\ 2\right\}E_{\mathrm{HB}}.
+}{
+}
+
+\newformulaentry{planetogenesis-reaction-identities}{g12-138}{Карбидно-алмазные ядра экзопланет (\gls{symb:auto:mc1e23c60}), металлические железно-никелевые ядра (\gls{symb:auto:m6fa24e82}, \gls{symb:auto:m88d42054}) и тройное замыкание второй сферы (\gls{symb:auto:mbd37f9e3})}{
+  \begin{aligned}
+ \mathrm{zSiliconCarbideCoreOp}(d) &= \mathrm{zCalciumOp}(d) = \mathrm{nuclearMagicLowOp}(d,d) = d_{\mathrm{in}}(\square)\cdot d_{\mathrm{out}}(E)(d),\\
+ \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSiliconOp}(d))]\bigr)
+ &= \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zAluminumOp}(d))]\bigr)
+ = \mathrm{zIronOp}(d) = \mathrm{c0OverCSqOp}(d)\cdot N_\varphi(d),\\
+ \mathrm{clusterChargeSumOp}\bigl([(\mathrm{c0OverCSqOp}(d),\mathrm{zSiliconOp}(d))]\bigr)
+ &= \mathrm{clusterChargeSumOp}\bigl([(1,\mathrm{zMagnesiumOp}(d)),(1,\mathrm{zSulfurOp}(d))]\bigr)
+ = \mathrm{zNickelOp}(d) = \mathrm{nuclearMagicHighOp}\bigl(d,d_{\mathrm{in}}(\square)\bigr),\\
+ \mathrm{zIronSulfideCoreOp}(d) &= \mathrm{zNickelSilicideCoreOp}(d) = \mathrm{zMagnesiteCarbonateMantleOp}(d)
+ = \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-hbond-quantum}{g12-139}{Квант водородной связи \gls{symb:auto:m4c4489bc} и четырёхстороннее тождество водородного делителя}{
+  E_{\mathrm{HB}}
+ = \frac{D_0(\text{H}_2)}{\caKappaGeom^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)}
+ = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
+ \approx 0{,}2160\ \mathrm{эВ}
+ \approx 20{,}84\ \SiFrac{кДж}{моль}
+}{
+}
+
+\newformulaentry{bio-peptide-commensurability}{g12-140}{Точная соизмеримость пептидного хребта с решёткой водорода}{
+  R(\text{C--N})
+ = r_{\mathrm{cov}}(6) + r_{\mathrm{cov}}(7)
+ = \frac{27 + 25}{13}\,\caKappaGeom\,a_0
+ = \frac{52}{13}\,\caKappaGeom\,a_0
+ = 4\caKappaGeom\,a_0
+ = 2 R_e(\text{H}_2)
+ \approx 1{,}497\ \text{\normalfont\AA}.
+}{
+}
+
+\newformulaentry{bio-dna-stacking-step}{g12-141}{Геометрический запрет некомплементарных пар (\gls{symb:auto:m7eaa158b}, \gls{symb:auto:m2f2a7fec})}{
+  h_{\mathrm{stack}}(\text{B-DNA})
+ = \lfloor\caBitBudget\rfloor\,\caKappaGeom\,a_0
+ = 9\caKappaGeom\,a_0
+ \approx 3{,}368\ \text{\normalfont\AA}
+}{
+}
+
+\newformulaentry{bio-major-groove-code}{g12-142}{Четырёхслотовый штрихкод большой бороздки: чтение генома без расплетания спирали}{
+  \begin{aligned}
+ \text{A--T} &\longrightarrow [-,\ +,\ -,\ M], &\qquad
+ \text{T--A} &\longrightarrow [M,\ -,\ +,\ -], \\
+ \text{G--C} &\longrightarrow [-,\ -,\ +,\ 0], &\qquad
+ \text{C--G} &\longrightarrow [0,\ +,\ -,\ -].
+\end{aligned}
+}{
+}
+
+\newformulaentry{bio-nucleosome-147}{g12-143}{Квант нуклеосомной катушки хроматина (\gls{symb:auto:mb706af6c} пар оснований на \gls{symb:auto:m7081b70e} гистонах)}{
+  N_{\mathrm{nuc}}
+ = N_{\mathrm{ball}}(d)
+ = \sum_{k=0}^{d} N_{\mathrm{shell}}(k)
+ = 1 + \geomNeighborTwelve + N_{\mathrm{shell}}(2) + N_{\mathrm{shell}}(3)
+ = 147\text{ пар оснований}
+}{
+}
+
+\newformulaentry{bio-21-classes}{g12-144}{Емкость второй сферы кубооктаэдра (\gls{symb:auto:m6484094b})}{
+  \frac{N_{\mathrm{shell}}(2)}{2}
+ = \frac{42}{2}
+ = 21\text{ спиновую пару}
+ = 6_V + 12_E + 3_\square,
+}{
+}
+
+\newformulaentry{bio-rumer-identity}{g12-145}{Октет~II (\gls{symb:auto:m7081b70e} расщеплённых боксов \gls{symb:auto:mbf297cfe} классов)}{
+  \underbrace{\vevHierarchySteps}_{\text{8 семейных АК}}
+ + \underbrace{\bigl(\geomNeighborTwelve + 1\bigr)}_{N_\varphi\,=\,12\text{ расщеплённых АК}\,+\,1\text{ Stop}}
+ = 8 + (12 + 1)
+ = 20 + 1
+ = 21
+ = \frac{N_{\mathrm{shell}}(2)}{2}.
+}{
+}
+
+\newformulaentry{bio-z4-register}{g12-146}{Двухбитный регистр основания \gls{symb:Z4}, инволюция Румера и сплайсинг интронов}{
+  b = (b_{\mathrm{ring}} \ll 1) \;\big|\; b_{\mathrm{keto}} \;\in\; \mathbb{Z}_4 = \{0, 1, 2, 3\},
+}{
+}
+
+\newformulaentry{bio-rumer-bitwise-xor}{g12-147}{Побитовая инволюция Румера на 4-битном стебле (\gls{symb:auto:m8eeeea48})}{
+  \mathcal{R}(s) = s \oplus \texttt{0b1111} = 15 - s,
+}{
+}
+
+\newformulaentry{bio-splicing-shell-window}{g12-148}{Геометрический затвор лариатного сплайсинга интронов на сферах \gls{symb:auto:m2d16d50b} и \gls{symb:auto:m45cd676b}}{
+  j - N_{\mathrm{shell}}(2) \;\le\; i_{\mathrm{branch}} \;\le\; j - N_{\mathrm{shell}}(1)
+ \qquad\bigl([j - 42,\ j - 12]\bigr),
+}{
+}
+
+\newformulaentry{bio-inverse-groove-reader}{g12-149}{Точная обратимость чтения большой бороздки (\gls{symb:auto:m12b5c1e6})}{
+  \mathrm{synth}(3) = 2\ (\text{Arg}),\quad
+ \mathrm{synth}(2) = 15\ (\text{Gln}),\quad
+ \mathrm{synth}(1) = 19\ (\text{Glu}),\quad
+ \mathrm{synth}(0) = 3\ (\text{Ala}),
+}{
+}
+
+\newformulaentry{bio-vesicle-24-contacts}{g12-150}{Полый эпителиальный пузырёк (альвеола / ацинус на первой сфере~\gls{symb:S1})}{
+  N_{\mathrm{contacts}}(S_1) = \frac{1}{2}\,\geomNeighborTwelve\,d_{\mathrm{lat}}(V) = \frac{12\times 4}{2} = 24 = |E_{\mathrm{cuboct}}|
+}{
+}
+
+\newformulaentry{bio-cortex-42-neurons}{g12-151}{Шестислойная колонка неокортекса (\gls{symb:auto:mbd638444} слоёв, 42 нейрона, 41 деление, 147 контактов)}{
+  N_{\mathrm{col}} = |\square|\cdot d_{\mathrm{soft}} = 6 \times 7 = 42 = N_{\mathrm{shell}}(2)\text{ нейронов},
+}{
+}
+
+\newformulaentry{bio-cortex-41-divisions}{g12-152}{Шестислойная колонка неокортекса (\gls{symb:auto:mbd638444} слоёв, 42 нейрона, 41 деление, 147 контактов)}{
+  N_{\mathrm{div}} = N_{\mathrm{col}} - 1 = N_{\mathrm{shell}}(2) - 1 = 41 = \Delta\varphi_{\mathrm{disc}},
+}{
+}
+
+\newformulaentry{bio-cortex-147-contacts}{g12-153}{Шестислойная колонка неокортекса (\gls{symb:auto:mbd638444} слоёв, 42 нейрона, 41 деление, 147 контактов)}{
+  N_{\mathrm{contacts}}(\text{col})
+ = |\square|\cdot\geomNeighborTwelve + \bigl(|\square| - 1\bigr)\cdot d\,d_{\mathrm{out}}(E)
+ = 6\times 12 + 5\times 15
+ = 72 + 75
+ = 147
+ = N_{\mathrm{ball}}(d)!
+}{
+}
+
+\newformulaentry{bio-euler-vesicle-2}{g12-154}{Полый альвеолярный пузырёк после кавитации центра (\gls{symb:S1}, \gls{symb:auto:m8ea0e3f6})}{
+  \chi_{\mathrm{2D}}(S_1) = V - E + \bigl(F_\triangle + F_\square^{\mathrm{surf}}\bigr) = 12 - 24 + (8 + 6) = 2 = \chi(S^2),\qquad
+ (\beta_0,\beta_1,\beta_2) = (1,0,1).
+}{
+}
+
+\newformulaentry{bio-euler-tube-0}{g12-155}{Полая гексагональная трубка произвольной длины (\gls{symb:auto:m7577821b}, \gls{symb:auto:m8402d916} колец)}{
+  \chi_{\mathrm{2D}}(\mathrm{Tube}_R)
+ = 6R - (16R - 10) + 10(R-1)
+ \equiv 0 = \chi(S^1\times I),\quad
+ \beta = (1,1,0).
+}{
+}
+
+\newformulaentry{bio-euler-column-41}{g12-156}{Сплошная ламинарная колонка коры (\gls{symb:auto:m45d113f7}, \gls{symb:auto:m89c4036e})}{
+  \chi_{\mathrm{2D}}(\mathrm{Col}_6)
+ = V(6) - E(6) + F_\triangle(6)
+ = 42 - 147 + 146
+ = 41 = \Delta\varphi_{\mathrm{disc}}.
+}{
+}
+
+\newformulaentry{env-list-homomorphism}{g12-157}{Аддитивный гомоморфизм суперпозиции сред и граница условной независимости}{
+  \begin{aligned}
+ \mathrm{envSumMuListOp}(\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envSumMuListOp}(\mathcal{E}_1) + \mathrm{envSumMuListOp}(\mathcal{E}_2),\\
+ \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_2),\\
+ \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_2).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-operator-identities-clean}{g12-158}{Операторная связка кода, второй сферы и водородного делителя}{
+  \begin{aligned}
+ \mathrm{codonSpaceOp}(d) &= K_P(d),\\
+ \mathrm{c0OverCSqOp}(d)\cdot\mathrm{aminoAcidClassesOp}(d) &= \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),\\
+ \mathrm{c0OverCSqOp}(d)\cdot\mathrm{hBondDivisorOp}(d) &= d\cdot\mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),
+ \end{aligned}
+}{
+}
+
+\newformulaentry{ontogeny-genesis-operator-invariants}{g12-159}{Замкнутый оператор генеза организма в среде}{
+  \begin{aligned}
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,0,0,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{c0OverCSqOp}(d),\\
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,0,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= 0\quad (\forall R\in\mathbb{Z}),\\
+ V\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),\\
+ V\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) - \mu_{\mathrm{vac}}(d) &= \Delta\varphi_{\mathrm{disc}}(d),\\
+ E\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{cuboctBallOp}(d),\\
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \Delta\varphi_{\mathrm{disc}}(d).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{inverse-phenotype-compiler-identity}{g12-160}{Аналитический обратный оператор-компилятор генома по целевому 3D-фенотипу и внешней среде}{
+  \begin{aligned}
+ \forall m_{\mathrm{env}}\in\bigl\{-\mu_{\mathrm{vac}}(d),0,+\mu_{\mathrm{vac}}(d)\bigr\},\;\;
+ \forall \chi_{\mathrm{target}}\in\bigl\{\mathrm{c0OverCSqOp}(d),0,\Delta\varphi_{\mathrm{disc}}(d)\bigr\},\qquad
+ \mathrm{tissueEuler2DOp}\bigl(\mathrm{compilePhenotypeInEnvOp}(d,\chi_{\mathrm{target}},m_{\mathrm{env}},\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \chi_{\mathrm{target}},\\
+ \forall b\in\mathbb{Z}_{d_{\mathrm{in}}(\square)},\qquad
+ \mathrm{grooveReadOp}\bigl(d,\mathrm{grooveSynthOp}(d,b)\bigr) = b
+ \;\wedge\;
+ \mathrm{decodeFrameProtectedCodonOp}\bigl(d,\mathrm{encodeFrameProtectedCodonOp}(d,b)\bigr) &= b,
+ \end{aligned}
+}{
+}
+
+\newformulaentry{generative-biometal-discovery}{g12-161}{Генеративный вывод биометаллов дыхания, фотосинтеза и транскрипции самим носителем и многорежимный оператор аллометрии и долголетия по классам животных}{
+  \begin{aligned}
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\Delta\varphi_{\mathrm{disc}}(d)-\mu_{\mathrm{vac}}(d)\bigr) &= \bigl[\mathrm{zMagnesiumOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\mathrm{cuboctBall2Op}(d)\bigr) &= \bigl[d^d\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{nuclearMagicHighOp}(d,d_{\mathrm{in}}(\square))\bigr) &= \bigl[\mathrm{zNickelOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zOxygenOp}(d),\,K_P(d)+|\square(d)|\bigr) &= \bigl[\mathrm{zIronOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{zSulfurOp}(d),\,0,\,\mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))\bigr) &= \bigl[\mathrm{zIronOp}(d)\bigr],\\
+ \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zSulfurOp}(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zNitrogenOp}(d),\,K_P(d)+|N(d)|\bigr) &= \bigl[d\cdot\mathrm{zNeonOp}(d)\bigr],
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-tet-oct-dihedral-complement}{g12-162}{Дополнительность двугранных углов каналов \gls{symb:auto:ma4fdf592} и \gls{symb:auto:m7d166ea0} и щель фрустрации \gls{symb:auto:md9b81480}}{
+  \begin{aligned}
+ \arccos\!\left(+\frac{1}{d}\right) + \arccos\!\left(-\frac{1}{d}\right) &\equiv \pi\quad (180^\circ),\\
+ \Delta\theta_{\mathrm{frust}} &= 2\pi - d_{\mathrm{out}}(E)\arccos\!\left(+\frac{1}{d}\right) \approx 7{,}3561^\circ > 0.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-three-life-5-6-7-law}{g12-163}{Масштабный закон \gls{symb:auto:md0fa6267} для трёх планетарных типов жизни (\gls{symb:auto:mfe0e9c0a})}{
+  \begin{aligned}
+ R_{\mathrm{bond}}^{(m)} &= \left(d_{\mathrm{in}}(\square) + m\,\frac{d-1}{d}\right)\caKappaGeom a_0
+ = \frac{2\bigl(|\square| + m\bigr)}{d}\,\caKappaGeom a_0
+ \in \left\{\frac{10}{3},\; 4,\; \frac{14}{3}\right\}\caKappaGeom a_0,\\
+ L_{\mathrm{TM}}^{(m)} &= \bigl(\geomNeighborTwelve + |\square|\bigr) R_{\mathrm{bond}}^{(m)}
+ = \bigl(|\square| + m\bigr)\,\geomNeighborTwelve\,\caKappaGeom a_0
+ \in \bigl\{5,\; 6,\; 7\bigr\}\cdot 12\caKappaGeom a_0 = \bigl\{60,\; 72,\; 84\bigr\}\caKappaGeom a_0,\\
+ h_{\mathrm{stack}}^{(m)} &= \frac{\mathrm{mod\_bits}}{d_{\mathrm{in}}(\square)}\,R_{\mathrm{bond}}^{(m)}
+ = \frac{3\bigl(|\square| + m\bigr)}{2}\,\caKappaGeom a_0
+ \in \bigl\{7{,}5,\; 9{,}0,\; 10{,}5\bigr\}\caKappaGeom a_0,
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-synonymous-transition-fractions}{g12-164}{Полногеномное равновесие транзиций и трансверсий (\gls{symb:auto:ma2e14a7e} против случайного фона 0,5 и экзомного сдвига \gls{symb:auto:m9d06ac6e}) и синонимическая буферность \gls{symb:auto:m3d1aecc8} и \gls{symb:auto:mad00deb6}}{
+  \begin{aligned}
+ f_{\mathrm{stems}}(\mathrm{Ti}_3) &= \frac{2d_{\mathrm{out}}(V)}{2\vevHierarchySteps} = \frac{14}{16} = \frac{7}{8} = 87{,}5\%,\\
+ f_{\mathrm{codons}}(\mathrm{Ti}_3) &= \frac{d_{\mathrm{out}}(E)\geomNeighborTwelve}{2^{\mathrm{frac\_bits}}} = \frac{60}{64} = \frac{15}{16} = 93{,}75\%.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-kleiber-allometry-exponents}{g12-165}{Универсальный закон метаболической аллометрии Клейбера \gls{symb:auto:m2c09af5a} и уставка гомеостаза \gls{symb:auto:m404accc8} в трёх мирах}{
+  \begin{aligned}
+ \alpha_{\mathrm{Kleiber}} &= \frac{d}{d_{\mathrm{in}}(\square)} = \frac{3}{4} = 0{,}75,\qquad
+ \beta_{\mathrm{freq}} = -\frac{d_{\mathrm{in}}(V)}{d_{\mathrm{in}}(\square)} = -\frac{1}{4},\\
+ \gamma_{\mathrm{life}} &= +\frac{d_{\mathrm{in}}(V)}{d_{\mathrm{in}}(\square)} = +\frac{1}{4},\qquad
+ \beta_{\mathrm{freq}} + \gamma_{\mathrm{life}} \equiv 0 \implies f\cdot \tau_{\mathrm{life}} \propto M^0 = \mathrm{const}.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-homeothermy-setpoint}{g12-166}{Универсальный закон метаболической аллометрии Клейбера \gls{symb:auto:m2c09af5a} и уставка гомеостаза \gls{symb:auto:m404accc8} в трёх мирах}{
+  \begin{aligned}
+ T_{\mathrm{homeo}}^{(m)} &= T_{\mathrm{melt}}^{(m)} + \frac{T_{\mathrm{boil}}^{(m)} - T_{\mathrm{melt}}^{(m)}}{d}
+ = \frac{\geomNeighborTwelve - 2}{d^4}\,T_{\mathrm{soft}}^{(m)}
+ = \frac{10}{81}\,T_{\mathrm{soft}}^{(m)}\\[0.3em]
+ &\approx \begin{cases}
+ 88{,}40\ \text{К}\ (-184{,}8\,^\circ\text{C}), & m = -1\ (\text{Титан: моря } \mathrm{CH_4}\text{--}\mathrm{C_2H_6},\ 90{,}6\text{--}93{,}7\ \text{К}),\\
+ 309{,}40\ \text{К}\ (+36{,}25\,^\circ\text{C}), & m = 0\ (\text{Земля: гомойотермия } 36\text{--}38\,^\circ\text{C}),\\
+ 618{,}81\ \text{К}\ (+345{,}7\,^\circ\text{C}), & m = +1\ (\text{Венера / конденсированные расплавы}).
+ \end{cases}
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-atp-synthase-stoichiometry-energy}{g12-167}{Универсальная биоэнергетическая валюта \gls{symb:auto:m4b3a0e72} и инвариант глубины необратимости \gls{symb:auto:m276b46e1}}{
+  \begin{aligned}
+ \bigl|\Delta G_{0}^{(m)}\bigr| &= d\,s_0\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{3}{2}E_{\mathrm{soft}}^{(m)} \;\approx\; \{8{,}93,\ 31{,}26,\ 62{,}51\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
+ \bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr| &= \frac{\vevHierarchySteps}{d}\,E_{\mathrm{soft}}^{(m)} \;=\; \frac{8}{3}E_{\mathrm{soft}}^{(m)} \;\approx\; \{15{,}88,\ 55{,}57,\ 111{,}13\}\ \text{кДж}\cdot\text{моль}^{-1}, \\
+ \frac{\bigl|\Delta G_{\mathrm{vivo}}^{(m)}\bigr|}{\Theta_{\mathrm{homeo}}^{(m)}}
+ &= \frac{\vevHierarchySteps / d}{(\geomNeighborTwelve - 2)/d^4}
+ = \frac{8/3}{10/81}
+ \equiv \frac{108}{5} = 21{,}6.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-hodgkin-huxley-potentials}{g12-168}{Порог пробоя мембраны \gls{symb:auto:mc8e9c075}, потенциал покоя \gls{symb:auto:m59b29e4f} и амплитуда спайка \gls{symb:auto:mcf20c6b7} в трёх мирах}{
+  \begin{aligned}
+ V_{\mathrm{rest}}^{(m)} &= -\frac{d^3}{\geomNeighborTwelve - 2}\,V_T^{(m)}
+ = -\frac{27}{10}\cdot\frac{10}{81}\,V_{\mathrm{soft}}^{(m)}
+ \equiv -\frac{V_{\mathrm{soft}}^{(m)}}{d}
+ \approx \bigl\{-20{,}6,\ -72{,}0,\ -144{,}0\bigr\}\ \text{мВ},\\
+ V_{\mathrm{peak}}^{(m)} &= +\frac{V_{\mathrm{soft}}^{(m)}}{|\square|}
+ \approx \bigl\{+10{,}3,\ +36{,}0,\ +72{,}0\bigr\}\ \text{мВ},\quad
+ \Delta V_{\mathrm{spike}}^{(m)} = s_0 V_{\mathrm{soft}}^{(m)}
+ \approx \bigl\{30{,}9,\ 108{,}0,\ 216{,}0\bigr\}\ \text{мВ}
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-three-worlds-photosynthesis-windows}{g12-169}{Универсальное спектральное окно фотосинтеза \gls{symb:auto:ma622b718} в трёх планетарных мирах (\gls{symb:auto:mfe0e9c0a})}{
+  \bigl[\lambda_{13}^{(m)},\; \lambda_{8}^{(m)}\bigr] = \begin{cases}
+ \bigl[1{,}55,\; 2{,}51\bigr]\ \text{мкм}, & m = -1\ (\text{Титан: ИК-окна смога } 1{,}5\text{ и } 2{,}0\text{--}2{,}5\ \text{мкм}),\\
+ \bigl[441{,}6,\; 717{,}6\bigr]\ \text{нм}, & m = 0\ (\text{Земля: пик Соре } 440\ \text{нм и край } P_{700}),\\
+ \bigl[220{,}8,\; 358{,}8\bigr]\ \text{нм}, & m = +1\ (\text{Венера: УФ-поглотитель облаков } 220\text{--}360\ \text{нм}).
+ \end{cases}
+}{
+}
+
+\newformulaentry{bio-caspar-klug-shells}{g12-170}{Тождество координационных сфер кубооктаэдра \gls{symb:auto:m7a527734} и икосаэдрических вирусных капсидов (Каспар и Клуг, 1962), и цилиндр микротрубочки \gls{symb:auto:mcc9da46f}}{
+  \begin{aligned}
+ N_{\mathrm{capsomers}}(T) &= (\geomNeighborTwelve - 2)T + 2 = 10T + 2,\\
+ N_{\mathrm{capsomers}}(n^2) &\equiv N_{\mathrm{shell}}(n) = 10n^2 + 2 \in \{12,\ 42,\ 92,\ 162,\ 252\}\quad (n=1\ldots 5)
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-burgi-dunitz-angle}{g12-171}{Четыре фундаментальных топологических класса элементарных реакций по каналам и кликам \gls{symb:C13}}{
+  \theta_{\mathrm{BD}} = \theta_{\mathrm{oct}} = \arccos\!\left(-\frac{1}{d}\right) = \arccos\!\left(-\frac{1}{3}\right) \approx 109{,}47^\circ,
+}{
+}
+
+\newformulaentry{bio-catalytic-barrier-ladder}{g12-172}{Модульное гашение ковалентного барьера в активном центре фермента (\gls{symb:auto:m814fa83f})}{
+  \begin{aligned}
+ E_a^{(0\text{ замков})} &= \vevHierarchySteps E_{\mathrm{soft}}^{(m)} = \mathbf{8\,E_{\mathrm{soft}}^{(m)}}
+ \approx \bigl\{47{,}6,\ \mathbf{166{,}7},\ 333{,}4\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{без фермента}),\\
+ E_a^{(1\text{ замок})} &= (\vevHierarchySteps - d)E_{\mathrm{soft}}^{(m)} = \mathbf{5\,E_{\mathrm{soft}}^{(m)}}
+ \approx \bigl\{29{,}8,\ \mathbf{104{,}2},\ 208{,}4\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{одна триада}),\\
+ E_a^{(2\text{ замка})} &= d\,E_{\mathrm{soft}}^{(m)} = \mathbf{3\,E_{\mathrm{soft}}^{(m)}}
+ \approx \bigl\{17{,}9,\ \mathbf{62{,}5},\ 125{,}0\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{протеазы и рибосома}),\\
+ E_a^{(3\text{ замка})} &= s_0 E_{\mathrm{soft}}^{(m)} = \mathbf{\frac{1}{2}\,E_{\mathrm{soft}}^{(m)}}
+ \approx \bigl\{2{,}98,\ \mathbf{10{,}42},\ 20{,}84\bigr\}\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{металлоферменты}).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-richards-fusion-invariants}{g12-173}{Четыре режима связности графа \gls{symb:C13} (агрегатные состояния) и универсальные безразмерные инварианты фазовых переходов}{
+  \Sigma_{\mathrm{I\to II}}^{(\mathrm{iso})} = \frac{\mathrm{mod\_bits}}{d_{\mathrm{out}}(V)} = \mathbf{\frac{9}{7} \approx 1{,}286},\qquad
+ \Sigma_{\mathrm{I\to II}}^{(K_4)} = \frac{(d-1)\,\mathrm{mod\_bits}}{d_{\mathrm{out}}(V)} = \mathbf{\frac{18}{7} \approx 2{,}571}
+}{
+}
+
+\newformulaentry{bio-trouton-vaporization-invariants}{g12-174}{Четыре режима связности графа \gls{symb:C13} (агрегатные состояния) и универсальные безразмерные инварианты фазовых переходов}{
+  \Sigma_{\mathrm{II\to III}}^{(\mathrm{assoc})} = \frac{d-1}{4/27} = \frac{d^3}{d_{\mathrm{in}}(E)} = \mathbf{\frac{27}{2} = 13{,}5},\qquad
+ \Sigma_{\mathrm{II\to III}}^{(\mathrm{iso})} = \frac{27}{2} - d = \mathbf{\frac{21}{2} = 10{,}5}
+}{
+}
+
+\newformulaentry{bio-guldberg-and-critical-z}{g12-175}{Четыре режима связности графа \gls{symb:C13} (агрегатные состояния) и универсальные безразмерные инварианты фазовых переходов}{
+  \frac{\theta_{\mathrm{lock}}^{(2)}}{\theta_{\mathrm{crit}}} = \mathbf{\frac{31}{54} \approx 0{,}574},\qquad
+ Z_c \in \left\{\frac{d}{\vevHierarchySteps},\; \frac{d_{\mathrm{out}}(V)}{2\geomNeighborTwelve},\; \frac{d}{N_\varphi}\right\}
+ = \left\{\mathbf{\frac{3}{8}},\; \mathbf{\frac{7}{24} \approx 0{,}2917},\; \mathbf{\frac{3}{13} \approx 0{,}2308}\right\}
+}{
+}
+
+\newformulaentry{bio-pitzer-acentric-and-lee-kesler}{g12-176}{Четыре режима связности графа \gls{symb:C13} (агрегатные состояния) и универсальные безразмерные инварианты фазовых переходов}{
+  \begin{aligned}
+ \omega(k_{\mathrm{open}}) &= \frac{k_{\mathrm{open}}}{2\,N_\varphi} = \frac{k_{\mathrm{open}}}{26},\quad
+ \omega(\mathrm{H_2O}) = \frac{\mathrm{mod\_bits}}{2\,N_\varphi} = \mathbf{\frac{9}{26} \approx 0{,}3462},\quad
+ \frac{Z_c(\mathrm{H_2O})}{\omega(\mathrm{H_2O})} \equiv \mathbf{\frac{2}{3}},\\
+ Z_c(\omega) &= \frac{d_{\mathrm{out}}(V)}{2\geomNeighborTwelve} - \frac{1}{\geomNeighborTwelve}\,\omega
+ = \mathbf{\frac{7}{24} - \frac{1}{12}\,\omega} \approx 0{,}2917 - 0{,}0833\,\omega
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-3d-critical-exponents}{g12-177}{Четыре режима связности графа \gls{symb:C13} (агрегатные состояния) и универсальные безразмерные инварианты фазовых переходов}{
+  \begin{aligned}
+ \alpha_{\mathrm{crit}} &= \mathbf{\frac{1}{9} \approx 0{,}1111},\quad
+ \nu = \mathbf{\frac{17}{27} \approx 0{,}6296},\quad
+ \eta = \mathbf{\frac{2}{55} \approx 0{,}03636},\\
+ \beta &= \mathbf{\frac{323}{990} \approx 0{,}3263},\quad
+ \gamma = \mathbf{\frac{68}{55} \approx 1{,}2364},\quad
+ \delta = \mathbf{\frac{91}{19} \approx 4{,}7895}
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-peroxide-disproportionation-enthalpy}{g12-178}{Сквозной спуск по лестнице масштабов \gls{symb:auto:ma1fa3d4b} в \texttt{VACUUM\_BOIL} и термохимия распада пероксида \gls{symb:auto:m4b0e42b5}}{
+  \begin{aligned}
+ -\Delta H_{\mathrm{rxn}}^{\circ}(\text{г}) &= d_{\mathrm{out}}(E)\,E_{\mathrm{HB}} = \mathbf{5\,E_{\mathrm{HB}}} \approx 104{,}19\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{NIST: } 105{,}52),\\
+ -\Delta H_{\mathrm{rxn}}^{\circ}(\text{ж}) &= \left(d_{\mathrm{out}}(E) - s_0\right)E_{\mathrm{HB}} = \mathbf{\frac{9}{2}\,E_{\mathrm{HB}}} \approx 93{,}77\ \text{кДж}\cdot\text{моль}^{-1}\quad (\text{NIST: } 98{,}05).
+ \end{aligned}
+}{
+}
+
+\newformulaentry{bio-planetary-blanket-pauli-heisenberg}{g12-179}{Планетарная атмосферная оболочка \gls{symb:auto:m3a237400} и радиационное отношение \gls{symb:auto:mdb0fd4a5}}{
+  \begin{aligned}
+ \frac{F_{\mathrm{surf}}}{F_{\mathrm{trop}}} &= \frac{\Phi_{\mathrm{Pauli}}}{|\mathcal{E}_{\mathrm{Heis}}|} = \frac{256}{81} = \left(\frac{4}{3}\right)^{\!4}
+ \implies \frac{T_{\mathrm{surf}}^{(m)}}{T_{\mathrm{trop}}^{(m)}} = \frac{d_{\mathrm{in}}(\square)}{d} = \mathbf{\frac{4}{3}},\\
+ T_{\mathrm{trop}}^{(m)} &= \mathbf{\frac{7}{81}\,T_{\mathrm{soft}}^{(m)}} \approx \bigl\{61{,}9,\ \mathbf{216{,}58},\ 433{,}2\bigr\}\ \text{К},\\
+ T_{\mathrm{surf}}^{(m)} &= \mathbf{\frac{28}{243}\,T_{\mathrm{soft}}^{(m)}} \approx \bigl\{82{,}5,\ \mathbf{288{,}77},\ 577{,}5\bigr\}\ \text{К}
+ \end{aligned}
+}{
+}
+
+\newformulaentry{compute-kernel-degeneracy}{g12-180}{Односторонность макропроекции \gls{symb:auto:m0f2f81a4} имеет теоретико-информационную природу и не зависит от \gls{symb:auto:mc8152c91}}{
+  \bigl|\mathcal{B}^{-1}(Y)\bigr| \;\sim\; 2^{\lfloor\caBitBudget\rfloor R^3} = 512^{R^3} \gg 1.
+}{
+}
+
+\newformulaentry{compute-cascade-det-and-inverse}{g12-181}{Спектр матрицы ветвления \gls{symb:auto:mad0d3aff} и тождество гранных чисел на диагонали \gls{symb:auto:m9728a0bf}}{
+  T_{\mathrm{cascade}} =
+ \begin{pmatrix}
+ 1 & 4 & 2 & 0 \\
+ 0 & 2 & 2 & 1 \\
+ 0 & 0 & 4 & 0 \\
+ 0 & 0 & 0 & 3
+ \end{pmatrix},
+ \qquad
+ \mathrm{diag}\bigl(24\,T_{\mathrm{cascade}}^{-1}\bigr)
+ = \bigl(24,\; 12,\; 6,\; 8\bigr)
+ = \bigl(|E|,\; |V|,\; |\square|,\; |\triangle|\bigr).
+}{
+}
+
+\newformulaentry{compute-nilpotent-generator}{g12-182}{Унипотентность оператора переноса \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) и точное трёхчленное обращение прибора}{
+  N_{\mathrm{nil}} =
+ \begin{pmatrix}
+ 0 & 2 & 1/2 & 0 \\
+ 0 & 0 & 1/2 & 1/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 0 & 0 & 1 & 2/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^d = N_{\mathrm{nil}}^3 \equiv 0.
+}{
+}
+
+\newformulaentry{compute-forward-inverse-channel-polynomials}{g12-183}{Унипотентность оператора переноса \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) и точное трёхчленное обращение прибора}{
+  \begin{aligned}
+ M_{\mathrm{chan}}^{+m} &= I_4 + m\,N_{\mathrm{nil}} + \binom{m}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & 2m & \frac{m^2}{2} & \frac{m(m-1)}{3} \\
+ 0 & 1 & \frac{m}{2} & \frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix},\\
+ M_{\mathrm{chan}}^{-m} &= I_4 - m\,N_{\mathrm{nil}} + \binom{m+1}{2} N_{\mathrm{nil}}^2 =
+ \begin{pmatrix}
+ 1 & -2m & \frac{m^2}{2} & \frac{m(m+1)}{3} \\
+ 0 & 1 & -\frac{m}{2} & -\frac{m}{3} \\
+ 0 & 0 & 1 & 0 \\
+ 0 & 0 & 0 & 1
+ \end{pmatrix}.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{compute-shell-channel-partition-sum}{g12-184}{Унипотентность оператора переноса \gls{symb:auto:me3cb0c59} (\gls{symb:auto:m0030e9cd}) и точное трёхчленное обращение прибора}{
+  \begin{aligned}
+ \mathbf{n}_k &= \mathbf{n}_1\,M_{\mathrm{chan}}^{\,k-1} = \bigl(12,\; 24m,\; 6m^2,\; 4m(m-1)\bigr),\\
+ N_{\mathrm{shell}}(k) &= 12 + 24m + 6m^2 + 4m(m-1) = 10(m+1)^2 + 2 = 10k^2 + 2,
+ \end{aligned}
+}{
+}
+
+\newformulaentry{compute-vortex-cascade-23}{g12-185}{Двухшаговая генерация турбулентности \gls{symb:auto:m020ae8c5} и инварианты газовой динамики}{
+  \bigl(N_{\mathrm{nil}}^2\bigr)_{V\to\triangle} = N_{V\to E}\,N_{E\to\triangle} = 2\times\frac{1}{3} = \frac{2}{3} = \frac{d-1}{d},
+}{
+}
+
+\newformulaentry{compute-gas-gamma-prandtl}{g12-186}{Двухшаговая генерация турбулентности \gls{symb:auto:m020ae8c5} и инварианты газовой динамики}{
+  \begin{aligned}
+ \gamma(f) &= \frac{f + (d-1)}{f} \in \left\{\frac{5}{3},\; \frac{7}{5},\; \frac{4}{3},\; \frac{9}{7}\right\},\\
+ \mathrm{Pr}(\gamma) &= \frac{d_{\mathrm{in}}(\square)\,\gamma}{\mathrm{mod\_bits}\,\gamma - d_{\mathrm{out}}(E)} = \frac{4\gamma}{9\gamma - 5}
+ \in \left\{\frac{d-1}{d} = \frac{2}{3},\; \frac{2d_{\mathrm{out}}(V)}{N_\varphi + |\square|} = \frac{14}{19},\; \frac{2\vevHierarchySteps}{N_{\mathrm{shell}}(2)/2} = \frac{16}{21}\right\},
+ \end{aligned}
+}{
+}
+
+\newformulaentry{compute-heisenberg-deadband-81}{g12-187}{Одновременная определённость \gls{symb:auto:ma9827ba9} на \gls{symb:Mlayer}-слое и мёртвая зона затвора--Ньютона из \gls{symb:auto:m8e64a98c} состояний}{
+  \begin{aligned}
+ N_{\mathrm{deadband}} &= 2\Delta\varphi_{\mathrm{disc}} - 1 = 2\times 41 - 1 = 81 = 3^4 = d^{\,d_{\mathrm{in}}(\square)},\\
+ N_{\mathrm{active}} &= \phaseRingCount - N_{\mathrm{deadband}} = 512 - 81 = 431.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{compute-pauli-local-mirror}{g12-188}{Тождество локального фазового зеркала Паули (\gls{symb:auto:m471aae30}) и двухтактовая задержка светового конуса на сфере~\gls{symb:S1}}{
+  Z_{\mathrm{next}}(x) = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) + \delta Z_{\mathrm{Pauli}}(x)
+ = 2Z_{\mathrm{curr}}(x) - Z_{\mathrm{past}}(x) - 2Z_{\mathrm{curr}}(x) \equiv -Z_{\mathrm{past}}(x).
+}{
+}
+
+\newformulaentry{compute-cauchy-and-fqhe}{g12-189}{Упругость Коши и дробные плато Лафлина и Джейна на решётке~\latGCKshort}{
+  \nu_{\mathrm{FQHE}} = \frac{p}{2p+1} \in \left\{\frac{d_{\mathrm{in}}(V)}{d},\; \frac{d-1}{d_{\mathrm{out}}(E)},\; \frac{d}{d_{\mathrm{out}}(V)}\right\}
+ = \left\{\frac{1}{3},\; \frac{2}{5},\; \frac{3}{7}\right\}.
+}{
+}
+
+\newformulaentry{compute-weyl-schwinger-pq}{g12-190}{Субквантовый регистровый (\gls{symb:auto:mee774cb5}-) класс эквивалентности \gls{symb:auto:m040d2e85} и коммутационные соотношения Вейля на конечном кольце (мощность \gls{symb:auto:m7f1853c2} на компоненту спинора)}{
+  \hat{U}_Q \hat{V}_P = e^{-2\pi i / K_P}\, \hat{V}_P \hat{U}_Q, \qquad K_P = 2^{\mathrm{frac\_bits}} = 64,
+}{
+}
+
+\newformulaentry{cosmo-exact-tick-time}{g12-191}{Счётчик тактов каузального пузыря}{
+  t_{\mathrm{SI}}(\tau) = \tau\,\htick = \tau\,\caKappaGeom\,t_P,
+ \qquad
+ \htick = \frac{\caStepSpace}{\caSignalSpeed} = \frac{t_P}{\sqrt{2}} \approx 3{,}812\times 10^{-44}\ \mathrm{с}.
+}{
+}
+
+\newformulaentry{observer-fractal-quanta}{g12-192}{Фрактальный закон системного шага и такта}{
+  \Delta x_{\mathrm{sys}}:= \frac{\planckHbar}{M c} = \frac{m_P}{M}\,\ell_P = \varepsilon\,\ell_P,
+ \qquad
+ \Delta t_{\mathrm{sys}}:= \frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed} = \frac{\planckHbar}{M\caSignalSpeed c} = \frac{m_P}{M}\,\htick = \varepsilon\,\htick.
+}{
+  \whereitem{\gls{symb:hbar}}{приведённая постоянная Планка}{Дж·с}
+ \whereitem{\gls{symb:Mmass}}{масса когерентного макроскопического узла}{кг}
+ \whereitem{\gls{symb:clight}}{скорость света}{м/с}
+ \whereitem{\gls{symb:c0}}{тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
+ \whereitem{\gls{symb:ellP}}{планковская длина (элементарный шаг решётки)}{м}
+ \whereitem{\gls{symb:dt}}{длительность одного такта}{с}
+}
+
+\newformulaentry{observer-bekenstein-imax}{g12-193}{Информационная ёмкость Бекештейна на один полный обход узла}{
+  I_{\max}(M, R_{\mathrm{eff}}) = \frac{2\pi\,M c\,R_{\mathrm{eff}}}{\planckHbar\ln 2} = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}} = \frac{\caBitBudget}{\varepsilon}\,\frac{R_{\mathrm{eff}}}{\ell_P}.
+}{
+}
+
+\newformulaentry{observer-tau-frame}{g12-194}{Точное сокращение массы~\gls{symb:Mmass} в длительности кадра восприятия}{
+  \tau_{\mathrm{frame}}:= I_{\max}\,\Delta t_{\mathrm{sys}}
+ = \caBitBudget\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{\caSignalSpeed}
+ = \caBitBudget\,\caKappaGeom\,\frac{R_{\mathrm{eff}}}{c}
+ = \frac{2\pi\,\caKappaGeom}{\ln 2}\,\frac{R_{\mathrm{eff}}}{c}.
+}{
+}
+
+\newformulaentry{observer-species-ratio}{g12-195}{}{
+  \frac{\tau_{\mathrm{frame}}^{(1)}}{\tau_{\mathrm{frame}}^{(2)}}
+ = \frac{N_{\mathrm{hops}}^{(1)}\,\tau_{\mathrm{syn}}^{(1)}}{N_{\mathrm{hops}}^{(2)}\,\tau_{\mathrm{syn}}^{(2)}}
+ \approx \frac{R_{\mathrm{eff}}^{(1)}}{R_{\mathrm{eff}}^{(2)}},
+ \qquad
+ f_{\mathrm{CFF}} \propto \frac{1}{\tau_{\mathrm{frame}}} \sim \frac{1}{R_{\mathrm{eff}}}.
+}{
+}
+
+\newformulaentry{observer-born-rule}{g12-196}{Правило Борна как мера инвариантной квадратичной нормы}{
+  P(\mathbf{x}) \;=\; \frac{|\Phi(\mathbf{x})|^2}{\sum_{\mathbf{y}} |\Phi(\mathbf{y})|^2}.
+}{
+}
+
+\newformulaentry{compute-bv-budget}{g12-197}{}{
+  \begin{aligned}
+ \caBitBudget &= \frac{2\pi}{\ln 2} \approx 9{,}06472\ \mathrm{бит}
+ \quad\Longrightarrow\quad
+ \mathrm{mod\_bits} = \lfloor\caBitBudget\rfloor = 9\ \mathrm{бит},\\
+ \phaseRingCount &= 2^{\mathrm{mod\_bits}} = 512.
+\end{aligned}
+}{
+}
+
+\newformulaentry{compute-16bit-word}{g12-198}{Иерархический бюджет башни (\gls{symb:auto:m711f6a0b}) и бит занятости \gls{symb:auto:m122436cf}}{
+  \mathrm{mod\_bits} + \mathrm{frac\_bits} + 1_{\mathrm{occupancy}} = 9 + 6 + 1 = 16\ \mathrm{бит} = 2\,\vevHierarchySteps.
+}{
+}
+
+\newformulaentry{compute-leapfrog-forward}{g12-199}{Точная побитовая обратимость модулярного шага «лягушка» на \gls{symb:auto:ma767ee94}}{
+  Z(\tau + \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau - \htick)\bigr) \pmod{\phaseRingCount}
+}{
+}
+
+\newformulaentry{compute-leapfrog-inverse}{g12-200}{Точная побитовая обратимость модулярного шага «лягушка» на \gls{symb:auto:ma767ee94}}{
+  Z(\tau - \htick) \;\equiv\; \bigl(2\,Z(\tau) + \lfloor\mathcal{N}(Z(\tau))\rfloor - Z(\tau + \htick)\bigr) \pmod{\phaseRingCount}.
+}{
+}
+

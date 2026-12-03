@@ -1,0 +1,362 @@
+% Тематическая группа формул: Лабораторный практикум, метрология, прикладная инженерия и учебный курс
+\setformulasection{g10-lab-eng}{g10-000}{Лабораторный практикум, метрология, прикладная инженерия и учебный курс}
+
+\newformulaentry{lab-si-bandgap}{g10-001}{Физическая причина стагнации однопороговой солнечной энергетики: несогласованная фононная термализация}{
+  \lambda_{\mathrm{Si}}(3) \;=\; d^d \cdot \Delta\varphi_{\mathrm{disc}}(3) \;=\; 27 \times 41 \;=\; 1\,107\text{ нм} \qquad (E_g \approx 1{,}12\text{ эВ}).
+}{
+  \whereitem{\gls{symb:dimD}}{пространственная размерность решётки (3)}{1, безразм.}
+ \whereitem{\gls{symb:dphiDisc}}{целочисленный порог квантования (41)}{1, шаг фазы}
+}
+
+\newformulaentry{lab-sf-882}{g10-002}{Бесфононное деление синего кванта (Singlet Fission)}{
+  \lambda_{\mathrm{triplet}}(3) \;=\; \left(\frac{c_0}{c}\right)^2 \lambda_{\mathrm{blue}}(3) \;=\; 2 \times 441 \;=\; 882\text{ нм} \;=\; |\square(3)|\cdot |B_3(3)| \;=\; 6 \times 147,
+}{
+}
+
+\newformulaentry{lab-sf-margin}{g10-003}{Бесфононное деление синего кванта (Singlet Fission)}{
+  \Delta\lambda_{\mathrm{Si - SF}}(3) \;=\; \lambda_{\mathrm{Si}}(3) - \lambda_{\mathrm{triplet}}(3) \;=\; 1\,107 - 882 \;=\; 225\text{ нм} \;=\; 15^2.
+}{
+  \whereitem{\gls{symb:c0}}{тактовая скорость связи вдоль диагонального ребра кубооктаэдра}{м/с}
+ \whereitem{\gls{symb:clight}}{скорость света вдоль координатных осей}{м/с}
+}
+
+\newformulaentry{lab-pauli-passivation}{g10-004}{Кислородно-силанольный замок седла четверти оборота и противофазный барьер Паули~\gls{symb:PPauli}}{
+  Z(\mathrm{AlO_4})^2 = 45^2 = 2\,025 \;<\; 2\,048 \;<\; 2\,116 = 46^2 = Z(\mathrm{SiO_4})^2 = Z([\mathrm{AlO_4H}])^2.
+}{
+}
+
+\newformulaentry{expanded-uncertainty}{g10-005}{Результат прямого измерения}{
+  U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2,
+}{
+}
+
+\newformulaentry{indirect-func-def}{g10-006}{Косвенные измерения и перенос неопределённости}{
+  y \;=\; f(x_1, \dots, x_n)
+}{
+}
+
+\newformulaentry{gum-linear}{g10-007}{Косвенные измерения и перенос неопределённости}{
+  u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j),
+}{
+}
+
+\newformulaentry{gum-relative}{g10-008}{Косвенные измерения и перенос неопределённости}{
+  \left(\frac{u(y)}{|y|}\right)^{\!2}
+ \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}.
+}{
+}
+
+\newformulaentry{para-ps-tau}{g10-009}{Косвенные измерения и перенос неопределённости}{
+  \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}.
+}{
+  \whereitem{\gls{symb:hbar}}{приведённая постоянная Планка}{Дж·с}
+ \whereitem{\gls{symb:me}}{масса покоя электрона}{кг}
+ \whereitem{\gls{symb:clight}}{скорость света в вакууме}{м/с}
+ \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры}{1, безразм.}
+}
+
+\newformulaentry{tau-relative-unc}{g10-010}{Косвенные измерения и перенос неопределённости}{
+  \frac{u(\tau)}{\tau}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}.
+}{
+}
+
+\newformulaentry{student-ci}{g10-011}{Выборочные оценки среднего и стандартной ошибки}{
+  \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}.
+}{
+}
+
+\newformulaentry{combined-unc}{g10-012}{Сравнение с эталоном}{
+  u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2},
+}{
+}
+
+\newformulaentry{en-score}{g10-013}{Сравнение с эталоном}{
+  E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}.
+}{
+}
+
+\newformulaentry{chi2-cov-metric}{g10-014}{Совместная проверка нескольких наблюдаемых}{
+  \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}).
+}{
+}
+
+\newformulaentry{eng-dc-ohm-mppt}{g10-015}{Нагрузочная прямая постоянного тока, согласование импеданса и порог джоулева нагрева}{
+  V(k) + I(k) \;\equiv\; 128, \qquad
+ P(k) \;=\; V(k)\,I(k) \;=\; 64^2 - (64 - k)^2 \;\le\; 4\,096 \;=\; K_P(3)^2,
+}{
+  \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (суммарный бюджет грани 128)}{1, шаг фазы}
+ \whereitem{\gls{symb:KP}}{биссектриса согласования импеданса (64)}{1, шаг фазы}
+}
+
+\newformulaentry{eng-ac-rlc}{g10-016}{Ортогональность реактивной мощности переменного тока и гашение в резонансе}{
+  \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)\,\mathcal{S}_3(\varphi) = 0, \qquad
+ \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)^2 = 2\,796\,288, \qquad
+ \mathcal{C}_3(\varphi + 128) + \mathcal{C}_3(\varphi + 384) \;\equiv\; 0 \quad (\forall\varphi\in\mathbb{Z}_{512}),
+}{
+}
+
+\newformulaentry{eng-rectifiers}{g10-017}{Выпрямители Гретца и бесконденсаторный квадратурный выпрямитель без пульсаций}{
+  \sum_{\varphi=0}^{511}\mathrm{rect}_{1/2}\bigl(\mathcal{S}_3(\varphi)\bigr) = 16\,384 = 128^2 \;\;(\bar{I}_{1/2} = 32), \qquad
+ \sum_{\varphi=0}^{511}\bigl|\mathcal{S}_3(\varphi)\bigr| = 32\,768 = 2\times 128^2 \;\;(\bar{I}_{\mathrm{Graetz}} = 64 = K_P),
+}{
+}
+
+\newformulaentry{applied-cuboctahedron-shell}{g10-018}{}{
+  O_2(3) \;=\; \bigl\{\mathbf{e} = (e_z, e_y, e_x)\in\{-1,0,+1\}^3: |e_z| + |e_y| + |e_x| = 2\bigr\},
+ \qquad |O_2(3)| = 12,\quad -O_2(3) = O_2(3).
+}{
+}
+
+\newformulaentry{applied-second-moment-L}{g10-019}{Инвариантность тензора второго момента}{
+  E_L^{\mathsf{T}}E_L \;=\; \sum_{\mathbf{e}\in O_2(L)} \mathbf{e}\,\mathbf{e}^{\mathsf{T}} \;=\; 8L^2\,I_3 \;=\; |\triangle(3)|\,L^2\,I_3,
+ \qquad
+ \sum_{\mathbf{e}\in O_2(L)} \frac{\mathbf{e}\,\mathbf{e}^{\mathsf{T}}}{\|\mathbf{e}\|_2^2} \;=\; 4\,I_3 \;=\; d_{\mathrm{in}}(\square)\,I_3,
+}{
+}
+
+\newformulaentry{applied-gate-law}{g10-020}{}{
+  \Phi(\mathbf{x},t) \;=\; \mathrm{wrap}_{512}\!\left(\left\lfloor \frac{64\,\bigl(\zeta_{\mathrm{imag}}(\mathbf{x}) + \operatorname{sgn}(\zeta_{\mathrm{imag}}(\mathbf{x}))\,\delta\zeta_{\mathrm{real}}(\mathbf{x})\bigr)}{D(\mathbf{x})} \right\rfloor\right),
+}{
+}
+
+\newformulaentry{applied-denominator-impedance}{g10-021}{}{
+  D_{\mathrm{raw}}(\mathbf{x}) \;=\; \zeta_{\mathrm{real}}(\mathbf{x}) + 128\,\mu(\mathbf{x})^2 + \varepsilon(3),
+ \qquad
+ D(\mathbf{x}) \;=\; \begin{cases}
+ D_{\mathrm{raw}}(\mathbf{x}), & \text{если } D_{\mathrm{raw}}(\mathbf{x}) > 0,\\
+ \varepsilon(3) = 8\,192, & \text{если } D_{\mathrm{raw}}(\mathbf{x}) \le 0,
+ \end{cases}
+}{
+  \whereitem{\gls{symb:epsFloor}}{защитный вакуумный пол знаменателя импеданса (8192)}{1, безразм.}
+ \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (128)}{1, шаг фазы}
+}
+
+\newformulaentry{applied-d-thermal}{g10-022}{Некогерентный тепловой режим первого квадранта (сдвиги фазы до порога дискретности~\gls{symb:dphiDisc} 41)}{
+  D_{\mathrm{thermal}}(\mu) \;=\; 12\cdot 87\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 1\,172\,\mu^2 + 8\,192.
+}{
+}
+
+\newformulaentry{applied-d-coherent}{g10-023}{Когерентный противофазный режим второго квадранта (сдвиги фазы от 139 до 256 шагов)}{
+  D_{\mathrm{raw,coh}}(\mu) \;\le\; -132\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 8\,192 - 4\,\mu^2,
+}{
+}
+
+\newformulaentry{applied-barrier-ratio}{g10-024}{Коэффициент параметрического просветления барьера}{
+  \begin{aligned}
+ \left\lfloor\frac{D_{\mathrm{thermal}}(13)}{\varepsilon(3)}\right\rfloor &= \left\lfloor\frac{206\,260}{8\,192}\right\rfloor = 25, \\
+ \frac{D_{\mathrm{thermal}}(64)}{\varepsilon(3)} &= \frac{4\,808\,704}{8\,192} = 587,
+ \qquad
+ \frac{D_{\max}(64)}{\varepsilon(3)} = \frac{6\,823\,936}{8\,192} = 833.
+ \end{aligned}
+}{
+}
+
+\newformulaentry{applied-floor-ratchet}{g10-025}{Киральный выпрямитель (храповик в один шаг фазы) на целочисленном делении с округлением вниз}{
+  \left\lfloor \frac{+u}{D} \right\rfloor + \left\lfloor \frac{-u}{D} \right\rfloor \;=\; q + (-q - 1) \;=\; -1.
+}{
+}
+
+\newformulaentry{applied-plaquette-512-storage}{g10-026}{Топологический аккумулятор и квантованный сброс 512 шагов фазы при рекомбинации вихревых петель}{
+  B_f \;=\; (D_1 \mathbf{A})_f \;=\; A_{01} + A_{12} + A_{23} + A_{30} \;=\; 512\,n_f.
+}{
+  \whereitem{\gls{symb:D1}}{матричный кограничный оператор ротора на четырёхугольной грани}{1, безразм.}
+ \whereitem{\gls{symb:Nring}}{полный период фазового кольца (квант потока 512)}{1, шаг фазы}
+}
+
+\newformulaentry{applied-bohm-tomography}{g10-027}{Чётный фазовый дефицит Бома (дисперсионный скос пакета)}{
+  \delta K_{\mathbf{x}\mathbf{y}} \;=\; 128\,\mu_{\mathbf{x}}\mu_{\mathbf{y}} - \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}| \;\ge\; 0;
+}{
+}
+
+\newformulaentry{applied-refraction-tomography}{g10-028}{Задержка времени пробега (оптический показатель преломления)}{
+  n_{\mathrm{opt}}^{(N)}(\mathbf{x},t) \;=\; \frac{1}{D_{\mathrm{vac}}}\sum_{\mathbf{y}} W_N(\mathbf{x}-\mathbf{y})\,\bigl(\zeta_{\mathrm{real}}(\mathbf{y},t) + 128\,\mu(\mathbf{y})^2 + 8\,192\bigr) \;>\; 0.
+}{
+}
+
+\newformulaentry{applied-zero-dark-residual}{g10-029}{Задержка времени пробега (оптический показатель преломления)}{
+  D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + 128\,\mu_{\mathbf{x}}^2 + 128\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}|}_{\delta K(\mathbf{x})},
+ \qquad
+ D_{\mathrm{dark}}(\mathbf{x}) \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{applied-chem-bond-ops}{g10-030}{Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния}{
+  \mathcal{E}_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) \;:=\; b\,(\mu_x\mu_y)\,\mathcal{C}_3(d\varphi), \qquad \delta K_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) \;:=\; b\,(\mu_x\mu_y)\,|\mathrm{wrap}_{512}(d\varphi)|,
+}{
+}
+
+\newformulaentry{applied-chem-current-enthalpy-ops}{g10-031}{Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния}{
+  \mathcal{J}_{\mathrm{rxn}}(b,\mu_x,\mu_y,d\varphi) \;:=\; b\,(\mu_x\mu_y)\,\mathcal{S}_3(d\varphi), \qquad \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) \;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}.
+}{
+}
+
+\newformulaentry{applied-bond-budget-and-l1}{g10-032}{Сохранение бюджета связи и седловая точка переходного состояния на четверть-периоде~\gls{symb:Qsquare} (128)}{
+  \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \;=\; 128\,b\,\mu_x\mu_y,
+ \qquad
+ |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi)| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi)| \;=\; 128.
+}{
+}
+
+\newformulaentry{course-catalan}{g10-033}{Матрица осевых переходов внутри ячейки}{
+  |\mathcal{B}(d)| \;=\; |\mathcal{A}(d)|
+ \qquad\Longleftrightarrow\qquad
+ 1 + 2^d \;=\; d^2.
+}{
+  \whereitem{\gls{symb:dimD}}{пространственная размерность решётки}{1, безразм.}
+ \whereitem{\gls{symb:MdQ}}{полная матричная алгебра осевых переходов}{1, безразм.}
+}
+
+\newformulaentry{course-unit-catalan}{g10-034}{Матрица осевых переходов внутри ячейки}{
+  1 \;=\; d^2 - 2^d \;=\; 3^2 - 2^3 \;=\; 9 - 8 \;=\; \mu_{\mathrm{vac}}(3).
+}{
+}
+
+\newformulaentry{course-shells}{g10-035}{Одетое тринадцатиузловое ядро~\gls{symb:C13} и координационные сферы}{
+  S_k(3) \;=\; 10\,k^2 + 2
+ \qquad\Longrightarrow\qquad
+ S_1 = 12,\quad S_2 = 42,\quad S_3 = 92,\quad S_4 = 162,
+}{
+}
+
+\newformulaentry{course-ball-147}{g10-036}{Одетое тринадцатиузловое ядро~\gls{symb:C13} и координационные сферы}{
+  B_3(3) \;=\; 1 + S_1 + S_2 + S_3 \;=\; 1 + 12 + 42 + 92 \;=\; 147.
+}{
+}
+
+\newformulaentry{course-iv-octal}{g10-037}{Восьмеричная триада по основанию 8}{
+  \mathrm{IV}(3) \;=\; 263_{10} \;=\; 4\cdot 8^2 + 0\cdot 8^1 + 7\cdot 8^0 \;=\; 407_8,
+}{
+}
+
+\newformulaentry{course-rotator-def}{g10-038}{Урок 4. Бабочка ротатора на проекциях \gls{symb:C3} и \gls{symb:S3}, формула Эйлера и постоянный вронскиан \gls{symb:W3}}{
+  \mathcal{C}_3(\varphi) \;:=\; 128 - |\mathrm{wrap}_{512}(\varphi)|,
+ \qquad
+ \mathcal{S}_3(\varphi) \;:=\; \mathcal{C}_3(\varphi - 128).
+}{
+  \whereitem{\gls{symb:C3}}{чётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
+ \whereitem{\gls{symb:S3}}{нечётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
+ \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (128)}{1, шаг фазы}
+}
+
+\newformulaentry{course-rotator-square}{g10-039}{Квадрат числа и знаковое умножение без единого умножителя}{
+  \mathrm{rotatorSquare}(u)
+ \;:=\; \mathcal{F}_S\bigl(\mathcal{C}_3(0) - \mathcal{C}_3(u)\bigr) + \mathcal{F}_S\bigl(\mathcal{C}_3(0) - \mathcal{C}_3(u) + 1\bigr)
+ \;=\; \frac{|u|(|u|-1)}{2} + \frac{(|u|+1)|u|}{2}
+ \;\equiv\; u^2.
+}{
+}
+
+\newformulaentry{course-rotator-mul}{g10-040}{Квадрат числа и знаковое умножение без единого умножителя}{
+  \mathrm{rotatorSignedMul}(x,y)
+ \;:=\; \frac{\mathrm{rotatorSquare}(x + y) - \mathrm{rotatorSquare}(x - y)}{4}
+ \;\equiv\; x \cdot y \qquad \forall\,(x,y)\in[-64,+64]^2.
+}{
+}
+
+\newformulaentry{course-five-ones}{g10-041}{Рациональная параметризация Вейерштрасса на евклидовой окружности~\gls{symb:S1Q} и пять лиц Единицы}{
+  1
+ \;=\; d^2 - 2^d
+ \;=\; \frac{\mathcal{W}_3(\varphi)}{128}
+ \;=\; \frac{P_x(\varphi)^2 + P_y(\varphi)^2}{P_r(\varphi)^2}
+ \;=\; \chi(\mathcal{C}_{13})
+ \;=\; 25\cdot 41 - 2\cdot 512
+ \;=\; 197\cdot 13 - 5\cdot 512
+ \;=\; 417\cdot 97 - 79\cdot 512
+ \;=\; 183\cdot 263 - 94\cdot 512.
+}{
+}
+
+\newformulaentry{course-rotator-log-pow}{g10-042}{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}}{
+  \operatorname{Log2}_{3,Q}(k,\mu) \;=\; 32\,Q^2\bigl(k Q + \mathcal{S}_Q(\mu)\bigr) + \mathcal{C}_Q(\mu)\mathcal{S}_Q(\mu)\Bigl(11\,Q + 3\bigl(\mathcal{C}_Q(\mu) - \mathcal{S}_Q(\mu)\bigr)\Bigr).
+}{
+}
+
+\newformulaentry{course-heisenberg-41}{g10-043}{Урок 8. Мёртвая зона затвора \gls{symb:dphiDisc} и полное квантование всех наблюдаемых}{
+  \Delta\varphi_{\mathrm{disc}}(3)
+ \;=\; \frac{\phaseRingCount(3) + \Delta\varphi_{\mathrm{seam}}(3)}{N_\varphi(3)}
+ \;=\; \frac{512 + 21}{13}
+ \;=\; \frac{533}{13}
+ \;=\; 41.
+}{
+  \whereitem{\gls{symb:dphiDisc}}{целочисленный порог квантования (мёртвая зона затвора 41)}{1, шаг фазы}
+ \whereitem{\gls{symb:Nring}}{полный период фазового кольца (512)}{1, шаг фазы}
+ \whereitem{\gls{symb:dphiSeam}}{угловой шов одной грани кубооктаэдра (21)}{1, шаг фазы}
+ \whereitem{\gls{symb:Nphi}}{число узлов причинного ядра кубооктаэдра (13)}{1, узлов}
+}
+
+\newformulaentry{course-born}{g10-044}{Корпускула (частица)}{
+  \varphi_{\mathrm{bg}} \in \bigl\{512 - \mu^2,\; \dots,\; 511\bigr\}
+ \qquad\Longrightarrow\qquad
+ N_{\mathrm{clicks}}(\mu) \;\equiv\; \mu^2,
+ \qquad
+ P(\mu) \;=\; \frac{\mu^2}{512} \;=\; \frac{|\psi|^2}{\phaseRingCount(3)}.
+}{
+}
+
+\newformulaentry{course-stokes-chern}{g10-045}{Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла}{
+  \mathbf{B} \;:=\; D_1\mathbf{A} \;=\; -512\,D_1\mathbf{k} \;=\; 512\,\mathbf{n} \;\in\; 512\,\mathbb{Z}^F.
+}{
+}
+
+\newformulaentry{course-ohm-rotator}{g10-046}{Напряжение на проекции~\gls{symb:C3} и ток на проекции~\gls{symb:S3} как две проекции одной фазы}{
+  V(\Delta\varphi) + I(\Delta\varphi) \;=\; \mathcal{C}_3(\Delta\varphi) + \mathcal{S}_3(\Delta\varphi) \;=\; (128 - \Delta\varphi) + \Delta\varphi \;\equiv\; 128 \;=\; Q_\square(3).
+}{
+}
+
+\newformulaentry{course-power-4096}{g10-047}{Закон Джоуля--Ленца, согласование импедансов и сверхпроводимость}{
+  P(\Delta\varphi) \;=\; V(\Delta\varphi)\cdot I(\Delta\varphi) \;=\; \mathcal{C}_3(\Delta\varphi)\,\mathcal{S}_3(\Delta\varphi) \;=\; (128 - \Delta\varphi)\,\Delta\varphi \;=\; 64^2 - (64 - \Delta\varphi)^2 \;\le\; 4\,096 \;=\; K_P(3)^2,
+}{
+}
+
+\newformulaentry{course-laplace-5184}{g10-048}{Точный квадратичный закон слепоты макроприбора на слое~\gls{symb:Tcal}}{
+  K_P(3)\cdot |\mathcal{E}_{\mathrm{Heis}}|(3)
+ \;=\; 64 \times 81
+ \;=\; 8^2 \times 9^2
+ \;=\; (8\times 9)^2
+ \;=\; 72^2 \;=\; \bigl(B_2(3)\bigr)^2 \;=\; 5\,184.
+}{
+}
+
+\newformulaentry{course-alpha-fs}{g10-049}{Гауссов кулоновский модуль~\gls{symb:Mhat} и постоянная тонкой структуры~\gls{symb:auto:alphaFs}}{
+  \alpha_{\mathrm{fs}}^{-1}(3)
+ \;=\; \frac{A_{\mathrm{den}}(3) + B_{\mathrm{den}}(3)\sqrt{2}}{A_{\mathrm{num}}(3) + B_{\mathrm{num}}(3)\sqrt{2}}
+ \;=\; \frac{17\,351\,739\,044 - 679\sqrt{2}}{131\,726 + 89\,441\,954\sqrt{2}}
+ \;=\; 137{,}035\,999\,187\dots,
+}{
+}
+
+\newformulaentry{course-carrier-second}{g10-050}{Урок 15. Секунда без атома цезия, полупериодное горлышко и двухэпоховая космология}{
+  \mathcal{N}_{\mathrm{sec}}(3)
+ \;=\; \Bigl\lfloor \frac{20}{17}\cdot 512^{16} \Bigr\rfloor
+ \;\approx\; 2{,}623617\times 10^{43}\text{ тактов/с}.
+}{
+}
+
+\newformulaentry{course-true-two-epoch-age}{g10-051}{Рубеж~4 (Вторая эпоха после горлышка --- быстрая конденсация тяжёлых ядер вокруг выживших зёрен)}{
+  N_{\mathrm{wave}}^{\mathrm{alg}}
+ \;=\; \frac{11}{40}\left(\frac{E_0}{\Theta_{\mathrm{CMB}}}\right)^{\!2}\sqrt{\frac{\alpha_{\mathrm{fs}}}{8}}
+ \;\approx\; 1{,}1398\times 10^{61}, \qquad
+ N_{\mathrm{total}}^{\mathrm{alg}}
+ \;=\; \left(\frac{c_0}{c}\right)^2 N_{\mathrm{wave}}^{\mathrm{alg}}
+ \;=\; 2\,N_{\mathrm{wave}}^{\mathrm{alg}}.
+}{
+}
+
+\newformulaentry{course-cooper-revival}{g10-052}{Урок 18. Куперовские пары, нитинол и высокотемпературные сверхпроводники}{
+  \mathcal{C}_3(2\times 256) \;=\; \mathcal{C}_3(512) \;=\; \mathcal{C}_3(0) \;=\; +128,
+ \qquad
+ \mathcal{S}_3(2\times 256) \;=\; 0.
+}{
+}
+
+\newformulaentry{course-vi-mppt}{g10-053}{Программируемый фазовый дроссель и точка максимальной мощности на биссектрисе~\gls{symb:KP} (\texttt{Modules~10, 11})}{
+  V(k) + I(k) \;\equiv\; 128 \;=\; Q_\square(3),
+ \qquad
+ P(k) \;=\; V(k)\,I(k) \;=\; (128 - k)\,k \;\le\; 64^2 \;=\; 4\,096 \;=\; K_P(3)^2,
+}{
+}
+

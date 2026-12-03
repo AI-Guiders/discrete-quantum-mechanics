@@ -93,26 +93,32 @@ local function write_formula_index(split_out_dir, ctx)
   table.insert(f_lines, "")
 
   local last_ch = -999
+  local last_sec = -999
   for _, entry in ipairs(ctx.formula_registry) do
     if entry.ch ~= last_ch then
       last_ch = entry.ch
+      last_sec = -999
       local ch_file = string.format("ch%02d.md", entry.ch)
       local ch_heading = entry.ch_title ~= "" and entry.ch_title or string.format("Chapter %d", entry.ch)
       table.insert(f_lines, string.format("## [%s](%s)", ch_heading, ch_file))
       table.insert(f_lines, "")
     end
+    if entry.sec ~= last_sec and entry.sec > 0 then
+      last_sec = entry.sec
+      local sec_heading = entry.sec_title ~= "" and string.format("§%d.%d. %s", entry.ch, entry.sec, entry.sec_title) or string.format("§%d.%d", entry.ch, entry.sec)
+      table.insert(f_lines, string.format("### %s", sec_heading))
+      table.insert(f_lines, "")
+    end
     local ch_file = string.format("ch%02d.md", entry.ch)
     local sec_badge = entry.sec > 0 and string.format("§%d.%d", entry.ch, entry.sec) or string.format("Ch. %d", entry.ch)
-    local sec_desc = entry.sec_title ~= "" and (" — *" .. entry.sec_title .. "*") or ""
     table.insert(
       f_lines,
       string.format(
-        "**[(%d)](%s#%s)** · %s%s · `%s`",
+        "**[(%d)](%s#%s)** · %s · `%s`",
         entry.num,
         ch_file,
         entry.label,
         sec_badge,
-        sec_desc,
         entry.all_labels
       )
     )

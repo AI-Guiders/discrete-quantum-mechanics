@@ -12,19 +12,8 @@
 
 Числа~\gls{symb:clight}, \gls{symb:hbar}, \gls{symb:Ggrav}, \gls{symb:echar} и массы фермионов измерены с большой точностью.
 Безразмерное число, которое из них собирается, --- постоянная тонкой структуры
-\begin{equation}
- \alphaFs = \frac{\chargeE^2}{4\symPi\constEpsZero\planckHbar \speedC}.
- \label{eq:alpha-fs}
-\end{equation}
-\begin{align}
- [\alphaFs]
- &= \left[\frac{\chargeE^2}{4\symPi\constEpsZero\planckHbar \speedC}\right]
- = \frac{\mathrm{Кл}^2}{\bigl(\NotationUnitFaradPerMetre\bigr)\,(\mathrm{Дж\cdot с})\,\bigl(\NotationUnitMetrePerSecond\bigr)}
- \notag\\
- &= \frac{\mathrm{Кл}^2}{\bigl(\NotationUnitFarad\bigr)\,(\mathrm{В\cdot Кл})}
- = 1.
- \label{eq:alpha-fs-dim}
-\end{align}
+\useformulashort{alpha-fs}
+\useformulashort{alpha-fs-dim}
 Величина безразмерна: фарады, джоули и скорость в знаменателе сокращаются до единицы.
 Она стоит в законе свободным множителем:
 измерение есть, вывода из \eqref{eq:maxwell-hom}--\eqref{eq:newton} нет.
@@ -77,33 +66,14 @@
  \lengthPlanck^2=\frac{\planckHbar\,\constGrav}{\speedC^3}.
 \]
 Для области из \cref{def:bekenstein-bound}:
-\begin{align}
- \entropyS &\le \frac{2\symPi\,\constBoltzmann\, R\,\energyE}{\planckHbar\,\speedC},
- \label{eq:bekenstein-S}\\
- B &\le \frac{2\symPi\, R\,\energyE}{\planckHbar\,\speedC\,\ln 2},
- \label{eq:bekenstein-bits}\\
- \ln\opNormN &\le \frac{\entropyS}{\constBoltzmann}
- \le \frac{A}{4\lengthPlanck^2}.
- \label{eq:state-count}
-\end{align}
+\useformulashort{bekenstein-S}
+\useformulashort{bekenstein-bits}
+\useformulashort{state-count}
 На горизонте чёрной дыры площади~\gls{symb:auto:m6dcd4ce2} достигается насыщение:
-\begin{equation}
- \entropyS = \frac{\constBoltzmann A}{4\lengthPlanck^2}.
- \label{eq:bh-entropy}
-\end{equation}
-\begin{equation}
- \left[\frac{\constBoltzmann A}{4\lengthPlanck^2}\right]
- = \NotationUnitJoulePerKelvin
- = [\entropyS].
- \label{eq:bh-entropy-dim}
-\end{equation}
+\useformulashort{bh-entropy}
+\useformulashort{bh-entropy-dim}
 Чтобы область той же шкалы не схлопнулась в горизонт, энергия удовлетворяет
-\begin{equation}
- \energyE \le \frac{R\,\speedC^4}{2\constGrav},
- \qquad
- R_s=\frac{2\constGrav\,\energyE}{\speedC^4}.
- \label{eq:energy-bound}
-\end{equation}
+\useformulashort{energy-bound}
 \end{proposition}
 
 У шара радиуса~\gls{symb:auto:m06576556} правая часть \eqref{eq:state-count} пропорциональна~\gls{symb:auto:m2c59d960}.

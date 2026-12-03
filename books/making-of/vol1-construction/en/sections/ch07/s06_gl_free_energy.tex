@@ -26,16 +26,7 @@
 даёт ведущий член насыщения \gls{symb:auto:m59bba694}; разложение вращателя по градиентам фазы
 после~\gls{symb:auto:calB} --- член \gls{symb:auto:m9d9ebf0e}.
 Не повторяя полностью рассуждений гл.~\ref{ch:evolution}, запишем полную свободную энергию:
-\begin{equation}
-\label{eq:gl-free-energy}
- \mathcal{F}_{\mathrm{GL}}[\Phi]
- = \mathcal{F}_0
- + \int_V \Bigl(
- \alpha\,|\Phi|^2
- + \frac{\beta}{2}\,|\Phi|^4
- + \frac{\planckHbar^2}{2m}\,|\nabla\Phi|^2
- \Bigr)\,\mathrm{d}^3x.
-\end{equation}
+\useformulashort{gl-free-energy}
 Здесь \gls{symb:auto:m49ac8f57} --- свободная энергия однородного фона (при \gls{symb:auto:m81abdcce} на выбранном вакууме);
 \gls{symb:auto:alpha} --- квадратичный коэффициент (положение «дна'' потенциала на~\gls{symb:Ttemp});
 \gls{symb:auto:m8d36bfef} --- коэффициент насыщения, в замыкании модели \gls{symb:auto:m31008fe7} из насыщающей фазы;
@@ -47,21 +38,11 @@
 на фоне осциллирующего вакуума коэффициент~\gls{symb:auto:alpha} фиксирован.
 
 Варьируя~\eqref{eq:gl-free-energy} по \gls{symb:auto:m7aa12753} при фиксированных данных на \gls{symb:auto:m8d3398d3}:
-\begin{equation}
-\label{eq:gl-variation}
- \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}
- = \alpha\,\Phi
- - \frac{\planckHbar^2}{2m}\,\nabla^2\Phi
- + \beta\,|\Phi|^2\Phi.
-\end{equation}
+\useformulashort{gl-variation}
 Условие \gls{symb:auto:m8f038116} --- статика медленного поля на~\gls{symb:Ttemp}.
 
 Для \emph{медленной} эволюции \gls{symb:auto:mc4988def} динамика на~\gls{symb:Ttemp} задаётся тем же функционалом:
-\begin{equation}
-\label{eq:gl-dynamics}
- i\planckHbar\,\frac{\partial\Phi}{\partial t}
- = \frac{\delta\mathcal{F}_{\mathrm{GL}}}{\delta\Phi^*}.
-\end{equation}
+\useformulashort{gl-dynamics}
 Это не новый постулат на~\gls{symb:Mlayer} (там действует только~\gls{symb:auto:m54fd1711} из \cref{sec:g-law}),
 а макроскопическое уравнение, аналогичное переходу от \gls{symb:L} к уравнениям Лагранжа
 (т.~I, \S2) и от свободной энергии --- к уравнениям Гинзбурга--Ландау (т.~IX, \S45).

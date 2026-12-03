@@ -46,19 +46,9 @@
  &\quad \varphi_c(x,3) = \varphi_c(x,0) + 3\,\Phi(x,0) + 2\,\Phi(x,1) + 1\,\Phi(x,2).
  \end{align*}
  На произвольном такте \gls{symb:auto:m81d4edba} импульс \gls{symb:auto:mab3f5cdb}, полученный в момент~\gls{symb:auto:tau}, входит в каждую из \gls{symb:auto:mda466918} последующих скоростей \gls{symb:auto:mdc9bf5dd}, поэтому суммарная фаза выражается точной квадратурой:
- \begin{equation}
- \label{eq:exact-trajectory-quadrature}
- \varphi_c(x,t)
- \;=\;
- \left(\varphi_c(x,0) + \sum_{\tau=0}^{t-1} (t-\tau)\,\Phi(x,\tau)\right) \bmod 512.
- \end{equation}
+ \useformulashort{exact-trajectory-quadrature}
  Если на интервале \gls{symb:auto:m6fb41d01} ворота постоянны (\gls{symb:auto:ma543bb56}), вынесение \gls{symb:auto:md73daedd} за знак суммы оставляет сумму первых \gls{symb:auto:m8efd86fb} натуральных чисел \gls{symb:auto:m37a007c5}, сворачивая траекторию в параболу на циферблате~\gls{symb:Z512}:
- \begin{equation}
- \label{eq:stationary-gate-parabola}
- \varphi_c(x,t)
- \;=\;
- \left(\varphi_c(x,0) + \frac{t(t+1)}{2}\,\Phi_0(x)\right) \bmod 512.
- \end{equation}
+ \useformulashort{stationary-gate-parabola}
  При нечётном \gls{symb:auto:m775bced0} (\gls{symb:auto:m0f568cec}) условие возвращения фазы к начальному значению \gls{symb:auto:mca479046} равносильно делимости
  \[
  512 \;\Big|\; \frac{t(t+1)}{2}
@@ -118,22 +108,7 @@
  в оптическую метрику с показателем преломления \gls{symb:auto:mcf05bbd7} и компонентой \gls{symb:auto:me30ad94f}.
 \item \textbf{Единая замкнутая формула результата любого измерения \gls{symb:auto:m49faff0a} во всех четырёх объединённых взаимодействиях при любом масштабе усреднения \gls{symb:auto:m30058cbc}:}
  поскольку оператор макроприбора \gls{symb:auto:mbf6c4e33} (с рациональными весами числа путей длины \gls{symb:auto:md148584a} на кубооктаэдре \gls{symb:auto:m3db654b2}, \gls{symb:auto:m8ed21556}) линеен и трансляционно-инвариантен на решётке Браве \gls{symb:auto:m924edaef}, он \textbf{точно коммутирует} с кограницами \gls{symb:auto:m3cb8c971} и разностью \gls{symb:auto:m3b99b989} при \textbf{любом конечном разрешении прибора \gls{symb:auto:m30058cbc}} (с нулевой погрешностью, ещё до континуального предела \gls{symb:auto:m84488830}). Подстановка замкнутой квадратуры траектории~\eqref{eq:exact-trajectory-quadrature} и закона движения вихревых плакетов~\eqref{eq:explicit-plaquette-law-of-motion} под~\gls{symb:BN} задаёт результат измерения любого макроприбора масштаба~\gls{symb:Nscale} в точке~\gls{symb:auto:m4aabf694} замкнутой конечной суммой по световому конусу \gls{symb:auto:m970e9035} одновременно во всех четырёх каналах оболочки кубооктаэдра \gls{symb:auto:m6c8b1751}:
- \begin{equation}
- \label{eq:closed-form-measurement-b-n}
- \begin{aligned}
- U(1)\colon\;\;
- B_f^{(N)}(x,t) &= \bigl(d_1\,\mathcal{B}_N[A^t]\bigr)_f(x) = 512\sum_{\|y\|\le 6+t} W_N(x-y)\,n_f(y,t), \\
- \Delta_t B_f^{(N)} + \bigl(d_1 E^{(N)}\bigr)_f &\equiv 0, \qquad \hat M(3) = 1 + 12\cdot 8 = 97 = 4^2 + 9^2; \\
- SU(2)\colon\;\;
- J_{\mathrm{chir}}^{(N)}(x,t) &= \sum_{\|y\|\le 6+t} W_N(x-y)\,\bigl(\Phi_+(y,t) + \Phi_-(y,t)\bigr), \\
- \dim\mathfrak{su}(2) &= \frac{|\square|}{2} = 3,\qquad \Phi_+ + \Phi_- \big|_{t=0} = 76 + (-77) = -1; \\
- SU(3)\colon\;\;
- \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) &= 512\sum_{\|y\|\le 6+t} W_N(x-y)\,\operatorname{div}_{\mathrm{cube}} n_f(y,t) \equiv 0, \\
- \dim\mathfrak{su}(3) &= |\triangle| = 8 \qquad (\forall N\ge 1,\ \forall t\in\mathbb{Z}); \\
- g_{00}\colon\;\;
- g_{00}^{(N)}(x,t) &= \left(\frac{D_{\mathrm{vac}}}{\sum_{y} W_N(x-y)\,D(y,t)}\right)^{\!2} > 0 \quad (D(y,t) \ge 8\,192 > 0).
- \end{aligned}
- \end{equation}
+ \useformulashort{closed-form-measurement-b-n}
 \end{enumerate}
 \end{theorem}
 
@@ -151,14 +126,7 @@
 \item \textbf{Инвариант предельной завихренности \gls{symb:auto:m70490a83} и граница применимости уравнений Навье--Стокса на масштабе Колмогорова \gls{symb:auto:me2cd6437}:}
  в силу ограничения скорости световым конусом \gls{symb:auto:mba6157bc} (\Axref{ax:A1}) и потолка четверть-диска \gls{symb:auto:macf0436a} (\Axref{ax:A7})
  максимальная дискретная завихренность связана с шагом решётки точным соотношением масштабирования
- \begin{equation}
- \label{eq:navier-stokes-regularity-bound}
- \omega_{\max}\cdot dh = c_0
- \iff
- \bigl|\operatorname{curl}_{\mathrm{disc}}\mathbf{v}(x,t)\bigr| \le \omega_{\max} = \frac{c_0}{dh},
- \quad
- \rho(x,t) = \frac{\mu_0^2 + \mu_1^2}{K_P^2} \le 1.
- \end{equation}
+ \useformulashort{navier-stokes-regularity-bound}
  Формула~\eqref{eq:navier-stokes-regularity-bound} объясняет природу потенциального вихревого взрыва континуального уравнения Навье--Стокса:
  в пределе \gls{symb:auto:m8d4cc78c} при фиксированной скорости~\gls{symb:c0} верхняя грань завихренности \gls{symb:auto:ma7aa5fe6} расходится как \gls{symb:auto:m026af546}.
  Отсюда следует проверяемое физическое предсказание: континуальное уравнение Навье--Стокса служит верным приближением динамики~\gls{symb:Mlayer}
@@ -174,14 +142,7 @@
  допуская лишь комбинации с нулевой суммой --- диполь \gls{symb:auto:m7bdaf3e2} (\gls{symb:auto:m0d0edd21}) и трёхгранный угол~\gls{symb:K3} с потоками \gls{symb:auto:m9fea5217} (\gls{symb:auto:m10cd834e}).
  \item \emph{Совпадение комбинаторных чисел кубооктаэдра с размерностями алгебр Стандартной модели:}
  при \gls{symb:auto:m6e65bd21} числа элементов одношаговой оболочки кубооктаэдра совпадают с размерностями калибровочных факторов \gls{symb:auto:md58a2c26}:
- \begin{equation}
- \label{eq:sm-gauge-group-from-cuboctahedron}
- 1_{\mathrm{core}} = 1 = \dim U(1),
- \quad
- \frac{|\square|}{2} = d = 3 = \dim\mathfrak{su}(2),
- \quad
- |\triangle| = 2^d = 8 = \dim\mathfrak{su}(3).
- \end{equation}
+ \useformulashort{sm-gauge-group-from-cuboctahedron}
  Равенства~\eqref{eq:sm-gauge-group-from-cuboctahedron} фиксируют комбинаторное совпадение числа каналов оболочки с размерностями алгебр Ли
  (без отождествления абелевой кограницы \gls{symb:auto:m4f0b1c42} с неабелевым коммутатором \gls{symb:auto:maaef4254}).
  \item \emph{Щель обрезания против континуальной щели массы и критерий бегущей связи \gls{symb:auto:m530a3f0d}:}
@@ -191,12 +152,7 @@
  расходится либо обращается в нуль в физических единицах: континуальную щель массы переживает только масштаб~\gls{symb:Lambda},
  рождаемый \textbf{размерной трансмутацией} из логарифмического бега эффективной константы связи \gls{symb:auto:m530a3f0d} по апертуре окна~\gls{symb:Nscale}.
  Это даёт жёсткую развилку (критерий опровержения):
- \begin{equation}
- \label{eq:yang-mills-mass-gap}
- \frac{\partial g_{\mathrm{eff}}(N)}{\partial\ln N} \;\ne\; 0
- \quad\Longrightarrow\quad
- \Lambda_{\mathrm{phys}} \;=\; \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)}\!\frac{dg}{\beta(g)}\right) \;>\; 0,
- \end{equation}
+ \useformulashort{yang-mills-mass-gap}
  тогда как при тождественном отсутствии бега связи по окну~\gls{symb:BN} (\gls{symb:auto:m0b13e645},
  масштабная инвариантность без трансмутации) никакая физическая щель массы не может не зависеть от шага обрезания~\gls{symb:dt},
  и всякое утверждение о выводе континуальной массовой щели в теории Янга--Миллса в модели несостоятельно по построению.

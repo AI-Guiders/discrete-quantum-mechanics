@@ -14,63 +14,22 @@
 \gls{symb:auto:mf8afe514} (\gls{symb:auto:mf4ae84d4}) произведение \gls{symb:auto:m9eb693cb} и голономия звезды
 \gls{symb:auto:m7f0f9a5a}
 расщепляются на действительную (чётную по \gls{symb:auto:m35147183}) и мнимую (нечётную по \gls{symb:auto:m35147183}) части:
-\begin{equation}
-\label{eq:holonomy-split}
- i\,(\partial_t z)\,z^*
- \;=\;
- \underbrace{-\mu^2\,\partial_t\varphi}_{\text{действительная часть}}
- \;+\;
- i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{мнимая часть}}
- \;=\;
- -\gamma\Bigl(\bigl(\zeta_{\mathrm{real}} - |N|\,\mu^2\bigr) + i\,\zeta_{\mathrm{imag}}\Bigr).
-\end{equation}
+\useformulashort{holonomy-split}
 Отсюда следуют два ортогональных закона --- для фазы \gls{symb:varphi} и для амплитуды \gls{symb:auto:mu}:
 \begin{enumerate}[label=(\roman*)]
 \item \textbf{Чётный дефицит голономии задаёт положительную угловую частоту фазы \gls{symb:auto:m318bafff} при фиксированном \gls{symb:auto:mu}:}
- \begin{equation}
- \label{eq:even-holonomy-phase}
- \begin{aligned}
- -\mu^2\,\partial_t\varphi
- &\;=\;
- \mu^2\,\omega(x)
- \;=\;
- \gamma\,\delta\zeta_{\mathrm{real}}(x), \\
- \delta\zeta_{\mathrm{real}}(x)
- &\;:=\;
- |N|\,\mu^2(x) - \zeta_{\mathrm{real}}(x)
- \;=\;
- \sum_{y\in N(x)} \mu(x)\mu(y)\bigl(1 - \cos(\varphi(y)-\varphi(x))\bigr) \;\ge\; 0.
- \end{aligned}
- \end{equation}
+ \useformulashort{even-holonomy-phase}
  Слагаемые противоположных связей \gls{symb:auto:m7d0881d2} и \gls{symb:auto:m007782f8} в \gls{symb:auto:m9e0a2d54}
  имеют одинаковый знак (\gls{symb:auto:m441212e0}) и не сокращаются
  на симметричной звезде: именно \gls{symb:auto:m9e0a2d54} задаёт частоту плоской волны,
  равномерный ход фазы кипящего океана и одевающий ореол вихря на первой координационной сфере \gls{symb:S1}.
 \item \textbf{Нечётная голономия \gls{symb:auto:m51795385} есть дивергенция антисимметричного реберного потока и переносит вес \gls{symb:auto:mf4112594} между соседями:}
- \begin{equation}
- \label{eq:odd-holonomy-continuity}
- \frac{1}{2}\,\partial_t\bigl(\mu^2(x)\bigr)
- \;=\;
- -\gamma\,\zeta_{\mathrm{imag}}(x)
- \;=\;
- -\sum_{y\in N(x)} J(x\to y)
- \;=\;
- -\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x),
- \end{equation}
+ \useformulashort{odd-holonomy-continuity}
  где поток по направленному ребру \gls{symb:auto:m7fdf83ac} равен
- \begin{equation}
- \label{eq:edge-flux}
- J(x\to y) \;:=\; \gamma\,\mu(x)\mu(y)\sin\bigl(\varphi(x)-\varphi(y)\bigr) \;=\; -J(y\to x).
- \end{equation}
+ \useformulashort{edge-flux}
 \item \textbf{Источник тождественно равен нулю:} в силу антисимметрии \gls{symb:auto:m34bd9ba9}
  на каждом ребре решётки сумма дивергенций по всем узлам равна нулю для любой конфигурации:
- \begin{equation}
- \label{eq:zero-global-source}
- \sum_{x\in\carrierLattice} \zeta_{\mathrm{imag}}(x)
- \;=\;
- -\frac{1}{\gamma}\sum_{x\in\carrierLattice}\operatorname{div}_{\mathrm{disc}}\mathbf{j}(x)
- \;\equiv\; 0.
- \end{equation}
+ \useformulashort{zero-global-source}
 \end{enumerate}
 \end{theorem}
 
@@ -111,12 +70,7 @@
  стоит на месте, пока фаза вращается со скоростью \gls{symb:auto:m16f132cd}.
  При наложении и столкновении волновых пакетов или вихревых пар (\gls{symb:auto:mbb052f2e}) гармоничность фазы
  нарушается (\gls{symb:auto:m60a7c799}), и вес \gls{symb:auto:mf4112594} перетекает по рёбрам по закону
- \begin{equation}
- \label{eq:discrete-mu-step}
- q(x,t+1) \;=\; q(x,t) \;-\; \sum_{y\in N(x)} J_{\mathrm{disc}}(x\to y),
- \qquad
- J_{\mathrm{disc}}(y\to x) = -J_{\mathrm{disc}}(x\to y),
- \end{equation}
+ \useformulashort{discrete-mu-step}
  между полом~\Axref{ax:A5} (\gls{symb:auto:m8783be0c}) и потолком~\Axref{ax:A7} (\gls{symb:auto:m6e051e06}) без рождения из вакуума.
 \end{enumerate}
 \end{corollary}

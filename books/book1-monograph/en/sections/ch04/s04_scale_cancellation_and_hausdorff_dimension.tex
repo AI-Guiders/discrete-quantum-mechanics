@@ -1,0 +1,63 @@
+\section{Сокращение масштаба этажа \gls{symb:Kscale} и размерность Хаусдорфа \gls{symb:DH}}
+
+\begin{theorem}[Сокращение масштаба \gls{symb:Kscale}, размерность Хаусдорфа \gls{symb:DH} и проективный логарифм]
+\label{thm:mono-scale-hausdorff-log-pow}
+\lean{scale_invariance_of_holonomy_and_gate_operators, scale_cancellation_voronoi_hausdorff_and_fractal_subcascades, rotatorLog2HomogQOp, rotatorLogBaseRatQOp, rotatorPowRatQOp}
+При переходе от элементарного шага решётки~\gls{symb:a} к любому когерентному макроэтажу с целочисленным коэффициентом масштабирования~\gls{symb:Kscale} из~\gls{symb:Nset} выполняются следующие законы:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Тождественное сокращение квадрата масштаба в операторе ворот и инвариантность кванта действия~\gls{symb:s0}:}
+ при однородном перемасштабировании амплитуд и голономий на коэффициент~\gls{symb:Kscale}:
+ \[
+ (\mu, \Sigma_\mu) \;\mapsto\; (K\mu, K\Sigma_\mu), \qquad
+ (\mathcal{Z}_{\mathrm{real}}, \mathcal{Z}_{\mathrm{imag}}) \;\mapsto\; (K^2\mathcal{Z}_{\mathrm{real}}, K^2\mathcal{Z}_{\mathrm{imag}}), \qquad
+ \Delta p(K) \;=\; \frac{p_0}{K},
+ \]
+ числитель момента и знаменатель инерции однородны второй степени по~\gls{symb:Kscale}, а сопряжённый шаг импульса сохраняет квант действия этажа~\gls{symb:s0}:
+ \useformulashort{mono-scale-gate-cancel}
+\useformula{mono-scale-action-inv}
+\item \textbf{Сплошное самоподобие ячеек Вороного вакуума и подкубические фрактальные каскады с размерностью Хаусдорфа~\gls{symb:DH}:}
+ макро-ячейка Вигнера--Зейтца (ромбический додекаэдр) содержит число упаковки~\gls{symb:Npack} элементарных ячеек, удовлетворяющее закону мультипликативного самоподобия с целой объёмной размерностью Хаусдорфа~\gls{symb:DH}:
+ \[
+ N_{\mathrm{pack}}(d, K) \;=\; K^d, \qquad
+ N_{\mathrm{pack}}(d, K_1 K_2) \;=\; N_{\mathrm{pack}}(d, K_1)\,N_{\mathrm{pack}}(d, K_2), \qquad
+ D_H^{(\mathrm{bulk})} \;=\; \frac{\ln(K^3)}{\ln K} \;=\; 3.
+ \]
+ Если же правила отбора автомата оставляют на шаге масштаба~\gls{symb:Kscale} активное подмножество узлов меньшей мощности, то итерация порождает дискретный фрактал с дробной размерностью Хаусдорфа~\gls{symb:DH}:
+ \begin{itemize}[noitemsep]
+ \item октантную губку второго канала:
+ \[
+ K \;=\; 2, \qquad N_{\mathrm{sub}} \;=\; 7, \qquad D_H \;=\; \frac{\ln 7}{\ln 2} \;\approx\; 2{,}807,
+ \]
+ \item кубооктаэдрическую губку причинного ядра~\gls{symb:C13} в кубе Мура:
+ \[
+ K \;=\; 3, \qquad N_{\mathrm{sub}} \;=\; 13, \qquad D_H \;=\; \frac{\ln 13}{\ln 3} \;\approx\; 2{,}335,
+ \]
+ \item сосудистые деревья с ветвлением по квадратной грани и показателем метаболической аллометрии Клейбера:
+ \[
+ k \;=\; d_{\mathrm{in}}(\square) \;=\; 4 \qquad\Longrightarrow\qquad \frac{k - 1}{k} \;=\; \frac{3}{4}.
+ \]
+ \end{itemize}
+\item \textbf{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}:}
+ для любого четверть-периода~\gls{symb:Qsquare} двоичное разложение аргумента на характеристику и фазу мантиссы первого квадранта:
+ \[
+ x \;=\; 2^k + m, \qquad k \;=\; \lfloor\log_2 x\rfloor, \qquad
+ \mu \;=\; \left\lfloor \frac{m\,Q}{2^k} \right\rfloor \in [0, Q]
+ \]
+ определяет однородные кубические по четверть-периоду~\gls{symb:Qsquare} операторы двоичного логарифма и мантиссы экспоненты:
+ \useformulashort{mono-rotator-log2-homog}
+\useformulashort{mono-rotator-exp2-homog}
+ Операторы~\eqref{eq:mono-rotator-log2-homog}--\eqref{eq:mono-rotator-exp2-homog} удовлетворяют закону кубической однородности, сокращающему куб четверть-периода в отношении логарифма по произвольному основанию, и на трёхмерном кольце~\gls{symb:Z512} дают точные рациональные аппроксимации и обращение размерностей Хаусдорфа~\gls{symb:DH}:
+ \useformulashort{mono-rotator-log-cubic-homog}
+\useformulashort{mono-rotator-log-pow-values}
+\useformulashort{mono-rotator-hausdorff-inversion}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+В пункте~(1) при перемасштабировании на множитель~\gls{symb:Kscale} общий квадратичный множитель выносится из числителя и знаменателя оператора ворот:
+\[
+ z_{\mathrm{drive}}^{(K)} \;=\; K^2\,z_{\mathrm{drive}}^{(1)}, \qquad
+ D^{(K)} \;=\; K^2\,D^{(1)},
+\]
+доказывая~\eqref{eq:mono-scale-gate-cancel}--\eqref{eq:mono-scale-action-inv}. В пункте~(2) мультипликативность следует из степенного тождества для объёма куба. В пункте~(3) растяжение четверть-периода и фазы мантиссы на множитель~\gls{symb:Kscale} линейно масштабирует обе проекции Эйлера, вынося куб масштаба из каждого слагаемого в~\eqref{eq:mono-rotator-log2-homog}--\eqref{eq:mono-rotator-exp2-homog}.
+\end{proof}

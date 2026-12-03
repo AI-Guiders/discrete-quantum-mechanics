@@ -22,10 +22,7 @@
  в 9-битном кольце \gls{symb:Z512} (\gls{symb:auto:m9effdb7f}) три старших бита задают целое квантовое число \gls{symb:auto:m5bfd5377} (\gls{symb:auto:m3819ded0} уровней), а шесть младших бит задают 64 субквантовых состояния дробной мантиссы \gls{symb:auto:mf0577db3} внутри одного уровня \gls{symb:auto:m06576556} (\gls{symb:auto:m8a36727d}).
  При вычислении сырого импульса \gls{symb:auto:mbafefac2} с делителем \gls{symb:auto:m1501382e} целочисленное усечение склеивает субквантовые вариации числителя, конструктивно реализуя \gls{symb:auto:mee774cb5}-разложение~\textcite[\S\,16, с.~147]{tHooft2016}.
  Переход от онтологического базиса \gls{symb:auto:me0c31c5b} (\gls{symb:auto:m95014ac6}) к гильбертову базису шаблонов \gls{symb:auto:m6d1e5855} задаётся унитарной матрицей дискретного преобразования Фурье \gls{symb:auto:m5e36502a} (\gls{symb:auto:m362a77b0}, \gls{symb:auto:m36cb3e70}), в котором онтологический оператор циклического сдвига фазы \gls{symb:auto:m74b89bc2} и сопряжённый темплейт-оператор импульса \gls{symb:auto:mb362eabd} (\gls{symb:auto:m8571d64a}) удовлетворяют точному каноническому коммутационному соотношению Вейля (Г.~Вейль, 1927; Дж.~Швингер, 1960):
- \begin{equation}
- \label{eq:compute-weyl-schwinger-pq}
- \hat{U}_Q \hat{V}_P = e^{-2\pi i / K_P}\, \hat{V}_P \hat{U}_Q, \qquad K_P = 2^{\mathrm{frac\_bits}} = 64,
- \end{equation}
+ \useformulashort{compute-weyl-schwinger-pq}
  дающему в первом порядке по шагу \gls{symb:auto:m3225d958} стандартный коммутатор \gls{symb:auto:mc897de4a} на \gls{symb:Ttemp}-слое.
  \item \textbf{Локальный фазовый класс пороговой эквивалентности--Ньютона \gls{symb:auto:m2b2e48ad} (мощность \gls{symb:auto:m1b82538a} на ячейку):}
  локальный пороговый затвор \gls{symb:auto:m551ced3d} переводит все 81 подпороговое состояние импульса \gls{symb:auto:m75e7b0d6} в один нулевой отклик рассеяния \gls{symb:auto:mccb85c9b}.

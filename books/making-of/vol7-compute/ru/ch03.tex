@@ -3,15 +3,7 @@
 \label{ch:compute-cell-bit-budget}
 
 Информационная ёмкость одной планковской ячейки не выбирается программистом произвольно, а однозначно продиктована голографическим пределом Бекештейна на один такт вращения фазы \gls{symb:auto:m0833718c}:
-\begin{equation}
-\label{eq:compute-bv-budget}
-\begin{aligned}
- \caBitBudget &= \frac{2\pi}{\ln 2} \approx 9{,}06472\ \mathrm{бит}
- \quad\Longrightarrow\quad
- \mathrm{mod\_bits} = \lfloor\caBitBudget\rfloor = 9\ \mathrm{бит},\\
- \phaseRingCount &= 2^{\mathrm{mod\_bits}} = 512.
-\end{aligned}
-\end{equation}
+\useformulashort{compute-bv-budget}
 
 \section{Разбиение 9-битного регистра и 16-битное слово полуспинора}
 \label{sec:compute-register-layout}
@@ -33,10 +25,7 @@
  \vevHierarchySteps = \lfloor\caBitBudget\rfloor - 1_{\mathrm{occupancy}} = 9 - 1 = 8\ \mathrm{бит},
  \]
  причём сумма 9 бит фазового кольца, 6 бит амплитудной сетки и 1 бита занятости составляет ровно одно 16-битное машинное полуслово на каждую компоненту спинора:
- \begin{equation}
- \label{eq:compute-16bit-word}
- \mathrm{mod\_bits} + \mathrm{frac\_bits} + 1_{\mathrm{occupancy}} = 9 + 6 + 1 = 16\ \mathrm{бит} = 2\,\vevHierarchySteps.
- \end{equation}
+ \useformulashort{compute-16bit-word}
 \item \textbf{Дискретный порог дискретности (\gls{symb:auto:md56d7e14} такт) и противофазный импульс (256 тактов):}
  минимальный фазовый шаг \gls{symb:auto:m3b68be1b} и фермионный обменный сдвиг \gls{symb:auto:m5aa2cda7} представлены на кольце \gls{symb:Z512} точными целыми числами тактов:
  \begin{align*}

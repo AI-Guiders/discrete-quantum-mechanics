@@ -1,0 +1,356 @@
+% Тематическая группа формул: Математика проективного многообразия, башни Паде и планетарные дифференциалы
+\setformulasection{g11-math}{g11-000}{Математика проективного многообразия, башни Паде и планетарные дифференциалы}
+
+\newformulaentry{math-rotator-quarter-shift}{g11-001}{Характер Эйлера на алмазе \gls{symb:L1}, постоянный вронскиан и параметризация Вейерштрасса}{
+  \mathbf{u}_Q(\varphi + Q) \;=\; J\,\mathbf{u}_Q(\varphi) \;=\; \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}, \qquad
+ J \;=\; \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 \;=\; -I_2.
+}{
+}
+
+\newformulaentry{math-const-wronskian}{g11-002}{Тождественное постоянство определителя вронскиана и формула Ньютона--Лейбница}{
+  \mathcal{W}_Q(\varphi) := \det\bigl[\mathbf{u}_Q(\varphi),\; \mathbf{u}_Q(\varphi+1)\bigr] \;=\; \mathbf{u}_Q(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_Q(\varphi) \;\equiv\; Q,
+}{
+}
+
+\newformulaentry{math-newton-leibniz}{g11-003}{Тождественное постоянство определителя вронскиана и формула Ньютона--Лейбница}{
+  \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a).
+}{
+  \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца}{1, шаг фазы}
+ \whereitem{\gls{symb:Z4Q}}{циклическое фазовое кольцо диаметра $4Q$}{1, состояний}
+ \whereitem{\gls{symb:Nscale}}{число шагов суммирования}{1, шагов}
+}
+
+\newformulaentry{math-weierstrass-circle}{g11-004}{Рациональная параметризация окружности~\gls{symb:S1Q} по формулам Вейерштрасса и отсутствие делителей нуля}{
+  X_T^2 + Y_T^2 = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 \;\equiv\; (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 \;=\; R_T^2,
+}{
+}
+
+\newformulaentry{math-no-zero-divisors}{g11-005}{Рациональная параметризация окружности~\gls{symb:S1Q} по формулам Вейерштрасса и отсутствие делителей нуля}{
+  2\,R_T = 2\,\|\mathbf{u}_Q\|_2^2 \;\equiv\; (\mathcal{C}_Q + \mathcal{S}_Q)^2 + (\mathcal{C}_Q - \mathcal{S}_Q)^2 \;\ge\; Q^2 \;\ge\; 1.
+}{
+}
+
+\newformulaentry{math-gauss-inv}{g11-006}{Матричное представление и обращение без деления в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}}{
+  [L_z: D]^{-1} \;=\; \bigl[D\,\operatorname{adj}(L_z) \;:\; \det(L_z)\bigr], \qquad
+ \operatorname{adj}\begin{pmatrix} a & m b \\ b & a \end{pmatrix} \;=\; \begin{pmatrix} a & -m b \\ -b & a \end{pmatrix}, \qquad
+ \det(L_{a+b\sqrt{m}}) \;=\; a^2 - m b^2,
+}{
+}
+
+\newformulaentry{math-quad-inv}{g11-007}{Матричное представление и обращение без деления в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}}{
+  \operatorname{gaussFieldInv}(X, Y, R) \;:=\; \bigl(R X,\; -R Y,\; X^2 + Y^2\bigr), \qquad
+ \operatorname{quadFieldInv}_m(a, b, D) \;:=\; \bigl(D a,\; -D b,\; a^2 - m b^2\bigr),
+}{
+}
+
+\newformulaentry{math-quot-numer-tower}{g11-008}{Рекуррентная башня производных отношения во всех порядках без полюсов}{
+  N_0(x) := f(x), \qquad
+ N_{n+1}(x) \;:=\; N_n(x+1)\,g(x) - N_n(x)\,g(x+n+1),
+}{
+}
+
+\newformulaentry{math-quot-denom-tower}{g11-009}{Рекуррентная башня производных отношения во всех порядках без полюсов}{
+  G_n(x) := \prod_{j=0}^n g(x+j)
+}{
+}
+
+\newformulaentry{math-simpson-weights-d}{g11-010}{Матрица инцидентности и кубатура Симпсона на оболочке~\gls{symb:O2_d}}{
+  \bigl(|Z_{-1}(d)|,\; |Z_0(d)| + w_0(d),\; |Z_{+1}(d)|\bigr) \;\equiv\; 2(d-1)\times(1,\; 4,\; 1),
+}{
+}
+
+\newformulaentry{math-atan-acot-l1}{g11-011}{Точная целочисленная биекция полярных и декартовых координат без корней и рядов}{
+  M \;=\; \frac{\|\mathbf{x}\|_1}{Q}, \qquad
+ \operatorname{atan}_{L^1}(Y, X) \;:=\; \frac{Q\,Y}{\|\mathbf{x}\|_1} \;\equiv\; \varphi, \qquad
+ \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi.
+}{
+}
+
+\newformulaentry{math-gudermann-hyperbolic-triple}{g11-012}{Проективная гиперболическая тройка и инвариант светового конуса}{
+  \mathcal{Ch}_Q(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 + \mathcal{S}_Q(\varphi)^2, \qquad
+ \mathcal{Sh}_Q(\varphi) \;:=\; 2\,\mathcal{C}_Q(\varphi)\,\mathcal{S}_Q(\varphi), \qquad
+ D_{\mathrm{hyp}}(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 - \mathcal{S}_Q(\varphi)^2,
+}{
+}
+
+\newformulaentry{math-minkowski-hyperbola-id}{g11-013}{Проективная гиперболическая тройка и инвариант светового конуса}{
+  \mathcal{Ch}_Q(\varphi)^2 - \mathcal{Sh}_Q(\varphi)^2 \equiv D_{\mathrm{hyp}}(\varphi)^2,
+}{
+}
+
+\newformulaentry{math-hyperbolic-lightcone-const}{g11-014}{Проективная гиперболическая тройка и инвариант светового конуса}{
+  \mathcal{Ch}_Q(\varphi) + \bigl|\mathcal{Sh}_Q(\varphi)\bigr| \equiv \bigl(|\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)|\bigr)^2 \;\equiv\; Q^2.
+}{
+}
+
+\newformulaentry{math-invhyp-factorization}{g11-015}{Обращение гиперболических функций без корней и без логарифмов}{
+  \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \;\equiv\; 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr),
+}{
+}
+
+\newformulaentry{math-invhyp-exact}{g11-016}{Обращение гиперболических функций без корней и без логарифмов}{
+  \operatorname{invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi),\, \mathcal{Sh}_Q(\varphi),\, D_{\mathrm{hyp}}(\varphi)\bigr) \;:=\; \frac{\mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi)}{2\,Q} \;\equiv\; \varphi,
+}{
+}
+
+\newformulaentry{math-fresnel-four-shells-zero}{g11-017}{Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта~\gls{symb:KP}}{
+  \varphi(b, k)^2 - K_P(b) \;\equiv\; \Phi_{\mathrm{half}}(b)\,k(k+1),
+}{
+}
+
+\newformulaentry{math-discrete-fresnel-even}{g11-018}{Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта~\gls{symb:KP}}{
+  \varphi(b, 2m)^2 \equiv K_P(b) + N_{\mathrm{ring}}(b)\,m(2m+1),
+}{
+}
+
+\newformulaentry{math-discrete-fresnel-odd}{g11-019}{Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта~\gls{symb:KP}}{
+  \varphi(b, 2m+1)^2 \equiv K_P(b) + N_{\mathrm{ring}}(b)\,(m+1)(2m+1),
+}{
+}
+
+\newformulaentry{math-discrete-fresnel-symmetry}{g11-020}{Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта~\gls{symb:KP}}{
+  \mathcal{C}_{\mathrm{Fresnel}}(b) = \mathcal{S}_{\mathrm{Fresnel}}(b) \;:=\; (4b)\,K_P(b) \;=\; 4\,b^3 \qquad \bigl(\text{при } b = 8:\; 32 \times 64 = 2\,048\bigr).
+}{
+}
+
+\newformulaentry{math-fresnel-halfperiod-norm}{g11-021}{Символьное равенство Парсеваля для квадратичной суммы Гаусса}{
+  \mathcal{C}_{\mathrm{Fresnel}}(b)^2 \;=\; \mathcal{S}_{\mathrm{Fresnel}}(b)^2 \equiv \Phi_{\mathrm{half}}(b)\,Q(b)^2 \;=\; \frac{N_{\mathrm{ring}}(b)}{2}\,Q(b)^2 \;=\; 16\,b^6,
+}{
+}
+
+\newformulaentry{math-fresnel-plancherel-norm}{g11-022}{Символьное равенство Парсеваля для квадратичной суммы Гаусса}{
+  \|\mathbf{I}_{\mathrm{Fresnel}}(b)\|_2^2 = \mathcal{C}_{\mathrm{Fresnel}}(b)^2 + \mathcal{S}_{\mathrm{Fresnel}}(b)^2 \equiv N_{\mathrm{ring}}(b)\,Q(b)^2 \;=\; 32\,b^6.
+}{
+}
+
+\newformulaentry{math-fresnel-pi-over-8}{g11-023}{Переход к непрерывным интегралам Френеля через спрямление многоугольника без рядов Тейлора}{
+  \left(\frac{\mathcal{C}_{\mathrm{Fresnel}}(b)}{4\,Q(b)}\,\Delta t\right)^2
+ \;=\; \frac{N_{\mathrm{ring}}(b)}{16}\cdot\frac{2\pi}{N_{\mathrm{ring}}(b)}
+ \;\equiv\; \frac{\pi}{8}
+ \quad\Longrightarrow\quad
+ \int_0^\infty \cos(x^2)\,\mathrm{d}x \;=\; \int_0^\infty \sin(x^2)\,\mathrm{d}x \;=\; \sqrt{\frac{\pi}{8}} \;=\; \frac{1}{2}\sqrt{\frac{\pi}{2}},
+}{
+}
+
+\newformulaentry{math-stage-matrix}{g11-024}{Матричное представление ступеней, изотропный конус и жордановы матрицы в \gls{symb:SL2Z}}{
+  M_{a,b} \;=\; \begin{pmatrix} A\,x^{m-a} & B\,y^{n-b} \\ y^b & x^a \end{pmatrix} \in M_2(\mathbb{Z}),
+ \qquad \det M_{a,b} \;=\; A\,x^m - B\,y^n \;=\; C
+}{
+}
+
+\newformulaentry{math-sl2-isotropic-cone}{g11-025}{Изотропный дискриминантный конус и нильпотентные жордановы образующие в группе~\gls{symb:SL2Z}}{
+  \frac{1}{4}\Bigl((\operatorname{Tr}\widetilde{P})^2 - 4\Bigr) \;=\; X^2 + Y^2 - T^2,
+}{
+}
+
+\newformulaentry{math-pade-monoid-p}{g11-026}{Матричное представление моноида башни Паде и одновременная диагонализация в базисе Адамара}{
+  T_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2} = T_{\mathcal{R}_2}\,T_{\mathcal{R}_1},
+}{
+}
+
+\newformulaentry{math-pade-monoid-q}{g11-027}{Матричное представление моноида башни Паде и одновременная диагонализация в базисе Адамара}{
+  \begin{pmatrix} P_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2}(U, V) \\ Q_{\mathcal{R}_1\mathbin{+\!+}\mathcal{R}_2}(U, V) \end{pmatrix} = T_{\mathcal{R}_2}\begin{pmatrix} P_{\mathcal{R}_1}(U, V) \\ Q_{\mathcal{R}_1}(U, V) \end{pmatrix}.
+}{
+}
+
+\newformulaentry{math-pade-sum-factor}{g11-028}{Матричное представление моноида башни Паде и одновременная диагонализация в базисе Адамара}{
+  \mathbf{e}_+^{\mathsf{T}} \begin{pmatrix} P_{\mathcal{R}} \\ Q_{\mathcal{R}} \end{pmatrix} = P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) \equiv \Pi_+(\mathcal{R})\,(U + V),
+}{
+}
+
+\newformulaentry{math-pade-diff-factor}{g11-029}{Матричное представление моноида башни Паде и одновременная диагонализация в базисе Адамара}{
+  \mathbf{e}_-^{\mathsf{T}} \begin{pmatrix} P_{\mathcal{R}} \\ Q_{\mathcal{R}} \end{pmatrix} = P_{\mathcal{R}}(U, V) - Q_{\mathcal{R}}(U, V) \equiv \Pi_-(\mathcal{R})\,(U - V) \;=\; \Pi_-(\mathcal{R})\,C.
+}{
+}
+
+\newformulaentry{math-arbitrary-floor-cubic-pade}{g11-030}{Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж}{
+  U\,I_{\mathcal{R}}\,\Phi_3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) \equiv a^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - (U b^3 - V a^3)\,Q_{\mathcal{R}}^3,
+}{
+}
+
+\newformulaentry{math-arbitrary-floor-x3-cancel}{g11-031}{Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж}{
+  \widetilde{A}\,I_{\mathcal{R}}\,\Phi_3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) \equiv Y'^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - C'\,Y^3\,Q_{\mathcal{R}}^3 \qquad (X^3 \ge 1),
+}{
+}
+
+\newformulaentry{math-base-floor3-collapse}{g11-032}{Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж}{
+  U P_{[3]}^3 - V Q_{[3]}^3 \equiv C^3\,(U + V),
+}{
+}
+
+\newformulaentry{math-cross-floor-wronskian23}{g11-033}{Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж}{
+  \det\mathcal{W}_{2,3}(U, V) := \widehat{P}_1\widehat{Q}_2 - \widehat{Q}_1\widehat{P}_2 \;\equiv\; (U - V)^3\bigl(U^2 + 3UV + V^2\bigr).
+}{
+}
+
+\newformulaentry{math-adjacent-floor-escape}{g11-034}{Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж}{
+  I_{\mathcal{R}'} - (k_{\mathrm{shift}} + 1)\,I_{\mathcal{R}} \;\equiv\; -k_{\mathrm{shift}}\,(a + b)\,\Pi_-(\mathcal{R})\,C,
+}{
+}
+
+\newformulaentry{math-frame-f3-lagrange}{g11-035}{Тождество Лагранжа для репера~\gls{symb:F3frame} и матричная факторизация Ганкеля~\gls{symb:H3hankel} через определитель Вандермонда}{
+  M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega})^2 \equiv \|\mathbf{r}\|_2^2\,\|\boldsymbol{\omega}\|_2^2,
+}{
+}
+
+\newformulaentry{math-brahmagupta-shafts}{g11-036}{Тождество Лагранжа для репера~\gls{symb:F3frame} и матричная факторизация Ганкеля~\gls{symb:H3hankel} через определитель Вандермонда}{
+  (A + B)^2 + S_{AB}^2 \equiv (A - B)^2 + M_{AB}^2 \;=\; (a_1^2 + b_1^2)(a_2^2 + b_2^2),
+}{
+}
+
+\newformulaentry{math-hankel-vandermonde-det}{g11-037}{Тождество Лагранжа для репера~\gls{symb:F3frame} и матричная факторизация Ганкеля~\gls{symb:H3hankel} через определитель Вандермонда}{
+  -\det\mathcal{H}_3 = -\det(V^{\mathsf{T}} D V) \equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(\det V)^2 \;=\; \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2.
+}{
+  \whereitem{\gls{symb:F3frame}}{ортогональный трёхмерный репер планетарного дифференциала}{1, безразм.}
+ \whereitem{\gls{symb:H3hankel}}{матрица моментов Ганкеля третьего порядка}{1, безразм.}
+ \whereitem{\gls{symb:M3Z}}{кольцо целочисленных матриц третьего порядка}{1, безразм.}
+}
+
+\newformulaentry{math-ms-minor-z2}{g11-038}{Калибровочно-инвариантный кубический вронскиан в теореме Мейсона--Стотерса и определитель четвёртых степеней}{
+  w_x\,\beta(t) - w_y\,\alpha(t) \equiv d_{\mathrm{Bez}}\,Z^2,
+}{
+}
+
+\newformulaentry{math-ms-cubic-wronskian}{g11-039}{Калибровочно-инвариантный кубический вронскиан в теореме Мейсона--Стотерса и определитель четвёртых степеней}{
+  W^*(t):= A\,B^*(t) - B\,A^*(t) \equiv d_{\mathrm{Bez}}\,(X^2 Y^2 Z^2),
+}{
+}
+
+\newformulaentry{math-volume-wronskian-equiv}{g11-040}{Калибровочно-инвариантный кубический вронскиан в теореме Мейсона--Стотерса и определитель четвёртых степеней}{
+  d_{\mathrm{Bez}}\,(A B C) \equiv R_{\mathrm{full}}\,W^*(t),
+}{
+}
+
+\newformulaentry{math-ms-fourth-power-det}{g11-041}{Калибровочно-инвариантный кубический вронскиан в теореме Мейсона--Стотерса и определитель четвёртых степеней}{
+  -\det\mathcal{W}_{\mathrm{MS}} \equiv d_{\mathrm{Bez}}\,\bigl(X^4 + Y^4 + Z^4\bigr) + \bigl(Y^2 u_0 - X^2 v_0\bigr)\,S_3.
+}{
+}
+
+\newformulaentry{math-vandermonde-proj-c}{g11-042}{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей}{
+  C\,(Z - X)(Z - Y) \equiv Z^2\,\bigl(S_2(X + Y) - S_1 X Y - S_3\bigr),
+}{
+}
+
+\newformulaentry{math-vandermonde-proj-a}{g11-043}{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей}{
+  A\,(X - Y)(X - Z) \equiv X^2\,\bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr),
+}{
+}
+
+\newformulaentry{math-vandermonde-proj-b}{g11-044}{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей}{
+  B\,(Y - X)(Y - Z) \equiv Y^2\,\bigl(S_1 Z X - S_2(Z + X) + S_3\bigr),
+}{
+}
+
+\newformulaentry{math-three-shaft-collapse-c}{g11-045}{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей}{
+  w_y\,C + (\widetilde{B}^2\widetilde{C})(Y^2 Z)\,\alpha - R_{\mathrm{full}}\,\beta \equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Z},
+}{
+}
+
+\newformulaentry{math-three-shaft-collapse-b}{g11-046}{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей}{
+  w_z\,B + (\widetilde{B}\widetilde{C}^2)(Y Z^2)\,\alpha - R_{\mathrm{full}}\,\gamma \equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Y},
+}{
+}
+
+\newformulaentry{math-three-shaft-collapse-a}{g11-047}{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей}{
+  w_y w_z\,A - R_{\mathrm{full}}(w_z\beta - w_y\gamma) \equiv R_{\mathrm{full}}\,d_{\mathrm{Min},X}.
+}{
+}
+
+\newformulaentry{math-rotator-ab-split}{g11-048}{Стереографическое вложение трёхшахтного дифференциала в ротатор на кольце~\gls{symb:Z4Q}}{
+  Q\,\mathcal{A} \equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
+ Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}},
+}{
+}
+
+\newformulaentry{math-rotator-bezout-det}{g11-049}{Стереографическое вложение трёхшахтного дифференциала в ротатор на кольце~\gls{symb:Z4Q}}{
+  \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} \equiv g\,Q,
+}{
+}
+
+\newformulaentry{math-multiscrew-d-rec}{g11-050}{Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа}{
+  M_{(P,Q,D)} \;=\; \begin{pmatrix} P & D \\ 0 & Q \end{pmatrix} \in M_2(\mathbb{Z}), \qquad
+ M_L \;=\; M_{(P_M,Q_M,D_M)}\cdots M_{(P_1,Q_1,D_1)} \;=\; \begin{pmatrix} P_{\mathrm{tot}}(L) & D_{\mathrm{tot}}(L) \\ 0 & Q_{\mathrm{tot}}(L) \end{pmatrix},
+}{
+}
+
+\newformulaentry{math-multiscrew-pq-hom}{g11-051}{Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана}{
+  P_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) = P_{\mathrm{tot}}(L_1)\,P_{\mathrm{tot}}(L_2), \qquad
+ Q_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) \;=\; Q_{\mathrm{tot}}(L_1)\,Q_{\mathrm{tot}}(L_2),
+}{
+}
+
+\newformulaentry{math-multiscrew-d-hom}{g11-052}{Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана}{
+  D_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) = Q_{\mathrm{tot}}(L_2)\,D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\,D_{\mathrm{tot}}(L_2),
+}{
+}
+
+\newformulaentry{math-multiscrew-c-hom}{g11-053}{Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана}{
+  C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) = P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2),
+}{
+}
+
+\newformulaentry{math-binary-word-extremal-envelope}{g11-054}{Экстремальная перестановочная вилка дрейфа и строгая положительность коммутатора соседних ступеней}{
+  Q_w - P_{\mathrm{odd}} \;\le\; R_w \;\le\; P_{\mathrm{even}}\,(Q_w - P_{\mathrm{odd}}) \;=\; P_{\mathrm{even}} Q_w - P_w,
+}{
+}
+
+\newformulaentry{math-swap-variational-derivative}{g11-055}{Экстремальная перестановочная вилка дрейфа и строгая положительность коммутатора соседних ступеней}{
+  R_{w_1 \mathbin{+\!+} [0, 1] \mathbin{+\!+} w_2} - R_{w_1 \mathbin{+\!+} [1, 0] \mathbin{+\!+} w_2}
+ \;\equiv\;
+ P_{\mathrm{tot}}(L(w_1))\,Q_{\mathrm{tot}}(L(w_2)) \;\ge\; 1.
+}{
+}
+
+\newformulaentry{math-dual-core-drift-conservation}{g11-056}{Сохранение двойственного дрейфа нечётного ядра и отражение граничных неподвижных точек}{
+  D_L + E_L \;\equiv\; (U_L - Q_L)\,q_0,
+}{
+}
+
+\newformulaentry{math-vec-ocean-sum}{g11-057}{Сокращение чётной части матрицы Грама и выделение евклидова скалярного произведения}{
+  U_{\mathrm{vec}}(\delta) + V_{\mathrm{vec}}(\delta) \equiv 2\,\mathrm{MainAmount}_{\mathrm{vec}}(\delta)
+ \;=\; 2\,\Bigl(\|\mathbf{C}_\Sigma\|_2^2 + \delta^2\|\mathbf{A}_\Sigma\|_2^2\Bigr),
+}{
+}
+
+\newformulaentry{math-vec-ocean-diff}{g11-058}{Сокращение чётной части матрицы Грама и выделение евклидова скалярного произведения}{
+  U_{\mathrm{vec}}(\delta) - V_{\mathrm{vec}}(\delta) \equiv 4\,\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta
+ \;=\; 4\,\bigl(C_\Sigma A_\Sigma + S_\Sigma B_\Sigma\bigr)\,\delta.
+}{
+}
+
+\newformulaentry{math-cascade-diff-trichotomy}{g11-059}{Тройная дихотомия многоэтажного матричного каскада}{
+  P_R - Q_R \;=\; \mathbf{e}_-^{\mathsf{T}} T_R \begin{pmatrix} U_{\mathrm{vec}}(\delta) \\ V_{\mathrm{vec}}(\delta) \end{pmatrix} \;\equiv\; 4\,\Pi_-(R)\,\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta,
+}{
+}
+
+\newformulaentry{math-counterwave-zero-iff-trichotomy}{g11-060}{Тройная дихотомия многоэтажного матричного каскада}{
+  I_q\bigl(P_R,\, Q_R,\, \mathcal{C}_q(\Delta\varphi)\bigr) = 0
+ \;\Longleftrightarrow\;
+ \Bigl(\Pi_-(R) = 0 \;\lor\; \langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 0 \;\lor\; \delta = 0\Bigr)
+ \;\land\; \operatorname{pauliPhaseDistNat}(q, \Delta\varphi) = 0.
+}{
+}
+
+\newformulaentry{math-stern-brocot-wronskian}{g11-061}{Конструктивное представление чисел из~\gls{symb:auto:R} через дерево Штерна--Броко и действие группы~\gls{symb:SL2Z}}{
+  \Delta(p_L, q_L, p_M, q_M) \;=\; \Delta(p_M, q_M, p_R, q_R) \;\equiv\; \Delta(p_L, q_L, p_R, q_R),
+}{
+}
+
+\newformulaentry{math-sl2-interval-wronskian}{g11-062}{Конструктивное представление чисел из~\gls{symb:auto:R} через дерево Штерна--Броко и действие группы~\gls{symb:SL2Z}}{
+  \Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R).
+}{
+}
+
+\newformulaentry{math-weierstrass-bijection-inverse}{g11-063}{Биективный стереографический изоморфизм алмаза кольца~\gls{symb:Z4Q} и единичной окружности~\gls{symb:S1C}}{
+  \begin{pmatrix} Q^2 + X \\ Q^2 - X \end{pmatrix} \;\equiv\; 2\,Q \begin{pmatrix} C \\ S \end{pmatrix}.
+}{
+}
+
+\newformulaentry{math-malcev-elementary-equivalence}{g11-064}{Теорема Мальцева о фактор-системе и совпадение элементарной теории}{
+  \forall\,\phi \in \mathrm{Formula}, \qquad
+ \Bigl(\forall\,y \in M_{\mathrm{ext}},\ M_{\mathrm{ext}}, y \models \phi\Bigr)
+ \;\Longleftrightarrow\;
+ \Bigl(\forall\,m \in M_{\mathrm{base}},\ M_{\mathrm{base}}, m \models \phi\Bigr).
+}{
+}
+

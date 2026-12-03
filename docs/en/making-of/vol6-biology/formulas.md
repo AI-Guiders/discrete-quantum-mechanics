@@ -1,10 +1,12 @@
-# Указатель формул
+# Formula Index
 
-Полный указатель всех **51** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
+Complete index of all **51** numbered equations in this volume (`Index -> Context -> Formula`). Click any equation number to jump directly to its derivation in the text.
 
-## [Цифровая геометрия ДНК/РНК, замок Уотсона–Крика и штрихкод большой бороздки](ch01.md)
+## [Цифровая геометрия ДНК/РНК, водородное спаривание по Дж. Уотсону и Ф. Крику и штрихкод большой бороздки](ch01.md)
 
-**[(1)](ch01.md#eq:bio-hbond-quantum)** · §1.1 — *Вход из тома химии: изоэнергетический резонанс воды и соизмеримость пептидного шага* · `eq:bio-hbond-quantum`
+### §1.1. Вход из тома химии: изоэнергетический резонанс воды и соизмеримость пептидного шага
+
+**[(1)](ch01.md#eq:bio-hbond-quantum)** · §1.1 · `eq:bio-hbond-quantum`
 
 $$
 E_{\mathrm{HB}}
@@ -17,7 +19,7 @@ $$
 
 ---
 
-**[(2)](ch01.md#eq:bio-peptide-commensurability)** · §1.1 — *Вход из тома химии: изоэнергетический резонанс воды и соизмеримость пептидного шага* · `eq:bio-peptide-commensurability`
+**[(2)](ch01.md#eq:bio-peptide-commensurability)** · §1.1 · `eq:bio-peptide-commensurability`
 
 $$
 R(\text{C--N})
@@ -31,7 +33,9 @@ $$
 
 ---
 
-**[(3)](ch01.md#eq:bio-dna-stacking-step)** · §1.2 — *Трёхдорожечный замок Уотсона–Крика в гексагональном срезе $\{111\}$* · `eq:bio-dna-stacking-step`
+### §1.2. Трёхдорожечный водородное спаривание по Дж. Уотсону и Ф. Крику в гексагональном срезе $\{111\}$
+
+**[(3)](ch01.md#eq:bio-dna-stacking-step)** · §1.2 · `eq:bio-dna-stacking-step`
 
 $$
 h_{\mathrm{stack}}(\text{B-DNA})
@@ -42,7 +46,9 @@ $$
 
 ---
 
-**[(4)](ch01.md#eq:bio-major-groove-code)** · §1.3 — *Четырёхслотовый штрихкод большой бороздки: чтение генома без расплетания спирали* · `eq:bio-major-groove-code`
+### §1.3. Четырёхслотовый штрихкод большой бороздки: чтение генома без расплетания спирали
+
+**[(4)](ch01.md#eq:bio-major-groove-code)** · §1.3 · `eq:bio-major-groove-code`
 
 $$
 \begin{aligned}
@@ -55,7 +61,9 @@ $$
 
 ---
 
-**[(5)](ch01.md#eq:bio-nucleosome-147)** · §1.5 — *Почему основание — жёсткая плитка, а хромосома квантуется катушками по $N_{\mathrm{ball}}(d)=147$ пар оснований на $N_{\mathrm{hier}}=8$ гистонах* · `eq:bio-nucleosome-147`
+### §1.5. Почему основание — жёсткая плитка, а хромосома квантуется катушками по $N_{\mathrm{ball}}(d)=147$ пар оснований на $N_{\mathrm{hier}}=8$ гистонах
+
+**[(5)](ch01.md#eq:bio-nucleosome-147)** · §1.5 · `eq:bio-nucleosome-147`
 
 $$
 N_{\mathrm{nuc}}
@@ -69,7 +77,9 @@ $$
 
 ## [Геометрический вывод генетического кода: почему $64\to 20+1=21$](ch02.md)
 
-**[(6)](ch02.md#eq:bio-21-classes)** · §2.1 — *Откуда берутся $64$ кодона и $21$ смысловой класс* · `eq:bio-21-classes`
+### §2.1. Откуда берутся $64$ кодона и $21$ смысловой класс
+
+**[(6)](ch02.md#eq:bio-21-classes)** · §2.1 · `eq:bio-21-classes`
 
 $$
 \frac{N_{\mathrm{shell}}(2)}{2}
@@ -80,7 +90,9 @@ $$
 
 ---
 
-**[(7)](ch02.md#eq:bio-rumer-identity)** · §2.2 — *Симметрия Румера и тождество $N_{\mathrm{hier}} + N_\varphi = 8 + (12+1) = 21$* · `eq:bio-rumer-identity`
+### §2.2. Симметрия Румера и тождество $N_{\mathrm{hier}} + N_\varphi = 8 + (12+1) = 21$
+
+**[(7)](ch02.md#eq:bio-rumer-identity)** · §2.2 · `eq:bio-rumer-identity`
 
 $$
 \underbrace{ N_{\mathrm{hier}} }_{\text{8 семейных АК}}
@@ -93,7 +105,7 @@ $$
 
 ---
 
-**[(8)](ch02.md#eq:bio-z4-register)** · §2.2 — *Симметрия Румера и тождество $N_{\mathrm{hier}} + N_\varphi = 8 + (12+1) = 21$* · `eq:bio-z4-register`
+**[(8)](ch02.md#eq:bio-z4-register)** · §2.2 · `eq:bio-z4-register`
 
 $$
 b = (b_{\mathrm{ring}} \ll 1) \;\big|\; b_{\mathrm{keto}} \;\in\; \mathbb{Z}_4 = \{0, 1, 2, 3\}, \tag{8}
@@ -101,7 +113,7 @@ $$
 
 ---
 
-**[(9)](ch02.md#eq:bio-rumer-bitwise-xor)** · §2.2 — *Симметрия Румера и тождество $N_{\mathrm{hier}} + N_\varphi = 8 + (12+1) = 21$* · `eq:bio-rumer-bitwise-xor`
+**[(9)](ch02.md#eq:bio-rumer-bitwise-xor)** · §2.2 · `eq:bio-rumer-bitwise-xor`
 
 $$
 \mathcal{R}(s) = s \oplus \texttt{0b1111} = 15 - s, \tag{9}
@@ -109,7 +121,7 @@ $$
 
 ---
 
-**[(10)](ch02.md#eq:bio-splicing-shell-window)** · §2.2 — *Симметрия Румера и тождество $N_{\mathrm{hier}} + N_\varphi = 8 + (12+1) = 21$* · `eq:bio-splicing-shell-window`
+**[(10)](ch02.md#eq:bio-splicing-shell-window)** · §2.2 · `eq:bio-splicing-shell-window`
 
 $$
 j - N_{\mathrm{shell}}(2) \;\le\; i_{\mathrm{branch}} \;\le\; j - N_{\mathrm{shell}}(1)
@@ -120,7 +132,9 @@ $$
 
 ## [Ко-трансляционный фолдинг белка за $O(1)$ на шаг без парадокса Левинталя](ch03.md)
 
-**[(11)](ch03.md#eq:bio-inverse-groove-reader)** · §3.4 — *Теорема об обратимости фолдинга и конструктивном синтезе белка и гена за $O(L)\in\mathrm{P}$* · `eq:bio-inverse-groove-reader`
+### §3.4. Теорема об обратимости фолдинга и конструктивном синтезе белка и гена за $O(L)\in\mathrm{P}$
+
+**[(11)](ch03.md#eq:bio-inverse-groove-reader)** · §3.4 · `eq:bio-inverse-groove-reader`
 
 $$
 \mathrm{synth}(3) = 2\ (\text{Arg}),\quad
@@ -133,7 +147,9 @@ $$
 
 ## [От молекулярных замков к клеточному автомату и 3D-онтогенезу](ch04.md)
 
-**[(12)](ch04.md#eq:bio-vesicle-24-contacts)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-vesicle-24-contacts`
+### §4.2. Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)
+
+**[(12)](ch04.md#eq:bio-vesicle-24-contacts)** · §4.2 · `eq:bio-vesicle-24-contacts`
 
 $$
 N_{\mathrm{contacts}}(S_1) = \frac{1}{2}\, N_{12} \,d_{\mathrm{lat}}(V) = \frac{12\times 4}{2} = 24 = |E_{\mathrm{cuboct}}| \tag{12}
@@ -141,7 +157,7 @@ $$
 
 ---
 
-**[(13)](ch04.md#eq:bio-cortex-42-neurons)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-cortex-42-neurons`
+**[(13)](ch04.md#eq:bio-cortex-42-neurons)** · §4.2 · `eq:bio-cortex-42-neurons`
 
 $$
 N_{\mathrm{col}} = |\square|\cdot d_{\mathrm{soft}} = 6 \times 7 = 42 = N_{\mathrm{shell}}(2)\text{ нейронов}, \tag{13}
@@ -149,7 +165,7 @@ $$
 
 ---
 
-**[(14)](ch04.md#eq:bio-cortex-41-divisions)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-cortex-41-divisions`
+**[(14)](ch04.md#eq:bio-cortex-41-divisions)** · §4.2 · `eq:bio-cortex-41-divisions`
 
 $$
 N_{\mathrm{div}} = N_{\mathrm{col}} - 1 = N_{\mathrm{shell}}(2) - 1 = 41 = \Delta\varphi_{\mathrm{disc}}, \tag{14}
@@ -157,7 +173,7 @@ $$
 
 ---
 
-**[(15)](ch04.md#eq:bio-cortex-147-contacts)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-cortex-147-contacts`
+**[(15)](ch04.md#eq:bio-cortex-147-contacts)** · §4.2 · `eq:bio-cortex-147-contacts`
 
 $$
 N_{\mathrm{contacts}}(\text{col})
@@ -170,7 +186,7 @@ $$
 
 ---
 
-**[(16)](ch04.md#eq:bio-euler-vesicle-2)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-euler-vesicle-2`
+**[(16)](ch04.md#eq:bio-euler-vesicle-2)** · §4.2 · `eq:bio-euler-vesicle-2`
 
 $$
 \chi_{\mathrm{2D}}(S_1) = V - E + \bigl(F_\triangle + F_\square^{\mathrm{surf}}\bigr) = 12 - 24 + (8 + 6) = 2 = \chi(S^2),\qquad
@@ -179,7 +195,7 @@ $$
 
 ---
 
-**[(17)](ch04.md#eq:bio-euler-tube-0)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-euler-tube-0`
+**[(17)](ch04.md#eq:bio-euler-tube-0)** · §4.2 · `eq:bio-euler-tube-0`
 
 $$
 \chi_{\mathrm{2D}}(\mathrm{Tube}_R)
@@ -190,7 +206,7 @@ $$
 
 ---
 
-**[(18)](ch04.md#eq:bio-euler-column-41)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-euler-column-41`
+**[(18)](ch04.md#eq:bio-euler-column-41)** · §4.2 · `eq:bio-euler-column-41`
 
 $$
 \chi_{\mathrm{2D}}(\mathrm{Col}_6)
@@ -201,7 +217,7 @@ $$
 
 ---
 
-**[(19)](ch04.md#eq:env-list-homomorphism)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:env-list-homomorphism`
+**[(19)](ch04.md#eq:env-list-homomorphism)** · §4.2 · `eq:env-list-homomorphism`
 
 $$
 \begin{aligned}
@@ -213,7 +229,7 @@ $$
 
 ---
 
-**[(20)](ch04.md#eq:bio-operator-identities-clean)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:bio-operator-identities-clean`
+**[(20)](ch04.md#eq:bio-operator-identities-clean)** · §4.2 · `eq:bio-operator-identities-clean`
 
 $$
 \begin{aligned}
@@ -225,7 +241,7 @@ $$
 
 ---
 
-**[(21)](ch04.md#eq:ontogeny-genesis-operator-invariants)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:ontogeny-genesis-operator-invariants`
+**[(21)](ch04.md#eq:ontogeny-genesis-operator-invariants)** · §4.2 · `eq:ontogeny-genesis-operator-invariants`
 
 $$
 \begin{aligned}
@@ -240,7 +256,7 @@ $$
 
 ---
 
-**[(22)](ch04.md#eq:inverse-phenotype-compiler-identity)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:inverse-phenotype-compiler-identity`
+**[(22)](ch04.md#eq:inverse-phenotype-compiler-identity)** · §4.2 · `eq:inverse-phenotype-compiler-identity`
 
 $$
 \begin{aligned}
@@ -256,7 +272,7 @@ $$
 
 ---
 
-**[(23)](ch04.md#eq:generative-biometal-discovery)** · §4.2 — *Теорема об инвариантах 3D-органогенеза и шестислойной колонки коры мозга ($41,\ 42,\ 63,\ 147$)* · `eq:generative-biometal-discovery`
+**[(23)](ch04.md#eq:generative-biometal-discovery)** · §4.2 · `eq:generative-biometal-discovery`
 
 $$
 \begin{aligned}
@@ -273,7 +289,9 @@ $$
 
 ## [Геометрическая фрустрация кубооктаэдра, законы генетики на $\mathbb{Z}_4$ и архитектура трёх планетарных типов жизни](ch05.md)
 
-**[(24)](ch05.md#eq:bio-tet-oct-dihedral-complement)** · §5.1 — *Тождество угловой фрустрации $\arccos(+1/3)+\arccos(-1/3)=\pi$: периодический кристалл против тетраэдрической спирали Бурдейка и Коксетера* · `eq:bio-tet-oct-dihedral-complement`
+### §5.1. Тождество угловой фрустрации $\arccos(+1/3)+\arccos(-1/3)=\pi$: периодический кристалл против тетраэдрической спирали Бурдейка и Коксетера
+
+**[(24)](ch05.md#eq:bio-tet-oct-dihedral-complement)** · §5.1 · `eq:bio-tet-oct-dihedral-complement`
 
 $$
 \begin{aligned}
@@ -284,7 +302,7 @@ $$
 
 ---
 
-**[(25)](ch05.md#eq:bio-three-life-5-6-7-law)** · §5.1 — *Тождество угловой фрустрации $\arccos(+1/3)+\arccos(-1/3)=\pi$: периодический кристалл против тетраэдрической спирали Бурдейка и Коксетера* · `eq:bio-three-life-5-6-7-law`
+**[(25)](ch05.md#eq:bio-three-life-5-6-7-law)** · §5.1 · `eq:bio-three-life-5-6-7-law`
 
 $$
 \begin{aligned}
@@ -302,7 +320,9 @@ $$
 
 ---
 
-**[(26)](ch05.md#eq:bio-synonymous-transition-fractions)** · §5.2 — *Вывод законов классической, молекулярной и эпигенетической генетики из регистра $\mathbb{Z}_4$* · `eq:bio-synonymous-transition-fractions`
+### §5.2. Вывод законов классической, молекулярной и эпигенетической генетики из регистра $\mathbb{Z}_4$
+
+**[(26)](ch05.md#eq:bio-synonymous-transition-fractions)** · §5.2 · `eq:bio-synonymous-transition-fractions`
 
 $$
 \begin{aligned}
@@ -313,7 +333,9 @@ $$
 
 ---
 
-**[(27)](ch05.md#eq:bio-kleiber-allometry-exponents)** · §5.3 — *Универсальная аллометрия Клейбера $3/4$, температурный гомеостаз и биоэнергетика трёх планетарных типов жизни ($m\in\{-1,0,+1\}$)* · `eq:bio-kleiber-allometry-exponents`
+### §5.3. Универсальная аллометрия Клейбера $3/4$, температурный гомеостаз и биоэнергетика трёх планетарных типов жизни ($m\in\{-1,0,+1\}$)
+
+**[(27)](ch05.md#eq:bio-kleiber-allometry-exponents)** · §5.3 · `eq:bio-kleiber-allometry-exponents`
 
 $$
 \begin{aligned}
@@ -326,7 +348,7 @@ $$
 
 ---
 
-**[(28)](ch05.md#eq:bio-homeothermy-setpoint)** · §5.3 — *Универсальная аллометрия Клейбера $3/4$, температурный гомеостаз и биоэнергетика трёх планетарных типов жизни ($m\in\{-1,0,+1\}$)* · `eq:bio-homeothermy-setpoint`
+**[(28)](ch05.md#eq:bio-homeothermy-setpoint)** · §5.3 · `eq:bio-homeothermy-setpoint`
 
 $$
 \begin{aligned}
@@ -343,7 +365,7 @@ $$
 
 ---
 
-**[(29)](ch05.md#eq:bio-atp-synthase-stoichiometry-energy)** · §5.3 — *Универсальная аллометрия Клейбера $3/4$, температурный гомеостаз и биоэнергетика трёх планетарных типов жизни ($m\in\{-1,0,+1\}$)* · `eq:bio-atp-synthase-stoichiometry-energy`
+**[(29)](ch05.md#eq:bio-atp-synthase-stoichiometry-energy)** · §5.3 · `eq:bio-atp-synthase-stoichiometry-energy`
 
 $$
 \begin{aligned}
@@ -358,7 +380,9 @@ $$
 
 ---
 
-**[(30)](ch05.md#eq:bio-hodgkin-huxley-potentials)** · §5.4 — *Электрофизиология мембран, фотосинтетические окна трёх миров ($m\in\{-1,0,+1\}$) и самосборка капсидов по оболочкам $N_{\mathrm{shell}}(m) = 10m^2+2$* · `eq:bio-hodgkin-huxley-potentials`
+### §5.4. Электрофизиология мембран, фотосинтетические окна трёх миров ($m\in\{-1,0,+1\}$) и самосборка капсидов по оболочкам $N_{\mathrm{shell}}(m) = 10m^2+2$
+
+**[(30)](ch05.md#eq:bio-hodgkin-huxley-potentials)** · §5.4 · `eq:bio-hodgkin-huxley-potentials`
 
 $$
 \begin{aligned}
@@ -375,7 +399,7 @@ $$
 
 ---
 
-**[(31)](ch05.md#eq:bio-three-worlds-photosynthesis-windows)** · §5.4 — *Электрофизиология мембран, фотосинтетические окна трёх миров ($m\in\{-1,0,+1\}$) и самосборка капсидов по оболочкам $N_{\mathrm{shell}}(m) = 10m^2+2$* · `eq:bio-three-worlds-photosynthesis-windows`
+**[(31)](ch05.md#eq:bio-three-worlds-photosynthesis-windows)** · §5.4 · `eq:bio-three-worlds-photosynthesis-windows`
 
 $$
 \bigl[\lambda_{13}^{(m)},\; \lambda_{8}^{(m)}\bigr] = \begin{cases}
@@ -387,7 +411,7 @@ $$
 
 ---
 
-**[(32)](ch05.md#eq:bio-caspar-klug-shells)** · §5.4 — *Электрофизиология мембран, фотосинтетические окна трёх миров ($m\in\{-1,0,+1\}$) и самосборка капсидов по оболочкам $N_{\mathrm{shell}}(m) = 10m^2+2$* · `eq:bio-caspar-klug-shells`
+**[(32)](ch05.md#eq:bio-caspar-klug-shells)** · §5.4 · `eq:bio-caspar-klug-shells`
 
 $$
 \begin{aligned}
@@ -398,7 +422,9 @@ $$
 
 ---
 
-**[(33)](ch05.md#eq:bio-burgi-dunitz-angle)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-burgi-dunitz-angle`
+### §5.5. Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$
+
+**[(33)](ch05.md#eq:bio-burgi-dunitz-angle)** · §5.5 · `eq:bio-burgi-dunitz-angle`
 
 $$
 \theta_{\mathrm{BD}} = \theta_{\mathrm{oct}} = \arccos\!\left(-\frac{1}{d}\right) = \arccos\!\left(-\frac{1}{3}\right) \approx 109{,}47^\circ, \tag{33}
@@ -406,7 +432,7 @@ $$
 
 ---
 
-**[(34)](ch05.md#eq:bio-catalytic-barrier-ladder)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-catalytic-barrier-ladder`
+**[(34)](ch05.md#eq:bio-catalytic-barrier-ladder)** · §5.5 · `eq:bio-catalytic-barrier-ladder`
 
 $$
 \begin{aligned}
@@ -423,7 +449,7 @@ $$
 
 ---
 
-**[(35)](ch05.md#eq:bio-richards-fusion-invariants)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-richards-fusion-invariants`
+**[(35)](ch05.md#eq:bio-richards-fusion-invariants)** · §5.5 · `eq:bio-richards-fusion-invariants`
 
 $$
 \Sigma_{\mathrm{I\to II}}^{(\mathrm{iso})} = \frac{\mathrm{mod\_bits}}{d_{\mathrm{out}}(V)} = \mathbf{\frac{9}{7} \approx 1{,}286},\qquad
@@ -432,7 +458,7 @@ $$
 
 ---
 
-**[(36)](ch05.md#eq:bio-trouton-vaporization-invariants)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-trouton-vaporization-invariants`
+**[(36)](ch05.md#eq:bio-trouton-vaporization-invariants)** · §5.5 · `eq:bio-trouton-vaporization-invariants`
 
 $$
 \Sigma_{\mathrm{II\to III}}^{(\mathrm{assoc})} = \frac{d-1}{4/27} = \frac{d^3}{d_{\mathrm{in}}(E)} = \mathbf{\frac{27}{2} = 13{,}5},\qquad
@@ -441,7 +467,7 @@ $$
 
 ---
 
-**[(37)](ch05.md#eq:bio-guldberg-and-critical-z)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-guldberg-and-critical-z`
+**[(37)](ch05.md#eq:bio-guldberg-and-critical-z)** · §5.5 · `eq:bio-guldberg-and-critical-z`
 
 $$
 \frac{\theta_{\mathrm{lock}}^{(2)}}{\theta_{\mathrm{crit}}} = \mathbf{\frac{31}{54} \approx 0{,}574},\qquad
@@ -451,7 +477,7 @@ $$
 
 ---
 
-**[(38)](ch05.md#eq:bio-pitzer-acentric-and-lee-kesler)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-pitzer-acentric-and-lee-kesler`
+**[(38)](ch05.md#eq:bio-pitzer-acentric-and-lee-kesler)** · §5.5 · `eq:bio-pitzer-acentric-and-lee-kesler`
 
 $$
 \begin{aligned}
@@ -465,7 +491,7 @@ $$
 
 ---
 
-**[(39)](ch05.md#eq:bio-3d-critical-exponents)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-3d-critical-exponents`
+**[(39)](ch05.md#eq:bio-3d-critical-exponents)** · §5.5 · `eq:bio-3d-critical-exponents`
 
 $$
 \begin{aligned}
@@ -480,7 +506,7 @@ $$
 
 ---
 
-**[(40)](ch05.md#eq:bio-peroxide-disproportionation-enthalpy)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-peroxide-disproportionation-enthalpy`
+**[(40)](ch05.md#eq:bio-peroxide-disproportionation-enthalpy)** · §5.5 · `eq:bio-peroxide-disproportionation-enthalpy`
 
 $$
 \begin{aligned}
@@ -491,7 +517,7 @@ $$
 
 ---
 
-**[(41)](ch05.md#eq:bio-planetary-blanket-pauli-heisenberg)** · §5.5 — *Четыре класса элементарных механизмов химических реакций на кликах $\mathcal{C}_{13}$ и модульное гашение барьера ферментами в классе $\mathrm{P}$* · `eq:bio-planetary-blanket-pauli-heisenberg`
+**[(41)](ch05.md#eq:bio-planetary-blanket-pauli-heisenberg)** · §5.5 · `eq:bio-planetary-blanket-pauli-heisenberg`
 
 $$
 \begin{aligned}
@@ -506,7 +532,9 @@ $$
 
 ## [Обработка результатов измерений](ch07.md)
 
-**[(42)](ch07.md#eq:expanded-uncertainty)** · §7.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §7.2. Прямые измерения
+
+**[(42)](ch07.md#eq:expanded-uncertainty)** · §7.2 · `eq:expanded-uncertainty`
 
 $$
 U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{42}
@@ -514,7 +542,9 @@ $$
 
 ---
 
-**[(43)](ch07.md#eq:indirect-func-def)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
+### §7.3. Косвенные измерения и перенос неопределённости
+
+**[(43)](ch07.md#eq:indirect-func-def)** · §7.3 · `eq:indirect-func-def`
 
 $$
 y \;=\; f(x_1, \dots, x_n) \tag{43}
@@ -522,7 +552,7 @@ $$
 
 ---
 
-**[(44)](ch07.md#eq:gum-linear)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(44)](ch07.md#eq:gum-linear)** · §7.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
@@ -531,7 +561,7 @@ $$
 
 ---
 
-**[(45)](ch07.md#eq:gum-relative)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(45)](ch07.md#eq:gum-relative)** · §7.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
@@ -541,13 +571,13 @@ $$
 
 ---
 
-**[(46)](ch07.md#eq:para-ps-tau)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(46)](ch07.md#eq:para-ps-tau)** · §7.3 · `eq:para-ps-tau`
 
 $$
 \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{46}
 $$
 
-*где:*
+*where:*
 
 -   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
@@ -559,7 +589,7 @@ $$
 
 ---
 
-**[(47)](ch07.md#eq:tau-relative-unc)** · §7.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(47)](ch07.md#eq:tau-relative-unc)** · §7.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
@@ -568,7 +598,9 @@ $$
 
 ---
 
-**[(48)](ch07.md#eq:student-ci)** · §7.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §7.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(48)](ch07.md#eq:student-ci)** · §7.4 · `eq:student-ci`
 
 $$
 \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{48}
@@ -576,7 +608,9 @@ $$
 
 ---
 
-**[(49)](ch07.md#eq:combined-unc)** · §7.5 — *Сравнение с эталоном* · `eq:combined-unc`
+### §7.5. Сравнение с эталоном
+
+**[(49)](ch07.md#eq:combined-unc)** · §7.5 · `eq:combined-unc`
 
 $$
 u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{49}
@@ -584,7 +618,7 @@ $$
 
 ---
 
-**[(50)](ch07.md#eq:en-score)** · §7.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(50)](ch07.md#eq:en-score)** · §7.5 · `eq:en-score`
 
 $$
 E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{50}
@@ -592,7 +626,9 @@ $$
 
 ---
 
-**[(51)](ch07.md#eq:chi2-cov-metric)** · §7.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+### §7.6. Совместная проверка нескольких наблюдаемых
+
+**[(51)](ch07.md#eq:chi2-cov-metric)** · §7.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}

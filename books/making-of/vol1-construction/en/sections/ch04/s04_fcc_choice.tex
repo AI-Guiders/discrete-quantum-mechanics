@@ -7,20 +7,14 @@
 \begin{enumerate}
 \item \textbf{Откуда берётся уравнение Каталана \gls{symb:auto:m7625813b} и размерность \gls{symb:auto:m6e65bd21}:}
  на планковском полу (\cref{sec:planck-floor,sec:descent-phase-disc}) неделимая элементарная ячейка~\gls{symb:Vp} не может быть заполнена дробно --- она либо свободна (0), либо занята (1). Поэтому внутри одного узла собственное состояние выбора складывается из 1~бита занятости самой центральной ячейки (остаться на месте вне осей) и \gls{symb:auto:md51f2c42} бинарных комбинаций участия (свободно/занято) вдоль \gls{symb:dimD} единичных векторов \gls{symb:auto:m56d93c5a} --- всего \gls{symb:auto:m707b3333} состояний. С другой стороны, любой элементарный акт движения или поворота на решётке есть перенос занятости с одного единичного вектора \gls{symb:auto:m80a2d907} на другой единичный вектор \gls{symb:auto:mde0b7ed0}; таких упорядоченных пар единичных векторов \gls{symb:auto:m2d671b53} существует ровно \gls{symb:auto:maaf42146}. Чтобы узел кодировал все элементарные переходы \gls{symb:auto:m2d671b53} своим собственным состоянием без внешней памяти, число состояний выбора обязано совпадать с числом пар переходов:
- \begin{equation}
- \label{eq:catalan-from-edges}
- 1 + 2^d \;=\; d^2 \quad\Longleftrightarrow\quad d = 3 \qquad \bigl(1 + 2^3 = 9 = 3^2\bigr).
- \end{equation}
+ \useformulashort{catalan-from-edges}
 \item \textbf{Почему поворот обязан быть ребром \gls{symb:auto:m6dfbc9ee} (\gls{symb:auto:m3395bb00} рёбер кубооктаэдра):}
  разложим \gls{symb:auto:m028a2932} пар переходов \gls{symb:auto:m2d671b53} на \gls{symb:auto:m6e65bd21} продольные пары \gls{symb:auto:mf9f0585f} вдоль одной и той же оси и \gls{symb:auto:ma2a5d3e5} внедиагональных пар \gls{symb:auto:m2d671b53} (\gls{symb:auto:m09eca402}), переводящих движение с оси~\gls{symb:auto:m042dc451} на другую ось~\gls{symb:auto:m5c2dd944}:
  \[
  d^2 \;=\; d + d(d-1) \;=\; 3 + 6 \;=\; 9.
  \]
  Если один такт равен одному ребру, то \emph{поворот обязан быть ребром}. Простая кубическая сетка (\latPKshort, рёбра \gls{symb:auto:mf29235d5}, \gls{symb:auto:m35f5e907}) составлена только из продольных пар \gls{symb:auto:mf9f0585f} и не содержит ни одного ребра, меняющего направление за один шаг. Чтобы поворот с \gls{symb:auto:m80a2d907} на \gls{symb:auto:mde0b7ed0} (\gls{symb:auto:m09eca402}) осуществлялся за один такт, само ребро обязано иметь вид
- \begin{equation}
- \label{eq:turn-edge-cuboct}
- e \;=\; \pm\mathbf{e}_i \pm\mathbf{e}_j \qquad (1\le i < j \le d).
- \end{equation}
+ \useformulashort{turn-edge-cuboct}
  В трёх измерениях (\gls{symb:auto:m6e65bd21}) число независимых плоскостей вращения и наклона (число углов Эйлера \gls{symb:auto:m9495d628}) в точности совпадает с числом осей \gls{symb:auto:m6e65bd21}: это три координатные плоскости \gls{symb:auto:m48907622}. В каждой из трёх плоскостей лежат 4 знаковые комбинации~\eqref{eq:turn-edge-cuboct}, что даёт
  \[
  |N(x)| \;=\; 4 + 4 + 4 \;=\; 2d(d-1) \;=\; 12
@@ -243,19 +237,9 @@
  двенадцать вершин \gls{symb:O2_3} распадаются на три взаимно ортогональных экваториальных квадрата по 4~вершины в координатных плоскостях \gls{symb:auto:m48907622}, отвечающих трём углам Эйлера (\gls{symb:auto:m7caa3e5c}), тогда как каждая из 8~треугольных граней соединяет по одной вершине из плоскостей \gls{symb:xy}, \gls{symb:xz} и \gls{symb:yz}, задавая углы наклона между ортогональными плоскостями вращения при переходе вдоль ребра кубооктаэдра.
 \item \textbf{Точная сферическая изотропия во втором порядке \gls{symb:auto:m05f05507} и точный закон анизотропии в четвёртом порядке \gls{symb:auto:m8f8ec37d}:}
  для любого волнового вектора \gls{symb:auto:ma4b365d4} сумма степеней проекций по 12 вершинам \gls{symb:auto:mba9400a0} удовлетворяет точным тождествам
- \begin{equation}
- \label{eq:cuboct-moments-2-4}
- \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^2 \;=\; 8\,|\mathbf{k}|^2,\qquad
- \sum_{j=1}^{12} (\mathbf{k}\cdot e_j)^4 \;=\; 12\,|\mathbf{k}|^4 - 4\sum_{i=1}^3 k_i^4,
- \end{equation}
+ \useformulashort{cuboct-moments-2-4}
  вследствие чего дисперсионное разложение
- \begin{equation}
- \label{eq:cuboct-dispersion-2-4}
- \sum_{j=1}^{12}\bigl(1 - \cos(\mathbf{k}\cdot e_j)\bigr)
- \;=\; \underbrace{4\,|\mathbf{k}|^2}_{\text{сферический фронт }O(|\mathbf{k}|^2)}
- \;-\; \underbrace{\left(\frac{1}{2}\,|\mathbf{k}|^4 - \frac{1}{6}\sum_{i=1}^3 k_i^4\right)}_{\text{кубическая анизотропия }O(|\mathbf{k}|^4)}
- \;+\; O(|\mathbf{k}|^6)
- \end{equation}
+ \useformulashort{cuboct-dispersion-2-4}
  строго изотропно во втором порядке, а решёточная анизотропия возникает только в четвёртом порядке, где отношение \gls{symb:auto:m04c46679} отличается ровно в \gls{symb:auto:m6e65bd21} раза между координатной осью \gls{symb:auto:m0303d6c1} (\gls{symb:auto:ma5dbe99c}) и пространственной диагональю \gls{symb:auto:m791b6b19} (\gls{symb:auto:m74ed34d3}, вдоль диагонали грани \gls{symb:auto:m43a88720} --- \gls{symb:auto:m31435868}).
 \end{enumerate}
 \end{proposition}
@@ -402,12 +386,7 @@
 Формула \gls{symb:auto:m8abe8ee8} с отношением \gls{symb:auto:mb2ff430d} --- объём другого тела.
 
 Макроскопическая скорость связана с тактовой тем же отношением радиусов оболочки:
-\begin{align}
- c &= \caKappaGeom \caSignalSpeed, \\
- \htick &= \caKappaGeom\, t_P, \\
- \caSignalSpeed &= \sqrt{2}\,c,
- \label{eq:hull-speed-bridge}
-\end{align}
+\useformulashort{hull-speed-bridge}
 где \gls{symb:auto:m9fdc738c} --- учебниковая метка.
 Непрерывное определение \gls{symb:auto:m9fdc738c} предполагало бы \gls{symb:auto:m77eafddb}; на этой оболочке тактовая и макроскопическая скорости различаются множителем~\gls{symb:auto:mbfe16f27}.
 

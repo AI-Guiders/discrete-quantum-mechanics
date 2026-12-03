@@ -41,16 +41,9 @@
  \mathcal{H}_3 \;=\; \bigl(S_{i+j-1}\bigr)_{i,j=0}^2 \;=\; V^{\mathsf{T}}\operatorname{diag}(\widetilde{A}, \widetilde{B}, -\widetilde{C})\,V \in M_3(\mathbb{Z}),
  \]
  выполняются тождества:
- \begin{align}
- M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega})^2 &\equiv \|\mathbf{r}\|_2^2\,\|\boldsymbol{\omega}\|_2^2, \label{eq:math-frame-f3-lagrange} \\
- (A + B)^2 + S_{AB}^2 &\equiv (A - B)^2 + M_{AB}^2 \;=\; (a_1^2 + b_1^2)(a_2^2 + b_2^2), \label{eq:math-brahmagupta-shafts} \\
- -\det\mathcal{H}_3 = -\det(V^{\mathsf{T}} D V) &\equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(\det V)^2 \;=\; \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2. \label{eq:math-hankel-vandermonde-det}
- \end{align}
- \wherelegend{
- \whereitem{\gls{symb:F3frame}}{ортогональный трёхмерный репер планетарного дифференциала}{1, безразм.}
- \whereitem{\gls{symb:H3hankel}}{матрица моментов Ганкеля третьего порядка}{1, безразм.}
- \whereitem{\gls{symb:M3Z}}{кольцо целочисленных матриц третьего порядка}{1, безразм.}
- }
+ \useformulashort{math-frame-f3-lagrange}
+\useformulashort{math-brahmagupta-shafts}
+\useformula{math-hankel-vandermonde-det}
 \item \textbf{Калибровочно-инвариантный кубический вронскиан в теореме Мейсона--Стотерса и определитель четвёртых степеней:}
  для калибровочно-сдвинутого семейства коэффициентов и сопряжённых квадратичных валов:
  \[
@@ -60,22 +53,18 @@
  B^*(t) \;=\; \beta(t) Y^2,
  \]
  кубический вронскиан не зависит от калибровочного параметра и удовлетворяет тождествам:
- \begin{align}
- w_x\,\beta(t) - w_y\,\alpha(t) &\equiv d_{\mathrm{Bez}}\,Z^2, \label{eq:math-ms-minor-z2} \\
- W^*(t):= A\,B^*(t) - B\,A^*(t) &\equiv d_{\mathrm{Bez}}\,(X^2 Y^2 Z^2), \label{eq:math-ms-cubic-wronskian} \\
- d_{\mathrm{Bez}}\,(A B C) &\equiv R_{\mathrm{full}}\,W^*(t), \label{eq:math-volume-wronskian-equiv} \\
- -\det\mathcal{W}_{\mathrm{MS}} &\equiv d_{\mathrm{Bez}}\,\bigl(X^4 + Y^4 + Z^4\bigr) + \bigl(Y^2 u_0 - X^2 v_0\bigr)\,S_3. \label{eq:math-ms-fourth-power-det}
- \end{align}
+ \useformulashort{math-ms-minor-z2}
+\useformulashort{math-ms-cubic-wronskian}
+\useformulashort{math-volume-wronskian-equiv}
+\useformulashort{math-ms-fourth-power-det}
 \item \textbf{Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей:}
  обращение матрицы Вандермонда по интерполяционной формуле Лагранжа выражает все три вала через дефекты трёх этажей и дефекты миноров Безу:
- \begin{align}
- C\,(Z - X)(Z - Y) &\equiv Z^2\,\bigl(S_2(X + Y) - S_1 X Y - S_3\bigr), \label{eq:math-vandermonde-proj-c} \\
- A\,(X - Y)(X - Z) &\equiv X^2\,\bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr), \label{eq:math-vandermonde-proj-a} \\
- B\,(Y - X)(Y - Z) &\equiv Y^2\,\bigl(S_1 Z X - S_2(Z + X) + S_3\bigr), \label{eq:math-vandermonde-proj-b} \\
- w_y\,C + (\widetilde{B}^2\widetilde{C})(Y^2 Z)\,\alpha - R_{\mathrm{full}}\,\beta &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Z}, \label{eq:math-three-shaft-collapse-c} \\
- w_z\,B + (\widetilde{B}\widetilde{C}^2)(Y Z^2)\,\alpha - R_{\mathrm{full}}\,\gamma &\equiv (\widetilde{B}\widetilde{C}Y Z)\,d_{\mathrm{Min},Y}, \label{eq:math-three-shaft-collapse-b} \\
- w_y w_z\,A - R_{\mathrm{full}}(w_z\beta - w_y\gamma) &\equiv R_{\mathrm{full}}\,d_{\mathrm{Min},X}. \label{eq:math-three-shaft-collapse-a}
- \end{align}
+ \useformulashort{math-vandermonde-proj-c}
+\useformulashort{math-vandermonde-proj-a}
+\useformulashort{math-vandermonde-proj-b}
+\useformulashort{math-three-shaft-collapse-c}
+\useformulashort{math-three-shaft-collapse-b}
+\useformulashort{math-three-shaft-collapse-a}
 \item \textbf{Стереографическое вложение трёхшахтного дифференциала в ротатор на кольце~\gls{symb:Z4Q}:}
  для любого четверть-периода~\gls{symb:Qsquare}, фазового угла первого квадранта, определителя рассогласования и линейной формы Безу:
  \[
@@ -85,11 +74,8 @@
  \Delta_{\mathrm{rot}} \;=\; \mathcal{C}_{\mathrm{rot}}v - \mathcal{S}_{\mathrm{rot}}u,
  \]
  выполняются точные проективные разложения:
- \begin{align}
- Q\,\mathcal{A} &\equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
- Q\,\mathcal{B} \;\equiv\; \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \label{eq:math-rotator-ab-split} \\
- \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} &\equiv g\,Q, \label{eq:math-rotator-bezout-det}
- \end{align}
+ \useformulashort{math-rotator-ab-split}
+\useformulashort{math-rotator-bezout-det}
  причём в главной ячейке захвата масштабированные валы зажаты в двусторонней целочисленной вилке ширины суммарного вала:
  \[
  0 \;\le\; I_{\mathrm{rot}} \;<\; \mathcal{C}

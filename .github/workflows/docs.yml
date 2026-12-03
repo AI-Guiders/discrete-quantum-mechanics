@@ -44,9 +44,9 @@ jobs:
         run: |
           python tools/check_book_terminology.py books papers
 
-      - name: Build PDF Volumes & official Lean 4 Blueprints (Books I-V)
+      - name: Build official Lean 4 Blueprints (Books I-V)
         run: |
-          python tools/build_books.py
+          python tools/build_books.py --skip-pdf
 
       - name: Verify strict MkDocs build & Rendered Math/Prose Integrity
         run: |

@@ -1,0 +1,163 @@
+% Тематическая группа формул: Глава 9. Булева полнота, барьеры вычислителей, башни Мальцева и теорема Тарского
+\setformulasection{g09-closure}{g09-000}{Глава 9. Булева полнота, барьеры вычислителей, башни Мальцева и теорема Тарского}
+
+\newformulaentry{mono-boolean-poles}{g09-001}{Булева полнота Поста на двух каналах \gls{symb:Z512} и полиномиальная редукция 3-SAT}{
+  \mathcal{C}_3(0) \;=\; +128 \quad (\text{булева истина } 1), \qquad
+ \mathcal{C}_3(256) \;=\; -128 \quad (\text{булева ложь } 0).
+}{
+  \whereitem{\gls{symb:C3}}{чётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
+ \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (амплитуда полюса 128)}{1, шаг фазы}
+}
+
+\newformulaentry{mono-pre-rotator-xor}{g09-002}{Канал~1 (аффинный линейный класс Поста --- сложение фаз до оператора~\gls{symb:C3})}{
+  Q_\square(3)^2\,\mathcal{C}_3(\psi_1 + \psi_2 + \psi_3) \;\equiv\; \mathcal{C}_3(\psi_1)\,\mathcal{C}_3(\psi_2)\,\mathcal{C}_3(\psi_3).
+}{
+}
+
+\newformulaentry{mono-post-rotator-or-and}{g09-003}{Канал~2 (нелинейный пороговый класс --- сложение проекций после оператора~\gls{symb:C3} с целочисленным делением на период кольца~\gls{symb:Nring})}{
+  q_{\mathrm{OR}}(\psi_1, \psi_2, \psi_3) := \mathrm{tdiv}\bigl(\Delta_{\mathrm{3SAT}}(\psi_1, \psi_2, \psi_3),\,512\bigr) \in \{0, 1\},
+}{
+}
+
+\newformulaentry{mono-post-rotator-and}{g09-004}{Канал~2 (нелинейный пороговый класс --- сложение проекций после оператора~\gls{symb:C3} с целочисленным делением на период кольца~\gls{symb:Nring})}{
+  q_{\mathrm{AND}}(\psi_1, \psi_2, \psi_3) := \mathrm{tdiv}\Bigl(128 + \sum_{k=1}^3 \mathcal{C}_3(\psi_k),\,512\Bigr) \in \{0, 1\}.
+}{
+}
+
+\newformulaentry{mono-3sat-sum-zero}{g09-005}{Функциональная полнота Поста, редукция 3-SAT и склейка остатка}{
+  \sum_{m=1}^M q_{\mathrm{OR}}(\psi_{m,1}, \psi_{m,2}, \psi_{m,3}) \;=\; 0.
+}{
+}
+
+\newformulaentry{mono-3sat-7t-branching}{g09-006}{Функциональная полнота Поста, редукция 3-SAT и склейка остатка}{
+  r(\Delta_{\mathrm{3SAT}}) \in \{-256,\ 0,\ +256\}, \qquad
+ N_{\mathrm{branch}}(T) \;=\; (2^3 - 1)^T \;=\; 7^T \quad \bigl(7^3 = 343 \text{ при } T = 3\bigr).
+}{
+}
+
+\newformulaentry{mono-linear-direct-dynamics}{g09-007}{Линейная сложность прямой и обратной динамики на полном регистре носителя~\gls{symb:Mcal}}{
+  T_{\mathrm{sim}}(V, N) \;=\; O(V \cdot N).
+}{
+}
+
+\newformulaentry{mono-macro-preimage-degeneracy}{g09-008}{Теоретико-информационная необратимость макропроекции на слое~\gls{symb:Tcal}}{
+  \bigl|\mathcal{E}_{\mathrm{cell}}(3)\bigr| \;=\; K_P(3)\cdot\bigl(2\,\Delta\varphi_{\mathrm{disc}}(3) - 1\bigr) \;=\; 64 \times 81 \;=\; 5\,184 \;=\; 72^2, \qquad
+ \bigl|\mathcal{B}_N^{-1}(Y)\bigr| \;\ge\; 5184^{N^3}.
+}{
+}
+
+\newformulaentry{mono-barrier-dirichlet}{g09-009}{Четыре фундаментальных физических барьера обращения причинного конуса изнутри}{
+  B_2(3)\,V_{\mathrm{adv}} = 72\,V_{\mathrm{adv}} \;<\; 72\,V_{O_2}(3, T) \qquad (\text{I. барьер ёмкости Дирихле}),
+}{
+}
+
+\newformulaentry{mono-barrier-blindness}{g09-010}{Четыре фундаментальных физических барьера обращения причинного конуса изнутри}{
+  K_P(3)\cdot |\mathcal{E}_{\mathrm{Heis}}(3)| = 64 \times 81 \;=\; 5\,184 \;=\; 72^2 \qquad (\text{II. проекционная слепота макрослоя}),
+}{
+}
+
+\newformulaentry{mono-barrier-horizon}{g09-011}{Четыре фундаментальных физических барьера обращения причинного конуса изнутри}{
+  R_{\mathrm{cone}}(T + \Delta t) = T + \Delta t \;\ge\; 2T \;>\; T \qquad (\text{III. убегание горизонта со скоростью } c_0),
+}{
+}
+
+\newformulaentry{mono-barrier-backaction}{g09-012}{Четыре фундаментальных физических барьера обращения причинного конуса изнутри}{
+  \delta(d_1 r)_f = 512\,\delta w_f \;\ne\; 0 \qquad (\text{IV. обратное топологическое действие при записи}).
+}{
+  \whereitem{\gls{symb:B2_3}}{двухтактовый битовый бюджет ячейки Верле (72 бита)}{1, бит}
+ \whereitem{\gls{symb:KP}}{число подуровней мантиссы амплитуды (64)}{1, состояний}
+ \whereitem{\gls{symb:c0}}{предельная тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
+}
+
+\newformulaentry{mono-vernam-entropy}{g09-013}{Встроенный одноразовый блокнот Вернама Шеннона на кольце~\gls{symb:Z512}}{
+  \Phi_f \;=\; (d_1 r)_f \;=\; 512\,w_f, \qquad
+ H(M \mid T) \;=\; H(M),
+}{
+}
+
+\newformulaentry{mono-4trit-heisenberg-codec}{g09-014}{Сбалансированный троичный четырёхтритный кодек в беспотерьном коридоре Гейзенберга}{
+  \Delta\varphi \;=\; 27\,t_3 + 9\,t_2 + 3\,t_1 + t_0 \in [-40, +40], \qquad
+ t_k \in \{-1, 0, +1\}
+ \quad\Longrightarrow\quad
+ \hat{n}_E(\Delta\varphi) \;\equiv\; 0, \qquad
+ \mathcal{S}_3(\Delta\varphi) \;\equiv\; \Delta\varphi.
+}{
+}
+
+\newformulaentry{mono-tetracene-128-lock}{g09-015}{Резонансный замок седла четверти оборота~\gls{symb:Qsquare}, барьер пассивации тетраэдра Паули~\gls{symb:PPauli} и антиотражающее окно Френеля~\gls{symb:TFresnel}}{
+  Z(\mathrm{C_{18}H_{12}}) + Z(\mathrm{O}) = 120 + 8 \;=\; 128 \;=\; Q_\square(3),
+}{
+}
+
+\newformulaentry{mono-tetracene-128-cs}{g09-016}{Резонансный замок седла четверти оборота~\gls{symb:Qsquare}, барьер пассивации тетраэдра Паули~\gls{symb:PPauli} и антиотражающее окно Френеля~\gls{symb:TFresnel}}{
+  \bigl(\mathcal{C}_3(128),\ \mathcal{S}_3(128)\bigr) = (0,\ +128).
+}{
+}
+
+\newformulaentry{mono-882-masons-stothers}{g09-017}{Резонансный замок седла четверти оборота~\gls{symb:Qsquare}, барьер пассивации тетраэдра Паули~\gls{symb:PPauli} и антиотражающее окно Френеля~\gls{symb:TFresnel}}{
+  Z(\mathrm{AlO_4})^2 = 2\,025 \;<\; P_{\mathrm{Pauli}}(3) = 2\,048 \;<\; 2\,116 = Z(\mathrm{SiO_4})^2,
+ \qquad
+ T_{\mathrm{Fresnel}}(3) = \frac{|{\triangle}(3)|\,d_{\mathrm{in}}(\square)\,\mathrm{mod\_bits}(3)}{\bigl(\mathrm{mod\_bits}(3) + |{\triangle}(3)|\bigr)^2} = \frac{288}{289}.
+}{
+  \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (седло 128)}{1, электронов}
+ \whereitem{\gls{symb:PPauli}}{полупорог плотности состояний тетраэдра Паули (2048)}{1, состояний}
+ \whereitem{\gls{symb:TFresnel}}{коэффициент прохождения согласованного окна Френеля}{1, безразм.}
+}
+
+\newformulaentry{mono-radiation-shield-833}{g09-018}{Слой~III (Внутренний запорный экран высокой плотности)}{
+  D_{\mathrm{shield,\max}}(3) \;=\; 833\,\varepsilon(3) \;=\; 6\,823\,936,
+  \qquad
+  \left\lfloor\frac{K_P(3)\,z_{\mathrm{rad}}}{D_{\mathrm{shield,\max}}(3)}\right\rfloor \;<\; 41
+  \;\;\Longrightarrow\;\;
+  \Phi_{\mathrm{scatter}}(z_{\mathrm{rad}}) \;=\; 0,
+  \quad
+  \hat{n}_E\bigl(\Phi_{\mathrm{scatter}}(z_{\mathrm{rad}})\bigr) \;=\; 0,
+}{
+}
+
+\newformulaentry{mono-waveguide-max-current}{g09-019}{Баллистическая передача энергии и информации без потерь в высокоимпедансном волноводе Гейзенберга}{
+  \mathcal{J}_{\max}(3) \;=\; K_P(3)^2\,Q_\square(3) \;=\; 64^2 \times 128 \;=\; 524\,288.
+}{
+}
+
+\newformulaentry{mono-malcev-congruence}{g09-020}{Конгруэнция ядра гомоморфизма алгебраических систем Мальцева, элементарная эквивалентность и стабилизация проективной башни}{
+  x \equiv_{\ker\pi} x' \;\land\; y \equiv_{\ker\pi} y' \quad\Longrightarrow\quad (x \star_A y) \equiv_{\ker\pi} (x' \star_A y') \;\land\; \bigl(\mathrm{rel}_A(x) \leftrightarrow \mathrm{rel}_A(x')\bigr),
+}{
+}
+
+\newformulaentry{mono-elementary-equivalence}{g09-021}{Конгруэнция ядра гомоморфизма алгебраических систем Мальцева, элементарная эквивалентность и стабилизация проективной башни}{
+  \forall\varphi \in \mathrm{Formula}, \qquad \bigl(\forall y \in M_{\mathrm{ext}},\ (M_{\mathrm{ext}}, y) \models \varphi\bigr) \;\Longleftrightarrow\; \bigl(\forall m \in M_{\mathrm{base}},\ (M_{\mathrm{base}}, m) \models \varphi\bigr).
+}{
+}
+
+\newformulaentry{mono-tower-stabilization}{g09-022}{Конгруэнция ядра гомоморфизма алгебраических систем Мальцева, элементарная эквивалентность и стабилизация проективной башни}{
+  \mathrm{obs}_0\bigl(\Pi_{n\to 0}(x_n)\bigr) \;=\; \mathrm{obs}_n(x_n) \qquad \forall\,n\in\mathbb{N},\ \forall\,x_n\in M_n.
+}{
+}
+
+\newformulaentry{mono-kernel-annihilation}{g09-023}{Когомологическая аннигиляция ядра~\gls{symb:kerPi} и телескопирование одномерной границы}{
+  D_1\bigl(\mathbf{r} + D_0(\delta\boldsymbol{\chi})\bigr) \equiv D_1\mathbf{r}, \qquad
+ D_2\bigl(\mathbf{n} + D_1(\delta\mathbf{q})\bigr) \;\equiv\; D_2\mathbf{n},
+}{
+}
+
+\newformulaentry{mono-boundary-telescoping}{g09-024}{Когомологическая аннигиляция ядра~\gls{symb:kerPi} и телескопирование одномерной границы}{
+  \sum_{k=0}^{N-1}\bigl(F(k+1) - F(k)\bigr) = F(N) - F(0).
+}{
+}
+
+\newformulaentry{mono-bracket-squeeze}{g09-025}{Конструктивная теорема о сжатии двусторонней вилки}{
+  L_w \le X \le U_w \;\land\; U_w - L_w = 0 \quad\Longrightarrow\quad L_w \;=\; X \;=\; U_w.
+}{
+}
+
+\newformulaentry{mono-lawvere-godel-tarski}{g09-026}{Диагональная лемма Гёделя и теорема Тарского о невыразимости истины}{
+  \mathrm{eval}(p, p) \ne \mathrm{oracle}(p) \qquad (\forall\,p),
+}{
+}
+
+\newformulaentry{mono-tarski-undefinability}{g09-027}{Диагональная лемма Гёделя и теорема Тарского о невыразимости истины}{
+  \mathrm{internalEval}\bigl(c,\, \mathrm{sub}(c, c)\bigr) \not\Longleftrightarrow \mathrm{oracleModels}\bigl(\mathrm{sub}(c, c)\bigr).
+}{
+}
+

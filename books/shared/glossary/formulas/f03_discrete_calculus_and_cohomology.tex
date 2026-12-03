@@ -1,0 +1,298 @@
+% Тематическая группа формул: Глава 3. Дискретное исчисление на фазовом кольце, когомологии де Рама и каскад сфер
+\setformulasection{g03-calculus}{g03-000}{Глава 3. Дискретное исчисление на фазовом кольце, когомологии де Рама и каскад сфер}
+
+\newformulaentry{mono-rotator-def}{g03-001}{Дискретная экспонента Эйлера, условия Коши--Римана и постоянный вронскиан}{
+  \begin{aligned}
+\bigl(\mathcal{C}_3(\varphi),\ \mathcal{S}_3(\varphi)\bigr) &= (+\overline{m}_7,\ +m_7) \qquad \text{при } (b_8, b_7) = (0, 0) \text{ (квадрант I, Грей } 00\text{)},\\
+ \bigl(\mathcal{C}_3(\varphi),\ \mathcal{S}_3(\varphi)\bigr) &= (-m_7,\ +\overline{m}_7) \qquad \text{при } (b_8, b_7) = (0, 1) \text{ (квадрант II, Грей } 01\text{)}, \nonumber \\
+ \bigl(\mathcal{C}_3(\varphi),\ \mathcal{S}_3(\varphi)\bigr) &= (-\overline{m}_7,\ -m_7) \qquad \text{при } (b_8, b_7) = (1, 0) \text{ (квадрант III, Грей } 11\text{)}, \nonumber \\
+ \bigl(\mathcal{C}_3(\varphi),\ \mathcal{S}_3(\varphi)\bigr) &= (+m_7,\ -\overline{m}_7) \qquad \text{при } (b_8, b_7) = (1, 1) \text{ (квадрант IV, Грей } 10\text{)}. \nonumber
+\end{aligned}
+}{
+}
+
+\newformulaentry{mono-l1-norm}{g03-002}{Инвариантность нормы~\gls{symb:L1} грани кубооктаэдра, симплектический поворот на четверть кольца~\gls{symb:Qsquare}, дискретные условия Коши--Римана и пифагорова параметризация Вейерштрасса}{
+  \|\mathbf{u}_3(\varphi)\|_1 = |\mathcal{C}_3(\varphi)| + |\mathcal{S}_3(\varphi)| \equiv Q_\square(3) \;=\; 128,
+}{
+}
+
+\newformulaentry{mono-rotator-shift-c}{g03-003}{Инвариантность нормы~\gls{symb:L1} грани кубооктаэдра, симплектический поворот на четверть кольца~\gls{symb:Qsquare}, дискретные условия Коши--Римана и пифагорова параметризация Вейерштрасса}{
+  \mathcal{C}_3(\varphi + 128) = -\mathcal{S}_3(\varphi),
+}{
+}
+
+\newformulaentry{mono-rotator-shift-s}{g03-004}{Инвариантность нормы~\gls{symb:L1} грани кубооктаэдра, симплектический поворот на четверть кольца~\gls{symb:Qsquare}, дискретные условия Коши--Римана и пифагорова параметризация Вейерштрасса}{
+  \mathcal{S}_3(\varphi + 128) = +\mathcal{C}_3(\varphi),
+}{
+}
+
+\newformulaentry{mono-pythagorean-rotator-int}{g03-005}{Инвариантность нормы~\gls{symb:L1} грани кубооктаэдра, симплектический поворот на четверть кольца~\gls{symb:Qsquare}, дискретные условия Коши--Римана и пифагорова параметризация Вейерштрасса}{
+  P_x(\varphi) \;:=\; \operatorname{sgn}\bigl(\mathcal{C}_3(\varphi)\bigr)\bigl(Q_\square(3)^2 - \mathcal{S}_3(\varphi)^2\bigr), \qquad
+ P_y(\varphi) \;:=\; 2\,Q_\square(3)\,\mathcal{S}_3(\varphi), \qquad
+ P_r(\varphi) \;:=\; Q_\square(3)^2 + \mathcal{S}_3(\varphi)^2
+}{
+}
+
+\newformulaentry{mono-pythagorean-identity-int}{g03-006}{Инвариантность нормы~\gls{symb:L1} грани кубооктаэдра, симплектический поворот на четверть кольца~\gls{symb:Qsquare}, дискретные условия Коши--Римана и пифагорова параметризация Вейерштрасса}{
+  P_x(\varphi)^2 + P_y(\varphi)^2 \;\equiv\; P_r(\varphi)^2
+ \quad\Longleftrightarrow\quad
+ \left(\frac{Q_\square(3)^2 - \mathcal{S}_3(\varphi)^2}{Q_\square(3)^2 + \mathcal{S}_3(\varphi)^2}\right)^{\!2} + \left(\frac{2\,Q_\square(3)\,\mathcal{S}_3(\varphi)}{Q_\square(3)^2 + \mathcal{S}_3(\varphi)^2}\right)^{\!2} \;\equiv\; 1,
+}{
+}
+
+\newformulaentry{mono-wronskian}{g03-007}{Тождественное постоянство определителя вронскиана~\gls{symb:W3} (дискретная унитарность на всём кольце)}{
+  \mathcal{W}_3(\varphi) \;:=\; \det\bigl[\mathbf{u}_3(\varphi),\; \mathbf{u}_3(\varphi+1)\bigr] \;=\; \mathbf{u}_3(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_3(\varphi) \;\equiv\; 128 \;=\; Q_\square(3) \qquad \forall\,\varphi \in \mathbb{Z}_{512}.
+}{
+  \whereitem{\gls{symb:W3}}{разностный вронскиан дискретной экспоненты Эйлера}{1, шаг фазы в квадрате}
+ \whereitem{\gls{symb:C3}}{чётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
+ \whereitem{\gls{symb:S3}}{нечётная проекция дискретной экспоненты Эйлера}{1, шаг фазы}
+ \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца}{1, шаг фазы}
+}
+
+\newformulaentry{mono-closed-integrals}{g03-008}{Замкнутая интегрируемость дискретных кольцевых сумм Френеля, Якоби, Дирихле, Парсеваля и Бесселя в кольце целых чисел~\gls{symb:auto:Z}}{
+  \mathcal{I}_{\mathrm{Fresnel},C}(512) = \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi^2) \;=\; \sum_{\varphi=0}^{511} \mathcal{S}_3(\varphi^2) \;=\; 2\,048,
+}{
+}
+
+\newformulaentry{mono-parseval-sum}{g03-009}{Замкнутая интегрируемость дискретных кольцевых сумм Френеля, Якоби, Дирихле, Парсеваля и Бесселя в кольце целых чисел~\gls{symb:auto:Z}}{
+  6\sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)^2 = 6\sum_{\varphi=0}^{511} \mathcal{S}_3(\varphi)^2 \;=\; 512\,(2\cdot 128^2 + 1) \;=\; 16\,777\,728,
+}{
+}
+
+\newformulaentry{mono-bessel-sum}{g03-010}{Замкнутая интегрируемость дискретных кольцевых сумм Френеля, Якоби, Дирихле, Парсеваля и Бесселя в кольце целых чисел~\gls{symb:auto:Z}}{
+  \bigl(\mathcal{J}_0(0),\ \mathcal{J}_0(1),\ \mathcal{J}_0(4)\bigr) = (65\,536,\ 32\,768,\ 0).
+}{
+}
+
+\newformulaentry{mono-ball-polynomial}{g03-011}{Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра}{
+  3\,V_{O_2}(3, N) = 10\,N^3 + 15\,N^2 + 11\,N + 3,
+}{
+}
+
+\newformulaentry{mono-ball-123}{g03-012}{Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра}{
+  \bigl(V_{O_2}(3,1),\ V_{O_2}(3,2),\ V_{O_2}(3,3)\bigr) = (13,\ 55,\ 147).
+}{
+}
+
+\newformulaentry{mono-archimedes-limit}{g03-013}{Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра}{
+  \lim_{N \to \infty} \frac{1}{10\,N^3} \sum_{k=1}^{N} S_k(3) \;=\; \lim_{N \to \infty} \frac{V_{O_2}(3, N) - 1}{10\,N^3} \;=\; \frac{1}{3} \;=\; \int_0^1 x^2\,\mathrm{d}x.
+}{
+  \whereitem{\gls{symb:Nscale}}{число радиальных координационных слоёв шара кубооктаэдра}{1, слоёв}
+ \whereitem{\gls{symb:S1}}{мощность первой координационной сферы кубооктаэдра}{1, узлов}
+}
+
+\newformulaentry{mono-newton-leibniz}{g03-014}{Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра}{
+  \sum_{\varphi=a}^{b-1} \Delta F(\varphi) = F(b) - F(a),
+}{
+}
+
+\newformulaentry{mono-newton-leibniz-loop}{g03-015}{Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра}{
+  \oint_{\mathbb{Z}_{512}} \Delta F(\varphi) = 0.
+}{
+}
+
+\newformulaentry{mono-wallis-pi-emergence}{g03-016}{Рождение непрерывного интеграла Римана из координационных слоёв кубооктаэдра}{
+  \pi_N \;:=\; \frac{1}{N}\left(\frac{2^{2N}}{\dbinom{2N}{N}}\right)^{\!2} \;=\; \pi\left(1 + \frac{1}{4N} + O(N^{-2})\right)
+ \;\xrightarrow[N\to\infty]{}\;
+ \pi \;=\; 2\prod_{k=1}^{\infty}\frac{4k^2}{4k^2 - 1}.
+}{
+}
+
+\newformulaentry{mono-diamond-no-zero-div}{g03-017}{Отсутствие делителей нуля на алмазе~\gls{symb:L1} и матричное обращение в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}}{
+  2(C^2 + S^2) = (C + S)^2 + (C - S)^2 \;\ge\; Q^2 \;\ge\; 1,
+}{
+}
+
+\newformulaentry{mono-gauss-inv}{g03-018}{Отсутствие делителей нуля на алмазе~\gls{symb:L1} и матричное обращение в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}}{
+  \operatorname{gaussFieldInv}(X, Y, R) = (R X,\; -R Y,\; X^2 + Y^2),
+}{
+}
+
+\newformulaentry{mono-quad-inv}{g03-019}{Отсутствие делителей нуля на алмазе~\gls{symb:L1} и матричное обращение в полях~\gls{symb:Qi}, \gls{symb:Qsqrtm} и~\gls{symb:Qisqrt2}}{
+  \operatorname{quadFieldInv}_m(a, b, D) = (D a,\; -D b,\; a^2 - m b^2).
+}{
+}
+
+\newformulaentry{mono-atan-acot-l1}{g03-020}{Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций на гиперболе Минковского без корней и логарифмов}{
+  M \;=\; \frac{\|\mathbf{x}\|_1}{Q}, \qquad
+ \operatorname{atan}_{L^1}(Y, X) \;:=\; \frac{Q\,Y}{\|\mathbf{x}\|_1} \;\equiv\; \varphi, \qquad
+ \operatorname{acot}_{L^1}(X, Y) \;:=\; \frac{Q\,X}{\|\mathbf{x}\|_1} \;\equiv\; Q - \varphi,
+}{
+}
+
+\newformulaentry{mono-minkowski-hyperbolic-triple}{g03-021}{Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций на гиперболе Минковского без корней и логарифмов}{
+  \mathcal{Ch}_Q(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 + \mathcal{S}_Q(\varphi)^2, \qquad
+ \mathcal{Sh}_Q(\varphi) \;:=\; 2\,\mathcal{C}_Q(\varphi)\,\mathcal{S}_Q(\varphi), \qquad
+ D_{\mathrm{hyp}}(\varphi) \;:=\; \mathcal{C}_Q(\varphi)^2 - \mathcal{S}_Q(\varphi)^2
+}{
+}
+
+\newformulaentry{mono-minkowski-hyperbola-id}{g03-022}{Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций на гиперболе Минковского без корней и логарифмов}{
+  \mathcal{Ch}_Q(\varphi)^2 - \mathcal{Sh}_Q(\varphi)^2 \equiv D_{\mathrm{hyp}}(\varphi)^2, \qquad
+ \mathcal{Ch}_Q(\varphi) + \bigl|\mathcal{Sh}_Q(\varphi)\bigr| \;\equiv\; Q^2,
+}{
+}
+
+\newformulaentry{mono-invhyp-exact}{g03-023}{Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций на гиперболе Минковского без корней и логарифмов}{
+  \operatorname{invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi),\, \mathcal{Sh}_Q(\varphi),\, D_{\mathrm{hyp}}(\varphi)\bigr) := \frac{\mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi)}{2\,Q} \;\equiv\; \varphi.
+}{
+}
+
+\newformulaentry{mono-quotient-numer-rec}{g03-024}{Замкнутая башня производных отношения во всех порядках, безусловная обратимость знаменателя Вейерштрасса и вариационное уравнение Эйлера--Лагранжа}{
+  N_0(x) = f(x), \qquad
+ N_{n+1}(x) \;=\; N_n(x+1)\,g(x) - N_n(x)\,g(x+n+1),
+}{
+}
+
+\newformulaentry{mono-quotient-denom-prod}{g03-025}{Замкнутая башня производных отношения во всех порядках, безусловная обратимость знаменателя Вейерштрасса и вариационное уравнение Эйлера--Лагранжа}{
+  G_n(x) = \prod_{j=0}^n g(x+j) \;\ge\; 1,
+}{
+}
+
+\newformulaentry{mono-quotient-deriv-step}{g03-026}{Замкнутая башня производных отношения во всех порядках, безусловная обратимость знаменателя Вейерштрасса и вариационное уравнение Эйлера--Лагранжа}{
+  \bigl(N_n(x+1)\,G_n(x) - N_n(x)\,G_n(x+1)\bigr)\,g(x) \;=\; N_{n+1}(x)\,G_n(x).
+}{
+}
+
+\newformulaentry{mono-action-variation}{g03-027}{Замкнутая башня производных отношения во всех порядках, безусловная обратимость знаменателя Вейерштрасса и вариационное уравнение Эйлера--Лагранжа}{
+  \delta\mathcal{S} \;=\; P_1\,(D_w' - D_w)\,Q_2 \qquad \bigl(\delta\mathcal{S} = 0 \iff D_w' = D_w \text{ при } P_1, Q_2 \ge 1\bigr).
+}{
+}
+
+\newformulaentry{mono-belt-partition-d}{g03-028}{Многомерное разбиение на пояса и кубатура Симпсона на оболочке~\gls{symb:O2_d}}{
+  \bigl(|Z_{-1}(d)|,\ |Z_0(d)|,\ |Z_{+1}(d)|\bigr) = \bigl(2(d-1),\ 2(d-1)(d-2),\ 2(d-1)\bigr),
+}{
+}
+
+\newformulaentry{mono-simpson-weights-d}{g03-029}{Многомерное разбиение на пояса и кубатура Симпсона на оболочке~\gls{symb:O2_d}}{
+  \bigl(|Z_{-1}(d)|,\ |Z_0(d)| + w_0(d),\ |Z_{+1}(d)|\bigr) = 2(d-1) \times (1,\ 4,\ 1).
+}{
+}
+
+\newformulaentry{mono-scale-gate-cancel}{g03-030}{Тождественное сокращение квадрата масштаба в операторе ворот и инвариантность кванта действия~\gls{symb:s0}}{
+  z_{\mathrm{drive}}^{(K)}\,D^{(1)} \equiv z_{\mathrm{drive}}^{(1)}\,D^{(K)},
+}{
+}
+
+\newformulaentry{mono-scale-action-inv}{g03-031}{Тождественное сокращение квадрата масштаба в операторе ворот и инвариантность кванта действия~\gls{symb:s0}}{
+  s_{\mathrm{floor}}(K) = \Delta p(K)\cdot (K\,dh) \;=\; p_0\,dh \;=\; s_0.
+}{
+  \whereitem{\gls{symb:Kscale}}{целочисленный коэффициент масштабирования макроэтажа}{1, безразм.}
+ \whereitem{\gls{symb:p0}}{элементарный импульсный квант лестницы}{кг·м/с}
+ \whereitem{\gls{symb:s0}}{элементарная ступень действия}{Дж·с}
+}
+
+\newformulaentry{mono-rotator-log2-homog}{g03-032}{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}}{
+  \begin{aligned}
+  \operatorname{Log2}_{d,Q}(k,\mu) &:= d_{\mathrm{in}}(\square) |{\triangle}(d)|\,Q^2\bigl(k Q + \mathcal{S}_Q(\mu)\bigr) \\
+  &\quad + \mathcal{C}_Q(\mu)\mathcal{S}_Q(\mu)\Bigl(\bigl(|O_2(d)| - \mu_{\mathrm{vac}}(d)\bigr)Q + d\bigl(\mathcal{C}_Q(\mu) - \mathcal{S}_Q(\mu)\bigr)\Bigr),
+\end{aligned}
+}{
+}
+
+\newformulaentry{mono-rotator-exp2-homog}{g03-033}{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}}{
+  \begin{aligned}
+  \operatorname{Exp2Mant}_{d,Q}(r) &:= d_{\mathrm{in}}(\square) |{\triangle}(d)|\,Q^2\,\mathcal{S}_Q(r) \\
+  &\quad - \mathcal{C}_Q(r)\mathcal{S}_Q(r)\Bigl(\bigl(|O_2(d)| - \mu_{\mathrm{vac}}(d)\bigr)Q - d\bigl(\mathcal{C}_Q(r) - \mathcal{S}_Q(r)\bigr)\Bigr).
+\end{aligned}
+}{
+}
+
+\newformulaentry{mono-rotator-log-cubic-homog}{g03-034}{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}}{
+  \operatorname{Log2}_{d,KQ}(k, K\mu) \equiv K^3\operatorname{Log2}_{d,Q}(k,\mu), \qquad
+ \log_a(b) \;=\; \frac{\operatorname{Log2}_{d,Q}(b)}{\operatorname{Log2}_{d,Q}(a)},
+}{
+}
+
+\newformulaentry{mono-rotator-log-pow-values}{g03-035}{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}}{
+  \bigl(\log_2 3,\ \log_2 7,\ \log_3 13\bigr) = \left(\frac{203}{128},\ \frac{359}{128},\ \frac{474}{203}\right), \qquad
+ \bigl(\sqrt{2},\ \sqrt{3},\ 16^{3/4}\bigr) \;=\; \left(\frac{181}{128},\ \frac{111}{64},\ 8\right),
+}{
+}
+
+\newformulaentry{mono-rotator-hausdorff-inversion}{g03-036}{Проективные операторы логарифма и рациональной степени на кольце~\gls{symb:Z4Q}}{
+  \bigl(2^{203/128},\ \operatorname{round}(2^{359/128}),\ 3^{474/203}\bigr) = (3,\ 7,\ 13).
+}{
+}
+
+\newformulaentry{mono-stokes-d1d0}{g03-037}{Тождественная нильпотентность кограницы градиента и квантование вихревого потока Черна (дискретная теорема Стокса)}{
+  (D_1 D_0\boldsymbol{\varphi})_f \equiv 0,
+}{
+}
+
+\newformulaentry{mono-chern-flux-512}{g03-038}{Тождественная нильпотентность кограницы градиента и квантование вихревого потока Черна (дискретная теорема Стокса)}{
+  (D_1 \mathbf{r})_f = -512\,(D_1\mathbf{q})_f \;=\; 512\,n_f \in 512\mathbb{Z}.
+}{
+  \whereitem{\gls{symb:D0}}{матрица кограничного оператора градиента}{1, безразм.}
+ \whereitem{\gls{symb:D1}}{матрица кограничного оператора ротора}{1, безразм.}
+ \whereitem{\gls{symb:D2}}{матрица кограничного оператора дивергенции}{1, безразм.}
+}
+
+\newformulaentry{mono-gauss-d2d1}{g03-039}{Тождественная нильпотентность дивергенции ротора и закон отсутствия изолированных магнитных монополей (дискретная теорема Гаусса--Остроградского)}{
+  (D_2 D_1 \mathbf{e})_{\square^3} \;\equiv\; 0, \qquad
+ \sum_{f\in\partial\square^3} n_f \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{mono-measure-additivity}{g03-040}{Счётная конечно-аддитивная мера объёма без парадокса Банаха--Тарского}{
+  V_{O_2}(3, T) \;=\; 1 + \sum_{k=1}^T (10k^2 + 2) \;=\; \frac{10\,T^3 + 15\,T^2 + 11\,T + 3}{3},
+}{
+}
+
+\newformulaentry{mono-shell-four-channel-vector}{g03-041}{Четырёхканальный нильпотентный каскад кубооктаэдра и инварианты газовой динамики}{
+  \mathbf{n}_{m+1} \;=\; \bigl(12,\; 24m,\; 6m^2,\; 4m(m-1)\bigr), \qquad
+ S_{m+1}(3) \;=\; 12 + 24m + 6m^2 + 4m(m-1) \;=\; 10(m+1)^2 + 2.
+}{
+}
+
+\newformulaentry{mono-cascade-diag-elements}{g03-042}{Спектр матрицы ветвления и тождество гранных чисел кубооктаэдра на диагонали обратной матрицы}{
+  T_{\mathrm{cascade}} \;=\;
+ \begin{pmatrix}
+ 1 & 4 & 2 & 0 \\
+ 0 & 2 & 2 & 1 \\
+ 0 & 0 & 4 & 0 \\
+ 0 & 0 & 0 & 3
+ \end{pmatrix},
+ \qquad
+ \operatorname{diag}\bigl(24\,T_{\mathrm{cascade}}^{-1}\bigr) \;=\; (24,\; 12,\; 6,\; 8) \;=\; \bigl(|E|,\; |V|,\; |\square|,\; |{\triangle}|\bigr).
+}{
+}
+
+\newformulaentry{mono-nilpotent-generator-matrices}{g03-043}{Нильпотентность третьего порядка и точное трёхчленное обращение на любом числе сфер без бесконечных рядов}{
+  N_{\mathrm{nil}} \;=\;
+ \begin{pmatrix}
+ 0 & 2 & 1/2 & 0 \\
+ 0 & 0 & 1/2 & 1/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^2 \;=\;
+ \begin{pmatrix}
+ 0 & 0 & 1 & 2/3 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0 \\
+ 0 & 0 & 0 & 0
+ \end{pmatrix},
+ \qquad
+ N_{\mathrm{nil}}^3 \;\equiv\; 0.
+}{
+}
+
+\newformulaentry{mono-nilpotent-inv}{g03-044}{Нильпотентность третьего порядка и точное трёхчленное обращение на любом числе сфер без бесконечных рядов}{
+  \mathcal{M}^{-1} = (I_4 + N_{\mathrm{nil}})^{-1} \;=\; I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \qquad \bigl(N_{\mathrm{nil}}^3 = 0,\quad (N_{\mathrm{nil}}^2)_{V\to\triangle} = \tfrac{2}{3}\bigr),
+}{
+}
+
+\newformulaentry{mono-channel-m-step-poly}{g03-045}{Нильпотентность третьего порядка и точное трёхчленное обращение на любом числе сфер без бесконечных рядов}{
+  M_{\mathrm{chan}}^{+m} = I_4 + m\,N_{\mathrm{nil}} + \binom{m}{2} N_{\mathrm{nil}}^2, \qquad
+ M_{\mathrm{chan}}^{-m} \;=\; I_4 - m\,N_{\mathrm{nil}} + \binom{m+1}{2} N_{\mathrm{nil}}^2.
+}{
+}
+
+\newformulaentry{mono-gas-gamma-prandtl}{g03-046}{Двухшаговый вихревой каскад турбулентности и показатели адиабаты и числа Прандтля газовой динамики}{
+  \gamma(f) \;=\; \frac{f + (d - 1)}{f} \in \left\{\frac{5}{3},\; \frac{7}{5},\; \frac{4}{3},\; \frac{9}{7}\right\}, \qquad
+ \mathrm{Pr}(\gamma) \;=\; \frac{d_{\mathrm{in}}(\square)\,\gamma}{\mathrm{mod\_bits}(3)\,\gamma - d_{\mathrm{out}}(E)} \;=\; \frac{4\gamma}{9\gamma - 5} \in \left\{\frac{2}{3},\; \frac{14}{19},\; \frac{16}{21}\right\}.
+}{
+}
+

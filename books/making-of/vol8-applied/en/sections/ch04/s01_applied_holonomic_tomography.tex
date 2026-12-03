@@ -10,25 +10,14 @@
  \]
  попарно консервативный на всех 512 углах кольца~\gls{symb:Z512};
 \item \textbf{Чётный фазовый дефицит Бома (дисперсионный скос пакета):}
- \begin{equation}
- \label{eq:applied-bohm-tomography}
- \delta K_{\mathbf{x}\mathbf{y}} \;=\; 128\,\mu_{\mathbf{x}}\mu_{\mathbf{y}} - \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}| \;\ge\; 0;
- \end{equation}
+ \useformulashort{applied-bohm-tomography}
 \item \textbf{Задержка времени пробега (оптический показатель преломления):}
- \begin{equation}
- \label{eq:applied-refraction-tomography}
- n_{\mathrm{opt}}^{(N)}(\mathbf{x},t) \;=\; \frac{1}{D_{\mathrm{vac}}}\sum_{\mathbf{y}} W_N(\mathbf{x}-\mathbf{y})\,\bigl(\zeta_{\mathrm{real}}(\mathbf{y},t) + 128\,\mu(\mathbf{y})^2 + 8\,192\bigr) \;>\; 0.
- \end{equation}
+ \useformulashort{applied-refraction-tomography}
 \end{enumerate}
 Поскольку для каждого ребра в первом квадранте сумма чётной проекции~\gls{symb:C3} и модуля разности фаз тождественно равна четверть-периоду~\gls{symb:Qsquare} (128), одновременное измерение на поверхности приёмной антенной решёткой (размещённой по узлам плоского гексагонального среза кубооктаэдра~\gls{symb:O2_3}) времени задержки~\eqref{eq:applied-refraction-tomography} и дисперсионного дефицита Бома~\eqref{eq:applied-bohm-tomography} позволяет исключить неизвестную фазу и напрямую восстановить карту квадрата плотности внутри объёма без решения некорректных интегральных уравнений Фредгольма.
 
 Более того, из тождества дополнения до четверть-периода~\gls{symb:Qsquare} напрямую следует, что гравитационный знаменатель раскладывается на барионный вклад и калибровочный дефицит Бома \emph{тождественно без остатка}:
-\begin{equation}
- \label{eq:applied-zero-dark-residual}
- D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + 128\,\mu_{\mathbf{x}}^2 + 128\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}|}_{\delta K(\mathbf{x})},
- \qquad
- D_{\mathrm{dark}}(\mathbf{x}) \;\equiv\; 0.
-\end{equation}
+\useformulashort{applied-zero-dark-residual}
 В классическом пустом вакууме с нулевой амплитудой фазовый ореол невозможен, тогда как на доказанном единичном полу вакуума~\gls{symb:muVac} (равном 1) даже в отсутствие барионов возникает чисто фазовый гравитационный импеданс:
 \[
  D_{\mathrm{vac}}(\mathbf{x}) \;=\; 9\,856 - \sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}|A_{\mathbf{x}\mathbf{y}}|,

@@ -11,6 +11,48 @@ from .catalog import BOOKS_ROOT
 BRACE4 = r"(?:[^{}]|\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\})*"
 
 
+def _extract_balanced_braces(text: str, start_idx: int) -> tuple[str, int]:
+    depth = 0
+    i = start_idx
+    n = len(text)
+    while i < n:
+        if text[i] == "{" and (i == 0 or text[i - 1] != "\\"):
+            depth += 1
+        elif text[i] == "}" and (i == 0 or text[i - 1] != "\\"):
+            depth -= 1
+            if depth == 0:
+                return text[start_idx + 1 : i], i + 1
+        i += 1
+    return text[start_idx + 1 :], n
+
+
+def load_formula_map() -> dict[str, tuple[str, str]]:
+    """Load formula ID -> (equation_tex, where_tex) from `books/shared/glossary/formulas/*.tex`."""
+    fmap: dict[str, tuple[str, str]] = {}
+    fdir = BOOKS_ROOT / "shared" / "glossary" / "formulas"
+    if not fdir.exists():
+        return fmap
+    for p in sorted(fdir.glob("*.tex")):
+        txt = p.read_text(encoding="utf-8")
+        pos = 0
+        while True:
+            idx = txt.find(r"\newformulaentry{", pos)
+            if idx == -1:
+                break
+            b1 = txt.find("{", idx)
+            fid, pos = _extract_balanced_braces(txt, b1)
+            b2 = txt.find("{", pos)
+            _, pos = _extract_balanced_braces(txt, b2)
+            b3 = txt.find("{", pos)
+            _, pos = _extract_balanced_braces(txt, b3)
+            b4 = txt.find("{", pos)
+            eq_tex, pos = _extract_balanced_braces(txt, b4)
+            b5 = txt.find("{", pos)
+            where_tex, pos = _extract_balanced_braces(txt, b5)
+            fmap[fid.strip()] = (eq_tex.strip(), where_tex.strip())
+    return fmap
+
+
 def load_gls_map() -> dict[str, str]:
     """Load symbol ID -> LaTeX math string from `books/shared/glossary/notation-entries*.tex`."""
     gls_map: dict[str, str] = {}
@@ -72,6 +114,20 @@ def unwrap_texorpdfstring(text: str) -> str:
 def prepare_blueprint_latex(raw_tex: str, lean_index: dict[str, str], gls_map: dict[str, str]) -> str:
     """Transform raw volume LaTeX into clean `leanblueprint` LaTeX for plasTeX + MathJax."""
     text = raw_tex
+    formula_map = load_formula_map()
+
+    def expand_useformula(m: re.Match) -> str:
+        short = m.group(1) == "short"
+        fid = m.group(2).strip()
+        if fid not in formula_map:
+            return ""
+        eq_tex, where_tex = formula_map[fid]
+        res = f"\\begin{{equation}}\\label{{eq:{fid}}}\n{eq_tex}\n\\end{{equation}}"
+        if not short and where_tex:
+            res += f"\n\\wherelegend{{{where_tex}}}"
+        return res
+
+    text = re.sub(r"\\useformula(short)?\{([^}]+)\}", expand_useformula, text)
 
     text = re.sub(r"\\section\{Как вести этот раздел\}[\s\S]*?(?=\\chapter|\\end\{document\}|$)", "", text)
     text = re.sub(r"\\allowbreak\s*", "", text)

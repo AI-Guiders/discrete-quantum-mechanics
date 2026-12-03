@@ -63,7 +63,9 @@ $$
 
 ## [Эпистемология наблюдателя внутри автомата: вычислительная несжимаемость и правило Борна](ch03.md)
 
-**[(5)](ch03.md#eq:observer-born-rule)** · §3.1 — *Теорема о замке наблюдателя и вычислительной несжимаемости будущего* · `eq:observer-born-rule`
+### §3.1. Теорема о замке наблюдателя и вычислительной несжимаемости будущего
+
+**[(5)](ch03.md#eq:observer-born-rule)** · §3.1 · `eq:observer-born-rule`
 
 $$
 P(\mathbf{x}) \;=\; \frac{|\Phi(\mathbf{x})|^2}{\sum_{\mathbf{y}} |\Phi(\mathbf{y})|^2}. \tag{5}
@@ -73,7 +75,9 @@ $$
 
 ## [Обработка результатов измерений](ch05.md)
 
-**[(6)](ch05.md#eq:expanded-uncertainty)** · §5.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §5.2. Прямые измерения
+
+**[(6)](ch05.md#eq:expanded-uncertainty)** · §5.2 · `eq:expanded-uncertainty`
 
 $$
 U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{6}
@@ -81,7 +85,9 @@ $$
 
 ---
 
-**[(7)](ch05.md#eq:indirect-func-def)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
+### §5.3. Косвенные измерения и перенос неопределённости
+
+**[(7)](ch05.md#eq:indirect-func-def)** · §5.3 · `eq:indirect-func-def`
 
 $$
 y \;=\; f(x_1, \dots, x_n) \tag{7}
@@ -89,7 +95,7 @@ $$
 
 ---
 
-**[(8)](ch05.md#eq:gum-linear)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(8)](ch05.md#eq:gum-linear)** · §5.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
@@ -98,7 +104,7 @@ $$
 
 ---
 
-**[(9)](ch05.md#eq:gum-relative)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(9)](ch05.md#eq:gum-relative)** · §5.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
@@ -108,7 +114,7 @@ $$
 
 ---
 
-**[(10)](ch05.md#eq:para-ps-tau)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(10)](ch05.md#eq:para-ps-tau)** · §5.3 · `eq:para-ps-tau`
 
 $$
 \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{10}
@@ -126,7 +132,7 @@ $$
 
 ---
 
-**[(11)](ch05.md#eq:tau-relative-unc)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(11)](ch05.md#eq:tau-relative-unc)** · §5.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
@@ -135,7 +141,9 @@ $$
 
 ---
 
-**[(12)](ch05.md#eq:student-ci)** · §5.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §5.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(12)](ch05.md#eq:student-ci)** · §5.4 · `eq:student-ci`
 
 $$
 \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{12}
@@ -143,7 +151,9 @@ $$
 
 ---
 
-**[(13)](ch05.md#eq:combined-unc)** · §5.5 — *Сравнение с эталоном* · `eq:combined-unc`
+### §5.5. Сравнение с эталоном
+
+**[(13)](ch05.md#eq:combined-unc)** · §5.5 · `eq:combined-unc`
 
 $$
 u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{13}
@@ -151,7 +161,7 @@ $$
 
 ---
 
-**[(14)](ch05.md#eq:en-score)** · §5.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(14)](ch05.md#eq:en-score)** · §5.5 · `eq:en-score`
 
 $$
 E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{14}
@@ -159,7 +169,9 @@ $$
 
 ---
 
-**[(15)](ch05.md#eq:chi2-cov-metric)** · §5.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+### §5.6. Совместная проверка нескольких наблюдаемых
+
+**[(15)](ch05.md#eq:chi2-cov-metric)** · §5.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}

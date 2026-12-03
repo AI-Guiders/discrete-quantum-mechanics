@@ -8,45 +8,27 @@
 Если бы влияние было мгновенным, показание прибора в данном месте зависело бы от того,
 что в тот же момент происходит сколь угодно далеко, и локальный опыт не сходился бы.
 За время~\gls{symb:dt} сигнал проходит путь не длиннее~\gls{symb:auto:m9238944b}:
-\begin{equation}
- |\symCapitalDelta\vecX| \le \speedC\,\caStepTime.
- \label{eq:light-cone}
-\end{equation}
+\useformulashort{light-cone}
 Любой более глубокий закон обязан сохранить этот конус.
 
 Из \eqref{eq:light-cone} следует локальность.
 Далёкое не успевает прийти, поэтому новое состояние в данной точке собирается из поля в её окрестности.
 Для электромагнитного поля это уравнения Максвелла:
 производная по времени стоит в точке, ротор и дивергенция берут соседние значения,
-\begin{align}
- \opNabla\times\fieldE &= -\opPartialT\fieldB, &
- \opNabla\cdot\fieldB &= 0, \label{eq:maxwell-hom}\\
- \opNabla\times\fieldB
- &= \constMuZero\fieldJ + \constMuZero\constEpsZero\,\opPartialT\fieldE, &
- \opNabla\cdot\fieldE &= \chargeRho/\constEpsZero. \label{eq:maxwell-inh}
-\end{align}
+\useformulashort{maxwell-hom}
+\useformulashort{maxwell-inh}
 Характеристики этой системы лежат на конусе \eqref{eq:light-cone}.
 Та же схема у гидродинамики.
 Для идеальной жидкости скорость в точке меняется от давления и скорости рядом:
-\begin{equation}
- \opPartialT\fieldV + (\fieldV\cdot\opNabla)\fieldV
- = -\frac{1}{\massDensity}\opNabla \pressureP.
- \label{eq:euler}
-\end{equation}
+\useformulashort{euler}
 В механике сплошной среды справа стоит дивергенция напряжений,
 \gls{symb:auto:me92e5031}, снова из окрестности той же точки.
 
 Механическое состояние исчерпывается координатами и скоростями.
 Положение точки есть \gls{symb:auto:m9a3807ce}, скорость --- его производная,
-\begin{equation}
- \fieldV = \dot{\fieldR}.
- \label{eq:velocity}
-\end{equation}
+\useformulashort{velocity}
 Уравнения Ньютона связывают ускорение с этим состоянием:
-\begin{equation}
- \massBody\ddot{\fieldR} = \fieldF(\fieldR,\dot{\fieldR}).
- \label{eq:newton}
-\end{equation}
+\useformulashort{newton}
 Это уравнение второго порядка.
 Задание \gls{symb:auto:ma1c02f7d} и~\gls{symb:auto:m27ad1d60} в один момент восстанавливает их и в предыдущий, и в следующий.
 Старшей производной среди начальных данных в \eqref{eq:newton} нет:
@@ -54,19 +36,10 @@
 
 Тепловое равновесие добавляет два запрета, тоже измеренных.
 В адиабатически замкнутой системе энтропия не убывает,
-\begin{equation}
- \mathrm{d}\entropyS \ge 0.
- \label{eq:second-law}
-\end{equation}
+\useformulashort{second-law}
 При \gls{symb:auto:mfc7b1f68} энтропия равновесной системы перестаёт зависеть от параметров равновесия~\gls{symb:auto:m1207e8d7}
 и в шкале Планка обращается в нуль:
-\begin{equation}
- \Bigl(\frac{\partial \entropyS}{\partial \symEll}\Bigr)_{\tempT}
- \xrightarrow[\tempT\to 0]{} 0,
- \qquad
- \entropyS \xrightarrow[\tempT\to 0]{} 0.
- \label{eq:third-law}
-\end{equation}
+\useformulashort{third-law}
 Система садится в одно основное состояние.
 Закон, у которого при нулевой температуре оставалось бы макроскопически много
 равноправных состояний, \eqref{eq:third-law} противоречит.
@@ -74,17 +47,11 @@
 Вакуум, насколько его видит свет, не выделяет направления:
 скорость одна и та же вдоль любой оси.
 Вместе с \eqref{eq:light-cone} это интервал
-\begin{equation}
- \mathrm{d}s^2 = \speedC^2\,\mathrm{d}t^2 - \mathrm{d}\vecX^2,
- \label{eq:interval}
-\end{equation}
+\useformulashort{interval}
 один и тот же во всех инерциальных системах.
 Заряд в замкнутой системе сохраняется.
 Это уравнение непрерывности
-\begin{equation}
- \opPartialT\chargeRho + \opNabla\cdot\fieldJ = 0,
- \label{eq:continuity}
-\end{equation}
+\useformulashort{continuity}
 а на узле проводников --- закон Кирхгофа, \gls{symb:auto:m1ddb36c7}.
 Не свойство, приписанное заранее микроскопическому полю.
 

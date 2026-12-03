@@ -18,15 +18,7 @@
  плюс 1 центральный класс обрыва цепи (\texttt{Stop}: \texttt{UAA, UAG, UGA}), то есть в точности \gls{symb:auto:m94ae001f} исходов одетого кластера!
 \end{enumerate}
 Складывая оба октета Румера, получаем фундаментальное структурное тождество генетического кода на решётке~\latGCKshort:
-\begin{equation}
-\label{eq:bio-rumer-identity}
- \underbrace{\vevHierarchySteps}_{\text{8 семейных АК}}
- + \underbrace{\bigl(\geomNeighborTwelve + 1\bigr)}_{N_\varphi\,=\,12\text{ расщеплённых АК}\,+\,1\text{ Stop}}
- = 8 + (12 + 1)
- = 20 + 1
- = 21
- = \frac{N_{\mathrm{shell}}(2)}{2}.
-\end{equation}
+\useformulashort{bio-rumer-identity}
 
 При этом три осевых места канала квадратных граней \gls{symb:auto:me6651b01} в разложении \gls{symb:auto:m4b7f0053} отвечают ровно \gls{symb:auto:m6e65bd21} аминокислотам, которые служат мостом между Октетом~I и Октетом~II и имеют по \gls{symb:auto:md65b0783} кодонов каждая:
 \gls{symb:auto:m77e613b5} (якорный гидрофобный стержень ядра: \texttt{CU*} \gls{symb:auto:ma979ef10} \texttt{UUR}),
@@ -37,10 +29,7 @@
 \begin{theorem}[Двухбитный регистр основания \gls{symb:Z4}, инволюция Румера и сплайсинг интронов]
 \label{thm:bio-z4-rumer-splicing}
 На первичном уровне носителя~\gls{symb:Mlayer} буквенных обозначений IUPAC не существует; каждая жёсткая гетероциклическая плитка в гексагональном срезе \gls{symb:auto:m1778cd99} однозначно задаётся двухбитным целочисленным регистром
-\begin{equation}
-\label{eq:bio-z4-register}
- b = (b_{\mathrm{ring}} \ll 1) \;\big|\; b_{\mathrm{keto}} \;\in\; \mathbb{Z}_4 = \{0, 1, 2, 3\},
-\end{equation}
+\useformulashort{bio-z4-register}
 где старший бит \gls{symb:auto:mc7c84a95} фиксирует число колец в срезе \gls{symb:auto:m1778cd99} (0 --- однокольцевой пиримидин, 1 --- двухкольцевой пурин), а младший бит \gls{symb:auto:m6e7b64c3} фиксирует кето/амино-чётность фронтальной трёхдорожечной вилки водородных связей (\gls{symb:auto:m634ccdf8}, \gls{symb:auto:m1bbc6ddf}, \gls{symb:auto:mde3a4b66}, \gls{symb:auto:m30c144ad}). Тогда выполняются три точных алгебраических закона:
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Побитовая комплементарность по Дж.~Уотсону и Ф.~Крику (\gls{symb:auto:m7c967216}):}
@@ -50,18 +39,11 @@
  \]
 \item \textbf{Побитовая инволюция Румера на 4-битном стебле (\gls{symb:auto:m8eeeea48}):}
  симметрия октетов Ю.\,Б.~Румера (\gls{symb:auto:m326c025a}, \gls{symb:auto:m2401ca3a}), меняющее местами оба бита каждого основания (\gls{symb:auto:m7e967834}), на четырёхбитном динуклеотидном стебле \gls{symb:auto:mf7433139} тождественно равно побитовой инверсии всех четырёх бит:
- \begin{equation}
- \label{eq:bio-rumer-bitwise-xor}
- \mathcal{R}(s) = s \oplus \texttt{0b1111} = 15 - s,
- \end{equation}
+ \useformulashort{bio-rumer-bitwise-xor}
  которая биективно отображает \gls{symb:auto:m711f6a0b} четырёхкратно вырожденных стеблей Октета~I (\gls{symb:auto:mc87b4086}) на \gls{symb:auto:m711f6a0b} расщеплённых стеблей Октета~II (\gls{symb:auto:m888eaabe}).
 \item \textbf{Геометрический затвор лариатного сплайсинга интронов на сферах \gls{symb:auto:m2d16d50b} и \gls{symb:auto:m45cd676b}:}
  вырезание некодирующего интрона из первичного транскрипта с замыканием петли-лариата определяется на~\gls{symb:Z4} без внешних таблиц разметки парой граничных стеблей \gls{symb:auto:mdb712db4} (\texttt{GU}) и \gls{symb:auto:ma96fcf4b} (\texttt{AG}) при сумме \gls{symb:auto:m0fa9aac9} и положением точки ветвления аденина (\gls{symb:auto:mc4ee0674}) в кольцевом слое между первой и второй координационными сферами кубооктаэдра от \gls{symb:auto:m537b160a}-акцептора~\gls{symb:auto:m5c2dd944}:
- \begin{equation}
- \label{eq:bio-splicing-shell-window}
- j - N_{\mathrm{shell}}(2) \;\le\; i_{\mathrm{branch}} \;\le\; j - N_{\mathrm{shell}}(1)
- \qquad\bigl([j - 42,\ j - 12]\bigr),
- \end{equation}
+ \useformulashort{bio-splicing-shell-window}
  за которой следует однородный пиримидиновый тракт (\gls{symb:auto:mf147294e}) длины не менее \gls{symb:auto:m35877159} шагов.
 \end{enumerate}
 \end{theorem}

@@ -20,19 +20,7 @@
 (\gls{symb:auto:m337f0880} тиков при шаге Гейзенберга \gls{symb:auto:m5661cf93} тик)
 отдаёт избыток во внешнюю ванну через долю связей \gls{symb:auto:m3322c7ef},
 что задаёт канальный потолок удержания (\cref{thm:floor1-four-channels}):
-\begin{equation}
-\label{eq:floor1-channel-ceiling}
- n_{\mathrm{ticks}}^{\max}(d_{\mathrm{out}})
- = \left\lceil\frac{\geomNeighborTwelve}{d_{\mathrm{out}}}\cdot\frac{N_{\mathrm{ring}}/2}{\Delta\varphi_{\mathrm{disc}}}\right\rceil
- = \left\lceil\frac{12}{d_{\mathrm{out}}}\cdot\frac{256}{41}\right\rceil
- =
- \begin{cases}
- 11, & V\ (d_{\mathrm{out}}=7),\\
- 15, & E\ (d_{\mathrm{out}}=5),\\
- 19, & \square\ (d_{\mathrm{out}}=4),\\
- 25, & \triangle\ (d_{\mathrm{out}}=3).
- \end{cases}
-\end{equation}
+\useformulashort{floor1-channel-ceiling}
 На сфере~2 квадратно-граневые моды~\gls{symb:auto:m7d166ea0} (\gls{symb:auto:m069119a8}, \gls{symb:auto:m2af6e26f})
 опираются сразу на четыре активные вершины \gls{symb:auto:varepsilon}-звезды планкона и потому удерживают \gls{symb:auto:m634d8d76}
 до своего потолка (\gls{symb:auto:m47fe63f7} тактов), значительно дольше рёберных (\gls{symb:auto:energyE}) и вершинных (\gls{symb:auto:mc9ee5681}) мод.

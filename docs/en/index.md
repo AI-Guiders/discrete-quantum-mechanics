@@ -27,6 +27,23 @@ Welcome to the documentation portal of **`AI-Guiders/discrete-quantum-mechanics`
 
 ---
 
+## Making-Of Series: 8 Historical Volumes (Research & Derivation Logs)
+
+The eight Making-Of volumes preserve the complete research and construction history of the theory — including thought experiments, falsified dead-end hypotheses, counterexamples, intermediate derivations, CODATA/PDG audit logs, and step-by-step physical checks:
+
+| Volume | Title & Scope | Chapters | Web Book (MkDocs) | Formula Index |
+| :--- | :--- | :---: | :---: | :---: |
+| **Vol 1** | **Construction (Quantum Ladder, Law $g$ & SI Closure)** — From physical requirements to the Planck lattice, conditions $A_1$–$A_{16}$, cuboctahedron geometry, evolution law, fine-structure constant $\alpha_{\mathrm{fs}}$, and SI/PDG audit logs | 17 chapters | [Read Vol 1](making-of/vol1-construction/ch01.md) | [Vol 1 Formulas](making-of/vol1-construction/formulas.md) |
+| **Vol 2** | **Floors Upward (Floors 0–2 & Critical Experiments)** — Planck floor (Floor 0), cloud and $\varepsilon$-shells (Floor 1), composite node, quarks, and quantum numbers (Floor 2) | 7 chapters | [Read Vol 2](making-of/vol2-floors/ch01.md) | [Vol 2 Formulas](making-of/vol2-floors/formulas.md) |
+| **Vol 3** | **Cosmology & Observable Macro-World ($\mathrm{IV}=263$)** — Two times ($\mathcal{M}$ and $\mathcal{T}$), 9-bit initial vector, Kibble–Zurek mechanism, horizon curvature $\Lambda_{\mathrm{bubble}}$, and $16/3$ holonomy halo | 6 chapters | [Read Vol 3](making-of/vol3-cosmology/ch01.md) | [Vol 3 Formulas](making-of/vol3-cosmology/formulas.md) |
+| **Vol 4** | **Observer & Living Scales of Perception** — Coherent macro-node $(M, R_{\mathrm{eff}})$, interspecies perception rate law $\tau_1/\tau_2 = R_1/R_2$, flicker fusion threshold, and Born rule | 6 chapters | [Read Vol 4](making-of/vol4-observer/ch01.md) | [Vol 4 Formulas](making-of/vol4-observer/formulas.md) |
+| **Vol 5** | **Chemistry, Periodic Table & Catalysis** — Nuclear and atomic cuboctahedron shell screening, second period ($\text{Li}\ldots\text{Ne}$), covalent radii, hydrogen-bond divisor $N_{\mathrm{HB}}=63$, and water phase properties | 6 chapters | [Read Vol 5](making-of/vol5-chemistry/ch01.md) | [Vol 5 Formulas](making-of/vol5-chemistry/formulas.md) |
+| **Vol 6** | **Biology, DNA Genetic Code & Ontogenesis** — Digital geometry of DNA/RNA, major groove barcode, Rumer symmetry $64 \to 20+1=21$, $O(1)$-per-step co-translational protein folding, and 3D morphogenesis | 8 chapters | [Read Vol 6](making-of/vol6-biology/ch01.md) | [Vol 6 Formulas](making-of/vol6-biology/formulas.md) |
+| **Vol 7** | **Computational Architecture & Reversible Registers** — Why IEEE-754 violates physics, 72-bit elementary cell passport, reversible Verlet scheme in $\mathbb{Z}_{512}[i]^2$, and FPGA/ASIC mapping | 8 chapters | [Read Vol 7](making-of/vol7-compute/ch01.md) | [Vol 7 Formulas](making-of/vol7-compute/formulas.md) |
+| **Vol 8** | **Applied Cuboctahedral Mechanics & Phase Technologies** — $O_2$ scale invariance, coherent second-quadrant barrier collapse, phase ratchet, 4-channel tomography, catalysis, superconductors, Bio-CAD, and Landauer-free computing | 12 chapters | [Read Vol 8](making-of/vol8-applied/ch01.md) | [Vol 8 Formulas](making-of/vol8-applied/formulas.md) |
+
+---
+
 ## Verification Status Matrix
 
 To maintain strict scientific and engineering honesty, every result in this repository is classified into four explicit verification levels:

@@ -21,15 +21,7 @@
  = z_{\min}^{-1} - 1,
 \]
 откуда без единого голого числа:
-\begin{equation}
-\label{eq:chem-hbond-quantum}
- E_{\mathrm{HB}}
- = \frac{D_0(\text{H}_2)}{\caKappaGeom^2 N_{\mathrm{shell}}(2)}
- = \frac{BE_H}{d\,\caKappaGeom^2 N_{\mathrm{shell}}(2)}
- = \frac{BE_H}{2^{\mathrm{frac\_bits}}-1}
- \approx 0{,}2160\ \mathrm{эВ}
- \approx 20{,}84\ \SiFrac{кДж}{моль}
-\end{equation}
+\useformulashort{chem-hbond-quantum}
 (что отличается от минимального амплитудного шага ячейки \gls{symb:auto:m5084bef8} ровно на 1 квант из \gls{symb:auto:mf165593e}, при эксперименте для жидкой воды и дуплекса ДНК \gls{symb:auto:m119e95f6}).
 В силу того, что \gls{symb:auto:m60306e97} (\gls{symb:auto:me491802e}), одиночная водородная связь устойчива против теплового дрожания при~\gls{symb:auto:m81fa459b}, но обратимо переключается ферментом без разрушения ковалентного остова (\gls{symb:auto:mad2c1f17}).
 
@@ -64,29 +56,13 @@
 \begin{enumerate}[leftmargin=*,noitemsep]
 \item \textbf{Двухуровневая иерархия по координационному числу кубооктаэдра:}
  отношение энергии связи жёсткого информационного хребта~\gls{symb:auto:mf478b2f4} (сохраняющего линейную последовательность символов против теплового разрыва) к энергии обратимого мягкого замка \gls{symb:auto:mf18c31fc}-укладки~\gls{symb:auto:m79037a48} не меньше полного координационного числа первой сферы кубооктаэдра:
- \begin{equation}
- \label{eq:chem-hard-soft-hierarchy-12}
- \frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \;\ge\; \geomNeighborTwelve = 12.
- \end{equation}
+ \useformulashort{chem-hard-soft-hierarchy-12}
 \item \textbf{Универсальное фазовое окно подвижности мягких замков:}
  безразмерное отношение тепловой энергии среды \gls{symb:auto:m05fe2f8a} к кванту мягкого замка~\gls{symb:auto:m79037a48} лежит между порогом вымерзания в неподвижный кристалл \gls{symb:auto:m48b83d79} и порогом теплового срыва в неупорядоченный газ \gls{symb:auto:maebd125d}:
- \begin{equation}
- \label{eq:chem-universal-mobility-window}
- \frac{1}{\lfloor\caBitBudget\rfloor} = \frac{1}{9}
- \;\le\; \frac{k_{\mathrm{B}}T}{E_{\mathrm{soft}}}
- \;\le\; \frac{d_{\mathrm{in}}(\square)}{d^3} = \frac{4}{27}.
- \end{equation}
+ \useformulashort{chem-universal-mobility-window}
 \item \textbf{Наследование трёх квантов \gls{symb:auto:m3217cbdc} из фазовых переходов кубооктаэдра:}
  на молекулярном этаже (\gls{symb:auto:m89084abf}) допустимые кванты мягкого замка \gls{symb:auto:m3217cbdc} (\gls{symb:auto:mfe0e9c0a}) не вводятся как внешние параметры, а совпадают с тремя уже выведенными в п.~1 константами фазовых переходов тетраэдрической сетки (\texttt{fus\_in\_ehb\_quanta}\gls{symb:auto:mcbb1b8c0}, одиночным квантом \gls{symb:auto:mb3b098e9} и \texttt{vap\_in\_ehb\_quanta}\gls{symb:auto:m4988bac2} в модуле \texttt{m\_chemistry.py}):
- \begin{equation}
- \label{eq:chem-three-soft-quanta-ladder}
- E_{\mathrm{soft}}^{(m)} \in \left\{
- \frac{d-1}{d_{\mathrm{soft}}}\,E_{\mathrm{HB}},\quad
- 1\cdot E_{\mathrm{HB}},\quad
- (d-1)\,E_{\mathrm{HB}}
- \right\}
- = \left\{\frac{2}{7},\ 1,\ 2\right\}E_{\mathrm{HB}}.
- \end{equation}
+ \useformulashort{chem-three-soft-quanta-ladder}
 \end{enumerate}
 Подстановка лестницы~\eqref{eq:chem-three-soft-quanta-ladder} в универсальное окно~\eqref{eq:chem-universal-mobility-window} при \gls{symb:auto:mf3e9fa89} и проверка барьера~\eqref{eq:chem-hard-soft-hierarchy-12} однозначно определяют три дискретных температурных окна планетарных биосфер:
 \begin{enumerate}[leftmargin=*,noitemsep]

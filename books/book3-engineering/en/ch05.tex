@@ -4,24 +4,9 @@
 \lean{evalGateFromHolonomy, coherent_cuboctahedron_barrier_collapse_587x, ablation_no_denom_guard_corrupts_t2_vortex_pair}
 
 Рассмотрим фундаментальное уравнение фазовых ворот на решётке кубооктаэдра~\gls{symb:O2_3}:
-\begin{equation}
-\label{eq:applied-gate-law}
- \Phi(\mathbf{x},t) \;=\; \mathrm{wrap}_{512}\!\left(\left\lfloor \frac{64\,\bigl(\zeta_{\mathrm{imag}}(\mathbf{x}) + \operatorname{sgn}(\zeta_{\mathrm{imag}}(\mathbf{x}))\,\delta\zeta_{\mathrm{real}}(\mathbf{x})\bigr)}{D(\mathbf{x})} \right\rfloor\right),
-\end{equation}
+\useformulashort{applied-gate-law}
 где числитель управляется нечётным током переноса на проекции~\gls{symb:S3} и неотрицательным чётным дефицитом Бома, а знаменатель представляет собой реактивный фазовый импеданс (барьер жёсткости) узла с защитным вакуумным полом~\gls{symb:epsFloor} (8192):
-\begin{equation}
-\label{eq:applied-denominator-impedance}
- D_{\mathrm{raw}}(\mathbf{x}) \;=\; \zeta_{\mathrm{real}}(\mathbf{x}) + 128\,\mu(\mathbf{x})^2 + \varepsilon(3),
- \qquad
- D(\mathbf{x}) \;=\; \begin{cases}
- D_{\mathrm{raw}}(\mathbf{x}), & \text{если } D_{\mathrm{raw}}(\mathbf{x}) > 0,\\
- \varepsilon(3) = 8\,192, & \text{если } D_{\mathrm{raw}}(\mathbf{x}) \le 0,
- \end{cases}
-\end{equation}
-\wherelegend{
- \whereitem{\gls{symb:epsFloor}}{защитный вакуумный пол знаменателя импеданса (8192)}{1, безразм.}
- \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (128)}{1, шаг фазы}
-}
+\useformula{applied-denominator-impedance}
 где чётная голономия определяется суммой по 12 соседям на оболочке кубооктаэдра~\gls{symb:O2_3}:
 \[
  \zeta_{\mathrm{real}}(\mathbf{x}) \;=\; \mu(\mathbf{x})\sum_{\mathbf{y}\in N_{12}(\mathbf{x})}\mu(\mathbf{y})\,\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; \mu(\mathbf{x})\sum_{\mathbf{y}\in N_{12}(\mathbf{x})}\mu(\mathbf{y})\,\bigl(128 - |A_{\mathbf{x}\mathbf{y}}|\bigr).
@@ -38,10 +23,7 @@
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Некогерентный тепловой режим первого квадранта (сдвиги фазы до порога дискретности~\gls{symb:dphiDisc} 41):}
  когда относительные фазы соседей лежат в первом квадранте на границе порога дискретности (41 шаг фазы, где чётная проекция~\gls{symb:C3} равна +87), продольная голономия положительна и складывается с собственным барьером узла:
- \begin{equation}
- \label{eq:applied-d-thermal}
- D_{\mathrm{thermal}}(\mu) \;=\; 12\cdot 87\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 1\,172\,\mu^2 + 8\,192.
- \end{equation}
+ \useformulashort{applied-d-thermal}
  При амплитуде нуклеации 13 импеданс барьера равен 206\,260, на потолке плотности 64 достигает 4\,808\,704, а в полном синфазном пределе нулевой разности фаз равен потолку стазиса 6\,823\,936. Преодоление такого знаменателя требует гигантской тепловой накачки числителя.
 \item \textbf{Когерентный противофазный режим второго квадранта (сдвиги фазы от 139 до 256 шагов):}
  если все 12 направлений кубооктаэдра~\gls{symb:O2_3} вокруг центрального узла возбуждены когерентной стоячей волной во втором квадранте фазового кольца~\gls{symb:Z512} при фазе не менее 139 шагов, то каждая из 12 граневых проекций~\gls{symb:C3} становится отрицательной:
@@ -49,25 +31,14 @@
  \mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; 128 - |A_{\mathbf{x}\mathbf{y}}| \;\le\; 128 - 139 \;=\; -11 \;<\; 0.
  \]
  Тогда отрицательная продольная голономия полностью компенсирует собственный барьер узла:
- \begin{equation}
- \label{eq:applied-d-coherent}
- D_{\mathrm{raw,coh}}(\mu) \;\le\; -132\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 8\,192 - 4\,\mu^2,
- \end{equation}
+ \useformulashort{applied-d-coherent}
  и при максимальной амплитуде~\gls{symb:KP} (64) знаменатель ворот~\eqref{eq:applied-denominator-impedance} снижается до минимального вакуумного пола~\gls{symb:epsFloor}:
  \[
  D_{\mathrm{coherent}}(64) \;=\; \varepsilon(3) \;=\; 8\,192.
  \]
 \item \textbf{Коэффициент параметрического просветления барьера:}
  отношение теплового импеданса барьера к когерентному импедансу в фокусе кубооктаэдра~\gls{symb:O2_3} составляет:
- \begin{equation}
- \label{eq:applied-barrier-ratio}
- \begin{aligned}
- \left\lfloor\frac{D_{\mathrm{thermal}}(13)}{\varepsilon(3)}\right\rfloor &= \left\lfloor\frac{206\,260}{8\,192}\right\rfloor = 25, \\
- \frac{D_{\mathrm{thermal}}(64)}{\varepsilon(3)} &= \frac{4\,808\,704}{8\,192} = 587,
- \qquad
- \frac{D_{\max}(64)}{\varepsilon(3)} = \frac{6\,823\,936}{8\,192} = 833.
- \end{aligned}
- \end{equation}
+ \useformulashort{applied-barrier-ratio}
 \end{enumerate}
 \end{theorem}
 

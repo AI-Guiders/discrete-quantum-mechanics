@@ -1,16 +1,12 @@
-\chapter{Matrix Algebra of Multi-Screw Cascades, Counter-Wave Superposition, and Construction of \gls{symb:auto:R} and \gls{symb:auto:C}}
+\chapter{Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \gls{symb:auto:R} и \gls{symb:auto:C}}
 
 \label{ch:math-multiscrew-and-holonomy}
 
-\section{Upper-Triangular Matrices of Multi-Screw Cascades and Permutation Drift Bracket}
+\section{Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа}
 
-Consider an arbitrary cascade of linear gears (screws), where each stage relates the input and output shafts by a linear Diophantine relation and is represented by an upper-triangular transfer matrix in~\gls{symb:M2Z}:
-\begin{equation}
- \label{eq:math-multiscrew-d-rec}
- M_{(P,Q,D)} \;=\; \begin{pmatrix} P & D \\ 0 & Q \end{pmatrix} \in M_2(\mathbb{Z}), \qquad
- M_L \;=\; M_{(P_M,Q_M,D_M)}\cdots M_{(P_1,Q_1,D_1)} \;=\; \begin{pmatrix} P_{\mathrm{tot}}(L) & D_{\mathrm{tot}}(L) \\ 0 & Q_{\mathrm{tot}}(L) \end{pmatrix},
-\end{equation}
-with multiplicative gear ratios, gap modulus, and recursive accumulated drift:
+Рассмотрим произвольный каскад линейных передач (винтов), где каждая ступень связывает входной и выходной валы линейным диофантовым соотношением и представляется верхнетреугольной матрицей переноса в кольце~\gls{symb:M2Z}:
+\useformulashort{math-multiscrew-d-rec}
+с мультипликативными передаточными числами, модулем зазора и рекуррентным накопленным дрейфом:
 \[
  P_{\mathrm{tot}}(L) \;=\; \prod_{k=1}^M P_k, \qquad
  Q_{\mathrm{tot}}(L) \;=\; \prod_{k=1}^M Q_k, \qquad
@@ -20,56 +16,42 @@ with multiplicative gear ratios, gap modulus, and recursive accumulated drift:
  D_{\mathrm{tot}}\bigl((p, q, d):: L_{\mathrm{rest}}\bigr) \;=\; Q_{\mathrm{tot}}(L_{\mathrm{rest}})\,d + p\,D_{\mathrm{tot}}(L_{\mathrm{rest}}).
 \]
 
-\begin{theorem}[Matrix Monoid of Multi-Screw Cascades and Permutation Drift Bracket]
+\begin{theorem}[Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа]
 \label{thm:math-multiscrew-cascade-extremal-envelope}
 \lean{thm18_arbitrary_modulus_rotator_and_two_arc_trajectory_wronskian, thm24_collatz_counter_rotating_forward_backward_splice_and_bezout_lock, thm29_collatz_trailing_ones_burn_macro_step, thm31_collatz_binary_gear_word_extremal_drift_envelope_and_cycle_squeeze, thm32_collatz_countable_core_stage_monoid_dual_drift_and_cycle_gap, thm33_collatz_boundary_fixed_point_reflection_cycle_ratio_and_qmin_collapse, thm36_unified_extremum_principles_across_pillai_abc_and_collatz, thm37_collatz_resonant_gap_elimination_orbital_shift_and_qmin_qmax_sandwich}
 \uses{thm:math-pade-tower-cubic-compression}
 \leanok
-For any screw lists and any binary gear word composed of the odd and even stage matrices in~\gls{symb:M2Z}:
+Для любых списков винтов и любого бинарного слова шестерён, составленного из матриц нечётной и чётной ступени в кольце~\gls{symb:M2Z}:
 \[
  M_{\mathrm{odd}} \;=\; \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}, \qquad
  M_{\mathrm{even}} \;=\; \begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}, \qquad
  P_w \;=\; 2^A, \qquad Q_w \;=\; 3^B, \qquad
  P_{\mathrm{odd}} \;=\; 2^B, \qquad P_{\mathrm{even}} \;=\; 2^{A-B},
 \]
-the following unconditional laws hold:
+выполняются следующие безусловные законы:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Matrix Monoid Homomorphism and Two-Arc Chord Wronskian Law:}
- under cascade concatenation, multiplication of upper-triangular matrices in~\gls{symb:M2Z} yields:
- \begin{align}
- P_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_1)\,P_{\mathrm{tot}}(L_2), \qquad
- Q_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) \;=\; Q_{\mathrm{tot}}(L_1)\,Q_{\mathrm{tot}}(L_2), \label{eq:math-multiscrew-pq-hom} \\
- D_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= Q_{\mathrm{tot}}(L_2)\,D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\,D_{\mathrm{tot}}(L_2), \label{eq:math-multiscrew-d-hom} \\
- C_{\mathrm{tot}}(L_1 \mathbin{+\!+} L_2) &= P_{\mathrm{tot}}(L_2)\,C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\,C_{\mathrm{tot}}(L_2), \label{eq:math-multiscrew-c-hom}
- \end{align}
- and along any closed two-arc trajectory the chord displacement between the initial and midpoint states satisfies the Wronskian identity:
+\item \textbf{Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана:}
+ при конкатенации двух каскадов умножение верхнетреугольных матриц в~\gls{symb:M2Z} даёт:
+ \useformulashort{math-multiscrew-pq-hom}
+\useformulashort{math-multiscrew-d-hom}
+\useformulashort{math-multiscrew-c-hom}
+ а на любой замкнутой двухдуговой траектории хордовый сдвиг между начальной и промежуточной точками удовлетворяет тождеству вронскиана:
  \[
  (P_1 P_2 - Q_1 Q_2)(n_{\mathrm{mid}} - n_{\mathrm{start}}) \;\equiv\; (P_2 - Q_2)\,D_1 - (P_1 - Q_1)\,D_2.
  \]
-\item \textbf{Extremal Permutation Drift Bracket and Strictly Positive Commutator of Adjacent Stages:}
- for any binary gear word the accumulated drift is bounded by the two-sided permutation-invariant bracket:
- \begin{equation}
- \label{eq:math-binary-word-extremal-envelope}
- Q_w - P_{\mathrm{odd}} \;\le\; R_w \;\le\; P_{\mathrm{even}}\,(Q_w - P_{\mathrm{odd}}) \;=\; P_{\mathrm{even}} Q_w - P_w,
- \end{equation}
- and since the matrix commutator of the odd and even stages is the unit upper-triangular Jordan cell:
+\item \textbf{Экстремальная перестановочная вилка дрейфа и строгая положительность коммутатора соседних ступеней:}
+ для любого бинарного слова шестерён накопленный дрейф заключён в двусторонней перестановочно-инвариантной вилке:
+ \useformulashort{math-binary-word-extremal-envelope}
+ а поскольку матричный коммутатор нечётной и чётной ступеней является единичной верхнетреугольной жордановой клеткой:
  \[
  [M_{\mathrm{odd}}, M_{\mathrm{even}}] \;=\; M_{\mathrm{odd}}M_{\mathrm{even}} - M_{\mathrm{even}}M_{\mathrm{odd}} \;=\; \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix},
  \]
- an elementary transposition of two adjacent distinct stages inside a cascade produces a strictly positive drift increment:
- \begin{equation}
- \label{eq:math-swap-variational-derivative}
- R_{w_1 \mathbin{+\!+} [0, 1] \mathbin{+\!+} w_2} - R_{w_1 \mathbin{+\!+} [1, 0] \mathbin{+\!+} w_2}
- \;\equiv\;
- P_{\mathrm{tot}}(L(w_1))\,Q_{\mathrm{tot}}(L(w_2)) \;\ge\; 1.
- \end{equation}
-\item \textbf{Dual Odd-Core Drift Conservation and Boundary Fixed-Point Reflection:}
- for a list of odd-core macro-stages, the forward drift and dual upper defect satisfy the conservation law:
- \begin{equation}
- \label{eq:math-dual-core-drift-conservation}
- D_L + E_L \;\equiv\; (U_L - Q_L)\,q_0,
- \end{equation}
- while along any closed cycle and for the boundary fixed points of the purely odd and purely even regimes we have:
+ элементарная транспозиция двух соседних разноимённых ступеней внутри каскада имеет строго положительное приращение дрейфа:
+ \useformulashort{math-swap-variational-derivative}
+\item \textbf{Сохранение двойственного дрейфа нечётного ядра и отражение граничных неподвижных точек:}
+ для списка макроступеней нечётного ядра прямой дрейф и двойственный верхний дефект удовлетворяют закону сохранения:
+ \useformulashort{math-dual-core-drift-conservation}
+ а на любом замкнутом цикле и для граничных неподвижных точек чисто нечётного и чисто чётного режимов выполняются соотношения:
  \[
  (U_L - P_L)\,D_L \;=\; (P_L - Q_L)\,E_L, \qquad
  Q_L \;<\; P_L \;\le\; U_L, \qquad
@@ -80,49 +62,36 @@ the following unconditional laws hold:
 
 \begin{proof}
 \leanok
-Relations~\eqref{eq:math-multiscrew-pq-hom}--\eqref{eq:math-multiscrew-c-hom} follow from the associativity of upper-triangular matrix multiplication in~\gls{symb:M2Z}. Two-sided bound~\eqref{eq:math-binary-word-extremal-envelope} is proved by induction on the length of the binary word, and increment formula~\eqref{eq:math-swap-variational-derivative} follows by inserting the commutator between the matrices of the left and right subwords.
+Соотношения~\eqref{eq:math-multiscrew-pq-hom}--\eqref{eq:math-multiscrew-c-hom} следуют из ассоциативности умножения верхнетреугольных матриц в кольце~\gls{symb:M2Z}. Двусторонняя вилка~\eqref{eq:math-binary-word-extremal-envelope} доказывается индукцией по длине бинарного слова, а формула приращения~\eqref{eq:math-swap-variational-derivative} следует из подстановки коммутатора между матрицами левого и правого подслов.
 \end{proof}
 
-\section{Euclidean Inner Product of Counter-Waves, Three-Way Cascade Dichotomy, and Model Independence}
+\section{Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей}
 
-\begin{theorem}[Counter-Wave Superposition, Three-Way Cascade Dichotomy, and Model Independence]
+\begin{theorem}[Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей]
 \label{thm:math-counterwave-dichotomy-and-independence}
 \lean{ocean_true_vector_superposition_norm_imbalance_and_mainamount_cancellation, counterwave_cascade_orthogonality_dichotomy_and_independence_models}
 \uses{thm:math-pade-tower-cubic-compression, thm:math-multiscrew-cascade-extremal-envelope}
 \leanok
-For any finite ensemble of two-dimensional wave modes with total base vector, total radial-derivative vector, and forward and counter-propagating wave vectors at integer displacement:
+Для произвольного конечного ансамбля двумерных волновых мод с суммарным базовым вектором, суммарным вектором радиальной производной и векторами прямой и встречной волн при целочисленном сдвиге:
 \[
  \mathbf{C}_\Sigma \;=\; \sum_{k=1}^N \mathbf{c}_k \;=\; (C_\Sigma, S_\Sigma)^{\mathsf{T}}, \qquad
  \mathbf{A}_\Sigma \;=\; \sum_{k=1}^N \mathbf{a}_k \;=\; (A_\Sigma, B_\Sigma)^{\mathsf{T}}, \qquad
  \mathbf{W}_\pm(\delta) \;=\; \mathbf{C}_\Sigma \pm \delta\,\mathbf{A}_\Sigma,
 \]
-the following properties hold:
+выполняются следующие свойства:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Cancellation of the Even Gram Matrix Part and Extraction of the Euclidean Inner Product:}
- the squared Euclidean norms of the forward and counter-propagating waves satisfy the parallelogram and polarization identities:
- \begin{align}
- U_{\mathrm{vec}}(\delta) + V_{\mathrm{vec}}(\delta) &\equiv 2\,\mathrm{MainAmount}_{\mathrm{vec}}(\delta)
- \;=\; 2\,\Bigl(\|\mathbf{C}_\Sigma\|_2^2 + \delta^2\|\mathbf{A}_\Sigma\|_2^2\Bigr), \label{eq:math-vec-ocean-sum} \\
- U_{\mathrm{vec}}(\delta) - V_{\mathrm{vec}}(\delta) &\equiv 4\,\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta
- \;=\; 4\,\bigl(C_\Sigma A_\Sigma + S_\Sigma B_\Sigma\bigr)\,\delta. \label{eq:math-vec-ocean-diff}
- \end{align}
-\item \textbf{Three-Way Dichotomy of a Multi-Stage Matrix Cascade:}
- after passing the vector of squared norms through the matrix Pad\'e tower of Chapter~\ref{ch:math-pade-sl2-towers}, the difference of output components satisfies by~\eqref{eq:math-pade-diff-factor}:
- \begin{equation}
- \label{eq:math-cascade-diff-trichotomy}
- P_R - Q_R \;=\; \mathbf{e}_-^{\mathsf{T}} T_R \begin{pmatrix} U_{\mathrm{vec}}(\delta) \\ V_{\mathrm{vec}}(\delta) \end{pmatrix} \;\equiv\; 4\,\Pi_-(R)\,\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta,
- \end{equation}
- and for positive output components the vanishing of the destructive-interference quadratic form is equivalent to the three-way dichotomy:
- \begin{equation}
- \label{eq:math-counterwave-zero-iff-trichotomy}
- I_q\bigl(P_R,\, Q_R,\, \mathcal{C}_q(\Delta\varphi)\bigr) = 0
- \;\Longleftrightarrow\;
- \Bigl(\Pi_-(R) = 0 \;\lor\; \langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 0 \;\lor\; \delta = 0\Bigr)
- \;\land\; \operatorname{pauliPhaseDistNat}(q, \Delta\varphi) = 0.
- \end{equation}
-\item \textbf{Two Constructive Models and Model-Theoretic Independence of the Zero-Shift Condition:}
+\item \textbf{Сокращение чётной части матрицы Грама и выделение евклидова скалярного произведения:}
+ квадраты евклидовых норм прямой и встречной волн удовлетворяют тождеству параллелограмма и поляризационному тождеству:
+ \useformulashort{math-vec-ocean-sum}
+\useformulashort{math-vec-ocean-diff}
+\item \textbf{Тройная дихотомия многоэтажного матричного каскада:}
+ после прохождения вектора квадратов норм прямой и встречной волн через матричную башню Паде Главы~\ref{ch:math-pade-sl2-towers} разность выходных компонент по формуле~\eqref{eq:math-pade-diff-factor} равна:
+ \useformulashort{math-cascade-diff-trichotomy}
+ а при положительных выходных компонентах обращение в нуль квадратичной формы деструктивной интерференции эквивалентно тройной дихотомии:
+ \useformulashort{math-counterwave-zero-iff-trichotomy}
+\item \textbf{Две конструктивные модели и модельно-теоретическая независимость условия нулевого сдвига:}
  \begin{itemize}[noitemsep]
- \item \textbf{Model~1 (collinear model):} the base vector and derivative vector are collinear with unit inner product, so for any non-degenerate cascade eigenvalue the equality of output components is equivalent to zero shift:
+ \item \textbf{Модель~1 (коллинеарная модель):} базовый вектор и вектор производной коллинеарны, их скалярное произведение равно единице, поэтому при невырожденном множителе каскада равенство выходных компонент эквивалентно нулевому сдвигу:
  \[
  \mathbf{C}_\Sigma \;=\; (1, 0)^{\mathsf{T}}, \qquad
  \mathbf{A}_\Sigma \;=\; (1, 0)^{\mathsf{T}}, \qquad
@@ -130,7 +99,7 @@ the following properties hold:
  \quad\Longrightarrow\quad
  (P_R = Q_R \iff \delta = 0);
  \]
- \item \textbf{Model~2 (orthogonal model):} the base vector and derivative vector are mutually orthogonal with zero inner product, so at nonzero unit shift the squared norms of the forward and counter-propagating waves coincide and annihilate the interference quadratic form:
+ \item \textbf{Модель~2 (ортогональная модель):} базовый вектор и вектор производной взаимно ортогональны, их скалярное произведение равно нулю, поэтому при ненулевом единичном сдвиге квадраты норм прямой и встречной волн совпадают и обращают квадратичную форму интерференции в нуль:
  \[
  \mathbf{C}_\Sigma \;=\; (1, 1)^{\mathsf{T}}, \qquad
  \mathbf{A}_\Sigma \;=\; (-1, 1)^{\mathsf{T}}, \qquad
@@ -138,67 +107,52 @@ the following properties hold:
  \delta \;=\; 1 \;\ne\; 0 \quad\Longrightarrow\quad P_R \;=\; Q_R.
  \]
  \end{itemize}
- Consequently, the vanishing of the shift is model-theoretically independent of the counter-wave symmetry and matrix cascade axioms alone without an additional analytic non-orthogonality condition on the total vectors.
+ Следовательно, обращение сдвига в нуль модельно-теоретически независимо от аксиом встречно-волновой симметрии и матричного каскада без дополнительного аналитического условия неортогональности суммарных векторов.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \leanok
-Identities~\eqref{eq:math-vec-ocean-sum}--\eqref{eq:math-counterwave-zero-iff-trichotomy} and the properties of the two models follow from the bilinear expansion of the squared Euclidean norm:
+Тождества~\eqref{eq:math-vec-ocean-sum}--\eqref{eq:math-counterwave-zero-iff-trichotomy} и свойства двух моделей следуют из билинейного разложения квадрата евклидовой нормы:
 \[
  \|\mathbf{C}_\Sigma \pm \delta\mathbf{A}_\Sigma\|_2^2 \;=\; \|\mathbf{C}_\Sigma\|_2^2 \pm 2\delta\langle \mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle + \delta^2\|\mathbf{A}_\Sigma\|_2^2
 \]
-and the spectral decomposition of the Pad\'e tower matrix~\eqref{eq:math-pade-diff-factor}.
+и спектрального разложения матрицы башни Паде~\eqref{eq:math-pade-diff-factor}.
 \end{proof}
 
-\section{Constructive \gls{symb:auto:R} and \gls{symb:auto:C}, Bijection with \gls{symb:S1C}, and Mal'cev's Theorem}
+\section{Конструктивное построение полей \gls{symb:auto:R} и \gls{symb:auto:C}, биекция с окружностью \gls{symb:S1C} и теорема Мальцева}
 
-\begin{theorem}[Stern--Brocot Construction of \gls{symb:auto:R} and \gls{symb:auto:C} and Mal'cev's Theorem]
+\begin{theorem}[Построение полей \gls{symb:auto:R} и \gls{symb:auto:C} через дерево Штерна--Броко и теорема Мальцева]
 \label{thm:math-constructive-reals-s1-malcev-limit}
 \lean{thm17_model_theoretic_termination_kernel_annihilation_and_godel_tarski_oracle_necessity, thm41_constructive_projective_real_intervals_stern_brocot_and_s1_isomorphism}
 \uses{thm:math-wronskian-weierstrass-quadratures, thm:math-counterwave-dichotomy-and-independence}
 \leanok
-The fields~\gls{symb:Qfield}, \gls{symb:auto:R}, and~\gls{symb:auto:C} (including the unit circle~\gls{symb:S1C}) are constructed completely constructively as the projective limit of nested rational intervals and the countable carrier tower. By Mal'cev's quotient-algebra isomorphism theorem modulo the homomorphism kernel~\gls{symb:kerPi} and the coincidence of first-order elementary theories, Occam's razor eliminates any need for separate artificial families --- the constructed objects are isomorphic to the standard fields~\gls{symb:Qfield}, \gls{symb:auto:R}, and~\gls{symb:auto:C}:
+Поля~\gls{symb:Qfield}, \gls{symb:auto:R} и~\gls{symb:auto:C} (включая единичную окружность~\gls{symb:S1C}) строятся полностью конструктивно как проективный предел вложенных рациональных интервалов и счётной башни носителей. В силу теоремы Мальцева об изоморфизме фактор-системы по ядру гомоморфизма~\gls{symb:kerPi} и совпадения элементарной теории первого порядка, по бритве Оккама не требуется вводить никаких отдельных искусственных семейств --- построенные объекты изоморфны классическим полям~\gls{symb:Qfield}, \gls{symb:auto:R} и~\gls{symb:auto:C}:
 \begin{enumerate}[label=\textbf{(\arabic*)},leftmargin=*]
-\item \textbf{Constructive Representation of Real Numbers in~\gls{symb:auto:R} via the Stern--Brocot Tree and~\gls{symb:SL2Z} Action:}
- each rational interval is represented by its endpoint matrix in~\gls{symb:M2Z} with nonnegative determinant:
+\item \textbf{Конструктивное представление чисел из~\gls{symb:auto:R} через дерево Штерна--Броко и действие группы~\gls{symb:SL2Z}:}
+ каждый рациональный интервал задаётся матрицей концов в кольце~\gls{symb:M2Z} с неотрицательным определителем:
  \[
  I \;=\; \left[\frac{p_L}{q_L},\; \frac{p_R}{q_R}\right], \qquad
  \Delta(p_L, q_L, p_R, q_R) \;:=\; \det\begin{pmatrix} p_R & p_L \\ q_R & q_L \end{pmatrix} \;=\; p_R q_L - p_L q_R \;\ge\; 0.
  \]
- Subdividing the interval by the Stern--Brocot mediant identically preserves the determinant of both child intervals:
- \begin{equation}
- \label{eq:math-stern-brocot-wronskian}
- \Delta(p_L, q_L, p_M, q_M) \;=\; \Delta(p_M, q_M, p_R, q_R) \;\equiv\; \Delta(p_L, q_L, p_R, q_R),
- \end{equation}
- and under the action of any integer refinement matrix in~\gls{symb:M2Z} the interval determinant multiplies by the matrix determinant:
- \begin{equation}
- \label{eq:math-sl2-interval-wronskian}
- \Delta(p_L', q_L', p_R', q_R') \;\equiv\; (\det A)\,\Delta(p_L, q_L, p_R, q_R).
- \end{equation}
-\item \textbf{Bijective Stereographic Isomorphism between the Diamond of~\gls{symb:Z4Q} and the Unit Circle~\gls{symb:S1C}:}
- for any rotator vector on the first quadrant of the~\gls{symb:L1}-diamond, the Weierstrass parameterization~\eqref{eq:math-weierstrass-circle} lies on the unit circle~\gls{symb:S1C} and is bijectively inverted without square roots by the linear matrix system:
- \begin{equation}
- \label{eq:math-weierstrass-bijection-inverse}
- \begin{pmatrix} Q^2 + X \\ Q^2 - X \end{pmatrix} \;\equiv\; 2\,Q \begin{pmatrix} C \\ S \end{pmatrix}.
- \end{equation}
-\item \textbf{Mal'cev's Quotient-Algebra Theorem and Elementary Equivalence:}
- for any countable projective carrier tower, the composite projection onto the base carrier preserves all compatible observables, and for any surjective homomorphism of algebraic systems with a section, the quotient modulo the kernel congruence~\gls{symb:kerPi} is isomorphic to the base carrier and their first-order elementary theories coincide identically:
- \begin{equation}
- \label{eq:math-malcev-elementary-equivalence}
- \forall\,\phi \in \mathrm{Formula}, \qquad
- \Bigl(\forall\,y \in M_{\mathrm{ext}},\ M_{\mathrm{ext}}, y \models \phi\Bigr)
- \;\Longleftrightarrow\;
- \Bigl(\forall\,m \in M_{\mathrm{base}},\ M_{\mathrm{base}}, m \models \phi\Bigr).
- \end{equation}
+ Деление интервала медиантой в дереве Штерна--Броко тождественно сохраняет определитель обоих дочерних интервалов:
+ \useformulashort{math-stern-brocot-wronskian}
+ а под действием любой целочисленной матрицы уточнения из~\gls{symb:M2Z} определитель интервала умножается на определитель матрицы:
+ \useformulashort{math-sl2-interval-wronskian}
+\item \textbf{Биективный стереографический изоморфизм алмаза кольца~\gls{symb:Z4Q} и единичной окружности~\gls{symb:S1C}:}
+ для любого вектора ротатора на первом квадранте алмаза нормы~\gls{symb:L1} параметризация Вейерштрасса~\eqref{eq:math-weierstrass-circle} лежит на единичной окружности~\gls{symb:S1C} и биективно обращается без извлечения квадратных корней по линейной матричной системе:
+ \useformulashort{math-weierstrass-bijection-inverse}
+\item \textbf{Теорема Мальцева о фактор-системе и совпадение элементарной теории:}
+ для любой счётной проективной башни носителей сквозная проекция на базовый носитель сохраняет все согласованные наблюдаемые, а для любого сюръективного гомоморфизма алгебраических систем с сечением фактор по конгруэнции ядра~\gls{symb:kerPi} изоморфен базовому носителю, и их элементарные теории первого порядка тождественно совпадают:
+ \useformulashort{math-malcev-elementary-equivalence}
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \leanok
-Identities~\eqref{eq:math-stern-brocot-wronskian}--\eqref{eq:math-weierstrass-bijection-inverse} follow from the multiplicativity of matrix determinants in~\gls{symb:M2Z}:
+Тождества~\eqref{eq:math-stern-brocot-wronskian}--\eqref{eq:math-weierstrass-bijection-inverse} следуют из мультипликативности определителя матриц в кольце~\gls{symb:M2Z}:
 \[
  \det(AB) \;=\; (\det A)(\det B),
 \]
-while equivalence~\eqref{eq:math-malcev-elementary-equivalence} follows from the right-inverse section of the homomorphism.
+а эквивалентность элементарных теорий~\eqref{eq:math-malcev-elementary-equivalence} следует из существования правого обратного сечения гомоморфизма.
 \end{proof}

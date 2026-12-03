@@ -1,0 +1,322 @@
+% Тематическая группа формул: Глава 2. Естественная система единиц, затравочное состояние и полевой Гамильтониан
+\setformulasection{g02-units}{g02-000}{Глава 2. Естественная система единиц, затравочное состояние и полевой Гамильтониан}
+
+\newformulaentry{mono-holonomy-polar-split}{g02-001}{Устранение декартовой деградации~\gls{symb:Z4} и ортогональное расщепление голономии в полярном регистре}{
+  i\,(\partial_t z_c)\,z_c^* \;=\; \underbrace{-\mu^2\,\partial_t\varphi_c}_{\text{чётный канал фазы }\mathcal{C}_3} \;+\; i\,\underbrace{\frac{1}{2}\,\partial_t(\mu^2)}_{\text{нечётный канал потока }\mathcal{S}_3} \;=\; -\gamma\Bigl(\bigl(\mathcal{Z}_{\mathrm{real},c} - |O_2(3)|\,Q_\square\,\mu^2\bigr) + i\,\mathcal{Z}_{\mathrm{imag},c}\Bigr).
+}{
+}
+
+\newformulaentry{mono-two-speeds-decoupling}{g02-002}{Отвязка времени от макроскопической скорости света~\gls{symb:clight} и отношение двух скоростей на кубооктаэдре~\gls{symb:O2_3}}{
+  c_0 \;=\; \frac{dh}{dt} \;=\; 1, \qquad
+ \kappa_{\mathrm{geom}} \;=\; \frac{R_{\mathrm{in}}(O_2)}{R_{\mathrm{out}}(O_2)} \;=\; \frac{1}{\sqrt{d-1}} \;=\; \frac{1}{\sqrt{2}}, \qquad
+ c \;=\; \kappa_{\mathrm{geom}}\,c_0 \;=\; \frac{c_0}{\sqrt{2}}.
+}{
+  \whereitem{\gls{symb:c0}}{первичная тактовая скорость сигнала вдоль диагонального ребра кубооктаэдра}{1, шаг/такт}
+ \whereitem{\gls{symb:kgeom}}{отношение радиуса вписанной сферы кубооктаэдра к длине ребра}{1, безразм.}
+ \whereitem{\gls{symb:clight}}{макроскопическая фазовая скорость сферического фронта вдоль координатных осей}{1, шаг/такт}
+}
+
+\newformulaentry{mono-planck-tick-shortening}{g02-003}{Отвязка времени от макроскопической скорости света~\gls{symb:clight} и отношение двух скоростей на кубооктаэдре~\gls{symb:O2_3}}{
+  dh \;=\; \ell_P \qquad\Longrightarrow\qquad
+ h_T \;=\; \frac{\ell_P}{c_0} \;=\; \kappa_{\mathrm{geom}}\,t_P \;=\; \frac{t_P}{\sqrt{2}}, \qquad
+ c_0 \;=\; \sqrt{2}\,c.
+}{
+}
+
+\newformulaentry{mono-natural-scale-ladder}{g02-004}{Единая механическая лестница Ландау на ячейке и физическая природа массы покоя без внешнего поля Хиггса}{
+  p_0 = \frac{s_0}{dh} = \frac{1}{2}, \qquad
+ E_0 = \frac{s_0}{dt} = p_0\,c_0 = \frac{1}{2}, \qquad
+ L_0 = p_0\,dh = s_0 = \frac{1}{2},
+}{
+}
+
+\newformulaentry{mono-natural-scale-mass-force}{g02-005}{Единая механическая лестница Ландау на ячейке и физическая природа массы покоя без внешнего поля Хиггса}{
+  g_M = \frac{c_0}{2\,dt} = \frac{1}{2}, \qquad
+ F_0 = \frac{p_0}{dt} = \frac{s_0}{dh\cdot dt} = \frac{1}{2}, \qquad
+ m_{\mathrm{arg}} = \frac{E_0}{c^2} = \frac{2 E_0}{c_0^2} = \frac{2 s_0\,dt}{dh^2} = 1,
+}{
+}
+
+\newformulaentry{mono-landau-ladder-identities}{g02-006}{Единая механическая лестница Ландау на ячейке и физическая природа массы покоя без внешнего поля Хиггса}{
+  E_0 = p_0\,c_0 \;=\; F_0\,dh \;=\; \frac{L_0}{dt}, \qquad
+ F_0 \;=\; m_{\mathrm{arg}}\,g_M.
+}{
+  \whereitem{\gls{symb:s0}}{первичный квант действия на одну ячейку и один такт}{Дж·с}
+ \whereitem{\gls{symb:p0}}{первичный импульсный квант лестницы}{кг·м/с}
+ \whereitem{\gls{symb:E0}}{первичный энергетический квант лестницы}{Дж}
+ \whereitem{\gls{symb:F0}}{первичный силовой квант лестницы}{Н}
+}
+
+\newformulaentry{mono-voronoi-planck-density-closure}{g02-007}{Единая механическая лестница Ландау на ячейке и физическая природа массы покоя без внешнего поля Хиггса}{
+  m_{\mathrm{arg}} \;=\; \kappa_{\mathrm{geom}}\,m_P \;=\; \frac{m_P}{\sqrt{2}}, \qquad
+ \mathrm{d}V_{\mathrm{Vor}} \;=\; \kappa_{\mathrm{geom}}\,\ell_P^3 \;=\; \frac{\ell_P^3}{\sqrt{2}}
+ \qquad\Longrightarrow\qquad
+ \rho_{\mathrm{cell}} \;=\; \frac{m_{\mathrm{arg}}}{\mathrm{d}V_{\mathrm{Vor}}} \;=\; \frac{m_P}{\ell_P^3}.
+}{
+}
+
+\newformulaentry{mono-si-residue-4pi}{g02-008}{Алгебраическое определение секунды без эталона цезия и гравитационной постоянной и проектор перевода в систему СИ~\gls{symb:piMSI}}{
+  r_{\mathcal{M}} = \frac{\Delta\varphi_{\mathrm{disc}}(3)}{\phaseRingCount(3)} \;=\; \frac{41}{512} \;\approx\; \frac{1}{4\pi},
+}{
+}
+
+\newformulaentry{mono-si-bohr-rydberg}{g02-009}{Алгебраическое определение секунды без эталона цезия и гравитационной постоянной и проектор перевода в систему СИ~\gls{symb:piMSI}}{
+  a_0 = \frac{\hbar}{m_e\,c\,\alpha_{\mathrm{fs}}} \;\approx\; 0{,}529177\times 10^{-10}\text{ м}, \qquad
+ \mathrm{BE}_{\mathrm{H}} \;=\; \frac{1}{2}\alpha_{\mathrm{fs}}^2 m_e c^2 \;\approx\; 13{,}6057\text{ эВ}.
+}{
+}
+
+\newformulaentry{mono-si-wavelength-bridge}{g02-010}{Алгебраическое определение секунды без эталона цезия и гравитационной постоянной и проектор перевода в систему СИ~\gls{symb:piMSI}}{
+  \lambda_{\mathrm{SI}}(\widehat{\Lambda}) \;=\; 2\pi\,\bar{\lambda} \;=\; \widehat{\Lambda}\cdot\bigl(2\pi\,a_0\,\alpha_{\mathrm{fs}}^{-1}\bigr),
+ \qquad
+ 2\pi\,a_0\,\alpha_{\mathrm{fs}}^{-1} \;=\; \frac{1}{2 R_\infty} \;\approx\; 45{,}56335\text{ нм}.
+}{
+}
+
+\newformulaentry{mono-algebraic-second-ticks}{g02-011}{Алгебраическое определение секунды без эталона цезия и гравитационной постоянной и проектор перевода в систему СИ~\gls{symb:piMSI}}{
+  \mathcal{N}_{\mathrm{sec}}(3) \;=\; \frac{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)}{|O_2(3)| + d_{\mathrm{out}}(E)}\,\phaseRingCount(3)^{d_{\mathrm{in}}(\square)^2} \;=\; \frac{20}{17}\cdot 512^{16} \;=\; \frac{20}{17}\cdot 2^{144} \;\approx\; 2{,}6236\times 10^{43}\text{ тактов/с},
+}{
+}
+
+\newformulaentry{mono-field-state-tuple}{g02-012}{Устройство фазового затвора и затравочное состояние \gls{symb:IV3}}{
+  \Psi^{(t)}(\mathbf{x}) \;=\; \Bigl(\mu(\mathbf{x}),\ \varphi_0^{(t)}(\mathbf{x}),\ \varphi_1^{(t)}(\mathbf{x}),\ \varphi_0^{(t-1)}(\mathbf{x}),\ \varphi_1^{(t-1)}(\mathbf{x})\Bigr).
+}{
+}
+
+\newformulaentry{mono-iv263-inball}{g02-013}{Начальное затравочное поле~\gls{symb:IV3} в состоянии покоя}{
+  \mathrm{inBall}(\mathbf{x}) = \mathbf{1}_{\{z^2 + y^2 + x^2 \le 36\}} \in \{0, 1\},
+}{
+}
+
+\newformulaentry{mono-iv263-mu}{g02-014}{Начальное затравочное поле~\gls{symb:IV3} в состоянии покоя}{
+  \mu(\mathbf{x}) = \mu_{\mathrm{vac}}(3) + |O_2(3)|\,\mathrm{inBall}(\mathbf{x}) \;=\; 1 + 12\,\mathrm{inBall}(\mathbf{x}) \in \{1, 13\},
+}{
+}
+
+\newformulaentry{mono-iv263-bg}{g02-015}{Начальное затравочное поле~\gls{symb:IV3} в состоянии покоя}{
+  \varphi_{\mathrm{bg}}(x) = \Bigl(\bigl((x + 12) \bmod 13\bigr) \times 41\Bigr) \bmod 512,
+}{
+}
+
+\newformulaentry{mono-iv263-oct}{g02-016}{Начальное затравочное поле~\gls{symb:IV3} в состоянии покоя}{
+  \mathrm{oct}(\mathbf{x}) = 4\,\mathbf{1}_{\{z \ge 0\}} + 2\,\mathbf{1}_{\{y \ge 0\}} + \mathbf{1}_{\{x \ge 0\}} \in \{0, \dots, 7\},
+}{
+}
+
+\newformulaentry{mono-iv263-bits}{g02-017}{Начальное затравочное поле~\gls{symb:IV3} в состоянии покоя}{
+  b_0(\mathbf{x}) = \bigl\lfloor 7 / 2^{\mathrm{oct}(\mathbf{x})} \bigr\rfloor \bmod 2, \qquad
+ b_1(\mathbf{x}) \;=\; \bigl\lfloor 7 / 2^{\mathrm{oct}(\mathbf{x}) \oplus 3} \bigr\rfloor \bmod 2,
+}{
+}
+
+\newformulaentry{mono-iv263-phi0}{g02-018}{Начальное затравочное поле~\gls{symb:IV3} в состоянии покоя}{
+  \varphi_c^{(0)}(\mathbf{x}) = \bigl(\varphi_{\mathrm{bg}}(x) + 3 \times 41\,\mathrm{inBall}(\mathbf{x})\,b_c(\mathbf{x})\bigr) \bmod 512 \qquad (c \in \{0, 1\}).
+}{
+}
+
+\newformulaentry{mono-field-summu}{g02-019}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  \Sigma_\mu(\mathbf{x}) = \mathbf{1}_{12}^{\mathsf{T}}\boldsymbol{\mu}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-field-zr}{g02-020}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) = \mu(\mathbf{x})\,\boldsymbol{\mu}(\mathbf{x})^{\mathsf{T}}\boldsymbol{\mathcal{C}}_{3,c}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-field-zi}{g02-021}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) = \mu(\mathbf{x})\,\boldsymbol{\mu}(\mathbf{x})^{\mathsf{T}}\boldsymbol{\mathcal{S}}_{3,c}(\mathbf{x}).
+}{
+}
+
+\newformulaentry{mono-field-deficit}{g02-022}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  \delta\mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) = 128\,\mu(\mathbf{x})\,\Sigma_\mu(\mathbf{x}) - \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-field-zdrive}{g02-023}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  z_{\mathrm{drive},c}(\mathbf{x}) = \mathcal{Z}_{\mathrm{imag},c}(\mathbf{x}) + \mathrm{sgn}\bigl(\mathcal{Z}_{\mathrm{imag},c}(\mathbf{x})\bigr)\,\delta\mathcal{Z}_{\mathrm{real},c}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-field-draw}{g02-024}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  D_{\mathrm{raw},c}(\mathbf{x}) = \mathcal{Z}_{\mathrm{real},c}(\mathbf{x}) + 128\,\mu(\mathbf{x})^2 + 8\,192,
+}{
+}
+
+\newformulaentry{mono-field-dguard}{g02-025}{Операторы чётной и нечётной голономии оболочки~\gls{symb:O2_3} и защищённого фазового импеданса ворот}{
+  D_c(\mathbf{x}) = \mathbf{1}_{\{D_{\mathrm{raw},c}(\mathbf{x}) \ge 1\}}\,D_{\mathrm{raw},c}(\mathbf{x}) + \mathbf{1}_{\{D_{\mathrm{raw},c}(\mathbf{x}) \le 0\}}\,8\,192.
+}{
+}
+
+\newformulaentry{mono-field-phiraw}{g02-026}{Целочисленное деление с округлением вниз, мёртвая зона затвора~\gls{symb:dphiDisc} и шаг Верле~\gls{symb:G3}}{
+  \Phi_{\mathrm{raw},c}(\mathbf{x}) = \mathrm{wrap}_{512}\!\left(\left\lfloor \frac{64\,z_{\mathrm{drive},c}(\mathbf{x})}{D_c(\mathbf{x})} \right\rfloor\right),
+}{
+}
+
+\newformulaentry{mono-field-philane}{g02-027}{Целочисленное деление с округлением вниз, мёртвая зона затвора~\gls{symb:dphiDisc} и шаг Верле~\gls{symb:G3}}{
+  \Phi_{\mathrm{lane},c}(\mathbf{x}) = \mathbf{1}_{\{|\Phi_{\mathrm{raw},c}(\mathbf{x})| \ge 41\}}\,\Phi_{\mathrm{raw},c}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-field-phifield}{g02-028}{Целочисленное деление с округлением вниз, мёртвая зона затвора~\gls{symb:dphiDisc} и шаг Верле~\gls{symb:G3}}{
+  \Phi_{\mathrm{field}}(\mathbf{x}) = \mathbf{1}_{\{|\Phi_{\mathrm{lane},1}| > |\Phi_{\mathrm{lane},0}|\}}\,\Phi_{\mathrm{lane},1}(\mathbf{x}) + \mathbf{1}_{\{|\Phi_{\mathrm{lane},1}| \le |\Phi_{\mathrm{lane},0}|\}}\,\Phi_{\mathrm{lane},0}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-field-step-g3}{g02-029}{Целочисленное деление с округлением вниз, мёртвая зона затвора~\gls{symb:dphiDisc} и шаг Верле~\gls{symb:G3}}{
+  \varphi_c^{(t+1)}(\mathbf{x}) = \bigl(2\varphi_c^{(t)}(\mathbf{x}) - \varphi_c^{(t-1)}(\mathbf{x}) + \Phi_{\mathrm{field}}^{(t)}(\mathbf{x})\bigr) \bmod 512.
+}{
+}
+
+\newformulaentry{mono-iv263-seed-def}{g02-030}{Единственное девятибитное затравочное число Каталана~\gls{symb:IV3} на нулевом такте}{
+  \mathrm{IV}(3) \;=\; \Phi_{\mathrm{Pauli}}(3) + |{\triangle}(3)| - \mu_{\mathrm{vac}}(3) \;=\; 256 + 8 - 1 \;=\; 263,
+}{
+  \whereitem{\gls{symb:IV3}}{затравочное простое число Каталана}{1, безразм.}
+ \whereitem{\gls{symb:PhiPauli}}{полупериодный противофазный потолок Паули}{1, шаг фазы}
+ \whereitem{\gls{symb:muVac}}{неделимый вакуумный квант амплитуды}{1, безразм.}
+}
+
+\newformulaentry{mono-domain-wall-chiral}{g02-031}{Тишина внутри октантов, киральный храповик доменной стенки на нулевом такте и три теоремы абляции}{
+  \Phi_{\mathrm{field}}^{(0)}(0, 2, 2) + \Phi_{\mathrm{field}}^{(0)}(-1, 2, 2) \;=\; 76 + (-77) \;=\; -1 \;\ne\; 0.
+}{
+}
+
+\newformulaentry{mono-first-vortex-t01}{g02-032}{Первое рождение вихревого плакета~\gls{symb:K3} на втором такте, перепись 86 вихревых плакетов, бариогенезис~\gls{symb:etaB} и первичный нуклеосинтез~\gls{symb:Yp}}{
+  w_{xy}^{(0)}(-1,-1,0) = 0, \qquad
+ w_{xy}^{(1)}(-1,-1,0) \;=\; 0,
+}{
+}
+
+\newformulaentry{mono-first-vortex-t2}{g02-033}{Первое рождение вихревого плакета~\gls{symb:K3} на втором такте, перепись 86 вихревых плакетов, бариогенезис~\gls{symb:etaB} и первичный нуклеосинтез~\gls{symb:Yp}}{
+  w_{xy}^{(2)}(-1,-1,0) = +1, \qquad
+ \mathcal{B}_{xy}^{(2)}(-1,-1,0) \;=\; 512.
+}{
+}
+
+\newformulaentry{mono-t2-86-plaquettes}{g02-034}{Первое рождение вихревого плакета~\gls{symb:K3} на втором такте, перепись 86 вихревых плакетов, бариогенезис~\gls{symb:etaB} и первичный нуклеосинтез~\gls{symb:Yp}}{
+  N_{\mathrm{vortex}}^{(t=2)}(3) \;=\; 26 + 26 + 34 \;=\; 86 \;=\; |\square(3)|\,N_\varphi(3) + |{\triangle}(3)| \;=\; Z(\mathrm{Rn}).
+}{
+}
+
+\newformulaentry{mono-eta-b}{g02-035}{Первое рождение вихревого плакета~\gls{symb:K3} на втором такте, перепись 86 вихревых плакетов, бариогенезис~\gls{symb:etaB} и первичный нуклеосинтез~\gls{symb:Yp}}{
+  \eta_B = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \;\approx\; 6{,}12\times 10^{-10},
+}{
+}
+
+\newformulaentry{mono-bbn-div}{g02-036}{Первое рождение вихревого плакета~\gls{symb:K3} на втором такте, перепись 86 вихревых плакетов, бариогенезис~\gls{symb:etaB} и первичный нуклеосинтез~\gls{symb:Yp}}{
+  208 = 4 \times 45 + 28,
+}{
+}
+
+\newformulaentry{mono-eta-b-bbn-yp}{g02-037}{Первое рождение вихревого плакета~\gls{symb:K3} на втором такте, перепись 86 вихревых плакетов, бариогенезис~\gls{symb:etaB} и первичный нуклеосинтез~\gls{symb:Yp}}{
+  Y_p = \frac{45}{208 - 26} \;=\; \frac{45}{182} \;\approx\; 0{,}24725.
+}{
+  \whereitem{\gls{symb:etaB}}{барионная асимметрия (отношение числа барионов к числу фотонов)}{1, безразм.}
+ \whereitem{\gls{symb:auto:alphaFs}}{постоянная тонкой структуры}{1, безразм.}
+ \whereitem{\gls{symb:Yp}}{первичная массовая доля гелия-4}{1, безразм.}
+}
+
+\newformulaentry{mono-euler-curve-k}{g02-038}{Разложение Хегора и структурные пороги трёхмерного носителя}{
+  \chi(\mathcal{C}_k) \;=\; 2 - 2g(k) \;=\; 2 - (k - 1)(k - 2) \;\equiv\; k(3 - k),
+}{
+}
+
+\newformulaentry{mono-heegaard-s3-splitting}{g02-039}{Разложение Хегора и структурные пороги трёхмерного носителя}{
+  S^3 \;=\; \mathcal{C}_{13}^{(+)} \cup_{O_2(3)} \mathcal{C}_{13}^{(-)}, \qquad
+ \chi(S^3) \;=\; \chi\bigl(\mathcal{C}_{13}^{(+)}\bigr) + \chi\bigl(\mathcal{C}_{13}^{(-)}\bigr) - \chi\bigl(O_2(3)\bigr) \;=\; 1 + 1 - 2 \;=\; 0.
+}{
+  \whereitem{\gls{symb:S3sphere}}{трёхмерная односвязная сфера}{1, безразм.}
+ \whereitem{\gls{symb:C13}}{тринадцатиузловой кликовый комплекс причинного ядра}{1, безразм.}
+ \whereitem{\gls{symb:O2_3}}{двенадцативершинная оболочка кубооктаэдра}{1, безразм.}
+}
+
+\newformulaentry{mono-field-temporal-kinetic}{g02-040}{Полевой Лагранжиан \gls{symb:Lworld}, Гамильтониан \gls{symb:Hworld} и действие Верле}{
+  \mathcal{T}_{\mathrm{time},c}(\Psi)(\mathbf{x}) := M(\mathbf{x})^2\,\Bigl(128 - \mathcal{C}_3\bigl((P_c(\mathbf{x}) - Q_c(\mathbf{x})) \bmod 512\bigr)\Bigr),
+}{
+}
+
+\newformulaentry{mono-field-spatial-potential}{g02-041}{Полевой Лагранжиан \gls{symb:Lworld}, Гамильтониан \gls{symb:Hworld} и действие Верле}{
+  \mathcal{U}_{\mathrm{grad},c}(\Psi)(\mathbf{x}) := 128\,M(\mathbf{x})\,\Sigma_\mu(\mathbf{x}) - \mathcal{Z}_{\mathrm{real},c}(\Psi)(\mathbf{x}).
+}{
+}
+
+\newformulaentry{mono-c13-odd}{g02-042}{Геометрическое разложение знаменателя по тринадцатиузловой причинной звезде~\gls{symb:C13}}{
+  \mathcal{Z}_{\mathrm{imag},c}^{\mathcal{C}_{13}}(\mathbf{x}) := M(\mathbf{x})^2\,\mathcal{S}_3(0) + \mathcal{Z}_{\mathrm{imag},c}^{O_2}(\mathbf{x}) \;\equiv\; \mathcal{Z}_{\mathrm{imag},c}^{O_2}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-c13-even}{g02-043}{Геометрическое разложение знаменателя по тринадцатиузловой причинной звезде~\gls{symb:C13}}{
+  \mathcal{Z}_{\mathrm{real},c}^{\mathcal{C}_{13}}(\mathbf{x}) := M(\mathbf{x})^2\,\mathcal{C}_3(0) + \mathcal{Z}_{\mathrm{real},c}^{O_2}(\mathbf{x}) \;\equiv\; 128\,M(\mathbf{x})^2 + \mathcal{Z}_{\mathrm{real},c}^{O_2}(\mathbf{x}),
+}{
+}
+
+\newformulaentry{mono-c13-denom}{g02-044}{Геометрическое разложение знаменателя по тринадцатиузловой причинной звезде~\gls{symb:C13}}{
+  D_{\mathrm{raw},c}(\mathbf{x}) \equiv \mathcal{Z}_{\mathrm{real},c}^{\mathcal{C}_{13}}(\mathbf{x}) + \varepsilon(3) \;=\; \mathcal{Z}_{\mathrm{real},c}^{\mathcal{C}_{13}}(\mathbf{x}) + 8\,192.
+}{
+}
+
+\newformulaentry{mono-worldline-denom-balance}{g02-045}{Инвариантный баланс градиентного потенциала и знаменателя ворот вдоль мировой линии каждого узла}{
+  \mathcal{U}_{\mathrm{grad},c}\bigl(\Psi^{(t)}\bigr)(\mathbf{x}) + D_{\mathrm{raw},c}\bigl(\Psi^{(t)}\bigr)(\mathbf{x})
+ \;\equiv\;
+ 128\,M(\mathbf{x})\bigl(\Sigma_\mu(\mathbf{x}) + M(\mathbf{x})\bigr) + 8\,192
+ \;=\; \mathrm{const}(t).
+}{
+}
+
+\newformulaentry{mono-world-lagrangian-hamiltonian-defs}{g02-046}{Плотности полевого Лагранжиана~\gls{symb:Lworld} и Гамильтониана~\gls{symb:Hworld}}{
+  \mathcal{L}_{\mathrm{world},c} \;=\; \mathcal{T}_{\mathrm{time},c} - \mathcal{U}_{\mathrm{grad},c}, \qquad
+ \mathcal{H}_{\mathrm{world},c} \;=\; \mathcal{T}_{\mathrm{time},c} + \mathcal{U}_{\mathrm{grad},c}
+}{
+}
+
+\newformulaentry{mono-green-triangle-quadrature}{g02-047}{Замкнутая квадратура траектории с треугольным ядром Грина, период возврата параболы 1024 такта и тетраэдральное действие}{
+  \varphi_c^{(t)}(\mathbf{x}) = \left(\varphi_c^{(0)}(\mathbf{x}) + \sum_{\tau=0}^{t-1} (t - \tau)\,\Phi_{\mathrm{field}}^{(\tau)}(\mathbf{x})\right) \bmod 512,
+}{
+}
+
+\newformulaentry{mono-plaquette-winding-quadrature}{g02-048}{Замкнутая квадратура траектории с треугольным ядром Грина, период возврата параболы 1024 такта и тетраэдральное действие}{
+  w_f^{(t)} = -\sum_{e \in \partial f}\left\lfloor \frac{(D_0\boldsymbol{\varphi}^{(0)})_e + \sum_{\tau=0}^{t-1}(t-\tau)\bigl(D_0\boldsymbol{\Phi}_{\mathrm{field}}^{(\tau)}\bigr)_e + 255}{512} \right\rfloor \in \mathbb{Z}.
+}{
+}
+
+\newformulaentry{mono-parabola-trajectory}{g02-049}{Замкнутая квадратура траектории с треугольным ядром Грина, период возврата параболы 1024 такта и тетраэдральное действие}{
+  \varphi(t) = \left(\varphi(0) + \frac{t(t+1)}{2}\,\Phi_0\right) \bmod 512,
+}{
+}
+
+\newformulaentry{mono-parabola-t-u}{g02-050}{Замкнутая квадратура траектории с треугольным ядром Грина, период возврата параболы 1024 такта и тетраэдральное действие}{
+  T(t) = \frac{1}{2}\,M_{\mathrm{eff}}\,v_{-}(t)\,v_{+}(t), \qquad
+ U(t) \;=\; -M_{\mathrm{eff}}\,\Phi_0\bigl(\varphi(t) - \varphi(0)\bigr).
+}{
+}
+
+\newformulaentry{mono-tetrahedral-action}{g02-051}{Замкнутая квадратура траектории с треугольным ядром Грина, период возврата параболы 1024 такта и тетраэдральное действие}{
+  3 \sum_{t=1}^{N} \mathcal{L}(t) \;\equiv\; M_{\mathrm{eff}}\,\Phi_0^2\,N(N+1)(N+2).
+}{
+  \whereitem{\gls{symb:Lworld}}{плотность полевого Лагранжиана}{1, безразм.}
+ \whereitem{\gls{symb:Hworld}}{плотность полевого Гамильтониана}{1, безразм.}
+ \whereitem{\gls{symb:Nscale}}{число тактов накопления действия}{1, тактов}
+}
+
+\newformulaentry{mono-cuboct-structure-factor}{g02-052}{Структурный фактор оболочки~\gls{symb:O2_3}, изотропный длинноволновый световой конус и устойчивость на всей зоне Бриллюэна}{
+  S_{O_2}(\mathbf{q}) \;:=\; \frac{1}{|O_2(3)|}\sum_{\mathbf{e}\in O_2(3)} e^{i\mathbf{q}\cdot\mathbf{e}}
+ \;=\; \frac{1}{3}\bigl(\cos q_x\cos q_y + \cos q_y\cos q_z + \cos q_z\cos q_x\bigr).
+}{
+}
+
+\newformulaentry{mono-cuboct-exact-dispersion}{g02-053}{Структурный фактор оболочки~\gls{symb:O2_3}, изотропный длинноволновый световой конус и устойчивость на всей зоне Бриллюэна}{
+  \cos\bigl(\omega(\mathbf{q})\,dt\bigr) \;=\; \frac{d\,S_{O_2}(\mathbf{q}) - 1}{d - 1},
+ \qquad
+ \sin^2\!\left(\frac{\omega(\mathbf{q})\,dt}{2}\right) \;=\; \frac{d}{2(d-1)}\bigl(1 - S_{O_2}(\mathbf{q})\bigr)
+ \;\xrightarrow{|\mathbf{q}|\ll 1}\;
+ \omega(\mathbf{q}) \;=\; \kappa_{\mathrm{geom}}\,c_0\,|\mathbf{k}| \;=\; c\,|\mathbf{k}|.
+}{
+}
+
+\newformulaentry{mono-bose-stefan-boltzmann}{g02-054}{Распределение Бозе--Эйнштейна и комбинаторный знаменатель закона Стефана--Больцмана}{
+  \langle n(\omega) \rangle \;=\; \frac{1}{e^{\hbar\omega / (k_{\mathrm{B}}T)} - 1}, \qquad
+ u_{\mathrm{rad}}(T) \;=\; \frac{\pi^2}{d\cdot d_{\mathrm{out}}(E)}\,\frac{(k_{\mathrm{B}}T)^4}{(\hbar c)^3} \;=\; \frac{\pi^2}{15}\,\frac{(k_{\mathrm{B}}T)^4}{(\hbar c)^3}.
+}{
+}
+

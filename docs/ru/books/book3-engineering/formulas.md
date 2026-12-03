@@ -1,6 +1,6 @@
 # Указатель формул
 
-Полный указатель всех **27** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
+Полный указатель всех **28** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
 
 ## [Теоретическая электротехника фазовой эстафеты на кубооктаэдрах $O_2(3)$](ch02.md)
 
@@ -49,7 +49,9 @@ $$
 
 ---
 
-**[(5)](ch04.md#eq:applied-second-moment-L)** · §4.1 — *Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора* · `eq:applied-second-moment-L`
+### §4.1. Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора
+
+**[(5)](ch04.md#eq:applied-second-moment-L)** · §4.1 · `eq:applied-second-moment-L`
 
 $$
 E_L^{\mathsf{T}}E_L \;=\; \sum_{\mathbf{e}\in O_2(L)} \mathbf{e}\,\mathbf{e}^{\mathsf{T}} \;=\; 8L^2\,I_3 \;=\; |\triangle(3)|\,L^2\,I_3,
@@ -88,7 +90,9 @@ $$
 
 ---
 
-**[(8)](ch05.md#eq:applied-d-thermal)** · §5.1 — *Тепловой (некогерентный) режим против когерентного противофазного режима второго квадранта* · `eq:applied-d-thermal`
+### §5.1. Тепловой (некогерентный) режим против когерентного противофазного режима второго квадранта
+
+**[(8)](ch05.md#eq:applied-d-thermal)** · §5.1 · `eq:applied-d-thermal`
 
 $$
 D_{\mathrm{thermal}}(\mu) \;=\; 12\cdot 87\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 1\,172\,\mu^2 + 8\,192. \tag{8}
@@ -96,7 +100,7 @@ $$
 
 ---
 
-**[(9)](ch05.md#eq:applied-d-coherent)** · §5.1 — *Тепловой (некогерентный) режим против когерентного противофазного режима второго квадранта* · `eq:applied-d-coherent`
+**[(9)](ch05.md#eq:applied-d-coherent)** · §5.1 · `eq:applied-d-coherent`
 
 $$
 D_{\mathrm{raw,coh}}(\mu) \;\le\; -132\,\mu^2 + 128\,\mu^2 + 8\,192 \;=\; 8\,192 - 4\,\mu^2, \tag{9}
@@ -104,7 +108,7 @@ $$
 
 ---
 
-**[(10)](ch05.md#eq:applied-barrier-ratio)** · §5.1 — *Тепловой (некогерентный) режим против когерентного противофазного режима второго квадранта* · `eq:applied-barrier-ratio`
+**[(10)](ch05.md#eq:applied-barrier-ratio)** · §5.1 · `eq:applied-barrier-ratio`
 
 $$
 \begin{aligned}
@@ -119,7 +123,9 @@ $$
 
 ## [Квантовый фазовый храповик на доменной стенке и топологический аккумулятор](ch06.md)
 
-**[(11)](ch06.md#eq:applied-floor-ratchet)** · §6.1 — *Киральный выпрямитель (храповик в один шаг фазы) на целочисленном делении с округлением вниз* · `eq:applied-floor-ratchet`
+### §6.1. Киральный выпрямитель (храповик в один шаг фазы) на целочисленном делении с округлением вниз
+
+**[(11)](ch06.md#eq:applied-floor-ratchet)** · §6.1 · `eq:applied-floor-ratchet`
 
 $$
 \left\lfloor \frac{+u}{D} \right\rfloor + \left\lfloor \frac{-u}{D} \right\rfloor \;=\; q + (-q - 1) \;=\; -1. \tag{11}
@@ -127,7 +133,9 @@ $$
 
 ---
 
-**[(12)](ch06.md#eq:applied-plaquette-512-storage)** · §6.2 — *Топологический аккумулятор и квантованный сброс 512 шагов фазы при рекомбинации вихревых петель* · `eq:applied-plaquette-512-storage`
+### §6.2. Топологический аккумулятор и квантованный сброс 512 шагов фазы при рекомбинации вихревых петель
+
+**[(12)](ch06.md#eq:applied-plaquette-512-storage)** · §6.2 · `eq:applied-plaquette-512-storage`
 
 $$
 B_f \;=\; (D_1 \mathbf{A})_f \;=\; A_{01} + A_{12} + A_{23} + A_{30} \;=\; 512\,n_f. \tag{12}
@@ -143,7 +151,9 @@ $$
 
 ## [Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет](ch07.md)
 
-**[(13)](ch07.md#eq:applied-bohm-tomography)** · §7.1 — *Безынтегральная голономная дефектоскопия и геофизическая томография* · `eq:applied-bohm-tomography`
+### §7.1. Безынтегральная голономная дефектоскопия и геофизическая томография
+
+**[(13)](ch07.md#eq:applied-bohm-tomography)** · §7.1 · `eq:applied-bohm-tomography`
 
 $$
 \delta K_{\mathbf{x}\mathbf{y}} \;=\; 128\,\mu_{\mathbf{x}}\mu_{\mathbf{y}} - \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \;=\; \mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}| \;\ge\; 0; \tag{13}
@@ -151,7 +161,7 @@ $$
 
 ---
 
-**[(14)](ch07.md#eq:applied-refraction-tomography)** · §7.1 — *Безынтегральная голономная дефектоскопия и геофизическая томография* · `eq:applied-refraction-tomography`
+**[(14)](ch07.md#eq:applied-refraction-tomography)** · §7.1 · `eq:applied-refraction-tomography`
 
 $$
 n_{\mathrm{opt}}^{(N)}(\mathbf{x},t) \;=\; \frac{1}{D_{\mathrm{vac}}}\sum_{\mathbf{y}} W_N(\mathbf{x}-\mathbf{y})\,\bigl(\zeta_{\mathrm{real}}(\mathbf{y},t) + 128\,\mu(\mathbf{y})^2 + 8\,192\bigr) \;>\; 0. \tag{14}
@@ -159,7 +169,7 @@ $$
 
 ---
 
-**[(15)](ch07.md#eq:applied-zero-dark-residual)** · §7.1 — *Безынтегральная голономная дефектоскопия и геофизическая томография* · `eq:applied-zero-dark-residual`
+**[(15)](ch07.md#eq:applied-zero-dark-residual)** · §7.1 · `eq:applied-zero-dark-residual`
 
 $$
 D(\mathbf{x}) \;=\; \underbrace{\varepsilon(3) + 128\,\mu_{\mathbf{x}}^2 + 128\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}}_{D_{\mathrm{baryon}}(\mu)} \;-\; \underbrace{\sum_{\mathbf{y}\in \mathbf{x}+O_2(3)}\mu_{\mathbf{x}}\mu_{\mathbf{y}}\,|A_{\mathbf{x}\mathbf{y}}|}_{\delta K(\mathbf{x})},
@@ -169,72 +179,81 @@ $$
 
 ---
 
-## [Аналитические операторы химических реакций, седловая точка переходного состояния, селективность Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре $O_2(3)$](ch08.md)
+## [Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре $O_2(3)$](ch08.md)
 
-**[(16)](ch08.md#eq:applied-chem-bond-ops)** · §8.1 — *Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния* · `eq:applied-chem-bond-ops, eq:applied-chem-current-enthalpy-ops`
+### §8.1. Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния
+
+**[(16)](ch08.md#eq:applied-chem-bond-ops)** · §8.1 · `eq:applied-chem-bond-ops`
 
 $$
-\begin{aligned}
-\mathcal{E}_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,\mathcal{C}_3(d\varphi), &
- \delta K_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,|\mathrm{wrap}_{512}(d\varphi)|, \\
-\mathcal{J}_{\mathrm{rxn}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,\mathcal{S}_3(d\varphi), &
- \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) &\;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}.
-\end{aligned} \tag{16}
+\mathcal{E}_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) \;:=\; b\,(\mu_x\mu_y)\,\mathcal{C}_3(d\varphi), \qquad \delta K_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) \;:=\; b\,(\mu_x\mu_y)\,|\mathrm{wrap}_{512}(d\varphi)|, \tag{16}
 $$
 
 ---
 
-**[(17)](ch08.md#eq:applied-bond-budget-and-l1)** · §8.1 — *Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния* · `eq:applied-bond-budget-and-l1`
+**[(17)](ch08.md#eq:applied-chem-current-enthalpy-ops)** · §8.1 · `eq:applied-chem-current-enthalpy-ops`
+
+$$
+\mathcal{J}_{\mathrm{rxn}}(b,\mu_x,\mu_y,d\varphi) \;:=\; b\,(\mu_x\mu_y)\,\mathcal{S}_3(d\varphi), \qquad \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) \;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}. \tag{17}
+$$
+
+---
+
+**[(18)](ch08.md#eq:applied-bond-budget-and-l1)** · §8.1 · `eq:applied-bond-budget-and-l1`
 
 $$
 \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \;=\; 128\,b\,\mu_x\mu_y,
  \qquad
- |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi)| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi)| \;=\; 128. \tag{17}
+ |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi)| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi)| \;=\; 128. \tag{18}
 $$
 
 ---
 
 ## [Обработка результатов измерений](ch14.md)
 
-**[(18)](ch14.md#eq:expanded-uncertainty)** · §14.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §14.2. Прямые измерения
+
+**[(19)](ch14.md#eq:expanded-uncertainty)** · §14.2 · `eq:expanded-uncertainty`
 
 $$
-U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{18}
-$$
-
----
-
-**[(19)](ch14.md#eq:indirect-func-def)** · §14.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
-
-$$
-y \;=\; f(x_1, \dots, x_n) \tag{19}
+U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{19}
 $$
 
 ---
 
-**[(20)](ch14.md#eq:gum-linear)** · §14.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+### §14.3. Косвенные измерения и перенос неопределённости
+
+**[(20)](ch14.md#eq:indirect-func-def)** · §14.3 · `eq:indirect-func-def`
+
+$$
+y \;=\; f(x_1, \dots, x_n) \tag{20}
+$$
+
+---
+
+**[(21)](ch14.md#eq:gum-linear)** · §14.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
- + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{20}
+ + 2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\,r_{ij}\,u(x_i)\,u(x_j), \tag{21}
 $$
 
 ---
 
-**[(21)](ch14.md#eq:gum-relative)** · §14.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(22)](ch14.md#eq:gum-relative)** · §14.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
  \;\approx\; \sum_i a_i^2\left(\frac{u(x_i)}{x_i}\right)^{\!2}
- + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{21}
+ + 2\sum_{i<j} a_i a_j r_{ij}\frac{u(x_i)}{x_i}\frac{u(x_j)}{x_j}. \tag{22}
 $$
 
 ---
 
-**[(22)](ch14.md#eq:para-ps-tau)** · §14.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(23)](ch14.md#eq:para-ps-tau)** · §14.3 · `eq:para-ps-tau`
 
 $$
-\tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{22}
+\tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{23}
 $$
 
 *где:*
@@ -249,44 +268,50 @@ $$
 
 ---
 
-**[(23)](ch14.md#eq:tau-relative-unc)** · §14.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(24)](ch14.md#eq:tau-relative-unc)** · §14.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
- \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{23}
+ \;\approx\; \frac{u(m_e)}{m_e} + 5\,\frac{u(\alpha_{\mathrm{fs}})}{\alpha_{\mathrm{fs}}}. \tag{24}
 $$
 
 ---
 
-**[(24)](ch14.md#eq:student-ci)** · §14.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §14.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(25)](ch14.md#eq:student-ci)** · §14.4 · `eq:student-ci`
 
 $$
-\bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{24}
-$$
-
----
-
-**[(25)](ch14.md#eq:combined-unc)** · §14.5 — *Сравнение с эталоном* · `eq:combined-unc`
-
-$$
-u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{25}
+\bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{25}
 $$
 
 ---
 
-**[(26)](ch14.md#eq:en-score)** · §14.5 — *Сравнение с эталоном* · `eq:en-score`
+### §14.5. Сравнение с эталоном
+
+**[(26)](ch14.md#eq:combined-unc)** · §14.5 · `eq:combined-unc`
 
 $$
-E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{26}
+u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{26}
 $$
 
 ---
 
-**[(27)](ch14.md#eq:chi2-cov-metric)** · §14.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+**[(27)](ch14.md#eq:en-score)** · §14.5 · `eq:en-score`
+
+$$
+E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{27}
+$$
+
+---
+
+### §14.6. Совместная проверка нескольких наблюдаемых
+
+**[(28)](ch14.md#eq:chi2-cov-metric)** · §14.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}
- \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{27}
+ \Sigma^{-1} (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}}). \tag{28}
 $$
 
 ---

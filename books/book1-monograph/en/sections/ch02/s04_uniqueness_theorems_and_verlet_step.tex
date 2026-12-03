@@ -1,0 +1,145 @@
+\section{Теоремы единственности кубооктаэдра \gls{symb:O2_3} и двухтактового шага Верле}
+
+\begin{theorem}[Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}]
+\label{thm:mono-d3-uniqueness}
+Каждое из следующих четырёх диофантовых условий самозамкнутости дискретного носителя~\gls{symb:Mcal} в произвольной пространственной размерности~\gls{symb:dimD}:
+\begin{enumerate}[noitemsep]
+\item \emph{Замок битового регистра ячейки Каталана} (равенство мощности множества неделимых состояний ветвления ячейки и размерности матричной алгебры осевых переходов~\gls{symb:MdQ}):
+ \useformulashort{mono-lock1-catalan}
+\item \emph{Замок булеана звезды потолка плотности} (совпадение квадрата потолка мантиссы амплитуды~\gls{symb:KP} с числом всех подмножеств связей координационной оболочки~\gls{symb:O2_d} при положительной размерности пространства):
+ \useformulashort{mono-lock2-star-boolean}
+\item \emph{Замок гауссовой факторизации кулоновского модуля~\gls{symb:Mhat}} (разложение числа направленных вершин-октантов причинного ядра плюс центральный узел в сумму квадратов числа вершин квадратной грани и битовой разрядности регистра):
+ \useformulashort{mono-lock3-gaussian-coulomb}
+\item \emph{Замок целочисленной делимости фазового бюджета причинного ядра} (точная делимость суммы кольца~\gls{symb:ZNring}, числа узлов ядра~\gls{symb:Nphi} и числа октантов на число узлов ядра в диапазоне размерностей от 2 до 7):
+ \useformulashort{mono-lock4-heisenberg-div}
+\end{enumerate}
+выполняется тогда и только тогда, когда размерность пространства~\gls{symb:dimD} равна 3. При этом все структурные константы носителя определяются однозначно без свободных параметров:
+\useformulashort{mono-d3-constants}
+\useformulashort{mono-d3-squares}
+\useformulashort{mono-d3-triangles}
+\useformulashort{mono-d3-modbits}
+\useformulashort{mono-d3-nring}
+\useformulashort{mono-d3-muvac}
+\useformulashort{mono-d3-qsquare}
+\useformulashort{mono-d3-pauli}
+\useformulashort{mono-d3-kp}
+\useformulashort{mono-d3-mhat}
+\useformula{mono-d3-dphidisc}
+\lean{catalan_lock_eq_branching_axis_cardinalities, catalan_lock_iff_d3, star_boolean_density_lock_iff_d3, gaussian_coulomb_lock_iff_d3, heisenberg_divisibility_lock_unique_d3_up_to_8, canonical_d3_constants}
+\end{theorem}
+
+\begin{proof}
+Докажем единственность решения (размерность 3) для каждого из четырёх диофантовых замков~\eqref{eq:mono-lock1-catalan}--\eqref{eq:mono-lock4-heisenberg-div}:
+\begin{enumerate}[leftmargin=*]
+\item Для уравнения Каталана~\eqref{eq:mono-lock1-catalan} прямое вычисление для первых пяти натуральных размерностей даёт:
+ \begin{align*}
+ 1 + 2^0 &= 2 \ne 0^2, \qquad
+ 1 + 2^1 = 3 \ne 1^2, \qquad
+ 1 + 2^2 = 5 \ne 2^2, \\
+ 1 + 2^3 &= 9 = 3^2, \qquad
+ 1 + 2^4 = 17 > 4^2.
+ \end{align*}
+ Для всех размерностей~\gls{symb:dimD} от 4 и выше индукцией по~\gls{symb:dimD} выполняется строгое неравенство:
+ \[
+ 2^{d+1} \;=\; 2\cdot 2^d \;\ge\; 2d^2 \;=\; d^2 + d\cdot d \;\ge\; d^2 + 4d \;>\; d^2 + 2d + 1 \;=\; (d+1)^2
+ \quad\Longrightarrow\quad
+ 1 + 2^d \;>\; d^2 \quad (d \ge 4).
+ \]
+\item Для замка булеана звезды~\eqref{eq:mono-lock2-star-boolean} при положительной размерности~\gls{symb:dimD} сокращение на положительный удвоенный множитель размерности даёт линейное уравнение, единственным решением которого является размерность 3:
+ \[
+ 4d \;=\; 2d(d-1) \quad\Longleftrightarrow\quad d - 1 \;=\; 2 \quad\Longleftrightarrow\quad d \;=\; 3, \qquad
+ K_P(3)^2 \;=\; 64^2 \;=\; 4\,096 \;=\; 2^{12}.
+ \]
+\item Для гауссова кулоновского замка~\eqref{eq:mono-lock3-gaussian-coulomb} раскрытие квадрата разрядности в правой части и вычитание единицы из обеих частей приводят уравнение к виду:
+ \[
+ 2^d\bigl(2d(d-1) - 2 - 2^d\bigr) \;=\; 4(d-1)^2.
+ \]
+ Прямая подстановка первых шести натуральных размерностей показывает, что при размерности 3 обе части равны 16, тогда как при размерностях 0, 1, 2, 4 и 5 равенство нарушается; для всех размерностей от 6 и выше по индукции выполняется строгое неравенство:
+ \[
+ 2^d \;>\; 2d(d-1) - 2 \qquad (d \ge 6),
+ \]
+ вследствие чего левая часть строго отрицательна, тогда как правая часть строго положительна. Следовательно, размерность 3 --- единственный корень~\eqref{eq:mono-lock3-gaussian-coulomb} во всём множестве натуральных чисел~\gls{symb:Nset}.
+\item Для замка делимости фазового бюджета~\eqref{eq:mono-lock4-heisenberg-div} прямая проверка остатка от деления числителя на число узлов ядра для размерностей от 2 до 7 даёт нулевой остаток исключительно при размерности 3, где частное равно 41.
+\end{enumerate}
+Подстановка размерности 3 непосредственно даёт все структурные инварианты~\eqref{eq:mono-d3-constants}--\eqref{eq:mono-d3-dphidisc}.
+\end{proof}
+
+\begin{theorem}[Единственность симплектического закона Верле]
+\label{thm:mono-verlet-uniqueness}
+Среди всех линейных двухшаговых рекурсий на фазовом кольце~\gls{symb:ZNring} вида:
+\useformulashort{mono-verlet-general-candidate}
+при выполнении следующих физических условий:
+\begin{itemize}[noitemsep]
+\item обратимости во времени без внешней памяти (единичный симплектический якобиан двухтактового отображения):
+ \useformulashort{mono-verlet-cond-jacobian}
+\item отсутствия внешней точки отсчёта на кольце (инвариантности относительно глобального сдвига фазы):
+ \useformulashort{mono-verlet-cond-shift}
+\end{itemize}
+коэффициенты и двухшаговый закон эволюции определяются единственным образом:
+\useformulashort{mono-verlet-alpha}
+\useformulashort{mono-verlet-beta}
+\useformulashort{mono-verlet-law}
+Отображение~\eqref{eq:mono-verlet-law} является биекцией на 72-битном двухтактовом фазовом пространстве ячейки~\gls{symb:B2_3} и обращается без потери истории тем же самым оператором при перестановке текущего и прошлого регистров:
+\useformula{mono-verlet-reverse}
+\lean{verlet_coefficients_uniqueness_from_a13, a13_verlet_from_clock_shift_and_unit_symplectic_det, polar_step_reverse_exact}
+\end{theorem}
+
+\begin{proof}
+Матрица перехода одного шага двухтактового регистра имеет вид и определитель:
+\[
+ J \;=\;
+ \begin{pmatrix}
+ \alpha & \beta \\
+ 1 & 0
+ \end{pmatrix},
+ \qquad
+ \det J \;=\; \alpha\cdot 0 - \beta\cdot 1 \;=\; -\beta.
+\]
+Из условия сохранения фазового объёма~\eqref{eq:mono-verlet-cond-jacobian} и условия трансляционной инвариантности на кольце~\eqref{eq:mono-verlet-cond-shift} получаем~\eqref{eq:mono-verlet-alpha}--\eqref{eq:mono-verlet-beta}. При обращении направления времени симметричная сумма крайних тактов:
+\[
+ \varphi(t+1) + \varphi(t-1) \;\equiv\; 2\varphi(t) + \Phi_{\mathrm{gate}} \pmod{512}
+\]
+остаётся инвариантной, откуда непосредственно следует формула обращения~\eqref{eq:mono-verlet-reverse}.
+\end{proof}
+
+\begin{theorem}[Единственность изотропной кубооктаэдрической оболочки \gls{symb:O2_3}]
+\label{thm:mono-cuboct-uniqueness}
+Среди трёх непустых сферических орбит~\gls{symb:O1_3}, \gls{symb:O2_3} и~\gls{symb:O3_3} трёхмерного куба Мура под действием группы~\gls{symb:Oh} при следующих физических условиях:
+\begin{itemize}[noitemsep]
+\item скалярной изотропии тензора второго момента~\eqref{eq:mono-isotropy-tensor},
+\item планарной замкнутости четырёхциклов в трёх координатных плоскостях~\gls{symb:xy}, \gls{symb:yz} и~\gls{symb:zx},
+\item точного воспроизведения непрерывного оператора Лапласа на всех квадратичных полиномах:
+ \useformulashort{mono-cuboct-laplacian-cond}
+\end{itemize}
+единственной минимальной координационной оболочкой является двенадцативершинный \textbf{кубооктаэдр}~\gls{symb:O2_3}:
+\useformulashort{mono-cuboct-def}
+\useformulashort{mono-cuboct-card}
+Вместе с центральным узлом покоя оболочка~\eqref{eq:mono-cuboct-def} образует тринадцатиузловое причинное ядро~\gls{symb:B1_3}, а мощности его радиальных координационных сфер растут по квадратичному закону:
+\useformulashort{mono-cuboct-shells}
+\useformula{mono-cuboct-shells-1234}
+\lean{cubic_orbits_partition_26, cuboctahedron_unique_isotropic_shell_d3, cuboctahedron_second_moment_isotropy_tensor, laplacian_O2_exact_on_quadratic_polynomial}
+\end{theorem}
+
+\begin{proof}
+В элементарном трёхмерном кубе Мура 26 ненулевых соседей под действием октаэдрической группы~\gls{symb:Oh} распадаются на три сферические орбиты по квадрату длины связи:
+\begin{itemize}[noitemsep]
+\item \emph{Орбита граневых центров~\gls{symb:O1_3} (6 вершин):} имеет диагональный второй момент, но все смешанные четвёртые моменты на ней тождественно равны нулю:
+ \[
+ \sum_{\mathbf{e}\in O_1(3)} e_\alpha e_\beta \;=\; 2\,\delta_{\alpha\beta}, \qquad
+ \sum_{\mathbf{e}\in O_1(3)} e_x^2 e_y^2 \;=\; 0,
+ \]
+ вследствие чего осевые волны не сцепляются между различными координатными осями;
+\item \emph{Орбита угловых вершин октантов~\gls{symb:O3_3} (8 вершин):} во всех 8 вершинах все три координаты ненулевые:
+ \[
+ e_x^2 \;=\; e_y^2 \;=\; e_z^2 \;=\; 1, \qquad
+ \sum_{\mathbf{e}\in O_3(3)} e_x^4 \;=\; \sum_{\mathbf{e}\in O_3(3)} e_x^2 e_y^2 \;=\; 8,
+ \]
+ поэтому данная орбита не содержит ни одного вектора с нулевой координатой и не образует планарных четырёхциклов в координатных плоскостях~\gls{symb:xy}, \gls{symb:yz} и~\gls{symb:zx};
+\item \emph{Кубооктаэдрическая орбита рёберных диагональных соседей~\gls{symb:O2_3} (12 вершин):} содержит три экваториальных квадрата по 4 вершины в координатных плоскостях и имеет моменты:
+ \[
+ \sum_{\mathbf{e}\in O_2(3)} e_i^2 \;=\; 8, \qquad
+ \sum_{\mathbf{e}\in O_2(3)} e_i^2 e_j^2 \;=\; 4 \;=\; \frac{1}{2}\sum_{\mathbf{e}\in O_2(3)} e_i^4 \quad (i \ne j),
+ \]
+ обеспечивая скалярную изотропию~\eqref{eq:mono-isotropy-tensor} и точное воспроизведение непрерывного лапласиана~\eqref{eq:mono-cuboct-laplacian-cond} на всех квадратичных формах.
+\end{itemize}
+\end{proof}

@@ -1,0 +1,214 @@
+% Тематическая группа формул: Глава 7. Макроскопическое усреднение, квантовая механика, Максвелл и упругость
+\setformulasection{g07-macro}{g07-000}{Глава 7. Макроскопическое усреднение, квантовая механика, Максвелл и упругость}
+
+\newformulaentry{mono-quotient-remainder}{g07-001}{Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна}{
+  \delta = \varphi_y - \varphi_x \;=\; 512\,q(\delta) + r(\delta),
+}{
+}
+
+\newformulaentry{mono-quotient-remainder-bounds}{g07-002}{Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна}{
+  q(\delta) \in \{-1, 0, +1\}, \qquad r(\delta) \in (-256, +256].
+}{
+}
+
+\newformulaentry{mono-born-bilinear}{g07-003}{Детерминированный вывод правила Борна без вероятностного постулата коллапса}{
+  \Phi_{\mathrm{wave}}(\mu) = \frac{Q_\square(3)\,\mu(\mathbf{x})\,\mu(\mathbf{x}-\mathbf{e})}{Q_\square(3)} \;=\; \mu^2,
+}{
+}
+
+\newformulaentry{mono-born-exact}{g07-004}{Детерминированный вывод правила Борна без вероятностного постулата коллапса}{
+  N_{\mathrm{clicks}}(\mu) = \bigl|\bigl\{\varphi_{\mathrm{bg}} \in \{0,\dots,511\} \;\big|\; \varphi_{\mathrm{bg}} + \Phi_{\mathrm{wave}}(\mu) \ge 512\bigr\}\bigr| \;\equiv\; \mu^2 \;=\; |\psi|^2,
+}{
+}
+
+\newformulaentry{mono-born-prob}{g07-005}{Детерминированный вывод правила Борна без вероятностного постулата коллапса}{
+  P(\mu) = \frac{N_{\mathrm{clicks}}(\mu)}{\phaseRingCount(3)} \;=\; \frac{\mu^2}{512}.
+}{
+  \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (квант грани 128)}{1, шаг фазы}
+ \whereitem{\gls{symb:Nring}}{полное число состояний фазового кольца (512)}{1, состояний}
+ \whereitem{\gls{symb:Psi}}{комплексная амплитуда волновой функции}{1, безразм.}
+}
+
+\newformulaentry{mono-heisenberg-lock}{g07-006}{Порог дискретности \gls{symb:dphiDisc}, мёртвая зона затвора и операторный аппарат НКМ}{
+  \phaseRingCount(3) + N_\varphi(3) + |{\triangle}(3)| \;=\; 512 + 13 + 8 \;=\; 533 \;=\; 13 \times 41 \;=\; N_\varphi(3)\cdot \Delta\varphi_{\mathrm{disc}}(3).
+}{
+}
+
+\newformulaentry{mono-heisenberg-41}{g07-007}{Порог дискретности \gls{symb:dphiDisc}, мёртвая зона затвора и операторный аппарат НКМ}{
+  \Delta\varphi_{\mathrm{disc}}(3) = \frac{533}{13} \;=\; 41,
+}{
+}
+
+\newformulaentry{mono-heisenberg-quanta}{g07-008}{Порог дискретности \gls{symb:dphiDisc}, мёртвая зона затвора и операторный аппарат НКМ}{
+  \hat{n}_E(\Phi) = \left\lfloor \frac{|\Phi|}{\Delta\varphi_{\mathrm{disc}}(3)} \right\rfloor \in \{0, 1, \dots, 6\}.
+}{
+}
+
+\newformulaentry{mono-dirac-braket-int}{g07-009}{Целочисленное эрмитово скалярное произведение Дирака}{
+  \langle\psi_1|\psi_2\rangle_3 \;:=\; \mu_1\mu_2\bigl(\mathcal{C}_3(\varphi_2 - \varphi_1),\; \mathcal{S}_3(\varphi_2 - \varphi_1)\bigr) \in \mathbb{Z}^2,
+}{
+}
+
+\newformulaentry{mono-weyl-schwinger-comm}{g07-010}{Одновременная определённость микрокоординаты и скорости, мёртвая зона из 81 состояния и коммутационные соотношения Вейля и Гейзенберга}{
+  \hat{U}_Q\,\hat{V}_P \;=\; e^{-2\pi i / K_P(3)}\,\hat{V}_P\,\hat{U}_Q, \qquad K_P(3) \;=\; 64, \qquad
+ [\hat{x}, \hat{p}] \;=\; i\hbar,
+}{
+}
+
+\newformulaentry{mono-pauli-local-mirror}{g07-011}{Локальное фазово-сопряжённое зеркало Паули и двухтактовая задержка светового конуса}{
+  \mathcal{E}_3(256) \;=\; -I_2, \qquad
+ Z^{(t+1)} \;=\; 2Z^{(t)} - Z^{(t-1)} - 2Z^{(t)} \;\equiv\; -Z^{(t-1)},
+}{
+}
+
+\newformulaentry{mono-t-cr-gaussian-error}{g07-012}{Сходимость биномиального ядра к гауссову профилю без предельного перехода шага решётки к нулю}{
+  \widehat{W}_R(k) \;=\; \cos^{2R}(k/2), \qquad
+ G_R(k) \;=\; \exp(-R k^2 / 4), \qquad
+ \frac{\widehat{W}_R(k)}{G_R(k)} \;=\; \exp\!\left(-\frac{R k^4}{96} + O(R k^6)\right) \;=\; 1 + O\!\left(\frac{\sigma_R^2\,dh^2}{\lambda^4}\right),
+}{
+}
+
+\newformulaentry{mono-madelung-bohm-viscosity}{g07-013}{Гидродинамика Маделунга, функционал теории Гинзбурга--Ландау, уравнение Шрёдингера и квантовое давление Бома}{
+  \partial_t\rho + \operatorname{div}(\rho\mathbf{v}) \;=\; 0, \qquad
+ \nu_{\mathrm{CA}} \;=\; \kappa_{\mathrm{geom}}^2\,\frac{dh^2}{dt} \;=\; \frac{dh^2}{2\,dt}, \qquad
+ Q_{\mathrm{Bohm}} \;=\; -\frac{\hbar^2}{2m_{\mathrm{eff}}}\,\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}} \;=\; O\!\left(\frac{dh^2}{\lambda^2}\right).
+}{
+}
+
+\newformulaentry{mono-wkb-lattice-tunneling}{g07-014}{Подбарьерное туннелирование в зоне Бриллюэна и квазиклассическая формула ВКБ без градиентной сингулярности}{
+  \cosh\bigl(\kappa_{\mathrm{tun}}h_L(K)\bigr) - 1 \;=\; u \;:=\; \frac{m_{\mathrm{floor}}(K)(V - E)h_L(K)^2}{\hbar^2}, \qquad
+ \tau^N \;\xrightarrow{u\ll 1}\; \exp\!\left(-\frac{1}{\hbar}\int\sqrt{2m(V-E)}\,\mathrm{d}x\right), \qquad
+ \tau^{2N} \;\xrightarrow{u\gg 1}\; (2u)^{-2N}.
+}{
+}
+
+\newformulaentry{mono-maxwell-sourceless-bn}{g07-015}{Точные уравнения Максвелла после усреднения при любом конечном масштабе~\gls{symb:Nscale}}{
+  \mathbf{r} \;=\; D_0\boldsymbol{\varphi} - 512\,\mathbf{q}
+ \quad\Longrightarrow\quad
+ D_1\mathbf{r} \;=\; -512\,D_1\mathbf{q} \;=\; 512\,\mathbf{w}, \qquad
+ D_2\mathbf{w} \;\equiv\; 0, \qquad
+ D_0^{\mathsf{T}}\bigl(D_1^{\mathsf{T}}\mathbf{w}\bigr) \;\equiv\; 0,
+}{
+}
+
+\newformulaentry{mono-uv-vorticity-bounds}{g07-016}{Устранение ультрафиолетовой катастрофы и вихревого взрыва уравнений Навье--Стокса}{
+  |\Phi| \;\le\; \Phi_{\mathrm{Pauli}}(3) \;=\; 256
+ \quad\Longrightarrow\quad
+ \hat{n}_E(\Phi) \;\le\; \left\lfloor \frac{256}{41} \right\rfloor \;=\; 6 \;=\; |\square(3)|, \qquad
+ |\operatorname{curl}_{\mathrm{disc}}\mathbf{v}| \;\le\; \omega_{\max} \;=\; \frac{c_0}{dh},
+}{
+}
+
+\newformulaentry{mono-five-identities-of-one}{g07-017}{Пять внутренних представлений фундаментальной единицы носителя~\gls{symb:muVac}}{
+  1 \;=\; d^2 - 2^d
+ \;=\; \frac{\mathcal{W}_3(\varphi)}{Q_\square(3)}
+ \;=\; \frac{X_T^2 + Y_T^2}{R_T^2}
+ \;=\; \chi(\mathcal{C}_{13})
+ \;=\; 25\cdot 41 - 2\cdot 512.
+}{
+}
+
+\newformulaentry{mono-link-speed-c0}{g07-018}{Трёхступенчатая геометрическая лестница корреляций Белла и граница Цирельсона из отношения скоростей~\gls{symb:c0} и~\gls{symb:clight}}{
+  c_0 = \sqrt{2}\,c, \qquad \kappa \;=\; \frac{c}{c_0} \;=\; \frac{1}{\sqrt{2}},
+}{
+}
+
+\newformulaentry{mono-tsirelson-bound}{g07-019}{Трёхступенчатая геометрическая лестница корреляций Белла и граница Цирельсона из отношения скоростей~\gls{symb:c0} и~\gls{symb:clight}}{
+  |\mathcal{S}_{\mathrm{prod}}| \le \frac{1}{\kappa} \;=\; \sqrt{2}, \qquad
+ |\mathcal{S}_{\mathrm{LHV}}| \;\le\; d - 1 \;=\; 2, \qquad
+ \mathcal{S}_{\mathrm{CHSH}} \;=\; 4\kappa \;=\; 2\,\frac{c_0}{c} \;=\; 2\sqrt{2}.
+}{
+  \whereitem{\gls{symb:c0}}{тактовая скорость связи вдоль диагонального ребра кубооктаэдра}{м/с}
+ \whereitem{\gls{symb:clight}}{скорость света вдоль координатных осей}{м/с}
+ \whereitem{\gls{symb:kgeom}}{геометрический косинус проекции ребра кубооктаэдра на ось квадратной грани}{1, безразм.}
+}
+
+\newformulaentry{mono-bell-vernam-cancel}{g07-020}{Детерминированное локальное сокращение общего фазового ключа Вернама на синглетной паре}{
+  \bigl(\varphi_{\mathrm{key}} + \Phi_{\mathrm{Pauli}}(3) - \theta_{\mathbf{b}}\bigr) - \bigl(\varphi_{\mathrm{key}} - \theta_{\mathbf{a}}\bigr) = \Phi_{\mathrm{Pauli}}(3) + (\theta_{\mathbf{a}} - \theta_{\mathbf{b}}),
+}{
+}
+
+\newformulaentry{mono-bell-singlet-proj}{g07-021}{Детерминированное локальное сокращение общего фазового ключа Вернама на синглетной паре}{
+  \mathcal{C}_3\bigl(\Phi_{\mathrm{Pauli}}(3) + \theta_{\mathbf{a}} - \theta_{\mathbf{b}}\bigr) = -\mathcal{C}_3(\theta_{\mathbf{a}} - \theta_{\mathbf{b}}), \qquad
+ E_{\mathrm{singlet}}(\mathbf{u}, \mathbf{v}) \;=\; -\mathbf{u}^{\mathsf{T}}\mathbf{v},
+}{
+  \whereitem{\varphi_{\mathrm{key}}}{общий девятибитный фазовый ключ Вернама синглетной пары}{1, шаг фазы в \gls{symb:Z512}}
+ \whereitem{\theta_{\mathbf{a}},\,\theta_{\mathbf{b}}}{локальные фазовые углы ориентации анализаторов Алисы и Боба}{1, шаг фазы в \gls{symb:Z512}}
+ \whereitem{\gls{symb:PhiPauli}}{полупериодный антиподальный сдвиг Паули (256)}{1, шаг фазы в \gls{symb:Z512}}
+}
+
+\newformulaentry{mono-ee-vi-balance}{g07-022}{Система законов теоретической электротехники как эстафета фазовращателя на кубооктаэдре~\gls{symb:O2_3}}{
+  V(\Delta\varphi) + I(\Delta\varphi) = \mathcal{C}_3(\Delta\varphi) + \mathcal{S}_3(\Delta\varphi) \;\equiv\; 128 \;=\; Q_\square(3),
+}{
+}
+
+\newformulaentry{mono-ee-max-power}{g07-023}{Система законов теоретической электротехники как эстафета фазовращателя на кубооктаэдре~\gls{symb:O2_3}}{
+  P(\Delta\varphi) = V(\Delta\varphi)\,I(\Delta\varphi) \;=\; (128 - \Delta\varphi)\,\Delta\varphi \;\le\; 64^2 \;=\; 4\,096,
+}{
+}
+
+\newformulaentry{mono-ee-ortho-rectifier}{g07-024}{Система законов теоретической электротехники как эстафета фазовращателя на кубооктаэдре~\gls{symb:O2_3}}{
+  \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)\,\mathcal{S}_3(\varphi) = 0, \qquad
+ |\mathcal{C}_3(\varphi)| + |\mathcal{S}_3(\varphi)| \;\equiv\; 128,
+}{
+}
+
+\newformulaentry{mono-ee-rectifier-sums}{g07-025}{Система законов теоретической электротехники как эстафета фазовращателя на кубооктаэдре~\gls{symb:O2_3}}{
+  \sum_{\varphi=0}^{511}\mathrm{rect}_{1/2}\bigl(\mathcal{S}_3(\varphi)\bigr) = 128^2 \;=\; 16\,384, \qquad
+ \sum_{\varphi=0}^{511}|\mathcal{S}_3(\varphi)| \;=\; 2\times 128^2 \;=\; 32\,768,
+}{
+}
+
+\newformulaentry{mono-ee-transformer}{g07-026}{Система законов теоретической электротехники как эстафета фазовращателя на кубооктаэдре~\gls{symb:O2_3}}{
+  N_2 V_1 - N_1 V_2 \equiv 0, \qquad
+ N_1 I_1 - N_2 I_2 \;\equiv\; 0 \quad\Longrightarrow\quad
+ Z_{\mathrm{in}} \;=\; \left(\frac{N_1}{N_2}\right)^2 Z_{\mathrm{load}}.
+}{
+}
+
+\newformulaentry{mono-spring-force-potential-defs}{g07-027}{Четыре режима упругости, предел выносливости и упругий маятник}{
+  F_{\mathrm{spring}}(k, \Delta\varphi) \;=\; k\,\mathcal{S}_3(\Delta\varphi), \qquad
+ U_{\mathrm{spring}}(k, \Delta\varphi) \;=\; k\bigl(Q_\square(3) - \mathcal{C}_3(\Delta\varphi)\bigr), \qquad
+ \Phi_{\mathrm{fric}}(\Delta\varphi) \;=\; \mathbf{1}_{\{|\Delta\varphi| \ge 41\}}\,\Delta\varphi,
+}{
+}
+
+\newformulaentry{mono-hooke-lossless}{g07-028}{Режим~I --- Идеально упругий коридор Гука и предел неограниченной усталостной выносливости~\gls{symb:sigmaEndurance} (деформация от 0 до 40 шагов фазы)}{
+  F_{\mathrm{spring}}(1, \Delta\varphi) = \Delta\varphi, \qquad
+ U_{\mathrm{spring}}(1, \Delta\varphi) \;=\; \Delta\varphi, \qquad
+ \Phi_{\mathrm{fric}}(\Delta\varphi) \;\equiv\; 0,
+}{
+}
+
+\newformulaentry{mono-infinite-fatigue-endurance}{g07-029}{Режим~I --- Идеально упругий коридор Гука и предел неограниченной усталостной выносливости~\gls{symb:sigmaEndurance} (деформация от 0 до 40 шагов фазы)}{
+  D_{\mathrm{fatigue}}(N_{\mathrm{cycles}}, 40) := N_{\mathrm{cycles}}\cdot|\Phi_{\mathrm{fric}}(40)| \;\equiv\; 0 \qquad (\forall\,N_{\mathrm{cycles}} \in \mathbb{N}),
+}{
+}
+
+\newformulaentry{mono-uts-peak-128}{g07-030}{Режим~II --- Неупругое внутреннее трение и абсолютный предел прочности~\gls{symb:sigmaUTS} на четверти оборота (деформация от 41 до 128 шагов фазы)}{
+  F_{\mathrm{spring}}(1, 128) \;=\; Q_\square(3) \;=\; 128 \;\ge\; F_{\mathrm{spring}}(1, \varphi) \quad (\forall\,\varphi \in \mathbb{Z}_{512}), \qquad
+ \mathcal{C}_3(128) \;=\; 0.
+}{
+}
+
+\newformulaentry{mono-burgers-dislocation-jump}{g07-031}{Режим~IV --- Полупериодный потолок разрыва связи и рождение квантованной дислокации Бюргерса (переход с 256 на 257 шаг фазы)}{
+  q_e(256) \;=\; 0 \;\longrightarrow\; q_e(257) \;=\; +1, \qquad
+ w_f(0, 128, 256, 257) \;=\; +1, \qquad
+ \mathcal{B}_f \;=\; 512.
+}{
+}
+
+\newformulaentry{mono-metal-velocity-scaling}{g07-032}{Связанный упругий маятник на произвольных углах и масштабирование предельных напряжений и скоростей удара}{
+  \sigma_{-1} = \frac{5\,E}{8\,192}, \qquad
+ v_{-1} = \frac{5\,c_s}{8\,192}, \qquad
+ \sigma_{\mathrm{B}} = \frac{E}{512}, \qquad
+ v_{128} = \frac{c_s}{512}, \qquad
+ v_{\mathrm{Karman}} = \frac{c_s}{256}.
+}{
+  \whereitem{\gls{symb:sigmaEndurance}}{предел неограниченной усталостной выносливости материала}{Па}
+ \whereitem{\gls{symb:sigmaUTS}}{предел прочности материала на растяжение}{Па}
+ \whereitem{\gls{symb:auto:energyE}}{модуль упругости Юнга}{Па}
+ \whereitem{\gls{symb:cs}}{продольная скорость звука в материале}{м/с}
+ \whereitem{\gls{symb:vKarman}}{критическая скорость ударного разрыва фон Кармана}{м/с}
+}
+

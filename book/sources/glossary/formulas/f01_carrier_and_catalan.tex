@@ -1,0 +1,325 @@
+% Тематическая группа формул: Глава 1. Дискретный носитель, уравнение Каталана, кубооктаэдр и шаг Верле
+\setformulasection{g01-carrier}{g01-000}{Глава 1. Дискретный носитель, уравнение Каталана, кубооктаэдр и шаг Верле}
+
+\newformulaentry{mono-intro-light-cone}{g01-001}{Конечность скорости распространения взаимодействий и локальность}{
+  \|\Delta\mathbf{x}\| \;\le\; c\,\Delta t, \qquad \mathrm{d}s^2 \;=\; c^2\,\mathrm{d}t^2 - \|\mathrm{d}\mathbf{x}\|^2 \;\ge\; 0.
+}{
+  \whereitem{\Delta\mathbf{x}}{вектор пространственного перемещения сигнала}{м}
+ \whereitem{\gls{symb:clight}}{скорость света вдоль координатных осей}{м/с}
+ \whereitem{\Delta t}{интервал времени распространения сигнала}{с}
+ \whereitem{\mathrm{d}s^2}{квадрат релятивистского интервала пространства-времени}{м²}
+}
+
+\newformulaentry{mono-intro-continuity}{g01-002}{Конечность скорости распространения взаимодействий и локальность}{
+  \nabla\times\mathbf{E} \;=\; -\frac{\partial\mathbf{B}}{\partial t}, \qquad
+ \nabla\cdot\mathbf{B} \;=\; 0, \qquad
+ \frac{\partial\rho}{\partial t} + \nabla\cdot\mathbf{J} \;=\; 0.
+}{
+  \whereitem{\mathbf{E}}{вектор напряжённости электрического поля}{В/м}
+ \whereitem{\mathbf{B}}{вектор магнитной индукции}{Тл}
+ \whereitem{\rho}{объёмная плотность электрического заряда}{Кл/м³}
+ \whereitem{\mathbf{J}}{вектор плотности электрического тока}{А/м²}
+}
+
+\newformulaentry{mono-intro-newton-second}{g01-003}{Второй порядок уравнений движения по времени и обратимость}{
+  \mathbf{F} \;=\; \frac{\mathrm{d}\mathbf{p}}{\mathrm{d}t_{\mathrm{SI}}}, \qquad
+ \mathbf{v} \;=\; \frac{\mathrm{d}\mathbf{x}}{\mathrm{d}t_{\mathrm{SI}}}.
+}{
+  \whereitem{\gls{symb:Ffld}}{результирующая сила, действующая на узел}{Н}
+ \whereitem{\gls{symb:vecP}}{вектор импульса частицы (возбуждения)}{кг·м/с}
+ \whereitem{\mathbf{v}}{вектор макроскопической скорости}{м/с}
+ \whereitem{\mathbf{x}}{вектор пространственных координат}{м}
+ \whereitem{\gls{symb:tSI}}{макроскопическое время}{с}
+}
+
+\newformulaentry{mono-intro-nernst-planck}{g01-004}{Термодинамический запрет на макроскопическое вырождение вакуума}{
+  \mathrm{d}S \;\ge\; 0, \qquad \lim_{T\to 0} S \;=\; 0.
+}{
+  \whereitem{S}{термодинамическая энтропия замкнутой системы}{Дж/К}
+ \whereitem{T}{абсолютная термодинамическая температура}{К}
+}
+
+\newformulaentry{mono-intro-schrodinger-born}{g01-005}{Дискретность устойчивых состояний и интерференция амплитуд}{
+  i\hbar\,\frac{\partial\psi}{\partial t} \;=\; \hat{H}\psi, \qquad
+ \hat{H}^\dagger \;=\; \hat{H}, \qquad
+ w(a) \;=\; \bigl|\langle a \mid \psi \rangle\bigr|^2.
+}{
+  \whereitem{\gls{symb:hbar}}{приведённая постоянная Планка}{Дж·с}
+ \whereitem{\psi}{комплексная волновая функция квантового состояния}{1, нормир.}
+ \whereitem{\hat{H}}{самосопряжённый оператор Гамильтона (полной энергии)}{Дж}
+ \whereitem{w(a)}{вероятность (относительная частота) регистрации исхода $a$}{1, безразм.}
+}
+
+\newformulaentry{mono-intro-spinor-4pi}{g01-006}{Спинорная двузначность при поворотах}{
+  U(2\pi) \;=\; -I_2, \qquad U(4\pi) \;=\; +I_2.
+}{
+  \whereitem{U(\theta)}{унитарный спинорный оператор поворота на угол $\theta$}{1, безразм.}
+ \whereitem{I_2}{единичная матрица второго порядка в спинорном пространстве}{1, безразм.}
+}
+
+\newformulaentry{mono-intro-madelung}{g01-007}{Уравнения Маделунга (почему квантовая механика и механика Ньютона имеют общий корень)}{
+  \psi(\mathbf{x}, t) \;=\; \sqrt{\rho(\mathbf{x}, t)}\,\exp\!\left(\frac{i\,\varphi(\mathbf{x}, t)}{\hbar}\right), \qquad
+ \mathbf{p} \;=\; \nabla\varphi.
+}{
+  \whereitem{\rho(\mathbf{x}, t)}{плотность вероятности (квадрат модуля амплитуды)}{1/м³}
+ \whereitem{\varphi(\mathbf{x}, t)}{фаза волновой функции (действие)}{Дж·с}
+ \whereitem{\gls{symb:vecP}}{импульс элемента фазовой жидкости}{кг·м/с}
+}
+
+\newformulaentry{mono-intro-bekenstein}{g01-008}{Информационный предел Бекенштейна и парадокс бесконечной плотности записи в континууме}{
+  \ell_P^2 \;=\; \frac{\hbar G}{c^3}, \qquad
+ B \;=\; \frac{S}{k_B \ln 2} \;\le\; \frac{A}{4\,\ell_P^2\,\ln 2}.
+}{
+  \whereitem{\gls{symb:ellP}}{планковская длина}{м}
+ \whereitem{\gls{symb:Ggrav}}{гравитационная постоянная Ньютона}{м³/(кг·с²)}
+ \whereitem{\gls{symb:kB}}{постоянная Больцмана}{Дж/К}
+ \whereitem{B}{полный информационный (битовый) бюджет области}{1, бит}
+ \whereitem{A}{площадь поверхности причинной границы области}{м²}
+}
+
+\newformulaentry{mono-intro-alpha-def}{g01-009}{Свободные безразмерные константы, вписанные рукой}{
+  \alpha \;=\; \frac{e^2}{4\pi \varepsilon_0 \hbar c}, \qquad [\alpha] \;=\; 1.
+}{
+  \whereitem{\alpha}{безразмерная постоянная тонкой структуры}{1, безразм.}
+ \whereitem{e}{элементарный электрический заряд}{Кл}
+ \whereitem{\varepsilon_0}{электрическая постоянная вакуума}{Ф/м}
+}
+
+\newformulaentry{mono-intro-cartesian-runaway}{g01-010}{Программа клеточного автомата квантовой механики Г.~’т~Хоофта~\cite{tHooft2016}}{
+  \hat{\omega}_{\mathrm{cubic}}^2(\pi, \pi, \pi) \;=\; 4d \;=\; 12 \;>\; 4
+\quad\Longrightarrow\quad
+\cos\omega \;=\; 1 - \frac{\hat{\omega}_{\mathrm{cubic}}^2}{2} \;=\; -5 \;<\; -1,
+}{
+  \whereitem{\hat{\omega}_{\mathrm{cubic}}^2}{безразмерный оператор квадрата разностной частоты простой кубической сетки}{1, безразм.}
+\whereitem{\gls{symb:dimD}}{пространственная размерность решётки}{1, безразм.}
+}
+
+\newformulaentry{mono-nilpotency-d1d0-d2d1}{g01-011}{Отсутствие внешней памяти у природы}{
+  D_1 D_0 \;=\; 0, \qquad D_2 D_1 \;=\; 0
+}{
+}
+
+\newformulaentry{mono-no-ext-memory-kernel}{g01-012}{Отсутствие внешней памяти у природы}{
+  D_1\bigl(\mathbf{r} + D_0(\delta\boldsymbol{\chi})\bigr) \equiv D_1\mathbf{r},
+}{
+}
+
+\newformulaentry{mono-no-ext-memory-kernel-d2}{g01-013}{Отсутствие внешней памяти у природы}{
+  D_2\bigl(\mathbf{n} + D_1(\delta\mathbf{q})\bigr) \equiv D_2\mathbf{n}.
+}{
+  \whereitem{\gls{symb:D0}}{матричный оператор дискретного градиента на вершинах}{1, безразм.}
+ \whereitem{\gls{symb:D1}}{матричный оператор дискретного ротора на рёбрах}{1, безразм.}
+ \whereitem{\gls{symb:D2}}{матричный оператор дискретной дивергенции на гранях}{1, безразм.}
+}
+
+\newformulaentry{mono-nring-power-two}{g01-014}{Невозможность континуальной записи в~\gls{symb:auto:R} и конечность локального регистра ячейки}{
+  \phaseRingCount(d) \;=\; 2^{\mathrm{mod\_bits}(d)}.
+}{
+  \whereitem{\gls{symb:Nring}}{модуль однооборотного циклического фазового кольца}{1, состояний}
+ \whereitem{\gls{symb:dimD}}{пространственная размерность решётки}{1, безразм.}
+}
+
+\newformulaentry{mono-two-sorted-maltsev-system}{g01-015}{Двусортное представление по А.\,И.~Мальцеву}{
+  \mathfrak{A} \;=\; \bigl\langle \mathcal{M},\, \mathcal{T};\; \pi_{M\to T},\, \iota_{T\to M} \bigr\rangle,
+}{
+  \whereitem{\gls{symb:Mcal}}{дискретный носитель целочисленных фазовых колец~\gls{symb:Z4Q} на решётке~\gls{symb:Zd} с однооборотным регистром~\gls{symb:Z512}}{1, безразм.}
+ \whereitem{\gls{symb:Tcal}}{непрерывный континуальный носитель наблюдаемых траекторий и интегралов Римана}{1, безразм.}
+ \whereitem{\gls{symb:piMT}}{проективный оператор рациональной параметризации Вейерштрасса}{1, безразм.}
+ \whereitem{\gls{symb:iotaTM}}{линейный оператор ретракции с непрерывного носителя на дискретный}{1, безразм.}
+}
+
+\newformulaentry{mono-weierstrass-bijection-map}{g01-016}{Двусортное представление по А.\,И.~Мальцеву}{
+  \pi_{M\to T}(C, S) \;=\; \bigl(C^2 - S^2 \;:\; 2CS \;:\; C^2 + S^2\bigr), \qquad C^2 + S^2 \;\ge\; 1,
+}{
+}
+
+\newformulaentry{mono-catalan-lock}{g01-017}{Почему пространство трёхмерно и откуда возникает 9-битный регистр \gls{symb:Z512} (от неделимой занятости элементарного объёма и плотной упаковки без пустот к уравнению Каталана)}{
+  |\mathcal{B}_{\mathrm{cell}}(d)| \;=\; \dim M_d(\mathbb{Q})
+ \qquad\Longleftrightarrow\qquad
+ 1 + 2^d \;=\; d^2.
+}{
+  \whereitem{\gls{symb:dimD}}{пространственная размерность решётки}{1, безразм.}
+ \whereitem{\gls{symb:MdQ}}{полная матричная алгебра операторов перехода порядка $d\times d$}{1, безразм.}
+}
+
+\newformulaentry{mono-muvac-catalan-diff}{g01-018}{Почему пространство трёхмерно и откуда возникает 9-битный регистр \gls{symb:Z512} (от неделимой занятости элементарного объёма и плотной упаковки без пустот к уравнению Каталана)}{
+  \mu_{\mathrm{vac}}(3) \;=\; d^2 - 2^d \;=\; 9 - 8 \;=\; 1.
+}{
+}
+
+\newformulaentry{mono-isotropy-tensor}{g01-019}{Почему координационная сфера решётки --- именно 12-вершинный кубооктаэдр \gls{symb:O2_3} и три плоскости углов Эйлера}{
+  M \;=\; E^{\mathsf{T}}E \;=\; 8\,I_3 \;=\; |{\triangle}(3)|\,I_3,
+}{
+  \whereitem{E \in M_{12\times 3}(\mathbb{Z})}{матрица двенадцати направляющих векторов кубооктаэдра}{1, шаг решётки}
+ \whereitem{\gls{symb:I3}}{единичная матрица третьего порядка}{1, безразм.}
+}
+
+\newformulaentry{mono-dphiseam-21}{g01-020}{Физическое происхождение противофазного потолка~\gls{symb:PhiPauli}, доли полупериода на один луч кубооктаэдра~\gls{symb:dphiSeam} и порога дискретности~\gls{symb:dphiDisc}}{
+  \Delta\varphi_{\mathrm{seam}}(3) = N_\varphi(3) + |{\triangle}(3)| \;=\; 13 + 8 \;=\; 21 \;=\; \left\lfloor \frac{\Phi_{\mathrm{Pauli}}(3)}{|O_2(3)|} \right\rfloor,
+}{
+}
+
+\newformulaentry{mono-dphidisc-general-d}{g01-021}{Физическое происхождение противофазного потолка~\gls{symb:PhiPauli}, доли полупериода на один луч кубооктаэдра~\gls{symb:dphiSeam} и порога дискретности~\gls{symb:dphiDisc}}{
+  \Delta\varphi_{\mathrm{disc}}(d) = \frac{\phaseRingCount(d) + N_\varphi(d) + |{\triangle}(d)|}{N_\varphi(d)} \;=\; 1 + \frac{2^d\bigl(2^{2^d - d + 1} + 1\bigr)}{1 + 2d(d-1)}.
+}{
+}
+
+\newformulaentry{mono-dphidisc-41-derivation}{g01-022}{Физическое происхождение противофазного потолка~\gls{symb:PhiPauli}, доли полупериода на один луч кубооктаэдра~\gls{symb:dphiSeam} и порога дискретности~\gls{symb:dphiDisc}}{
+  \Delta\varphi_{\mathrm{disc}}(3) \;=\; \frac{512 + 13 + 8}{13} \;=\; 1 + \frac{8 \times 65}{13} \;=\; 1 + 40 \;=\; 41.
+}{
+  \whereitem{\gls{symb:dphiSeam}}{целочисленная доля полупериодного импульса на один луч кубооктаэдра (сумма 13 узлов ядра и 8 октантов, равная 21)}{1, шаг фазы}
+ \whereitem{\gls{symb:dphiDisc}}{целочисленный порог квантования (мёртвая зона затвора, равная 41)}{1, шаг фазы}
+}
+
+\newformulaentry{mono-lock1-catalan}{g01-023}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \mathrm{mod\_bits}(d) \;:=\; 1 + 2^d \;=\; d^2 \;=\; d + d(d-1);
+}{
+}
+
+\newformulaentry{mono-lock2-star-boolean}{g01-024}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  2\,|\square(d)| \;=\; 4d \;=\; 2d(d-1) \;=\; |O_2(d)|
+ \qquad\Longleftrightarrow\qquad
+ K_P(d)^2 \;=\; 2^{2|\square(d)|} \;=\; 2^{|O_2(d)|} \;=\; 2^{12} \;=\; 4\,096;
+}{
+}
+
+\newformulaentry{mono-lock3-gaussian-coulomb}{g01-025}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \widehat{M}(d) \;:=\; 1 + 2d(d-1)\cdot 2^d \;=\; \bigl(2(d-1)\bigr)^2 + \bigl(1 + 2^d\bigr)^2;
+}{
+}
+
+\newformulaentry{mono-lock4-heisenberg-div}{g01-026}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \Delta\varphi_{\mathrm{disc}}(d) \;:=\; \frac{2^{1+2^d} + \bigl(1 + 2d(d-1)\bigr) + 2^d}{1 + 2d(d-1)} \;\in\; \mathbb{Z}
+}{
+}
+
+\newformulaentry{mono-d3-constants}{g01-027}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  d = 3,
+}{
+}
+
+\newformulaentry{mono-d3-squares}{g01-028}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  |\square(3)| = 2d = 6,
+}{
+}
+
+\newformulaentry{mono-d3-triangles}{g01-029}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  |{\triangle}(3)| = 2^d = 8,
+}{
+}
+
+\newformulaentry{mono-d3-modbits}{g01-030}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \mathrm{mod\_bits}(3) = d^2 = 9,
+}{
+}
+
+\newformulaentry{mono-d3-nring}{g01-031}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \phaseRingCount(3) = 2^9 = 8^3 = 512,
+}{
+}
+
+\newformulaentry{mono-d3-muvac}{g01-032}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \mu_{\mathrm{vac}}(3) = d^2 - 2^d = 1,
+}{
+}
+
+\newformulaentry{mono-d3-qsquare}{g01-033}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  Q_\square(3) = 2^{d^2-2} = 128,
+}{
+}
+
+\newformulaentry{mono-d3-pauli}{g01-034}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \Phi_{\mathrm{Pauli}}(3) = 2 Q_\square(3) = 256,
+}{
+}
+
+\newformulaentry{mono-d3-kp}{g01-035}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  K_P(3) = 2^{2d} = 64,
+}{
+}
+
+\newformulaentry{mono-d3-mhat}{g01-036}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \widehat{M}(3) = 4^2 + 9^2 = 97,
+}{
+}
+
+\newformulaentry{mono-d3-dphidisc}{g01-037}{Четыре диофантова замка трёхмерности пространства и кольцо \gls{symb:Z512}}{
+  \Delta\varphi_{\mathrm{disc}}(3) = \frac{512 + 13 + 8}{13} = 41.
+}{
+  \whereitem{\gls{symb:dimD}}{пространственная размерность решётки}{1, безразм.}
+ \whereitem{\gls{symb:Nring}}{модуль однооборотного фазового кольца}{1, состояний}
+ \whereitem{\gls{symb:muVac}}{неделимый вакуумный квант амплитуды}{1, безразм.}
+ \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца}{1, шаг фазы}
+ \whereitem{\gls{symb:PhiPauli}}{полупериодный противофазный потолок Паули}{1, шаг фазы}
+ \whereitem{\gls{symb:KP}}{мантисса амплитуды и шаг стационарной фазы}{1, безразм.}
+ \whereitem{\gls{symb:Mhat}}{гауссов кулоновский модуль причинного ядра (97)}{1, состояний}
+ \whereitem{\gls{symb:dphiDisc}}{целочисленный порог квантования (мёртвая зона затвора, 41)}{1, шаг фазы}
+}
+
+\newformulaentry{mono-verlet-general-candidate}{g01-038}{Единственность симплектического закона Верле}{
+  \varphi(t+1) \;\equiv\; \alpha\,\varphi(t) + \beta\,\varphi(t-1) + \Phi_{\mathrm{gate}} \pmod{\phaseRingCount(d)}
+}{
+}
+
+\newformulaentry{mono-verlet-cond-jacobian}{g01-039}{Единственность симплектического закона Верле}{
+  \det J \;=\; -\beta \;=\; 1,
+}{
+}
+
+\newformulaentry{mono-verlet-cond-shift}{g01-040}{Единственность симплектического закона Верле}{
+  \varphi \;\mapsto\; \varphi + c \qquad\Longrightarrow\qquad \alpha + \beta \;=\; 1,
+}{
+}
+
+\newformulaentry{mono-verlet-alpha}{g01-041}{Единственность симплектического закона Верле}{
+  \alpha = 2 = \left(\frac{c_0}{c}\right)^2,
+}{
+}
+
+\newformulaentry{mono-verlet-beta}{g01-042}{Единственность симплектического закона Верле}{
+  \beta = -1,
+}{
+}
+
+\newformulaentry{mono-verlet-law}{g01-043}{Единственность симплектического закона Верле}{
+  \varphi(t+1) \equiv \bigl(2\varphi(t) - \varphi(t-1) + \Phi_{\mathrm{gate}}\bigr) \bmod 512.
+}{
+}
+
+\newformulaentry{mono-verlet-reverse}{g01-044}{Единственность симплектического закона Верле}{
+  \varphi(t-1) \;\equiv\; \bigl(2\varphi(t) - \varphi(t+1) + \Phi_{\mathrm{gate}}\bigr) \bmod 512.
+}{
+  \whereitem{\gls{symb:auto:alpha}}{коэффициент удвоения текущей фазы в рекурсии Верле}{1, безразм.}
+ \whereitem{\gls{symb:auto:beta}}{коэффициент возврата прошлой фазы}{1, безразм.}
+ \whereitem{\gls{symb:c0}}{тактовая скорость связи вдоль ребра кубооктаэдра}{м/с}
+ \whereitem{\gls{symb:clight}}{фазовая скорость фронта в координатных осях}{м/с}
+}
+
+\newformulaentry{mono-cuboct-laplacian-cond}{g01-045}{Единственность изотропной кубооктаэдрической оболочки \gls{symb:O2_3}}{
+  \Delta f(\mathbf{0}) \;=\; \frac{1}{4}\sum_{\mathbf{e}\in O_2(3)}\bigl(f(\mathbf{e}) - f(\mathbf{0})\bigr),
+}{
+}
+
+\newformulaentry{mono-cuboct-def}{g01-046}{Единственность изотропной кубооктаэдрической оболочки \gls{symb:O2_3}}{
+  O_2(3) = \bigl\{\mathbf{e} \in \{-1, 0, +1\}^3 \;\big|\; e_x^2 + e_y^2 + e_z^2 = 2\bigr\},
+}{
+}
+
+\newformulaentry{mono-cuboct-card}{g01-047}{Единственность изотропной кубооктаэдрической оболочки \gls{symb:O2_3}}{
+  |N(3)| = |O_2(3)| \;=\; 12.
+}{
+}
+
+\newformulaentry{mono-cuboct-shells}{g01-048}{Единственность изотропной кубооктаэдрической оболочки \gls{symb:O2_3}}{
+  S_k(3) = 10k^2 + 2 \quad (k \ge 1),
+}{
+}
+
+\newformulaentry{mono-cuboct-shells-1234}{g01-049}{Единственность изотропной кубооктаэдрической оболочки \gls{symb:O2_3}}{
+  (S_1, S_2, S_3, S_4) = (12, 42, 92, 162).
+}{
+  \whereitem{\gls{symb:O2_3}}{двенадцативершинная координационная оболочка кубооктаэдра}{1, узлов}
+ \whereitem{\gls{symb:B1_3}}{тринадцатиузловое причинное ядро кубооктаэдра}{1, узлов}
+ \whereitem{\gls{symb:S1}}{первая координационная сфера кубооктаэдра}{1, узлов}
+}
+

@@ -8,14 +8,8 @@
 \label{sec:applied-chemical-operators}
 
 Для ковалентной связи кратности от 1 до 3 (одиночное ребро~\gls{symb:K2}, общая треугольная грань~\gls{symb:K3} или тетраэдрическая клика~\gls{symb:K4} кубооктаэдра~\gls{symb:O2_3}), соединяющей узлы с валентными амплитудами от 1 до мантиссы~\gls{symb:KP} (64) и относительной фазой на кольце~\gls{symb:Z512}, определим четыре аналитических оператора химической реакции:
-\begin{align}
-\label{eq:applied-chem-bond-ops}
- \mathcal{E}_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,\mathcal{C}_3(d\varphi), &
- \delta K_{\mathrm{bond}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,|\mathrm{wrap}_{512}(d\varphi)|, \\
-\label{eq:applied-chem-current-enthalpy-ops}
- \mathcal{J}_{\mathrm{rxn}}(b,\mu_x,\mu_y,d\varphi) &\;:=\; b\,(\mu_x\mu_y)\,\mathcal{S}_3(d\varphi), &
- \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) &\;:=\; H_{\mathrm{R}} - H_{\mathrm{P}}.
-\end{align}
+\useformulashort{applied-chem-bond-ops}
+\useformulashort{applied-chem-current-enthalpy-ops}
 
 \begin{theorem}[Химическая кинетика, переходное состояние на четверть-периоде \gls{symb:Qsquare} и катализ на \gls{symb:O2_3}]
 \label{thm:applied-chemical-reactions-and-catalysis}
@@ -24,12 +18,7 @@
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Сохранение бюджета связи и седловая точка переходного состояния на четверть-периоде~\gls{symb:Qsquare} (128):}
  вдоль координаты реакции выполняются точные инварианты бюджета связи и нормы~\gls{symb:L1}:
- \begin{equation}
- \label{eq:applied-bond-budget-and-l1}
- \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \;=\; 128\,b\,\mu_x\mu_y,
- \qquad
- |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi)| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi)| \;=\; 128.
- \end{equation}
+ \useformulashort{applied-bond-budget-and-l1}
  В минимуме реагентов (нулевая разность фаз) связывающая энергия максимальна (+128), а реакционный ток равен нулю. В седловой точке переходного состояния на четверть-периоде~\gls{symb:Qsquare} (128 шагов фазы) связывающая проекция~\gls{symb:C3} разрываемой связи \emph{обращается строго в нуль} (связь полностью разблокирована), тогда как реакционный ток переноса электронной плотности~\gls{symb:S3} достигает абсолютного максимума (128), а при сдвигах свыше 128 связывающая проекция становится отрицательной (разрыхляющей) вплоть до спинового переворота Паули~\gls{symb:PhiPauli} при фазе 256.
 \item \textbf{Точный целочисленный закон Гесса и нулевая энтальпия каталитического цикла:}
  для любой многостадийной цепочки интермедиатов и переходных состояний сумма энтальпий стадий тождественно равна прямой энтальпии реакции:

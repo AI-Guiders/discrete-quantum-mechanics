@@ -13,15 +13,7 @@
 \label{thm:eng-dc-ohm-mppt}
 \lean{LogicCohomology}
 Стационарный сдвиг фазы между соседними узлами кубооктаэдра~\gls{symb:O2_3} в первом квадранте делит бюджет четверти кольца~\gls{symb:Qsquare} (128) между напряжением и током фазовой эстафеты:
-\begin{equation}
- \label{eq:eng-dc-ohm-mppt}
- V(k) + I(k) \;\equiv\; 128, \qquad
- P(k) \;=\; V(k)\,I(k) \;=\; 64^2 - (64 - k)^2 \;\le\; 4\,096 \;=\; K_P(3)^2,
-\end{equation}
-\wherelegend{
- \whereitem{\gls{symb:Qsquare}}{четверть-период фазового кольца (суммарный бюджет грани 128)}{1, шаг фазы}
- \whereitem{\gls{symb:KP}}{биссектриса согласования импеданса (64)}{1, шаг фазы}
-}
+\useformula{eng-dc-ohm-mppt}
 достигая максимума передачи мощности на биссектрисе~\gls{symb:KP} (при равенстве напряжения и тока 64). Внутри подпорогового беспотерьного коридора~\gls{symb:dphiDisc} (до 40 шагов фазы) излучение фононов тождественно равно нулю (баллистический и сверхпроводящий режим), тогда как при сдвигах от 41 шага и выше на дефектах решётки излучается от 1 до 6 фононных квантов (закон Джоуля--Ленца) с рождением вихревых магнитных плакетов.
 \end{theorem}
 
@@ -42,12 +34,7 @@
 \label{thm:eng-ac-rlc}
 \lean{LogicCohomology}
 Ёмкостный и индуктивный сдвиги фазы на четверть периода~\gls{symb:Qsquare} (128 шагов в противоположные стороны на кольце~\gls{symb:Z512}) удовлетворяют точным суммам:
-\begin{equation}
- \label{eq:eng-ac-rlc}
- \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)\,\mathcal{S}_3(\varphi) = 0, \qquad
- \sum_{\varphi=0}^{511} \mathcal{C}_3(\varphi)^2 = 2\,796\,288, \qquad
- \mathcal{C}_3(\varphi + 128) + \mathcal{C}_3(\varphi + 384) \;\equiv\; 0 \quad (\forall\varphi\in\mathbb{Z}_{512}),
-\end{equation}
+\useformulashort{eng-ac-rlc}
 доказывая равенство нулю работы реактивной мощности за период и поточечную взаимную аннигиляцию реактивных напряжений индуктивности и ёмкости в резонансе.
 \end{theorem}
 
@@ -55,11 +42,7 @@
 \label{thm:eng-rectifiers}
 \lean{LogicCohomology}
 Безветвевой однополупериодный выпрямитель и двухполупериодный четырёхдиодный мост Гретца дают точные целочисленные заряды и средние токи на кольце~\gls{symb:Z512} без участия трансцендентного числа~\gls{symb:auto:pi}:
-\begin{equation}
- \label{eq:eng-rectifiers}
- \sum_{\varphi=0}^{511}\mathrm{rect}_{1/2}\bigl(\mathcal{S}_3(\varphi)\bigr) = 16\,384 = 128^2 \;\;(\bar{I}_{1/2} = 32), \qquad
- \sum_{\varphi=0}^{511}\bigl|\mathcal{S}_3(\varphi)\bigr| = 32\,768 = 2\times 128^2 \;\;(\bar{I}_{\mathrm{Graetz}} = 64 = K_P),
-\end{equation}
+\useformulashort{eng-rectifiers}
 а двухфазный квадратурный мостовой выпрямитель (со сдвигом фаз на четверть кольца~\gls{symb:Qsquare}) обеспечивает постоянный выход без сглаживающего конденсатора с нулевыми пульсациями на каждом такте благодаря инвариантности нормы~\gls{symb:L1}:
 \[
  |\mathcal{C}_3(\varphi)| + |\mathcal{S}_3(\varphi)| \;\equiv\; 128 \;=\; Q_\square(3).

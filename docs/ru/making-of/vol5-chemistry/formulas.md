@@ -4,7 +4,9 @@
 
 ## [От кубооктаэдра ГЦК к атому, экранированию и ковалентной связи](ch01.md)
 
-**[(1)](ch01.md#eq:chem-electron-13node-partition)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-electron-13node-partition`
+### §1.2. Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел
+
+**[(1)](ch01.md#eq:chem-electron-13node-partition)** · §1.2 · `eq:chem-electron-13node-partition`
 
 $$
 N_\varphi
@@ -16,7 +18,7 @@ $$
 
 ---
 
-**[(2)](ch01.md#eq:chem-madelung-periods)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-madelung-periods`
+**[(2)](ch01.md#eq:chem-madelung-periods)** · §1.2 · `eq:chem-madelung-periods`
 
 $$
 \begin{aligned}
@@ -27,7 +29,7 @@ $$
 
 ---
 
-**[(3)](ch01.md#eq:chem-nuclear-magic-polynomials)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-nuclear-magic-polynomials`
+**[(3)](ch01.md#eq:chem-nuclear-magic-polynomials)** · §1.2 · `eq:chem-nuclear-magic-polynomials`
 
 $$
 \begin{aligned}
@@ -38,7 +40,7 @@ $$
 
 ---
 
-**[(4)](ch01.md#eq:chem-island-of-stability-184)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-island-of-stability-184`
+**[(4)](ch01.md#eq:chem-island-of-stability-184)** · §1.2 · `eq:chem-island-of-stability-184`
 
 $$
 N_{\mathrm{island}} = M_{\mathrm{magic}}^{(\mathrm{high})}( N_{\mathrm{hier}} ) = \frac{ N_{\mathrm{hier}} \bigl( N_{\mathrm{hier}} ^2 + d_{\mathrm{out}}(E)\bigr)}{d} = \frac{8(64 + 5)}{3} = 184, \tag{4}
@@ -46,7 +48,7 @@ $$
 
 ---
 
-**[(5)](ch01.md#eq:chem-lead208-terminal-identity)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-lead208-terminal-identity`
+**[(5)](ch01.md#eq:chem-lead208-terminal-identity)** · §1.2 · `eq:chem-lead208-terminal-identity`
 
 $$
 \begin{aligned}
@@ -58,7 +60,7 @@ $$
 
 ---
 
-**[(6)](ch01.md#eq:chem-period8-19-partition)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-period8-19-partition`
+**[(6)](ch01.md#eq:chem-period8-19-partition)** · §1.2 · `eq:chem-period8-19-partition`
 
 $$
 \begin{aligned}
@@ -69,7 +71,7 @@ $$
 
 ---
 
-**[(7)](ch01.md#eq:chem-finite-nucleus-qed-diving)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-finite-nucleus-qed-diving`
+**[(7)](ch01.md#eq:chem-finite-nucleus-qed-diving)** · §1.2 · `eq:chem-finite-nucleus-qed-diving`
 
 $$
 Z_{\mathrm{crit}}^{\mathrm{QED}} \in \bigl\{Z_{\mathrm{point}}^{\mathrm{EM}} + d_{\mathrm{out}}(E)d_{\mathrm{out}}(V),\; Z_{\mathrm{point}}^{\mathrm{EM}} + |\square|^2\bigr\} = \bigl\{172,\; 173\bigr\}, \tag{7}
@@ -77,7 +79,7 @@ $$
 
 ---
 
-**[(8)](ch01.md#eq:chem-fcc-discrete-gauss-edges)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-fcc-discrete-gauss-edges`
+**[(8)](ch01.md#eq:chem-fcc-discrete-gauss-edges)** · §1.2 · `eq:chem-fcc-discrete-gauss-edges`
 
 $$
 \begin{aligned}
@@ -88,7 +90,7 @@ $$
 
 ---
 
-**[(9)](ch01.md#eq:chem-fcc-harmonic-green)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-fcc-harmonic-green`
+**[(9)](ch01.md#eq:chem-fcc-harmonic-green)** · §1.2 · `eq:chem-fcc-harmonic-green`
 
 $$
 G_{\mathrm{FCC}}(k) = \sum_{m=k+1}^{\infty} \frac{d}{m^d - (m-1)^d} = \sum_{m=k+1}^{\infty} \frac{3}{3m^2 - 3m + 1}, \tag{9}
@@ -96,7 +98,7 @@ $$
 
 ---
 
-**[(10)](ch01.md#eq:chem-fcc-graph-dirac-matrix)** · §1.2 — *Внутренняя структура 13-узлового электрона и комбинаторный вывод всей периодической системы Менделеева и ядерных магических чисел* · `eq:chem-fcc-graph-dirac-matrix`
+**[(10)](ch01.md#eq:chem-fcc-graph-dirac-matrix)** · §1.2 · `eq:chem-fcc-graph-dirac-matrix`
 
 $$
 \begin{aligned}
@@ -112,7 +114,9 @@ $$
 
 ---
 
-**[(11)](ch01.md#eq:chem-lone-pair-angle)** · §1.5 — *Правило октета и геометрия органических углов $sp^3$ и $sp^2$ на ГЦК* · `eq:chem-lone-pair-angle`
+### §1.5. Правило октета и геометрия органических углов $sp^3$ и $sp^2$ на ГЦК
+
+**[(11)](ch01.md#eq:chem-lone-pair-angle)** · §1.5 · `eq:chem-lone-pair-angle`
 
 $$
 \cos\theta(m_{\mathrm{LP}})
@@ -124,7 +128,9 @@ $$
 
 ## [Второй период ($\text{Li}\ldots\text{Ne}$), ковалентные радиусы и четвёрка жизни $\text{H, C, N, O}$](ch02.md)
 
-**[(12)](ch02.md#eq:chem-covalent-radius-law)** · §2.2 — *Линейный закон ковалентных радиусов второго периода и длина пептидной связи* · `eq:chem-covalent-radius-law`
+### §2.2. Линейный закон ковалентных радиусов второго периода и длина пептидной связи
+
+**[(12)](ch02.md#eq:chem-covalent-radius-law)** · §2.2 · `eq:chem-covalent-radius-law`
 
 $$
 r_{\mathrm{cov}}(Z)
@@ -135,7 +141,7 @@ $$
 
 ---
 
-**[(13)](ch02.md#eq:chem-multiple-bond-radius)** · §2.2 — *Линейный закон ковалентных радиусов второго периода и длина пептидной связи* · `eq:chem-multiple-bond-radius`
+**[(13)](ch02.md#eq:chem-multiple-bond-radius)** · §2.2 · `eq:chem-multiple-bond-radius`
 
 $$
 r_{\mathrm{cov}}^{(b)}(Z) =  \kappa _{\mathrm{hex}}^{b-1}\,r_{\mathrm{cov}}^{(1)}(Z),
@@ -144,7 +150,9 @@ $$
 
 ---
 
-**[(14)](ch02.md#eq:chem-period3-covalent-radius)** · §2.3 — *Переход к третьему периоду ($\text{Si, P, S}$): фосфатный хребет ДНК и дисульфидные мосты* · `eq:chem-period3-covalent-radius`
+### §2.3. Переход к третьему периоду ($\text{Si, P, S}$): фосфатный хребет ДНК и дисульфидные мосты
+
+**[(14)](ch02.md#eq:chem-period3-covalent-radius)** · §2.3 · `eq:chem-period3-covalent-radius`
 
 $$
 r_{\mathrm{cov}}^{(n=3)}(Z_3)
@@ -155,7 +163,7 @@ $$
 
 ---
 
-**[(15)](ch02.md#eq:chem-pi-suppression-si)** · §2.3 — *Переход к третьему периоду ($\text{Si, P, S}$): фосфатный хребет ДНК и дисульфидные мосты* · `eq:chem-pi-suppression-si`
+**[(15)](ch02.md#eq:chem-pi-suppression-si)** · §2.3 · `eq:chem-pi-suppression-si`
 
 $$
 \frac{E_\pi(\text{Si}) / E_\sigma(\text{Si})}{E_\pi(\text{C}) / E_\sigma(\text{C})}
@@ -167,7 +175,7 @@ $$
 
 ---
 
-**[(16)](ch02.md#eq:chem-diophantine-backbone-13)** · §2.3 — *Переход к третьему периоду ($\text{Si, P, S}$): фосфатный хребет ДНК и дисульфидные мосты* · `eq:chem-diophantine-backbone-13`
+**[(16)](ch02.md#eq:chem-diophantine-backbone-13)** · §2.3 · `eq:chem-diophantine-backbone-13`
 
 $$
 \frac{r_{\mathrm{cov}}^{(1)}(Z_1) + r_{\mathrm{cov}}^{(1)}(Z_2)}{r_{\mathrm{cov}}(\text{H})}
@@ -179,9 +187,11 @@ $$
 
 ---
 
-## [Водородная связь, вода $\text{H}_2\text{O}$, замок Уотсона–Крика и ключ к геному](ch03.md)
+## [Водородная связь, вода $\text{H}_2\text{O}$, водородное спаривание по Дж. Уотсону и Ф. Крику и ключ к геному](ch03.md)
 
-**[(17)](ch03.md#eq:chem-hbond-quantum)** · §3.1 — *Изоэнергетический резонанс кислорода и водорода и квант водородной связи* · `eq:chem-hbond-quantum`
+### §3.1. Изоэнергетический резонанс кислорода и водорода и квант водородной связи
+
+**[(17)](ch03.md#eq:chem-hbond-quantum)** · §3.1 · `eq:chem-hbond-quantum`
 
 $$
 E_{\mathrm{HB}}
@@ -194,7 +204,7 @@ $$
 
 ---
 
-**[(18)](ch03.md#eq:chem-hard-soft-hierarchy-12)** · §3.1 — *Изоэнергетический резонанс кислорода и водорода и квант водородной связи* · `eq:chem-hard-soft-hierarchy-12`
+**[(18)](ch03.md#eq:chem-hard-soft-hierarchy-12)** · §3.1 · `eq:chem-hard-soft-hierarchy-12`
 
 $$
 \frac{E_{\mathrm{hard}}}{E_{\mathrm{soft}}} \;\ge\;  N_{12} = 12. \tag{18}
@@ -202,7 +212,7 @@ $$
 
 ---
 
-**[(19)](ch03.md#eq:chem-universal-mobility-window)** · §3.1 — *Изоэнергетический резонанс кислорода и водорода и квант водородной связи* · `eq:chem-universal-mobility-window`
+**[(19)](ch03.md#eq:chem-universal-mobility-window)** · §3.1 · `eq:chem-universal-mobility-window`
 
 $$
 \frac{1}{\lfloor B_V \rfloor} = \frac{1}{9}
@@ -212,7 +222,7 @@ $$
 
 ---
 
-**[(20)](ch03.md#eq:chem-three-soft-quanta-ladder)** · §3.1 — *Изоэнергетический резонанс кислорода и водорода и квант водородной связи* · `eq:chem-three-soft-quanta-ladder`
+**[(20)](ch03.md#eq:chem-three-soft-quanta-ladder)** · §3.1 · `eq:chem-three-soft-quanta-ladder`
 
 $$
 E_{\mathrm{soft}}^{(m)} \in \left\{
@@ -225,7 +235,9 @@ $$
 
 ---
 
-**[(21)](ch03.md#eq:planetogenesis-reaction-identities)** · §3.4 — *Универсальный оператор планетогенеза, реакций дифференциации всех типов планетных ядер и межэтажного изоморфизма замкнутых оболочек* · `eq:planetogenesis-reaction-identities`
+### §3.4. Универсальный оператор планетогенеза, реакций дифференциации всех типов планетных ядер и межэтажного изоморфизма замкнутых оболочек
+
+**[(21)](ch03.md#eq:planetogenesis-reaction-identities)** · §3.4 · `eq:planetogenesis-reaction-identities`
 
 $$
 \begin{aligned}
@@ -245,7 +257,9 @@ $$
 
 ## [Обработка результатов измерений](ch05.md)
 
-**[(22)](ch05.md#eq:expanded-uncertainty)** · §5.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §5.2. Прямые измерения
+
+**[(22)](ch05.md#eq:expanded-uncertainty)** · §5.2 · `eq:expanded-uncertainty`
 
 $$
 U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{22}
@@ -253,7 +267,9 @@ $$
 
 ---
 
-**[(23)](ch05.md#eq:indirect-func-def)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
+### §5.3. Косвенные измерения и перенос неопределённости
+
+**[(23)](ch05.md#eq:indirect-func-def)** · §5.3 · `eq:indirect-func-def`
 
 $$
 y \;=\; f(x_1, \dots, x_n) \tag{23}
@@ -261,7 +277,7 @@ $$
 
 ---
 
-**[(24)](ch05.md#eq:gum-linear)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(24)](ch05.md#eq:gum-linear)** · §5.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
@@ -270,7 +286,7 @@ $$
 
 ---
 
-**[(25)](ch05.md#eq:gum-relative)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(25)](ch05.md#eq:gum-relative)** · §5.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
@@ -280,7 +296,7 @@ $$
 
 ---
 
-**[(26)](ch05.md#eq:para-ps-tau)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(26)](ch05.md#eq:para-ps-tau)** · §5.3 · `eq:para-ps-tau`
 
 $$
 \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{26}
@@ -298,7 +314,7 @@ $$
 
 ---
 
-**[(27)](ch05.md#eq:tau-relative-unc)** · §5.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(27)](ch05.md#eq:tau-relative-unc)** · §5.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
@@ -307,7 +323,9 @@ $$
 
 ---
 
-**[(28)](ch05.md#eq:student-ci)** · §5.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §5.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(28)](ch05.md#eq:student-ci)** · §5.4 · `eq:student-ci`
 
 $$
 \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{28}
@@ -315,7 +333,9 @@ $$
 
 ---
 
-**[(29)](ch05.md#eq:combined-unc)** · §5.5 — *Сравнение с эталоном* · `eq:combined-unc`
+### §5.5. Сравнение с эталоном
+
+**[(29)](ch05.md#eq:combined-unc)** · §5.5 · `eq:combined-unc`
 
 $$
 u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{29}
@@ -323,7 +343,7 @@ $$
 
 ---
 
-**[(30)](ch05.md#eq:en-score)** · §5.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(30)](ch05.md#eq:en-score)** · §5.5 · `eq:en-score`
 
 $$
 E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{30}
@@ -331,7 +351,9 @@ $$
 
 ---
 
-**[(31)](ch05.md#eq:chi2-cov-metric)** · §5.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+### §5.6. Совместная проверка нескольких наблюдаемых
+
+**[(31)](ch05.md#eq:chi2-cov-metric)** · §5.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}

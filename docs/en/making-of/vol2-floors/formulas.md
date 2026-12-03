@@ -1,10 +1,12 @@
-# Указатель формул
+# Formula Index
 
-Полный указатель всех **13** нумерованных формул тома (`Индекс -> Контекст -> Формула`). Нажмите на номер любой формулы, чтобы перейти непосредственно к её выводу в тексте главы.
+Complete index of all **13** numbered equations in this volume (`Index -> Context -> Formula`). Click any equation number to jump directly to its derivation in the text.
 
 ## [Этаж 1. Чуть выше: облако и $\varepsilon$-оболочки](ch03.md)
 
-**[(1)](ch03.md#eq:floor1-channel-ceiling)** · §3.7 — *Возбуждённые состояния и релаксация* · `eq:floor1-channel-ceiling`
+### §3.7. Возбуждённые состояния и релаксация
+
+**[(1)](ch03.md#eq:floor1-channel-ceiling)** · §3.7 · `eq:floor1-channel-ceiling`
 
 $$
 n_{\mathrm{ticks}}^{\max}(d_{\mathrm{out}})
@@ -23,7 +25,9 @@ $$
 
 ## [Этаж 2. Составной узел: кварки и квантовые числа](ch04.md)
 
-**[(2)](ch04.md#eq:floor2-pmns-exact-fractions)** · §4.6 — *Единый вихревой атлас частиц, матриц смешивания CKM/PMNS и каналов распада Стандартной модели на кликах кубооктаэдра* · `eq:floor2-pmns-exact-fractions`
+### §4.6. Единый вихревой атлас частиц, матриц смешивания CKM/PMNS и каналов распада Стандартной модели на кликах кубооктаэдра
+
+**[(2)](ch04.md#eq:floor2-pmns-exact-fractions)** · §4.6 · `eq:floor2-pmns-exact-fractions`
 
 $$
 \begin{aligned}
@@ -35,7 +39,7 @@ $$
 
 ---
 
-**[(3)](ch04.md#eq:floor2-ckm-gaussian-97)** · §4.6 — *Единый вихревой атлас частиц, матриц смешивания CKM/PMNS и каналов распада Стандартной модели на кликах кубооктаэдра* · `eq:floor2-ckm-gaussian-97`
+**[(3)](ch04.md#eq:floor2-ckm-gaussian-97)** · §4.6 · `eq:floor2-ckm-gaussian-97`
 
 $$
 \begin{aligned}
@@ -50,7 +54,9 @@ $$
 
 ## [Обработка результатов измерений](ch06.md)
 
-**[(4)](ch06.md#eq:expanded-uncertainty)** · §6.2 — *Прямые измерения* · `eq:expanded-uncertainty`
+### §6.2. Прямые измерения
+
+**[(4)](ch06.md#eq:expanded-uncertainty)** · §6.2 · `eq:expanded-uncertainty`
 
 $$
 U(x) \;=\; k\,u(x), \qquad k \;\approx\; 2, \tag{4}
@@ -58,7 +64,9 @@ $$
 
 ---
 
-**[(5)](ch06.md#eq:indirect-func-def)** · §6.3 — *Косвенные измерения и перенос неопределённости* · `eq:indirect-func-def`
+### §6.3. Косвенные измерения и перенос неопределённости
+
+**[(5)](ch06.md#eq:indirect-func-def)** · §6.3 · `eq:indirect-func-def`
 
 $$
 y \;=\; f(x_1, \dots, x_n) \tag{5}
@@ -66,7 +74,7 @@ $$
 
 ---
 
-**[(6)](ch06.md#eq:gum-linear)** · §6.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-linear`
+**[(6)](ch06.md#eq:gum-linear)** · §6.3 · `eq:gum-linear`
 
 $$
 u^2(y) \;=\; \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^{\!2} u^2(x_i)
@@ -75,7 +83,7 @@ $$
 
 ---
 
-**[(7)](ch06.md#eq:gum-relative)** · §6.3 — *Косвенные измерения и перенос неопределённости* · `eq:gum-relative`
+**[(7)](ch06.md#eq:gum-relative)** · §6.3 · `eq:gum-relative`
 
 $$
 \left(\frac{u(y)}{|y|}\right)^{\!2}
@@ -85,13 +93,13 @@ $$
 
 ---
 
-**[(8)](ch06.md#eq:para-ps-tau)** · §6.3 — *Косвенные измерения и перенос неопределённости* · `eq:para-ps-tau`
+**[(8)](ch06.md#eq:para-ps-tau)** · §6.3 · `eq:para-ps-tau`
 
 $$
 \tau \;=\; \frac{2\hbar}{m_e c^2\,\alpha_{\mathrm{fs}}^{\,5}}. \tag{8}
 $$
 
-*где:*
+*where:*
 
 -   $\hbar$ — приведённая постоянная Планка `[Дж·с]`
 
@@ -103,7 +111,7 @@ $$
 
 ---
 
-**[(9)](ch06.md#eq:tau-relative-unc)** · §6.3 — *Косвенные измерения и перенос неопределённости* · `eq:tau-relative-unc`
+**[(9)](ch06.md#eq:tau-relative-unc)** · §6.3 · `eq:tau-relative-unc`
 
 $$
 \frac{u(\tau)}{\tau}
@@ -112,7 +120,9 @@ $$
 
 ---
 
-**[(10)](ch06.md#eq:student-ci)** · §6.4 — *Выборка, стандартная ошибка и распределение Стьюдента* · `eq:student-ci`
+### §6.4. Выборка, стандартная ошибка и распределение Стьюдента
+
+**[(10)](ch06.md#eq:student-ci)** · §6.4 · `eq:student-ci`
 
 $$
 \bar{x} \;\pm\; t_{n-1,\,1-\alpha/2}\,\frac{s}{\sqrt{n}}. \tag{10}
@@ -120,7 +130,9 @@ $$
 
 ---
 
-**[(11)](ch06.md#eq:combined-unc)** · §6.5 — *Сравнение с эталоном* · `eq:combined-unc`
+### §6.5. Сравнение с эталоном
+
+**[(11)](ch06.md#eq:combined-unc)** · §6.5 · `eq:combined-unc`
 
 $$
 u_{\mathrm{comb}} \;=\; \sqrt{u_{\mathrm{mod}}^2 + u_{\mathrm{ref}}^2}, \tag{11}
@@ -128,7 +140,7 @@ $$
 
 ---
 
-**[(12)](ch06.md#eq:en-score)** · §6.5 — *Сравнение с эталоном* · `eq:en-score`
+**[(12)](ch06.md#eq:en-score)** · §6.5 · `eq:en-score`
 
 $$
 E_n \;=\; \frac{|y_{\mathrm{mod}} - y_{\mathrm{ref}}|}{u_{\mathrm{comb}}}. \tag{12}
@@ -136,7 +148,9 @@ $$
 
 ---
 
-**[(13)](ch06.md#eq:chi2-cov-metric)** · §6.6 — *Совместная проверка нескольких наблюдаемых* · `eq:chi2-cov-metric`
+### §6.6. Совместная проверка нескольких наблюдаемых
+
+**[(13)](ch06.md#eq:chi2-cov-metric)** · §6.6 · `eq:chi2-cov-metric`
 
 $$
 \chi^2 \;=\; (\mathbf{y}_{\mathrm{mod}} - \mathbf{y}_{\mathrm{ref}})^{\mathsf{T}}

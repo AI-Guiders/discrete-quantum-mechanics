@@ -10,10 +10,7 @@
 \item \textbf{Полый эпителиальный пузырёк (альвеола / ацинус на первой сфере~\gls{symb:S1}):}
  однократное радиальное деление клетки-основательницы в \gls{symb:auto:me8eeeacb} вдоль всех \gls{symb:auto:m35877159} каналов звезды заселяет первую координационную сферу \gls{symb:S1} (\gls{symb:auto:md7f53417}), после чего центральная клетка оказывается замкнутой по всем \gls{symb:auto:m79c6da9c} граням и освобождает просвет (люмен).
  Оставшиеся 12 клеток стенки пузырька связаны между собой ровно по рёбрам однотактового кубооктаэдра:
- \begin{equation}
- \label{eq:bio-vesicle-24-contacts}
- N_{\mathrm{contacts}}(S_1) = \frac{1}{2}\,\geomNeighborTwelve\,d_{\mathrm{lat}}(V) = \frac{12\times 4}{2} = 24 = |E_{\mathrm{cuboct}}|
- \end{equation}
+ \useformulashort{bio-vesicle-24-contacts}
  с суммарной энергией гомотипического сцепления \gls{symb:auto:m6034405e}.
 \item \textbf{Шестислойная колонка неокортекса (\gls{symb:auto:mbd638444} слоёв, 42 нейрона, 41 деление, 147 контактов):}
  число канонических ламинарных слоёв коры головного мозга млекопитающих (Слои~\gls{symb:auto:m8f24b66a}) равно числу квадратных граней кубооктаэдра \gls{symb:auto:mb383fe9a}, а каждая элементарная гексагональная мини-колонка в срезе \gls{symb:auto:m1778cd99} содержит 1 центральный нейрон и \gls{symb:auto:m8da189e3} окружающих нейронов первой гексагональной звезды:
@@ -21,25 +18,11 @@
  N_{\mathrm{mini}} = 1 + |N_6| = 7 = d_{\mathrm{out}}(V) = d_{\mathrm{soft}}.
  \]
  Следовательно, полная шестислойная кортикальная колонка содержит ровно число узлов второй координационной сферы кубооктаэдра:
- \begin{equation}
- \label{eq:bio-cortex-42-neurons}
- N_{\mathrm{col}} = |\square|\cdot d_{\mathrm{soft}} = 6 \times 7 = 42 = N_{\mathrm{shell}}(2)\text{ нейронов},
- \end{equation}
+ \useformulashort{bio-cortex-42-neurons}
  вырастает из одной родоначальной клетки радиальной глии ровно за число митотических делений, равное дискретному порогу дискретности:
- \begin{equation}
- \label{eq:bio-cortex-41-divisions}
- N_{\mathrm{div}} = N_{\mathrm{col}} - 1 = N_{\mathrm{shell}}(2) - 1 = 41 = \Delta\varphi_{\mathrm{disc}},
- \end{equation}
+ \useformulashort{bio-cortex-41-divisions}
  а полное число межклеточных и синаптических контактов по звезде~\gls{symb:N12} внутри этой 42-нейронной колонки (12 внутрислойных связей в каждом из 6 гексагональных колёс плюс 15 межслойных синаптических связей \gls{symb:auto:m84aab71a} на каждом из 5 переходов между соседними слоями) в точности равно кумулятивному объёму трёхсферного шара кубооктаэдра (вместимости нуклеосомы ДНК~\eqref{eq:bio-nucleosome-147}):
- \begin{equation}
- \label{eq:bio-cortex-147-contacts}
- N_{\mathrm{contacts}}(\text{col})
- = |\square|\cdot\geomNeighborTwelve + \bigl(|\square| - 1\bigr)\cdot d\,d_{\mathrm{out}}(E)
- = 6\times 12 + 5\times 15
- = 72 + 75
- = 147
- = N_{\mathrm{ball}}(d)!
- \end{equation}
+ \useformulashort{bio-cortex-147-contacts}
 \end{enumerate}
 \end{theorem}
 
@@ -62,29 +45,13 @@
  \gls{symb:auto:m5e5c603d}, \gls{symb:auto:m0b7146b2}, \gls{symb:auto:m73157cf4} и \gls{symb:auto:m3cfe1d7b}, \gls{symb:auto:m762651ad} (стягиваемый трёхмерный шар~\gls{symb:auto:mf6cedf36}).
 \item \textbf{Полый альвеолярный пузырёк после кавитации центра (\gls{symb:S1}, \gls{symb:auto:m8ea0e3f6}):}
  \gls{symb:auto:md589e6b0}, \gls{symb:auto:mbb79f561}, \gls{symb:auto:mdfa81af7}, \gls{symb:auto:m1df4e11a}, \gls{symb:auto:me810dd5a}, откуда поверхностная эйлерова характеристика тождественно равна эйлеровой характеристике двумерной сферы~\gls{symb:auto:m6a7dad95}:
- \begin{equation}
- \label{eq:bio-euler-vesicle-2}
- \chi_{\mathrm{2D}}(S_1) = V - E + \bigl(F_\triangle + F_\square^{\mathrm{surf}}\bigr) = 12 - 24 + (8 + 6) = 2 = \chi(S^2),\qquad
- (\beta_0,\beta_1,\beta_2) = (1,0,1).
- \end{equation}
+ \useformulashort{bio-euler-vesicle-2}
 \item \textbf{Полая гексагональная трубка произвольной длины (\gls{symb:auto:m7577821b}, \gls{symb:auto:m8402d916} колец):}
  при каждом продольном шаге на \gls{symb:auto:m6c28e126} после кавитации осевого узла добавляются \gls{symb:auto:me66024e5} вершин, \gls{symb:auto:m4d79827f} рёбер, \gls{symb:auto:m970d21b2} треугольных граней и \gls{symb:auto:m3b6c429e} квадратные грани, причём \gls{symb:auto:ma06a7e48}. В результате при любом числе колец \gls{symb:auto:m8402d916} эйлерова характеристика стенки трубки тождественно равна нулю (открытый цилиндр \gls{symb:auto:mec7b3766}):
- \begin{equation}
- \label{eq:bio-euler-tube-0}
- \chi_{\mathrm{2D}}(\mathrm{Tube}_R)
- = 6R - (16R - 10) + 10(R-1)
- \equiv 0 = \chi(S^1\times I),\quad
- \beta = (1,1,0).
- \end{equation}
+ \useformulashort{bio-euler-tube-0}
 \item \textbf{Сплошная ламинарная колонка коры (\gls{symb:auto:m45d113f7}, \gls{symb:auto:m89c4036e}):}
  спасение центральных хабов синапсами \gls{symb:auto:m851e0ad9} сохраняет \gls{symb:auto:m095644da} трёхмерных тетраэдров (30 тетраэдров при \gls{symb:auto:m5f771148}) и аннулирует открытые квадраты (\gls{symb:auto:m73157cf4}) при \gls{symb:auto:mb973a142}, \gls{symb:auto:m12c7d86f} и \gls{symb:auto:m92a85493}. При полном числе слоёв коры \gls{symb:auto:mcd0b5949} разность числа контактов и числа треугольников равна единице (\gls{symb:auto:m3df3bb5e}), а двумерная эйлерова сумма тождественно равна дискретному порогу дискретности (числу делений колонки):
- \begin{equation}
- \label{eq:bio-euler-column-41}
- \chi_{\mathrm{2D}}(\mathrm{Col}_6)
- = V(6) - E(6) + F_\triangle(6)
- = 42 - 147 + 146
- = 41 = \Delta\varphi_{\mathrm{disc}}.
- \end{equation}
+ \useformulashort{bio-euler-column-41}
 \end{enumerate}
 \end{theorem}
 
@@ -111,14 +78,7 @@
 \begin{enumerate}[label=\textbf{(\roman*)},leftmargin=*]
 \item \textbf{Аддитивный гомоморфизм суперпозиции сред и граница условной независимости:}
  граничные операторы суммарного амплитудного веса \gls{symb:auto:m27a3c4cd}, чётной голономии \gls{symb:auto:m54c857cb} и нечётного тока переноса \gls{symb:auto:m95d99c6c} являются точными гомоморфизмами конкатенации списков компонентов внешней среды \gls{symb:auto:m5207e345}:
- \begin{equation}
- \label{eq:env-list-homomorphism}
- \begin{aligned}
- \mathrm{envSumMuListOp}(\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envSumMuListOp}(\mathcal{E}_1) + \mathrm{envSumMuListOp}(\mathcal{E}_2),\\
- \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZrListOp}(d,\mu_x,\mathcal{E}_2),\\
- \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1\mathbin{++}\mathcal{E}_2) &= \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_1) + \mathrm{envZiListOp}(d,\mu_x,\mathcal{E}_2).
- \end{aligned}
- \end{equation}
+ \useformulashort{env-list-homomorphism}
  Любые две сколь угодно сложные внешние среды \gls{symb:auto:mf76ff76e}, индуцирующие на границе кубооктаэдра одинаковую тройку \gls{symb:auto:mf655c34f}, порождают тождественно совпадающий импеданс и оператор ворот открытой системы:
  \begin{align*}
  \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_1) &= \mathrm{openMultiEnvDenomOp}(d,\mu_x,\mathcal{E}_{\mathrm{sys}},\mathcal{E}_2), \\
@@ -126,14 +86,7 @@
  \end{align*}
 \item \textbf{Операторная связка кода, второй сферы и водородного делителя:}
  при условии \gls{symb:auto:m7625813b} (\gls{symb:auto:m91a2b060}) оператор пространства кодонов \gls{symb:auto:m52694832}, оператор суммы октетов Румера \gls{symb:auto:med25b0ba}, оператор делителя водородной связи \gls{symb:auto:m9d87b46e} и оператор координационных сфер кубооктаэдра \gls{symb:auto:m381d4f78} связаны точными операторными соотношениями:
- \begin{equation}
- \label{eq:bio-operator-identities-clean}
- \begin{aligned}
- \mathrm{codonSpaceOp}(d) &= K_P(d),\\
- \mathrm{c0OverCSqOp}(d)\cdot\mathrm{aminoAcidClassesOp}(d) &= \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),\\
- \mathrm{c0OverCSqOp}(d)\cdot\mathrm{hBondDivisorOp}(d) &= d\cdot\mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),
- \end{aligned}
- \end{equation}
+ \useformulashort{bio-operator-identities-clean}
  а побитовые операторы комплементарности по Дж.~Уотсону и Ф.~Крику \gls{symb:auto:m2fd5c978} и стебля Румера \gls{symb:auto:mf0f5462b} являются точными инволюциями.
 \item \textbf{Замкнутый оператор генеза организма в среде:}
  сопряжение генома с внешней средой определяется тремя безветвевыми операторами-затворами среды --- затвором совпадения планетарного окна растворителя \gls{symb:auto:m0afe85ce} (где \gls{symb:auto:mfd43abc5}), метаболическим затвором Гейзенберга от внешнего притока энергии \gls{symb:auto:m00379d8a} и граничным затвором контакта со свободной поверхностью среды \gls{symb:auto:me25c1dae}:
@@ -141,17 +94,7 @@
  \item при несовпадении среды растворителя (\gls{symb:auto:m5cb7da29}) либо в подпороговой голодной среде (\gls{symb:auto:m82694c10}) оператор \gls{symb:auto:mb1f7afe0} удерживает организм в состоянии покоящейся зиготы/споры \gls{symb:auto:m343792a5};
  \item при полном внутреннем запирании клетки соседями без контакта с внешней средой (\gls{symb:auto:m223bb95a}) граничный затвор среды закрывается (\gls{symb:auto:m26c2343e}), запуская кавитацию просвета (люмена);
  \item в совместимой метаболически активной внешней среде (\gls{symb:auto:ma6bad2d9}) оператор \gls{symb:auto:mb1f7afe0} детерминированно порождает стадии морфогенеза, топологические инварианты которых выражаются исключительно через структурные операторы ДКМ:
- \begin{equation}
- \label{eq:ontogeny-genesis-operator-invariants}
- \begin{aligned}
- \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,0,0,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{c0OverCSqOp}(d),\\
- \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,0,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= 0\quad (\forall R\in\mathbb{Z}),\\
- V\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{cuboctShellSizeOp}\bigl(d,\mathrm{c0OverCSqOp}(d)\bigr),\\
- V\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) - \mu_{\mathrm{vac}}(d) &= \Delta\varphi_{\mathrm{disc}}(d),\\
- E\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \mathrm{cuboctBallOp}(d),\\
- \mathrm{tissueEuler2DOp}\bigl(\mathrm{ontogenyGenesisInEnvOp}(d,0,1,1,0,\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \Delta\varphi_{\mathrm{disc}}(d).
- \end{aligned}
- \end{equation}
+ \useformulashort{ontogeny-genesis-operator-invariants}
  \end{itemize}
 \item \textbf{Предсказуемый мутагенез, эпигенетический часовой сдвиг \gls{symb:auto:meef470a2} и компенсаторное управление по уровню сатурации среды:}
  безветвевой оператор мутационного сдвига основания \gls{symb:auto:mafd77c30} под действием фазового импульса внешней среды \gls{symb:auto:med1c6e8c}
@@ -174,32 +117,11 @@
  \mathrm{inverseTargetSigmaIgOp}(d,\chi_{\mathrm{target}}) \;:=\; \mathrm{eqIntIndicatorOp}\bigl(\chi_{\mathrm{target}},\,\Delta\varphi_{\mathrm{disc}}(d)\bigr)
  \]
  вместе с безветвевым оператором синтеза белкового чтеца большой бороздки \gls{symb:auto:mab640f00} и защищённым от сдвига рамки обратным кодонным кодировщиком \gls{symb:auto:mdcb73a6f} задают замкнутый оператор \gls{symb:auto:m749d0fe6}, который является точным правым обратным к оператору генеза организма во всех трёх планетарных окнах внешней среды \gls{symb:auto:meec24a03}:
- \begin{equation}
- \label{eq:inverse-phenotype-compiler-identity}
- \begin{aligned}
- \forall m_{\mathrm{env}}\in\bigl\{-\mu_{\mathrm{vac}}(d),0,+\mu_{\mathrm{vac}}(d)\bigr\},\;\;
- \forall \chi_{\mathrm{target}}\in\bigl\{\mathrm{c0OverCSqOp}(d),0,\Delta\varphi_{\mathrm{disc}}(d)\bigr\},\qquad
- \mathrm{tissueEuler2DOp}\bigl(\mathrm{compilePhenotypeInEnvOp}(d,\chi_{\mathrm{target}},m_{\mathrm{env}},\Delta\varphi_{\mathrm{disc}}(d),R)\bigr) &= \chi_{\mathrm{target}},\\
- \forall b\in\mathbb{Z}_{d_{\mathrm{in}}(\square)},\qquad
- \mathrm{grooveReadOp}\bigl(d,\mathrm{grooveSynthOp}(d,b)\bigr) = b
- \;\wedge\;
- \mathrm{decodeFrameProtectedCodonOp}\bigl(d,\mathrm{encodeFrameProtectedCodonOp}(d,b)\bigr) &= b,
- \end{aligned}
- \end{equation}
+ \useformulashort{inverse-phenotype-compiler-identity}
  а мутационный оператор \gls{symb:auto:m5d38f81f} в каждом режиме сатурации \gls{symb:auto:mfd631e71} и эпигенетический оператор дезаминирования \gls{symb:auto:mc10c71d4} являются собственными аналитическими обратными отображениями (точными инволюциями).
 \item \textbf{Генеративный вывод биометаллов дыхания, фотосинтеза и транскрипции самим носителем и многорежимный оператор аллометрии и долголетия по классам животных:}
  заряд тетрапиррольной клетки из \gls{symb:auto:m04d1c8e2} атомов азота совпадает с первым высшим ядерным магическим замыканием (\gls{symb:auto:m53b65673}), а заряд гексагистидиновой клетки из \gls{symb:auto:me2f50d34} атомов азота совпадает со второй координационной сферой кубооктаэдра (\gls{symb:auto:mb033002e}). При этом генеративный оператор \gls{symb:auto:meefe0e25}, перебирающий элементы \gls{symb:auto:m6ab4ba43} без внешней подсказки, однозначно выделяет шесть фундаментальных биометаллов по условию замыкания оболочек носителя:
- \begin{equation}
- \label{eq:generative-biometal-discovery}
- \begin{aligned}
- \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\Delta\varphi_{\mathrm{disc}}(d)-\mu_{\mathrm{vac}}(d)\bigr) &= \bigl[\mathrm{zMagnesiumOp}(d)\bigr],\\
- \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\mathrm{cuboctBall2Op}(d)\bigr) &= \bigl[d^d\bigr],\\
- \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,0,\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{nuclearMagicHighOp}(d,d_{\mathrm{in}}(\square))\bigr) &= \bigl[\mathrm{zNickelOp}(d)\bigr],\\
- \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{tetrapyrroleCageChargeOp}(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zOxygenOp}(d),\,K_P(d)+|\square(d)|\bigr) &= \bigl[\mathrm{zIronOp}(d)\bigr],\\
- \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{zSulfurOp}(d),\,0,\,\mathrm{cuboctShellSizeOp}(d,\mathrm{c0OverCSqOp}(d))\bigr) &= \bigl[\mathrm{zIronOp}(d)\bigr],\\
- \mathrm{discoverBioMetalInCageOp}\bigl(K_P(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zSulfurOp}(d),\,\mathrm{c0OverCSqOp}(d)\cdot\mathrm{zNitrogenOp}(d),\,K_P(d)+|N(d)|\bigr) &= \bigl[d\cdot\mathrm{zNeonOp}(d)\bigr],
- \end{aligned}
- \end{equation}
+ \useformulashort{generative-biometal-discovery}
  а оператор метаболической аллометрии \gls{symb:auto:m5aa9d828} по рангу циркуляторного канала \gls{symb:auto:mdae41b1d} и оператор кортикально-репарационного ресурса жизненных циклов \gls{symb:auto:md4d0f98e} дают точное разделение по классам животных:
  \[
  \mathrm{allometryExponentRatioOp}(d,d) = \bigl(\mathrm{c0OverCSqOp}(d),d\bigr),\qquad
