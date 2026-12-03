@@ -80,22 +80,8 @@ def split_chapter_text(text: str) -> tuple[list[str], list[list[str]]]:
 
 
 def compute_tex_input_path(chapter_path: Path, section_path: Path) -> str:
-    """
-    Compute the path used inside `\\input{...}` so that both:
-    - `main.tex` in `chapter_path.parent` (e.g. `books/making-of/vol1-construction/ru/main.tex`)
-    - `book/sources/main-*.tex` (when applicable for `books/book*`)
-    can resolve it, or use relative path from `chapter_path.parent`.
-    """
-    rel_from_chapter_dir = section_path.relative_to(chapter_path.parent).as_posix()
-    # If chapter is in `books/book1-monograph/ru`, XeLaTeX runs with cwd=`book/sources`
-    parts = chapter_path.parts
-    if "books" in parts:
-        b_idx = parts.index("books")
-        top_book_dir = parts[b_idx + 1]
-        if top_book_dir.startswith("book") and top_book_dir != "making-of":
-            rel_from_repo = section_path.relative_to(REPO_ROOT).as_posix()
-            return f"../../{rel_from_repo}"
-    return rel_from_chapter_dir
+    """Return clean relative LaTeX input path from `chapter_path.parent` (`sections/chXX/sYY_...tex`)."""
+    return section_path.relative_to(chapter_path.parent).as_posix()
 
 
 def process_chapter(chapter_path: Path, dry_run: bool = False) -> tuple[int, list[Path]]:
