@@ -46,6 +46,7 @@ plugins:
             "For Engineers, Shipbuilders & CAD": "Инженерам и САПР"
             "For Mathematicians & Lean 4": "Математикам и Lean 4"
             "For Physicists & Natural Science": "Физикам"
+            "Quantum Chemistry Without DFT (5-Min Validation Card)": "Квантовая химия без DFT (карточка проверки)"
             "Scientific Papers (11 Papers)": "Статьи (11)"
             "Making-Of (8 Historical Volumes)": "Making-Of (8 томов)"
             "Посвящение и благодарности": "Посвящение и благодарности"
@@ -210,6 +211,7 @@ nav:
   - For Engineers, Shipbuilders & CAD: engineering.md
   - For Mathematicians & Lean 4: mathematics.md
   - For Physicists & Natural Science: physics.md
+  - "Quantum Chemistry Without DFT (5-Min Validation Card)": quantum-chemistry-without-dft.md
   - "Book I. Discrete Quantum Mechanics in a Nutshell: Fields not included (Monograph)":
       - "Посвящение и благодарности": books/book1-monograph/ch00.md
       - "Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх": books/book1-monograph/ch01.md
