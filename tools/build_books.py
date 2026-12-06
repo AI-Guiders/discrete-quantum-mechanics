@@ -15,6 +15,7 @@ from book_builder.blueprint_compiler import build_volume_blueprint
 from book_builder.catalog import BOOKS, LEAN_ROOT
 from book_builder.latex_normalizer import load_gls_map
 from book_builder.lean_index import build_lean_decl_index, write_lean_links_tex
+from book_builder.mkdocs_sync import sync_mkdocs_yml
 from book_builder.pdf_compiler import build_volume_pdf
 
 
@@ -48,6 +49,7 @@ def main(argv: list[str] | None = None) -> int:
         if not args.skip_blueprint:
             build_volume_blueprint(book, lean_index, gls_map, env)
 
+    sync_mkdocs_yml()
     return 0
 
 
