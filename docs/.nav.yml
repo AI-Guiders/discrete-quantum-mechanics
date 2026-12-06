@@ -1,0 +1,49 @@
+nav:
+  - "Overview & 5 Books": index.md
+  - "For Engineers, Shipbuilders & CAD": engineering.md
+  - "For Mathematicians & Lean 4": mathematics.md
+  - "For Physicists & Natural Science": physics.md
+  - "Validation Cards (5-Min Checks)":
+      - "@(en|ru)/*.md"
+  - "Book I. Discrete Quantum Mechanics in a Nutshell: Fields not included (Monograph)":
+      - "@(en|ru)/books/book1-monograph/ch*.md"
+      - "Formula Index": books/book1-monograph/formulas.md
+  - "Book II. Laboratory & Simulation Manual":
+      - "@(en|ru)/books/book2-laboratory/ch*.md"
+      - "Formula Index": books/book2-laboratory/formulas.md
+  - "Book III. Engineering & Applied Design Handbook":
+      - "@(en|ru)/books/book3-engineering/ch*.md"
+      - "Formula Index": books/book3-engineering/formulas.md
+  - "Book IV. Unified Natural Sciences Course":
+      - "@(en|ru)/books/book4-course/ch*.md"
+      - "Formula Index": books/book4-course/formulas.md
+  - "Book V. Projective Manifold Mathematics":
+      - "@(en|ru)/books/book5-mathematics/ch*.md"
+      - "Formula Index": books/book5-mathematics/formulas.md
+  - "Scientific Papers (11 Papers)":
+      - "@(en|ru)/papers/p*.md"
+  - "Making-Of (8 Historical Volumes)":
+      - "Vol 1. Construction (Quantum Ladder, Law g & SI Closure)":
+          - "@(en|ru)/making-of/vol1-construction/ch*.md"
+          - "Formula Index": making-of/vol1-construction/formulas.md
+      - "Vol 2. Floors Upward (Floors 0–2 & Critical Experiments)":
+          - "@(en|ru)/making-of/vol2-floors/ch*.md"
+          - "Formula Index": making-of/vol2-floors/formulas.md
+      - "Vol 3. Cosmology & Observable Macro-World (IV=263)":
+          - "@(en|ru)/making-of/vol3-cosmology/ch*.md"
+          - "Formula Index": making-of/vol3-cosmology/formulas.md
+      - "Vol 4. Observer & Living Scales of Perception":
+          - "@(en|ru)/making-of/vol4-observer/ch*.md"
+          - "Formula Index": making-of/vol4-observer/formulas.md
+      - "Vol 5. Chemistry, Periodic Table & Catalysis":
+          - "@(en|ru)/making-of/vol5-chemistry/ch*.md"
+          - "Formula Index": making-of/vol5-chemistry/formulas.md
+      - "Vol 6. Biology, DNA Genetic Code & Ontogenesis":
+          - "@(en|ru)/making-of/vol6-biology/ch*.md"
+          - "Formula Index": making-of/vol6-biology/formulas.md
+      - "Vol 7. Computational Architecture & Reversible Registers":
+          - "@(en|ru)/making-of/vol7-compute/ch*.md"
+          - "Formula Index": making-of/vol7-compute/formulas.md
+      - "Vol 8. Applied Cuboctahedral Mechanics & Phase Technologies":
+          - "@(en|ru)/making-of/vol8-applied/ch*.md"
+          - "Formula Index": making-of/vol8-applied/formulas.md
