@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</title>
+<link rel="next" href="sect0044.html" title="Отличие от архитектуры фонНеймана и информационная односторонность макропроекции" />
+<link rel="prev" href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского" />
+<link rel="up" href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000044">10.1 Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</h1>
+<p>В традиционной вычислительной физике булева логика и физическая динамика рассматриваются как две раздельные дисциплины: логические вентили конструируются поверх макроскопических полупроводниковых транзисторов, а физическая среда описывается непрерывными дифференциальными уравнениями. На дискретном носителе&#160;\(\mathcal{M}\) оба аспекта слиты в единой целочисленной арифметике девятибитного фазового кольца&#160;\(\mathbb {Z}_{512}\). </p>
+<p>На антиподальной подгруппе полюсов фазового кольца&#160;\(\mathbb {Z}_{512}\) чётная проекция дискретной экспоненты Эйлера&#160;\(\mathcal{C}_3\) принимает противоположные граничные значения, кодирующие булевы константы истины и лжи: </p>
+<div class="equation" id="eq:mono-boolean-poles">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-boolean-poles} \mathcal{C}_3(0) \; =\;  +128 \quad (\text{булева истина } 1), \qquad \mathcal{C}_3(256) \; =\;  -128 \quad (\text{булева ложь } 0). \end{equation}
+  </div>
+  <span class="equation_label">10.1</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000315">
+  \[ \mathcal{C}_3 \]
+</div>
+<p> — чётная проекция дискретной экспоненты Эйлера (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000316">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (амплитуда полюса 128) (1, шаг фазы);</p>
+</li>
+</ul>
+<div class="definition_thmwrapper theorem-style-definition" id="def:mono-post-two-channels">
+  <div class="definition_thmheading">
+    <span class="definition_thmcaption">
+    Определение
+    </span>
+    <span class="definition_thmlabel">10.1</span>
+    <span class="definition_thmtitle">Два ортогональных вычислительных канала треугольной грани кубооктаэдра</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0043.html#def:mono-post-two-channels">#</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0042.html#thm:mono-two-time-cosmology-cmb">Теорема 9.4</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+        </div>
+  </div>
+  <div class="definition_thmcontent">
+  <p>   На каждой треугольной грани&#160;\(K_3\) кубооктаэдра&#160;\(O_2(3)\) с тремя вершинными фазами на полюсах&#160;<a href="sect0043.html#eq:mono-boolean-poles" class="eqref">10.1</a> девятибитный сумматор разделяет вычисления на два ортогональных алгебраических канала: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Канал&#160;1 (аффинный линейный класс Поста — сложение фаз до оператора&#160;\(\mathcal{C}_3\)):</b> полупериодный сдвиг фазы на потолок Паули&#160;\(\Phi _{\mathrm{Pauli}}\) меняет знак проекции&#160;\(\mathcal{C}_3\), задавая логическое отрицание: </p>
+<div class="displaymath" id="a0000000317">
+  \[  \mathrm{NOT}(\psi ) \; :=\;  (\psi + 256) \bmod 512, \qquad \mathcal{C}_3(\psi + 256) \; =\;  -\mathcal{C}_3(\psi ),  \]
+</div>
+<p> а сложение фаз по модулю 512 до взятия проекции&#160;\(\mathcal{C}_3\) задаёт трёхаргументную линейную чётность (сумму по модулю два): </p>
+<div class="equation" id="eq:mono-pre-rotator-xor">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-pre-rotator-xor} Q_\square (3)^2\, \mathcal{C}_3(\psi _1 + \psi _2 + \psi _3) \; \equiv \;  \mathcal{C}_3(\psi _1)\, \mathcal{C}_3(\psi _2)\, \mathcal{C}_3(\psi _3). \end{equation}
+  </div>
+  <span class="equation_label">10.2</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Канал&#160;2 (нелинейный пороговый класс — сложение проекций после оператора&#160;\(\mathcal{C}_3\) с целочисленным делением на период кольца&#160;\(N_{\mathrm{ring}}\)):</b> для трёхвершинного дефекта треугольной грани: </p>
+<div class="displaymath" id="a0000000318">
+  \[  \Delta _{\mathrm{3SAT}}(\psi _1, \psi _2, \psi _3) \; :=\;  Q_\square (3) - \bigl(\mathcal{C}_3(\psi _1) + \mathcal{C}_3(\psi _2) + \mathcal{C}_3(\psi _3)\bigr)  \]
+</div>
+<p> в силу четырёхкратного соотношения между четверть-периодом&#160;\(Q_\square \) и полным периодом кольца&#160;\(N_{\mathrm{ring}}\): </p>
+<div class="displaymath" id="a0000000319">
+  \[  (1 + d)\, Q_\square (3) \; =\;  4 \times 128 \; =\;  512 \; =\;  N_{\mathrm{ring}}(3)  \]
+</div>
+<p> неполные частные целочисленного деления на 512 с усечением к нулю задают безветвевые операторы трёхвходовой дизъюнкции и трёхвходовой конъюнкции: </p>
+<div class="equation" id="eq:mono-post-rotator-or-and">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-post-rotator-or-and} q_{\mathrm{OR}}(\psi _1, \psi _2, \psi _3) := \mathrm{tdiv}\bigl(\Delta _{\mathrm{3SAT}}(\psi _1, \psi _2, \psi _3),\, 512\bigr) \in \{ 0, 1\} , \end{equation}
+  </div>
+  <span class="equation_label">10.3</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-post-rotator-and">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-post-rotator-and} q_{\mathrm{AND}}(\psi _1, \psi _2, \psi _3) := \mathrm{tdiv}\Bigl(128 + \sum _{k=1}^3 \mathcal{C}_3(\psi _k),\, 512\Bigr) \in \{ 0, 1\} . \end{equation}
+  </div>
+  <span class="equation_label">10.4</span>
+</p>
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-post-3sat">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">10.2</span>
+    <span class="theorem_thmtitle">Функциональная полнота Поста, редукция 3-SAT и склейка остатка</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0043.html#thm:mono-post-3sat">#</a>
+    
+    <a class="icon proof" href="sect0043.html#a0000000320"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0043.html#def:mono-post-two-channels">Определение 10.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean#L175" class="lean_decl">thm4_boolean_post_completeness_3sat_reduction_and_channel_orthogonality</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    В трёхмерном пространстве на булевых полюсах кольца&#160;\(\mathbb {Z}_{512}\) для операторов&#160;<a href="sect0043.html#eq:mono-pre-rotator-xor" class="eqref">10.2</a>–<a href="sect0043.html#eq:mono-post-rotator-and" class="eqref">10.4</a> выполняются следующие точные соотношения: </p>
+<ol class="enumerate">
+  <li><p>Во всех 8 булевых состояниях тройки полюсов частное конъюнкции&#160;<a href="sect0043.html#eq:mono-post-rotator-and" class="eqref">10.4</a> равно 1 исключительно на нулевой тройке и равно 0 на остальных 7 октантах, а частное дефекта дизъюнкции&#160;<a href="sect0043.html#eq:mono-post-rotator-or-and" class="eqref">10.3</a> равно 0 на всех 7 выполняющих октантах трёхлитерального дизъюнкта и равно 1 исключительно на запрещённом антиподальном октанте. По теореме Э.&#160;Поста совокупность Канала&#160;1 и Канала&#160;2 функционально полна (выходит из всех пяти предполных замкнутых классов булевых функций), а выполнимость любой конъюнктивной нормальной формы 3-SAT эквивалентна равенству нулю суммы дефектов по всем дизъюнктам: </p>
+<div class="equation" id="eq:mono-3sat-sum-zero">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-3sat-sum-zero} \sum _{m=1}^M q_{\mathrm{OR}}(\psi _{m,1}, \psi _{m,2}, \psi _{m,3}) \; =\;  0. \end{equation}
+  </div>
+  <span class="equation_label">10.5</span>
+</p>
+</div>
+</li>
+  <li><p>Прямое вычисление частного дизъюнкции&#160;<a href="sect0043.html#eq:mono-post-rotator-or-and" class="eqref">10.3</a> отбрасывает трёхзначный остаток деления и склеивает 7 различных выполняющих октантов в один нулевой выход, порождая на обратном причинном конусе глубины&#160;\(N\) шагов экспоненциальное ветвление неразличимых прообразов вдоль каждого луча: </p>
+<div class="equation" id="eq:mono-3sat-7t-branching">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-3sat-7t-branching} r(\Delta _{\mathrm{3SAT}}) \in \{ -256,\  0,\  +256\} , \qquad N_{\mathrm{branch}}(T) \; =\;  (2^3 - 1)^T \; =\;  7^T \quad \bigl(7^3 = 343 \text{ при } T = 3\bigr). \end{equation}
+  </div>
+  <span class="equation_label">10.6</span>
+</p>
+</div>
+</li>
+  <li><p>Для четвёрки дизъюнктов 3-SAT, кодирующей одно линейное уравнение чётности Канала&#160;1: </p>
+<div class="displaymath" id="a0000000321">
+  \[  x_1 \oplus x_2 \oplus x_3 \; =\;  0,  \]
+</div>
+<p> сумма линейных проекций&#160;\(\mathcal{C}_3\) по всем четырём дизъюнктам тождественно равна нулю во всех 8 октантах, образуя замкнутые ядра чётности с нулевым линейным откликом. </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000320">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Докажем все три утверждения теоремы последовательным перебором полюсов и проверкой предполных классов Э.&#160;Поста: </p>
+<ol class="enumerate">
+  <li><p>На булевых полюсах&#160;<a href="sect0043.html#eq:mono-boolean-poles" class="eqref">10.1</a> каждая из трёх проекций&#160;\(\mathcal{C}_3\) принимает значения +128 (при фазе 0) либо -128 (при фазе 256). Следовательно, сумма трёх проекций принимает четыре возможных значения: +384 (когда все три фазы равны 0), +128 (две фазы 0 и одна 256), -128 (одна фаза 0 и две 256) и -384 (все три фазы 256). Подставляя эти четыре значения в числитель конъюнкции&#160;<a href="sect0043.html#eq:mono-post-rotator-and" class="eqref">10.4</a>, получаем: </p>
+<div class="displaymath" id="a0000000322">
+  \[  128 + \sum _{k=1}^3 \mathcal{C}_3(\psi _k) \; \in \;  \{ 512,\;  256,\;  0,\;  -256\} .  \]
+</div>
+<p> При целочисленном делении на 512 с усечением к нулю частное равно 1 исключительно при числителе 512 (то есть когда все три фазы равны 0) и равно 0 на всех остальных семи наборах, где модуль числителя строго меньше 512. Двойственным образом, в дефекте дизъюнкции&#160;<a href="sect0043.html#eq:mono-post-rotator-or-and" class="eqref">10.3</a> числитель равен: </p>
+<div class="displaymath" id="a0000000323">
+  \[  \Delta _{\mathrm{3SAT}}(\psi _1, \psi _2, \psi _3) \; =\;  128 - \sum _{k=1}^3 \mathcal{C}_3(\psi _k) \; \in \;  \{ -256,\;  0,\;  +256,\;  +512\} .  \]
+</div>
+<p> Частное от деления на 512 равно 1 исключительно при числителе +512 (когда все три литерала ложны, то есть равны 256) и равно 0 на всех семи выполняющих наборах. Так как частное неотрицательно на всех восьми наборах, сумма частных&#160;<a href="sect0043.html#eq:mono-3sat-sum-zero" class="eqref">10.5</a> обращается в нуль тогда и только тогда, когда каждый дизъюнкт выполнен. Наконец, по критерию Э.&#160;Поста система булевых функций полна тогда и только тогда, когда она не содержится ни в одном из пяти предполных классов: </p>
+<ul class="itemize">
+  <li><p>отрицание Канала&#160;1 не сохраняет константу 0 и не сохраняет константу 1, а также не является монотонной функцией; </p>
+</li>
+  <li><p>двухвходовая конъюнкция и дизъюнкция Канала&#160;2 (получаемые фиксацией третьего входа) не являются самодвойственными и не являются линейными полиномами Жегалкина. </p>
+</li>
+</ul>
+<p> Следовательно, совокупность Канала&#160;1 и Канала&#160;2 функционально полна. </p>
+</li>
+  <li><p>В прямом ходе оператор&#160;<a href="sect0043.html#eq:mono-post-rotator-or-and" class="eqref">10.3</a> отображает семь различных выполняющих троек фаз (с остатками -256, 0 и +256) в одно и то же нулевое частное. При распространении сигнала на&#160;\(N\) тактов вдоль каждого луча обратного причинного конуса каждый шаг требует выбора одного из 7 прообразов, что даёт ветвление&#160;<a href="sect0043.html#eq:mono-3sat-7t-branching" class="eqref">10.6</a>. </p>
+</li>
+  <li><p>Линейное уравнение чётности трёх булевых переменных эквивалентно конъюнкции четырёх дизъюнктов, запрещающих четыре нечётных набора. В этих четырёх дизъюнктах каждая из трёх переменных входит ровно два раза без отрицания и два раза с отрицанием. Поскольку сдвиг на 256 меняет знак проекции&#160;\(\mathcal{C}_3\) на противоположный, сумма линейных вкладов каждой переменной по четырём дизъюнктам тождественно равна нулю в каждом из 8 октантов. </p>
+</li>
+</ol>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0044.html" title="Отличие от архитектуры фон Неймана и информационная односторонность макропроекции"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

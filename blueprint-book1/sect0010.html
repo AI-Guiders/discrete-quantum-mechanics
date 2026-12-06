@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Отсутствие внешней памяти у природы и конечность регистра ячейки</title>
+<link rel="next" href="sect0011.html" title="Вывод трёхмерности пространства, кольца Z512 и кубооктаэдра O2(3)" />
+<link rel="prev" href="sect0009.html" title="Лестница масштабов естествознания и границы континуальной записи" />
+<link rel="up" href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class="">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000011">2.2 Отсутствие внешней памяти у природы и конечность регистра ячейки</h1>
+<p>В классической теоретической физике пространственно-временной фон по умолчанию вводится как гладкий континуум&#160;\(\mathbb {R}^{d,1}\), в каждой точке которого состояние поля задаётся вещественными числами из&#160;\(\mathbb {R}\). На листе бумаги запись вроде «пусть в точке задана вещественная амплитуда» выглядит совершенно безобидно и занимает несколько миллиметров. Однако зададим простой физический вопрос: <em>что означает хранение хотя бы одного произвольного вещественного числа в малом объёме пространства с точки зрения памяти и передачи сигнала?</em> </p>
+<p>Любое вещественное число бесконечной точности представляет собой бесконечную последовательность независимых двоичных разрядов после запятой. Если бы физическая среда в каждой своей точке действительно удерживала точное вещественное значение поля и обновляла его на каждом шаге по времени, то для хранения этого бесконечного «хвоста» цифр природе требовалось бы одно из двух: </p>
+<ul class="itemize">
+  <li><p>либо внутри каждого сколь угодно малого объёма пространства должна скрываться актуально бесконечная матрёшка из физически независимых подъячеек памяти; </p>
+</li>
+  <li><p>либо за пределами самой физической природы&#160;\(\mathfrak {U}\) должно существовать некоторое внешнее запоминающее устройство&#160;\(E_{\mathrm{ext}}\) («внешний жёсткий диск» Вселенной), куда каждая ячейка обращается за своими бесконечными разрядами. </p>
+</li>
+</ul>
+<p>Оба эти допущения физически несостоятельны. С одной стороны, элементарный физический объём ячейки&#160;\(S\) неделим: физическое возбуждение (частица) занимает весь элементарный объём ячейки целиком и не может занимать его на треть или на сотую долю. Следовательно, внутри неделимой ячейки нет бесконечного запаса независимых внутренних шестерёнок. </p>
+<p>С другой стороны, у физической природы&#160;\(\mathfrak {U}\) по определению нет никакого «снаружи». Если некоторый объект способен обменяться сигналом с физической ячейкой (считать её состояние или повлиять на её следующий шаг), то сам этот обмен уже является физическим взаимодействием, а значит, такой объект принадлежит самой физической природе&#160;\(\mathfrak {U}\) и состоит из таких же конечных ячеек. Если же гипотетический внешний регистр&#160;\(E_{\mathrm{ext}}\) с физической средой не взаимодействует, то он попадает в «слепую зону» наблюдения — математическое ядро проекции&#160;\(\ker \pi \). </p>
+<p>Чтобы записать это исчезновение ненаблюдаемых степеней свободы строго, введём три стандартных матричных разностных оператора на ячейках решётки&#160;\(\mathbb {Z}^d\): </p>
+<ol class="enumerate">
+  <li><p>матричный оператор дискретного градиента&#160;\(D_0\), берущий разность значений в вершинах вдоль каждого ребра; </p>
+</li>
+  <li><p>матричный оператор дискретного ротора&#160;\(D_1\), суммирующий циркуляцию рёберных величин по замкнутому контуру каждой грани; </p>
+</li>
+  <li><p>матричный оператор дискретной дивергенции&#160;\(D_2\), суммирующий поток через все грани замкнутого элементарного объёма. </p>
+</li>
+</ol>
+<p> Поскольку обход вокруг грани по разностям в вершинах всегда замыкается в нуль, а сумма потоков ротора через замкнутую поверхность ячейки взаимно сокращается, произведения этих операторов тождественно равны нулю. Поэтому любая поправка из гипотетического внешнего ядра&#160;\(\ker \pi \) бесследно исчезает во всех физических токах и потоках. </p>
+<p>Отсюда следует фундаментальный вывод: <em>внутри неделимой ячейки на каждом такте времени&#160;\(\tau \in \mathbb {Z}\) может храниться лишь конечное двоичное слово фиксированной разрядности на замкнутом циклическом кольце вычетов&#160;\(\mathbb {Z}_{N_{\mathrm{ring}}(d)}\)</em>. При этом сама физическая природа едина и не делится ни на какие «носители»; на два сорта по А. И.&#160;Мальцеву&#160;<span class="cite">
+	[
+</span> делится исключительно наша математическая модель, связывающая дискретную решётку конечных регистров&#160;\(\mathcal{M}\) с гладким континуальным пространством&#160;\(\mathcal{T}\) усреднённых показаний макроскопического прибора через проективную рациональную параметризацию&#160;\(\pi _{M\to T}\) и обратную ретракцию&#160;\(\iota _{T\to M}\). </p>
+<p>Зафиксируем эти три результата в виде первой опорной теоремы монографии. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-no-external-memory">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.1</span>
+    <span class="theorem_thmtitle">Отсутствие внешней памяти у природы и конечность регистра ячейки</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0010.html#thm:mono-no-external-memory">#</a>
+    
+    <a class="icon proof" href="sect0010.html#a0000000068"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/RotatorQuadratureCarrier.lean#L370" class="lean_decl">internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ModelTheoreticLimit.lean#L86" class="lean_decl">thm17_model_theoretic_termination_kernel_annihilation_and_godel_tarski_oracle_necessity</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>   Для совокупной физической природы&#160;\(\mathfrak {U}\) (множества всех физически взаимодействующих подсистем) при условии физической неделимости элементарного объёма ячейки (частица занимает весь элементарный объём ячейки целиком и не может занимать его частично) выполняются следующие свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Отсутствие внешней памяти у природы:</b> не существует никакого внешнего по отношению к природе&#160;\(\mathfrak {U}\) запоминающего устройства&#160;\(E_{\mathrm{ext}}\), способного записывать, хранить или передавать информацию о состоянии любой физической ячейки&#160;\(S\). В силу матричных кограничных тождеств нильпотентности: </p>
+<div class="equation" id="eq:mono-nilpotency-d1d0-d2d1">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-nilpotency-d1d0-d2d1} D_1 D_0 \; =\;  0, \qquad D_2 D_1 \; =\;  0 \end{equation}
+  </div>
+  <span class="equation_label">2.11</span>
+</p>
+</div>
+<p> всякая степень свободы из гипотетического внешнего ядра&#160;\(\ker \pi \) за пределами носителя тождественно аннигилирует во всех физических потоках и наблюдаемых: </p>
+<div class="equation" id="eq:mono-no-ext-memory-kernel">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-no-ext-memory-kernel} D_1\bigl(\mathbf{r} + D_0(\delta \boldsymbol {\chi })\bigr) \equiv D_1\mathbf{r}, \end{equation}
+  </div>
+  <span class="equation_label">2.12</span>
+</p>
+</div>
+<div class="equation" id="eq:mono-no-ext-memory-kernel-d2">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-no-ext-memory-kernel-d2} D_2\bigl(\mathbf{n} + D_1(\delta \mathbf{q})\bigr) \equiv D_2\mathbf{n}. \end{equation}
+  </div>
+  <span class="equation_label">2.13</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000069">
+  \[ D_0 \]
+</div>
+<p> — матричный оператор дискретного градиента на вершинах (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000070">
+  \[ D_1 \]
+</div>
+<p> — матричный оператор дискретного ротора на рёбрах (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000071">
+  \[ D_2 \]
+</div>
+<p> — матричный оператор дискретной дивергенции на гранях (1, безразм.);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Невозможность континуальной записи в&#160;\(\mathbb {R}\) и конечность локального регистра ячейки:</b> поскольку внутри неделимого элементарного объёма нет бесконечной последовательности независимых подъячеек, а внешней памяти вне среды не существует, состояние одного оборота каждой элементарной ячейки&#160;\(\mathbf{x}\) решётки&#160;\(\mathbb {Z}^d\) на каждом такте&#160;\(\tau \in \mathbb {Z}\) не может кодироваться вещественным числом бесконечной разрядности, а обязано кодироваться конечным двоичным словом фиксированной битовой разрядности на замкнутом циклическом кольце вычетов&#160;\(\mathbb {Z}_{N_{\mathrm{ring}}(d)}\): </p>
+<div class="equation" id="eq:mono-nring-power-two">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-nring-power-two} N_{\mathrm{ring}}(d) \; =\;  2^{\mathrm{mod\_ bits}(d)}. \end{equation}
+  </div>
+  <span class="equation_label">2.14</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000072">
+  \[ N_{\mathrm{ring}} \]
+</div>
+<p> — модуль однооборотного циклического фазового кольца (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000073">
+  \[ d \]
+</div>
+<p> — пространственная размерность решётки (1, безразм.);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Двусортное представление по А. И.&#160;Мальцеву:</b> связь дискретной динамики клеток с макроскопическими непрерывными полями описывается двусортной алгебраической системой вида: </p>
+<div class="equation" id="eq:mono-two-sorted-maltsev-system">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-two-sorted-maltsev-system} \mathfrak {A} \; =\;  \bigl\langle \mathcal{M},\,  \mathcal{T};\;  \pi _{M\to T},\,  \iota _{T\to M} \bigr\rangle , \end{equation}
+  </div>
+  <span class="equation_label">2.15</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000074">
+  \[ \mathcal{M} \]
+</div>
+<p> — дискретный носитель целочисленных фазовых колец&#160;\(\mathbb {Z}_{4Q}\) на решётке&#160;\(\mathbb {Z}^d\) с однооборотным регистром&#160;\(\mathbb {Z}_{512}\) (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000075">
+  \[ \mathcal{T} \]
+</div>
+<p> — непрерывный континуальный носитель наблюдаемых траекторий и интегралов Римана (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000076">
+  \[ \pi _{M\to T} \]
+</div>
+<p> — проективный оператор рациональной параметризации Вейерштрасса (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000077">
+  \[ \iota _{T\to M} \]
+</div>
+<p> — линейный оператор ретракции с непрерывного носителя на дискретный (1, безразм.);</p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000068">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Докажем все три утверждения теоремы последовательно. </p>
+<p><em>Первое утверждение.</em> Предположим, что существует некоторый регистр памяти, который считывает состояние физической ячейки&#160;\(S\) или воздействует на её шаг эволюции. Любая двусторонняя передача информации между ячейкой и регистром представляет собой физическое причинное взаимодействие. По определению совокупной физической природы&#160;\(\mathfrak {U}\) как замкнутого по взаимодействиям графа, всякий объект, физически взаимодействующий с ячейкой&#160;\(S\) из&#160;\(\mathfrak {U}\), сам принадлежит физической природе&#160;\(\mathfrak {U}\) и занимает её собственные локальные ячейки. Напротив, если гипотетический объект&#160;\(E_{\mathrm{ext}}\) не вступает в физическое взаимодействие с природой&#160;\(\mathfrak {U}\) и принадлежит ядру проекции&#160;\(\ker \pi \) гипотетического внешнего уширения, то в силу нильпотентности&#160;<a href="sect0010.html#eq:mono-nilpotency-d1d0-d2d1" class="eqref">2.11</a> выполняются тождества&#160;<a href="sect0010.html#eq:mono-no-ext-memory-kernel" class="eqref">2.12</a>–<a href="sect0010.html#eq:mono-no-ext-memory-kernel-d2" class="eqref">2.13</a>: вклад любых внешних калибровочных степеней свободы из&#160;\(\ker \pi \) во все наблюдаемые физические потоки тождественно равен нулю. Следовательно, внешней памяти у физической природы не существует. </p>
+<p><em>Второе утверждение.</em> Запись одного произвольного вещественного числа из&#160;\(\mathbb {R}\) требует актуально бесконечной последовательности независимых двоичных разрядов: </p>
+<div class="displaymath" id="a0000000078">
+  \[  x \in \mathbb {R} \quad \Longleftrightarrow \quad \{ b_k\} _{k=1}^{\infty }, \qquad b_k \in \{ 0, 1\} .  \]
+</div>
+<p> По условию физической неделимости элементарного объёма частица (возбуждение) занимает весь элементарный объём ячейки целиком и не может занимать его частично; это означает, что элементарный объём не содержит внутри себя бесконечного множества физически независимых подъячеек. Поскольку ни внутри самой ячейки, ни вне её (по первому утверждению) нет бесконечного хранилища разрядов, состояние одного оборота ячейки обязано принадлежать конечному кольцу вычетов&#160;\(\mathbb {Z}_{N_{\mathrm{ring}}(d)}\) мощности&#160;<a href="sect0010.html#eq:mono-nring-power-two" class="eqref">2.14</a> конечной битовой разрядности. </p>
+<p><em>Третье утверждение.</em> Поскольку любой макроскопический прибор сам состоит из конечного числа&#160;\(N\) ячеек дискретного носителя&#160;\(\mathcal{M}\), его показания на континуальном носителе&#160;\(\mathcal{T}\) получаются рациональной параметризацией Вейерштрасса&#160;\(\pi _{M\to T}\) со строго положительным знаменателем и линейной ретракцией&#160;\(\iota _{T\to M}\): </p>
+<div class="equation" id="eq:mono-weierstrass-bijection-map">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-weierstrass-bijection-map} \pi _{M\to T}(C, S) \; =\;  \bigl(C^2 - S^2 \; :\;  2CS \; :\;  C^2 + S^2\bigr), \qquad C^2 + S^2 \; \ge \;  1, \end{equation}
+  </div>
+  <span class="equation_label">2.16</span>
+</p>
+</div>
+<p> не требующими выхода за пределы целочисленных регистров носителя&#160;\(\mathcal{M}\). </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0009.html" title="Лестница масштабов естествознания и границы континуальной записи"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-mono-axioms.html" title="Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0011.html" title="Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

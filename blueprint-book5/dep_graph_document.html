@@ -1,0 +1,1334 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dependency graph</title>
+  <meta name="generator" content="plasTeX" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles/theme-white.css" />
+  <link rel="stylesheet" href="styles/dep_graph.css" />
+  
+  <script type="text/x-mathjax-config">
+  
+    MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+  
+  </script>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">  </script>
+
+
+</head>
+
+<body>
+<header>
+  <a class="toc" href="index.html">Home</a>
+  <h1 id="doc_title">Dependencies</h1>
+</header>
+<div class="wrapper">
+<div class="content">
+  <div id="Legend">
+    <span id="legend_title" class="title">Legend
+    <div class="btn">
+       <div class="bar"></div>
+       <div class="bar"></div>
+       <div class="bar"></div>
+    </div></span> 
+    <dl class="legend">
+      
+      <dt>Boxes</dt><dd>definitions</dd>
+      
+      <dt>Ellipses</dt><dd>theorems and lemmas</dd>
+      
+      <dt>Blue border</dt><dd>the <em>statement</em> of this result is ready to be formalized; all prerequisites are done</dd>
+      
+      <dt>Orange border</dt><dd>the <em>statement</em> of this result is not ready to be formalized; the blueprint needs more work</dd>
+      
+      <dt>Blue background</dt><dd>the <em>proof</em> of this result is ready to be formalized; all prerequisites are done</dd>
+      
+      <dt>Green border</dt><dd>the <em>statement</em> of this result is formalized</dd>
+      
+      <dt>Green background</dt><dd>the <em>proof</em> of this result is formalized</dd>
+      
+      <dt>Dark green background</dt><dd>the <em>proof</em> of this result and all its ancestors are formalized</dd>
+      
+      <dt>Dark green border</dt><dd>this is in Mathlib</dd>
+      
+    </dl>
+  </div>
+    <div id="graph"></div>
+<div id="statements">
+
+    
+    <div class="dep-modal-container" id="thm:math-abc-planetary-wronskian-full_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-abc-planetary-wronskian-full" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">4.1</span><span class="theorem_thmtitle">Ортогональный репер \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и интерполяция Лагранжа</span></div>
+    <div class="thm_thmcontent"><p>    Для произвольных целочисленных параметров валов с весами, полным радикал-скелетом и линейной формой Безу вида: </p>
+<div class="displaymath" id="a0000000049">
+  \[  w_x \; =\;  \widetilde{A}X, \qquad w_y \; =\;  \widetilde{B}Y, \qquad w_z \; =\;  \widetilde{C}Z, \qquad R_{\mathrm{full}} \; =\;  (\widetilde{A}\widetilde{B}\widetilde{C})(X Y Z), \qquad d_{\mathrm{Bez}} \; =\;  w_x v_0 - w_y u_0,  \]
+</div>
+<p> выполняются следующие безусловные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Тождество Лагранжа для репера&#160;\(\mathcal{F}_3\) и матричная факторизация Ганкеля&#160;\(\mathcal{H}_3\) через определитель Вандермонда:</b> для парных миноров репера и матрицы моментов Ганкеля&#160;\(\mathcal{H}_3\) в кольце&#160;\(M_3(\mathbb {Z})\), которая раскладывается в конгруэнтное произведение с матрицей Вандермонда трёх узлов: </p>
+<div class="displaymath" id="a0000000050">
+  \[  \mathcal{H}_3 \; =\;  \bigl(S_{i+j-1}\bigr)_{i,j=0}^2 \; =\;  V^{\mathsf{T}}\operatorname {diag}(\widetilde{A}, \widetilde{B}, -\widetilde{C})\, V \in M_3(\mathbb {Z}),  \]
+</div>
+<p> выполняются тождества: </p>
+<div class="equation" id="eq:math-frame-f3-lagrange">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-frame-f3-lagrange} M_{BC}^2 + M_{CA}^2 + S_{AB}^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol {\omega })^2 \equiv \| \mathbf{r}\| _2^2\, \| \boldsymbol {\omega }\| _2^2, \end{equation}
+  </div>
+  <span class="equation_label">4.1</span>
+</p>
+</div>
+<div class="equation" id="eq:math-brahmagupta-shafts">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-brahmagupta-shafts} (A + B)^2 + S_{AB}^2 \equiv (A - B)^2 + M_{AB}^2 \; =\;  (a_1^2 + b_1^2)(a_2^2 + b_2^2), \end{equation}
+  </div>
+  <span class="equation_label">4.2</span>
+</p>
+</div>
+<div class="equation" id="eq:math-hankel-vandermonde-det">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-hankel-vandermonde-det} -\det \mathcal{H}_3 = -\det (V^{\mathsf{T}} D V) \equiv \widetilde{A}\widetilde{B}\widetilde{C}\, (\det V)^2 \; =\;  \widetilde{A}\widetilde{B}\widetilde{C}\, (X - Y)^2(Y - Z)^2(Z - X)^2. \end{equation}
+  </div>
+  <span class="equation_label">4.3</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000051">
+  \[ \mathcal{F}_3 \]
+</div>
+<p> — ортогональный трёхмерный репер планетарного дифференциала (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000052">
+  \[ \mathcal{H}_3 \]
+</div>
+<p> — матрица моментов Ганкеля третьего порядка (1, безразм.); </p>
+</li>
+  <li><div class="displaymath" id="a0000000053">
+  \[ M_3(\mathbb {Z}) \]
+</div>
+<p> — кольцо целочисленных матриц третьего порядка (1, безразм.);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Калибровочно-инвариантный кубический вронскиан в теореме Мейсона–Стотерса и определитель четвёртых степеней:</b> для калибровочно-сдвинутого семейства коэффициентов и сопряжённых квадратичных валов: </p>
+<div class="displaymath" id="a0000000054">
+  \[  \alpha (t) \; =\;  u_0 Z^2 + t w_x, \qquad \beta (t) \; =\;  v_0 Z^2 + t w_y, \qquad A^*(t) \; =\;  \alpha (t) X^2, \qquad B^*(t) \; =\;  \beta (t) Y^2,  \]
+</div>
+<p> кубический вронскиан не зависит от калибровочного параметра и удовлетворяет тождествам: </p>
+<div class="equation" id="eq:math-ms-minor-z2">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-ms-minor-z2} w_x\, \beta (t) - w_y\, \alpha (t) \equiv d_{\mathrm{Bez}}\, Z^2, \end{equation}
+  </div>
+  <span class="equation_label">4.4</span>
+</p>
+</div>
+<div class="equation" id="eq:math-ms-cubic-wronskian">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-ms-cubic-wronskian} W^*(t):= A\, B^*(t) - B\, A^*(t) \equiv d_{\mathrm{Bez}}\, (X^2 Y^2 Z^2), \end{equation}
+  </div>
+  <span class="equation_label">4.5</span>
+</p>
+</div>
+<div class="equation" id="eq:math-volume-wronskian-equiv">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-volume-wronskian-equiv} d_{\mathrm{Bez}}\, (A B C) \equiv R_{\mathrm{full}}\, W^*(t), \end{equation}
+  </div>
+  <span class="equation_label">4.6</span>
+</p>
+</div>
+<div class="equation" id="eq:math-ms-fourth-power-det">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-ms-fourth-power-det} -\det \mathcal{W}_{\mathrm{MS}} \equiv d_{\mathrm{Bez}}\, \bigl(X^4 + Y^4 + Z^4\bigr) + \bigl(Y^2 u_0 - X^2 v_0\bigr)\, S_3. \end{equation}
+  </div>
+  <span class="equation_label">4.7</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Интерполяционные проекторы для обращения матрицы Вандермонда по вектору дефектов этажей:</b> обращение матрицы Вандермонда по интерполяционной формуле Лагранжа выражает все три вала через дефекты трёх этажей и дефекты миноров Безу: </p>
+<div class="equation" id="eq:math-vandermonde-proj-c">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vandermonde-proj-c} C\, (Z - X)(Z - Y) \equiv Z^2\, \bigl(S_2(X + Y) - S_1 X Y - S_3\bigr), \end{equation}
+  </div>
+  <span class="equation_label">4.8</span>
+</p>
+</div>
+<div class="equation" id="eq:math-vandermonde-proj-a">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vandermonde-proj-a} A\, (X - Y)(X - Z) \equiv X^2\, \bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr), \end{equation}
+  </div>
+  <span class="equation_label">4.9</span>
+</p>
+</div>
+<div class="equation" id="eq:math-vandermonde-proj-b">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vandermonde-proj-b} B\, (Y - X)(Y - Z) \equiv Y^2\, \bigl(S_1 Z X - S_2(Z + X) + S_3\bigr), \end{equation}
+  </div>
+  <span class="equation_label">4.10</span>
+</p>
+</div>
+<div class="equation" id="eq:math-three-shaft-collapse-c">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-three-shaft-collapse-c} w_y\, C + (\widetilde{B}^2\widetilde{C})(Y^2 Z)\, \alpha - R_{\mathrm{full}}\, \beta \equiv (\widetilde{B}\widetilde{C}Y Z)\, d_{\mathrm{Min},Z}, \end{equation}
+  </div>
+  <span class="equation_label">4.11</span>
+</p>
+</div>
+<div class="equation" id="eq:math-three-shaft-collapse-b">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-three-shaft-collapse-b} w_z\, B + (\widetilde{B}\widetilde{C}^2)(Y Z^2)\, \alpha - R_{\mathrm{full}}\, \gamma \equiv (\widetilde{B}\widetilde{C}Y Z)\, d_{\mathrm{Min},Y}, \end{equation}
+  </div>
+  <span class="equation_label">4.12</span>
+</p>
+</div>
+<div class="equation" id="eq:math-three-shaft-collapse-a">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-three-shaft-collapse-a} w_y w_z\, A - R_{\mathrm{full}}(w_z\beta - w_y\gamma ) \equiv R_{\mathrm{full}}\, d_{\mathrm{Min},X}. \end{equation}
+  </div>
+  <span class="equation_label">4.13</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Стереографическое вложение трёхшахтного дифференциала в ротатор на кольце&#160;\(\mathbb {Z}_{4Q}\):</b> для любого четверть-периода&#160;\(Q_\square \), фазового угла первого квадранта, определителя рассогласования и линейной формы Безу: </p>
+<div class="displaymath" id="a0000000055">
+  \[  \mathcal{C} \; :=\;  \mathcal{A} + \mathcal{B}, \qquad I_{\mathrm{rot}} \; =\;  \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}, \qquad g \; =\;  \mathcal{A}v - \mathcal{B}u, \qquad \Delta _{\mathrm{rot}} \; =\;  \mathcal{C}_{\mathrm{rot}}v - \mathcal{S}_{\mathrm{rot}}u,  \]
+</div>
+<p> выполняются точные проективные разложения: </p>
+<div class="equation" id="eq:math-rotator-ab-split">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-rotator-ab-split} Q\, \mathcal{A} \equiv \mathcal{C}\, \mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad Q\, \mathcal{B} \; \equiv \;  \mathcal{C}\, \mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \end{equation}
+  </div>
+  <span class="equation_label">4.14</span>
+</p>
+</div>
+<div class="equation" id="eq:math-rotator-bezout-det">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-rotator-bezout-det} \mathcal{C}\, \Delta _{\mathrm{rot}} - (u + v)\, I_{\mathrm{rot}} \equiv g\, Q, \end{equation}
+  </div>
+  <span class="equation_label">4.15</span>
+</p>
+</div>
+<p> причём в главной ячейке захвата масштабированные валы зажаты в двусторонней целочисленной вилке ширины суммарного вала: </p>
+<div class="displaymath" id="a0000000056">
+  \[  0 \; \le \;  I_{\mathrm{rot}} \; {\lt}\;  \mathcal{C} \quad \Longrightarrow \quad \mathcal{C}\mathcal{C}_{\mathrm{rot}} - \mathcal{C} \; {\lt}\;  Q\mathcal{A} \; \le \;  \mathcal{C}\mathcal{C}_{\mathrm{rot}}, \qquad \mathcal{C}\mathcal{S}_{\mathrm{rot}} \; \le \;  Q\mathcal{B} \; {\lt}\;  \mathcal{C}\mathcal{S}_{\mathrm{rot}} + \mathcal{C}.  \]
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0007.html#thm:math-abc-planetary-wronskian-full">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L10" class="lean_decl">thm8_unified_3x3_pillai_abc_skeletal_matrix_and_radical_floor_embedding</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L35" class="lean_decl">thm9_pillai_abc_differential_bezout_and_pade_laws</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L66" class="lean_decl">thm12_reverse_pade_bezout_cubic_annihilation_and_radical_bound</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L126" class="lean_decl">thm13_integer_mason_stothers_cubic_wronskian_and_fourth_power_det</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L164" class="lean_decl">thm14_master_pillai_and_abc_bilateral_convergence_chains</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L335" class="lean_decl">thm14b_abc_hankel_vandermonde_floor_defect_trichotomy_and_bilateral_bezout_bracket</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L360" class="lean_decl">thm14c_abc_three_shaft_minor_closure_and_joint_beta_gamma_brackets</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean#L238" class="lean_decl">thm16_weierstrass_stereographic_abc_embedding_into_z512_rotator</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorCalculusPaper.lean#L32" class="lean_decl">thm30_unified_pillai_abc_collatz_planetary_differential_bridge</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-c-infinity-simpson-derham_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-c-infinity-simpson-derham" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.2</span><span class="theorem_thmtitle">Башня производных частного, кубатура Симпсона на \(O_2(d)\) и когомологии де&#160;Рама</span></div>
+    <div class="thm_thmcontent"><p>    Для любых целочисленных функций на решётке&#160;\(\mathbb {Z}\) с разностным оператором первого порядка: </p>
+<div class="displaymath" id="a0000000024">
+  \[  (Df)(x) \; =\;  f(x+1) - f(x)  \]
+</div>
+<p> выполняются следующие законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Рекуррентная башня производных отношения во всех порядках без полюсов:</b> однородный вектор числителя и знаменателя производной частного произвольного порядка: </p>
+<div class="equation" id="eq:math-quot-numer-tower">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-quot-numer-tower} N_0(x) := f(x), \qquad N_{n+1}(x) \; :=\;  N_n(x+1)\, g(x) - N_n(x)\, g(x+n+1), \end{equation}
+  </div>
+  <span class="equation_label">2.8</span>
+</p>
+</div>
+<div class="equation" id="eq:math-quot-denom-tower">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-quot-denom-tower} G_n(x) := \prod _{j=0}^n g(x+j) \end{equation}
+  </div>
+  <span class="equation_label">2.9</span>
+</p>
+</div>
+<p> удовлетворяет точному шаговому тождеству: </p>
+<div class="displaymath" id="a0000000025">
+  \[  \bigl(N_n(x+1)\, G_n(x) - N_n(x)\, G_n(x+1)\bigr)\, g(x) \; \equiv \;  N_{n+1}(x)\, G_n(x),  \]
+</div>
+<p> причём для однородного знаменателя Вейерштрасса&#160;<a href="sect0002.html#eq:math-no-zero-divisors" class="eqref">2.5</a> во всех порядках дифференцирования и во всех узлах знаменатель остаётся строго положительным. </p>
+</li>
+  <li><p><b class="bfseries">Матрица инцидентности и кубатура Симпсона на оболочке&#160;\(O_2(d)\):</b> направляющие лучи оболочки&#160;\(O_2(d)\) образуют матрицу инцидентности со скалярным изотропным граммианом: </p>
+<div class="displaymath" id="a0000000026">
+  \[  E^{\mathsf{T}}E \; =\;  4(d-1)\, I_d.  \]
+</div>
+<p> Сечение оболочки&#160;\(O_2(d)\) вдоль любой координатной оси образует три пояса, которые в сумме с центральным весом покоя дают параболические веса кубатуры Симпсона: </p>
+<div class="equation" id="eq:math-simpson-weights-d">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-simpson-weights-d} \bigl(|Z_{-1}(d)|,\;  |Z_0(d)| + w_0(d),\;  |Z_{+1}(d)|\bigr) \; \equiv \;  2(d-1)\times (1,\;  4,\;  1), \end{equation}
+  </div>
+  <span class="equation_label">2.10</span>
+</p>
+</div>
+<p> воспроизводя точный трёхмерный интеграл Римана на произвольном кубическом многочлене. </p>
+</li>
+  <li><p><b class="bfseries">Матричный комплекс когомологий де&#160;Рама и обращение нильпотентных матриц в&#160;\(M_n(\mathbb {Z})\):</b> граничные матрицы инцидентности&#160;\(D_0\) (на рёбрах), \(D_1\) (на гранях) и&#160;\(D_2\) (на трёхмерных ячейках) удовлетворяют условиям нильпотентности, а любая унипотентная матрица с нильпотентной добавкой третьей степени обращается в кольце&#160;\(M_n(\mathbb {Z})\) без деления: </p>
+<div class="displaymath" id="a0000000027">
+  \[  D_1 D_0 \; =\;  0, \qquad D_2 D_1 \; =\;  0, \qquad (I_n + N_{\mathrm{nil}})^{-1} \; =\;  I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \quad (N_{\mathrm{nil}}^3 = 0).  \]
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:math-c-infinity-simpson-derham">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L301" class="lean_decl">thm3_continuum_integration_from_cuboctahedron_archimedes_layers</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean#L42" class="lean_decl">thm35_general_field_derivative_operator_quotient_wronskian_and_variational_euler_lagrange</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean#L135" class="lean_decl">thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean#L212" class="lean_decl">thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-constructive-reals-s1-malcev-limit_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-constructive-reals-s1-malcev-limit" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">5.3</span><span class="theorem_thmtitle">Построение полей \(\mathbb {R}\) и \(\mathbb {C}\) через дерево Штерна–Броко и теорема Мальцева</span></div>
+    <div class="thm_thmcontent"><p>    Поля&#160;\(\mathbb {Q}\), \(\mathbb {R}\) и&#160;\(\mathbb {C}\) (включая единичную окружность&#160;\(S^1(\mathbb {C})\)) строятся полностью конструктивно как проективный предел вложенных рациональных интервалов и счётной башни носителей. В силу теоремы Мальцева об изоморфизме фактор-системы по ядру гомоморфизма&#160;\(\ker \pi \) и совпадения элементарной теории первого порядка, по бритве Оккама не требуется вводить никаких отдельных искусственных семейств — построенные объекты изоморфны классическим полям&#160;\(\mathbb {Q}\), \(\mathbb {R}\) и&#160;\(\mathbb {C}\): </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Конструктивное представление чисел из&#160;\(\mathbb {R}\) через дерево Штерна–Броко и действие группы&#160;\(\mathrm{SL}_2(\mathbb {Z})\):</b> каждый рациональный интервал задаётся матрицей концов в кольце&#160;\(M_2(\mathbb {Z})\) с неотрицательным определителем: </p>
+<div class="displaymath" id="a0000000071">
+  \[  I \; =\;  \left[\frac{p_L}{q_L},\;  \frac{p_R}{q_R}\right], \qquad \Delta (p_L, q_L, p_R, q_R) \; :=\;  \det \begin{pmatrix}  p_R 
+
+&  p_L 
+
+\\ q_R 
+
+&  q_L 
+
+\end{pmatrix} \; =\;  p_R q_L - p_L q_R \; \ge \;  0.  \]
+</div>
+<p> Деление интервала медиантой в дереве Штерна–Броко тождественно сохраняет определитель обоих дочерних интервалов: </p>
+<div class="equation" id="eq:math-stern-brocot-wronskian">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-stern-brocot-wronskian} \Delta (p_L, q_L, p_M, q_M) \; =\;  \Delta (p_M, q_M, p_R, q_R) \; \equiv \;  \Delta (p_L, q_L, p_R, q_R), \end{equation}
+  </div>
+  <span class="equation_label">5.12</span>
+</p>
+</div>
+<p> а под действием любой целочисленной матрицы уточнения из&#160;\(M_2(\mathbb {Z})\) определитель интервала умножается на определитель матрицы: </p>
+<div class="equation" id="eq:math-sl2-interval-wronskian">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-sl2-interval-wronskian} \Delta (p_L', q_L', p_R', q_R') \; \equiv \;  (\det A)\, \Delta (p_L, q_L, p_R, q_R). \end{equation}
+  </div>
+  <span class="equation_label">5.13</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Биективный стереографический изоморфизм алмаза кольца&#160;\(\mathbb {Z}_{4Q}\) и единичной окружности&#160;\(S^1(\mathbb {C})\):</b> для любого вектора ротатора на первом квадранте алмаза нормы&#160;\(L^1\) параметризация Вейерштрасса&#160;<a href="sect0002.html#eq:math-weierstrass-circle" class="eqref">2.4</a> лежит на единичной окружности&#160;\(S^1(\mathbb {C})\) и биективно обращается без извлечения квадратных корней по линейной матричной системе: </p>
+<div class="equation" id="eq:math-weierstrass-bijection-inverse">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-weierstrass-bijection-inverse} \begin{pmatrix}  Q^2 + X 
+
+\\ Q^2 - X 
+
+\end{pmatrix} \; \equiv \;  2\, Q \begin{pmatrix}  C 
+
+\\ S 
+
+\end{pmatrix}. \end{equation}
+  </div>
+  <span class="equation_label">5.14</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Теорема Мальцева о фактор-системе и совпадение элементарной теории:</b> для любой счётной проективной башни носителей сквозная проекция на базовый носитель сохраняет все согласованные наблюдаемые, а для любого сюръективного гомоморфизма алгебраических систем с сечением фактор по конгруэнции ядра&#160;\(\ker \pi \) изоморфен базовому носителю, и их элементарные теории первого порядка тождественно совпадают: </p>
+<div class="equation" id="eq:math-malcev-elementary-equivalence">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-malcev-elementary-equivalence} \forall \, \phi \in \mathrm{Formula}, \qquad \Bigl(\forall \, y \in M_{\mathrm{ext}},\  M_{\mathrm{ext}}, y \models \phi \Bigr) \; \Longleftrightarrow \;  \Bigl(\forall \, m \in M_{\mathrm{base}},\  M_{\mathrm{base}}, m \models \phi \Bigr). \end{equation}
+  </div>
+  <span class="equation_label">5.15</span>
+</p>
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0010.html#thm:math-constructive-reals-s1-malcev-limit">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ModelTheoreticLimit.lean#L86" class="lean_decl">thm17_model_theoretic_termination_kernel_annihilation_and_godel_tarski_oracle_necessity</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ModelTheoreticLimit.lean#L273" class="lean_decl">thm41_constructive_projective_real_intervals_stern_brocot_and_s1_isomorphism</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-counterwave-dichotomy-and-independence_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-counterwave-dichotomy-and-independence" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">5.2</span><span class="theorem_thmtitle">Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей</span></div>
+    <div class="thm_thmcontent"><p>    Для произвольного конечного ансамбля двумерных волновых мод с суммарным базовым вектором, суммарным вектором радиальной производной и векторами прямой и встречной волн при целочисленном сдвиге: </p>
+<div class="displaymath" id="a0000000066">
+  \[  \mathbf{C}_\Sigma \; =\;  \sum _{k=1}^N \mathbf{c}_k \; =\;  (C_\Sigma , S_\Sigma )^{\mathsf{T}}, \qquad \mathbf{A}_\Sigma \; =\;  \sum _{k=1}^N \mathbf{a}_k \; =\;  (A_\Sigma , B_\Sigma )^{\mathsf{T}}, \qquad \mathbf{W}_\pm (\delta ) \; =\;  \mathbf{C}_\Sigma \pm \delta \, \mathbf{A}_\Sigma ,  \]
+</div>
+<p> выполняются следующие свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Сокращение чётной части матрицы Грама и выделение евклидова скалярного произведения:</b> квадраты евклидовых норм прямой и встречной волн удовлетворяют тождеству параллелограмма и поляризационному тождеству: </p>
+<div class="equation" id="eq:math-vec-ocean-sum">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vec-ocean-sum} U_{\mathrm{vec}}(\delta ) + V_{\mathrm{vec}}(\delta ) \equiv 2\, \mathrm{MainAmount}_{\mathrm{vec}}(\delta ) \; =\;  2\, \Bigl(\| \mathbf{C}_\Sigma \| _2^2 + \delta ^2\| \mathbf{A}_\Sigma \| _2^2\Bigr), \end{equation}
+  </div>
+  <span class="equation_label">5.8</span>
+</p>
+</div>
+<div class="equation" id="eq:math-vec-ocean-diff">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vec-ocean-diff} U_{\mathrm{vec}}(\delta ) - V_{\mathrm{vec}}(\delta ) \equiv 4\, \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \, \delta \; =\;  4\, \bigl(C_\Sigma A_\Sigma + S_\Sigma B_\Sigma \bigr)\, \delta . \end{equation}
+  </div>
+  <span class="equation_label">5.9</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Тройная дихотомия многоэтажного матричного каскада:</b> после прохождения вектора квадратов норм прямой и встречной волн через матричную башню Паде Главы&#160;<a href="ch-math-pade-sl2-towers.html">3</a> разность выходных компонент по формуле&#160;<a href="sect0006.html#eq:math-pade-diff-factor" class="eqref">3.6</a> равна: </p>
+<div class="equation" id="eq:math-cascade-diff-trichotomy">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-cascade-diff-trichotomy} P_R - Q_R \; =\;  \mathbf{e}_-^{\mathsf{T}} T_R \begin{pmatrix}  U_{\mathrm{vec}}(\delta ) 
+
+\\ V_{\mathrm{vec}}(\delta ) 
+
+\end{pmatrix} \; \equiv \;  4\, \Pi _-(R)\, \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \, \delta , \end{equation}
+  </div>
+  <span class="equation_label">5.10</span>
+</p>
+</div>
+<p> а при положительных выходных компонентах обращение в нуль квадратичной формы деструктивной интерференции эквивалентно тройной дихотомии: </p>
+<div class="equation" id="eq:math-counterwave-zero-iff-trichotomy">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-counterwave-zero-iff-trichotomy} I_q\bigl(P_R,\,  Q_R,\,  \mathcal{C}_q(\Delta \varphi )\bigr) = 0 \; \Longleftrightarrow \;  \Bigl(\Pi _-(R) = 0 \; \lor \;  \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle = 0 \; \lor \;  \delta = 0\Bigr) \; \land \;  \operatorname {pauliPhaseDistNat}(q, \Delta \varphi ) = 0. \end{equation}
+  </div>
+  <span class="equation_label">5.11</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Две конструктивные модели и модельно-теоретическая независимость условия нулевого сдвига:</b> </p>
+<ul class="itemize">
+  <li><p><b class="bfseries">Модель&#160;1 (коллинеарная модель):</b> базовый вектор и вектор производной коллинеарны, их скалярное произведение равно единице, поэтому при невырожденном множителе каскада равенство выходных компонент эквивалентно нулевому сдвигу: </p>
+<div class="displaymath" id="a0000000067">
+  \[  \mathbf{C}_\Sigma \; =\;  (1, 0)^{\mathsf{T}}, \qquad \mathbf{A}_\Sigma \; =\;  (1, 0)^{\mathsf{T}}, \qquad \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \; =\;  1 \; \ne \;  0 \quad \Longrightarrow \quad (P_R = Q_R \iff \delta = 0);  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Модель&#160;2 (ортогональная модель):</b> базовый вектор и вектор производной взаимно ортогональны, их скалярное произведение равно нулю, поэтому при ненулевом единичном сдвиге квадраты норм прямой и встречной волн совпадают и обращают квадратичную форму интерференции в нуль: </p>
+<div class="displaymath" id="a0000000068">
+  \[  \mathbf{C}_\Sigma \; =\;  (1, 1)^{\mathsf{T}}, \qquad \mathbf{A}_\Sigma \; =\;  (-1, 1)^{\mathsf{T}}, \qquad \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \; =\;  0, \qquad \delta \; =\;  1 \; \ne \;  0 \quad \Longrightarrow \quad P_R \; =\;  Q_R.  \]
+</div>
+</li>
+</ul>
+<p> Следовательно, обращение сдвига в нуль модельно-теоретически независимо от аксиом встречно-волновой симметрии и матричного каскада без дополнительного аналитического условия неортогональности суммарных векторов. </p>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0009.html#thm:math-counterwave-dichotomy-and-independence">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/MinkowskiCounterwaveCascade.lean#L614" class="lean_decl">ocean_true_vector_superposition_norm_imbalance_and_mainamount_cancellation</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/MinkowskiCounterwaveCascade.lean#L657" class="lean_decl">counterwave_cascade_orthogonality_dichotomy_and_independence_models</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-fresnel-cornu-continuum-bridge_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-fresnel-cornu-continuum-bridge" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.4</span><span class="theorem_thmtitle">Квадратичные суммы Гаусса, равенство Парсеваля и вычисление интегралов Френеля</span></div>
+    <div class="thm_thmcontent"><p>    Для произвольного целочисленного масштаба и фазового кольца со следующими параметрами периода, четверть-периода&#160;\(Q_\square \), полупериода и точки биссектрисы первого квадранта&#160;\(K_P\): </p>
+<div class="displaymath" id="a0000000033">
+  \[  N_{\mathrm{ring}}(b) \; =\;  8b^2, \qquad Q(b) \; =\;  2b^2, \qquad \Phi _{\mathrm{half}}(b) \; =\;  4b^2, \qquad K_P(b) \; =\;  \frac{Q(b)}{2} \; =\;  b^2,  \]
+</div>
+<p> выполняются следующие безусловные символьные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта&#160;\(K_P\):</b> на всех небиссекторных двоичных оболочках кольца квадратичные образы инвариантны относительно полупериодного сдвига и взаимно аннулируются, тогда как для любого элемента выживающей нечётной оболочки: </p>
+<div class="displaymath" id="a0000000034">
+  \[  \varphi (b, k) \; =\;  b(2k + 1) \qquad (k \in \mathbb {Z})  \]
+</div>
+<p> выполняется точное сравнение: </p>
+<div class="equation" id="eq:math-fresnel-four-shells-zero">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-four-shells-zero} \varphi (b, k)^2 - K_P(b) \; \equiv \;  \Phi _{\mathrm{half}}(b)\, k(k+1), \end{equation}
+  </div>
+  <span class="equation_label">2.17</span>
+</p>
+</div>
+<p> откуда при всех чётных и нечётных индексах квадрат тождественно попадает в точку биссектрисы&#160;\(K_P\) по модулю полного периода кольца: </p>
+<div class="equation" id="eq:math-discrete-fresnel-even">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-discrete-fresnel-even} \varphi (b, 2m)^2 \equiv K_P(b) + N_{\mathrm{ring}}(b)\, m(2m+1), \end{equation}
+  </div>
+  <span class="equation_label">2.18</span>
+</p>
+</div>
+<div class="equation" id="eq:math-discrete-fresnel-odd">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-discrete-fresnel-odd} \varphi (b, 2m+1)^2 \equiv K_P(b) + N_{\mathrm{ring}}(b)\, (m+1)(2m+1), \end{equation}
+  </div>
+  <span class="equation_label">2.19</span>
+</p>
+</div>
+<div class="equation" id="eq:math-discrete-fresnel-symmetry">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-discrete-fresnel-symmetry} \mathcal{C}_{\mathrm{Fresnel}}(b) = \mathcal{S}_{\mathrm{Fresnel}}(b) \; :=\;  (4b)\, K_P(b) \; =\;  4\, b^3 \qquad \bigl(\text{при } b = 8:\;  32 \times 64 = 2\, 048\bigr). \end{equation}
+  </div>
+  <span class="equation_label">2.20</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Символьное равенство Парсеваля для квадратичной суммы Гаусса:</b> квадраты компонент вектора суммы Френеля связаны с полупериодом, полным периодом кольца и квадратом четверть-периода&#160;\(Q_\square \) точными полиномиальными тождествами: </p>
+<div class="equation" id="eq:math-fresnel-halfperiod-norm">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-halfperiod-norm} \mathcal{C}_{\mathrm{Fresnel}}(b)^2 \; =\;  \mathcal{S}_{\mathrm{Fresnel}}(b)^2 \equiv \Phi _{\mathrm{half}}(b)\, Q(b)^2 \; =\;  \frac{N_{\mathrm{ring}}(b)}{2}\, Q(b)^2 \; =\;  16\, b^6, \end{equation}
+  </div>
+  <span class="equation_label">2.21</span>
+</p>
+</div>
+<div class="equation" id="eq:math-fresnel-plancherel-norm">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-plancherel-norm} \| \mathbf{I}_{\mathrm{Fresnel}}(b)\| _2^2 = \mathcal{C}_{\mathrm{Fresnel}}(b)^2 + \mathcal{S}_{\mathrm{Fresnel}}(b)^2 \equiv N_{\mathrm{ring}}(b)\, Q(b)^2 \; =\;  32\, b^6. \end{equation}
+  </div>
+  <span class="equation_label">2.22</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Переход к непрерывным интегралам Френеля через спрямление многоугольника без рядов Тейлора:</b> при нормировке на четверть-период и четыре квадранта кольца и спрямлении многоугольника с квадратичным шагом времени период кольца сокращается тождественно при любом масштабе: </p>
+<div class="equation" id="eq:math-fresnel-pi-over-8">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-pi-over-8} \left(\frac{\mathcal{C}_{\mathrm{Fresnel}}(b)}{4\, Q(b)}\, \Delta t\right)^2 \; =\;  \frac{N_{\mathrm{ring}}(b)}{16}\cdot \frac{2\pi }{N_{\mathrm{ring}}(b)} \; \equiv \;  \frac{\pi }{8} \quad \Longrightarrow \quad \int _0^\infty \cos (x^2)\, \mathrm{d}x \; =\;  \int _0^\infty \sin (x^2)\, \mathrm{d}x \; =\;  \sqrt{\frac{\pi }{8}} \; =\;  \frac{1}{2}\sqrt{\frac{\pi }{2}}, \end{equation}
+  </div>
+  <span class="equation_label">2.23</span>
+</p>
+</div>
+<p> где число&#160;\(\pi \) зажимается рациональными периметрами вписанных и описанных многоугольников на окружности&#160;<a href="sect0002.html#eq:math-weierstrass-circle" class="eqref">2.4</a>, а квадратный корень извлекается матричной башней аппроксимантов Паде Главы&#160;<a href="ch-math-pade-sl2-towers.html">3</a> без рядов Тейлора. </p>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0005.html#thm:math-fresnel-cornu-continuum-bridge">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean#L524">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-inverse-trig-hyperbolic_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-inverse-trig-hyperbolic" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.3</span><span class="theorem_thmtitle">Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций</span></div>
+    <div class="thm_thmcontent"><p>    Для любого положительного четверть-периода&#160;\(Q_\square \), произвольного положительного полярного радиуса, полярного угла на кольце&#160;\(\mathbb {Z}_{4Q}\) и целочисленных координат светового конуса выполняются следующие безусловные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Точная целочисленная биекция полярных и декартовых координат без корней и рядов:</b> для декартова вектора на алмазе нормы&#160;\(L^1\): </p>
+<div class="displaymath" id="a0000000030">
+  \[  \mathbf{x} \; =\;  (X, Y)^{\mathsf{T}} \; =\;  M\, \mathbf{u}_Q(\varphi ), \qquad \| \mathbf{x}\| _1 \; =\;  |X| + |Y| \; =\;  M\, Q,  \]
+</div>
+<p> полярный радиус и полярный угол в первом квадранте восстанавливаются с нулевой погрешностью: </p>
+<div class="equation" id="eq:math-atan-acot-l1">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-atan-acot-l1} M \; =\;  \frac{\| \mathbf{x}\| _1}{Q}, \qquad \operatorname {atan}_{L^1}(Y, X) \; :=\;  \frac{Q\, Y}{\| \mathbf{x}\| _1} \; \equiv \;  \varphi , \qquad \operatorname {acot}_{L^1}(X, Y) \; :=\;  \frac{Q\, X}{\| \mathbf{x}\| _1} \; \equiv \;  Q - \varphi . \end{equation}
+  </div>
+  <span class="equation_label">2.11</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Проективная гиперболическая тройка и инвариант светового конуса:</b> перестановка горизонтального катета и гипотенузы в параметризации Вейерштрасса определяет целочисленные гиперболический косинус, гиперболический синус и гиперболический знаменатель: </p>
+<div class="equation" id="eq:math-gudermann-hyperbolic-triple">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-gudermann-hyperbolic-triple} \mathcal{Ch}_Q(\varphi ) \; :=\;  \mathcal{C}_Q(\varphi )^2 + \mathcal{S}_Q(\varphi )^2, \qquad \mathcal{Sh}_Q(\varphi ) \; :=\;  2\, \mathcal{C}_Q(\varphi )\, \mathcal{S}_Q(\varphi ), \qquad D_{\mathrm{hyp}}(\varphi ) \; :=\;  \mathcal{C}_Q(\varphi )^2 - \mathcal{S}_Q(\varphi )^2, \end{equation}
+  </div>
+  <span class="equation_label">2.12</span>
+</p>
+</div>
+<p> которые тождественно лежат на инвариантной гиперболе Минковского и сохраняют сумму светового конуса по всему кольцу&#160;\(\mathbb {Z}_{4Q}\): </p>
+<div class="equation" id="eq:math-minkowski-hyperbola-id">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-minkowski-hyperbola-id} \mathcal{Ch}_Q(\varphi )^2 - \mathcal{Sh}_Q(\varphi )^2 \equiv D_{\mathrm{hyp}}(\varphi )^2, \end{equation}
+  </div>
+  <span class="equation_label">2.13</span>
+</p>
+</div>
+<div class="equation" id="eq:math-hyperbolic-lightcone-const">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-hyperbolic-lightcone-const} \mathcal{Ch}_Q(\varphi ) + \bigl|\mathcal{Sh}_Q(\varphi )\bigr| \equiv \bigl(|\mathcal{C}_Q(\varphi )| + |\mathcal{S}_Q(\varphi )|\bigr)^2 \; \equiv \;  Q^2. \end{equation}
+  </div>
+  <span class="equation_label">2.14</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Обращение гиперболических функций без корней и без логарифмов:</b> в силу точной полиномиальной факторизации: </p>
+<div class="equation" id="eq:math-invhyp-factorization">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-invhyp-factorization} \mathcal{Ch}_Q(\varphi ) + \mathcal{Sh}_Q(\varphi ) - D_{\mathrm{hyp}}(\varphi ) \; \equiv \;  2\, \mathcal{S}_Q(\varphi )\, \bigl(\mathcal{C}_Q(\varphi ) + \mathcal{S}_Q(\varphi )\bigr), \end{equation}
+  </div>
+  <span class="equation_label">2.15</span>
+</p>
+</div>
+<p> в первом квадранте оператор обратного гиперболического синуса восстанавливает точный фазовый угол одним делением на удвоенный четверть-период&#160;\(Q_\square \) без извлечения корней и без логарифмов: </p>
+<div class="equation" id="eq:math-invhyp-exact">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-invhyp-exact} \operatorname {invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi ),\,  \mathcal{Sh}_Q(\varphi ),\,  D_{\mathrm{hyp}}(\varphi )\bigr) \; :=\;  \frac{\mathcal{Ch}_Q(\varphi ) + \mathcal{Sh}_Q(\varphi ) - D_{\mathrm{hyp}}(\varphi )}{2\, Q} \; \equiv \;  \varphi , \end{equation}
+  </div>
+  <span class="equation_label">2.16</span>
+</p>
+</div>
+<p> а проективные гиперболический тангенс и котангенс на координатах светового конуса обращаются линейным преобразованием Кэли: </p>
+<div class="displaymath" id="a0000000031">
+  \[  \tanh _{\mathrm{Cayley}}(U, V) \; =\;  (U - V: U + V) \quad \Longleftrightarrow \quad \operatorname {atanh}_{\mathrm{Cayley}}(S_h, C_h) \; =\;  (C_h + S_h,\  C_h - S_h) \; \equiv \;  (2U, 2V).  \]
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:math-inverse-trig-hyperbolic">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean#L103" class="lean_decl">minkowski_hyperbola_poly_identity</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean#L143" class="lean_decl">exact_inverse_trig_and_rootfree_hyperbolic_calculus</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-multiscrew-cascade-extremal-envelope_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-multiscrew-cascade-extremal-envelope" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">5.1</span><span class="theorem_thmtitle">Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа</span></div>
+    <div class="thm_thmcontent"><p>    Для любых списков винтов и любого бинарного слова шестерён, составленного из матриц нечётной и чётной ступени в кольце&#160;\(M_2(\mathbb {Z})\): </p>
+<div class="displaymath" id="a0000000061">
+  \[  M_{\mathrm{odd}} \; =\;  \begin{pmatrix}  2 
+
+&  1 
+
+\\ 0 
+
+&  3 
+
+\end{pmatrix}, \qquad M_{\mathrm{even}} \; =\;  \begin{pmatrix}  2 
+
+&  0 
+
+\\ 0 
+
+&  1 
+
+\end{pmatrix}, \qquad P_w \; =\;  2^A, \qquad Q_w \; =\;  3^B, \qquad P_{\mathrm{odd}} \; =\;  2^B, \qquad P_{\mathrm{even}} \; =\;  2^{A-B},  \]
+</div>
+<p> выполняются следующие безусловные законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана:</b> при конкатенации двух каскадов умножение верхнетреугольных матриц в&#160;\(M_2(\mathbb {Z})\) даёт: </p>
+<div class="equation" id="eq:math-multiscrew-pq-hom">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-pq-hom} P_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) = P_{\mathrm{tot}}(L_1)\, P_{\mathrm{tot}}(L_2), \qquad Q_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) \; =\;  Q_{\mathrm{tot}}(L_1)\, Q_{\mathrm{tot}}(L_2), \end{equation}
+  </div>
+  <span class="equation_label">5.2</span>
+</p>
+</div>
+<div class="equation" id="eq:math-multiscrew-d-hom">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-d-hom} D_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) = Q_{\mathrm{tot}}(L_2)\, D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\, D_{\mathrm{tot}}(L_2), \end{equation}
+  </div>
+  <span class="equation_label">5.3</span>
+</p>
+</div>
+<div class="equation" id="eq:math-multiscrew-c-hom">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-c-hom} C_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) = P_{\mathrm{tot}}(L_2)\, C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\, C_{\mathrm{tot}}(L_2), \end{equation}
+  </div>
+  <span class="equation_label">5.4</span>
+</p>
+</div>
+<p> а на любой замкнутой двухдуговой траектории хордовый сдвиг между начальной и промежуточной точками удовлетворяет тождеству вронскиана: </p>
+<div class="displaymath" id="a0000000062">
+  \[  (P_1 P_2 - Q_1 Q_2)(n_{\mathrm{mid}} - n_{\mathrm{start}}) \; \equiv \;  (P_2 - Q_2)\, D_1 - (P_1 - Q_1)\, D_2.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Экстремальная перестановочная вилка дрейфа и строгая положительность коммутатора соседних ступеней:</b> для любого бинарного слова шестерён накопленный дрейф заключён в двусторонней перестановочно-инвариантной вилке: </p>
+<div class="equation" id="eq:math-binary-word-extremal-envelope">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-binary-word-extremal-envelope} Q_w - P_{\mathrm{odd}} \; \le \;  R_w \; \le \;  P_{\mathrm{even}}\, (Q_w - P_{\mathrm{odd}}) \; =\;  P_{\mathrm{even}} Q_w - P_w, \end{equation}
+  </div>
+  <span class="equation_label">5.5</span>
+</p>
+</div>
+<p> а поскольку матричный коммутатор нечётной и чётной ступеней является единичной верхнетреугольной жордановой клеткой: </p>
+<div class="displaymath" id="a0000000063">
+  \[  [M_{\mathrm{odd}}, M_{\mathrm{even}}] \; =\;  M_{\mathrm{odd}}M_{\mathrm{even}} - M_{\mathrm{even}}M_{\mathrm{odd}} \; =\;  \begin{pmatrix}  0 
+
+&  1 
+
+\\ 0 
+
+&  0 
+
+\end{pmatrix},  \]
+</div>
+<p> элементарная транспозиция двух соседних разноимённых ступеней внутри каскада имеет строго положительное приращение дрейфа: </p>
+<div class="equation" id="eq:math-swap-variational-derivative">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-swap-variational-derivative} R_{w_1 \mathbin {+\! +} [0, 1] \mathbin {+\! +} w_2} - R_{w_1 \mathbin {+\! +} [1, 0] \mathbin {+\! +} w_2} \; \equiv \;  P_{\mathrm{tot}}(L(w_1))\, Q_{\mathrm{tot}}(L(w_2)) \; \ge \;  1. \end{equation}
+  </div>
+  <span class="equation_label">5.6</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Сохранение двойственного дрейфа нечётного ядра и отражение граничных неподвижных точек:</b> для списка макроступеней нечётного ядра прямой дрейф и двойственный верхний дефект удовлетворяют закону сохранения: </p>
+<div class="equation" id="eq:math-dual-core-drift-conservation">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-dual-core-drift-conservation} D_L + E_L \; \equiv \;  (U_L - Q_L)\, q_0, \end{equation}
+  </div>
+  <span class="equation_label">5.7</span>
+</p>
+</div>
+<p> а на любом замкнутом цикле и для граничных неподвижных точек чисто нечётного и чисто чётного режимов выполняются соотношения: </p>
+<div class="displaymath" id="a0000000064">
+  \[  (U_L - P_L)\, D_L \; =\;  (P_L - Q_L)\, E_L, \qquad Q_L \; {\lt}\;  P_L \; \le \;  U_L, \qquad n^* \; =\;  2\, n_\infty ^{(+)} - n_\infty ^{(-)} \; =\;  2\cdot 0 - (-1) \; =\;  +1.  \]
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0008.html#thm:math-multiscrew-cascade-extremal-envelope">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzPlanetarySplice.lean#L9" class="lean_decl">thm18_arbitrary_modulus_rotator_and_two_arc_trajectory_wronskian</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzPlanetarySplice.lean#L220" class="lean_decl">thm24_collatz_counter_rotating_forward_backward_splice_and_bezout_lock</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzPlanetarySplice.lean#L414" class="lean_decl">thm29_collatz_trailing_ones_burn_macro_step</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L71" class="lean_decl">thm31_collatz_binary_gear_word_extremal_drift_envelope_and_cycle_squeeze</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L245" class="lean_decl">thm32_collatz_countable_core_stage_monoid_dual_drift_and_cycle_gap</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L371" class="lean_decl">thm33_collatz_boundary_fixed_point_reflection_cycle_ratio_and_qmin_collapse</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorCalculusPaper.lean#L243" class="lean_decl">thm36_unified_extremum_principles_across_pillai_abc_and_collatz</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L548" class="lean_decl">thm37_collatz_resonant_gap_elimination_orbital_shift_and_qmin_qmax_sandwich</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-pade-tower-cubic-compression_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-pade-tower-cubic-compression" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">3.1</span><span class="theorem_thmtitle">Изотропный конус в \(\mathrm{SL}_2(\mathbb {Z})\) и спектральное разложение башни Паде</span></div>
+    <div class="thm_thmcontent"><p>    Для любого начального двумерного целочисленного вектора и произвольного списка этажей башни аппроксимантов Паде, где каждый этаж действует симметричной матрицей перехода в кольце&#160;\(M_2(\mathbb {Z})\) вида: </p>
+<div class="displaymath" id="a0000000038">
+  \[  \mathbf{w}_0 \; =\;  (U, V)^{\mathsf{T}}, \qquad C \; =\;  U - V, \qquad T_r \; =\;  \begin{pmatrix}  1 
+
+&  r - 1 
+
+\\ r - 1 
+
+&  1 
+
+\end{pmatrix} \in M_2(\mathbb {Z}), \qquad \begin{pmatrix}  P_{\mathcal{R}}(U, V) 
+
+\\ Q_{\mathcal{R}}(U, V) 
+
+\end{pmatrix} \; =\;  T_{\mathcal{R}}\begin{pmatrix}  U 
+
+\\ V 
+
+\end{pmatrix} \; :=\;  T_{r_M}\cdots T_{r_1}\begin{pmatrix}  U 
+
+\\ V 
+
+\end{pmatrix},  \]
+</div>
+<p> выполняются следующие безусловные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Изотропный дискриминантный конус и нильпотентные жордановы образующие в группе&#160;\(\mathrm{SL}_2(\mathbb {Z})\):</b> в полусуммах и полуразностях матричных элементов: </p>
+<div class="displaymath" id="a0000000039">
+  \[  X \; =\;  \frac{\widetilde{P}_{11} - \widetilde{P}_{22}}{2}, \qquad Y \; =\;  \frac{\widetilde{P}_{12} + \widetilde{P}_{21}}{2}, \qquad T \; =\;  \frac{\widetilde{P}_{12} - \widetilde{P}_{21}}{2}  \]
+</div>
+<p> условие единичного определителя тождественно эквивалентно уравнению изотропного конуса: </p>
+<div class="equation" id="eq:math-sl2-isotropic-cone">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-sl2-isotropic-cone} \frac{1}{4}\Bigl((\operatorname {Tr}\widetilde{P})^2 - 4\Bigr) \; =\;  X^2 + Y^2 - T^2, \end{equation}
+  </div>
+  <span class="equation_label">3.2</span>
+</p>
+</div>
+<p> а вдоль параболической образующей конуса семейство жордановых матриц с нильпотентной образующей второго порядка принадлежит группе&#160;\(\mathrm{SL}_2(\mathbb {Z})\) при всех целых индексах: </p>
+<div class="displaymath" id="a0000000040">
+  \[  \widetilde{P}_k \; =\;  \mp I_2 + k\, N_0 \in \mathrm{SL}_2(\mathbb {Z}), \qquad N_0 \; =\;  \begin{pmatrix}  -1 
+
+&  -1 
+
+\\ 1 
+
+&  1 
+
+\end{pmatrix}, \qquad N_0^2 \; =\;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Матричное представление моноида башни Паде и одновременная диагонализация в базисе Адамара:</b> для любых двух списков этажей композиция матриц башни Паде в&#160;\(M_2(\mathbb {Z})\) является гомоморфизмом моноидов: </p>
+<div class="equation" id="eq:math-pade-monoid-p">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-pade-monoid-p} T_{\mathcal{R}_1\mathbin {+\! +}\mathcal{R}_2} = T_{\mathcal{R}_2}\, T_{\mathcal{R}_1}, \end{equation}
+  </div>
+  <span class="equation_label">3.3</span>
+</p>
+</div>
+<div class="equation" id="eq:math-pade-monoid-q">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-pade-monoid-q} \begin{pmatrix}  P_{\mathcal{R}_1\mathbin {+\! +}\mathcal{R}_2}(U, V) 
+
+\\ Q_{\mathcal{R}_1\mathbin {+\! +}\mathcal{R}_2}(U, V) 
+
+\end{pmatrix} = T_{\mathcal{R}_2}\begin{pmatrix}  P_{\mathcal{R}_1}(U, V) 
+
+\\ Q_{\mathcal{R}_1}(U, V) 
+
+\end{pmatrix}. \end{equation}
+  </div>
+  <span class="equation_label">3.4</span>
+</p>
+</div>
+<p> Все матрицы этажей коммутируют и имеют общий собственный базис Адамара: </p>
+<div class="displaymath" id="a0000000041">
+  \[  \mathbf{e}_+ \; =\;  (1, 1)^{\mathsf{T}}, \qquad \mathbf{e}_- \; =\;  (1, -1)^{\mathsf{T}}, \qquad T_r\mathbf{e}_+ \; =\;  r\, \mathbf{e}_+, \qquad T_r\mathbf{e}_- \; =\;  (2 - r)\, \mathbf{e}_-,  \]
+</div>
+<p> откуда сумма и разность числителя и знаменателя на любом этаже являются собственными проекциями с мультипликативными собственными числами: </p>
+<div class="equation" id="eq:math-pade-sum-factor">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-pade-sum-factor} \mathbf{e}_+^{\mathsf{T}} \begin{pmatrix}  P_{\mathcal{R}} 
+
+\\ Q_{\mathcal{R}} 
+
+\end{pmatrix} = P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) \equiv \Pi _+(\mathcal{R})\, (U + V), \end{equation}
+  </div>
+  <span class="equation_label">3.5</span>
+</p>
+</div>
+<div class="equation" id="eq:math-pade-diff-factor">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-pade-diff-factor} \mathbf{e}_-^{\mathsf{T}} \begin{pmatrix}  P_{\mathcal{R}} 
+
+\\ Q_{\mathcal{R}} 
+
+\end{pmatrix} = P_{\mathcal{R}}(U, V) - Q_{\mathcal{R}}(U, V) \equiv \Pi _-(\mathcal{R})\, (U - V) \; =\;  \Pi _-(\mathcal{R})\, C. \end{equation}
+  </div>
+  <span class="equation_label">3.6</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Бескорневое кубическое сжатие Паде, сокращение куба на всех этажах и закон ухода на соседний этаж:</b> для двух пар кубов, перекрёстных произведений, линейной формы этажа и положительно определённой квадратичной формы неполного квадрата: </p>
+<div class="displaymath" id="a0000000042">
+  \[  (U, V) \; =\;  (\widetilde{A}X^3, \widetilde{B}Y^3), \qquad (U', V') \; =\;  (\widetilde{A}X'^3, \widetilde{B}Y'^3), \qquad a \; =\;  Y'X, \qquad b \; =\;  X'Y,  \]
+</div>
+<div class="displaymath" id="a0000000043">
+  \[  I_{\mathcal{R}} \; =\;  a P_{\mathcal{R}} - b Q_{\mathcal{R}}, \qquad \Phi _3(u, v) \; =\;  u^2 + u v + v^2,  \]
+</div>
+<p> на каждом этаже башни выполняются тождество кубического сжатия и тождество точного сокращения куба: </p>
+<div class="equation" id="eq:math-arbitrary-floor-cubic-pade">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-arbitrary-floor-cubic-pade} U\, I_{\mathcal{R}}\, \Phi _3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) \equiv a^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - (U b^3 - V a^3)\, Q_{\mathcal{R}}^3, \end{equation}
+  </div>
+  <span class="equation_label">3.7</span>
+</p>
+</div>
+<div class="equation" id="eq:math-arbitrary-floor-x3-cancel">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-arbitrary-floor-x3-cancel} \widetilde{A}\, I_{\mathcal{R}}\, \Phi _3(a P_{\mathcal{R}}, b Q_{\mathcal{R}}) \equiv Y'^3\bigl(U P_{\mathcal{R}}^3 - V Q_{\mathcal{R}}^3\bigr) - C'\, Y^3\, Q_{\mathcal{R}}^3 \qquad (X^3 \ge 1), \end{equation}
+  </div>
+  <span class="equation_label">3.8</span>
+</p>
+</div>
+<div class="equation" id="eq:math-base-floor3-collapse">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-base-floor3-collapse} U P_{[3]}^3 - V Q_{[3]}^3 \equiv C^3\, (U + V), \end{equation}
+  </div>
+  <span class="equation_label">3.9</span>
+</p>
+</div>
+<div class="equation" id="eq:math-cross-floor-wronskian23">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-cross-floor-wronskian23} \det \mathcal{W}_{2,3}(U, V) := \widehat{P}_1\widehat{Q}_2 - \widehat{Q}_1\widehat{P}_2 \; \equiv \;  (U - V)^3\bigl(U^2 + 3UV + V^2\bigr). \end{equation}
+  </div>
+  <span class="equation_label">3.10</span>
+</p>
+</div>
+<p> При переходе на соседний этаж башни умножением на матрицу сдвига линейная форма удовлетворяет разностному закону: </p>
+<div class="equation" id="eq:math-adjacent-floor-escape">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-adjacent-floor-escape} I_{\mathcal{R}'} - (k_{\mathrm{shift}} + 1)\, I_{\mathcal{R}} \; \equiv \;  -k_{\mathrm{shift}}\, (a + b)\, \Pi _-(\mathcal{R})\, C, \end{equation}
+  </div>
+  <span class="equation_label">3.11</span>
+</p>
+</div>
+<p> вследствие чего при ненулевой правой части&#160;<a href="sect0006.html#eq:math-adjacent-floor-escape" class="eqref">3.11</a> линейные формы двух соседних этажей не могут обратиться в нуль одновременно. </p>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0006.html#thm:math-pade-tower-cubic-compression">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean#L19" class="lean_decl">thm6_pillai_skeletal_matrix_decomposition_and_parabolic_sl2_jordan_triptych</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean#L82" class="lean_decl">thm7_pillai_recursive_descent_hankel_wronskian_farey_bezout_and_pade_thue_tower</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean#L262" class="lean_decl">thm10_root_free_cubic_pade_compression</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean#L287" class="lean_decl">thm10b_pillai_same_cell_two_solution_collision_and_gap_law</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean#L457" class="lean_decl">thm10c_pillai_arbitrary_floor_closed_cubic_residual_and_annihilation_condition</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean#L552" class="lean_decl">thm11_cross_floor_wronskian_and_p3_kernel</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:math-wronskian-weierstrass-quadratures_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:math-wronskian-weierstrass-quadratures" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Теорема
+      </span>
+      <span class="theorem_thmlabel">2.1</span><span class="theorem_thmtitle">Постоянный разностный вронскиан и матричное представление полей \(\mathbb {Q}(i,\sqrt{d-1})\)</span></div>
+    <div class="thm_thmcontent"><p>   Для любого положительного четверть-периода&#160;\(Q_\square \) на кольце&#160;\(\mathbb {Z}_{4Q}\) выполняются следующие безусловные конструктивные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Тождественное постоянство определителя вронскиана и формула Ньютона–Лейбница:</b> для единичного шага приращения вектора состояния вдоль кольца&#160;\(\mathbb {Z}_{4Q}\) дискретный вронскиан равен определителю матрицы двух соседних состояний и тождественно равен четверть-периоду&#160;\(Q_\square \) в каждой точке кольца (включая угловые вершины смены наклона), а конечный интеграл первой разности любой целочисленной функции телескопически точен: </p>
+<div class="equation" id="eq:math-const-wronskian">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-const-wronskian} \mathcal{W}_Q(\varphi ) := \det \bigl[\mathbf{u}_Q(\varphi ),\;  \mathbf{u}_Q(\varphi +1)\bigr] \; =\;  \mathbf{u}_Q(\varphi )^{\mathsf{T}} J^{\mathsf{T}} \Delta \mathbf{u}_Q(\varphi ) \; \equiv \;  Q, \end{equation}
+  </div>
+  <span class="equation_label">2.2</span>
+</p>
+</div>
+<div class="equation" id="eq:math-newton-leibniz">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-newton-leibniz} \sum _{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a). \end{equation}
+  </div>
+  <span class="equation_label">2.3</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000016">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000017">
+  \[ \mathbb {Z}_{4Q} \]
+</div>
+<p> — циклическое фазовое кольцо диаметра \(4Q\) (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000018">
+  \[ N \]
+</div>
+<p> — число шагов суммирования (1, шагов);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Рациональная параметризация окружности&#160;\(S^1(\mathbb {Q})\) по формулам Вейерштрасса и отсутствие делителей нуля:</b> однородный вектор Вейерштрасса: </p>
+<div class="displaymath" id="a0000000019">
+  \[  (X_T, Y_T, R_T)^{\mathsf{T}} \; =\;  \bigl(\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\  2\mathcal{C}_Q\mathcal{S}_Q,\  \| \mathbf{u}_Q\| _2^2\bigr)^{\mathsf{T}}  \]
+</div>
+<p> по тождеству Брахмагупты тождественно лежит на евклидовой окружности&#160;\(S^1(\mathbb {Q})\), а квадрат евклидовой нормы строго положителен во всех точках алмаза нормы&#160;\(L^1\): </p>
+<div class="equation" id="eq:math-weierstrass-circle">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-weierstrass-circle} X_T^2 + Y_T^2 = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 \; \equiv \;  (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 \; =\;  R_T^2, \end{equation}
+  </div>
+  <span class="equation_label">2.4</span>
+</p>
+</div>
+<div class="equation" id="eq:math-no-zero-divisors">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-no-zero-divisors} 2\, R_T = 2\, \| \mathbf{u}_Q\| _2^2 \; \equiv \;  (\mathcal{C}_Q + \mathcal{S}_Q)^2 + (\mathcal{C}_Q - \mathcal{S}_Q)^2 \; \ge \;  Q^2 \; \ge \;  1. \end{equation}
+  </div>
+  <span class="equation_label">2.5</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Матричное представление и обращение без деления в полях&#160;\(\mathbb {Q}(i)\), \(\mathbb {Q}(\sqrt{m})\) и&#160;\(\mathbb {Q}(i,\sqrt{2})\):</b> каждый однородный элемент квадратичного поля&#160;\(\mathbb {Q}(\sqrt{m})\) изоморфно представляется регулярной матрицей умножения в кольце&#160;\(M_2(\mathbb {Z})\), а в круговом поле&#160;\(\mathbb {Q}(i,\sqrt{2})\) — блочной матрицей четвёртого порядка. Мультипликативное обращение без деления задаётся присоединённой матрицей и определителем: </p>
+<div class="equation" id="eq:math-gauss-inv">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-gauss-inv} [L_z: D]^{-1} \; =\;  \bigl[D\, \operatorname {adj}(L_z) \; :\;  \det (L_z)\bigr], \qquad \operatorname {adj}\begin{pmatrix}  a 
+
+&  m b 
+
+\\ b 
+
+&  a 
+
+\end{pmatrix} \; =\;  \begin{pmatrix}  a 
+
+&  -m b 
+
+\\ -b 
+
+&  a 
+
+\end{pmatrix}, \qquad \det (L_{a+b\sqrt{m}}) \; =\;  a^2 - m b^2, \end{equation}
+  </div>
+  <span class="equation_label">2.6</span>
+</p>
+</div>
+<p> что для гауссова поля&#160;\(\mathbb {Q}(i)\) и квадратичного поля&#160;\(\mathbb {Q}(\sqrt{m})\) даёт: </p>
+<div class="equation" id="eq:math-quad-inv">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-quad-inv} \operatorname {gaussFieldInv}(X, Y, R) \; :=\;  \bigl(R X,\;  -R Y,\;  X^2 + Y^2\bigr), \qquad \operatorname {quadFieldInv}_m(a, b, D) \; :=\;  \bigl(D a,\;  -D b,\;  a^2 - m b^2\bigr), \end{equation}
+  </div>
+  <span class="equation_label">2.7</span>
+</p>
+</div>
+<p> причём первообразный корень восьмой степени из единицы&#160;\(\zeta _8\) из поля&#160;\(\mathbb {Q}(i,\sqrt{2})\) удовлетворяет точным круговым тождествам: </p>
+<div class="displaymath" id="a0000000020">
+  \[  \zeta _8 \; =\;  \frac{1+i}{\sqrt{2}} \in \mathbb {Q}(i,\sqrt{2}), \qquad \zeta _8^2 \; =\;  i, \qquad \zeta _8^4 \; =\;  -1, \qquad \zeta _8^8 \; =\;  +1, \qquad \zeta _8\bar{\zeta }_8 \; =\;  +1.  \]
+</div>
+</li>
+</ol>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:math-wronskian-weierstrass-quadratures">LaTeX</a>
+    
+    
+  <div class="tooltip">
+      <span class="lean_link">Lean</span>
+      <ul class="tooltip_list">
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L173" class="lean_decl">thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L243" class="lean_decl">thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals</a></li>
+        
+           <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L415" class="lean_decl">thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields</a></li>
+        
+      </ul>
+  </div>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+</div>
+</div> <!-- content -->
+</div> <!-- wrapper -->
+<script src="js/jquery.min.js" type="text/javascript"></script>
+
+<script src="js/d3.min.js"></script>
+<script src="js/hpcc.min.js"></script>
+<script src="js/d3-graphviz.js"></script>
+
+<script type="text/javascript">
+const graphContainer = d3.select("#graph");
+const width = graphContainer.node().clientWidth;
+const height = graphContainer.node().clientHeight;
+
+
+graphContainer.graphviz({useWorker: true})
+    .width(width)
+    .height(height)
+    .fit(true)
+    .renderDot(`strict digraph "" {	graph [bgcolor=transparent];	node [label="\N",		penwidth=1.8	];	edge [arrowhead=vee];	"thm:math-wronskian-weierstrass-quadratures"	[color=green,		fillcolor="#1CAC78",		label="math-wronskian-weierstrass-quadratures",		shape=ellipse,		style=filled];	"thm:math-inverse-trig-hyperbolic"	[color=green,		fillcolor="#1CAC78",		label="math-inverse-trig-hyperbolic",		shape=ellipse,		style=filled];	"thm:math-wronskian-weierstrass-quadratures" -> "thm:math-inverse-trig-hyperbolic"	[style=dashed];	"thm:math-pade-tower-cubic-compression"	[color=green,		fillcolor="#1CAC78",		label="math-pade-tower-cubic-compression",		shape=ellipse,		style=filled];	"thm:math-wronskian-weierstrass-quadratures" -> "thm:math-pade-tower-cubic-compression"	[style=dashed];	"thm:math-c-infinity-simpson-derham"	[color=green,		fillcolor="#1CAC78",		label="math-c-infinity-simpson-derham",		shape=ellipse,		style=filled];	"thm:math-wronskian-weierstrass-quadratures" -> "thm:math-c-infinity-simpson-derham"	[style=dashed];	"thm:math-abc-planetary-wronskian-full"	[color=green,		fillcolor="#1CAC78",		label="math-abc-planetary-wronskian-full",		shape=ellipse,		style=filled];	"thm:math-pade-tower-cubic-compression" -> "thm:math-abc-planetary-wronskian-full"	[style=dashed];	"thm:math-multiscrew-cascade-extremal-envelope"	[color=green,		fillcolor="#1CAC78",		label="math-multiscrew-cascade-extremal-envelope",		shape=ellipse,		style=filled];	"thm:math-pade-tower-cubic-compression" -> "thm:math-multiscrew-cascade-extremal-envelope"	[style=dashed];	"thm:math-fresnel-cornu-continuum-bridge"	[color=green,		fillcolor="#1CAC78",		label="math-fresnel-cornu-continuum-bridge",		shape=ellipse,		style=filled];	"thm:math-c-infinity-simpson-derham" -> "thm:math-fresnel-cornu-continuum-bridge"	[style=dashed];	"thm:math-counterwave-dichotomy-and-independence"	[color=green,		fillcolor="#1CAC78",		label="math-counterwave-dichotomy-and-independence",		shape=ellipse,		style=filled];	"thm:math-multiscrew-cascade-extremal-envelope" -> "thm:math-counterwave-dichotomy-and-independence"	[style=dashed];	"thm:math-constructive-reals-s1-malcev-limit"	[color=green,		fillcolor="#1CAC78",		label="math-constructive-reals-s1-malcev-limit",		shape=ellipse,		style=filled];	"thm:math-counterwave-dichotomy-and-independence" -> "thm:math-constructive-reals-s1-malcev-limit"	[style=dashed];}`)
+    .on("end", interactive);
+
+latexLabelEscaper = function(label) {
+  return label.replace(/\./g, '\\.').replace(/:/g, '\\:')
+}
+
+clickNode = function() {
+  $("#statements div").hide()
+  var node_id = $('text', this).text();
+  $('.thm').hide();
+  $('#'+latexLabelEscaper(node_id)).show().children().show();
+}
+function interactive() {
+    $("span#legend_title").on("click", function () {
+           $(this).siblings('dl').toggle();
+        })
+
+    d3.selectAll('.node')
+        .attr('pointer-events', 'fill')
+        .on('click', function () {
+           var title = d3.select(this).selectAll('title').text().trim();
+           $('#statements > div').hide()
+           $('.thm').hide();
+           $('#'+latexLabelEscaper(title)+'_modal').show().children().show().children().show();
+           $('#statements').show()
+        });
+
+    d3.selectAll('.dep-closebtn').on('click', function() {
+        var modal =
+            d3.select(this).node().parentNode.parentNode.parentNode ;
+        d3.select(modal).style('display', 'none');
+    });
+}
+
+</script>
+
+</body>
+</html>

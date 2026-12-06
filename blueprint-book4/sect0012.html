@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла</title>
+<link rel="next" href="sect0013.html" title="Урок 11. Почему невозможен Демон Лапласа, но работает двенадцатилучевой Геометрический Демон Максвелла" />
+<link rel="prev" href="sect0011.html" title="Урок 9. Корпускулярно-волновой дуализм и вывод правила Борна из пина переноса девятибитного сумматора" />
+<link rel="up" href="ch-course-stage3-quantum.html" title="Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга IV. Курс единого естествознания (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">«Физика курильщика» против «физики здорового человека»: три закона Ньютона в целых числах и пять следствий дискретности решётки</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage1-carrier.html"><span class="toc_ref">2</span> <span class="toc_entry">Ступень I. Устройство носителя и рождение трёхмерного пространства</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Урок 1. Задача о самозамкнутом автомате: почему пространство трёхмерно и откуда берётся единица</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Урок 2. Почему строительный блок Вселенной — это двенадцатилучевой кубооктаэдр \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Урок 3. Три родные системы счисления кольца \(\mathbb {Z}_{512}\): девятибитный провод, восьмеричный код и бабочка Грея</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage2-math.html"><span class="toc_ref">3</span> <span class="toc_entry">Ступень II. Математика и информатика внутри носителя</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Урок 4. Бабочка ротатора на проекциях \(\mathcal{C}_3\) и \(\mathcal{S}_3\), формула Эйлера и постоянный вронскиан \(\mathcal{W}_3\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Урок 5. Как отдать ротатору и шагу Верле всю арифметику (умножение без умножителей)</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Урок 6. Матанализ без континуума: точные интегралы Френеля, Якоби, Дирихле, Бесселя и пять лиц Единицы</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Урок 7. Двухканальная логика Поста, семантический изоморфизм 3-SAT и встроенный шифр Вернама</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-course-stage3-quantum.html"><span class="toc_ref">4</span> <span class="toc_entry">Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0010.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Урок 8. Мёртвая зона затвора \(\Delta \varphi _{\mathrm{disc}}\) и полное квантование всех наблюдаемых</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Урок 9. Корпускулярно-волновой дуализм и вывод правила Борна из пина переноса девятибитного сумматора</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0012.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0013.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Урок 11. Почему невозможен Демон Лапласа, но работает двенадцатилучевой Геометрический Демон Максвелла</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage4-particles-cosmos.html"><span class="toc_ref">5</span> <span class="toc_entry">Ступень IV. Элементарные частицы, ядра, гравитация и космология</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0014.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Урок 12. Запуск Вселенной из слова \(\mathrm{IV}(3)\): тишина октанта, храповик и рождение вихрей на втором такте</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Урок 13. Симплициальный атлас \(\mathcal{C}_{13}\), расшифровка «магических букв» групп симметрий, постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр частиц</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Урок 14. Гравитация без сингулярности, ядерная паста и вакуумное гало без тёмной материи</span></a>
+ </li>
+<li class="">
+  <a href="sect0017.html"><span class="toc_ref">5.4</span> <span class="toc_entry">Урок 15. Секунда без атома цезия, полупериодное горлышко и двухэпоховая космология</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage5-chemistry.html"><span class="toc_ref">6</span> <span class="toc_entry">Ступень V. Химия, таблица Менделеева и дизайн материалов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0018.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Урок 16. Вся таблица Менделеева из оболочек кубооктаэдра, остров стабильности и золото</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Урок 17. Химическая связь, седло реакции на четверть-периоде \(Q_\square \) и когерентное схлопывание барьера в 587 раз</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Урок 18. Куперовские пары, нитинол и высокотемпературные сверхпроводники</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage6-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Ступень VI. Биология, генетический код ДНК и морфогенез органов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0021.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Урок 19. Делитель водородной связи \(N_{\mathrm{HB}}(3)\) и три планетарных окна жизни</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Урок 20. Генетический код из 64 кодонов на 20 аминокислот, иммунитет к сдвигу рамки и фолдинг за линейное время</span></a>
+ </li>
+<li class="">
+  <a href="sect0023.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Урок 21. Четыре стадии морфогенеза органов и кортикальная колонка коры головного мозга</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage7-engineering.html"><span class="toc_ref">8</span> <span class="toc_entry">Ступень VII. Кремниевый чип и инженерные установки своими руками</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0024.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Урок 22. Как устроен девятибитный безветвевой чип и аналоговая трёхмерная резонансная решётка</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Урок 23. Баллистическая энергетика, противофазная вихревая батарея, фазовый инвертор и гравитационно-импедансный привод</span></a>
+ </li>
+<li class="">
+  <a href="sect0026.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Урок 24. Автономный синтез молекул жизнеобеспечения, стазис-телепортер и подпороговый фазовый модем</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Урок 25. Четырёхканальный голономный интерфейс и гомеостаз биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Урок 26. Теория взаимодействия систем: потеря информации в каскаде и автокалибровка неидеального стенда</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Урок 27. Дискретная теория возмущений, конечная калибровка и происхождение комбинаторных чисел 10, 11 и 26</span></a>
+ </li>
+<li class="">
+  <a href="sect0030.html"><span class="toc_ref">8.7</span> <span class="toc_entry">Урок 28. Сводная архитектура шести отраслей инженерии, четырёхслойный кремниевый гетеропереход и автокалибровка двенадцатилучевого резонатора</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">9</span> <span class="toc_entry">Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию</span></a>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000013">4.3 Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла</h1>
+<p>Обойдём теперь квадратную грань кубооктаэдра по четырём ориентированным рёбрам. На множестве всех рёбер вектор узловых разностей фаз раскладывается через матрицу инцидентности градиента&#160;\(D_0\) на целое число полных оборотов и вектор главных остатков: </p>
+<div class="displaymath" id="a0000000084">
+  \[  D_0\boldsymbol {\varphi } \; =\;  512\, \mathbf{k} + \mathbf{A}.  \]
+</div>
+<p>Сложим четыре разности вокруг замкнутого квадрата с помощью матрицы ротора&#160;\(D_1\): </p>
+<div class="displaymath" id="a0000000085">
+  \[  (D_1 D_0\boldsymbol {\varphi })_f \; =\;  (\varphi _1 - \varphi _0) + (\varphi _2 - \varphi _1) + (\varphi _3 - \varphi _2) + (\varphi _0 - \varphi _3) \; \equiv \;  0.  \]
+</div>
+<p> Из равенства нулю полной суммы мгновенно следует <b class="bfseries">дискретная формула Стокса и квантование первого класса Черна</b>: </p>
+<div class="equation" id="eq:course-stokes-chern">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:course-stokes-chern} \mathbf{B} \; :=\;  D_1\mathbf{A} \; =\;  -512\, D_1\mathbf{k} \; =\;  512\, \mathbf{n} \; \in \;  512\, \mathbb {Z}^F. \end{equation}
+  </div>
+  <span class="equation_label">4.3</span>
+</p>
+</div>
+<p> Магнитный поток через любую плакету <b class="bfseries">строго квантован</b> кратными 512, где целочисленный вектор вихревых чисел Черна равен взятому с обратным знаком ротору вектора переносов ветви! А если умножить вектор потоков на матрицу инцидентности дивергенции&#160;\(D_2\) («кубы – грани»), каждое из 12 рёбер куба входит в две соседние грани с противоположными знаками и сокращается (дискретная формула Гаусса–Остроградского): </p>
+<div class="displaymath" id="a0000000086">
+  \[  D_2\mathbf{B} \; =\;  512\, D_2\mathbf{n} \; =\;  -512\, D_2 D_1\mathbf{k} \; \equiv \;  \mathbf{0}, \qquad \Delta _t\mathbf{B} + D_1\mathbf{E} \; =\;  512\, \Delta _t\mathbf{n},  \]
+</div>
+<p> откуда следует отсутствие магнитных монополей и точный закон электромагнитной индукции Фарадея. </p>
+<blockquote class="quote"> <small class="small"><b class="bfseries">Историческая справка: Джеймс Клерк Максвелл (1865), Анри Пуанкаре (1895), Жорж де Рам (1931) и Шиинг-Шен Черн (1946).</b> В 1895&#160;году Анри Пуанкаре заметил фундаментальный геометрический факт: <em>«граница границы любого тела всегда пуста»</em> (в двойственных матричных кограницах де Рама — нильпотентность&#160;\(D_1\) на&#160;\(D_0\) и&#160;\(D_2\) на&#160;\(D_1\)): у отрезка граница состоит из двух концов, у квадрата граница состоит из четырёх сторон, чьи концы попарно смыкаются и взаимно уничтожаются, а у куба граница состоит из шести квадратных граней, чьи двенадцать рёбер попарно проходятся в противоположных направлениях и тоже сокращаются в точный нуль. Когда Джеймс Клерк Максвелл в 1865&#160;году записывал уравнения электродинамики для полей&#160;\(\mathbf{E}\) и&#160;\(\mathbf{B}\), а Шиинг-Шен Черн в 1946&#160;году вводил целочисленные топологические классы расслоений, они описывали на языке дифференциальных форм именно это тождество телескопического сокращения разностей вокруг грани и куба. </small></blockquote>
+<p><b class="bfseries">Что такое электрический ток на самом деле: почему по проводу никто никуда не бежит, а передаётся эстафета фазы&#160;\(\mathcal{S}_3\)!</b> В школьных учебниках электрический ток рисуют как «направленное движение заряженных шариков-электронов, бегущих по проводу от батарейки к лампочке». Но любой студент, подставивший числа в классическую формулу Друде, обнаруживает противоречие: дрейфовая скорость электронов в медном проводе составляет около 0,07 мм/с, тогда как сигнал и энергия приходят к нагрузке со скоростью света в линии! </p>
+<p>На нашем носителе этот парадокс исчезает мгновенно: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Кристаллическая решётка проводника — это цепочка кубооктаэдров&#160;\(O_2(3)\):</b> лучшие металлические проводники — медь (атомный номер 29), серебро (47), золото (79) и алюминий (13, число узлов ядра&#160;\(N_\phi \)) — кристаллизуются в гранецентрированную кубическую решётку, у которой первая координационная сфера из 12 ближайших соседей каждого атома <b class="bfseries">в точности совпадает с двенадцативершинным кубооктаэдром&#160;\(O_2(3)\)</b>! </p>
+</li>
+  <li><p><b class="bfseries">Напряжение на проекции&#160;\(\mathcal{C}_3\) и ток на проекции&#160;\(\mathcal{S}_3\) как две проекции одной фазы:</b> когда цепь разомкнута, соседние ячейки вдоль провода синфазны: чётная проекция ротатора&#160;\(\mathcal{C}_3\) максимальна (+128, напряжение холостого хода), а нечётная проекция&#160;\(\mathcal{S}_3\) равна нулю (тока нет). Замкнуть цепь — значит создать между соседними ячейками кубооктаэдра сдвиг фазы в первом квадранте. Тогда по фундаментальному тождеству грани кубооктаэдра: </p>
+<div class="equation" id="eq:course-ohm-rotator">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:course-ohm-rotator} V(\Delta \varphi ) + I(\Delta \varphi ) \; =\;  \mathcal{C}_3(\Delta \varphi ) + \mathcal{S}_3(\Delta \varphi ) \; =\;  (128 - \Delta \varphi ) + \Delta \varphi \; \equiv \;  128 \; =\;  Q_\square (3). \end{equation}
+  </div>
+  <span class="equation_label">4.4</span>
+</p>
+</div>
+<p> <b class="bfseries">Электрический ток — это не перенос кусков вещества сквозь металл, а эстафета фазового кручения&#160;\(\mathcal{S}_3\), передающаяся от одного кубооктаэдра к соседнему со скоростью света в линии!</b> </p>
+</li>
+  <li><p><b class="bfseries">Закон Джоуля–Ленца, согласование импедансов и сверхпроводимость:</b> передаваемая через звено мощность равна произведению чётного напряжения на нечётный фазовый ток: </p>
+<div class="equation" id="eq:course-power-4096">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:course-power-4096} P(\Delta \varphi ) \; =\;  V(\Delta \varphi )\cdot I(\Delta \varphi ) \; =\;  \mathcal{C}_3(\Delta \varphi )\, \mathcal{S}_3(\Delta \varphi ) \; =\;  (128 - \Delta \varphi )\, \Delta \varphi \; =\;  64^2 - (64 - \Delta \varphi )^2 \; \le \;  4\, 096 \; =\;  K_P(3)^2, \end{equation}
+  </div>
+  <span class="equation_label">4.5</span>
+</p>
+</div>
+<p> достигая абсолютного максимума ровно на биссектрисе&#160;\(K_P\) (64, закон согласования импедансов). Пока пошаговый сдвиг фазы между соседними узлами решётки удерживается внутри бесфононного коридора&#160;\(\Delta \varphi _{\mathrm{disc}}\) (до 40 шагов фазы), число рождаемых тепловых фононов тождественно равно нулю — фазовая эстафета бежит по проводнику <b class="bfseries">без омического сопротивления и без выделения тепла</b>! А омическое сопротивление и джоулев нагрев возникают тогда и только тогда, когда на примесях, дефектах или тепловых колебаниях решётки локальный скачок фазы пробивает порог дискретности 41, сбрасывая от 1 до 6 квантов энергии в фононный нагрев провода. </p>
+</li>
+  <li><p><b class="bfseries">Полная теоретическая электротехника на кольце&#160;\(\mathbb {Z}_{512}\):</b> </p>
+<ul class="itemize">
+  <li><p><em>Постоянный и переменный ток:</em> постоянный ток есть стационарный пространственный уклон фазы вдоль цепи, а переменный ток — вращение фазы по всем четырём квадрантам Грея кольца&#160;\(\mathbb {Z}_{512}\) с нулевым средним за период и активной энергией Парсеваля 2 796 288. </p>
+</li>
+  <li><p><em>Законы Кирхгофа:</em> второй закон Кирхгофа для напряжений в замкнутом контуре есть кограничное тождество нильпотентности&#160;\(D_1\) на&#160;\(D_0\) и закон индукции Фарадея&#160;<a href="sect0012.html#eq:course-stokes-chern" class="eqref">4.3</a>, а первый закон Кирхгофа для токов в узле следует из нильпотентности&#160;\(D_2\) на&#160;\(D_1\) и антиподального баланса 12 лучей кубооктаэдра&#160;\(O_2(3)\). </p>
+</li>
+  <li><p><em>Реактивные элементы и резонанс контура:</em> сдвиг фазы на 90 градусов на кольце&#160;\(\mathbb {Z}_{512}\) есть переключение ровно на одну четверть кольца&#160;\(Q_\square \) (128 шагов). Реактивная мощность за период тождественно равна нулю в силу ортогональности чётного&#160;\(\mathcal{C}_3\) и нечётного&#160;\(\mathcal{S}_3\) каналов ротатора, а на резонансной частоте напряжения на индуктивности и ёмкости отстоят друг от друга на полупериод противофазы&#160;\(\Phi _{\mathrm{Pauli}}\) (256) и взаимно уничтожаются в каждой из 512 точек кольца: </p>
+<div class="displaymath" id="a0000000087">
+  \[  \sum _{\varphi =0}^{511} \mathcal{C}_3(\varphi )\, \mathcal{S}_3(\varphi ) \; \equiv \;  0, \qquad \mathcal{C}_3(\varphi +128) + \mathcal{C}_3(\varphi +384) \; \equiv \;  0.  \]
+</div>
+</li>
+  <li><p><em>Однополупериодный, мостовой (Гретца) и беспульсационный многофазный выпрямители:</em> однополупериодный выпрямитель накапливает за период заряд 16 384 со средним током 32, двухполупериодный мост Гретца — заряд 32 768 со средним током 64 (мантисса&#160;\(K_P\)), а двухфазный квадратурный мостовой выпрямитель в силу инварианта нормы&#160;\(L^1\) даёт <b class="bfseries">абсолютно постоянное выпрямленное напряжение с нулевыми пульсациями без сглаживающего конденсатора</b>: </p>
+<div class="displaymath" id="a0000000088">
+  \[  |\mathcal{C}_3(\varphi )| \; +\;  |\mathcal{S}_3(\varphi )| \; \equiv \;  128 \; =\;  Q_\square (3) \qquad \forall \, \varphi \in \mathbb {Z}_{512}.  \]
+</div>
+</li>
+  <li><p><em>Трансформатор и согласование импедансов:</em> общий замкнутый магнитопровод первичной и вторичной обмоток пронизывается единым квантованным потоком плакет&#160;<a href="sect0012.html#eq:course-stokes-chern" class="eqref">4.3</a>, обеспечивая пропорциональность напряжений числам витков, обратную пропорциональность токов, точное сохранение мощности и квадратичное трансформирование импеданса: </p>
+<div class="displaymath" id="a0000000089">
+  \[  N_2 V_1 - N_1 V_2 \; \equiv \;  0, \qquad N_1 I_1 - N_2 I_2 \; \equiv \;  0, \qquad V_1 I_1 \; \equiv \;  V_2 I_2, \qquad Z_{\mathrm{in}} \; =\;  \left(\frac{N_1}{N_2}\right)^2 Z_{\mathrm{load}}.  \]
+</div>
+</li>
+</ul>
+</li>
+</ol>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0011.html" title="Урок 9. Корпускулярно-волновой дуализм и вывод правила Борна из пина переноса девятибитного сумматора"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-course-stage3-quantum.html" title="Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0013.html" title="Урок 11. Почему невозможен Демон Лапласа, но работает двенадцатилучевой Геометрический Демон Максвелла"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

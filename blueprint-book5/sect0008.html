@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</title>
+<link rel="next" href="sect0009.html" title="Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей" />
+<link rel="prev" href="ch-math-multiscrew-and-holonomy.html" title="Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей R и C" />
+<link rel="up" href="ch-math-multiscrew-and-holonomy.html" title="Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей R и C" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга V. Математика проективного многообразия (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-math-rotator-calculus.html"><span class="toc_ref">2</span> <span class="toc_entry">Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Биекция полярных и декартовых координат и гиперболическая параметризация</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-pade-sl2-towers.html"><span class="toc_ref">3</span> <span class="toc_entry">Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Матричное представление ступеней, изотропный конус и жордановы матрицы в \(\mathrm{SL}_2(\mathbb {Z})\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-planetary-differentials.html"><span class="toc_ref">4</span> <span class="toc_entry">Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0007.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Ортогональный репер дифференциала \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и теорема Мейсона–Стотерса</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-math-multiscrew-and-holonomy.html"><span class="toc_ref">5</span> <span class="toc_entry">Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0008.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000009">5.1 Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</h1>
+<p>Рассмотрим произвольный каскад линейных передач (винтов), где каждая ступень связывает входной и выходной валы линейным диофантовым соотношением и представляется верхнетреугольной матрицей переноса в кольце&#160;\(M_2(\mathbb {Z})\): </p>
+<div class="equation" id="eq:math-multiscrew-d-rec">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-d-rec} M_{(P,Q,D)} \; =\;  \begin{pmatrix}  P 
+
+&  D 
+
+\\ 0 
+
+&  Q 
+
+\end{pmatrix} \in M_2(\mathbb {Z}), \qquad M_L \; =\;  M_{(P_M,Q_M,D_M)}\cdots M_{(P_1,Q_1,D_1)} \; =\;  \begin{pmatrix}  P_{\mathrm{tot}}(L) 
+
+&  D_{\mathrm{tot}}(L) 
+
+\\ 0 
+
+&  Q_{\mathrm{tot}}(L) 
+
+\end{pmatrix}, \end{equation}
+  </div>
+  <span class="equation_label">5.1</span>
+</p>
+</div>
+<p> с мультипликативными передаточными числами, модулем зазора и рекуррентным накопленным дрейфом: </p>
+<div class="displaymath" id="a0000000058">
+  \[  P_{\mathrm{tot}}(L) \; =\;  \prod _{k=1}^M P_k, \qquad Q_{\mathrm{tot}}(L) \; =\;  \prod _{k=1}^M Q_k, \qquad C_{\mathrm{tot}}(L) \; =\;  P_{\mathrm{tot}}(L) - Q_{\mathrm{tot}}(L),  \]
+</div>
+<div class="displaymath" id="a0000000059">
+  \[  D_{\mathrm{tot}}\bigl((p, q, d):: L_{\mathrm{rest}}\bigr) \; =\;  Q_{\mathrm{tot}}(L_{\mathrm{rest}})\, d + p\, D_{\mathrm{tot}}(L_{\mathrm{rest}}).  \]
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:math-multiscrew-cascade-extremal-envelope">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">5.1</span>
+    <span class="theorem_thmtitle">Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0008.html#thm:math-multiscrew-cascade-extremal-envelope">#</a>
+    
+    <a class="icon proof" href="sect0008.html#a0000000060"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0006.html#thm:math-pade-tower-cubic-compression">Теорема 3.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzPlanetarySplice.lean#L9" class="lean_decl">thm18_arbitrary_modulus_rotator_and_two_arc_trajectory_wronskian</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzPlanetarySplice.lean#L220" class="lean_decl">thm24_collatz_counter_rotating_forward_backward_splice_and_bezout_lock</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzPlanetarySplice.lean#L414" class="lean_decl">thm29_collatz_trailing_ones_burn_macro_step</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L71" class="lean_decl">thm31_collatz_binary_gear_word_extremal_drift_envelope_and_cycle_squeeze</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L245" class="lean_decl">thm32_collatz_countable_core_stage_monoid_dual_drift_and_cycle_gap</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L371" class="lean_decl">thm33_collatz_boundary_fixed_point_reflection_cycle_ratio_and_qmin_collapse</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorCalculusPaper.lean#L243" class="lean_decl">thm36_unified_extremum_principles_across_pillai_abc_and_collatz</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean#L548" class="lean_decl">thm37_collatz_resonant_gap_elimination_orbital_shift_and_qmin_qmax_sandwich</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для любых списков винтов и любого бинарного слова шестерён, составленного из матриц нечётной и чётной ступени в кольце&#160;\(M_2(\mathbb {Z})\): </p>
+<div class="displaymath" id="a0000000061">
+  \[  M_{\mathrm{odd}} \; =\;  \begin{pmatrix}  2 
+
+&  1 
+
+\\ 0 
+
+&  3 
+
+\end{pmatrix}, \qquad M_{\mathrm{even}} \; =\;  \begin{pmatrix}  2 
+
+&  0 
+
+\\ 0 
+
+&  1 
+
+\end{pmatrix}, \qquad P_w \; =\;  2^A, \qquad Q_w \; =\;  3^B, \qquad P_{\mathrm{odd}} \; =\;  2^B, \qquad P_{\mathrm{even}} \; =\;  2^{A-B},  \]
+</div>
+<p> выполняются следующие безусловные законы: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Гомоморфизм матричного моноида каскада и закон двухдугового хордового вронскиана:</b> при конкатенации двух каскадов умножение верхнетреугольных матриц в&#160;\(M_2(\mathbb {Z})\) даёт: </p>
+<div class="equation" id="eq:math-multiscrew-pq-hom">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-pq-hom} P_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) = P_{\mathrm{tot}}(L_1)\, P_{\mathrm{tot}}(L_2), \qquad Q_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) \; =\;  Q_{\mathrm{tot}}(L_1)\, Q_{\mathrm{tot}}(L_2), \end{equation}
+  </div>
+  <span class="equation_label">5.2</span>
+</p>
+</div>
+<div class="equation" id="eq:math-multiscrew-d-hom">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-d-hom} D_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) = Q_{\mathrm{tot}}(L_2)\, D_{\mathrm{tot}}(L_1) + P_{\mathrm{tot}}(L_1)\, D_{\mathrm{tot}}(L_2), \end{equation}
+  </div>
+  <span class="equation_label">5.3</span>
+</p>
+</div>
+<div class="equation" id="eq:math-multiscrew-c-hom">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-multiscrew-c-hom} C_{\mathrm{tot}}(L_1 \mathbin {+\! +} L_2) = P_{\mathrm{tot}}(L_2)\, C_{\mathrm{tot}}(L_1) + Q_{\mathrm{tot}}(L_1)\, C_{\mathrm{tot}}(L_2), \end{equation}
+  </div>
+  <span class="equation_label">5.4</span>
+</p>
+</div>
+<p> а на любой замкнутой двухдуговой траектории хордовый сдвиг между начальной и промежуточной точками удовлетворяет тождеству вронскиана: </p>
+<div class="displaymath" id="a0000000062">
+  \[  (P_1 P_2 - Q_1 Q_2)(n_{\mathrm{mid}} - n_{\mathrm{start}}) \; \equiv \;  (P_2 - Q_2)\, D_1 - (P_1 - Q_1)\, D_2.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Экстремальная перестановочная вилка дрейфа и строгая положительность коммутатора соседних ступеней:</b> для любого бинарного слова шестерён накопленный дрейф заключён в двусторонней перестановочно-инвариантной вилке: </p>
+<div class="equation" id="eq:math-binary-word-extremal-envelope">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-binary-word-extremal-envelope} Q_w - P_{\mathrm{odd}} \; \le \;  R_w \; \le \;  P_{\mathrm{even}}\, (Q_w - P_{\mathrm{odd}}) \; =\;  P_{\mathrm{even}} Q_w - P_w, \end{equation}
+  </div>
+  <span class="equation_label">5.5</span>
+</p>
+</div>
+<p> а поскольку матричный коммутатор нечётной и чётной ступеней является единичной верхнетреугольной жордановой клеткой: </p>
+<div class="displaymath" id="a0000000063">
+  \[  [M_{\mathrm{odd}}, M_{\mathrm{even}}] \; =\;  M_{\mathrm{odd}}M_{\mathrm{even}} - M_{\mathrm{even}}M_{\mathrm{odd}} \; =\;  \begin{pmatrix}  0 
+
+&  1 
+
+\\ 0 
+
+&  0 
+
+\end{pmatrix},  \]
+</div>
+<p> элементарная транспозиция двух соседних разноимённых ступеней внутри каскада имеет строго положительное приращение дрейфа: </p>
+<div class="equation" id="eq:math-swap-variational-derivative">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-swap-variational-derivative} R_{w_1 \mathbin {+\! +} [0, 1] \mathbin {+\! +} w_2} - R_{w_1 \mathbin {+\! +} [1, 0] \mathbin {+\! +} w_2} \; \equiv \;  P_{\mathrm{tot}}(L(w_1))\, Q_{\mathrm{tot}}(L(w_2)) \; \ge \;  1. \end{equation}
+  </div>
+  <span class="equation_label">5.6</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Сохранение двойственного дрейфа нечётного ядра и отражение граничных неподвижных точек:</b> для списка макроступеней нечётного ядра прямой дрейф и двойственный верхний дефект удовлетворяют закону сохранения: </p>
+<div class="equation" id="eq:math-dual-core-drift-conservation">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-dual-core-drift-conservation} D_L + E_L \; \equiv \;  (U_L - Q_L)\, q_0, \end{equation}
+  </div>
+  <span class="equation_label">5.7</span>
+</p>
+</div>
+<p> а на любом замкнутом цикле и для граничных неподвижных точек чисто нечётного и чисто чётного режимов выполняются соотношения: </p>
+<div class="displaymath" id="a0000000064">
+  \[  (U_L - P_L)\, D_L \; =\;  (P_L - Q_L)\, E_L, \qquad Q_L \; {\lt}\;  P_L \; \le \;  U_L, \qquad n^* \; =\;  2\, n_\infty ^{(+)} - n_\infty ^{(-)} \; =\;  2\cdot 0 - (-1) \; =\;  +1.  \]
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000060">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Соотношения&#160;<a href="sect0008.html#eq:math-multiscrew-pq-hom" class="eqref">5.2</a>–<a href="sect0008.html#eq:math-multiscrew-c-hom" class="eqref">5.4</a> следуют из ассоциативности умножения верхнетреугольных матриц в кольце&#160;\(M_2(\mathbb {Z})\). Двусторонняя вилка&#160;<a href="sect0008.html#eq:math-binary-word-extremal-envelope" class="eqref">5.5</a> доказывается индукцией по длине бинарного слова, а формула приращения&#160;<a href="sect0008.html#eq:math-swap-variational-derivative" class="eqref">5.6</a> следует из подстановки коммутатора между матрицами левого и правого подслов. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-math-multiscrew-and-holonomy.html" title="Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-math-multiscrew-and-holonomy.html" title="Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0009.html" title="Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

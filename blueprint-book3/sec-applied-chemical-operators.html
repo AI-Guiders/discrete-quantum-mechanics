@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния</title>
+<link rel="next" href="ch-applied-c0-lossless-transmission.html" title="Практическое применение тактовой скорости звена c0, баллистическая передача энергии и информации без потерь и инкапсулированный автомат" />
+<link rel="prev" href="ch-applied-chemical-reactions-catalysis.html" title="Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре O2(3)" />
+<link rel="up" href="ch-applied-chemical-reactions-catalysis.html" title="Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре O2(3)" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class=" active">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="sec:applied-chemical-operators">8.1 Замкнутая алгебра ковалентной связи, реакционного тока и седловой точки переходного состояния</h1>
+
+<p>Для ковалентной связи кратности от 1 до 3 (одиночное ребро&#160;\(K_2\), общая треугольная грань&#160;\(K_3\) или тетраэдрическая клика&#160;\(K_4\) кубооктаэдра&#160;\(O_2(3)\)), соединяющей узлы с валентными амплитудами от 1 до мантиссы&#160;\(K_P\) (64) и относительной фазой на кольце&#160;\(\mathbb {Z}_{512}\), определим четыре аналитических оператора химической реакции: </p>
+<div class="equation" id="eq:applied-chem-bond-ops">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-chem-bond-ops} \mathcal{E}_{\mathrm{bond}}(b,\mu _x,\mu _y,d\varphi ) \; :=\;  b\, (\mu _x\mu _y)\, \mathcal{C}_3(d\varphi ), \qquad \delta K_{\mathrm{bond}}(b,\mu _x,\mu _y,d\varphi ) \; :=\;  b\, (\mu _x\mu _y)\, |\mathrm{wrap}_{512}(d\varphi )|, \end{equation}
+  </div>
+  <span class="equation_label">8.1</span>
+</p>
+</div>
+<div class="equation" id="eq:applied-chem-current-enthalpy-ops">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-chem-current-enthalpy-ops} \mathcal{J}_{\mathrm{rxn}}(b,\mu _x,\mu _y,d\varphi ) \; :=\;  b\, (\mu _x\mu _y)\, \mathcal{S}_3(d\varphi ), \qquad \Delta H_{\mathrm{rxn}}(H_{\mathrm{R}}, H_{\mathrm{P}}) \; :=\;  H_{\mathrm{R}} - H_{\mathrm{P}}. \end{equation}
+  </div>
+  <span class="equation_label">8.2</span>
+</p>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:applied-chemical-reactions-and-catalysis">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">8.1</span>
+    <span class="theorem_thmtitle">Химическая кинетика, переходное состояние на четверть-периоде \(Q_\square \) и катализ на \(O_2(3)\)</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sec-applied-chemical-operators.html#thm:applied-chemical-reactions-and-catalysis">#</a>
+    
+    <a class="icon proof" href="sec-applied-chemical-operators.html#a0000000037"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sec-applied-thermal-vs-coherent.html#thm:applied-barrier-collapse">Теорема 5.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean#L204" class="lean_decl">catalan_lock_iff_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L41" class="lean_decl">chemical_bond_holonomy_conservation_and_saddle_128</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L66" class="lean_decl">hess_law_and_catalytic_cycle_zero_enthalpy</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L79" class="lean_decl">woodward_hoffmann_and_valence_123_stability_from_d3</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean#L96" class="lean_decl">catalytic_reaction_gate_opening_on_cuboctahedron</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Все четыре операторных свойства химической реакции выводятся без свободных параметров: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Сохранение бюджета связи и седловая точка переходного состояния на четверть-периоде&#160;\(Q_\square \) (128):</b> вдоль координаты реакции выполняются точные инварианты бюджета связи и нормы&#160;\(L^1\): </p>
+<div class="equation" id="eq:applied-bond-budget-and-l1">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-bond-budget-and-l1} \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \; =\;  128\, b\, \mu _x\mu _y, \qquad |\mathcal{E}_{\mathrm{bond}}(1,1,1,d\varphi )| + |\mathcal{J}_{\mathrm{rxn}}(1,1,1,d\varphi )| \; =\;  128. \end{equation}
+  </div>
+  <span class="equation_label">8.3</span>
+</p>
+</div>
+<p> В минимуме реагентов (нулевая разность фаз) связывающая энергия максимальна (+128), а реакционный ток равен нулю. В седловой точке переходного состояния на четверть-периоде&#160;\(Q_\square \) (128 шагов фазы) связывающая проекция&#160;\(\mathcal{C}_3\) разрываемой связи <em>обращается строго в нуль</em> (связь полностью разблокирована), тогда как реакционный ток переноса электронной плотности&#160;\(\mathcal{S}_3\) достигает абсолютного максимума (128), а при сдвигах свыше 128 связывающая проекция становится отрицательной (разрыхляющей) вплоть до спинового переворота Паули&#160;\(\Phi _{\mathrm{Pauli}}\) при фазе 256. </p>
+</li>
+  <li><p><b class="bfseries">Точный целочисленный закон Гесса и нулевая энтальпия каталитического цикла:</b> для любой многостадийной цепочки интермедиатов и переходных состояний сумма энтальпий стадий тождественно равна прямой энтальпии реакции: </p>
+<div class="displaymath" id="a0000000038">
+  \[  \Delta H_{\mathrm{rxn}}(H_0,H_1) + \Delta H_{\mathrm{rxn}}(H_1,H_2) + \Delta H_{\mathrm{rxn}}(H_2,H_3) \; \equiv \;  \Delta H_{\mathrm{rxn}}(H_0,H_3),  \]
+</div>
+<p> а для любого замкнутого каталитического цикла суммарное изменение энтальпии катализатора тождественно равно нулю. </p>
+</li>
+  <li><p><b class="bfseries">Стабильность валентного триплета, порог четырёхквантовой активации и правило Вудворда–Хоффмана:</b> для кратных порогов дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41) выполняются соотношения: </p>
+<ul class="itemize">
+  <li><p>трёхквантовый валентный сдвиг (123 шага фазы) лежит строго внутри связывающей ямы ниже седла&#160;\(Q_\square \) (128) с положительным остатком связывания (+5); </p>
+</li>
+  <li><p>добавление четвёртого порогового кванта (164 шага фазы) перебрасывает связь через седловую точку 128 в антисвязывающий режим разрыва (-36); </p>
+</li>
+  <li><p>шестицентровый перициклический переход в реакции Дильса–Альдера изоморфен плоскому шестивершинному гексагональному сечению кубооктаэдра&#160;\(O_2(3)\) с нулевым вихревым зарядом (термически разрешён без пересечения разреза Паули), тогда как четырёхцентровое циклоприсоединение на квадратной грани с перебросом ветви несёт топологический противофазный барьер полного кольца (512), требующий фотохимического поглощения 6 пороговых квантов. </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Аналитическое открытие ворот реакции в координационной полости кубооктаэдра катализатора&#160;\(O_2(3)\):</b> для реагирующего узла амплитуды 13 при нулевом внешнем токе: </p>
+<ul class="itemize">
+  <li><p>в некоординированной тепловой оболочке на пороге дискретности (41 шаг фазы, чётная проекция +87) высокий импеданс (206 260) удерживает сырой фазовый сдвиг (+25) строго ниже порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), поэтому затвор ворот закрыт и реакция заблокирована; </p>
+</li>
+  <li><p>в координационной полости кубооктаэдра&#160;\(O_2(3)\) катализатора (платина, палладий, никель, медь, золото или активный центр фермента, создающие противофазную поляризацию 139 шагов фазы с отрицательной проекцией -11) отрицательная голономия окружения снижает импеданс в 27,4 раза (до 7516), и затвор ворот открывается до 160 шагов фазы, за один такт перебрасывая связь через седловую точку переходного состояния 128 непосредственно в область разрыва и перестройки связей! </p>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000037">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В пункте&#160;(1) из определения чётной проекции&#160;\(\mathcal{C}_3\) в первом квадранте имеем: </p>
+<div class="displaymath" id="a0000000039">
+  \[  \mathcal{E}_{\mathrm{bond}} + \delta K_{\mathrm{bond}} \; =\;  b\, \mu _x\mu _y\bigl(128 - |A| + |A|\bigr) \; \equiv \;  128\, b\, \mu _x\mu _y, \qquad |\mathcal{C}_3(d\varphi )| + |\mathcal{S}_3(d\varphi )| \; \equiv \;  128.  \]
+</div>
+<p>В пункте&#160;(2) телескопическая сумма разностей энтальпий вдоль цепочки интермедиатов: </p>
+<div class="displaymath" id="a0000000040">
+  \[  (H_0 - H_1) + (H_1 - H_2) + (H_2 - H_3) \; \equiv \;  H_0 - H_3  \]
+</div>
+<p> обращается в тождественный нуль при замыкании цикла. </p>
+<p>В пункте&#160;(3) прямая подстановка трёх и четырёх квантов порога 41 даёт: </p>
+<div class="displaymath" id="a0000000041">
+  \[  \mathcal{C}_3(123) \; =\;  128 - 123 \; =\;  +5 {\gt} 0, \qquad \mathcal{C}_3(164) \; =\;  128 - 164 \; =\;  -36 {\lt} 0.  \]
+</div>
+<p>В пункте&#160;(4) при амплитуде 13 в некоординированной оболочке (фаза 41) и в каталитической полости (фаза 139) знаменатели импеданса и сдвиги фазы равны: </p>
+<div class="displaymath" id="a0000000042">
+  \begin{align*}  D_{\mathrm{uncat}} & = 8\, 192 + 128\cdot 169 + 12\cdot 169\cdot 87 \; =\;  206\, 260 \quad \Longrightarrow \quad \Phi _{\mathrm{raw}} \; =\;  \left\lfloor \frac{64\cdot 12\cdot 169\cdot 41}{206\, 260} \right\rfloor \; =\;  25 {\lt} 41, \\ D_{\mathrm{cat}} & = 8\, 192 + 128\cdot 169 + 12\cdot 169\cdot (-11) \; =\;  7\, 516 \quad \Longrightarrow \quad |\Phi _{\mathrm{gate}}| \; =\;  160 {\gt} 128. \end{align*}
+</div>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-applied-chemical-reactions-catalysis.html" title="Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-applied-chemical-reactions-catalysis.html" title="Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-applied-c0-lossless-transmission.html" title="Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

@@ -1,0 +1,6072 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Constructive 12-Ray Cuboctahedral Lattice Physics, Engineering CAD, and Lean 4 Verified Projective Manifold Mathematics">
+      
+      
+      
+        <link rel="canonical" href="https://ai-guiders.github.io/discrete-quantum-mechanics/ru/papers/p08-collatz-natural-ring-wronskian/">
+      
+      
+        <link rel="prev" href="../p07-abc-planetary-differential-wronskian/">
+      
+      
+        <link rel="next" href="../p09-logic-cohomology-barriers/">
+      
+      
+        
+          <link rel="alternate" href="../../../papers/p08-collatz-natural-ring-wronskian/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="ru">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Целочисленная кинематика двухвинтовых планетарных каскадов на кольцах [symb:auto:m3586e633]{acronym-label="symb:auto:m3586e633" acronym-form="singular+short"}, [symb:auto:mb158a236]{acronym-label="symb:auto:mb158a236" acronym-form="singular+short"} и [symb:auto:m71e281f1]{acronym-label="symb:auto:m71e281f1" acronym-form="singular+short"}: встречная склейка шестерён, баланс дифференциала Виллиса и зажатие на группе перестановок ступеней [symb:auto:m56827493]{acronym-label="symb:auto:m56827493" acronym-form="singular+short"} в Lean 4 - Дискретная квантовая механика и проективная математика</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#symbautom3586e633acronym-labelsymbautom3586e633-acronym-formsingularshort-symbautomb158a236acronym-labelsymbautomb158a236-acronym-formsingularshort-symbautom71e281f1acronym-labelsymbautom71e281f1-acronym-formsingularshort-symbautom56827493acronym-labelsymbautom56827493-acronym-formsingularshort-lean-4" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../../" title="Дискретная квантовая механика и проективная математика" class="md-header__button md-logo" aria-label="Дискретная квантовая механика и проективная математика" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Дискретная квантовая механика и проективная математика
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Целочисленная кинематика двухвинтовых планетарных каскадов на кольцах [symb:auto:m3586e633]{acronym-label="symb:auto:m3586e633" acronym-form="singular+short"}, [symb:auto:mb158a236]{acronym-label="symb:auto:mb158a236" acronym-form="singular+short"} и [symb:auto:m71e281f1]{acronym-label="symb:auto:m71e281f1" acronym-form="singular+short"}: встречная склейка шестерён, баланс дифференциала Виллиса и зажатие на группе перестановок ступеней [symb:auto:m56827493]{acronym-label="symb:auto:m56827493" acronym-form="singular+short"} в Lean 4
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Выберите язык">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../../papers/p08-collatz-natural-ring-wronskian/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="ru" class="md-select__link">
+              Русский
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AI-Guiders/discrete-quantum-mechanics" title="Перейти к репозиторию" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AI-Guiders/discrete-quantum-mechanics
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Вкладки" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Обзор и книги
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../engineering/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Инженерам и САПР
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../mathematics/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Математикам и Lean 4
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../physics/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Физикам
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../origin-of-d3-and-z512/" class="md-tabs__link">
+          
+  
+  
+  Карточки проверки (5 мин)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../books/book1-monograph/ch00/" class="md-tabs__link">
+          
+  
+  
+  Книга I. Монография
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../books/book2-laboratory/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга II. Практикум
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../books/book3-engineering/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга III. Инженерия
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../books/book4-course/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга IV. Курс
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../books/book5-mathematics/ch01/" class="md-tabs__link">
+          
+  
+  
+  Книга V. Математика
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../p01-foundations-maxwell-fine-structure/" class="md-tabs__link">
+          
+  
+  
+  Статьи (11)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../making-of/vol1-construction/ch01/" class="md-tabs__link">
+          
+  
+  
+  Making-Of (8 томов)
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="Дискретная квантовая механика и проективная математика" class="md-nav__button md-logo" aria-label="Дискретная квантовая механика и проективная математика" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Дискретная квантовая механика и проективная математика
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AI-Guiders/discrete-quantum-mechanics" title="Перейти к репозиторию" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AI-Guiders/discrete-quantum-mechanics
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обзор и книги
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Инженерам и САПР
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mathematics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Математикам и Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Физикам
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Карточки проверки (5 мин)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Карточки проверки (5 мин)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../origin-of-d3-and-z512/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Звено 1. Откуда берутся \(d = 3\), кубооктаэдр \(O_2(3)\) и фазовое кольцо \(\mathbb{Z}_{512}\) без единого постулированного числа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../quantum-chemistry-without-dft/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Квантовая химия без эмпирических функционалов DFT: полная операторная карточка валидации
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга I. Монография
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга I. Монография
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch00/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Посвящение и благодарности
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Естественная система единиц, расщепление времени и полевой Гамильтониан
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Дискретное исчисление на фазовом кольце \(\mathbb{Z}_{512}\), когомологии де Рама и каскад сфер
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha_{\mathrm{fs}}\) и спектр элементарных частиц
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book1-monograph/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга II. Практикум
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга II. Практикум
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book2-laboratory/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Введение. Лабораторный арбитраж в едином Естествознании и связь томов серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book2-laboratory/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book2-laboratory/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Сводный реестр критических экспериментов и лабораторно-вычислительных гейтов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book2-laboratory/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book2-laboratory/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book2-laboratory/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга III. Инженерия
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга III. Инженерия
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb{Z}_{512}\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Квантовый фазовый храповик на доменной стенке и топологический аккумулятор
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Прикладная биоинженерия (Bio-CAD), сквозной компилятор ДНК и терапевтическое управление клеточной средой
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/ch15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты и инженерные гейты верификации (серия CE-RD)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book3-engineering/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга IV. Курс
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга IV. Курс
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень I. Устройство носителя и рождение трёхмерного пространства
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень II. Математика и информатика внутри носителя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень IV. Элементарные частицы, ядра, гравитация и космология
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень V. Химия, таблица Менделеева и дизайн материалов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень VI. Биология, генетический код ДНК и морфогенез органов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ступень VII. Кремниевый чип и инженерные установки своими руками
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book4-course/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Книга V. Математика
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Книга V. Математика
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book5-mathematics/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb{Q}(i,\sqrt{d-1})\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book5-mathematics/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Дискретный ротатор на \(\mathbb{Z}_{4Q}\), матричная алгебра над \(\mathbb{Q}(i,\sqrt{d-1})\) и анализ без делений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book5-mathematics/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Матричная группа \(\mathrm{SL}_2(\mathbb{Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book5-mathematics/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book5-mathematics/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb{R}\) и \(\mathbb{C}\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../books/book5-mathematics/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Статьи (11)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Статьи (11)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p01-foundations-maxwell-fine-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Основания дискретной квантовой механики (ДКМ): Единственность размерности [symb:auto:mb88d36d9]{acronym-label="symb:auto:mb88d36d9" acronym-form="singular+short"} ([symb:auto:m92d322b1]{acronym-label="symb:auto:m92d322b1" acronym-form="singular+short"}), симплектическая динамика Верле на [symb:Z512]{acronym-label="symb:Z512" acronym-form="singular+short"}, правило Борна и постоянная тонкой структуры [symb:auto:m6a3020c9]{acronym-label="symb:auto:m6a3020c9" acronym-form="singular+short"} в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p02-gravity-halo-nuclear-collapse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Несингулярная гравитация на импедансе ворот (\(\ge 8\,192\)), голономное гало вакуума \(16/3\) без тёмной материи и когерентный \(587\)-кратный коллапс кулоновского барьера к острову стабильности \(N = 184\) в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p03-model-theoretic-limit-godel-arbitration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Теоретико-модельный предел цепочки физических приближений [symb:auto:mccc45053]{acronym-label="symb:auto:mccc45053" acronym-form="singular+short"}, двусортное замыкание [symb:auto:m71ba06c5]{acronym-label="symb:auto:m71ba06c5" acronym-form="singular+short"} и гёделевская неизбежность экспериментального арбитража в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p04-rotator-calculus-omnibus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Проективное исчисление над полем [symb:Qisqrt2]{acronym-label="symb:Qisqrt2" acronym-form="singular+short"}: Дискретная экспонента Эйлера на [symb:Z4Q]{acronym-label="symb:Z4Q" acronym-form="singular+short"}, замкнутое вычисление интегралов Френеля, Якоби, Бесселя и Дирихле и диофантовы каскады вронскианов в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p05-rotator-quadrature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Проективное исчисление над полем [symb:Qisqrt2]{acronym-label="symb:Qisqrt2" acronym-form="singular+short"}: Дискретная экспонента Эйлера на [symb:Z4Q]{acronym-label="symb:Z4Q" acronym-form="singular+short"}, константный вронскиан и замкнутые квадратуры в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p06-pillai-exponential-diophantine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Матричная кинематика ступенчатых передач на изотропном конусе: параболические жордановы замки \(\mathrm{SL}_2(\mathbb{Z})\) и бескорневое целочисленное сжатие Паде и Туэ и вронскиана в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p07-abc-planetary-differential-wronskian/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Целочисленная кинематика трёхвальных планетарных дифференциалов [symb:auto:mdeae6eec]{acronym-label="symb:auto:mdeae6eec" acronym-form="singular+short"}: вронскианы Безу и Паде, понижение степени на круге и стереографическое погружение Вейерштрасса в [symb:Z4Q]{acronym-label="symb:Z4Q" acronym-form="singular+short"} в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Целочисленная кинематика двухвинтовых планетарных каскадов на кольцах [symb:auto:m3586e633]{acronym-label="symb:auto:m3586e633" acronym-form="singular+short"}, [symb:auto:mb158a236]{acronym-label="symb:auto:mb158a236" acronym-form="singular+short"} и [symb:auto:m71e281f1]{acronym-label="symb:auto:m71e281f1" acronym-form="singular+short"}: встречная склейка шестерён, баланс дифференциала Виллиса и зажатие на группе перестановок ступеней [symb:auto:m56827493]{acronym-label="symb:auto:m56827493" acronym-form="singular+short"} в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Целочисленная кинематика двухвинтовых планетарных каскадов на кольцах [symb:auto:m3586e633]{acronym-label="symb:auto:m3586e633" acronym-form="singular+short"}, [symb:auto:mb158a236]{acronym-label="symb:auto:mb158a236" acronym-form="singular+short"} и [symb:auto:m71e281f1]{acronym-label="symb:auto:m71e281f1" acronym-form="singular+short"}: встречная склейка шестерён, баланс дифференциала Виллиса и зажатие на группе перестановок ступеней [symb:auto:m56827493]{acronym-label="symb:auto:m56827493" acronym-form="singular+short"} в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#sec:two-arc-wronskian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Уравнение движения на [symb:auto:m21ed9b9b]{acronym-label="symb:auto:m21ed9b9b" acronym-form="singular+short"}, [symb:auto:m8c5179fe]{acronym-label="symb:auto:m8c5179fe" acronym-form="singular+short"} и [symb:auto:m7b03c56d]{acronym-label="symb:auto:m7b03c56d" acronym-form="singular+short"} и Вронскиан двух дуг
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:planetary-splice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Встречное сцепление каскадов в [symb:auto:m9bd497bc]{acronym-label="symb:auto:m9bd497bc" acronym-form="singular+short"} и автоматическое зацепление зубьев
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:dual-drift-and-odd-cores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Закон сохранения двух дрейфов, двойственность Плюс- и Минус-Винтов и динамика нечётных ядер
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lean-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Формальная верификация в Lean 4
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Формальная верификация в Lean 4">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Литература / References
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p09-logic-cohomology-barriers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Функциональная полнота Поста, полиномиальная редукция 3-SAT, конструктивные когомологии де Рама и барьеры сложности конечных автоматов на [symb:Z512]{acronym-label="symb:Z512" acronym-form="singular+short"} в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p10-electrical-engineering-and-silicon-hardware/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Прикладная инженерия дискретной квантовой механики (ДКМ): теоретическая электротехника фазовой эстафеты ([symb:auto:mef1e77b7]{acronym-label="symb:auto:mef1e77b7" acronym-form="singular+short"}), беспульсационные квадратурные выпрямители, физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура (Ring9 / Bus36 / VerletCell72) в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p11-phonon-free-silicon-photovoltaics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Согласованная по импедансу бесфононная кремниевая фотовольтаика с делением синглетов ([symb:auto:m2b706642]{acronym-label="symb:auto:m2b706642" acronym-form="singular+short"}) и разрешение парадоксов интерфейса «Тетрацен / Кремний» в Lean 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Making-Of (8 томов)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Making-Of (8 томов)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_1" id="__nav_12_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 1. Построение (лестница квантов, закон g и SI-замыкание)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 1. Построение (лестница квантов, закон g и SI-замыкание)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    От требований физики к планковскому миру
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Физическое обоснование абсолютных условий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Абсолютные условия \(A_1\)–\(A_{16}\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Геометрия носителя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Дискретность микроуровня
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Закон эволюции
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    От микроуровня к макроописанию
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Элементарный объём и материя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Постоянная тонкой структуры и закон Кулона на решётке
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Система СИ, иерархия масс и Стандартная модель
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Что именно сохраняется: биекция, \(\mathbb{Z}_4\) и предел \(U(1)\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты (построение)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Клеточные автоматы, обратимость и уравнения Маделунга
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Литература
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/ch17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Журнал опытов: SI, PDG и реестр сверок
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol1-construction/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_2" id="__nav_12_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 2. Этажи вверх (этажи 0–2 и критические эксперименты)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 2. Этажи вверх (этажи 0–2 и критические эксперименты)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    С планковского пола вверх
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Этаж 0. Планковский пол
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Этаж 1. Чуть выше: облако и \(\varepsilon\)-оболочки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Этаж 2. Составной узел: кварки и квантовые числа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты (этажи)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol2-floors/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_3" id="__nav_12_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 3. Космология и наблюдаемый макромир (IV=263)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 3. Космология и наблюдаемый макромир (IV=263)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Два времени: вечно кипящий океан микроуровня \(M\) и эволюция каузального пузыря на макроуровне \(T\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Девятибитный начальный вектор Вселенной (\(\mathrm{IV}\in\mathbb{Z}_{512}\)), рождение топологических дефектов по Т. Кибблу и В. Зуреку и барионная асимметрия
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Структура космологического горизонта: \(\Lambda_{\mathrm{bubble}}\), отношение тёмного ореола к барионам \(\Omega_{\mathrm{DM}}/\Omega_b = 16/3\) и тепловой спектр пузыря
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты и фальсификация космологического тома
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol3-cosmology/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_4" id="__nav_12_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 4. Наблюдатель и живые масштабы восприятия
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 4. Наблюдатель и живые масштабы восприятия
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Физика когерентного макро-узла: системные кванты и закон масштабирования
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Межвидовой закон темпа восприятия и порог слияния мельканий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Эпистемология наблюдателя внутри автомата: вычислительная несжимаемость и правило Борна
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты и фальсификация тома наблюдателя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol4-observer/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_5" id="__nav_12_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 5. Химия, периодическая система и катализ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 5. Химия, периодическая система и катализ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    От кубооктаэдра ГЦК к атому, экранированию и ковалентной связи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Второй период (\(\text{Li}\ldots\text{Ne}\)), ковалентные радиусы и четвёрка жизни \(\text{H, C, N, O}\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Водородная связь, вода \(\text{H}_2\text{O}\), водородное спаривание по Дж. Уотсону и Ф. Крику и ключ к геному
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты и фальсификация химического тома
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol5-chemistry/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_6" id="__nav_12_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 6. Биология, генетический код ДНК и онтогенез
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 6. Биология, генетический код ДНК и онтогенез
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Цифровая геометрия ДНК/РНК, водородное спаривание по Дж. Уотсону и Ф. Крику и штрихкод большой бороздки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Геометрический вывод генетического кода: почему \(64\to 20+1=21\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ко-трансляционный фолдинг белка за \(O(1)\) на шаг без парадокса Левинталя
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    От молекулярных замков к клеточному автомату и 3D-онтогенезу
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Геометрическая фрустрация кубооктаэдра, законы генетики на \(\mathbb{Z}_4\) и архитектура трёх планетарных типов жизни
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты и верификация биологического тома
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol6-biology/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_7" id="__nav_12_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 7. Вычислительная архитектура и обратимые регистры
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 7. Вычислительная архитектура и обратимые регистры
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Введение
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    От физического закона \(g\) к архитектуре вычислителя: почему числа с плавающей запятой нарушают физику
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Побитовый паспорт элементарной ячейки \(V_P\) и целочисленное кольцо \(\mathbb{Z}_{512}[i]^2\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обратимая схема второго порядка («лягушка») в модулярной арифметике \(\mathbb{Z}_{512}[i]^2\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Аппаратная реализация: отличие от архитектуры фон Неймана и отображение на GPU/FPGA/ASIC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические тесты и верификация вычислительной архитектуры
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol7-compute/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_12_8" id="__nav_12_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Том 8. Прикладная механика кубооктаэдра и фазовые технологии
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Том 8. Прикладная механика кубооктаэдра и фазовые технологии
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Квантовый фазовый храповик на доменной стенке и топологический аккумулятор
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Прикладная биоинженерия (Bio-CAD), сквозной компилятор ДНК и терапевтическое управление клеточной средой
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычислительная лаборатория серии
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обработка результатов измерений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/ch12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические эксперименты и инженерные гейты верификации (серия CE-RD)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../making-of/vol8-applied/formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Указатель формул
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#sec:two-arc-wronskian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Уравнение движения на [symb:auto:m21ed9b9b]{acronym-label="symb:auto:m21ed9b9b" acronym-form="singular+short"}, [symb:auto:m8c5179fe]{acronym-label="symb:auto:m8c5179fe" acronym-form="singular+short"} и [symb:auto:m7b03c56d]{acronym-label="symb:auto:m7b03c56d" acronym-form="singular+short"} и Вронскиан двух дуг
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:planetary-splice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Встречное сцепление каскадов в [symb:auto:m9bd497bc]{acronym-label="symb:auto:m9bd497bc" acronym-form="singular+short"} и автоматическое зацепление зубьев
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sec:dual-drift-and-odd-cores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Закон сохранения двух дрейфов, двойственность Плюс- и Минус-Винтов и динамика нечётных ядер
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lean-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Формальная верификация в Lean 4
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Формальная верификация в Lean 4">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Литература / References
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="symbautom3586e633acronym-labelsymbautom3586e633-acronym-formsingularshort-symbautomb158a236acronym-labelsymbautomb158a236-acronym-formsingularshort-symbautom71e281f1acronym-labelsymbautom71e281f1-acronym-formsingularshort-symbautom56827493acronym-labelsymbautom56827493-acronym-formsingularshort-lean-4"><strong>Целочисленная кинематика двухвинтовых планетарных каскадов на кольцах [symb:auto:m3586e633]{acronym-label="symb:auto:m3586e633" acronym-form="singular+short"}, [symb:auto:mb158a236]{acronym-label="symb:auto:mb158a236" acronym-form="singular+short"} и [symb:auto:m71e281f1]{acronym-label="symb:auto:m71e281f1" acronym-form="singular+short"}: встречная склейка шестерён, баланс дифференциала Виллиса и зажатие на группе перестановок ступеней [symb:auto:m56827493]{acronym-label="symb:auto:m56827493" acronym-form="singular+short"} в Lean 4</strong><a class="headerlink" href="#symbautom3586e633acronym-labelsymbautom3586e633-acronym-formsingularshort-symbautomb158a236acronym-labelsymbautomb158a236-acronym-formsingularshort-symbautom71e281f1acronym-labelsymbautom71e281f1-acronym-formsingularshort-symbautom56827493acronym-labelsymbautom56827493-acronym-formsingularshort-lean-4" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Аннотация / Abstract</p>
+<p>Задача Коллатца [symb:auto:ma4373b73]{acronym-label="symb:auto:ma4373b73" acronym-form="singular+short"} сформулирована как задача о дискретной динамике траекторий на двусортной алгебраической системе носителей [symb:auto:m71ba06c5]{acronym-label="symb:auto:m71ba06c5" acronym-form="singular+short"} (в смысле А. И. Мальцева) над естественными модулярными кольцами [symb:auto:m21ed9b9b]{acronym-label="symb:auto:m21ed9b9b" acronym-form="singular+short"}, [symb:auto:m8c5179fe]{acronym-label="symb:auto:m8c5179fe" acronym-form="singular+short"} и кольцом зазора Пиллаи [symb:auto:m18070e91]{acronym-label="symb:auto:m18070e91" acronym-form="singular+short"} ([symb:auto:mfe0a4b3e]{acronym-label="symb:auto:mfe0a4b3e" acronym-form="singular+short"}). Во-первых, установлены композиция двух дуг и хордовый свойство вронскиана [symb:auto:md357164a]{acronym-label="symb:auto:md357164a" acronym-form="singular+short"} на замкнутых циклах (<code>thm18</code>), унимодулярное разложение показателей в базисе [symb:SL2Z]{acronym-label="symb:SL2Z" acronym-form="singular+short"} Каталана ([symb:auto:m0c90f27b]{acronym-label="symb:auto:m0c90f27b" acronym-form="singular+short"}) со знакоположительной суммой Вронскиана (<code>thm19</code>) и башня двойственных остаточных дрейфов (<code>thm20</code>). Во-вторых, представляя каждый нечётный шаг [symb:auto:m2e2230e9]{acronym-label="symb:auto:m2e2230e9" acronym-form="singular+short"} как ортогональное звено репера планетарного дифференциала [symb:F3frame]{acronym-label="symb:F3frame" acronym-form="singular+short"} с единственной стационарной точкой [symb:auto:m3352ab3d]{acronym-label="symb:auto:m3352ab3d" acronym-form="singular+short"} при [symb:auto:me95b7b8f]{acronym-label="symb:auto:me95b7b8f" acronym-form="singular+short"} (<code>thm21</code>) и конструктивной редукцией бесконечного спуска Ферма (<code>thm22</code>), мы рассекаем путь к корню [symb:auto:m79ba51ff]{acronym-label="symb:auto:m79ba51ff" acronym-form="singular+short"} на два встречных каскада передач: прямой ротор в [symb:auto:m4fa542b2]{acronym-label="symb:auto:m4fa542b2" acronym-form="singular+short"} и встречный ротор в [symb:auto:m2a186af0]{acronym-label="symb:auto:m2a186af0" acronym-form="singular+short"}. Доказано, что встречный ротор не имеет тупиковых ветвей по модулю 3 (<code>thm23</code>), сшивается с прямым ротором через строго положительный чисто троичный определитель матрицы сдвига [symb:auto:mf940cafe]{acronym-label="symb:auto:mf940cafe" acronym-form="singular+short"} (<code>thm24</code>) и обладает автоматическим 2-адическим и 3-адическим зацеплением зубьев (<code>thm25</code>). Наконец, из свойства вронскиана превышения одного шага (<code>thm26</code>) выведены чисто двоичный баланс без тройки и закон сохранения двух дрейфов [symb:auto:m2e25015e]{acronym-label="symb:auto:m2e25015e" acronym-form="singular+short"} (<code>thm27</code>), финитное центрированное [symb:auto:m8798a9e7]{acronym-label="symb:auto:m8798a9e7" acronym-form="singular+short"}-разложение и двойственность Плюс-Винта и Минус-Винта [symb:auto:ma74c31fa]{acronym-label="symb:auto:ma74c31fa" acronym-form="singular+short"} (<code>thm28</code>), а также двойной [symb:SL2Z]{acronym-label="symb:SL2Z" acronym-form="singular+short"}-замок Безу и безусловный спуск при [symb:auto:md6fc90bf]{acronym-label="symb:auto:md6fc90bf" acronym-form="singular+short"} для нечётных ядер [symb:auto:mf6926ed5]{acronym-label="symb:auto:mf6926ed5" acronym-form="singular+short"} (<code>thm29</code>, верифицировано в, <code>0 sorryAx</code>, <code>0 Classical.choice</code>).</p>
+</div>
+<h2 id="sec:two-arc-wronskian">Уравнение движения на [symb:auto:m21ed9b9b]{acronym-label="symb:auto:m21ed9b9b" acronym-form="singular+short"}, [symb:auto:m8c5179fe]{acronym-label="symb:auto:m8c5179fe" acronym-form="singular+short"} и [symb:auto:m7b03c56d]{acronym-label="symb:auto:m7b03c56d" acronym-form="singular+short"} и Вронскиан двух дуг<a class="headerlink" href="#sec:two-arc-wronskian" title="Permanent link">&para;</a></h2>
+<p>Всюду далее термин <em>носитель</em> (<em>carrier</em>) употребляется строго в смысле теории моделей А. И. Мальцева [Malcev1970] как основное множество сорта в двусортной алгебраической системе [symb:auto:m71ba06c5]{acronym-label="symb:auto:m71ba06c5" acronym-form="singular+short"}. За [symb:auto:m23fbf5ae]{acronym-label="symb:auto:m23fbf5ae" acronym-form="singular+short"} двоичных шагов сжатого оператора шага в гипотезе Коллатца [symb:auto:m35ee167f]{acronym-label="symb:auto:m35ee167f" acronym-form="singular+short"} ([symb:auto:m11f6ad8e]{acronym-label="symb:auto:m11f6ad8e" acronym-form="singular+short"} чётно), [symb:auto:m56788ef2]{acronym-label="symb:auto:m56788ef2" acronym-form="singular+short"} ([symb:auto:m11f6ad8e]{acronym-label="symb:auto:m11f6ad8e" acronym-form="singular+short"} нечётно), содержащих [symb:auto:mb4ee3b22]{acronym-label="symb:auto:mb4ee3b22" acronym-form="singular+short"} нечётных шагов на кумулятивных показателях [symb:auto:m9c2f07c5]{acronym-label="symb:auto:m9c2f07c5" acronym-form="singular+short"} ([symb:auto:mc8b06841]{acronym-label="symb:auto:mc8b06841" acronym-form="singular+short"}), траектория из [symb:auto:m86a49c0d]{acronym-label="symb:auto:m86a49c0d" acronym-form="singular+short"} в [symb:auto:m7c096ea8]{acronym-label="symb:auto:m7c096ea8" acronym-form="singular+short"} удовлетворяет уравнению</p>
+<p><a id="eq:collatz-equation-of-motion"></a></p>
+<div class="arithmatex">\[
+2^a \cdot n_b \;-\; 3^b \cdot n_0 \;=\; D_{a,b}, \qquad
+ D_{a,b} \;:=\; \sum_{k=0}^{b-1} 3^{b-1-k}\,2^{s_k}, \qquad
+ 3^b - 2^b \;\le\; D_{a,b} \;\le\; 2^{a-b}\bigl(3^b - 2^b\bigr). \tag{1}
+\]</div>
+<p><a id="thm:two-arc-wronskian"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 1 (Композиция двух дуг траектории и хордовый свойство вронскиана [symb:auto:md357164a]{acronym-label='symb:auto:md357164a' acronym-form='singular+short'})</p>
+<p>Для двух последовательных дуг [symb:auto:m4c748e5e]{acronym-label="symb:auto:m4c748e5e" acronym-form="singular+short"} и [symb:auto:ma7048aae]{acronym-label="symb:auto:ma7048aae" acronym-form="singular+short"} ([symb:auto:mb47999bf]{acronym-label="symb:auto:mb47999bf" acronym-form="singular+short"}, [symb:auto:m1a723790]{acronym-label="symb:auto:m1a723790" acronym-form="singular+short"}, [symb:auto:m7f6de5c1]{acronym-label="symb:auto:m7f6de5c1" acronym-form="singular+short"}) суммарное смещение удовлетворяет [symb:auto:m73c2435a]{acronym-label="symb:auto:m73c2435a" acronym-form="singular+short"}. На любом замкнутом цикле ([symb:auto:m2f3383fd]{acronym-label="symb:auto:m2f3383fd" acronym-form="singular+short"}) хордовое смещение равно значению вронскиана [symb:auto:md357164a]{acronym-label="symb:auto:md357164a" acronym-form="singular+short"}:</p>
+<p><a id="eq:cycle-wronskian-chord"></a></p>
+<div class="arithmatex">\[
+C_{\mathrm{tot}}\,n_{\mathrm{start}} = Q_2 D_1 + P_1 D_2, \qquad
+ C_{\mathrm{tot}}\,n_{\mathrm{mid}} = P_2 D_1 + Q_1 D_2, \qquad
+ C_{\mathrm{tot}}\,\bigl(n_{\mathrm{mid}} - n_{\mathrm{start}}\bigr) \;\equiv\; C_2 D_1 - C_1 D_2. \tag{2}
+\]</div>
+</div>
+<p><a id="thm:catalan-sl2-basis"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 2 (Унимодулярный базис [symb:SL2Z]{acronym-label='symb:SL2Z' acronym-form='singular+short'} Каталана и знакоположительная сумма Вронскиана на циклах)</p>
+<p>Унимодулярная матрица <span class="arithmatex">\(\mathcal{B}_{2,3} = \begin{pmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z})\)</span> (<span class="arithmatex">\(\det\mathcal{B}_{2,3} = +1\)</span>) единственным образом раскладывает всякую пару показателей <span class="arithmatex">\((a,b)\in\mathbb{Z}^2\)</span> по координатам <span class="arithmatex">\(u = 2a - 3b\)</span> и <span class="arithmatex">\(v = 2b - a\)</span> (<span class="arithmatex">\(2u + 3v = a,\ u + 2v = b\)</span>). На всяком сжимающем цикле (<span class="arithmatex">\(\frac{3}{2} &lt; \frac{a}{b} &lt; 2\)</span>) обе координаты строго положительны (<span class="arithmatex">\(u \ge 1,\ v \ge 1\)</span>), раскладывая <span class="arithmatex">\(2^a = 4^u\cdot 8^v\)</span> и <span class="arithmatex">\(3^b = 3^u\cdot 9^v\)</span> и превращая <a href="#eq:cycle-wronskian-chord">(2)</a> между блоками <span class="arithmatex">\((4^u,3^u)\)</span> и <span class="arithmatex">\((8^v,9^v)\)</span> в сумму двух строго положительных слагаемых без вычитания:</p>
+<p><a id="eq:positive-wronskian-sum"></a></p>
+<div class="arithmatex">\[
+\bigl(2^a - 3^b\bigr)\cdot\bigl(n_{\mathrm{start}} - n_{\mathrm{mid}}\bigr) \;\equiv\; \underbrace{\bigl(9^v - 8^v\bigr)\,D_1}_{&gt; 0} \;+\; \underbrace{\bigl(4^u - 3^u\bigr)\,D_2}_{&gt; 0} \;&gt;\; 0. \tag{3}
+\]</div>
+</div>
+<p><a id="thm:dual-drift-tower"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 3 (Закон циклического сдвига в [symb:auto:m7b03c56d]{acronym-label='symb:auto:m7b03c56d' acronym-form='singular+short'} и башня остаточных дрейфов)</p>
+<p>На каждом шаге [symb:auto:m13fbd79c]{acronym-label="symb:auto:m13fbd79c" acronym-form="singular+short"} траектории со степенями [symb:auto:md4fef640]{acronym-label="symb:auto:md4fef640" acronym-form="singular+short"} ([symb:auto:mac1b2c90]{acronym-label="symb:auto:mac1b2c90" acronym-form="singular+short"}) полные полиномы дрейфа соседних циклических сдвигов [symb:auto:m22e5a9ce]{acronym-label="symb:auto:m22e5a9ce" acronym-form="singular+short"} и [symb:auto:md7c788f3]{acronym-label="symb:auto:md7c788f3" acronym-form="singular+short"} удовлетворяют</p>
+<p><a id="eq:cyclic-drift-shift"></a></p>
+<div class="arithmatex">\[
+2^{\alpha_k}\,D_{\mathrm{tot}}^{(k+1)} \;-\; 3\,D_{\mathrm{tot}}^{(k)} \;\equiv\; 2^a - 3^b \;=\; C_{\mathrm{tot}}, \qquad
+ 2^{\alpha_{k+1}}\,D_2^{(k+1)} \;-\; 3\,D_2^{(k)} \;\equiv\; 2^{a - \alpha_k} \;-\; 3^{b-1}, \tag{4}
+\]</div>
+<p>инвариантно перенося делимость [symb:auto:m553183b7]{acronym-label="symb:auto:m553183b7" acronym-form="singular+short"} по всем [symb:auto:me9d71f5e]{acronym-label="symb:auto:me9d71f5e" acronym-form="singular+short"} циклическим сдвигам ([symb:auto:m03a66903]{acronym-label="symb:auto:m03a66903" acronym-form="singular+short"}) и задавая оценку [symb:auto:ma02018b6]{acronym-label="symb:auto:ma02018b6" acronym-form="singular+short"} в каждой вершине цикла [symb:auto:mb1d70855]{acronym-label="symb:auto:mb1d70855" acronym-form="singular+short"}.</p>
+</div>
+<h2 id="sec:planetary-splice">Встречное сцепление каскадов в [symb:auto:m9bd497bc]{acronym-label="symb:auto:m9bd497bc" acronym-form="singular+short"} и автоматическое зацепление зубьев<a class="headerlink" href="#sec:planetary-splice" title="Permanent link">&para;</a></h2>
+<p><a id="thm:planetary-stationary-point"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 4 (Единственность стационарной точки [symb:auto:m3352ab3d]{acronym-label='symb:auto:m3352ab3d' acronym-form='singular+short'} и замыкание дифференциала [symb:auto:m9a0e8da8]{acronym-label='symb:auto:m9a0e8da8' acronym-form='singular+short'})</p>
+<p>Каждый нечётный шаг Коллатца есть ортогональное звено [symb:auto:md06f2608]{acronym-label="symb:auto:md06f2608" acronym-form="singular+short"} репера планетарного дифференциала [symb:F3frame]{acronym-label="symb:F3frame" acronym-form="singular+short"} ([symb:auto:m6739d370]{acronym-label="symb:auto:m6739d370" acronym-form="singular+short"}, [symb:auto:ma01fa0ec]{acronym-label="symb:auto:ma01fa0ec" acronym-form="singular+short"}). Уравнение стационарной точки [symb:auto:m71625c4a]{acronym-label="symb:auto:m71625c4a" acronym-form="singular+short"} ([symb:auto:m427830a6]{acronym-label="symb:auto:m427830a6" acronym-form="singular+short"}) имеет в натуральных числах единственное решение [symb:auto:me95b7b8f]{acronym-label="symb:auto:me95b7b8f" acronym-form="singular+short"} ([symb:auto:m8c5366d3]{acronym-label="symb:auto:m8c5366d3" acronym-form="singular+short"}) и [symb:auto:m3352ab3d]{acronym-label="symb:auto:m3352ab3d" acronym-form="singular+short"}, а [symb:auto:me9d71f5e]{acronym-label="symb:auto:me9d71f5e" acronym-form="singular+short"}-шаговый каскад достигает [symb:auto:mad6e10b2]{acronym-label="symb:auto:mad6e10b2" acronym-form="singular+short"} тогда и только тогда, когда [symb:auto:m9a0e8da8]{acronym-label="symb:auto:m9a0e8da8" acronym-form="singular+short"}.</p>
+</div>
+<p><a id="thm:fermat-descent-reduction"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 5 (Конструктивная редукция бесконечного спуска Ферма на произвольной ступени [symb:auto:md4fef640]{acronym-label='symb:auto:md4fef640' acronym-form='singular+short'})</p>
+<p>На любой [symb:a]{acronym-label="symb:a" acronym-form="singular+short"}-шаговой дуге [symb:auto:m7f0792d0]{acronym-label="symb:auto:m7f0792d0" acronym-form="singular+short"} выполняется [symb:auto:m7c86cf09]{acronym-label="symb:auto:m7c86cf09" acronym-form="singular+short"}, так что строгий спуск [symb:auto:m092b2992]{acronym-label="symb:auto:m092b2992" acronym-form="singular+short"} равносилен неравенство [symb:auto:md949eae6]{acronym-label="symb:auto:md949eae6" acronym-form="singular+short"}. По конструктивной полной индукции на [symb:Nset]{acronym-label="symb:Nset" acronym-form="singular+short"} (<code>0 Classical.choice</code>) локальный спуск для каждого [symb:auto:m2ef9c83d]{acronym-label="symb:auto:m2ef9c83d" acronym-form="singular+short"} конструктивно влечёт сходимость в [symb:auto:m3352ab3d]{acronym-label="symb:auto:m3352ab3d" acronym-form="singular+short"} для каждого [symb:auto:m992c298f]{acronym-label="symb:auto:m992c298f" acronym-form="singular+short"}.</p>
+</div>
+<p><a id="thm:ternary-prefix-closure"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 6 (Беступиковое разложение префикса в [symb:auto:m8c5456ba]{acronym-label='symb:auto:m8c5456ba' acronym-form='singular+short'} и модуль конструирования [symb:auto:m3a73ac05]{acronym-label='symb:auto:m3a73ac05' acronym-form='singular+short'})</p>
+<p>Для любого префикса из [symb:auto:m9bef102f]{acronym-label="symb:auto:m9bef102f" acronym-form="singular+short"} ступеней [symb:auto:mb5759e1c]{acronym-label="symb:auto:mb5759e1c" acronym-form="singular+short"} с дрейфом префикса [symb:auto:m2aa555f5]{acronym-label="symb:auto:m2aa555f5" acronym-form="singular+short"} и последней передачей [symb:auto:m7d766704]{acronym-label="symb:auto:m7d766704" acronym-form="singular+short"} ([symb:auto:m27ef4fc0]{acronym-label="symb:auto:m27ef4fc0" acronym-form="singular+short"}) полный дрейф расщепляется как [symb:auto:m425ae204]{acronym-label="symb:auto:m425ae204" acronym-form="singular+short"} ([symb:auto:m35ec0e78]{acronym-label="symb:auto:m35ec0e78" acronym-form="singular+short"}, ноль тупиков по модулю 3), а замыкание [symb:auto:m9a0e8da8]{acronym-label="symb:auto:m9a0e8da8" acronym-form="singular+short"} равносильно [symb:auto:m3cd5f181]{acronym-label="symb:auto:m3cd5f181" acronym-form="singular+short"}. Двойственно, любые два стартовых числа [symb:auto:m3dcfd8de]{acronym-label="symb:auto:m3dcfd8de" acronym-form="singular+short"} с одинаковым [symb:auto:me9d71f5e]{acronym-label="symb:auto:me9d71f5e" acronym-form="singular+short"}-шаговым вектором передач и нечётными выходами [symb:auto:mdbc8ad73]{acronym-label="symb:auto:mdbc8ad73" acronym-form="singular+short"} связаны по модулю [symb:auto:m3a73ac05]{acronym-label="symb:auto:m3a73ac05" acronym-form="singular+short"} равенством [symb:auto:mfc5b2870]{acronym-label="symb:auto:mfc5b2870" acronym-form="singular+short"}.</p>
+</div>
+<p><a id="thm:counter-rotating-splice"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 7 (Соосное встречное сцепление каскадов «Вперёд–Назад» в [symb:auto:m9bd497bc]{acronym-label='symb:auto:m9bd497bc' acronym-form='singular+short'})</p>
+<p>Рассечение пути из [symb:auto:mc49a693f]{acronym-label="symb:auto:mc49a693f" acronym-form="singular+short"} в корень [symb:auto:m3352ab3d]{acronym-label="symb:auto:m3352ab3d" acronym-form="singular+short"} в точке встречи [symb:auto:m5a47d758]{acronym-label="symb:auto:m5a47d758" acronym-form="singular+short"} на прямой ротор [symb:auto:m21386efb]{acronym-label="symb:auto:m21386efb" acronym-form="singular+short"} в [symb:auto:m4fa542b2]{acronym-label="symb:auto:m4fa542b2" acronym-form="singular+short"} и встречный ротор [symb:auto:m6fd1bc42]{acronym-label="symb:auto:m6fd1bc42" acronym-form="singular+short"} в [symb:auto:m2a186af0]{acronym-label="symb:auto:m2a186af0" acronym-form="singular+short"} расщепляет их модулярные условия через</p>
+<p><a id="eq:counter-rotating-splice"></a></p>
+<div class="arithmatex">\[
+3^{b_2}\bigl(3^{b_1} n_{\mathrm{start}} + D_1\bigr) \;=\; 2^{a_1}\bigl(2^{a_2} - D_2\bigr), \qquad
+ n_{\mathrm{mid}} \;=\; v\,\bigl(3^{b_1} n_{\mathrm{start}} + D_1\bigr) \;-\; u\,\bigl(2^{a_2} - D_2\bigr) \tag{5}
+\]</div>
+<p>([symb:auto:mc91a492e]{acronym-label="symb:auto:mc91a492e" acronym-form="singular+short"}) и заменяет знакопеременный знаменатель Пиллаи [symb:auto:m49dff33c]{acronym-label="symb:auto:m49dff33c" acronym-form="singular+short"} строго положительным чисто троичным определителем Сикорского [symb:auto:mb575bdc4]{acronym-label="symb:auto:mb575bdc4" acronym-form="singular+short"}:</p>
+<p><a id="eq:pure-ternary-chord-law"></a></p>
+<div class="arithmatex">\[
+3^{b_1 + b_2}\,\bigl(n_{\mathrm{start}} - n_{\mathrm{mid}}\bigr) \;\equiv\; \det\begin{pmatrix} 2^{a_1} - 3^{b_1} &amp; D_1 \\ 3^{b_2} &amp; 2^{a_2} - D_2 \end{pmatrix} \;=\; \bigl(2^{a_1} - 3^{b_1}\bigr)\,\bigl(2^{a_2} - D_2\bigr) \;-\; 3^{b_2}\,D_1. \tag{6}
+\]</div>
+</div>
+<p><a id="thm:gear-tooth-meshing"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 8 (Автоматическое 2-адическое и 3-адическое зацепление зубьев и отщепление звеньев)</p>
+<p>При записи дрейфа обратного ротора в виде [symb:auto:m3ce9757a]{acronym-label="symb:auto:m3ce9757a" acronym-form="singular+short"} ([symb:auto:m1ebd396f]{acronym-label="symb:auto:m1ebd396f" acronym-form="singular+short"}) одно 3-адическое уравнение замыкания [symb:auto:mc96b88c2]{acronym-label="symb:auto:mc96b88c2" acronym-form="singular+short"} тождественно равносильно [symb:auto:m51591b30]{acronym-label="symb:auto:m51591b30" acronym-form="singular+short"}. Так как [symb:auto:mdc12fbe6]{acronym-label="symb:auto:mdc12fbe6" acronym-form="singular+short"} чётно, а [symb:auto:m199411d6]{acronym-label="symb:auto:m199411d6" acronym-form="singular+short"} нечётно, сомножитель [symb:auto:m0df2760e]{acronym-label="symb:auto:m0df2760e" acronym-form="singular+short"} строго нечётен, поэтому прямой шаг Коллатца автоматически включает точную передачу [symb:auto:m1e7d09f3]{acronym-label="symb:auto:m1e7d09f3" acronym-form="singular+short"} ([symb:auto:mee1f09da]{acronym-label="symb:auto:mee1f09da" acronym-form="singular+short"}) и отщепляет первое звено в [symb:auto:m5bc4c588]{acronym-label="symb:auto:m5bc4c588" acronym-form="singular+short"}.</p>
+</div>
+<h2 id="sec:dual-drift-and-odd-cores">Закон сохранения двух дрейфов, двойственность Плюс- и Минус-Винтов и динамика нечётных ядер<a class="headerlink" href="#sec:dual-drift-and-odd-cores" title="Permanent link">&para;</a></h2>
+<p><a id="thm:bernoulli-euler-drift-bound"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 9 (Тождество планетарного вронскиана одного шага и оценка Бернулли и Эйлера без [symb:auto:m9860f578]{acronym-label='symb:auto:m9860f578' acronym-form='singular+short'})</p>
+<p>Для произвольного аффинного планетарного шага [symb:auto:m49beb5a2]{acronym-label="symb:auto:m49beb5a2" acronym-form="singular+short"} ([symb:auto:md8043e2f]{acronym-label="symb:auto:md8043e2f" acronym-form="singular+short"}) и любой опорной высоты [symb:auto:mfd41dd70]{acronym-label="symb:auto:mfd41dd70" acronym-form="singular+short"} вронскиан шага тождественно сокращает [symb:auto:m35cb76d9]{acronym-label="symb:auto:m35cb76d9" acronym-form="singular+short"}:</p>
+<div class="arithmatex">\[
+(q_{\mathrm{gear}} n_{\mathrm{ref}} + c_{\mathrm{tooth}})\, n_k \;-\; p_k\, n_{\mathrm{ref}}\, n_{k+1} \;\equiv\; c_{\mathrm{tooth}}\,(n_k - n_{\mathrm{ref}}).
+\]</div>
+<p>В частности, при [symb:auto:m59efb1a8]{acronym-label="symb:auto:m59efb1a8" acronym-form="singular+short"} вдоль любой [symb:auto:me9d71f5e]{acronym-label="symb:auto:me9d71f5e" acronym-form="singular+short"}-шаговой дуги без предшествующего спуска ([symb:auto:m1ba53c12]{acronym-label="symb:auto:m1ba53c12" acronym-form="singular+short"} при [symb:auto:m4c3f0278]{acronym-label="symb:auto:m4c3f0278" acronym-form="singular+short"}, откуда [symb:auto:mfb2f89f0]{acronym-label="symb:auto:mfb2f89f0" acronym-form="singular+short"}) полином дрейфа [symb:auto:m246036eb]{acronym-label="symb:auto:m246036eb" acronym-form="singular+short"} ограничен сверху независимо от [symb:auto:m9860f578]{acronym-label="symb:auto:m9860f578" acronym-form="singular+short"}:</p>
+<p><a id="eq:bernoulli-euler-drift-bound"></a></p>
+<div class="arithmatex">\[
+n_0^{b-1}\,D_{a,b} \;\le\; \bigl(3\,n_0 + 1\bigr)^b \;-\; \bigl(3\,n_0\bigr)^b, \qquad
+ 2^a\,n_0^{b-1}\,\bigl(n_0 - n_b\bigr) \;\ge\; 2^a\,n_0^b \;-\; \bigl(3\,n_0 + 1\bigr)^b. \tag{7}
+\]</div>
+</div>
+<p><a id="thm:pure-binary-dual-drift"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 10 (Чисто двоичный баланс без тройки над корнем [symb:auto:m3352ab3d]{acronym-label='symb:auto:m3352ab3d' acronym-form='singular+short'}, сохранение двух дрейфов и потолок [symb:auto:m46638f51]{acronym-label='symb:auto:m46638f51' acronym-form='singular+short'})</p>
+<p>Подстановка корневой точки [symb:auto:mebf4fb4c]{acronym-label="symb:auto:mebf4fb4c" acronym-form="singular+short"} ([symb:auto:mfc86ed46]{acronym-label="symb:auto:mfc86ed46" acronym-form="singular+short"}) в Теорему <a href="#thm:bernoulli-euler-drift-bound">Теорема 9</a> устраняет троичное основание 3 ([symb:auto:m6c61ce6b]{acronym-label="symb:auto:m6c61ce6b" acronym-form="singular+short"}) и за [symb:auto:me9d71f5e]{acronym-label="symb:auto:me9d71f5e" acronym-form="singular+short"} шагов даёт [symb:auto:m5479422c]{acronym-label="symb:auto:m5479422c" acronym-form="singular+short"}. Сложение с [symb:auto:m683380db]{acronym-label="symb:auto:m683380db" acronym-form="singular+short"} сокращает [symb:auto:m07550d6f]{acronym-label="symb:auto:m07550d6f" acronym-form="singular+short"}, давая не зависящий от пути закон сохранения суммы двух дрейфов</p>
+<p><a id="eq:dual-drift-conservation"></a></p>
+<div class="arithmatex">\[
+D_{a,b} \;+\; \mathcal{E}_{a,b} \;\equiv\; \bigl(4^b - 3^b\bigr)\cdot n_0, \qquad
+ 2^a\bigl(n_0 - n_b\bigr) \;\equiv\; \bigl(F_{a,b} - (4^b - 2^a)\bigr) n_0 \;-\; F_{a,b} \;+\; \Delta\mathcal{E}_{a,b}, \tag{8}
+\]</div>
+<p>где [symb:auto:m4bc8cd8c]{acronym-label="symb:auto:m4bc8cd8c" acronym-form="singular+short"} и [symb:auto:m7da1247e]{acronym-label="symb:auto:m7da1247e" acronym-form="singular+short"}, что на любой дуге без спуска накладывает потолок [symb:auto:md0606253]{acronym-label="symb:auto:md0606253" acronym-form="singular+short"}.</p>
+</div>
+<p><a id="thm:plus-minus-rotor-duality"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 11 (Планетарный баланс водила Виллиса)</p>
+<p>Согласно кинематической формуле Виллиса для планетарного дифференциала с солнечной шестернёй [symb:auto:me454a1a4]{acronym-label="symb:auto:me454a1a4" acronym-form="singular+short"}, коронной шестернёй [symb:auto:m71f0e21b]{acronym-label="symb:auto:m71f0e21b" acronym-form="singular+short"} и угловой скоростью водила [symb:auto:m6391b505]{acronym-label="symb:auto:m6391b505" acronym-form="singular+short"}, выполнено [symb:auto:m7b69ecbe]{acronym-label="symb:auto:m7b69ecbe" acronym-form="singular+short"}. В центрированной координате [symb:auto:m25f82d1d]{acronym-label="symb:auto:m25f82d1d" acronym-form="singular+short"} ([symb:auto:m22ceea89]{acronym-label="symb:auto:m22ceea89" acronym-form="singular+short"}, корень [symb:auto:m3352ab3d]{acronym-label="symb:auto:m3352ab3d" acronym-form="singular+short"} в [symb:auto:m5484adca]{acronym-label="symb:auto:m5484adca" acronym-form="singular+short"}) любой нечётный шаг [symb:auto:m8dd7b828]{acronym-label="symb:auto:m8dd7b828" acronym-form="singular+short"} ([symb:auto:m5f9ce33e]{acronym-label="symb:auto:m5f9ce33e" acronym-form="singular+short"}) имеет вид [symb:auto:m0c50d4d0]{acronym-label="symb:auto:m0c50d4d0" acronym-form="singular+short"} и обращается в нуль на нейтральной стационарной передаче [symb:auto:mf4dc177d]{acronym-label="symb:auto:mf4dc177d" acronym-form="singular+short"} ([symb:auto:m5ba566f6]{acronym-label="symb:auto:m5ba566f6" acronym-form="singular+short"} при [symb:auto:m3bbd7ad1]{acronym-label="symb:auto:m3bbd7ad1" acronym-form="singular+short"}). Сумма Минус-Винта [symb:auto:m5eaf5323]{acronym-label="symb:auto:m5eaf5323" acronym-form="singular+short"} и сумма Плюс-Винта [symb:auto:m31fe3887]{acronym-label="symb:auto:m31fe3887" acronym-form="singular+short"} для любых [symb:auto:m57b3ad3f]{acronym-label="symb:auto:m57b3ad3f" acronym-form="singular+short"} ([symb:auto:m31737ea5]{acronym-label="symb:auto:m31737ea5" acronym-form="singular+short"}) удовлетворяют балансу двухпоточного дифференциала:</p>
+<p><a id="eq:plus-minus-rotor-duality"></a></p>
+<div class="arithmatex">\[
+S_+ \;+\; S_d \;\equiv\; P_{\mathrm{tot}} - Q_{\mathrm{tot}}, \qquad
+ S_+ \;-\; S_d \;\equiv\; D_{a,b}, \qquad
+ \Delta_b \;:=\; m_0 - \frac{S_d}{3^b} \;=\; \frac{2^a}{3^b}\,m_b \;\ge\; 0, \tag{9}
+\]</div>
+<p>запирая [symb:auto:mc2664157]{acronym-label="symb:auto:mc2664157" acronym-form="singular+short"} с [symb:auto:m1d206dd5]{acronym-label="symb:auto:m1d206dd5" acronym-form="singular+short"} ([symb:auto:mad6e10b2]{acronym-label="symb:auto:mad6e10b2" acronym-form="singular+short"}) и после сокращения на стартовый хвост единиц [symb:auto:m30d1d6d5]{acronym-label="symb:auto:m30d1d6d5" acronym-form="singular+short"} ([symb:auto:m893855a8]{acronym-label="symb:auto:m893855a8" acronym-form="singular+short"}) давая редуцированный закон спуска [symb:auto:m8567565f]{acronym-label="symb:auto:m8567565f" acronym-form="singular+short"}.</p>
+</div>
+<p><a id="thm:odd-core-dynamics"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 12 (Двойной [symb:SL2Z]{acronym-label='symb:SL2Z' acronym-form='singular+short'}-замок Безу на ступени каскада, скачок зазора)</p>
+<p>На каждой макро-ступени планетарного каскада с показателем [symb:auto:m7b036698]{acronym-label="symb:auto:m7b036698" acronym-form="singular+short"} из [symb:auto:m3f952fdb]{acronym-label="symb:auto:m3f952fdb" acronym-form="singular+short"} ([symb:auto:mb09a3add]{acronym-label="symb:auto:mb09a3add" acronym-form="singular+short"}) и переключением [symb:auto:m0e393e35]{acronym-label="symb:auto:m0e393e35" acronym-form="singular+short"} ([symb:auto:mfacc5d27]{acronym-label="symb:auto:mfacc5d27" acronym-form="singular+short"}) в [symb:auto:m822d4b76]{acronym-label="symb:auto:m822d4b76" acronym-form="singular+short"}:</p>
+<ol>
+<li>
+<p><strong>Двойной замок Безу в [symb:SL2Z]{acronym-label="symb:SL2Z" acronym-form="singular+short"} и законы Плюс- и Минус-Винтов:</strong> [symb:auto:m0500cb18]{acronym-label="symb:auto:m0500cb18" acronym-form="singular+short"}, [symb:auto:m875f04db]{acronym-label="symb:auto:m875f04db" acronym-form="singular+short"} и [symb:auto:m22b310d8]{acronym-label="symb:auto:m22b310d8" acronym-form="singular+short"}, а на Минус-Винте ([symb:auto:m5df9ade0]{acronym-label="symb:auto:m5df9ade0" acronym-form="singular+short"} при [symb:auto:m54b143f8]{acronym-label="symb:auto:m54b143f8" acronym-form="singular+short"}) выполнено [symb:auto:m430ca8f9]{acronym-label="symb:auto:m430ca8f9" acronym-form="singular+short"} со строгим сжатием [symb:auto:m6b878b12]{acronym-label="symb:auto:m6b878b12" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Не зависящий от вала [symb:auto:m6e0974cf]{acronym-label="symb:auto:m6e0974cf" acronym-form="singular+short"} скачок зазора за ступень:</strong> [symb:auto:m6e0974cf]{acronym-label="symb:auto:m6e0974cf" acronym-form="singular+short"} тождественно сокращается из [symb:auto:m44c9b6bf]{acronym-label="symb:auto:m44c9b6bf" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Переход нечётных валов и критерий одноступенчатого сжатия:</strong> [symb:auto:m29dfb70f]{acronym-label="symb:auto:m29dfb70f" acronym-form="singular+short"}, откуда [symb:auto:m25c0d03d]{acronym-label="symb:auto:m25c0d03d" acronym-form="singular+short"} (безусловно выполнено при [symb:auto:m736aa4ed]{acronym-label="symb:auto:m736aa4ed" acronym-form="singular+short"});</p>
+</li>
+<li>
+<p><strong>Телескопирование промежуточных показателей на произвольном горизонте [symb:Mlayer]{acronym-label="symb:Mlayer" acronym-form="singular+short"} ступеней ([symb:auto:md8937d6a]{acronym-label="symb:auto:md8937d6a" acronym-form="singular+short"}):</strong> для любой цепочки из [symb:Mlayer]{acronym-label="symb:Mlayer" acronym-form="singular+short"} макро-ступеней с суммарным двоичным показателем [symb:auto:m000f6940]{acronym-label="symb:auto:m000f6940" acronym-form="singular+short"} и суммарным троичным показателем [symb:auto:m01d5d8a5]{acronym-label="symb:auto:m01d5d8a5" acronym-form="singular+short"} все промежуточные показатели ступеней [symb:auto:m2684672c]{acronym-label="symb:auto:m2684672c" acronym-form="singular+short"} тождественно сокращаются:</p>
+<div class="arithmatex">\[
+A_M - B_M \;\equiv\; \Bigl(\sum_{m=0}^{M-1}\beta_m\Bigr) + r_M - r_0, \qquad
+ 2 A_M - 3 B_M \;\equiv\; \sum_{m=0}^{M-1}\bigl(2\beta_m - 1 - r_m\bigr) + 2 r_M - 2 r_0,
+\]</div>
+<p>и в ротаторных логарифмических координатах [symb:Z4Q]{acronym-label="symb:Z4Q" acronym-form="singular+short"} ([symb:auto:mad71d3b2]{acronym-label="symb:auto:mad71d3b2" acronym-form="singular+short"}), где [symb:auto:md66c5cb5]{acronym-label="symb:auto:md66c5cb5" acronym-form="singular+short"} при [symb:auto:m5d18f093]{acronym-label="symb:auto:m5d18f093" acronym-form="singular+short"} и [symb:auto:m9462c467]{acronym-label="symb:auto:m9462c467" acronym-form="singular+short"} при [symb:auto:m58538418]{acronym-label="symb:auto:m58538418" acronym-form="singular+short"} для всех [symb:auto:m4c0ba20b]{acronym-label="symb:auto:m4c0ba20b" acronym-form="singular+short"}.</p>
+</li>
+</ol>
+</div>
+<p><a id="thm:countable-multi-screw-cascade"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 13 (Моноидный гомоморфизм [symb:Mlayer]{acronym-label='symb:Mlayer' acronym-form='singular+short'}-винтовых каскадов произвольной длины)</p>
+<p>Для любых двух многовинтовых каскадов [symb:auto:m1ff06f4b]{acronym-label="symb:auto:m1ff06f4b" acronym-form="singular+short"} произвольной длины (<code>multiScrewP</code>, <code>multiScrewQ</code>, <code>multiScrewC</code>, <code>multiScrewD</code> на [symb:auto:mf56a640a]{acronym-label="symb:auto:mf56a640a" acronym-form="singular+short"}):</p>
+<ol>
+<li>
+<p><strong>Композиция [symb:Mlayer]{acronym-label="symb:Mlayer" acronym-form="singular+short"}-винтовых каскадов и критерий спуска Ферма:</strong> конкатенация [symb:auto:m852f23d4]{acronym-label="symb:auto:m852f23d4" acronym-form="singular+short"} удовлетворяет законам [symb:auto:mfb7d936e]{acronym-label="symb:auto:mfb7d936e" acronym-form="singular+short"}, [symb:auto:m34fde9e4]{acronym-label="symb:auto:m34fde9e4" acronym-form="singular+short"}, [symb:auto:m7f8129da]{acronym-label="symb:auto:m7f8129da" acronym-form="singular+short"} и [symb:auto:m74e5953d]{acronym-label="symb:auto:m74e5953d" acronym-form="singular+short"}. Вдоль любой составной траектории [symb:auto:m4927afde]{acronym-label="symb:auto:m4927afde" acronym-form="singular+short"} ([symb:auto:me9f9a11e]{acronym-label="symb:auto:me9f9a11e" acronym-form="singular+short"}) выполнено [symb:auto:mb7e0d572]{acronym-label="symb:auto:mb7e0d572" acronym-form="singular+short"} и [symb:auto:m148ffd74]{acronym-label="symb:auto:m148ffd74" acronym-form="singular+short"}. При этом всё счётное семейство макро-винтов [symb:auto:m9a37c5c4]{acronym-label="symb:auto:m9a37c5c4" acronym-form="singular+short"} порождается в моноиде <code>multiScrew</code> всего двумя элементарными шестернями — нечётным Плюс-зубом [symb:auto:mb3d04dd0]{acronym-label="symb:auto:mb3d04dd0" acronym-form="singular+short"} (сохраняющим инвариант восходящего винта [symb:auto:m331a7ea0]{acronym-label="symb:auto:m331a7ea0" acronym-form="singular+short"} при [symb:auto:m49c8a6df]{acronym-label="symb:auto:m49c8a6df" acronym-form="singular+short"}) и чётным Минус-зубом [symb:auto:mab97b8d5]{acronym-label="symb:auto:mab97b8d5" acronym-form="singular+short"} ([symb:auto:m86ce38fb]{acronym-label="symb:auto:m86ce38fb" acronym-form="singular+short"} и [symb:auto:m99aeadee]{acronym-label="symb:auto:m99aeadee" acronym-form="singular+short"}) — и подчиняется закону коммутатора блоков шестерён</p>
+<div class="arithmatex">\[
+D_{\mathrm{tot}}\bigl(\mathcal{L}_1\mathbin{++}[(p_\beta,1,0),(P_R,Q_R,Q_R-P_R)]\mathbin{++}\mathcal{L}_2\bigr) - D_{\mathrm{tot}}\bigl(\mathcal{L}_1\mathbin{++}[(P_R,Q_R,Q_R-P_R),(p_\beta,1,0)]\mathbin{++}\mathcal{L}_2\bigr) \;\equiv\; P_{\mathrm{tot}}(\mathcal{L}_1)\cdot(p_\beta-1)(Q_R-P_R)\cdot Q_{\mathrm{tot}}(\mathcal{L}_2);
+\]</div>
+</li>
+<li>
+<p><strong>Почему конечный набор винтов оставляет непокрытый краевой класс, тогда как счётное семейство винтов полностью разбивает [symb:auto:ma1cec7c3]{acronym-label="symb:auto:ma1cec7c3" acronym-form="singular+short"} ([symb:auto:md35de581]{acronym-label="symb:auto:md35de581" acronym-form="singular+short"}):</strong> любой конечный набор винтов с порогом двоичного показателя [symb:auto:m06576556]{acronym-label="symb:auto:m06576556" acronym-form="singular+short"} покрывает лишь долю [symb:auto:mf3e806ea]{acronym-label="symb:auto:mf3e806ea" acronym-form="singular+short"}, оставляя непокрытой краевую прогрессию [symb:auto:m1c59d38d]{acronym-label="symb:auto:m1c59d38d" acronym-form="singular+short"} ([symb:auto:m0e97553c]{acronym-label="symb:auto:m0e97553c" acronym-form="singular+short"}), чей 2-адический предел [symb:auto:m3e727055]{acronym-label="symb:auto:m3e727055" acronym-form="singular+short"} является единственной неподвижной точкой восходящего винта [symb:auto:m7631d67f]{acronym-label="symb:auto:m7631d67f" acronym-form="singular+short"} (строго вне натуральных чисел [symb:auto:m6211029b]{acronym-label="symb:auto:m6211029b" acronym-form="singular+short"}: [symb:auto:m33c34a1c]{acronym-label="symb:auto:m33c34a1c" acronym-form="singular+short"}). Напротив, каждое нечётное натуральное число [symb:auto:m920e7e9c]{acronym-label="symb:auto:m920e7e9c" acronym-form="singular+short"} имеет конечный 2-адический показатель [symb:auto:m292c7403]{acronym-label="symb:auto:m292c7403" acronym-form="singular+short"} ([symb:auto:m05428234]{acronym-label="symb:auto:m05428234" acronym-form="singular+short"}) и захватывается [symb:auto:ma19a99d8]{acronym-label="symb:auto:ma19a99d8" acronym-form="singular+short"}-м винтом [symb:auto:m3451d474]{acronym-label="symb:auto:m3451d474" acronym-form="singular+short"} <strong>счётного</strong> разбиения [symb:auto:mcfbc2fdc]{acronym-label="symb:auto:mcfbc2fdc" acronym-form="singular+short"} ([symb:auto:m82933ce4]{acronym-label="symb:auto:m82933ce4" acronym-form="singular+short"}), удовлетворяя тождеству [symb:auto:maab54c6a]{acronym-label="symb:auto:maab54c6a" acronym-form="singular+short"} и критерию сжатия [symb:auto:m6df48898]{acronym-label="symb:auto:m6df48898" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Закон качелей нечётного ядра, замкнутое решение [symb:Mlayer]{acronym-label="symb:Mlayer" acronym-form="singular+short"}-шаговой рекурсии ядер и сохранение двойного ядрового сноса [symb:auto:m58ffb20d]{acronym-label="symb:auto:m58ffb20d" acronym-form="singular+short"}:</strong> в рекурсии нечётных ядер [symb:auto:m95f38600]{acronym-label="symb:auto:m95f38600" acronym-form="singular+short"} ([symb:auto:mddf72553]{acronym-label="symb:auto:mddf72553" acronym-form="singular+short"}) при [symb:auto:m38c88db6]{acronym-label="symb:auto:m38c88db6" acronym-form="singular+short"} всегда [symb:auto:ma023101a]{acronym-label="symb:auto:ma023101a" acronym-form="singular+short"} ([symb:auto:m78365305]{acronym-label="symb:auto:m78365305" acronym-form="singular+short"} для нечётных ядер), тогда как [symb:auto:mcea8996b]{acronym-label="symb:auto:mcea8996b" acronym-form="singular+short"}. Вычитание из множителя верхней огибающей [symb:auto:m0eef5afc]{acronym-label="symb:auto:m0eef5afc" acronym-form="singular+short"} даёт неотрицательное двойственное тождество шага [symb:auto:m2632fbb5]{acronym-label="symb:auto:m2632fbb5" acronym-form="singular+short"} с балансом множителей [symb:auto:mb1dee50b]{acronym-label="symb:auto:mb1dee50b" acronym-form="singular+short"}. Замкнутое решение обеих рекурсий на горизонте [symb:Mlayer]{acronym-label="symb:Mlayer" acronym-form="singular+short"} макро-ступеней ([symb:auto:mf3e5b5fd]{acronym-label="symb:auto:mf3e5b5fd" acronym-form="singular+short"} и [symb:auto:m02cadb5d]{acronym-label="symb:auto:m02cadb5d" acronym-form="singular+short"}, где [symb:auto:mbbdbcdd5]{acronym-label="symb:auto:mbbdbcdd5" acronym-form="singular+short"} и [symb:auto:m6582dc8b]{acronym-label="symb:auto:m6582dc8b" acronym-form="singular+short"}) исключает [symb:auto:me2a77352]{acronym-label="symb:auto:me2a77352" acronym-form="singular+short"} и сокращает [symb:auto:ma0de987c]{acronym-label="symb:auto:ma0de987c" acronym-form="singular+short"} из уравнения спуска Ферма:</p>
+<div class="arithmatex">\[
+\mathcal{D}_{\mathrm{core}}^{(M)} + \mathcal{E}_{\mathrm{core}}^{(M)} \;\equiv\; \bigl(U_M - 3^{B_M}\bigr) q_0, \qquad
+ 2^{A_M - R_0}(n_0 - n_M) \;\equiv\; \bigl(2^{A_M} - 3^{B_M}\bigr) q_0 - \mathcal{D}_{\mathrm{core}}^{(M)} \;\equiv\; \bigl(2^{A_M} - U_M\bigr) q_0 + \mathcal{E}_{\mathrm{core}}^{(M)},
+\]</div>
+<p>откуда чисто мультипликативное условие [symb:auto:m00b32f2c]{acronym-label="symb:auto:m00b32f2c" acronym-form="singular+short"} безусловно влечёт [symb:auto:m41c773a9]{acronym-label="symb:auto:m41c773a9" acronym-form="singular+short"} и [symb:auto:mee49543b]{acronym-label="symb:auto:mee49543b" acronym-form="singular+short"} при всех [symb:auto:mcf0b94a6]{acronym-label="symb:auto:mcf0b94a6" acronym-form="singular+short"}. В частности, на любом замкнутом цикле [symb:auto:mdf28b578]{acronym-label="symb:auto:mdf28b578" acronym-form="singular+short"} ([symb:auto:med6b7ad0]{acronym-label="symb:auto:med6b7ad0" acronym-form="singular+short"}) равенства [symb:auto:m792771ca]{acronym-label="symb:auto:m792771ca" acronym-form="singular+short"} и [symb:auto:m3b8d4373]{acronym-label="symb:auto:m3b8d4373" acronym-form="singular+short"} исключают [symb:auto:m6e0974cf]{acronym-label="symb:auto:m6e0974cf" acronym-form="singular+short"} через пропорцию [symb:auto:m591e7970]{acronym-label="symb:auto:m591e7970" acronym-form="singular+short"} и запирают показатели цикла в мультипликативную щель [symb:auto:ma400b023]{acronym-label="symb:auto:ma400b023" acronym-form="singular+short"}, причём [symb:auto:m309d25f8]{acronym-label="symb:auto:m309d25f8" acronym-form="singular+short"} ([symb:auto:m1df5ff10]{acronym-label="symb:auto:m1df5ff10" acronym-form="singular+short"}, стационарный корень [symb:auto:med6e42d8]{acronym-label="symb:auto:med6e42d8" acronym-form="singular+short"});</p>
+</li>
+<li>
+<p><strong>Конструктивная глобальная сходимость при покрытии счётным семейством сжимающих многовинтовых каскадов (<code>0 Classical.choice</code>):</strong> если счётное семейство многовинтовых каскадов [symb:auto:m85d0474e]{acronym-label="symb:auto:m85d0474e" acronym-form="singular+short"} покрывает [symb:auto:m30d562f3]{acronym-label="symb:auto:m30d562f3" acronym-form="singular+short"}, сопоставляя каждому [symb:auto:mf9291d0f]{acronym-label="symb:auto:mf9291d0f" acronym-form="singular+short"} конечное сжимающее слово [symb:auto:m5eace9a1]{acronym-label="symb:auto:m5eace9a1" acronym-form="singular+short"} длины [symb:auto:md8b06d99]{acronym-label="symb:auto:md8b06d99" acronym-form="singular+short"} ([symb:auto:me050e636]{acronym-label="symb:auto:me050e636" acronym-form="singular+short"} при [symb:auto:m0a4171b4]{acronym-label="symb:auto:m0a4171b4" acronym-form="singular+short"}), то конструктивная индукция Ферма гарантирует [symb:auto:m620678e2]{acronym-label="symb:auto:m620678e2" acronym-form="singular+short"}.</p>
+</li>
+</ol>
+</div>
+<p><a id="thm:binary-gear-word-extremal-envelope"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 14 (Экстремальная двусторонняя вилка остатка винта [symb:auto:m1b1adcb2]{acronym-label='symb:auto:m1b1adcb2' acronym-form='singular+short'} на)</p>
+<p>Пусть [symb:auto:m79e865af]{acronym-label="symb:auto:m79e865af" acronym-form="singular+short"} сопоставляет каждому бинарному слову шестерён [symb:auto:m317c6125]{acronym-label="symb:auto:m317c6125" acronym-form="singular+short"} многовинтовой каскад, порождённый двумя элементарными шестернями [symb:auto:mcda3a90f]{acronym-label="symb:auto:mcda3a90f" acronym-form="singular+short"} и [symb:auto:mb512dd78]{acronym-label="symb:auto:mb512dd78" acronym-form="singular+short"}, с полным двоичным знаменателем [symb:auto:m8b48f089]{acronym-label="symb:auto:m8b48f089" acronym-form="singular+short"}, троичным числителем [symb:auto:m8a3596a3]{acronym-label="symb:auto:m8a3596a3" acronym-form="singular+short"}, остатком винта [symb:auto:m771815a8]{acronym-label="symb:auto:m771815a8" acronym-form="singular+short"}, двоичным весом нечётных шестерён [symb:auto:m8f904ce1]{acronym-label="symb:auto:m8f904ce1" acronym-form="singular+short"} (<code>collatzWordPOdd</code>) и двоичным весом чётных шестерён [symb:auto:mb0a2588d]{acronym-label="symb:auto:mb0a2588d" acronym-form="singular+short"} (<code>collatzWordPEven</code>). Тогда для любого слова [symb:auto:m317c6125]{acronym-label="symb:auto:m317c6125" acronym-form="singular+short"} и любого [symb:auto:mafcc654d]{acronym-label="symb:auto:mafcc654d" acronym-form="singular+short"}:</p>
+<ol>
+<li>
+<p><strong>Моноидальная факторизация и монотонность:</strong> [symb:auto:m0581e8d8]{acronym-label="symb:auto:m0581e8d8" acronym-form="singular+short"}, [symb:auto:m2c116a88]{acronym-label="symb:auto:m2c116a88" acronym-form="singular+short"}, [symb:auto:m84007a36]{acronym-label="symb:auto:m84007a36" acronym-form="singular+short"}, [symb:auto:m2d747727]{acronym-label="symb:auto:m2d747727" acronym-form="singular+short"}, [symb:auto:m04c13b5d]{acronym-label="symb:auto:m04c13b5d" acronym-form="singular+short"}, [symb:auto:m9ea4b13e]{acronym-label="symb:auto:m9ea4b13e" acronym-form="singular+short"} и [symb:auto:m66421ac2]{acronym-label="symb:auto:m66421ac2" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Экстремальная двусторонняя вилка остатка [symb:auto:mb34a724f]{acronym-label="symb:auto:mb34a724f" acronym-form="singular+short"} независимо от внутренней перестановки шестерён:</strong> независимо от порядка следования нечётных и чётных шестерён внутри слова [symb:auto:maff024fe]{acronym-label="symb:auto:maff024fe" acronym-form="singular+short"},</p>
+<p><a id="eq:binary-gear-word-extremal-bracket"></a></p>
+<div class="arithmatex">\[
+Q_w - P_{\mathrm{odd}}(w) \;\le\; R_w \;\le\; P_{\mathrm{even}}(w)\,\bigl(Q_w - P_{\mathrm{odd}}(w)\bigr) \;=\; P_{\mathrm{even}}(w)\,Q_w - P_w; \tag{10}
+\]</div>
+</li>
+<li>
+<p><strong>Сжатие любого замкнутого цикла без зависимости от перестановки шестерён:</strong> на любом замкнутом цикле [symb:auto:m2888fb5d]{acronym-label="symb:auto:m2888fb5d" acronym-form="singular+short"}:</p>
+<p><a id="eq:binary-gear-word-cycle-squeeze"></a></p>
+<div class="arithmatex">\[
+Q_w\,(n_0 + 1) \;\le\; P_w\,n_0 + P_{\mathrm{odd}}(w), \qquad
+ P_w\,(n_0 + 1) \;\le\; Q_w\,\bigl(n_0 + P_{\mathrm{even}}(w)\bigr), \tag{11}
+\]</div>
+<p>а в центрированной координате [symb:auto:me6664c17]{acronym-label="symb:auto:me6664c17" acronym-form="singular+short"}:</p>
+<div class="arithmatex">\[
+P_w + Q_w - 2 P_{\mathrm{odd}}(w) \;\le\; (P_w - Q_w)\,(2 n_0 + 1) \;\le\; \bigl(2 P_{\mathrm{even}}(w) - 1\bigr)\,Q_w - P_w.
+\]</div>
+<p>Если слово [symb:auto:maff024fe]{acronym-label="symb:auto:maff024fe" acronym-form="singular+short"} содержит хотя бы одну нечётную шестерню ([symb:auto:m5f825f1a]{acronym-label="symb:auto:m5f825f1a" acronym-form="singular+short"}) и [symb:auto:m992c298f]{acronym-label="symb:auto:m992c298f" acronym-form="singular+short"}, то [symb:auto:md2116dea]{acronym-label="symb:auto:md2116dea" acronym-form="singular+short"} и [symb:auto:m2a1de194]{acronym-label="symb:auto:m2a1de194" acronym-form="singular+short"} ([symb:auto:m2bbec779]{acronym-label="symb:auto:m2bbec779" acronym-form="singular+short"}); при [symb:auto:me7fc7123]{acronym-label="symb:auto:me7fc7123" acronym-form="singular+short"} ([symb:auto:ma54ad007]{acronym-label="symb:auto:ma54ad007" acronym-form="singular+short"}) единственным нечётным началом цикла ([symb:auto:mc1244858]{acronym-label="symb:auto:mc1244858" acronym-form="singular+short"}) является [symb:auto:med6e42d8]{acronym-label="symb:auto:med6e42d8" acronym-form="singular+short"}.</p>
+</li>
+</ol>
+</div>
+<p><a id="thm:countable-core-stage-monoid"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Теорема 15 (Счётный моноид макро-ступеней нечётных ядер)</p>
+<p>Для любых списков макро-ступеней нечётных ядер [symb:auto:m7ca525be]{acronym-label="symb:auto:m7ca525be" acronym-form="singular+short"} с двоичным шагом [symb:auto:ma2b55279]{acronym-label="symb:auto:ma2b55279" acronym-form="singular+short"}, троичным шагом [symb:auto:mb541bbbf]{acronym-label="symb:auto:mb541bbbf" acronym-form="singular+short"}, верхней огибающей [symb:auto:m267675a4]{acronym-label="symb:auto:m267675a4" acronym-form="singular+short"}, прямым сносом ядер [symb:auto:m8fe04841]{acronym-label="symb:auto:m8fe04841" acronym-form="singular+short"} и траекторией [symb:auto:m8a3a6165]{acronym-label="symb:auto:m8a3a6165" acronym-form="singular+short"} с двойственным дефектом верхней огибающей [symb:auto:m61bee787]{acronym-label="symb:auto:m61bee787" acronym-form="singular+short"}:</p>
+<ol>
+<li>
+<p><strong>Моноидный гомоморфизм:</strong> [symb:auto:maabe9d63]{acronym-label="symb:auto:maabe9d63" acronym-form="singular+short"} и [symb:auto:m0c064812]{acronym-label="symb:auto:m0c064812" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Сохранение двойного ядрового сноса и критерий спуска Ферма на произвольном горизонте [symb:L]{acronym-label="symb:L" acronym-form="singular+short"}:</strong> [symb:auto:m0ef459bb]{acronym-label="symb:auto:m0ef459bb" acronym-form="singular+short"} и [symb:auto:m66ddd1c5]{acronym-label="symb:auto:m66ddd1c5" acronym-form="singular+short"}, откуда при [symb:auto:m34279fe0]{acronym-label="symb:auto:m34279fe0" acronym-form="singular+short"} выполнены [symb:auto:md0cdaced]{acronym-label="symb:auto:md0cdaced" acronym-form="singular+short"} и [symb:auto:ma33815af]{acronym-label="symb:auto:ma33815af" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Мультипликативная щель показателей на любом замкнутом цикле ядер ([symb:auto:m15e0bf10]{acronym-label="symb:auto:m15e0bf10" acronym-form="singular+short"}):</strong> на любом замкнутом цикле [symb:auto:m15e0bf10]{acronym-label="symb:auto:m15e0bf10" acronym-form="singular+short"} выполнены [symb:auto:mff9a5a4f]{acronym-label="symb:auto:mff9a5a4f" acronym-form="singular+short"}, [symb:auto:m241f2644]{acronym-label="symb:auto:m241f2644" acronym-form="singular+short"} и [symb:auto:m7d10d43a]{acronym-label="symb:auto:m7d10d43a" acronym-form="singular+short"}; при [symb:auto:mc822b0c7]{acronym-label="symb:auto:mc822b0c7" acronym-form="singular+short"} множители цикла зажаты в щели [symb:auto:ma108aabf]{acronym-label="symb:auto:ma108aabf" acronym-form="singular+short"}, причём [symb:auto:m9787149c]{acronym-label="symb:auto:m9787149c" acronym-form="singular+short"};</p>
+</li>
+<li>
+<p><strong>Зеркальное отражение граничных неподвижных точек [symb:auto:m38920e4c]{acronym-label="symb:auto:m38920e4c" acronym-form="singular+short"}, отношение максимума к минимуму в цикле [symb:auto:m09f79221]{acronym-label="symb:auto:m09f79221" acronym-form="singular+short"}, порог спуска при больших [symb:auto:m6563c0d3]{acronym-label="symb:auto:m6563c0d3" acronym-form="singular+short"} и [symb:auto:ma7b646a4]{acronym-label="symb:auto:ma7b646a4" acronym-form="singular+short"}-схлопывание огибающей (<code>thm33</code>):</strong> левый край вилки [symb:auto:m4770ed5e]{acronym-label="symb:auto:m4770ed5e" acronym-form="singular+short"} ([symb:auto:me4a3bfb7]{acronym-label="symb:auto:me4a3bfb7" acronym-form="singular+short"}) имеет единственную неподвижную точку [symb:auto:m3c0c767e]{acronym-label="symb:auto:m3c0c767e" acronym-form="singular+short"}, чисто чётный край ([symb:auto:mc16a6049]{acronym-label="symb:auto:mc16a6049" acronym-form="singular+short"}) имеет единственную неподвижную точку [symb:auto:mb12db058]{acronym-label="symb:auto:mb12db058" acronym-form="singular+short"}, а отражение [symb:auto:m3c0c767e]{acronym-label="symb:auto:m3c0c767e" acronym-form="singular+short"} относительно [symb:auto:mb12db058]{acronym-label="symb:auto:mb12db058" acronym-form="singular+short"} даёт [symb:auto:mcf84844f]{acronym-label="symb:auto:mcf84844f" acronym-form="singular+short"}; для любых двух вершин цикла [symb:auto:m92e1bf11]{acronym-label="symb:auto:m92e1bf11" acronym-form="singular+short"} с общими [symb:auto:m6d1add5f]{acronym-label="symb:auto:m6d1add5f" acronym-form="singular+short"} выполнены [symb:auto:m748f6656]{acronym-label="symb:auto:m748f6656" acronym-form="singular+short"} и [symb:auto:me0d56c8d]{acronym-label="symb:auto:me0d56c8d" acronym-form="singular+short"}; для любой траектории при [symb:auto:mcf847a12]{acronym-label="symb:auto:mcf847a12" acronym-form="singular+short"} выполнено [symb:auto:ma07ec537]{acronym-label="symb:auto:ma07ec537" acronym-form="singular+short"}; на любом шаге ядра [symb:auto:m61a4cc6b]{acronym-label="symb:auto:m61a4cc6b" acronym-form="singular+short"} при [symb:auto:m14e00906]{acronym-label="symb:auto:m14e00906" acronym-form="singular+short"} ([symb:auto:m09251ae6]{acronym-label="symb:auto:m09251ae6" acronym-form="singular+short"}) выполнено [symb:auto:m215e6a91]{acronym-label="symb:auto:m215e6a91" acronym-form="singular+short"} (с равенством нулю [symb:auto:mcd173248]{acronym-label="symb:auto:mcd173248" acronym-form="singular+short"});</p>
+</li>
+<li>
+<p><strong>Орбитальная производная циклического сдвига, автоматическое согласование чётности, двусторонний сэндвич экстремумов [symb:auto:md5e6ab07]{acronym-label="symb:auto:md5e6ab07" acronym-form="singular+short"} и исключение резонансной щели [symb:auto:m41c075aa]{acronym-label="symb:auto:m41c075aa" acronym-form="singular+short"} (<code>thm37</code>):</strong> для любого слова [symb:auto:m5499230e]{acronym-label="symb:auto:m5499230e" acronym-form="singular+short"} выполнены [symb:auto:mdc0a4148]{acronym-label="symb:auto:mdc0a4148" acronym-form="singular+short"} (чётно) и [symb:auto:m55adeed5]{acronym-label="symb:auto:m55adeed5" acronym-form="singular+short"} ([symb:auto:m571b9c5b]{acronym-label="symb:auto:m571b9c5b" acronym-form="singular+short"} нечётно), так что делимость [symb:auto:ma1d084b0]{acronym-label="symb:auto:ma1d084b0" acronym-form="singular+short"} распространяется вдоль всех циклических сдвигов с автоматическим совпадением чётности; на каждом шаге ядра при [symb:auto:m8de991b8]{acronym-label="symb:auto:m8de991b8" acronym-form="singular+short"} одновременно выполняются [symb:auto:m215e6a91]{acronym-label="symb:auto:m215e6a91" acronym-form="singular+short"} и [symb:auto:ma42bad92]{acronym-label="symb:auto:ma42bad92" acronym-form="singular+short"} (в сумме [symb:auto:m16cf832a]{acronym-label="symb:auto:m16cf832a" acronym-form="singular+short"}); а в минимуме цикла [symb:auto:m5d36bc92]{acronym-label="symb:auto:m5d36bc92" acronym-form="singular+short"} нижняя граница [symb:auto:m096c3987]{acronym-label="symb:auto:m096c3987" acronym-form="singular+short"} исключает [symb:auto:m41c075aa]{acronym-label="symb:auto:m41c075aa" acronym-form="singular+short"} вместе с любой верхней мультипликативной границей [symb:auto:m29a4844e]{acronym-label="symb:auto:m29a4844e" acronym-form="singular+short"}, давая [symb:auto:ma931dd73]{acronym-label="symb:auto:ma931dd73" acronym-form="singular+short"}.</p>
+</li>
+</ol>
+</div>
+<h2 id="lean-4">Формальная верификация в Lean 4<a class="headerlink" href="#lean-4" title="Permanent link">&para;</a></h2>
+<p>Теоремы <a href="#thm:two-arc-wronskian">Теорема 1</a>--<a href="#thm:countable-core-stage-monoid">Теорема 15</a> (<code>thm18</code>--<code>thm29</code>, и ) формально верифицированы в автономном модуле в репозитории <a href="https://github.com/AI-Guiders/scientific-papers">https://github.com/AI-Guiders/scientific-papers</a> (<code>0 sorryAx</code>, <code>0 Classical.choice</code>).</p>
+<h3 id="references">Литература / References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h3>
+<ol>
+<li>А. И. Мальцев, <em>Алгебраические системы</em>, М.: Наука, 1970 (англ. пер.: Springer-Verlag, 1973).</li>
+<li>Д. А. Каратаев, «Ротаторное исчисление на кубооктаэдре: дискретная экспонента Эйлера на [symb:Z512]{acronym-label="symb:Z512" acronym-form="singular+short"}, универсальный константный вронскиан и замкнутые квадратуры на кубооктаэдре [symb:O2_3]{acronym-label="symb:O2_3" acronym-form="singular+short"} в Lean 4», <a href="https://github.com/AI-Guiders/scientific-papers">https://github.com/AI-Guiders/scientific-papers</a>, 2026.</li>
+<li>J. C. Lagarias (ed.), <em>The Ultimate Challenge: The [symb:auto:mf96af9d5]{acronym-label="symb:auto:mf96af9d5" acronym-form="singular+short"} Problem</em>, American Mathematical Society, Providence, RI, 2010.</li>
+<li>L. de Moura and S. Ullrich, "The Lean 4 theorem prover and programming language," in <em>CADE 28</em>, LNCS vol. 12699, Springer, 2021, pp. 625--635.</li>
+</ol>
+<p>[^1]: AI-Guiders Research (<a href="https://github.com/AI-Guiders">https://github.com/AI-Guiders</a>). Формальная верификация в Lean 4 и аналитическая разработка выполнены при участии ИИ-партнёра <em>Луч</em> (<em>Luch</em>, AI-Guiders).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  К началу
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

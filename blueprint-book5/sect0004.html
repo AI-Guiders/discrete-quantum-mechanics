@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Биекция полярных и декартовых координат и гиперболическая параметризация</title>
+<link rel="next" href="sect0005.html" title="Квадратичные суммы Гаусса на кольце Z4Q и интегралы Френеля на полях R и C" />
+<link rel="prev" href="sect0003.html" title="Башня производных частного, многомерная кубатура Симпсона и когомологии деРама" />
+<link rel="up" href="ch-math-rotator-calculus.html" title="Дискретный ротатор на Z4Q, матричная алгебра над Q(i,d-1) и анализ без делений" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга V. Математика проективного многообразия (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\)</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-math-rotator-calculus.html"><span class="toc_ref">2</span> <span class="toc_entry">Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Биекция полярных и декартовых координат и гиперболическая параметризация</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-pade-sl2-towers.html"><span class="toc_ref">3</span> <span class="toc_entry">Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Матричное представление ступеней, изотропный конус и жордановы матрицы в \(\mathrm{SL}_2(\mathbb {Z})\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-planetary-differentials.html"><span class="toc_ref">4</span> <span class="toc_entry">Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0007.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Ортогональный репер дифференциала \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и теорема Мейсона–Стотерса</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-multiscrew-and-holonomy.html"><span class="toc_ref">5</span> <span class="toc_entry">Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0008.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000005">2.3 Биекция полярных и декартовых координат и гиперболическая параметризация</h1>
+<p>В естественных полярных координатах на кольце&#160;\(\mathbb {Z}_{4Q}\) переход к декартову вектору и обратное восстановление полярного радиуса и угла, а также гиперболические функции и их обращение выполняются в целых числах без бесконечных рядов, квадратных корней и логарифмов. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:math-inverse-trig-hyperbolic">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.3</span>
+    <span class="theorem_thmtitle">Целочисленная биекция полярных и декартовых координат и обращение гиперболических функций</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0004.html#thm:math-inverse-trig-hyperbolic">#</a>
+    
+    <a class="icon proof" href="sect0004.html#a0000000029"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0002.html#thm:math-wronskian-weierstrass-quadratures">Теорема 2.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean#L103" class="lean_decl">minkowski_hyperbola_poly_identity</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean#L143" class="lean_decl">exact_inverse_trig_and_rootfree_hyperbolic_calculus</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для любого положительного четверть-периода&#160;\(Q_\square \), произвольного положительного полярного радиуса, полярного угла на кольце&#160;\(\mathbb {Z}_{4Q}\) и целочисленных координат светового конуса выполняются следующие безусловные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Точная целочисленная биекция полярных и декартовых координат без корней и рядов:</b> для декартова вектора на алмазе нормы&#160;\(L^1\): </p>
+<div class="displaymath" id="a0000000030">
+  \[  \mathbf{x} \; =\;  (X, Y)^{\mathsf{T}} \; =\;  M\, \mathbf{u}_Q(\varphi ), \qquad \| \mathbf{x}\| _1 \; =\;  |X| + |Y| \; =\;  M\, Q,  \]
+</div>
+<p> полярный радиус и полярный угол в первом квадранте восстанавливаются с нулевой погрешностью: </p>
+<div class="equation" id="eq:math-atan-acot-l1">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-atan-acot-l1} M \; =\;  \frac{\| \mathbf{x}\| _1}{Q}, \qquad \operatorname {atan}_{L^1}(Y, X) \; :=\;  \frac{Q\, Y}{\| \mathbf{x}\| _1} \; \equiv \;  \varphi , \qquad \operatorname {acot}_{L^1}(X, Y) \; :=\;  \frac{Q\, X}{\| \mathbf{x}\| _1} \; \equiv \;  Q - \varphi . \end{equation}
+  </div>
+  <span class="equation_label">2.11</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Проективная гиперболическая тройка и инвариант светового конуса:</b> перестановка горизонтального катета и гипотенузы в параметризации Вейерштрасса определяет целочисленные гиперболический косинус, гиперболический синус и гиперболический знаменатель: </p>
+<div class="equation" id="eq:math-gudermann-hyperbolic-triple">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-gudermann-hyperbolic-triple} \mathcal{Ch}_Q(\varphi ) \; :=\;  \mathcal{C}_Q(\varphi )^2 + \mathcal{S}_Q(\varphi )^2, \qquad \mathcal{Sh}_Q(\varphi ) \; :=\;  2\, \mathcal{C}_Q(\varphi )\, \mathcal{S}_Q(\varphi ), \qquad D_{\mathrm{hyp}}(\varphi ) \; :=\;  \mathcal{C}_Q(\varphi )^2 - \mathcal{S}_Q(\varphi )^2, \end{equation}
+  </div>
+  <span class="equation_label">2.12</span>
+</p>
+</div>
+<p> которые тождественно лежат на инвариантной гиперболе Минковского и сохраняют сумму светового конуса по всему кольцу&#160;\(\mathbb {Z}_{4Q}\): </p>
+<div class="equation" id="eq:math-minkowski-hyperbola-id">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-minkowski-hyperbola-id} \mathcal{Ch}_Q(\varphi )^2 - \mathcal{Sh}_Q(\varphi )^2 \equiv D_{\mathrm{hyp}}(\varphi )^2, \end{equation}
+  </div>
+  <span class="equation_label">2.13</span>
+</p>
+</div>
+<div class="equation" id="eq:math-hyperbolic-lightcone-const">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-hyperbolic-lightcone-const} \mathcal{Ch}_Q(\varphi ) + \bigl|\mathcal{Sh}_Q(\varphi )\bigr| \equiv \bigl(|\mathcal{C}_Q(\varphi )| + |\mathcal{S}_Q(\varphi )|\bigr)^2 \; \equiv \;  Q^2. \end{equation}
+  </div>
+  <span class="equation_label">2.14</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Обращение гиперболических функций без корней и без логарифмов:</b> в силу точной полиномиальной факторизации: </p>
+<div class="equation" id="eq:math-invhyp-factorization">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-invhyp-factorization} \mathcal{Ch}_Q(\varphi ) + \mathcal{Sh}_Q(\varphi ) - D_{\mathrm{hyp}}(\varphi ) \; \equiv \;  2\, \mathcal{S}_Q(\varphi )\, \bigl(\mathcal{C}_Q(\varphi ) + \mathcal{S}_Q(\varphi )\bigr), \end{equation}
+  </div>
+  <span class="equation_label">2.15</span>
+</p>
+</div>
+<p> в первом квадранте оператор обратного гиперболического синуса восстанавливает точный фазовый угол одним делением на удвоенный четверть-период&#160;\(Q_\square \) без извлечения корней и без логарифмов: </p>
+<div class="equation" id="eq:math-invhyp-exact">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-invhyp-exact} \operatorname {invHyp}_Q\bigl(\mathcal{Ch}_Q(\varphi ),\,  \mathcal{Sh}_Q(\varphi ),\,  D_{\mathrm{hyp}}(\varphi )\bigr) \; :=\;  \frac{\mathcal{Ch}_Q(\varphi ) + \mathcal{Sh}_Q(\varphi ) - D_{\mathrm{hyp}}(\varphi )}{2\, Q} \; \equiv \;  \varphi , \end{equation}
+  </div>
+  <span class="equation_label">2.16</span>
+</p>
+</div>
+<p> а проективные гиперболический тангенс и котангенс на координатах светового конуса обращаются линейным преобразованием Кэли: </p>
+<div class="displaymath" id="a0000000031">
+  \[  \tanh _{\mathrm{Cayley}}(U, V) \; =\;  (U - V: U + V) \quad \Longleftrightarrow \quad \operatorname {atanh}_{\mathrm{Cayley}}(S_h, C_h) \; =\;  (C_h + S_h,\  C_h - S_h) \; \equiv \;  (2U, 2V).  \]
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000029">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В пункте&#160;(1) подстановка координат первого квадранта в&#160;<a href="sect0004.html#eq:math-atan-acot-l1" class="eqref">2.11</a> сокращает радиус и четверть-период. В пункте&#160;(2) раскрытие квадратов в&#160;<a href="sect0004.html#eq:math-gudermann-hyperbolic-triple" class="eqref">2.12</a> даёт&#160;<a href="sect0004.html#eq:math-minkowski-hyperbola-id" class="eqref">2.13</a>–<a href="sect0004.html#eq:math-hyperbolic-lightcone-const" class="eqref">2.14</a>. В пункте&#160;(3) сложение квадратов в&#160;<a href="sect0004.html#eq:math-invhyp-factorization" class="eqref">2.15</a> выносит сумму проекций (равную четверть-периоду&#160;\(Q_\square \)), что после деления на удвоенный четверть-период доказывает&#160;<a href="sect0004.html#eq:math-invhyp-exact" class="eqref">2.16</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0003.html" title="Башня производных частного, многомерная кубатура Симпсона и когомологии де Рама"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-math-rotator-calculus.html" title="Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0005.html" title="Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</title>
+<link rel="next" href="sect0045.html" title="Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек" />
+<link rel="prev" href="sect0043.html" title="Булева полнота Поста на двух каналах Z512 и полиномиальная редукция 3-SAT" />
+<link rel="up" href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга I. Формальные основания ДКМ (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение и благодарности</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">Посвящение</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref"></span> <span class="toc_entry">Благодарности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет монографии и дедуктивное строение теории снизу вверх</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0005.html"><span class="toc_ref">1.1</span> <span class="toc_entry">Метод построения: восхождение снизу вверх без постулатов</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">1.2</span> <span class="toc_entry">Четыре методологические опоры монографии</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">1.3</span> <span class="toc_entry">Двусортное проективно-ретракционное соответствие носителей модели</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">1.4</span> <span class="toc_entry">Об истинной, наложенной и наведённой сложности</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-axioms.html"><span class="toc_ref">2</span> <span class="toc_entry">Вывод дискретной модели из неделимости элементарного объёма и уравнения Каталана</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0009.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Лестница масштабов естествознания и границы континуальной записи</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Отсутствие внешней памяти у природы и конечность регистра ячейки</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Вывод трёхмерности пространства, кольца \(\mathbb {Z}_{512}\) и кубооктаэдра \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Теоремы единственности кубооктаэдра \(O_2(3)\) и двухтактового шага Верле</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-seed-trajectory.html"><span class="toc_ref">3</span> <span class="toc_entry">Естественная система единиц, расщепление времени и полевой Гамильтониан</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0013.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Естественные координаты, расщепление времени и механическая лестница Ландау</span></a>
+ </li>
+<li class="">
+  <a href="sect0014.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Устройство фазового затвора и затравочное состояние \(\mathrm{IV}(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Разложение Хегора и структурные пороги трёхмерного носителя</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-world-lagrangian-hamiltonian.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Полевой Лагранжиан \(\mathcal{L}_{\mathrm{world}}\), Гамильтониан \(\mathcal{H}_{\mathrm{world}}\) и действие Верле</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">3.5</span> <span class="toc_entry">Структурный фактор кубооктаэдра в зоне Бриллюэна и закон дисперсии</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-rotator-calculus.html"><span class="toc_ref">4</span> <span class="toc_entry">Дискретное исчисление на фазовом кольце \(\mathbb {Z}_{512}\), когомологии де&#160;Рама и каскад сфер</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0017.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Дискретная экспонента Эйлера, условия Коши–Римана и постоянный вронскиан</span></a>
+ </li>
+<li class="">
+  <a href="sect0018.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Объём слоёв кубооктаэдра, интеграл Римана и формула Ньютона–Лейбница</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\), гипербола Минковского и кубатура Симпсона</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Сокращение масштаба этажа \(K\) и размерность Хаусдорфа \(D_H\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0021.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Матричный комплекс когомологий де&#160;Рама и квантование потока Черна</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Четырёхканальный нильпотентный каскад координационных сфер кубооктаэдра</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-particles.html"><span class="toc_ref">5</span> <span class="toc_entry">Причинное ядро \(\mathcal{C}_{13}\), постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр элементарных частиц</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0023.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Кликовый комплекс \(\mathcal{C}_{13}\), алгебра Ли \(\mathfrak {u}(1)\oplus \mathfrak {su}(2)\oplus \mathfrak {su}(3)\) и вывод постоянной тонкой структуры \(\alpha _{\mathrm{fs}}\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0024.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Пятнадцатиступенчатая лестница пространственных масштабов и иерархия масс</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Тринадцатиузловой ротор электрона и вихревой атлас элементарных частиц</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-chemistry-nuclear.html"><span class="toc_ref">6</span> <span class="toc_entry">Ядерные и атомные оболочки кубооктаэдра, периодическая система и природа химической связи</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0026.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Периодическая система до восьмого периода, магические числа и графовый оператор Дирака</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Поузловое экранирование первых периодов и линейный закон ковалентных радиусов</span></a>
+ </li>
+<li class="">
+  <a href="sect0028.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Седло химической связи на четверть-периоде \(Q_\square \), закон Гесса и катализ</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">6.4</span> <span class="toc_entry">Когерентное снижение барьера во втором квадранте и фазовый храповик</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Водородная связь, молекулярная биофизика, цифровая геометрия ДНК и морфогенез</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0030.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Делитель водородной связи \(N_{\mathrm{HB}}(3)\), фазовые переходы воды и фотонные окна биосферы</span></a>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Геометрия двойной спирали ДНК, штрихкод большой бороздки и симметрия Румера</span></a>
+ </li>
+<li class="">
+  <a href="sect0032.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Ко-трансляционная укладка белка за линейное время и обратный компилятор ДНК</span></a>
+ </li>
+<li class="">
+  <a href="sect0033.html"><span class="toc_ref">7.4</span> <span class="toc_entry">Топологические фазы морфогенеза, кортикальная колонка и кадр восприятия наблюдателя</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-qm-maxwell.html"><span class="toc_ref">8</span> <span class="toc_entry">Макроскопическое приборное усреднение \(\mathcal{B}_N\), квантовая механика, электродинамика и сплошные среды</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0034.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Корпускулярно-волновой дуализм из деления с остатком и вывод правила Борна</span></a>
+ </li>
+<li class="">
+  <a href="sect0035.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Порог дискретности \(\Delta \varphi _{\mathrm{disc}}\), мёртвая зона затвора и операторный аппарат НКМ</span></a>
+ </li>
+<li class="">
+  <a href="sect0036.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Оператор биномиального усреднения \(\mathcal{B}_N\), уравнения Шрёдингера, Маделунга и Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0037.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Четыре уровня классов информационной эквивалентности и программа Г.&#160;’т&#160;Хоофта</span></a>
+ </li>
+<li class="">
+  <a href="sect0038.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Сокращение фазового ключа Вернама в корреляциях Белла и фазовая эстафета тока</span></a>
+ </li>
+<li class="">
+  <a href="sec-mono-mechanics-elasticity-fatigue.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Четыре режима упругости на фазовом кольце и предел усталостной выносливости металлов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-mono-sm-gravity.html"><span class="toc_ref">9</span> <span class="toc_entry">Планетогенез, рефракционная гравитация, вакуумный ореол голономии и космология двух времён</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0039.html"><span class="toc_ref">9.1</span> <span class="toc_entry">Закон планетогенеза по шести зонам диска, фазовое геодинамо и тождества Безу</span></a>
+ </li>
+<li class="">
+  <a href="sect0040.html"><span class="toc_ref">9.2</span> <span class="toc_entry">Рефракционная гравитация без сингулярности, ряд сжатия и фазы нейтронных звёзд</span></a>
+ </li>
+<li class="">
+  <a href="sect0041.html"><span class="toc_ref">9.3</span> <span class="toc_entry">Тождество нулевого тёмного остатка и вакуумный ореол голономии 16 к 3</span></a>
+ </li>
+<li class="">
+  <a href="sect0042.html"><span class="toc_ref">9.4</span> <span class="toc_entry">Космология двух времён, кривизна горизонта и тепловые кванты реликтового фона</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="sec-mono-epistemological-closure.html"><span class="toc_ref">10</span> <span class="toc_entry">Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0043.html"><span class="toc_ref">10.1</span> <span class="toc_entry">Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0044.html"><span class="toc_ref">10.2</span> <span class="toc_entry">Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0045.html"><span class="toc_ref">10.3</span> <span class="toc_entry">Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек</span></a>
+ </li>
+<li class="">
+  <a href="sect0046.html"><span class="toc_ref">10.4</span> <span class="toc_entry">Бесфононный кремниевый гетеропереход, окно Френеля и радиационный экран</span></a>
+ </li>
+<li class="">
+  <a href="sect0047.html"><span class="toc_ref">10.5</span> <span class="toc_entry">Баллистический волновод Гейзенберга и четырёхканальная голономная томография</span></a>
+ </li>
+<li class="">
+  <a href="sect0048.html"><span class="toc_ref">10.6</span> <span class="toc_entry">Проективные башни А. И.&#160;Мальцева и аннигиляция ядра гомоморфизма \(\ker \pi \)</span></a>
+ </li>
+<li class="">
+  <a href="sect0049.html"><span class="toc_ref">10.7</span> <span class="toc_entry">Диагональная лемма Гёделя, теорема Тарского и необходимость лабораторного арбитража</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000045">10.2 Отличие от архитектуры фон&#160;Неймана и информационная односторонность макропроекции</h1>
+<p>В классической компьютерной архитектуре фон&#160;Неймана пассивная оперативная память и центральное арифметико-логическое устройство разделены узкой шиной пересылки данных, а физическое моделирование ведётся в неассоциативной арифметике с плавающей запятой (стандарт IEEE-754). Напротив, на дискретном носителе&#160;\(\mathcal{M}\) память и закон эволюции слиты в каждой элементарной ячейке (Таблица&#160;<a href="sect0044.html#tab:mono-von-neumann-vs-carrier">10.1</a>). </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-float-incompatibility">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">10.3</span>
+    <span class="theorem_thmtitle">Несовместимость арифметики с плавающей запятой с унитарностью и обратимостью носителя</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0044.html#thm:mono-float-incompatibility">#</a>
+    
+    <a class="icon proof" href="sect0044.html#a0000000324"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0043.html#thm:mono-post-3sat">Теорема 10.2</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>   Любая аппроксимация шага эволюции носителя&#160;\(\mathcal{M}\) в арифметике с плавающей запятой со схемой первого порядка по времени или с неконтролируемым усечением мантиссы нарушает фундаментальные инварианты динамики: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Дрейф нормы в схеме первого порядка:</b> при замене двухшаговой рекурсии Верле&#160;<a href="sect0012.html#eq:mono-verlet-law" class="eqref">2.43</a> одношаговой схемой Эйлера первого порядка квадрат евклидовой нормы вектора состояния на каждом такте умножается на сумму единицы и квадрата приращения фазы: </p>
+<div class="displaymath" id="a0000000325">
+  \[  \| Z^{(t+1)}\| _2^2 \; =\;  \bigl(1 + (\Delta \varphi )^2\bigr)\, \| Z^{(t)}\| _2^2 \; {\gt}\;  \| Z^{(t)}\| _2^2,  \]
+</div>
+<p> что вызывает экспоненциальный разгон нормы, а принудительная перенормировка делением с плавающей запятой безвозвратно стирает младшие биты мантиссы. </p>
+</li>
+  <li><p><b class="bfseries">Нарушение обратимости во времени из-за неассоциативности округления:</b> поскольку сложение чисел с плавающей запятой сопровождается сдвигом порядков и округлением мантиссы, композиция прямого и обратного шагов перестаёт быть тождественным отображением уже на первом такте, разрушая замкнутые фазовые орбиты и топологические инварианты вихрей. </p>
+</li>
+  <li><p><b class="bfseries">Уничтожение голономии при поклеточном обнулении фазы:</b> принудительная калибровка фазы отдельной ячейки в нуль перед записью в регистр стирает пространственную разность фаз на рёбрах кубооктаэдра&#160;\(O_2(3)\) и обращает вихревой поток Черна в тождественный нуль. </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000324">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Первое утверждение следует из теоремы Пифагора для ортогонального приращения первого порядка (и доказанной в Теореме&#160;<a href="sect0012.html#thm:mono-verlet-uniqueness">2.3</a> теоремы об отсутствии памяти у любой одношаговой схемы). Второе утверждение следует из того, что при сдвиге экспоненты с плавающей запятой младшие разряды слагаемого отбрасываются неинъективно, поэтому обратное вычитание не восстанавливает исходный битовый вектор. Третье утверждение следует из формулы кограницы градиента: обнуление узловых фаз обращает все рёберные разности и плакетные суммы в нуль. </p>
+
+  </div>
+</div>
+<div class="table"  id="tab:mono-von-neumann-vs-carrier">
+   <div class="centered"><figcaption>
+  <span class="caption_title">Table</span> 
+  <span class="caption_ref">10.1</span> 
+  <span class="caption_text">Сопоставление классической архитектуры фон&#160;Неймана с арифметикой плавающей запятой и целочисленного двухтактового регистра Верле на кубооктаэдре \(O_2(3)\).</span> 
+</figcaption>  <small class="footnotesize"><table class="tabular">
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Характеристика</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Архитектура фон&#160;Неймана (IEEE-754)</b> </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> <b class="bfseries">Двухтактовый регистр Верле на \(O_2(3)\)</b> </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Хранение и вычисление </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Разделены (память \(\leftrightarrow \) шина \(\leftrightarrow \) процессор) </p>
+
+    </td>
+    <td  style="border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Совмещены в каждой ячейке&#160;\(B_2(3)\) (72 бита) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Арифметика состояния </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Неассоциативная с плавающей запятой </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Точное кольцо вычетов&#160;\(\mathbb {Z}_{512}\) (\(9\) бит на канал) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Связность за один такт </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Произвольная адресация памяти с задержками шины </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Строго \(12\) диагональных рёбер кубооктаэдра&#160;\(O_2(3)\) </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p>Обратимость по времени </p>
+
+    </td>
+    <td  style="None" 
+        rowspan=""
+        colspan="">
+      <p> Необратима (стирание регистров, тепло Ландауэра) </p>
+
+    </td>
+    <td  style="text-align:left" 
+        rowspan=""
+        colspan="">
+      <p> Побитово биективна без стека истории </p>
+
+    </td>
+  </tr>
+  <tr>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p>Вычислительная сложность </p>
+
+    </td>
+    <td  style="border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> \(O(N^2\dots N^3)\) матриц / экспоненциальный перебор </p>
+
+    </td>
+    <td  style="text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px" 
+        rowspan=""
+        colspan="">
+      <p> Константное число операций на узел за такт </p>
+
+    </td>
+  </tr>
+</table> </small></div>
+</div>
+<p>Это структурное различие позволяет строго разделить прямую физическую динамику и обратную задачу восстановления микросостояния по макроскопическому наблюдению. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:mono-p-vs-one-way-projection">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">10.4</span>
+    <span class="theorem_thmtitle">Прямая динамика за линейное время и теоретико-информационная односторонность макропроекции</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0044.html#thm:mono-p-vs-one-way-projection">#</a>
+    
+    <a class="icon proof" href="sect0044.html#a0000000326"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0044.html#thm:mono-float-incompatibility">Теорема 10.3</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/RotatorQuadratureCarrier.lean#L370" class="lean_decl">internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    В двусортной системе носителей&#160;\(\mathcal{M}\) и&#160;\(\mathcal{T}\) прямая эволюция и обращение макропроекции принадлежат принципиально различным математическим классам: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Линейная сложность прямой и обратной динамики на полном регистре носителя&#160;\(\mathcal{M}\):</b> поскольку как прямой шаг эволюции Верле&#160;<a href="sect0012.html#eq:mono-verlet-law" class="eqref">2.43</a>, так и обратный шаг&#160;<a href="sect0012.html#eq:mono-verlet-reverse" class="eqref">2.44</a> на полном 72-битном двухтактовом регистре&#160;\(B_2(3)\) выполняются за фиксированное число локальных целочисленных операций по 12 соседям кубооктаэдра&#160;\(O_2(3)\), прямая физическая эволюция любой конечной области ячеек за&#160;\(N\) тактов (включая ко-трансляционную укладку полипептидной цепи по локальным тетраэдрическим пазам&#160;\(K_4\)) имеет линейную вычислительную сложность по числу ячеек области и числу тактов: </p>
+<div class="equation" id="eq:mono-linear-direct-dynamics">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-linear-direct-dynamics} T_{\mathrm{sim}}(V, N) \; =\;  O(V \cdot N). \end{equation}
+  </div>
+  <span class="equation_label">10.7</span>
+</p>
+</div>
+<p> Кажущаяся комбинаторная неразрешимость многочастичной динамики и фолдинга является артефактом континуального описания, подменяющего локальный пошаговый закон автомата глобальным перебором всех конечных конфигураций. </p>
+</li>
+  <li><p><b class="bfseries">Теоретико-информационная необратимость макропроекции на слое&#160;\(\mathcal{T}\):</b> при переходе от микросостояния на носителе&#160;\(\mathcal{M}\) к макроскопическому наблюдению на слое&#160;\(\mathcal{T}\) действуют три неинъективных фильтра: целочисленное деление на мантиссу&#160;\(K_P\) (64 состояния), обнуление подпорогового коридора мёртвой зоны&#160;\(\Delta \varphi _{\mathrm{disc}}\) (81 состояние от -40 до +40 шагов фазы) и биномиальное усреднение&#160;\(\mathcal{B}_N\) в кубе масштаба&#160;\(N\), а в булевом Канале&#160;2 — отбрасывание трёхзначного остатка&#160;<a href="sect0043.html#eq:mono-3sat-7t-branching" class="eqref">10.6</a>. Вследствие этого одному макросостоянию прибора отвечает экспоненциально вырожденный прообраз микросостояний: </p>
+<div class="equation" id="eq:mono-macro-preimage-degeneracy">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:mono-macro-preimage-degeneracy} \bigl|\mathcal{E}_{\mathrm{cell}}(3)\bigr| \; =\;  K_P(3)\cdot \bigl(2\, \Delta \varphi _{\mathrm{disc}}(3) - 1\bigr) \; =\;  64 \times 81 \; =\;  5\, 184 \; =\;  72^2, \qquad \bigl|\mathcal{B}_N^{-1}(Y)\bigr| \; \ge \;  5184^{N^3}. \end{equation}
+  </div>
+  <span class="equation_label">10.8</span>
+</p>
+</div>
+<p> Поскольку отброшенные биты микрофаз физически отсутствуют в макроскопическом выходе, задача однозначного обращения макропроекции без доступа к микрофазам окружения неразрешима теоретико-информационно (независимо от любых гипотез о совпадении или несовпадении классов алгоритмической сложности для биективных функций на внешних лентах Тьюринга). </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000326">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В первом утверждении на каждом такте в каждом узле вычисляются ровно 12 парных разностей фаз по рёбрам кубооктаэдра&#160;\(O_2(3)\), кусочно-линейные проекции&#160;\(\mathcal{C}_3\) и&#160;\(\mathcal{S}_3\), одно целочисленное деление в воротах и модульное сложение Верле&#160;<a href="sect0012.html#eq:mono-verlet-law" class="eqref">2.43</a>. Число элементарных операций на один узел за один такт является абсолютной константой, не зависящей от полного числа ячеек области и номера такта&#160;\(N\), откуда умножение на число узлов и число тактов даёт линейную оценку&#160;<a href="sect0044.html#eq:mono-linear-direct-dynamics" class="eqref">10.7</a>. </p>
+<p>Во втором утверждении внутри каждой ячейки при нулевом надпороговом выходе ворот прибор на слое&#160;\(\mathcal{T}\) не различает 64 значения младших бит мантиссы&#160;\(K_P\) и 81 значение подпорогового фазового сдвига в интервале от -40 до +40, что по правилу произведения даёт 5184 микросостояния на одну ячейку и степень этого числа по числу ячеек в объёме усреднения&#160;<a href="sect0044.html#eq:mono-macro-preimage-degeneracy" class="eqref">10.8</a>. Так как все эти прообразы имеют тождественно совпадающий образ на слое&#160;\(\mathcal{T}\), никакой алгоритм, получающий на вход только макроскопический образ, не может восстановить исходное микросостояние однозначно. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0043.html" title="Булева полнота Поста на двух каналах \(\mathbb {Z}_{512}\) и полиномиальная редукция 3-SAT"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="sec-mono-epistemological-closure.html" title="Булева полнота, барьеры внутренних вычислителей, башни Мальцева и теорема Тарского"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0045.html" title="Четыре барьера внутреннего вычислителя, шифр Вернама и четырёхтритный кодек"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>
