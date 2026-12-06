@@ -46,6 +46,7 @@ plugins:
             "For Engineers, Shipbuilders & CAD": "Инженерам и САПР"
             "For Mathematicians & Lean 4": "Математикам и Lean 4"
             "For Physicists & Natural Science": "Физикам"
+            "Link 1: Origin of d=3, O_2(3) & Z_512 (Validation Card)": "Звено 1: Вывод d=3, O_2(3) и Z_512 (карточка проверки)"
             "Quantum Chemistry Without DFT (5-Min Validation Card)": "Квантовая химия без DFT (карточка проверки)"
             "Scientific Papers (11 Papers)": "Статьи (11)"
             "Making-Of (8 Historical Volumes)": "Making-Of (8 томов)"
@@ -211,6 +212,7 @@ nav:
   - For Engineers, Shipbuilders & CAD: engineering.md
   - For Mathematicians & Lean 4: mathematics.md
   - For Physicists & Natural Science: physics.md
+  - "Link 1: Origin of d=3, O_2(3) & Z_512 (Validation Card)": origin-of-d3-and-z512.md
   - "Quantum Chemistry Without DFT (5-Min Validation Card)": quantum-chemistry-without-dft.md
   - "Book I. Discrete Quantum Mechanics in a Nutshell: Fields not included (Monograph)":
       - "Посвящение и благодарности": books/book1-monograph/ch00.md
