@@ -1,7 +1,7 @@
 # Оператор шага эволюции g : C -> C
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Operator` (`Operator`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Operator` (`Operator`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Сигнатура:** `C -> C`
     - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)

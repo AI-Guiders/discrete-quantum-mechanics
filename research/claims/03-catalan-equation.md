@@ -5,6 +5,7 @@ description: "Из неделимости элементарного объём�
 status: stable
 tags: [claim, theorem, catalan, d3, dqm]
 domain: foundations
+sort: M
 osn_kind: Theorem
 wikidata: "Q174955"
 depends_on:

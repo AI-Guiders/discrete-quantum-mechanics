@@ -5,6 +5,7 @@ description: "На квадратной грани с полупериодом Q
 status: stable
 tags: [claim, theorem, a5, vacuum-floor, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md

@@ -5,6 +5,7 @@ description: "Рабочая гипотеза: локализованный ак
 status: draft
 tags: [next-steps, hypothesis, instanton, qcd, atlas, vortex, dqm]
 domain: electrodynamics
+sort: M
 osn_kind: Hypothesis
 wikidata: "Q1192916"
 depends_on:

@@ -5,6 +5,7 @@ description: "Скорость распространения сигнала н�
 status: stable
 tags: [claim, theorem, a1, causality, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/02c-reversible-two-step-evolution.md

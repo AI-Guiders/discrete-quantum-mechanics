@@ -5,6 +5,7 @@ description: "При d = 3 однооборотный локальный рег�
 status: stable
 tags: [claim, theorem, z512, phase-ring, dqm]
 domain: foundations
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/02b-finite-cell-register.md

@@ -5,6 +5,7 @@ description: "Сдвиговая инвариантность циферблат
 status: stable
 tags: [claim, theorem, a13, verlet, symplectic, reversibility, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 wikidata: "Q2984997"
 depends_on:

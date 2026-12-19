@@ -5,6 +5,7 @@ description: "Последовательность состояний/событ
 status: stable
 tags: [definition, world-line, trajectory, maltsev-model, dqm]
 domain: quantum-dynamics
+sort: M|T
 osn_kind: Definition
 wikidata: "Q856292"
 depends_on:

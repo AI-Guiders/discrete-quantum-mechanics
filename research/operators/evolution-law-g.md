@@ -5,6 +5,7 @@ description: "Локальный обратимый оператор шага н
 status: stable
 tags: [operator, evolution, bijection, cellular-automaton, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Operator
 signature: "C -> C"
 wikidata: "Q189156"

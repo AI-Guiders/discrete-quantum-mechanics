@@ -5,6 +5,7 @@ description: "У природы U нет внешнего запоминающе
 status: stable
 tags: [claim, theorem, memory, closure, dqm]
 domain: foundations
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/01-no-external-observer.md

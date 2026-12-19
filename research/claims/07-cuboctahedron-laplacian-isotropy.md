@@ -5,6 +5,7 @@ description: "Среди орбит окрестности Мура (6 фон Н
 status: stable
 tags: [claim, theorem, isotropy, laplacian, cuboctahedron, dqm]
 domain: lattice-geometry
+sort: M
 osn_kind: Theorem
 wikidata: "Q451881"
 depends_on:

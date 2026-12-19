@@ -5,6 +5,7 @@ description: "Из неделимости элементарного объём�
 status: stable
 tags: [claim, theorem, finite-register, indivisibility, dqm]
 domain: foundations
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/02a-no-external-memory.md

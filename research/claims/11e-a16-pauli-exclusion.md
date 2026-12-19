@@ -5,6 +5,7 @@ description: "Предикат исключения Паули в полярно
 status: stable
 tags: [claim, theorem, a16, pauli-exclusion, fermion, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 wikidata: "Q131594"
 depends_on:

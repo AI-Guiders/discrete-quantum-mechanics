@@ -5,6 +5,7 @@ description: "Из неделимости объёма, локальности �
 status: stable
 tags: [claim, lemma, locality, nearest-edge, dqm]
 domain: lattice-geometry
+sort: M
 osn_kind: Lemma
 depends_on:
   - claims/02b-finite-cell-register.md

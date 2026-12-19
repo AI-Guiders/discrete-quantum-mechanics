@@ -5,6 +5,7 @@ description: "В 9-битном пространстве Каталана еди
 status: stable
 tags: [claim, theorem, a15, iv263, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md

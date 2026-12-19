@@ -5,6 +5,7 @@ description: "Математическая модель A = <M, T; pi, iota>, с
 status: stable
 tags: [definition, model-theory, maltsev, two-sorted, dqm]
 domain: model-theory
+sort: M|T
 osn_kind: Definition
 depends_on:
   - claims/01-no-external-observer.md

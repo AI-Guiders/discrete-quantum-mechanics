@@ -5,6 +5,7 @@ description: "Элемент пространства неприводимого
 status: stable
 tags: [definition, spinor, su2, pauli, maltsev-model, dqm]
 domain: quantum-dynamics
+sort: M|T
 osn_kind: Definition
 wikidata: "Q604907"
 depends_on:

@@ -5,6 +5,7 @@ description: "Кодирование оснований ДНК/РНК b = 2*b_ri
 status: stable
 tags: [definition, genetics, rumer, z4, z16, dqm]
 domain: genetics
+sort: M
 osn_kind: Definition
 wikidata: "Q180618"
 depends_on:

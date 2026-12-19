@@ -5,6 +5,7 @@ description: "Действие одного 9-битного слова Phi в Z
 status: stable
 tags: [claim, theorem, a3, unitarity, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md

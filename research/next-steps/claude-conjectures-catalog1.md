@@ -5,6 +5,7 @@ description: "Полный срез по 44 гипотезам Chapter I и Chap
 status: draft
 tags: [next-steps, hypothesis, claude-conjectures, genetics, splicing]
 domain: biology
+sort: M
 osn_kind: Hypothesis
 depends_on:
   - claims/z4-rumer-synonymy-14-of-16.md

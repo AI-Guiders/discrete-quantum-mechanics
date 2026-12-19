@@ -5,6 +5,7 @@ description: "Глобальный фазовый сдвиг сохраняет 
 status: stable
 tags: [claim, theorem, a14, u1, cpt, symmetry, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 wikidata: "Q260060"
 depends_on:

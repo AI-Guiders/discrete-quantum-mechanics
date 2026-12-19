@@ -5,6 +5,7 @@ description: "Целочисленное число намотки n_f в Z не
 status: stable
 tags: [claim, theorem, a11, vortex, holonomy, dqm]
 domain: electrodynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/12a-a10-flux-quantization.md

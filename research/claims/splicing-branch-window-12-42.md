@@ -5,6 +5,7 @@ description: "Положение точки ветвления при сплай
 status: draft
 tags: [claim, splicing, introns, cuboctahedron, dqm]
 domain: genetics
+sort: M
 osn_kind: Prediction
 wikidata: "Q237218"
 formula_id: "g06-012"

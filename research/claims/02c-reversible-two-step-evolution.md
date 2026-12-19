@@ -5,6 +5,7 @@ description: "На конечном регистре без внешнего р�
 status: stable
 tags: [claim, theorem, reversibility, two-step, dqm]
 domain: foundations
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/02a-no-external-memory.md

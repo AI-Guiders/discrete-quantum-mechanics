@@ -5,6 +5,7 @@ description: "Направленный фазовый сдвиг на Z_512 ог
 status: stable
 tags: [claim, theorem, a6, pauli-ceiling, mixing, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md

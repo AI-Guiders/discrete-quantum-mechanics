@@ -5,6 +5,7 @@ description: "Единый 9-битный сдвиг Phi сохраняет сп
 status: stable
 tags: [claim, theorem, a4, spinor, coherence, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/09b-a3-unitarity.md

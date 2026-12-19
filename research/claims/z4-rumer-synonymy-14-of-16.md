@@ -5,6 +5,7 @@ description: "В каноническом генетическом коде (NCB
 status: stable
 tags: [claim, theorem, genetics, rumer, genetic-code, dqm]
 domain: genetics
+sort: M
 osn_kind: Theorem
 wikidata: "Q180618"
 depends_on:

@@ -5,6 +5,7 @@ description: "В d = 3 число независимых плоскостей в
 status: stable
 tags: [claim, theorem, so3, rotor, cuboctahedron, dqm]
 domain: lattice-geometry
+sort: M
 osn_kind: Theorem
 wikidata: "Q847941"
 depends_on:

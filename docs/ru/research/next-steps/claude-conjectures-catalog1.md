@@ -1,7 +1,7 @@
 # Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

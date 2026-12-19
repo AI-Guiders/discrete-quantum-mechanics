@@ -5,6 +5,7 @@ description: "Фазовый бюджет 13-узлового ядра (533 = 13
 status: stable
 tags: [claim, theorem, a8, heisenberg, deadband-41, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - definitions/cuboctahedron-o2-3.md

@@ -1,7 +1,7 @@
 # Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `electrodynamics` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [инстантон (`Q1192916`)](https://www.wikidata.org/wiki/Q1192916) · [nLab](https://ncatlab.org/nlab/show/instanton)
 
 ## Предпосылки (сгенерировано из `depends_on`)

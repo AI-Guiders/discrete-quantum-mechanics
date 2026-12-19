@@ -5,6 +5,7 @@ description: "Дискретные кограничные операторы н�
 status: stable
 tags: [operator, coboundary, de-rham, electromagnetism, dqm]
 domain: electrodynamics
+sort: M|T
 osn_kind: Operator
 signature: "C^k -> C^{k+1} (k = 0, 1, 2)"
 wikidata: "Q78322695"

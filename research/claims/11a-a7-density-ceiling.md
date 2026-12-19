@@ -5,6 +5,7 @@ description: "Из 6-битной мантиссы K_P = 64 и сохранен�
 status: stable
 tags: [claim, theorem, a7, density-ceiling, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md

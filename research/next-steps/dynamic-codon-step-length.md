@@ -5,6 +5,7 @@ description: "Открытый шаг: вывести в рамках O_2(3) x Z
 status: draft
 tags: [next-steps, hypothesis, genetics, frameshift, quadruplet-codons]
 domain: genetics
+sort: M
 osn_kind: Hypothesis
 depends_on:
   - claims/z4-rumer-synonymy-14-of-16.md

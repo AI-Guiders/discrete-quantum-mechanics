@@ -5,6 +5,7 @@ description: "Всякий наблюдатель и всякое причинн
 status: stable
 tags: [claim, axiom, observer, foundation, dqm]
 domain: foundations
+sort: M
 osn_kind: Axiom
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex"

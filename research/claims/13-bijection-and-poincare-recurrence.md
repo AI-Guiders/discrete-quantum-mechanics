@@ -5,6 +5,7 @@ description: "Биективность оператора g на конечно�
 status: stable
 tags: [claim, theorem, bijection, poincare-recurrence, heat-death, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 wikidata: "Q226014"
 depends_on:

@@ -5,6 +5,7 @@ description: "Линейная трансляционно-инвариантна
 status: stable
 tags: [operator, measurement, instrument, resolution, maltsev-model, dqm]
 domain: model-theory
+sort: M->T
 osn_kind: Operator
 signature: "F(Lambda_FCC) -> T"
 depends_on:

@@ -5,6 +5,7 @@ description: "Гиперповерхность и область причинн�
 status: stable
 tags: [definition, light-cone, causality, maltsev-model, dqm]
 domain: quantum-dynamics
+sort: M|T
 osn_kind: Definition
 wikidata: "Q1137903"
 depends_on:

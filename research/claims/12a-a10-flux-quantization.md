@@ -5,6 +5,7 @@ description: "Деление с остатком на 512 расщепляет �
 status: stable
 tags: [claim, theorem, a10, quantization, charge, maxwell, dqm]
 domain: electrodynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/01-no-external-observer.md

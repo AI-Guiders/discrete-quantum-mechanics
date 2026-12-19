@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "carrier", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature"
+        "language", "domain", "wikidata", "signature", "sort"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -203,13 +203,15 @@ static void RenderConceptPage(
     var lang = GetExt(doc, "language") ?? "ru-RU";
     var dom = GetExt(doc, "domain");
     var domStr = string.IsNullOrWhiteSpace(dom) ? "" : $" · **Домен:** `{dom}`";
+    var sortVal = GetExt(doc, "sort");
+    var sortStr = string.IsNullOrWhiteSpace(sortVal) ? "" : $" · **Сорт:** `{sortVal}`";
 
     var lines = new List<string>
     {
         $"# {title}",
         "",
         "!!! info \"Паспорт OKF / OSN\"",
-        $"    - **Тип:** `{fm.Type}` (`{kind}`){domStr} · **Статус:** `{status}` · **Язык:** `{lang}`"
+        $"    - **Тип:** `{fm.Type}` (`{kind}`){domStr}{sortStr} · **Статус:** `{status}` · **Язык:** `{lang}`"
     };
 
     var sig = GetExt(doc, "signature");
@@ -347,8 +349,8 @@ static void WritePortalIndex(
             "",
             "## Topological Claim Chain (`Claim Graph`)",
             "",
-            "| # | Domain | Kind | Claim | Prerequisites (`depends_on`) | Dependents |",
-            "| :---: | :--- | :--- | :--- | :--- | :--- |"
+            "| # | Domain | Sort | Kind | Claim | Prerequisites (`depends_on`) | Dependents |",
+            "| :---: | :--- | :---: | :--- | :--- | :--- | :--- |"
         }
         : new List<string>
         {
@@ -364,8 +366,8 @@ static void WritePortalIndex(
             "",
             "## Топологическая цепь утверждений (`Claim Graph`)",
             "",
-            "| № | Домен | Вид | Утверждение | Предпосылки (`depends_on`) | Следствия |",
-            "| :---: | :--- | :--- | :--- | :--- | :--- |"
+            "| № | Домен | Сорт | Вид | Утверждение | Предпосылки (`depends_on`) | Следствия |",
+            "| :---: | :--- | :---: | :--- | :--- | :--- | :--- |"
         };
 
     for (var i = 0; i < topoClaims.Count; i++)
@@ -373,6 +375,7 @@ static void WritePortalIndex(
         var rel = topoClaims[i];
         var doc = docs[rel];
         var dom = GetExt(doc, "domain") ?? "—";
+        var sortVal = GetExt(doc, "sort") ?? "—";
         var kind = GetExt(doc, "osn_kind") ?? doc.Frontmatter!.Type ?? "Claim";
 
         static string ShortLabel(string p) => Path.GetFileNameWithoutExtension(p).Split('-')[0];
@@ -382,7 +385,7 @@ static void WritePortalIndex(
         var revLinks = string.Join(", ", graph.GetDependents(rel).Where(r => r.StartsWith("claims/", StringComparison.Ordinal)).Select(r => $"[{ShortLabel(r)}]({r})"));
         if (string.IsNullOrEmpty(revLinks)) revLinks = "—";
 
-        lines.Add($"| {i + 1} | `{dom}` | `{kind}` | [{doc.Frontmatter!.Title}]({rel}) | {depLinks} | {revLinks} |");
+        lines.Add($"| {i + 1} | `{dom}` | `{sortVal}` | `{kind}` | [{doc.Frontmatter!.Title}]({rel}) | {depLinks} | {revLinks} |");
     }
 
     var defFiles = docs.Keys.Where(k => k.StartsWith("definitions/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();

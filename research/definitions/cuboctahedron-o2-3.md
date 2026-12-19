@@ -5,6 +5,7 @@ description: "В d = 3 множество ближайших двухосевы�
 status: stable
 tags: [definition, cuboctahedron, o2-3, fcc, lattice-geometry, dqm]
 domain: lattice-geometry
+sort: M
 osn_kind: Definition
 wikidata: "Q847941"
 depends_on:

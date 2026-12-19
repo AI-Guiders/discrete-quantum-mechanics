@@ -5,6 +5,7 @@ description: "Обновление ячейки зависит только от
 status: stable
 tags: [claim, theorem, a2, locality, dqm]
 domain: quantum-dynamics
+sort: M
 osn_kind: Theorem
 depends_on:
   - definitions/cuboctahedron-o2-3.md

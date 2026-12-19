@@ -5,6 +5,7 @@ description: "Из изотропии второго момента O_2(3) сл�
 status: stable
 tags: [claim, theorem, a12, isotropy, laplacian, dqm]
 domain: electrodynamics
+sort: M|T
 osn_kind: Theorem
 depends_on:
   - claims/07-cuboctahedron-laplacian-isotropy.md

@@ -5,6 +5,7 @@ description: "Разность Каталана d^2 - 2^d = 9 - 8 = 1 задаё
 status: stable
 tags: [claim, theorem, vacuum-quantum, catalan, dqm]
 domain: foundations
+sort: M
 osn_kind: Theorem
 depends_on:
   - claims/03-catalan-equation.md

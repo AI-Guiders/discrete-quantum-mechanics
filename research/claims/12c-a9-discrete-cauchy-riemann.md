@@ -5,6 +5,7 @@ description: "На квадратной грани O_2(3) выполняются
 status: stable
 tags: [claim, theorem, a9, cauchy-riemann, holonomy, dqm]
 domain: electrodynamics
+sort: M|T
 osn_kind: Theorem
 wikidata: "Q622741"
 depends_on:

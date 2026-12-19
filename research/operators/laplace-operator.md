@@ -5,6 +5,7 @@ description: "Единый линейный изотропный операто�
 status: stable
 tags: [operator, laplacian, isotropy, o2-3, maltsev-model, dqm]
 domain: lattice-geometry
+sort: M|T
 osn_kind: Operator
 signature: "F -> F"
 wikidata: "Q203484"

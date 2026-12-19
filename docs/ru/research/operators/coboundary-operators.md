@@ -1,7 +1,7 @@
 # Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Operator` (`Operator`) · **Домен:** `electrodynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Operator` (`Operator`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Сигнатура:** `C^k -> C^{k+1} (k = 0, 1, 2)`
     - **Lean 4:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)

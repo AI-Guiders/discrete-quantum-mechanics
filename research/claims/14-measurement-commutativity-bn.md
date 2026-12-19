@@ -5,6 +5,7 @@ description: "Оператор макроприбора B_N при любом к
 status: stable
 tags: [claim, theorem, measurement, commutativity, gauss-law, faraday-law, dqm]
 domain: model-theory
+sort: M->T
 osn_kind: Theorem
 depends_on:
   - operators/measurement-operator-bn.md
