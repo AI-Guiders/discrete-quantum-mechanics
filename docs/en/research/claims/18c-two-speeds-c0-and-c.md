@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/UnifiedOperators.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/UnifiedOperators.lean)
-    - **Источник в монографии:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -25,9 +23,17 @@
     причём $\kappa$ определяется геометрией $O_2(3)$, а не является свободным параметром;
 2. неравенство $c_0 > c$ **не** порождает в $\mathcal{T}$ состояний со сверхсветовой групповой скоростью $v > c$, так как наблюдатель в $\mathcal{T}$ не имеет прямого кинематического доступа к отдельному тактовому звену в $\mathcal{M}$.
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](../proofs/18c-two-speeds-c0-and-c-lean4.md)
 
-1. За один такт $\Delta t$ возмущение в $\mathcal{M}$ переносится по ребровым связям $O_2(3)$ длиной $\sqrt{2}$ (в единицах полуцелочисленной ГЦК-сетки) при радиусе вписанной изотропной сферы $1$, что задаёт отношение радиусов $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$. При сшивке с макроскопическим конусом ([18b](18b-planck-si-bridge.md)) $c = \kappa\,c_0$, откуда $c_0 / c = \sqrt{2}$.
+*Lean 4:* [`lean/MtCarrier/UnifiedOperators.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/UnifiedOperators.lean) · `quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound`
+
+Формальная верификация операторного тождества `c0OverCSqOp(d) = d - 1` (`c_0^2 / c^2 = 2` при $d = 3$) и запрета сверхсветовой сигнализации (*no-signaling*) по `CatalanLaw`.
+
+## Доказательство (`Text`): [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](../proofs/18c-two-speeds-c0-and-c-text.md)
+
+*Lean 4:* [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
+
+1. За один такт $\Delta t$ возмущение в $\mathcal{M}$ переносится по ребровым связям $O_2(3)$ длиной $\sqrt{2}$ (в единицах полуцелочисленной ГЦК-сетки) при радиусе вписанной изотропной сферы $1$, что задаёт отношение радиусов $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$. При сшивке с макроскопическим конусом ([18b](../claims/18b-planck-si-bridge.md)) $c = \kappa\,c_0$, откуда $c_0 / c = \sqrt{2}$.
 2. Изотропный электромагнитный фронт, извлекаемый макроприбором после усреднения $\mathcal{B}_N$ на масштабах $\gg \Delta x$, ограничен вписанной сферой и движется со скоростью $c$. Замена $c \mapsto c_0$ при уменьшении масштаба не входит в допустимые проекции $\pi_{\mathcal{M}\to\mathcal{T}}$, поэтому макроскопический наблюдатель остаётся строго внутри светового конуса $c$.
 
 ## Следствия (где используется)

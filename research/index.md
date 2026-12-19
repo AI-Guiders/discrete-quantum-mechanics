@@ -197,6 +197,11 @@ generated:
 * [Текстовый вывод целочисленных знаменателей слабых распадов](proofs/17e-weak-decay-channels-without-pi3-text.md) - Открытые каналы фазового кольца (5988 для мюона, 1984 для pi^0) и g_A = 199/156 для нейтрона.
 * [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](proofs/17f-pmns-and-koide-from-c13-lean4.md) - Формальная верификация pmnsSinSq12RatOp, pmnsSinSq23RatOp, pmnsSinSq13RatOp и koideInvariantRatOp.
 * [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](proofs/17f-pmns-and-koide-from-c13-text.md) - Отношения слоёв (1, 4, 7) в 13-узловом кластере и третьей сфере 92.
+* [Текстовое доказательство механической лестницы от ступени действия A_0](proofs/18a-natural-units-ladder-text.md) - Получение первичных квантов импульса, энергии, силы и инерции из A_0 = hbar / 2 на паре (dh, dt).
+* [Текстовое доказательство планковской сшивки с системой СИ](proofs/18b-planck-si-bridge-text.md) - Вывод dt = kappa t_P и E_0 = kappa E_P из геометрии вписанной сферы кубооктаэдра.
+* [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](proofs/18c-two-speeds-c0-and-c-lean4.md) - Теорема quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound в UnifiedOperators.lean.
+* [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](proofs/18c-two-speeds-c0-and-c-text.md) - Геометрическая связь c = kappa c_0 и отсутствие морфизма замены c -> c_0 на макроуровне T.
+* [Текстовый расчёт эталона секунды без цезия-133 и G](proofs/18d-second-without-cesium-text.md) - Вычисление floor((20/17) * 512^16) и сравнение с 1 / dt (согласие лучше 0.017%).
 
 # Research Diary
 

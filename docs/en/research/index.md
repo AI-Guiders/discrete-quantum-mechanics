@@ -144,6 +144,11 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `Text` — [Текстовый вывод целочисленных знаменателей слабых распадов](proofs/17e-weak-decay-channels-without-pi3-text.md)
 - `Machine` — [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](proofs/17f-pmns-and-koide-from-c13-lean4.md)
 - `Text` — [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](proofs/17f-pmns-and-koide-from-c13-text.md)
+- `Text` — [Текстовое доказательство механической лестницы от ступени действия A_0](proofs/18a-natural-units-ladder-text.md)
+- `Text` — [Текстовое доказательство планковской сшивки с системой СИ](proofs/18b-planck-si-bridge-text.md)
+- `Machine` — [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](proofs/18c-two-speeds-c0-and-c-lean4.md)
+- `Text` — [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](proofs/18c-two-speeds-c0-and-c-text.md)
+- `Text` — [Текстовый расчёт эталона секунды без цезия-133 и G](proofs/18d-second-without-cesium-text.md)
 
 ## Entities (`Entity`)
 
