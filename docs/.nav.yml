@@ -1,33 +1,43 @@
 nav:
-  - "Overview & 5 Books": index.md
-  - "For Engineers, Shipbuilders & CAD": engineering.md
-  - "For Mathematicians & Lean 4": mathematics.md
-  - "For Physicists & Natural Science": physics.md
-  - "Validation Cards (5-Min Checks)":
-      - "@(en|ru)/*.md"
-  - "Book I. Discrete Quantum Mechanics in a Nutshell: Fields not included (Monograph)":
-      - "@(en|ru)/books/book1-monograph/ch*.md"
-      - "Formula Index": books/book1-monograph/formulas.md
-  - "Book II. Laboratory & Simulation Manual":
-      - "@(en|ru)/books/book2-laboratory/ch*.md"
-      - "Formula Index": books/book2-laboratory/formulas.md
-  - "Book III. Engineering & Applied Design Handbook":
-      - "@(en|ru)/books/book3-engineering/ch*.md"
-      - "Formula Index": books/book3-engineering/formulas.md
-  - "Book IV. Unified Natural Sciences Course":
-      - "@(en|ru)/books/book4-course/ch*.md"
-      - "Formula Index": books/book4-course/formulas.md
-  - "Book V. Projective Manifold Mathematics":
-      - "@(en|ru)/books/book5-mathematics/ch*.md"
-      - "Formula Index": books/book5-mathematics/formulas.md
+  - "Overview & Guides":
+      - "Overview & 5 Books": index.md
+      - "For Engineers, Shipbuilders & CAD": engineering.md
+      - "For Mathematicians & Lean 4": mathematics.md
+      - "For Physicists & Natural Science": physics.md
+      - "Validation Cards (5-Min Checks)":
+          - "@(en|ru)/*.md"
+  - "5 Core Books":
+      - "Book I. Discrete Quantum Mechanics in a Nutshell: Fields not included (Monograph)":
+          - "@(en|ru)/books/book1-monograph/ch*.md"
+          - "Formula Index": books/book1-monograph/formulas.md
+      - "Book II. Laboratory & Simulation Manual":
+          - "@(en|ru)/books/book2-laboratory/ch*.md"
+          - "Formula Index": books/book2-laboratory/formulas.md
+      - "Book III. Engineering & Applied Design Handbook":
+          - "@(en|ru)/books/book3-engineering/ch*.md"
+          - "Formula Index": books/book3-engineering/formulas.md
+      - "Book IV. Unified Natural Sciences Course":
+          - "@(en|ru)/books/book4-course/ch*.md"
+          - "Formula Index": books/book4-course/formulas.md
+      - "Book V. Projective Manifold Mathematics":
+          - "@(en|ru)/books/book5-mathematics/ch*.md"
+          - "Formula Index": books/book5-mathematics/formulas.md
   - "Scientific Papers (11 Papers)":
       - "@(en|ru)/papers/p*.md"
   - "Research Bundle (Claim Graph)":
-      - "@(en|ru)/research/index.md"
-      - "@(en|ru)/research/theories/*.md"
-      - "@(en|ru)/research/claims/*.md"
-      - "@(en|ru)/research/next-steps/*.md"
-      - "@(en|ru)/research/diary/*.md"
+      - "Overview": "@(en|ru)/research/index.md"
+      - "Theory":
+          - "@(en|ru)/research/theories/*.md"
+      - "Claims (Foundations & Physics)":
+          - "@(en|ru)/research/claims/0*.md"
+          - "@(en|ru)/research/claims/1*.md"
+      - "Claims (Genetics & Biology)":
+          - "@(en|ru)/research/claims/splicing-*.md"
+          - "@(en|ru)/research/claims/z4-*.md"
+      - "Next Steps (Hypotheses)":
+          - "@(en|ru)/research/next-steps/*.md"
+      - "Diary":
+          - "@(en|ru)/research/diary/*.md"
   - "Research Diary (8 Volumes)":
       - "Vol 1. Construction (Quantum Ladder, Law g & SI Closure)":
           - "@(en|ru)/making-of/vol1-construction/ch*.md"

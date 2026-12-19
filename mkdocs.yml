@@ -42,7 +42,15 @@ plugins:
           build: true
           site_name: Дискретная квантовая механика и проективная математика
           nav_translations:
+            "Overview & Guides": "Обзор и гиды"
+            "5 Core Books": "5 книг"
             "Formula Index": "Указатель формул"
+            "Overview": "Обзор"
+            "Theory": "Теория"
+            "Claims (Foundations & Physics)": "Утверждения (основания и физика)"
+            "Claims (Genetics & Biology)": "Утверждения (генетика и биология)"
+            "Next Steps (Hypotheses)": "Следующие шаги (гипотезы)"
+            "Diary": "Дневник"
             "Overview & 5 Books": "Обзор и книги"
             "For Engineers, Shipbuilders & CAD": "Инженерам и САПР"
             "For Mathematicians & Lean 4": "Математикам и Lean 4"
