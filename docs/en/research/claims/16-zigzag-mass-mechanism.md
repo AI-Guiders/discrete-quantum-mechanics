@@ -34,4 +34,4 @@
 
 ---
 
-← [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md) | [16a. Этаж 0: два внутренних регистра планкона и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md) →
+← [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md) | [16a. Два внутренних регистра планкона и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md) →
