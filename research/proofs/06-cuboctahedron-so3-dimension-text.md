@@ -7,7 +7,7 @@ tags: [proof, text-proof, so3, cuboctahedron, dqm]
 domain: lattice-geometry
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/06-cuboctahedron-so3-dimension.md"
 book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU

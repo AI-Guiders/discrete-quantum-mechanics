@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "proof_kind"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -247,7 +247,7 @@ static void RenderConceptPage(
         lines.Add($"    - **Доказывает:** [{provesDoc.Frontmatter!.Title}]({RelLink(rel, provesRef)})");
     }
 
-    var proofKind = GetExt(doc, "proof_kind");
+    var proofKind = GetExt(doc, "kind");
     if (!string.IsNullOrWhiteSpace(proofKind))
     {
         lines.Add($"    - **Вид доказательства:** `{proofKind}`");
@@ -355,7 +355,7 @@ static void RenderConceptPage(
     {
         foreach (var (pRel, pDoc) in attachedProofs)
         {
-            var pk = GetExt(pDoc, "proof_kind") ?? "Proof";
+            var pk = GetExt(pDoc, "kind") ?? "Proof";
             var pTitle = pDoc.Frontmatter?.Title ?? pRel;
             lines.Add($"## Доказательство (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
             lines.Add("");
@@ -504,7 +504,7 @@ static void WritePortalIndex(
         foreach (var p in proofFiles)
         {
             var doc = docs[p];
-            var pk = GetExt(doc, "proof_kind") ?? "Proof";
+            var pk = GetExt(doc, "kind") ?? "Proof";
             lines.Add($"- `{pk}` — [{doc.Frontmatter!.Title}]({p})");
         }
     }

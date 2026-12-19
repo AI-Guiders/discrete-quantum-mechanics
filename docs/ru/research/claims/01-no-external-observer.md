@@ -9,14 +9,14 @@
 
 Внешнего наблюдателя за пределами физической природы $\mathfrak{U}$ не существует: любой наблюдатель, прибор и носитель сигнала сам состоит из элементов $\mathfrak{U}$ и взаимодействует внутри неё.
 
-## Доказательство (`MachineProof`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
+## Доказательство (`Machine`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean)
 
 - `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator` (`lean/MtCarrier/HardwarePhotovoltaics.lean`) — формализация невозможности внешнего наблюдателя вне решётки в рамках конструктивного контура `MtCarrier`.
 - `d1_d0_zero` и `discrete_gauss_law_cube_zero` (`lean/MtCarrier/HolonomyMaxwell.lean`) — машинная проверка точной нильпотентности кограничных операторов $d_1 \circ d_0 = 0$ и $d_2 \circ d_1 = 0$.
 
-## Доказательство (`TextProof`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
+## Доказательство (`Text`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 

@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [02a. Отсутствие внешней памяти у физической природы](../claims/02a-no-external-memory.md)
-    - **Вид доказательства:** `TextProof`
+    - **Вид доказательства:** `Text`
     - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1. Всякое устройство памяти, с которым система $\mathfrak{U}$ способна обмениваться состояниями (записывать или считывать данные), физически взаимодействует с $\mathfrak{U}$.

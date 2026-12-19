@@ -7,7 +7,7 @@ tags: [proof, machine-proof, lean4, isotropy, cuboctahedron, dqm]
 domain: lattice-geometry
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/07-cuboctahedron-laplacian-isotropy.md"
 lean_ref: "lean/MtCarrier/Spec.lean"
 language: ru-RU

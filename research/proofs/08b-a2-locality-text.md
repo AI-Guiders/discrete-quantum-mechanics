@@ -7,7 +7,7 @@ tags: [proof, text-proof, a2, locality, dqm]
 domain: quantum-dynamics
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/08b-a2-locality.md"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU

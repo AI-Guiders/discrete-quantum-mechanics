@@ -14,13 +14,13 @@
 
 Локальный закон эволюции на конечном регистре $\mathbb{Z}_{2^m}$ без внешнего стока информации обязан быть взаимно-однозначным (обратимым во времени) и двухтактовым (второго порядка).
 
-## Доказательство (`MachineProof`): [Формальное доказательство обратимости без тепловыделения Ландауэра в Lean 4](../proofs/02c-reversible-two-step-evolution-lean4.md)
+## Доказательство (`Machine`): [Формальное доказательство обратимости без тепловыделения Ландауэра в Lean 4](../proofs/02c-reversible-two-step-evolution-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean)
 
 В `lean/MtCarrier/ReversibleComputing.lean` теорема `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator` формализует обратимость дискретной динамики без стирания информации и без диссипации Ландауэра для произвольного $d$ по `CatalanLaw`.
 
-## Доказательство (`TextProof`): [Текстовое доказательство обратимости и двухтактовости эволюции](../proofs/02c-reversible-two-step-evolution-text.md)
+## Доказательство (`Text`): [Текстовое доказательство обратимости и двухтактовости эволюции](../proofs/02c-reversible-two-step-evolution-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 

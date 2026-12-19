@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
-    - **Вид доказательства:** `MachineProof`
+    - **Вид доказательства:** `Machine`
     - **Lean 4:** [`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MathlibBridge/MathlibBridge/CatalanBridge.lean)
 
 Во втором контуре (`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`) выполнена независимая проверка стандартной библиотекой `Mathlib`:

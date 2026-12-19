@@ -7,7 +7,7 @@ tags: [proof, machine-proof, lean4, a15, iv263, dqm]
 domain: quantum-dynamics
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/08c-a15-iv263-seed.md"
 lean_ref: "lean/MtCarrier/Spec.lean"
 language: ru-RU

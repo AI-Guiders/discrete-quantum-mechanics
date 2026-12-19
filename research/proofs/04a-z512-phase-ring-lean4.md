@@ -7,7 +7,7 @@ tags: [proof, lean4, z512, canonical-constants, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/04a-z512-phase-ring.md"
 lean_ref: "lean/MtCarrier/Spec.lean"
 language: ru-RU

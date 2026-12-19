@@ -14,13 +14,13 @@
 
 При $d = 3$ однооборотный локальный регистр ячейки имеет разрядность $m = d^2 = 9$ бит, то есть образует кольцо вычетов $\mathbb{Z}_{512}$, не содержащее ни одного стерильного бита.
 
-## Доказательство (`MachineProof`): [Формальное доказательство канонических констант Z_512 в Lean 4 (Spec.lean)](../proofs/04a-z512-phase-ring-lean4.md)
+## Доказательство (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4 (Spec.lean)](../proofs/04a-z512-phase-ring-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
 
 В `lean/MtCarrier/Spec.lean` теорема `canonical_d3_constants (d : Nat)` по цепному закону `CatalanLaw` фиксирует точные значения параметров $9$-битного регистра: `modBits = 9`, `nRing = 512`, `phiPauli = 256`, `qSquare = 128` и `kP = 64`.
 
-## Доказательство (`TextProof`): [Текстовое доказательство разрядности Z_512 и трёх разложений](../proofs/04a-z512-phase-ring-text.md)
+## Доказательство (`Text`): [Текстовое доказательство разрядности Z_512 и трёх разложений](../proofs/04a-z512-phase-ring-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 

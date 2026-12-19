@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](../claims/02b-finite-cell-register.md)
-    - **Вид доказательства:** `TextProof`
+    - **Вид доказательства:** `Text`
     - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1. Запись произвольного $x \in \mathbb{R}$ требует актуально бесконечной последовательности независимых двоичных разрядов $\{b_k\}_{k=1}^\infty$.

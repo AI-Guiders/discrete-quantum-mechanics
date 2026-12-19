@@ -7,7 +7,7 @@ tags: [proof, lean4, vacuum-quantum, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/04b-vacuum-quantum-mu-vac.md"
 lean_ref: "lean/MtCarrier/Spec.lean"
 language: ru-RU

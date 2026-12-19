@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [02c. Обратимость и двухтактовость локальной эволюции](../claims/02c-reversible-two-step-evolution.md)
-    - **Вид доказательства:** `TextProof`
+    - **Вид доказательства:** `Text`
     - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1. В силу [02b](../claims/02b-finite-cell-register.md) число состояний ячейки конечно. Необратимое схлопывание двух различных состояний в одно требует стирания минимум одного бита информации.

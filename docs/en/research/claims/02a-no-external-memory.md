@@ -13,7 +13,7 @@
 
 Физическая природа $\mathfrak{U}$ не имеет внешнего запоминающего устройства («внешнего буфера» вне $\mathfrak{U}$), в который можно записывать или из которого можно считывать состояния.
 
-## Доказательство (`TextProof`): [Текстовое доказательство отсутствия внешней памяти](../proofs/02a-no-external-memory-text.md)
+## Доказательство (`Text`): [Текстовое доказательство отсутствия внешней памяти](../proofs/02a-no-external-memory-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 

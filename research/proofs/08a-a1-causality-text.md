@@ -7,7 +7,7 @@ tags: [proof, text-proof, a1, causality, dqm]
 domain: quantum-dynamics
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/08a-a1-causality.md"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU

@@ -15,7 +15,7 @@
 
 Состояние элементарной ячейки на каждом такте не может кодироваться вещественным числом $x \in \mathbb{R}$ бесконечной разрядности, а хранится в конечном двоичном слове на циклическом кольце вычетов $\mathbb{Z}_{2^m}$.
 
-## Доказательство (`TextProof`): [Текстовое доказательство конечности локального регистра Z_{2^m}](../proofs/02b-finite-cell-register-text.md)
+## Доказательство (`Text`): [Текстовое доказательство конечности локального регистра Z_{2^m}](../proofs/02b-finite-cell-register-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 

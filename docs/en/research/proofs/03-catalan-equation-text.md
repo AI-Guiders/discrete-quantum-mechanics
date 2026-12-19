@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
-    - **Вид доказательства:** `TextProof`
+    - **Вид доказательства:** `Text`
     - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. **Неделимость элементарного объёма (слагаемое $1$):** возбуждение занимает элементарный объём ячейки $\mathcal{S}_{\mathrm{cell}}$ целиком без частичной занятости, что даёт ровно одно неделимое состояние собственной занятости центра $\mathbf{0} = (0,\dots,0)^{\mathsf{T}}$.

@@ -7,7 +7,7 @@ tags: [proof, text-proof, catalan, d3, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/03-catalan-equation.md"
 book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU

@@ -7,7 +7,7 @@ tags: [proof, text-proof, a15, iv263, dqm]
 domain: quantum-dynamics
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/08c-a15-iv263-seed.md"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU

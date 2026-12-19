@@ -16,7 +16,7 @@
 
 В дискретной модели $O_2(3) \times \mathbb{Z}_{512}$ сигнал за один такт эволюции распространяется не дальше одного ребра координационной оболочки $O_2(3)$ ($A_1$).
 
-## Доказательство (`TextProof`): [Текстовое доказательство каузальности A1 на O_2(3)](../proofs/08a-a1-causality-text.md)
+## Доказательство (`Text`): [Текстовое доказательство каузальности A1 на O_2(3)](../proofs/08a-a1-causality-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

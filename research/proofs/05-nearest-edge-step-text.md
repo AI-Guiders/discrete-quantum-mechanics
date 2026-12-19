@@ -7,7 +7,7 @@ tags: [proof, text-proof, locality, nearest-edge, dqm]
 domain: lattice-geometry
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/05-nearest-edge-step.md"
 book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU

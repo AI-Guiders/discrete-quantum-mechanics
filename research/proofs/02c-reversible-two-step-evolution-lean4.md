@@ -7,7 +7,7 @@ tags: [proof, lean4, reversibility, landauer, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/02c-reversible-two-step-evolution.md"
 lean_ref: "lean/MtCarrier/ReversibleComputing.lean"
 language: ru-RU

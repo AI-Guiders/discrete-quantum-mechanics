@@ -13,7 +13,7 @@
 
 За один элементарный такт $\tau$ возбуждение переходит только к непосредственному соседу вдоль ребра $\mathbf{e} = \pm\mathbf{e}_i \pm \mathbf{e}_j$ ($i < j$).
 
-## Доказательство (`TextProof`): [Текстовое доказательство шага по ближайшему двухосевому ребру](../proofs/05-nearest-edge-step-text.md)
+## Доказательство (`Text`): [Текстовое доказательство шага по ближайшему двухосевому ребру](../proofs/05-nearest-edge-step-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 

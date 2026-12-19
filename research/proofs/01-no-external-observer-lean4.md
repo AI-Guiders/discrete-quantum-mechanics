@@ -7,7 +7,7 @@ tags: [proof, lean4, observer, foundation, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/01-no-external-observer.md"
 lean_ref: "lean/MtCarrier/HardwarePhotovoltaics.lean"
 language: ru-RU

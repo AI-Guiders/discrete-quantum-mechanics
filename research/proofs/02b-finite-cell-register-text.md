@@ -7,7 +7,7 @@ tags: [proof, text-proof, finite-register, indivisibility, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/02b-finite-cell-register.md"
 book_ref: "books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex"
 language: ru-RU

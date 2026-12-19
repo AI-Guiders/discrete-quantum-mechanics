@@ -7,7 +7,7 @@ tags: [proof, text-proof, observer, foundation, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: TextProof
+kind: Text
 proves: "claims/01-no-external-observer.md"
 book_ref: "books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex"
 language: ru-RU

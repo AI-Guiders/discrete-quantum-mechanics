@@ -7,7 +7,7 @@ tags: [proof, machine-proof, lean4, a2, locality, dqm]
 domain: quantum-dynamics
 sort: M
 osn_kind: Proof
-proof_kind: MachineProof
+kind: Machine
 proves: "claims/08b-a2-locality.md"
 lean_ref: "lean/MtCarrier/Spec.lean"
 language: ru-RU

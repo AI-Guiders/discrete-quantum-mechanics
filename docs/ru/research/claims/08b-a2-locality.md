@@ -14,13 +14,13 @@
 
 Оператор шага эволюции полностью локален на $13$-узловом ядре $B_1(3) = \{0\} \cup O_2(3)$ и инвариантен относительно центральной инверсии $-O_2(3) = O_2(3)$ ($A_2$).
 
-## Доказательство (`MachineProof`): [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](../proofs/08b-a2-locality-lean4.md)
+## Доказательство (`Machine`): [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](../proofs/08b-a2-locality-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
 
 В `lean/MtCarrier/Spec.lean` теорема `fcc_cuboctahedron_centrosymmetric_and_planar_incidence` формально доказывает центральную инвариантность `-O_2(3) = O_2(3)` (разбиение на $6$ коллинеарных пар $\pm e$) и инцидентность рёбер граням кубооктаэдра.
 
-## Доказательство (`TextProof`): [Текстовое доказательство локальности и центральной симметрии A2](../proofs/08b-a2-locality-text.md)
+## Доказательство (`Text`): [Текстовое доказательство локальности и центральной симметрии A2](../proofs/08b-a2-locality-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
