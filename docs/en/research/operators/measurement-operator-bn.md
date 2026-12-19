@@ -36,6 +36,7 @@ $$
 - [Калибровочная связность (сорт T)](../definitions/gauge-connection-t.md)
 - [Голономия (сорт T)](../definitions/holonomy-t.md)
 - [Световой конус (сорт T)](../definitions/light-cone-t.md)
+- [Макроскопическая скорость света c (сорт T)](../definitions/speed-of-light-t.md)
 - [Спинор (сорт T)](../definitions/spinor-t.md)
 - [Вихрь (сорт T)](../definitions/vortex-t.md)
 - [Число намотки (сорт T)](../definitions/winding-number-t.md)
