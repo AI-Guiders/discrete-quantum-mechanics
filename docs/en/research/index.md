@@ -1,6 +1,6 @@
 # DQM Research Bundle (OKF / OSN)
 
-Generated automatically from the single-source OKF bundle in `research/` (`tools/build_research_docs.py`). Proofs are currently authored in Russian (`ru-RU`).
+Generated automatically from the single-source OKF bundle in `research/` (`tools/research.csx` + `OpenKnowledgeFormat`). Proofs are currently authored in Russian (`ru-RU`).
 
 ## Unified Theory
 

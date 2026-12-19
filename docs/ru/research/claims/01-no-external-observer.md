@@ -25,10 +25,10 @@
 
 ## Следствия (где используется)
 
-- [02. Отсутствие внешней памяти у природы и конечность регистра ячейки](../claims/02-no-external-memory-and-finite-register.md)
-- [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
+- [02. Отсутствие внешней памяти у природы и конечность регистра ячейки](02-no-external-memory-and-finite-register.md)
+- [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
 
-[02. Отсутствие внешней памяти у природы и конечность регистра ячейки](../claims/02-no-external-memory-and-finite-register.md) →
+[02. Отсутствие внешней памяти у природы и конечность регистра ячейки](02-no-external-memory-and-finite-register.md) →

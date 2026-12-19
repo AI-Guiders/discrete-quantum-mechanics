@@ -1,0 +1,354 @@
+#nullable enable
+#r "D:\Experiments\Personal Cursor Folder\open\open-knowledge-format\src\OpenKnowledgeFormat\bin\Debug\net11.0\OpenKnowledgeFormat.dll"
+#r "C:\Users\dkara\.nuget\packages\markdig\1.6.0\lib\net8.0\Markdig.dll"
+#r "C:\Users\dkara\.nuget\packages\sharpyaml\3.18.0\lib\net8.0\SharpYaml.dll"
+
+using System.Text;
+using OpenKnowledgeFormat;
+
+var repoRoot = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory()));
+if (!Directory.Exists(Path.Combine(repoRoot, "research")))
+{
+    repoRoot = @"D:\Experiments\Personal Cursor Folder\open\mt-lattice-fluid";
+}
+
+var researchRoot = Path.Combine(repoRoot, "research");
+var docsRuResearch = Path.Combine(repoRoot, "docs", "ru", "research");
+var docsEnResearch = Path.Combine(repoRoot, "docs", "en", "research");
+
+const string LeanGithubBase = "https://github.com/AI-Guiders/dqm-lean/blob/main/";
+const string BookGithubBase = "https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/";
+
+// 1. Profile specialization: open-science-network/v1
+var osnProfile = new KnowledgeProfile(
+    "open-science-network/v1",
+    extensionKeys: new[]
+    {
+        "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
+        "formula_id", "carrier", "hoare_pre", "hoare_post", "depends_on", "verified_by",
+        "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
+        "language", "domain"
+    });
+
+var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
+{
+    ["theories"] = "Theories",
+    ["claims"] = "Claims",
+    ["next-steps"] = "Next Steps (Hypotheses)",
+    ["diary"] = "Research Diary",
+};
+
+// 2. Scan bundle and auto-generate research/index.md via universal BundleIndex
+var scan = BundleScanner.Default.Scan(researchRoot);
+var sections = BundleIndex.BuildSections(
+    scan.Concepts,
+    groupBy: c =>
+    {
+        var norm = NormalizeRel(c.RelativePath);
+        var slash = norm.IndexOf('/');
+        var dir = slash > 0 ? norm[..slash] : "General";
+        return sectionNames.TryGetValue(dir, out var label) ? label : dir;
+    },
+    includeDescriptions: true);
+
+var rootIndexPath = Path.Combine(researchRoot, "index.md");
+var existingRootIndex = File.Exists(rootIndexPath) ? File.ReadAllText(rootIndexPath, Encoding.UTF8) : null;
+var renderedRootIndex = BundleIndex.Render(sections, isBundleRoot: true, existingRootIndexText: existingRootIndex);
+File.WriteAllText(rootIndexPath, renderedRootIndex, new UTF8Encoding(false));
+
+// 3. Validate OKF bundle under profile
+var validator = new BundleValidator(profiles: new[] { osnProfile });
+var validation = validator.Validate(researchRoot);
+Console.WriteLine($"OKF v{validation.OkfVersion}: Files={validation.FilesChecked}, Concepts={validation.ConceptCount}, Errors={validation.ErrorCount}, Warnings={validation.WarningCount}");
+foreach (var f in validation.Findings)
+{
+    Console.WriteLine($"  {f.Severity} {f.Code} [{f.RelativePath}:{f.Line}]: {f.Message}");
+}
+if (validation.ErrorCount > 0)
+{
+    Environment.Exit(1);
+}
+
+// 4. Parse all concept documents and build universal ConceptGraph
+var docs = new Dictionary<string, ConceptDocument>(StringComparer.Ordinal);
+var bodies = new Dictionary<string, string>(StringComparer.Ordinal);
+foreach (var c in scan.Concepts)
+{
+    var relNorm = NormalizeRel(c.RelativePath);
+    var fullPath = Path.Combine(researchRoot, relNorm.Replace('/', Path.DirectorySeparatorChar));
+    var text = File.ReadAllText(fullPath, Encoding.UTF8);
+    var doc = ConceptFormatReader.Default.Read(text);
+    docs[relNorm] = doc;
+    bodies[relNorm] = ExtractBody(text);
+}
+
+var graph = ConceptGraph.Build(docs, dependencyKey: "depends_on");
+var topoClaims = graph.TopologicalOrder((path, _) => path.StartsWith("claims/", StringComparison.Ordinal));
+
+// 5. Render portal pages into docs/ru/research and docs/en/research
+foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResearch, "en") })
+{
+    if (Directory.Exists(outRoot))
+    {
+        foreach (var existing in Directory.GetFiles(outRoot, "*.md", SearchOption.AllDirectories))
+        {
+            File.Delete(existing);
+        }
+    }
+
+    for (var i = 0; i < topoClaims.Count; i++)
+    {
+        RenderConceptPage(outRoot, topoClaims[i], docs, bodies, graph, topoClaims, i);
+    }
+
+    foreach (var rel in docs.Keys.OrderBy(k => k, StringComparer.Ordinal))
+    {
+        if (rel.StartsWith("claims/", StringComparison.Ordinal))
+        {
+            continue;
+        }
+        RenderConceptPage(outRoot, rel, docs, bodies, graph, topoClaims, null);
+    }
+
+    WritePortalIndex(outRoot, langCode, docs, graph, topoClaims);
+}
+
+Console.WriteLine($"Generated {docs.Count} concept pages + index into docs/ru/research/ and docs/en/research/ (DAG: {topoClaims.Count} claims).");
+
+static string NormalizeRel(string p) => p.Replace('\\', '/').TrimStart('/');
+
+static string ExtractBody(string text)
+{
+    var norm = text.Replace("\r\n", "\n");
+    if (!norm.StartsWith("---\n", StringComparison.Ordinal))
+    {
+        return norm;
+    }
+    var end = norm.IndexOf("\n---\n", 4, StringComparison.Ordinal);
+    return end >= 0 ? norm[(end + 5)..].TrimStart('\n') : norm;
+}
+
+static string? GetExt(ConceptDocument doc, string key) =>
+    doc.Frontmatter?.Extensions is not null && doc.Frontmatter.Extensions.TryGetValue(key, out var val)
+        ? val?.ToString()
+        : null;
+
+static string StripLeadingH1(string body)
+{
+    var lines = body.Replace("\r\n", "\n").Split('\n').ToList();
+    if (lines.Count > 0 && lines[0].StartsWith("# ", StringComparison.Ordinal))
+    {
+        lines.RemoveAt(0);
+        while (lines.Count > 0 && string.IsNullOrWhiteSpace(lines[0]))
+        {
+            lines.RemoveAt(0);
+        }
+    }
+    return string.Join("\n", lines).Trim();
+}
+
+static string RelLink(string fromRel, string toRel)
+{
+    var fromDir = Path.GetDirectoryName(fromRel.Replace('/', Path.DirectorySeparatorChar)) ?? "";
+    var rel = Path.GetRelativePath(
+        string.IsNullOrEmpty(fromDir) ? "." : fromDir,
+        toRel.Replace('/', Path.DirectorySeparatorChar));
+    return rel.Replace('\\', '/');
+}
+
+static void RenderConceptPage(
+    string outRoot,
+    string rel,
+    IReadOnlyDictionary<string, ConceptDocument> docs,
+    IReadOnlyDictionary<string, string> bodies,
+    ConceptGraph graph,
+    IReadOnlyList<string> topoClaims,
+    int? topoIndex)
+{
+    var doc = docs[rel];
+    var fm = doc.Frontmatter!;
+    var title = fm.Title ?? rel;
+    var kind = GetExt(doc, "osn_kind") ?? fm.Type ?? "Note";
+    var status = fm.Status ?? "draft";
+    var lang = GetExt(doc, "language") ?? "ru-RU";
+    var dom = GetExt(doc, "domain");
+    var domStr = string.IsNullOrWhiteSpace(dom) ? "" : $" · **Домен:** `{dom}`";
+
+    var lines = new List<string>
+    {
+        $"# {title}",
+        "",
+        "!!! info \"Паспорт OKF / OSN\"",
+        $"    - **Тип:** `{fm.Type}` (`{kind}`){domStr} · **Статус:** `{status}` · **Язык:** `{lang}`"
+    };
+
+    var leanRef = GetExt(doc, "lean_ref");
+    if (!string.IsNullOrWhiteSpace(leanRef))
+    {
+        var leanRel = leanRef.StartsWith("lean/", StringComparison.Ordinal) ? leanRef[5..] : leanRef;
+        lines.Add($"    - **Lean 4:** [`{leanRef}`]({LeanGithubBase}{leanRel})");
+    }
+
+    var bookRef = GetExt(doc, "book_ref");
+    if (!string.IsNullOrWhiteSpace(bookRef))
+    {
+        lines.Add($"    - **Источник в монографии:** [`{bookRef}`]({BookGithubBase}{bookRef})");
+    }
+
+    var hoarePre = GetExt(doc, "hoare_pre");
+    if (!string.IsNullOrWhiteSpace(hoarePre))
+    {
+        lines.Add($"    - **Предусловие `{{P}}`:** {hoarePre}");
+    }
+
+    var hoarePost = GetExt(doc, "hoare_post");
+    if (!string.IsNullOrWhiteSpace(hoarePost))
+    {
+        lines.Add($"    - **Постусловие `{{Q}}`:** {hoarePost}");
+    }
+
+    lines.Add("");
+
+    var deps = graph.GetDependencies(rel);
+    if (deps.Count > 0)
+    {
+        lines.Add("## Предпосылки (сгенерировано из `depends_on`)");
+        lines.Add("");
+        foreach (var dep in deps)
+        {
+            lines.Add($"- [{docs[dep].Frontmatter!.Title}]({RelLink(rel, dep)})");
+        }
+        lines.Add("");
+    }
+
+    lines.Add(StripLeadingH1(bodies[rel]));
+    lines.Add("");
+
+    var revs = graph.GetDependents(rel);
+    if (revs.Count > 0)
+    {
+        lines.Add("## Следствия (где используется)");
+        lines.Add("");
+        foreach (var r in revs)
+        {
+            lines.Add($"- [{docs[r].Frontmatter!.Title}]({RelLink(rel, r)})");
+        }
+        lines.Add("");
+    }
+
+    if (topoIndex is int idx)
+    {
+        var navParts = new List<string>();
+        if (idx > 0)
+        {
+            var prev = topoClaims[idx - 1];
+            navParts.Add($"← [{docs[prev].Frontmatter!.Title}]({RelLink(rel, prev)})");
+        }
+        if (idx + 1 < topoClaims.Count)
+        {
+            var next = topoClaims[idx + 1];
+            navParts.Add($"[{docs[next].Frontmatter!.Title}]({RelLink(rel, next)}) →");
+        }
+        if (navParts.Count > 0)
+        {
+            lines.Add("---");
+            lines.Add("");
+            lines.Add(string.Join(" | ", navParts));
+            lines.Add("");
+        }
+    }
+
+    var outPath = Path.Combine(outRoot, rel.Replace('/', Path.DirectorySeparatorChar));
+    Directory.CreateDirectory(Path.GetDirectoryName(outPath)!);
+    File.WriteAllText(outPath, string.Join("\n", lines), new UTF8Encoding(false));
+}
+
+static void WritePortalIndex(
+    string outRoot,
+    string langCode,
+    IReadOnlyDictionary<string, ConceptDocument> docs,
+    ConceptGraph graph,
+    IReadOnlyList<string> topoClaims)
+{
+    var theory = docs["theories/dqm.md"];
+    var lines = langCode == "en"
+        ? new List<string>
+        {
+            "# DQM Research Bundle (OKF / OSN)",
+            "",
+            "Generated automatically from the single-source OKF bundle in `research/` (`tools/research.csx` + `OpenKnowledgeFormat`). Proofs are currently authored in Russian (`ru-RU`).",
+            "",
+            "## Unified Theory",
+            "",
+            $"- **[{theory.Frontmatter!.Title}](theories/dqm.md)** (`carrier: {GetExt(theory, "carrier")}`)",
+            $"  - **Precondition `{{P}}`:** {GetExt(theory, "hoare_pre")}",
+            $"  - **Postcondition `{{Q}}`:** {GetExt(theory, "hoare_post")}",
+            "",
+            "## Topological Claim Chain (`Claim Graph`)",
+            "",
+            "| # | Domain | Kind | Claim | Prerequisites (`depends_on`) | Dependents |",
+            "| :---: | :--- | :--- | :--- | :--- | :--- |"
+        }
+        : new List<string>
+        {
+            "# Исследовательский граф DQM (OKF / OSN)",
+            "",
+            "Страницы этого раздела **автоматически сгенерированы** скриптом `tools/research.csx` поверх `OpenKnowledgeFormat` из единого источника — OKF-бандла `research/`.",
+            "",
+            "## Единая теория",
+            "",
+            $"- **[{theory.Frontmatter!.Title}](theories/dqm.md)** (`carrier: {GetExt(theory, "carrier")}`)",
+            $"  - **Предусловие `{{P}}`:** {GetExt(theory, "hoare_pre")}",
+            $"  - **Постусловие `{{Q}}`:** {GetExt(theory, "hoare_post")}",
+            "",
+            "## Топологическая цепь утверждений (`Claim Graph`)",
+            "",
+            "| № | Домен | Вид | Утверждение | Предпосылки (`depends_on`) | Следствия |",
+            "| :---: | :--- | :--- | :--- | :--- | :--- |"
+        };
+
+    for (var i = 0; i < topoClaims.Count; i++)
+    {
+        var rel = topoClaims[i];
+        var doc = docs[rel];
+        var dom = GetExt(doc, "domain") ?? "—";
+        var kind = GetExt(doc, "osn_kind") ?? doc.Frontmatter!.Type ?? "Claim";
+
+        static string ShortLabel(string p) => Path.GetFileNameWithoutExtension(p).Split('-')[0];
+        var depLinks = string.Join(", ", graph.GetDependencies(rel).Select(d => $"[{ShortLabel(d)}]({d})"));
+        if (string.IsNullOrEmpty(depLinks)) depLinks = "—";
+
+        var revLinks = string.Join(", ", graph.GetDependents(rel).Where(r => r.StartsWith("claims/", StringComparison.Ordinal)).Select(r => $"[{ShortLabel(r)}]({r})"));
+        if (string.IsNullOrEmpty(revLinks)) revLinks = "—";
+
+        lines.Add($"| {i + 1} | `{dom}` | `{kind}` | [{doc.Frontmatter!.Title}]({rel}) | {depLinks} | {revLinks} |");
+    }
+
+    var diaryFiles = docs.Keys.Where(k => k.StartsWith("diary/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (diaryFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Research Diary" : "## Записи исследовательского дневника");
+        lines.Add("");
+        foreach (var d in diaryFiles)
+        {
+            lines.Add($"- [{docs[d].Frontmatter!.Title}]({d})");
+        }
+    }
+
+    var nextFiles = docs.Keys.Where(k => k.StartsWith("next-steps/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (nextFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Open Hypotheses & Next Steps (`next-steps/`)" : "## Открытые гипотезы и следующие шаги (`next-steps/`)");
+        lines.Add("");
+        foreach (var n in nextFiles)
+        {
+            var doc = docs[n];
+            var kind = GetExt(doc, "osn_kind") ?? doc.Frontmatter!.Type ?? "Claim";
+            lines.Add($"- `{kind}` — [{doc.Frontmatter!.Title}]({n})");
+        }
+    }
+
+    File.WriteAllText(Path.Combine(outRoot, "index.md"), string.Join("\n", lines) + "\n", new UTF8Encoding(false));
+}
