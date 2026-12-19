@@ -6,6 +6,7 @@ status: stable
 tags: [claim, theorem, a16, pauli-exclusion, fermion, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
+wikidata: "Q131594"
 depends_on:
   - claims/11a-a7-density-ceiling.md
   - claims/11c-a8-heisenberg-deadband-41.md

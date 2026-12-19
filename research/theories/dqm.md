@@ -11,12 +11,14 @@ hoare_pre: "U замкнута по взаимодействиям (нет вн�
 hoare_post: "d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция"
 depends_on:
   - claims/01-no-external-observer.md
-  - claims/02-no-external-memory-and-finite-register.md
-  - claims/02a-two-sorted-maltsev-model.md
+  - claims/02a-no-external-memory.md
+  - claims/02b-finite-cell-register.md
+  - claims/02c-reversible-two-step-evolution.md
   - claims/03-catalan-equation.md
-  - claims/04-z512-phase-ring.md
+  - claims/04a-z512-phase-ring.md
+  - claims/04b-vacuum-quantum-mu-vac.md
   - claims/05-nearest-edge-step.md
-  - claims/06-cuboctahedron-o2-3.md
+  - claims/06-cuboctahedron-so3-dimension.md
   - claims/07-cuboctahedron-laplacian-isotropy.md
   - claims/08a-a1-causality.md
   - claims/08b-a2-locality.md
@@ -34,8 +36,8 @@ depends_on:
   - claims/12b-a11-vortex-stability.md
   - claims/12c-a9-discrete-cauchy-riemann.md
   - claims/12d-a12-macro-isotropy.md
-  - claims/z4-base-register-and-rumer-octets.md
   - claims/splicing-branch-window-12-42.md
+  - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

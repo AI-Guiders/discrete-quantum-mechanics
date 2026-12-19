@@ -4,11 +4,12 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Wikidata:** [`Q2984997`](https://www.wikidata.org/wiki/Q2984997)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [02. Отсутствие внешней памяти у природы и конечность регистра ячейки](02-no-external-memory-and-finite-register.md)
-- [04. Девятибитный регистр Z_512 и вакуумный квант mu_vac = 1](04-z512-phase-ring.md)
+- [02c. Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md)
+- [04a. Девятибитный регистр Z_512 и три его разложения](04a-z512-phase-ring.md)
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
 - [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](09c-a4-spinor-coherence.md)
@@ -19,7 +20,7 @@
 
 ## Доказательство (`TextProof`)
 
-1. В силу [02](02-no-external-memory-and-finite-register.md) эволюция без внешней памяти локально двухтактова и обратима во времени.
+1. В силу [02](02c-reversible-two-step-evolution.md) эволюция без внешней памяти локально двухтактова и обратима во времени.
 2. Отсутствие выделенного абсолютного нуля на циклическом кольце $\mathbb{Z}_{512}$ (сдвиговая инвариантность $(q+1, p+1) \mapsto q'+1$) даёт:
 
     $$

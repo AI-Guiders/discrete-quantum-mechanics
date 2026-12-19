@@ -4,10 +4,11 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Lean 4:** [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Wikidata:** [`Q622741`](https://www.wikidata.org/wiki/Q622741)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [06. Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](06-cuboctahedron-o2-3.md)
+- [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 
 ## Утверждение

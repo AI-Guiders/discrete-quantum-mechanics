@@ -6,8 +6,9 @@ status: stable
 tags: [claim, theorem, a9, cauchy-riemann, holonomy, dqm]
 domain: electrodynamics
 osn_kind: Theorem
+wikidata: "Q622741"
 depends_on:
-  - claims/06-cuboctahedron-o2-3.md
+  - definitions/cuboctahedron-o2-3.md
   - claims/12a-a10-flux-quantization.md
 lean_ref: "lean/MtCarrier/FaceAlgebra.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"

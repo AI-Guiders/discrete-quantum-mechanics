@@ -7,9 +7,9 @@ tags: [claim, theorem, a1, causality, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
-  - claims/02-no-external-memory-and-finite-register.md
+  - claims/02c-reversible-two-step-evolution.md
   - claims/05-nearest-edge-step.md
-  - claims/06-cuboctahedron-o2-3.md
+  - definitions/cuboctahedron-o2-3.md
   - definitions/light-cone.md
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
@@ -27,8 +27,8 @@ generated:
 
 ## Доказательство (`TextProof`)
 
-1. По [02](02-no-external-memory-and-finite-register.md) у системы нет внешней памяти или глобального буфера, способного передавать состояние между удалёнными узлами в обход решётки.
-2. По [05](05-nearest-edge-step.md) и [06](06-cuboctahedron-o2-3.md) любой элементарный перенос за один такт $\Delta t = 1$ соединяет узел $x$ только с $12$ ближайшими двухосевыми соседями $\mathbf{e} \in O_2(3)$. Следовательно, локальный оператор эволюции в узле $x$ является функцией исключительно $13$-узлового ядра $B_1(x) = \{x\} \cup (x + O_2(3))$:
+1. По [02](02c-reversible-two-step-evolution.md) у системы нет внешней памяти или глобального буфера, способного передавать состояние между удалёнными узлами в обход решётки.
+2. По [05](05-nearest-edge-step.md) и [06](../definitions/cuboctahedron-o2-3.md) любой элементарный перенос за один такт $\Delta t = 1$ соединяет узел $x$ только с $12$ ближайшими двухосевыми соседями $\mathbf{e} \in O_2(3)$. Следовательно, локальный оператор эволюции в узле $x$ является функцией исключительно $13$-узлового ядра $B_1(x) = \{x\} \cup (x + O_2(3))$:
 
     $$
     s_{t+1}(x) = g_{\mathrm{loc}}\bigl(s_t|_{B_1(x)}\bigr).

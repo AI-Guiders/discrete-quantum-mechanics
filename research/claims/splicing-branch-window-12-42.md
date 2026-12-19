@@ -6,6 +6,7 @@ status: draft
 tags: [claim, splicing, introns, cuboctahedron, dqm]
 domain: genetics
 osn_kind: Prediction
+wikidata: "Q237218"
 formula_id: "g06-012"
 language: ru-RU
 generated:

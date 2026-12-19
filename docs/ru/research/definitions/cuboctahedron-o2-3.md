@@ -1,0 +1,40 @@
+# Кубооктаэдр O_2(3) как координационная оболочка 12 соседей
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Definition` (`Definition`) · **Домен:** `lattice-geometry` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+    - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Wikidata:** [`Q847941`](https://www.wikidata.org/wiki/Q847941)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
+- [05. Шаг эволюции строго по ближайшему двухосевому ребру](../claims/05-nearest-edge-step.md)
+
+Для размерности $d = 3$ ([03](../claims/03-catalan-equation.md)) и шага эволюции строго по ближайшему двухосевому ребру ([05](../claims/05-nearest-edge-step.md)) координационная оболочка ячейки определяется множеством векторов:
+
+$$
+O_2(3) = \bigl\{\, \pm\mathbf{e}_i \pm \mathbf{e}_j \;\big|\; 1 \le i < j \le 3 \,\bigr\}.
+$$
+
+## Геометрические свойства
+
+1. По $4$ вершины квадрата лежат в каждой из трёх взаимно ортогональных координатных плоскостей ($xy$, $xz$, $yz$), что даёт координационное число:
+
+    $$
+    |O_2(3)| = \binom{3}{2} \cdot 2^2 = 12.
+    $$
+
+2. Это серединные точки $12$ рёбер куба вокруг центра $(0,0,0)$ — архимедов многогранник **кубооктаэдр** ($6$ квадратных граней и $8$ равносторонних треугольных граней), порождающий ГЦК-решётку $\Lambda_{\mathrm{FCC}}$.
+3. Расстояние от центра до всех $12$ вершин и между любыми соседними вершинами оболочки одинаково и равно $\sqrt{2}$.
+
+## Следствия (где используется)
+
+- [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
+- [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](../claims/07-cuboctahedron-laplacian-isotropy.md)
+- [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](../claims/08a-a1-causality.md)
+- [08b. Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md)
+- [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](../claims/09a-a5-vacuum-floor.md)
+- [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md)
+- [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](../claims/12c-a9-discrete-cauchy-riemann.md)
+- [Световой конус](light-cone.md)

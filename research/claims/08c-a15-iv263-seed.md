@@ -7,7 +7,8 @@ tags: [claim, theorem, a15, iv263, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
-  - claims/04-z512-phase-ring.md
+  - claims/04a-z512-phase-ring.md
+  - claims/04b-vacuum-quantum-mu-vac.md
   - claims/08b-a2-locality.md
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"

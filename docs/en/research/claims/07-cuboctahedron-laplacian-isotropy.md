@@ -4,10 +4,12 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Wikidata:** [`Q451881`](https://www.wikidata.org/wiki/Q451881)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [06. Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](06-cuboctahedron-o2-3.md)
+- [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
+- [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](06-cuboctahedron-so3-dimension.md)
 
 ## Утверждение
 
@@ -36,4 +38,4 @@
 
 ---
 
-← [06. Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](06-cuboctahedron-o2-3.md) | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md) →
+← [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](06-cuboctahedron-so3-dimension.md) | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md) →

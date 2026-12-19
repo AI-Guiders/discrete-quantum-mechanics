@@ -5,7 +5,7 @@
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../claims/z4-base-register-and-rumer-octets.md)
+- [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](claude-conjectures-catalog1.md)
 
 ## Постановка

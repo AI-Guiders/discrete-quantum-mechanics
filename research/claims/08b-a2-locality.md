@@ -7,7 +7,7 @@ tags: [claim, theorem, a2, locality, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
-  - claims/06-cuboctahedron-o2-3.md
+  - definitions/cuboctahedron-o2-3.md
   - claims/08a-a1-causality.md
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"

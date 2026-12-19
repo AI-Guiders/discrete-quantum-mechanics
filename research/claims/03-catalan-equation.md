@@ -6,8 +6,9 @@ status: stable
 tags: [claim, theorem, catalan, d3, dqm]
 domain: foundations
 osn_kind: Theorem
+wikidata: "Q174955"
 depends_on:
-  - claims/02-no-external-memory-and-finite-register.md
+  - claims/02b-finite-cell-register.md
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU

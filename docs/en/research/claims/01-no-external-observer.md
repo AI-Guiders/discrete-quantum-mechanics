@@ -25,10 +25,11 @@
 
 ## Следствия (где используется)
 
-- [02. Отсутствие внешней памяти у природы и конечность регистра ячейки](02-no-external-memory-and-finite-register.md)
+- [02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md)
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
 
-[02. Отсутствие внешней памяти у природы и конечность регистра ячейки](02-no-external-memory-and-finite-register.md) →
+[02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md) →

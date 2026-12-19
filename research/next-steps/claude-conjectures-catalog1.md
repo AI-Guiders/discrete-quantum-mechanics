@@ -7,7 +7,7 @@ tags: [next-steps, hypothesis, claude-conjectures, genetics, splicing]
 domain: biology
 osn_kind: Hypothesis
 depends_on:
-  - claims/z4-base-register-and-rumer-octets.md
+  - claims/z4-rumer-synonymy-14-of-16.md
   - claims/splicing-branch-window-12-42.md
 source_url: "https://conjectures.claude.com/genome-gazing"
 language: ru-RU

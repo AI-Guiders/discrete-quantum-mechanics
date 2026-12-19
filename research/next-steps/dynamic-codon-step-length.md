@@ -7,7 +7,7 @@ tags: [next-steps, hypothesis, genetics, frameshift, quadruplet-codons]
 domain: genetics
 osn_kind: Hypothesis
 depends_on:
-  - claims/z4-base-register-and-rumer-octets.md
+  - claims/z4-rumer-synonymy-14-of-16.md
   - next-steps/claude-conjectures-catalog1.md
 language: ru-RU
 generated:

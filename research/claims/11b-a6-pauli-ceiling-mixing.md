@@ -7,7 +7,7 @@ tags: [claim, theorem, a6, pauli-ceiling, mixing, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
-  - claims/04-z512-phase-ring.md
+  - claims/04a-z512-phase-ring.md
   - claims/10-symplectic-verlet-a13.md
 lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"

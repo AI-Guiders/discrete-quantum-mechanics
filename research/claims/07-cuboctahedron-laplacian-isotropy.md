@@ -6,8 +6,10 @@ status: stable
 tags: [claim, theorem, isotropy, laplacian, cuboctahedron, dqm]
 domain: lattice-geometry
 osn_kind: Theorem
+wikidata: "Q451881"
 depends_on:
-  - claims/06-cuboctahedron-o2-3.md
+  - definitions/cuboctahedron-o2-3.md
+  - claims/06-cuboctahedron-so3-dimension.md
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU

@@ -7,7 +7,7 @@ tags: [claim, theorem, a7, density-ceiling, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
-  - claims/04-z512-phase-ring.md
+  - claims/04a-z512-phase-ring.md
   - claims/09b-a3-unitarity.md
 lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
@@ -25,7 +25,7 @@ generated:
 
 ## Доказательство (`TextProof`)
 
-1. Из разбиения $9$-битного регистра ($3 + 6$ бит, [04](04-z512-phase-ring.md)) дробная мантисса амплитуды ограничена $K_P = 2^6 = 64$.
+1. Из разбиения $9$-битного регистра ($3 + 6$ бит, [04](04a-z512-phase-ring.md)) дробная мантисса амплитуды ограничена $K_P = 2^6 = 64$.
 2. По [09b](09b-a3-unitarity.md) амплитуды $\mu_c$ сохраняются при эволюции, поэтому потолок четверть-диска инвариантен во времени:
 
     $$

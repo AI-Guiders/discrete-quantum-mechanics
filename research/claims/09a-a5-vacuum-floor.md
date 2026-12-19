@@ -7,8 +7,9 @@ tags: [claim, theorem, a5, vacuum-floor, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
-  - claims/04-z512-phase-ring.md
-  - claims/06-cuboctahedron-o2-3.md
+  - claims/04a-z512-phase-ring.md
+  - claims/04b-vacuum-quantum-mu-vac.md
+  - definitions/cuboctahedron-o2-3.md
 lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU

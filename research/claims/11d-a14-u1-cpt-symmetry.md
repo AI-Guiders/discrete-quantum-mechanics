@@ -6,6 +6,7 @@ status: stable
 tags: [claim, theorem, a14, u1, cpt, symmetry, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
+wikidata: "Q260060"
 depends_on:
   - claims/09c-a4-spinor-coherence.md
   - claims/10-symplectic-verlet-a13.md

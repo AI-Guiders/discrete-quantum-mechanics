@@ -4,10 +4,11 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Wikidata:** [`Q174955`](https://www.wikidata.org/wiki/Q174955)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [02. Отсутствие внешней памяти у природы и конечность регистра ячейки](02-no-external-memory-and-finite-register.md)
+- [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
 
 ## Утверждение
 
@@ -28,10 +29,11 @@ $$
 
 ## Следствия (где используется)
 
-- [04. Девятибитный регистр Z_512 и вакуумный квант mu_vac = 1](04-z512-phase-ring.md)
-- [06. Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](06-cuboctahedron-o2-3.md)
+- [04a. Девятибитный регистр Z_512 и три его разложения](04a-z512-phase-ring.md)
+- [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
+- [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
 
-← [02a. Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](02a-two-sorted-maltsev-model.md) | [04. Девятибитный регистр Z_512 и вакуумный квант mu_vac = 1](04-z512-phase-ring.md) →
+← [02c. Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md) | [04a. Девятибитный регистр Z_512 и три его разложения](04a-z512-phase-ring.md) →

@@ -6,9 +6,10 @@ status: stable
 tags: [claim, theorem, a13, verlet, symplectic, reversibility, dqm]
 domain: quantum-dynamics
 osn_kind: Theorem
+wikidata: "Q2984997"
 depends_on:
-  - claims/02-no-external-memory-and-finite-register.md
-  - claims/04-z512-phase-ring.md
+  - claims/02c-reversible-two-step-evolution.md
+  - claims/04a-z512-phase-ring.md
   - claims/09a-a5-vacuum-floor.md
   - claims/09b-a3-unitarity.md
   - claims/09c-a4-spinor-coherence.md
@@ -28,7 +29,7 @@ generated:
 
 ## Доказательство (`TextProof`)
 
-1. В силу [02](02-no-external-memory-and-finite-register.md) эволюция без внешней памяти локально двухтактова и обратима во времени.
+1. В силу [02](02c-reversible-two-step-evolution.md) эволюция без внешней памяти локально двухтактова и обратима во времени.
 2. Отсутствие выделенного абсолютного нуля на циклическом кольце $\mathbb{Z}_{512}$ (сдвиговая инвариантность $(q+1, p+1) \mapsto q'+1$) даёт:
 
     $$

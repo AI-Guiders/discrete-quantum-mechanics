@@ -8,8 +8,8 @@ domain: quantum-dynamics
 osn_kind: Definition
 wikidata: "Q1137903"
 depends_on:
-  - claims/02a-two-sorted-maltsev-model.md
-  - claims/06-cuboctahedron-o2-3.md
+  - definitions/two-sorted-maltsev-model.md
+  - definitions/cuboctahedron-o2-3.md
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
@@ -19,11 +19,11 @@ generated:
 
 # Световой конус
 
-Физический объект один — область причинного влияния события $(x, t_0)$ на остальные события. В двусортной математической модели $\mathfrak{A} = \langle \mathcal{M},\ \mathcal{T};\ \pi_{\mathcal{M}\to\mathcal{T}},\ \iota_{\mathcal{T}\to\mathcal{M}} \rangle$ ([02a](../claims/02a-two-sorted-maltsev-model.md)) он представляется в двух сортах:
+Физический объект один — область причинного влияния события $(x, t_0)$ на остальные события. В двусортной математической модели $\mathfrak{A} = \langle \mathcal{M},\ \mathcal{T};\ \pi_{\mathcal{M}\to\mathcal{T}},\ \iota_{\mathcal{T}\to\mathcal{M}} \rangle$ ([02a](../definitions/two-sorted-maltsev-model.md)) он представляется в двух сортах:
 
 ## 1. В дискретном сорте $\mathcal{M}$
 
-Для шага эволюции по координационной оболочке $O_2(3)$ ([06](../claims/06-cuboctahedron-o2-3.md)) за $t \ge 0$ тактов множество узлов $y$, достижимых из $x$, задаётся графовой метрикой $d_{\mathrm{FCC}}$:
+Для шага эволюции по координационной оболочке $O_2(3)$ ([06](../definitions/cuboctahedron-o2-3.md)) за $t \ge 0$ тактов множество узлов $y$, достижимых из $x$, задаётся графовой метрикой $d_{\mathrm{FCC}}$:
 
 $$
 \mathcal{C}_{\mathcal{M}}(x, t) = \bigl\{\, y \in \Lambda_{\mathrm{FCC}} \;\big|\; d_{\mathrm{FCC}}(x, y) \le t \,\bigr\}.

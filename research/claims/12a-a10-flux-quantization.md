@@ -8,7 +8,7 @@ domain: electrodynamics
 osn_kind: Theorem
 depends_on:
   - claims/01-no-external-observer.md
-  - claims/04-z512-phase-ring.md
+  - claims/04a-z512-phase-ring.md
 lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
