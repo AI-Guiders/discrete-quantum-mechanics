@@ -108,7 +108,7 @@
 - `Text` — [Текстовое доказательство порога дискретности 41 (A8)](proofs/11c-a8-heisenberg-deadband-41-text.md)
 - `Machine` — [Машинное доказательство A14 в Lean 4 (WorldTrajectory.lean / FaceAlgebra.lean)](proofs/11d-a14-u1-cpt-symmetry-lean4.md)
 - `Text` — [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](proofs/11d-a14-u1-cpt-symmetry-text.md)
-- `Machine` — [Машинное доказательство A16 в Lean 4 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md)
+- `Machine` — [Машинное доказательство A16 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md)
 - `Text` — [Текстовое доказательство стационарности запрета Паули A16](proofs/11e-a16-pauli-exclusion-text.md)
 
 ## Сущности (`Entity`)

@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind", "verifier", "theorem"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind", "verifier", "prover", "file", "theorem"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -253,10 +253,19 @@ static void RenderConceptPage(
         lines.Add($"    - **Вид доказательства:** `{proofKind}`");
     }
 
-    var verifier = GetExt(doc, "verifier");
+    var verifier = GetExt(doc, "prover") ?? GetExt(doc, "verifier");
     if (!string.IsNullOrWhiteSpace(verifier))
     {
-        lines.Add($"    - **Верификатор:** `{verifier}`");
+        lines.Add($"    - **Прувер / верификатор:** `{verifier}`");
+    }
+
+    var fileRef = GetExt(doc, "file");
+    if (!string.IsNullOrWhiteSpace(fileRef))
+    {
+        var fileUrl = fileRef.StartsWith("lean/", StringComparison.Ordinal)
+            ? $"{LeanGithubBase}{fileRef[5..]}"
+            : $"{BookGithubBase}{fileRef}";
+        lines.Add($"    - **Файл:** [`{fileRef}`]({fileUrl})");
     }
 
     var theoremRef = GetExt(doc, "theorem");
@@ -372,15 +381,19 @@ static void RenderConceptPage(
             lines.Add($"## Доказательство (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
             lines.Add("");
             var pLean = GetExt(pDoc, "lean_ref");
+            var pFile = GetExt(pDoc, "file");
             var pBook = GetExt(pDoc, "book_ref");
-            var pVerifier = GetExt(pDoc, "verifier");
+            var pVerifier = GetExt(pDoc, "prover") ?? GetExt(pDoc, "verifier");
             var pTheorem = GetExt(pDoc, "theorem");
-            if (!string.IsNullOrWhiteSpace(pLean))
+            var targetFile = !string.IsNullOrWhiteSpace(pFile) ? pFile : pLean;
+            if (!string.IsNullOrWhiteSpace(targetFile))
             {
-                var pLeanRel = pLean.StartsWith("lean/", StringComparison.Ordinal) ? pLean[5..] : pLean;
+                var fileUrl = targetFile.StartsWith("lean/", StringComparison.Ordinal)
+                    ? $"{LeanGithubBase}{targetFile[5..]}"
+                    : $"{BookGithubBase}{targetFile}";
                 var verPrefix = string.IsNullOrWhiteSpace(pVerifier) ? "Lean 4" : pVerifier;
                 var thmSuffix = string.IsNullOrWhiteSpace(pTheorem) ? "" : $" · `{pTheorem}`";
-                lines.Add($"*{verPrefix}:* [`{pLean}`]({LeanGithubBase}{pLeanRel}){thmSuffix}");
+                lines.Add($"*{verPrefix}:* [`{targetFile}`]({fileUrl}){thmSuffix}");
                 lines.Add("");
             }
             else if (!string.IsNullOrWhiteSpace(pVerifier) || !string.IsNullOrWhiteSpace(pTheorem))

@@ -161,7 +161,7 @@ generated:
 * [Текстовое доказательство порога дискретности 41 (A8)](proofs/11c-a8-heisenberg-deadband-41-text.md) - Точная делимость 533 / 13 = 41 и бездиссипативная мёртвая зона при |Phi| < 41.
 * [Машинное доказательство A14 в Lean 4 (WorldTrajectory.lean / FaceAlgebra.lean)](proofs/11d-a14-u1-cpt-symmetry-lean4.md) - Теоремы a14_u1_global_phase_shift_invariance и projC_even_projS_odd_interior.
 * [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](proofs/11d-a14-u1-cpt-symmetry-text.md) - Инвариантность разностей фаз при глобальном сдвиге, чётность C(a), нечётность S(a) и обратимость шага Верле.
-* [Машинное доказательство A16 в Lean 4 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md) - Теорема pauli_predicate_time_invariant в lean/MtCarrier/PolarVerletParabola.lean.
+* [Машинное доказательство A16 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md) - Формальная верификация стационарности предиката Паули pauli_predicate_time_invariant.
 * [Текстовое доказательство стационарности запрета Паули A16](proofs/11e-a16-pauli-exclusion-text.md) - Временная инвариантность предиката Паули в полярном регистре и постоянный сдвиг 256 тиков.
 
 # Research Diary
