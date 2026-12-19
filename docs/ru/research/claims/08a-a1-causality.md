@@ -32,6 +32,7 @@
 
 - [08b. Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
 - [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](16-zigzag-mass-mechanism.md)
+- [16b. Этаж 1: три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - definitions/cuboctahedron-o2-3.md
   - claims/08b-a2-locality.md
+  - claims/16b-floor1-dressing-radius-and-cloud.md
 lean_ref: "lean/MtCarrier/ParticleSpectrum.lean"
 book_ref: "book/sources/chapters/12-floor2.tex"
 language: ru-RU
