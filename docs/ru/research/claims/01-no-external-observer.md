@@ -28,7 +28,7 @@
 - [02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md)
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
-- [2026-12-19: От требований физики к уравнению Каталана и дискретному Максвеллу](../diary/2026-12-19-core-axioms-catalan-and-maxwell.md)
+- [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

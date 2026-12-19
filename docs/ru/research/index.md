@@ -87,10 +87,14 @@
 
 ## Записи исследовательского дневника
 
+- [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
+- [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](diary/2026-12-19-02-catalan-equation-d3.md)
+- [2026-12-19: Развилка ГЦК (кубооктаэдр) против ГПУ (антикубооктаэдр)](diary/2026-12-19-03-fcc-vs-hcp-anticuboctahedron.md)
+- [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
+- [2026-12-19: Почему отбросили полиномы от pi и вычет 1/(4pi) для α_fs](diary/2026-12-19-05-alpha-rejecting-pi-polynomials.md)
+- [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [2026-12-19: Встреча с Catalog I (Claude Conjectures) и запуск OKF-бандла](diary/2026-12-19-catalog1-genetic-codes-and-splicing.md)
-- [2026-12-19: От требований физики к уравнению Каталана и дискретному Максвеллу](diary/2026-12-19-core-axioms-catalan-and-maxwell.md)
 - [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](diary/2026-12-19-entity-and-two-sorted-definitions.md)
-- [2026-12-19: Путь к точной алгебраической формуле α_fs ∈ Q(√2)](diary/2026-12-19-fine-structure-alpha-path.md)
 
 ## Открытые гипотезы и следующие шаги (`next-steps/`)
 
