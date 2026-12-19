@@ -42,8 +42,8 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 28 | `model-theory` | `M->T` | `Theorem` | [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](claims/14-measurement-commutativity-bn.md) | [measurement](operators/measurement-operator-bn.md), [coboundary](operators/coboundary-operators.md), [12a](claims/12a-a10-flux-quantization.md) | — |
 | 29 | `electrodynamics` | `M` | `Theorem` | [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](claims/15a-coulomb-force-channels-m97.md) | [04a](claims/04a-z512-phase-ring.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md), [fine](definitions/fine-structure-constant-m.md) | [15b](claims/15b-fine-structure-alpha-q-sqrt2.md), [17c](claims/17c-baryon-clique-k3-and-ckm.md) |
 | 30 | `electrodynamics` | `M` | `Theorem` | [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](claims/15b-fine-structure-alpha-q-sqrt2.md) | [15a](claims/15a-coulomb-force-channels-m97.md), [fine](definitions/fine-structure-constant-m.md) | [16](claims/16-zigzag-mass-mechanism.md) |
-| 31 | `quantum-dynamics` | `M->T` | `Theorem` | [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](claims/16-zigzag-mass-mechanism.md) | [planckon](definitions/planckon.md), [08a](claims/08a-a1-causality.md), [11a](claims/11a-a7-density-ceiling.md), [15b](claims/15b-fine-structure-alpha-q-sqrt2.md) | — |
-| 32 | `quantum-dynamics` | `M` | `Theorem` | [16a. Два внутренних регистра планкона и лестница энергии n_E = floor(|Phi| / 41)](claims/16a-floor0-energy-ladder-ne.md) | [planckon](definitions/planckon.md), [spinor](definitions/spinor-m.md), [11c](claims/11c-a8-heisenberg-deadband-41.md) | [16b](claims/16b-floor1-dressing-radius-and-cloud.md) |
+| 31 | `quantum-dynamics` | `M->T` | `Theorem` | [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](claims/16-zigzag-mass-mechanism.md) | [binary](definitions/binary-occupancy.md), [08a](claims/08a-a1-causality.md), [11a](claims/11a-a7-density-ceiling.md), [15b](claims/15b-fine-structure-alpha-q-sqrt2.md) | — |
+| 32 | `quantum-dynamics` | `M` | `Theorem` | [16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](claims/16a-floor0-energy-ladder-ne.md) | [binary](definitions/binary-occupancy.md), [spinor](definitions/spinor-m.md), [11c](claims/11c-a8-heisenberg-deadband-41.md) | [16b](claims/16b-floor1-dressing-radius-and-cloud.md) |
 | 33 | `quantum-dynamics` | `M` | `Theorem` | [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](claims/16b-floor1-dressing-radius-and-cloud.md) | [16a](claims/16a-floor0-energy-ladder-ne.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md), [08a](claims/08a-a1-causality.md) | [17a](claims/17a-c13-clique-atlas-k4-k5.md) |
 | 34 | `lattice-geometry` | `M` | `Theorem` | [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](claims/17a-c13-clique-atlas-k4-k5.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md), [08b](claims/08b-a2-locality.md), [16b](claims/16b-floor1-dressing-radius-and-cloud.md) | [17b](claims/17b-electron-rotor-1-1-4-7.md), [17c](claims/17c-baryon-clique-k3-and-ckm.md) |
 | 35 | `quantum-dynamics` | `M` | `Theorem` | [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](claims/17b-electron-rotor-1-1-4-7.md) | [17a](claims/17a-c13-clique-atlas-k4-k5.md), [vortex](definitions/vortex-m.md), [spinor](definitions/spinor-m.md) | — |
@@ -64,6 +64,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 
 ## Definitions (`Definition`)
 
+- `quantum-dynamics` — [Бинарная занятость ячейки b(x) ∈ {0, 1}](definitions/binary-occupancy.md)
 - `lattice-geometry` — [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](definitions/cuboctahedron-o2-3.md) · Wikidata [`Q847941`](https://www.wikidata.org/wiki/Q847941)
 - `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт M)](definitions/fine-structure-constant-m.md)
 - `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт T)](definitions/fine-structure-constant-t.md)
@@ -73,7 +74,6 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `electrodynamics` — [Голономия (сорт T)](definitions/holonomy-t.md) · Wikidata [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 - `quantum-dynamics` — [Световой конус (сорт M)](definitions/light-cone-m.md)
 - `quantum-dynamics` — [Световой конус (сорт T)](definitions/light-cone-t.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
-- `quantum-dynamics` — [Планкон (бинарная занятость ячейки)](definitions/planckon.md)
 - `quantum-dynamics` — [Спинор (сорт M)](definitions/spinor-m.md)
 - `quantum-dynamics` — [Спинор (сорт T)](definitions/spinor-t.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 - `model-theory` — [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](definitions/two-sorted-maltsev-model.md)

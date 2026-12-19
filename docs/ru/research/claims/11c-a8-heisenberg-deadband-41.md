@@ -27,7 +27,7 @@
 ## Следствия (где используется)
 
 - [11e. Теорема A16: стационарность фермионного запрета Паули](11e-a16-pauli-exclusion.md)
-- [16a. Два внутренних регистра планкона и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)
+- [16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
