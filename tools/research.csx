@@ -27,12 +27,13 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "carrier", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain"
+        "language", "domain", "wikidata"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
 {
     ["theories"] = "Theories",
+    ["definitions"] = "Definitions",
     ["claims"] = "Claims",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
@@ -195,6 +196,12 @@ static void RenderConceptPage(
         lines.Add($"    - **Источник в монографии:** [`{bookRef}`]({BookGithubBase}{bookRef})");
     }
 
+    var wikidata = GetExt(doc, "wikidata");
+    if (!string.IsNullOrWhiteSpace(wikidata))
+    {
+        lines.Add($"    - **Wikidata:** [`{wikidata}`](https://www.wikidata.org/wiki/{wikidata})");
+    }
+
     var hoarePre = GetExt(doc, "hoare_pre");
     if (!string.IsNullOrWhiteSpace(hoarePre))
     {
@@ -322,6 +329,22 @@ static void WritePortalIndex(
         if (string.IsNullOrEmpty(revLinks)) revLinks = "—";
 
         lines.Add($"| {i + 1} | `{dom}` | `{kind}` | [{doc.Frontmatter!.Title}]({rel}) | {depLinks} | {revLinks} |");
+    }
+
+    var defFiles = docs.Keys.Where(k => k.StartsWith("definitions/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (defFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Definitions (`Definition`)" : "## Определения (`Definition`)");
+        lines.Add("");
+        foreach (var d in defFiles)
+        {
+            var doc = docs[d];
+            var dom = GetExt(doc, "domain") ?? "—";
+            var wd = GetExt(doc, "wikidata");
+            var wdStr = string.IsNullOrWhiteSpace(wd) ? "" : $" · Wikidata [`{wd}`](https://www.wikidata.org/wiki/{wd})";
+            lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({d}){wdStr}");
+        }
     }
 
     var diaryFiles = docs.Keys.Where(k => k.StartsWith("diary/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();

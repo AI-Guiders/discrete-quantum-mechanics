@@ -28,6 +28,8 @@ nav:
       - "Overview": research/index.md
       - "Theory":
           - "@(en|ru)/research/theories/*.md"
+      - "Definitions":
+          - "@(en|ru)/research/definitions/*.md"
       - "Claims (Foundations & Physics)":
           - "@(en|ru)/research/claims/0*.md"
           - "@(en|ru)/research/claims/1*.md"

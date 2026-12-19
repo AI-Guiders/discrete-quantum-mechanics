@@ -33,6 +33,7 @@ $$
 
 ## Следствия (где используется)
 
+- [Световой конус](../definitions/light-cone.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

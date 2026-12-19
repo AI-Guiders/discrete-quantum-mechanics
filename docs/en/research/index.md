@@ -20,7 +20,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 6 | `lattice-geometry` | `Lemma` | [05. Шаг эволюции строго по ближайшему двухосевому ребру](claims/05-nearest-edge-step.md) | [02](claims/02-no-external-memory-and-finite-register.md) | [06](claims/06-cuboctahedron-o2-3.md), [08a](claims/08a-a1-causality.md) |
 | 7 | `lattice-geometry` | `Theorem` | [06. Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](claims/06-cuboctahedron-o2-3.md) | [03](claims/03-catalan-equation.md), [05](claims/05-nearest-edge-step.md) | [07](claims/07-cuboctahedron-laplacian-isotropy.md), [08a](claims/08a-a1-causality.md), [08b](claims/08b-a2-locality.md), [09a](claims/09a-a5-vacuum-floor.md), [11c](claims/11c-a8-heisenberg-deadband-41.md), [12c](claims/12c-a9-discrete-cauchy-riemann.md) |
 | 8 | `lattice-geometry` | `Theorem` | [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](claims/07-cuboctahedron-laplacian-isotropy.md) | [06](claims/06-cuboctahedron-o2-3.md) | [12d](claims/12d-a12-macro-isotropy.md) |
-| 9 | `quantum-dynamics` | `Theorem` | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](claims/08a-a1-causality.md) | [02](claims/02-no-external-memory-and-finite-register.md), [05](claims/05-nearest-edge-step.md), [06](claims/06-cuboctahedron-o2-3.md) | [08b](claims/08b-a2-locality.md) |
+| 9 | `quantum-dynamics` | `Theorem` | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](claims/08a-a1-causality.md) | [02](claims/02-no-external-memory-and-finite-register.md), [05](claims/05-nearest-edge-step.md), [06](claims/06-cuboctahedron-o2-3.md), [light](definitions/light-cone.md) | [08b](claims/08b-a2-locality.md) |
 | 10 | `quantum-dynamics` | `Theorem` | [08b. Теорема A2: локальность и центральная симметрия O_2(3)](claims/08b-a2-locality.md) | [06](claims/06-cuboctahedron-o2-3.md), [08a](claims/08a-a1-causality.md) | [08c](claims/08c-a15-iv263-seed.md) |
 | 11 | `quantum-dynamics` | `Theorem` | [08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263](claims/08c-a15-iv263-seed.md) | [04](claims/04-z512-phase-ring.md), [08b](claims/08b-a2-locality.md) | — |
 | 12 | `quantum-dynamics` | `Theorem` | [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](claims/09a-a5-vacuum-floor.md) | [04](claims/04-z512-phase-ring.md), [06](claims/06-cuboctahedron-o2-3.md) | [09b](claims/09b-a3-unitarity.md), [10](claims/10-symplectic-verlet-a13.md) |
@@ -38,6 +38,10 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 24 | `electrodynamics` | `Theorem` | [12d. Теорема A12: макроизотропия дискретного лапласиана](claims/12d-a12-macro-isotropy.md) | [07](claims/07-cuboctahedron-laplacian-isotropy.md), [12c](claims/12c-a9-discrete-cauchy-riemann.md) | — |
 | 25 | `genetics` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
 | 26 | `genetics` | `Definition` | [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](claims/z4-base-register-and-rumer-octets.md) | — | — |
+
+## Definitions (`Definition`)
+
+- `quantum-dynamics` — [Световой конус](definitions/light-cone.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
 
 ## Research Diary
 
