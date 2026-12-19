@@ -149,6 +149,14 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `Machine` — [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](proofs/18c-two-speeds-c0-and-c-lean4.md)
 - `Text` — [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](proofs/18c-two-speeds-c0-and-c-text.md)
 - `Text` — [Текстовый расчёт эталона секунды без цезия-133 и G](proofs/18d-second-without-cesium-text.md)
+- `Text` — [Текстовое доказательство предела Навье–Стокса и снятия вихревой сингулярности](proofs/19a-navier-stokes-and-vortex-regularization-text.md)
+- `Text` — [Текстовое доказательство предела Гинзбурга–Ландау и НУШ](proofs/19b-ginzburg-landau-and-nlse-text.md)
+- `Text` — [Текстовое доказательство туннелирования на решётке и правила Борна](proofs/19c-lattice-tunneling-and-born-rule-text.md)
+- `Text` — [Текстовый вывод упругой деформации океана и шаблона Редже](proofs/20a-gravity-elastic-regge-einstein-text.md)
+- `Text` — [Текстовое доказательство gamma_PPN = 1 и отклонения света](proofs/20b-gravity-ppn-gamma-1-light-deflection-text.md)
+- `Text` — [Текстовое доказательство двух поляризаций гравитационных волн](proofs/20c-gravitational-waves-two-polarizations-text.md)
+- `Text` — [Текстовое доказательство обнуления Lambda_M и оценки кривизны пузыря](proofs/20d-vacuum-catastrophe-cancellation-and-horizon-lambda-text.md)
+- `Text` — [Текстовое доказательство синонимичности 14/16 и сохранения октетов Румера](proofs/z4-rumer-synonymy-14-of-16-text.md)
 
 ## Entities (`Entity`)
 

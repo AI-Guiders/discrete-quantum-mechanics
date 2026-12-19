@@ -2,7 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Источник в монографии:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -18,9 +17,11 @@ $$
 \theta_{\mathrm{def}} = (1 + \gamma_{\mathrm{PPN}})\,\frac{2GM}{c^2 b} = \frac{d_{\mathrm{in}}(\square)\,GM}{c^2 b} = \frac{4GM}{c^2 b}.
 $$
 
-## Доказательство (`TextProof`)
+## Доказательство (`Text`): [Текстовое доказательство gamma_PPN = 1 и отклонения света](../proofs/20b-gravity-ppn-gamma-1-light-deflection-text.md)
 
-1. На единичных направлениях $\hat e$ $12$-вершинной оболочки кубооктаэдра $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md), [07](07-cuboctahedron-laplacian-isotropy.md)) выполняется точное изотропное тензорное тождество:
+*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+
+1. На единичных направлениях $\hat e$ $12$-вершинной оболочки кубооктаэдра $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md), [07](../claims/07-cuboctahedron-laplacian-isotropy.md)) выполняется точное изотропное тензорное тождество:
 
     $$
     \sum_{e \in O_2(3)} (\hat e)_i(\hat e)_j = \frac{|O_2(3)|}{d}\,\delta_{ij} = \frac{12}{3}\,\delta_{ij} = d_{\mathrm{in}}(\square)\,\delta_{ij} = 4\,\delta_{ij}.

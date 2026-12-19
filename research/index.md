@@ -202,6 +202,14 @@ generated:
 * [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](proofs/18c-two-speeds-c0-and-c-lean4.md) - Теорема quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound в UnifiedOperators.lean.
 * [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](proofs/18c-two-speeds-c0-and-c-text.md) - Геометрическая связь c = kappa c_0 и отсутствие морфизма замены c -> c_0 на макроуровне T.
 * [Текстовый расчёт эталона секунды без цезия-133 и G](proofs/18d-second-without-cesium-text.md) - Вычисление floor((20/17) * 512^16) и сравнение с 1 / dt (согласие лучше 0.017%).
+* [Текстовое доказательство предела Навье–Стокса и снятия вихревой сингулярности](proofs/19a-navier-stokes-and-vortex-regularization-text.md) - Подавление градиента давления Бома O(chi / lambda) при chi -> 0 и четыре барьера сорта M при сжатии вихря к шагу решётки.
+* [Текстовое доказательство предела Гинзбурга–Ландау и НУШ](proofs/19b-ginzburg-landau-and-nlse-text.md) - U(1)-инварианты медленного поля B_N z и диссипативная добавка от необратимости макрооператора B_N.
+* [Текстовое доказательство туннелирования на решётке и правила Борна](proofs/19c-lattice-tunneling-and-born-rule-text.md) - Подстановка k = i kappa_tun в решёточную дисперсию и пороговая активация |Phi| >= 41 на 13 фазовых классах вакуума.
+* [Текстовый вывод упругой деформации океана и шаблона Редже](proofs/20a-gravity-elastic-regge-einstein-text.md) - Угловая поправка на треугольной грани K_3 и дискретная кривизна Редже.
+* [Текстовое доказательство gamma_PPN = 1 и отклонения света](proofs/20b-gravity-ppn-gamma-1-light-deflection-text.md) - Тензорное тождество кубооктаэдра sum e_i e_j = 4 delta_ij и равенство |h_rr| = |h_00|.
+* [Текстовое доказательство двух поляризаций гравитационных волн](proofs/20c-gravitational-waves-two-polarizations-text.md) - Исключение 3 продольных мод законом сохранения импульса и следа несжимаемостью A_3 и жёсткостью K_P.
+* [Текстовое доказательство обнуления Lambda_M и оценки кривизны пузыря](proofs/20d-vacuum-catastrophe-cancellation-and-horizon-lambda-text.md) - Относительная деформация eps_e = 0 в однородном океане и вычисление eta_surf * |square| / N_today^2.
+* [Текстовое доказательство синонимичности 14/16 и сохранения октетов Румера](proofs/z4-rumer-synonymy-14-of-16-text.md) - 8 стеблей Октета I + 6 из 8 стеблей Октета II (исключения AU*, UG*) и биекция 41 на 4 x 16.
 
 # Research Diary
 

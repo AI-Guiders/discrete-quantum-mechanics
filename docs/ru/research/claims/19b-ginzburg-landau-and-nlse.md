@@ -2,7 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Источник в монографии:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -22,9 +21,11 @@
 
 2. необратимость крупномасштабного осреднения $\mathcal{B}_N$ добавляет в макроскопическое уравнение диссипативный член $\nu_{\mathrm{CA}}\nabla^2\Phi$ без введения диссипации в обратимый закон $g$ сорта $\mathcal{M}$.
 
-## Доказательство (`TextProof`)
+## Доказательство (`Text`): [Текстовое доказательство предела Гинзбурга–Ландау и НУШ](../proofs/19b-ginzburg-landau-and-nlse-text.md)
 
-1. В силу калибровочной $\mathrm{U}(1)$-симметрии ([11d](11d-a14-u1-cpt-symmetry.md)) плотность свободной энергии $\mathcal{F}_{\mathrm{GL}}[\Phi]$ может зависеть только от $\mathrm{U}(1)$-инвариантов $|\Phi|^2$, $|\Phi|^4$ (от нелинейности насыщающей фазы при $\rho_E \ll K_P$) и первого градиента $|\nabla\Phi|^2$ (старшие производные подавлены после усреднения $\mathcal{B}_N$).
+*Lean 4:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+
+1. В силу калибровочной $\mathrm{U}(1)$-симметрии ([11d](../claims/11d-a14-u1-cpt-symmetry.md)) плотность свободной энергии $\mathcal{F}_{\mathrm{GL}}[\Phi]$ может зависеть только от $\mathrm{U}(1)$-инвариантов $|\Phi|^2$, $|\Phi|^4$ (от нелинейности насыщающей фазы при $\rho_E \ll K_P$) и первого градиента $|\nabla\Phi|^2$ (старшие производные подавлены после усреднения $\mathcal{B}_N$).
 2. Вариация $\delta\mathcal{F}_{\mathrm{GL}}/\delta\Phi^*$ задаёт консервативную часть эволюции на $\mathcal{T}$ (уравнение Гросса–Питаевского / НУШ). Поскольку $\mathcal{B}_N$ отбрасывает мелкомасштабные моды (теряет инъективность на $\mathcal{T}$ при сохранении биективности $g$ на $\mathcal{M}$), проекция в $\mathcal{T}$ получает эффективную кинематическую вязкость $\nu_{\mathrm{CA}}\nabla^2\Phi$.
 
 ## Следствия (где используется)

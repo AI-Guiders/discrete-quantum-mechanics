@@ -11,7 +11,6 @@ depends_on:
   - claims/20a-gravity-elastic-regge-einstein.md
   - claims/09b-a3-unitarity.md
   - claims/11a-a7-density-ceiling.md
-book_ref: "book/sources/chapters/06-si-sm.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -27,9 +26,3 @@ generated:
 $$
 N_{\mathrm{GW}} = |\square| - d - 1 = 6 - 3 - 1 = 2.
 $$
-
-## Доказательство (`TextProof`)
-
-1. Пространственный симметричный тензор деформации $h_{ij}$ в размерности $d = 3$ имеет $|\square| = d(d + 1)/2 = 6$ независимых компонент (по числу квадратных граней кубооктаэдра $O_2(3)$).
-2. Закон сохранения импульса $\operatorname{div}\boldsymbol{\pi} = 0$ накладывает $d = 3$ связей поперечности, исключая продольные моды.
-3. Унитарная несжимаемость океана ($A_3$, [09b](09b-a3-unitarity.md)) и потолок жёсткости $K_P$ ($A_7$, [11a](11a-a7-density-ceiling.md)) запрещают однородное сжатие волнового фронта, фиксируя условие бесследовости $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$ ($-1$ скалярная мода). Остаётся $6 - 3 - 1 = 2$ поперечные поляризации.

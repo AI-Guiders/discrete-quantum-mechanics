@@ -2,7 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Источник в монографии:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -21,11 +20,13 @@ $$
 
 где дефицит угла $\delta_c = 2\pi - \sum_{f \ni c} \theta_f^{(c)}$ в сорте $\mathcal{T}$ порождает дискретный тензор Эйнштейна $G_{\mu\nu} = 8\pi\ell_P^2 T_{\mu\nu}$.
 
-## Вывод (`TextProof`, по `06-si-sm.tex`)
+## Доказательство (`Text`): [Текстовый вывод упругой деформации океана и шаблона Редже](../proofs/20a-gravity-elastic-regge-einstein-text.md)
+
+*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1. В $d = 3$ невозмущённая равносторонняя грань $K_3$ кубооктаэдра $O_2(3)$ имеет внутренний угол $\pi/3 = \pi/d$.
 2. Линейное варьирование длин рёбер $\ell_a = \ell_P(1 + \varepsilon_a)$ по закону косинусов даёт угловую поправку $\frac{\kappa^2}{\kappa_{\mathrm{hex}}}(2\varepsilon_c - \varepsilon_a - \varepsilon_b)$, где $\kappa^2/\kappa_{\mathrm{hex}} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}}$.
-3. Суммирование дефицитов угла $\delta_c = 2\pi - \sum_{f \ni c}\theta_f^{(c)}$ по всем граням, сходящимся на ребре $c$, воспроизводит дискретную кривизну Редже и уравнения Эйнштейна при макроосреднении $\mathcal{B}_N$ ([18b](18b-planck-si-bridge.md)).
+3. Суммирование дефицитов угла $\delta_c = 2\pi - \sum_{f \ni c}\theta_f^{(c)}$ по всем граням, сходящимся на ребре $c$, воспроизводит дискретную кривизну Редже и уравнения Эйнштейна при макроосреднении $\mathcal{B}_N$ ([18b](../claims/18b-planck-si-bridge.md)).
 
 ## Следствия (где используется)
 

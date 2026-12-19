@@ -2,7 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Источник в монографии:** [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
     - **Wikidata / Справочники:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Предпосылки (сгенерировано из `depends_on`)
@@ -13,7 +12,9 @@
 
 В каноническом генетическом коде (NCBI-1) синонимичность транзиции 3-й позиции $b_3 \mapsto b_3 \oplus 1$ равна $14/16$ стеблей ($60/64$ кодонов), а биекция порога $\Delta\varphi_{\mathrm{disc}} = 41$ на решётке $4 \times 16$ строго сохраняет октеты Румера ($12/16$).
 
-## Доказательство (`TextProof`)
+## Доказательство (`Text`): [Текстовое доказательство синонимичности 14/16 и сохранения октетов Румера](../proofs/z4-rumer-synonymy-14-of-16-text.md)
+
+*Lean 4:* [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
 
 1. В [определении регистра оснований и октетов Румера](../definitions/z4-base-register-and-rumer-octets.md) $8$ стеблей Октета I полностью вырождены по 3-й букве.
 2. В Октете II пурин/пиримидиновый сдвиг $b_3 \mapsto b_3 \oplus 1$ сохраняет смысл для $6$ из $8$ стеблей (исключения — `AU*` и `UG*`), что в сумме даёт $14/16$ стеблей ($60/64$ кодонов).
