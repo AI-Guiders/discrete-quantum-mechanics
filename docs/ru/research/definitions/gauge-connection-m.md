@@ -24,6 +24,7 @@ $$
 
 ## Следствия (где используется)
 
+- [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
 - [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
 - [Калибровочная связность (сорт T)](gauge-connection-t.md)

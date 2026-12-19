@@ -28,6 +28,7 @@ $$
 ## Следствия (где используется)
 
 - [12g. Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
 

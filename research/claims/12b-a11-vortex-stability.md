@@ -9,6 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/12a-a10-flux-quantization.md
+  - definitions/vortex-m.md
 lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU

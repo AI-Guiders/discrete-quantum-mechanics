@@ -36,8 +36,29 @@ depends_on:
   - claims/12b-a11-vortex-stability.md
   - claims/12c-a9-discrete-cauchy-riemann.md
   - claims/12d-a12-macro-isotropy.md
+  - claims/12e-discrete-faraday-law.md
+  - claims/12f-discrete-ampere-gauss-electric.md
+  - claims/12g-discrete-charge-conservation.md
   - claims/13-bijection-and-poincare-recurrence.md
   - claims/14-measurement-commutativity-bn.md
+  - claims/15a-coulomb-force-channels-m97.md
+  - claims/15b-fine-structure-alpha-q-sqrt2.md
+  - claims/16-zigzag-mass-mechanism.md
+  - claims/16a-floor0-energy-ladder-ne.md
+  - claims/16b-floor1-dressing-radius-and-cloud.md
+  - claims/17a-c13-clique-atlas-k4-k5.md
+  - claims/17b-electron-rotor-1-1-4-7.md
+  - claims/17c-baryon-clique-k3-and-ckm.md
+  - claims/17d-electroweak-and-strong-couplings.md
+  - claims/17e-weak-decay-channels-without-pi3.md
+  - claims/17f-pmns-and-koide-from-c13.md
+  - claims/18a-natural-units-ladder.md
+  - claims/18b-planck-si-bridge.md
+  - claims/18c-two-speeds-c0-and-c.md
+  - claims/18d-second-without-cesium.md
+  - claims/19a-navier-stokes-and-vortex-regularization.md
+  - claims/19b-ginzburg-landau-and-nlse.md
+  - claims/19c-lattice-tunneling-and-born-rule.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU
