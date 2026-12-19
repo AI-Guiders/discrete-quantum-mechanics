@@ -126,6 +126,13 @@
 - `Machine` — [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](proofs/14-measurement-commutativity-bn-denom-lean4.md)
 - `Machine` — [Машинное доказательство коммутативности B_N (HolonomyMaxwell.lean)](proofs/14-measurement-commutativity-bn-lean4.md)
 - `Text` — [Текстовое доказательство коммутативности макроизмерения B_N](proofs/14-measurement-commutativity-bn-text.md)
+- `Machine` — [Машинное доказательство M_hat = 97 (Spec.lean)](proofs/15a-coulomb-force-channels-m97-lean4.md)
+- `Text` — [Текстовое доказательство числа каналов силы M_hat = 97](proofs/15a-coulomb-force-channels-m97-text.md)
+- `Machine` — [Машинное доказательство рационализации alpha_fs и целой части 137 (ContinuumPhysics.lean)](proofs/15b-fine-structure-alpha-q-sqrt2-lean4.md)
+- `Text` — [Текстовое обоснование и статус анзаца alpha_fs в Q(sqrt(2))](proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
+- `Text` — [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](proofs/16-zigzag-mass-mechanism-text.md)
+- `Text` — [Текстовое доказательство лестницы энергии n_E в занятой ячейке](proofs/16a-floor0-energy-ladder-ne-text.md)
+- `Text` — [Текстовое доказательство минимального радиуса одевания R_dress = dx](proofs/16b-floor1-dressing-radius-and-cloud-text.md)
 
 ## Сущности (`Entity`)
 

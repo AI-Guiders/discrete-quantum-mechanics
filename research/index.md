@@ -179,6 +179,13 @@ generated:
 * [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](proofs/14-measurement-commutativity-bn-denom-lean4.md) - Формальное доказательство gravity_denominator_strictly_positive_floor_8192 в WorldTrajectory.lean.
 * [Машинное доказательство коммутативности B_N (HolonomyMaxwell.lean)](proofs/14-measurement-commutativity-bn-lean4.md) - Теоремы instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact и положительность знаменателя гравитации.
 * [Текстовое доказательство коммутативности макроизмерения B_N](proofs/14-measurement-commutativity-bn-text.md) - Линейность и трансляционная инвариантность конечной свёртки B_N с положительными весами W_N >= 0.
+* [Машинное доказательство M_hat = 97 (Spec.lean)](proofs/15a-coulomb-force-channels-m97-lean4.md) - Теоремы gaussian_coulomb_lock_iff_d3 и mHat_d3_gaussian_factorization в Spec.lean.
+* [Текстовое доказательство числа каналов силы M_hat = 97](proofs/15a-coulomb-force-channels-m97-text.md) - 1 центральный бит занятости (b = 1) и 8 иерархических бит по 12 рёбрам O_2(3).
+* [Машинное доказательство рационализации alpha_fs и целой части 137 (ContinuumPhysics.lean)](proofs/15b-fine-structure-alpha-q-sqrt2-lean4.md) - Формальное доказательство alpha_fs_exact_z_sqrt2_canonical_form_and_floor_137 в ContinuumPhysics.lean.
+* [Текстовое обоснование и статус анзаца alpha_fs в Q(sqrt(2))](proofs/15b-fine-structure-alpha-q-sqrt2-text.md) - Вынужденность аргументов (M_hat, kappa, d_soft) и честный статус дробно-рациональной формы разложения.
+* [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](proofs/16-zigzag-mass-mechanism-text.md) - Первичные кванты действия, энергии и массы m_arg = m_P/sqrt(2), замыкающие плотность ячейки Вороного без поля Хиггса.
+* [Текстовое доказательство лестницы энергии n_E в занятой ячейке](proofs/16a-floor0-energy-ladder-ne-text.md) - Квантование энергии порогом дискретности 41 тик и разделение 9-битного бюджета между импульсом и спинором.
+* [Текстовое доказательство минимального радиуса одевания R_dress = dx](proofs/16b-floor1-dressing-radius-and-cloud-text.md) - Неравенство 2pi / 12 > 1/2 удерживает всю первую звезду O_2(3) выше гейзенберговского порога фазы.
 
 # Research Diary
 
