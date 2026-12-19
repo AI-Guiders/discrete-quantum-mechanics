@@ -14,9 +14,18 @@
 
 Полный фазовый бюджет $13$-узлового ядра $B_1(3)$ задаёт целочисленный порог дискретности $\Delta\varphi_{\mathrm{disc}}(3) = 41$: движение с $|\Phi| < 41$ бездиссипативно, а при $|\Phi| \ge 41$ реализуется линейный макропредел ($A_8$).
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство A8 и единственности делимости 41 в Lean 4](../proofs/11c-a8-heisenberg-deadband-41-lean4.md)
 
-1. Сумма ёмкости кольца, размера локального ядра и октантного веса ($512 + 13 + 8 = 533$) делится на $N_\phi(3) = 13$ без остатка (`a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41`):
+*Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
+
+- `heisenberg_divisibility_d3` и `heisenberg_divisibility_lock_unique_d3_up_to_8` (`lean/MtCarrier/Spec.lean`) — доказательство того, что целочисленная делимость `(2^(1+2^d) + (1+2d(d-1)) + 2^d) mod (1+2d(d-1)) = 0` однозначно выделяет $d = 3$ и даёт $\Delta\varphi_{\mathrm{disc}}(3) = 41$.
+- `a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41` (`lean/MtCarrier/WorldTrajectory.lean`) — формализация затвора $|\Phi| < 41 \implies \widehat{n}_E = 0$.
+
+## Доказательство (`Text`): [Текстовое доказательство порога дискретности 41 (A8)](../proofs/11c-a8-heisenberg-deadband-41-text.md)
+
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+1. Сумма ёмкости кольца, размера локального ядра и октантного веса ($512 + 13 + 8 = 533$) делится на $N_\phi(3) = 13$ без остатка:
 
     $$
     \Delta\varphi_{\mathrm{disc}}(3) = \frac{533}{13} = 41, \qquad \Phi = 0 \;\lor\; |\Phi| \ge 41.

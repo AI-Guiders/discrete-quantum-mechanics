@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind", "verifier", "theorem"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -253,6 +253,18 @@ static void RenderConceptPage(
         lines.Add($"    - **Вид доказательства:** `{proofKind}`");
     }
 
+    var verifier = GetExt(doc, "verifier");
+    if (!string.IsNullOrWhiteSpace(verifier))
+    {
+        lines.Add($"    - **Верификатор:** `{verifier}`");
+    }
+
+    var theoremRef = GetExt(doc, "theorem");
+    if (!string.IsNullOrWhiteSpace(theoremRef))
+    {
+        lines.Add($"    - **Теорема:** `{theoremRef}`");
+    }
+
     var entityRef = GetExt(doc, "entity");
     if (!string.IsNullOrWhiteSpace(entityRef) && docs.TryGetValue(entityRef, out var entityDoc))
     {
@@ -361,10 +373,22 @@ static void RenderConceptPage(
             lines.Add("");
             var pLean = GetExt(pDoc, "lean_ref");
             var pBook = GetExt(pDoc, "book_ref");
+            var pVerifier = GetExt(pDoc, "verifier");
+            var pTheorem = GetExt(pDoc, "theorem");
             if (!string.IsNullOrWhiteSpace(pLean))
             {
                 var pLeanRel = pLean.StartsWith("lean/", StringComparison.Ordinal) ? pLean[5..] : pLean;
-                lines.Add($"*Lean 4:* [`{pLean}`]({LeanGithubBase}{pLeanRel})");
+                var verPrefix = string.IsNullOrWhiteSpace(pVerifier) ? "Lean 4" : pVerifier;
+                var thmSuffix = string.IsNullOrWhiteSpace(pTheorem) ? "" : $" · `{pTheorem}`";
+                lines.Add($"*{verPrefix}:* [`{pLean}`]({LeanGithubBase}{pLeanRel}){thmSuffix}");
+                lines.Add("");
+            }
+            else if (!string.IsNullOrWhiteSpace(pVerifier) || !string.IsNullOrWhiteSpace(pTheorem))
+            {
+                var metaParts = new List<string>();
+                if (!string.IsNullOrWhiteSpace(pVerifier)) metaParts.Add($"*{pVerifier}*");
+                if (!string.IsNullOrWhiteSpace(pTheorem)) metaParts.Add($"`{pTheorem}`");
+                lines.Add(string.Join(" · ", metaParts));
                 lines.Add("");
             }
             if (!string.IsNullOrWhiteSpace(pBook))

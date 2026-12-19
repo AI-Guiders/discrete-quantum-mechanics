@@ -10,7 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/09b-a3-unitarity.md
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
+lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
@@ -23,12 +23,3 @@ generated:
 ## Утверждение
 
 Полярная плотность состояния в ячейке ограничена сверху потолком четверть-диска $\rho_q \le K_P^2 = 4096$ ($A_7$).
-
-## Доказательство (`TextProof`)
-
-1. Из разбиения $9$-битного регистра ($3 + 6$ бит, [04](04a-z512-phase-ring.md)) дробная мантисса амплитуды ограничена $K_P = 2^6 = 64$.
-2. По [09b](09b-a3-unitarity.md) амплитуды $\mu_c$ сохраняются при эволюции, поэтому потолок четверть-диска инвариантен во времени:
-
-    $$
-    \rho_q = \mu_0^2 + \mu_1^2 \le K_P^2 = 4096.
-    $$

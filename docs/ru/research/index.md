@@ -100,6 +100,16 @@
 - `Text` — [Текстовое доказательство спинорной когерентности A4](proofs/09c-a4-spinor-coherence-text.md)
 - `Machine` — [Машинное доказательство единственности шага Верле A13 в Lean 4](proofs/10-symplectic-verlet-a13-lean4.md)
 - `Text` — [Текстовое доказательство единственности шага Верле A13](proofs/10-symplectic-verlet-a13-text.md)
+- `Machine` — [Машинное доказательство A7 в Lean 4 (PolarVerletParabola.lean)](proofs/11a-a7-density-ceiling-lean4.md)
+- `Text` — [Текстовое доказательство потолка плотности четверть-диска A7](proofs/11a-a7-density-ceiling-text.md)
+- `Machine` — [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](proofs/11b-a6-pauli-ceiling-mixing-lean4.md)
+- `Text` — [Текстовое доказательство полупериода Паули A6 (256 тиков)](proofs/11b-a6-pauli-ceiling-mixing-text.md)
+- `Machine` — [Машинное доказательство A8 и единственности делимости 41 в Lean 4](proofs/11c-a8-heisenberg-deadband-41-lean4.md)
+- `Text` — [Текстовое доказательство порога дискретности 41 (A8)](proofs/11c-a8-heisenberg-deadband-41-text.md)
+- `Machine` — [Машинное доказательство A14 в Lean 4 (WorldTrajectory.lean / FaceAlgebra.lean)](proofs/11d-a14-u1-cpt-symmetry-lean4.md)
+- `Text` — [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](proofs/11d-a14-u1-cpt-symmetry-text.md)
+- `Machine` — [Машинное доказательство A16 в Lean 4 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md)
+- `Text` — [Текстовое доказательство стационарности запрета Паули A16](proofs/11e-a16-pauli-exclusion-text.md)
 
 ## Сущности (`Entity`)
 

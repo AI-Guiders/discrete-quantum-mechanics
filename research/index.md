@@ -153,6 +153,16 @@ generated:
 * [Текстовое доказательство спинорной когерентности A4](proofs/09c-a4-spinor-coherence-text.md) - Сохранение пропорции амплитуд и разности фаз двух компонент спинора при сдвиге одним 9-битным словом Phi.
 * [Машинное доказательство единственности шага Верле A13 в Lean 4](proofs/10-symplectic-verlet-a13-lean4.md) - Теоремы verlet_coefficients_uniqueness_from_a13 и a13_verlet_from_clock_shift_and_unit_symplectic_det в PolarVerletParabola.lean.
 * [Текстовое доказательство единственности шага Верле A13](proofs/10-symplectic-verlet-a13-text.md) - Вывод (alpha, beta) = (2, -1) из сдвиговой инвариантности alpha + beta = 1 и сохранения фазового объёма det = -beta = 1.
+* [Машинное доказательство A7 в Lean 4 (PolarVerletParabola.lean)](proofs/11a-a7-density-ceiling-lean4.md) - Теорема a7_quarter_disk_step_invariant в lean/MtCarrier/PolarVerletParabola.lean.
+* [Текстовое доказательство потолка плотности четверть-диска A7](proofs/11a-a7-density-ceiling-text.md) - Ограничение 6-битной мантиссы K_P = 64 и сохранение амплитуд mu_c фиксируют rho_q <= 4096.
+* [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](proofs/11b-a6-pauli-ceiling-mixing-lean4.md) - Теорема a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41 в lean/MtCarrier/WorldTrajectory.lean.
+* [Текстовое доказательство полупериода Паули A6 (256 тиков)](proofs/11b-a6-pauli-ceiling-mixing-text.md) - Ограничение направленного сдвига старшим битом Z_512 (|Phi| <= 256) и обратимое перемешивание с шагом Верле.
+* [Машинное доказательство A8 и единственности делимости 41 в Lean 4](proofs/11c-a8-heisenberg-deadband-41-lean4.md) - Теоремы heisenberg_divisibility_lock_unique_d3_up_to_8 (Spec.lean) и a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41 (WorldTrajectory.lean).
+* [Текстовое доказательство порога дискретности 41 (A8)](proofs/11c-a8-heisenberg-deadband-41-text.md) - Точная делимость 533 / 13 = 41 и бездиссипативная мёртвая зона при |Phi| < 41.
+* [Машинное доказательство A14 в Lean 4 (WorldTrajectory.lean / FaceAlgebra.lean)](proofs/11d-a14-u1-cpt-symmetry-lean4.md) - Теоремы a14_u1_global_phase_shift_invariance и projC_even_projS_odd_interior.
+* [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](proofs/11d-a14-u1-cpt-symmetry-text.md) - Инвариантность разностей фаз при глобальном сдвиге, чётность C(a), нечётность S(a) и обратимость шага Верле.
+* [Машинное доказательство A16 в Lean 4 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md) - Теорема pauli_predicate_time_invariant в lean/MtCarrier/PolarVerletParabola.lean.
+* [Текстовое доказательство стационарности запрета Паули A16](proofs/11e-a16-pauli-exclusion-text.md) - Временная инвариантность предиката Паули в полярном регистре и постоянный сдвиг 256 тиков.
 
 # Research Diary
 

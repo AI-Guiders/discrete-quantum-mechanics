@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
+    - **Lean 4:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [Принцип Паули (`Q131594`)](https://www.wikidata.org/wiki/Q131594) · [nLab](https://ncatlab.org/nlab/show/Pauli%20exclusion%20principle) · [БРЭ](https://bigenc.ru/c/printsip-pauli-c24b81)
 
@@ -15,9 +15,17 @@
 
 Фермионный предикат запрета Паули стационарен вдоль траекторий эволюции и вносит постоянный сдвиг полуоборота $\Phi_{\mathrm{Pauli}} = 256$ тиков ($A_{16}$).
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство A16 в Lean 4 (PolarVerletParabola.lean)](../proofs/11e-a16-pauli-exclusion-lean4.md)
 
-1. В полярном регистре амплитуды $\mu_0, \mu_1$ и разность фаз $\varphi_1 - \varphi_0$ являются инвариантами времени ([09b](09b-a3-unitarity.md), [09c](09c-a4-spinor-coherence.md)).
+*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `pauli_predicate_time_invariant`
+
+Формальная верификация инвариантности фермионного предиката Паули вдоль траекторий эволюции (без аксиомы выбора и `sorry`).
+
+## Доказательство (`Text`): [Текстовое доказательство стационарности запрета Паули A16](../proofs/11e-a16-pauli-exclusion-text.md)
+
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+1. В полярном регистре амплитуды $\mu_0, \mu_1$ и разность фаз $\varphi_1 - \varphi_0$ являются инвариантами времени ([09b](../claims/09b-a3-unitarity.md), [09c](../claims/09c-a4-spinor-coherence.md)).
 2. Поэтому предикат Паули ($\mu_0^2, \mu_1^2 > 2048,\ |\varphi_1 - \varphi_0| < 41$) стационарен и при совпадении состояний добавляет полупериод $\Phi_{\mathrm{Pauli}} = 256$ тиков ($\pi$ рад, $e^{i\pi} = -1$).
 
 ## Следствия (где используется)
