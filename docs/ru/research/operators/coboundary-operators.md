@@ -39,6 +39,7 @@
 
 ## Следствия (где используется)
 
+- [12e. Полная система дискретных уравнений Максвелла на решётке](../claims/12e-discrete-maxwell-equations.md)
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Голономия (сорт M)](../definitions/holonomy-m.md)
