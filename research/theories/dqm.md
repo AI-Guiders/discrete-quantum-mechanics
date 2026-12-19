@@ -59,6 +59,10 @@ depends_on:
   - claims/19a-navier-stokes-and-vortex-regularization.md
   - claims/19b-ginzburg-landau-and-nlse.md
   - claims/19c-lattice-tunneling-and-born-rule.md
+  - claims/20a-gravity-elastic-regge-einstein.md
+  - claims/20b-gravity-ppn-gamma-1-light-deflection.md
+  - claims/20c-gravitational-waves-two-polarizations.md
+  - claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU

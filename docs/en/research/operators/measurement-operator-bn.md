@@ -35,6 +35,7 @@ $$
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](../claims/19a-navier-stokes-and-vortex-regularization.md)
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)
 - [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)
+- [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](../claims/20a-gravity-elastic-regge-einstein.md)
 - [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)
 - [Калибровочная связность (сорт T)](../definitions/gauge-connection-t.md)
 - [Голономия (сорт T)](../definitions/holonomy-t.md)
