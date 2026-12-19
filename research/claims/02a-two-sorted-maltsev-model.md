@@ -34,8 +34,8 @@ $$
 2. Показания макроприбора, усредняющего большое число $N_{\mathrm{scale}}$ дискретных тактов и ячеек, удобно записывать в гладких непрерывных полях $\mathcal{T}$, но сами эти поля не являются самостоятельной субстанцией и не требуют хранения бесконечных двоичных хвостов в $\mathbb{R}$.
 3. Переход из дискретного сорта $\mathcal{M}$ в континуальную проекцию $\mathcal{T}$ и обратно осуществляется рациональной параметризацией Вейерштрасса со строго положительным знаменателем и линейной ретракцией:
 
-   $$
-   \pi_{\mathcal{M}\to\mathcal{T}} : \mathcal{M} \to \mathcal{T}, \qquad \iota_{\mathcal{T}\to\mathcal{M}} : \mathcal{T} \to \mathcal{M}, \qquad \iota_{\mathcal{T}\to\mathcal{M}} \circ \pi_{\mathcal{M}\to\mathcal{T}} = \mathrm{id}_{\mathcal{M}},
-   $$
+    $$
+    \pi_{\mathcal{M}\to\mathcal{T}} : \mathcal{M} \to \mathcal{T}, \qquad \iota_{\mathcal{T}\to\mathcal{M}} : \mathcal{T} \to \mathcal{M}, \qquad \iota_{\mathcal{T}\to\mathcal{M}} \circ \pi_{\mathcal{M}\to\mathcal{T}} = \mathrm{id}_{\mathcal{M}},
+    $$
 
-   полностью выражаемыми в целочисленной арифметике регистров $\mathcal{M}$ без выхода в $\mathbb{R}$.
+    полностью выражаемыми в целочисленной арифметике регистров $\mathcal{M}$ без выхода в $\mathbb{R}$.
