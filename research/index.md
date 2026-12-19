@@ -186,6 +186,17 @@ generated:
 * [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](proofs/16-zigzag-mass-mechanism-text.md) - Первичные кванты действия, энергии и массы m_arg = m_P/sqrt(2), замыкающие плотность ячейки Вороного без поля Хиггса.
 * [Текстовое доказательство лестницы энергии n_E в занятой ячейке](proofs/16a-floor0-energy-ladder-ne-text.md) - Квантование энергии порогом дискретности 41 тик и разделение 9-битного бюджета между импульсом и спинором.
 * [Текстовое доказательство минимального радиуса одевания R_dress = dx](proofs/16b-floor1-dressing-radius-and-cloud-text.md) - Неравенство 2pi / 12 > 1/2 удерживает всю первую звезду O_2(3) выше гейзенберговского порога фазы.
+* [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](proofs/17a-c13-clique-atlas-k4-k5-lean4.md) - Формальная проверка countOrderedSurface4CliquesOp = 0, (13, 36, 32, 8) и chi(C_13) = 1.
+* [Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик](proofs/17a-c13-clique-atlas-k4-k5-text.md) - O_h-транзитивность, отсутствие треугольников среди 4 соседей вершины v_0 на O_2(3) и перепись (13, 36, 32, 8).
+* [Машинное доказательство разбиения 1 + 1 + 4 + 7 = 13 (ParticleSpectrum.lean)](proofs/17b-electron-rotor-1-1-4-7-lean4.md) - Формальная проверка слоёв electronRotorSelfLayerOp, electronRotorSameLayerOp и electronRotorOutLayerOp.
+* [Текстовое доказательство слоевого разбиения C_13 (1 + 1 + 4 + 7 = 13)](proofs/17b-electron-rotor-1-1-4-7-text.md) - Разбиение 12 вершин O_2(3) по скалярному произведению <u, v_0> на 1 + 4 + 7.
+* [Машинная проверка CKM и моментов нуклонов (ParticleSpectrum.lean)](proofs/17c-baryon-clique-k3-and-ckm-lean4.md) - Формальная верификация рациональных соотношений ckmLambdaRatOp, ckmARatOp, ckmRhoBarRatOp, ckmEtaBarRatOp, protonMagMomentRatOp, neutronMagMomentAbsRatOp.
+* [Текстовый вывод CKM и моментов нуклонов из M_hat = 4^2 + 9^2](proofs/17c-baryon-clique-k3-and-ckm-text.md) - Гауссова факторизация 97 = 4^2 + 9^2 в Z[i] на 2 N_phi = 26 и упаковочная поправка 1/24.
+* [Текстовый вывод угла Вайнберга и сильной связи alpha_s](proofs/17d-electroweak-and-strong-couplings-text.md) - Отношение 3/13 со спинорной поправкой alpha_fs/16 и произведение (3/2) r на гранях K_3.
+* [Машинная проверка знаменателей распадов (ParticleSpectrum.lean)](proofs/17e-weak-decay-channels-without-pi3-lean4.md) - Формальная верификация muonOpenDecayChannelsOp = 5988 и neutronAxialCouplingRatOp = 199/156.
+* [Текстовый вывод целочисленных знаменателей слабых распадов](proofs/17e-weak-decay-channels-without-pi3-text.md) - Открытые каналы фазового кольца (5988 для мюона, 1984 для pi^0) и g_A = 199/156 для нейтрона.
+* [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](proofs/17f-pmns-and-koide-from-c13-lean4.md) - Формальная верификация pmnsSinSq12RatOp, pmnsSinSq23RatOp, pmnsSinSq13RatOp и koideInvariantRatOp.
+* [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](proofs/17f-pmns-and-koide-from-c13-text.md) - Отношения слоёв (1, 4, 7) в 13-узловом кластере и третьей сфере 92.
 
 # Research Diary
 

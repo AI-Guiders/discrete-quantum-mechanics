@@ -9,8 +9,6 @@ sort: M->T
 osn_kind: Theorem
 depends_on:
   - claims/17b-electron-rotor-1-1-4-7.md
-lean_ref: "lean/MtCarrier/ParticleSpectrum.lean"
-book_ref: "book/sources/chapters/06-si-sm.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -29,9 +27,3 @@ $$
 \sin^2\theta_{13}^{\mathrm{PMNS}} = \frac{1 + 1}{92} = \frac{1}{46} \approx 0{,}02174, \qquad
 Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
 $$
-
-## Вывод (`TextProof`, по `06-si-sm.tex`)
-
-1. Отношения мощностей слоёв $d_{\mathrm{same}}(V) = 4$ и $d_{\mathrm{out}}(V) = 7$ из [17b](17b-electron-rotor-1-1-4-7.md) к полной ёмкости $N_\varphi = 13$ напрямую дают $\sin^2\theta_{12} = 4/13$ (PDG: $0{,}307 \pm 0{,}013$) и $\sin^2\theta_{23} = 7/13$ (PDG: $0{,}546 \pm 0{,}021$).
-2. Реакторный угол смешивания $\sin^2\theta_{13}$ равен отношению центральной пары $(1_{\mathrm{core}} + d_{\mathrm{in}}(V) = 2)$ к полной ёмкости третьей координационной сферы $N_{\mathrm{shell}}(3) = 92$, что даёт $2/92 = 1/46 \approx 0{,}02174$ (PDG: $0{,}0220 \pm 0{,}0007$).
-3. По $d = 3$ ортогональным осям ротора ($g \in \{0, 1, 2\}$) три поколения лептонов $(e, \mu, \tau)$ удовлетворяют соотношению Коидэ $Q_{\mathrm{Koide}} = (d - 1)/d = 2/3$.

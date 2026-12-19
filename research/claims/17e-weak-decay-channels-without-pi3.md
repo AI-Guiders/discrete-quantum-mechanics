@@ -11,8 +11,6 @@ depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/17a-c13-clique-atlas-k4-k5.md
   - claims/17b-electron-rotor-1-1-4-7.md
-lean_ref: "lean/MtCarrier/ParticleSpectrum.lean"
-book_ref: "book/sources/chapters/06-si-sm.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -28,8 +26,3 @@ generated:
 1. распад мюона: $N_{\mathrm{open}}(\mu) = z\,(N_{\mathrm{ring}} - N_\varphi) = 12 \times 499 = 5988$ ($\tau_\mu \approx 2{,}1957\ \text{мкс}$, PDG $2{,}1970\ \text{мкс}$);
 2. двухфотонный распад $\pi^0 \to 2\gamma$: $N_{\mathrm{open}}(\pi^0) = d_{\mathrm{in}}(\square)\,(N_{\mathrm{ring}} - 2|\triangle|) = 4 \times 496 = 1984$;
 3. $\beta$-распад нейтрона: $g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156} \approx 1{,}27564$ и $N_{\mathrm{open}}(n) = 63 \times \frac{11}{12} = 57{,}75$ ($\tau_n \approx 875{,}0\ \text{с}$).
-
-## Вывод (`TextProof`, по `06-si-sm.tex`)
-
-1. Для мюона из $N_{\mathrm{ring}} = 512$ позиций кольца вычитаются $N_\varphi = 13$ секторов ядра по $z = 12$ лучам звезды, давая $12 \times 499 = 5988$; для $\pi^0 \to 2\gamma$ на $d_{\mathrm{in}}(\square) = 4$ каналах вычитаются $2|\triangle| = 16$ бит спинорного заголовка, давая $4 \times 496 = 1984$.
-2. Для нейтрона отношение внешних рёберных связей $d_{\mathrm{out}}(E) = 5$ к вершинам квадрата $d_{\mathrm{in}}(\square) = 4$ с осевой поправкой $1/(d\,N_\varphi) = 1/39$ даёт $g_A = 199/156$ (PDG: $1{,}2754 \pm 0{,}0013$), а число открытых слотов амплитудного регистра равно $(2^6 - 1)(z - 1)/z = 63 \times 11/12 = 57{,}75$.

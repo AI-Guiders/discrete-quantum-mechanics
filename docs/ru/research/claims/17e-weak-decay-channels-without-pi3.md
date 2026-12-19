@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
-    - **Источник в монографии:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,7 +17,15 @@
 2. двухфотонный распад $\pi^0 \to 2\gamma$: $N_{\mathrm{open}}(\pi^0) = d_{\mathrm{in}}(\square)\,(N_{\mathrm{ring}} - 2|\triangle|) = 4 \times 496 = 1984$;
 3. $\beta$-распад нейтрона: $g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156} \approx 1{,}27564$ и $N_{\mathrm{open}}(n) = 63 \times \frac{11}{12} = 57{,}75$ ($\tau_n \approx 875{,}0\ \text{с}$).
 
-## Вывод (`TextProof`, по `06-si-sm.tex`)
+## Доказательство (`Machine`): [Машинная проверка знаменателей распадов (ParticleSpectrum.lean)](../proofs/17e-weak-decay-channels-without-pi3-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator`
+
+Формальная проверка целых и рациональных знаменателей `muonOpenDecayChannelsOp` (`5988`) и `neutronAxialCouplingRatOp` (`199/156`).
+
+## Доказательство (`Text`): [Текстовый вывод целочисленных знаменателей слабых распадов](../proofs/17e-weak-decay-channels-without-pi3-text.md)
+
+*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1. Для мюона из $N_{\mathrm{ring}} = 512$ позиций кольца вычитаются $N_\varphi = 13$ секторов ядра по $z = 12$ лучам звезды, давая $12 \times 499 = 5988$; для $\pi^0 \to 2\gamma$ на $d_{\mathrm{in}}(\square) = 4$ каналах вычитаются $2|\triangle| = 16$ бит спинорного заголовка, давая $4 \times 496 = 1984$.
 2. Для нейтрона отношение внешних рёберных связей $d_{\mathrm{out}}(E) = 5$ к вершинам квадрата $d_{\mathrm{in}}(\square) = 4$ с осевой поправкой $1/(d\,N_\varphi) = 1/39$ даёт $g_A = 199/156$ (PDG: $1{,}2754 \pm 0{,}0013$), а число открытых слотов амплитудного регистра равно $(2^6 - 1)(z - 1)/z = 63 \times 11/12 = 57{,}75$.

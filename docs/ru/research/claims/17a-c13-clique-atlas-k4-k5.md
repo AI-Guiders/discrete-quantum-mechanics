@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
-    - **Источник в монографии:** [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,7 +17,15 @@
 2. всякая тетраэдрическая $4$-клика $K_4$ в $\mathcal{C}_{13}$ обязана содержать центральный узел $\{0\}$, поэтому клики размерности $\ge 5$ не существуют ($K_{\ge 5}(\mathcal{C}_{13}) = 0$);
 3. полная перепись клик равна $(K_1, K_2, K_3, K_4) = (13, 36, 32, 8)$ с симплициальной характеристикой Эйлера $\chi(\mathcal{C}_{13}) = K_1 - K_2 + K_3 - K_4 = 1$.
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](../proofs/17a-c13-clique-atlas-k4-k5-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator`
+
+Генеративная проверка кликового комплекса $\mathcal{C}_{13}$ по `CatalanLaw`: `countOrderedSurface4CliquesOp = 0`, $(K_1, K_2, K_3, K_4) = (13, 36, 32, 8)$ и $\chi = 1$.
+
+## Доказательство (`Text`): [Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик](../proofs/17a-c13-clique-atlas-k4-k5-text.md)
+
+*Lean 4:* [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
 1. На оболочке $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md)) два узла смежны, если $\|u - v\|_2^2 = 2$. По транзитивности группы октаэдра $O_h$ достаточно проверить соседей вершины $v_0 = (0, 1, 1)$: это четыре вершины $(1, 1, 0), (-1, 1, 0), (1, 0, 1), (-1, 0, 1)$, образующие цикл длины $4$ (квадрат со стороной $\sqrt{2}$ и диагоналями $2$ и $\sqrt{6}$). Внутри этого $4$-цикла есть рёбра треугольных граней (например, $(1,1,0)$ и $(1,0,1)$ на расстоянии $\sqrt{2}$), но нет ни одного треугольника $K_3$ среди соседей $v_0$, следовательно в $O_2(3)$ нет поверхностных $4$-клик.
 2. Поверхностный граф $O_2(3)$ содержит $12$ вершин, $24$ ребра и $8$ треугольников. Добавление центра $\{0\}$, смежного со всеми $12$ вершинами оболочки, добавляет $12$ радиальных рёбер, $24$ радиальных треугольника (по одному над каждым ребром $O_2(3)$) и $8$ тетраэдров $K_4$ (по одному над каждым поверхностным треугольником).

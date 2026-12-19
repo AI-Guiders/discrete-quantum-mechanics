@@ -133,6 +133,17 @@
 - `Text` — [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](proofs/16-zigzag-mass-mechanism-text.md)
 - `Text` — [Текстовое доказательство лестницы энергии n_E в занятой ячейке](proofs/16a-floor0-energy-ladder-ne-text.md)
 - `Text` — [Текстовое доказательство минимального радиуса одевания R_dress = dx](proofs/16b-floor1-dressing-radius-and-cloud-text.md)
+- `Machine` — [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](proofs/17a-c13-clique-atlas-k4-k5-lean4.md)
+- `Text` — [Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик](proofs/17a-c13-clique-atlas-k4-k5-text.md)
+- `Machine` — [Машинное доказательство разбиения 1 + 1 + 4 + 7 = 13 (ParticleSpectrum.lean)](proofs/17b-electron-rotor-1-1-4-7-lean4.md)
+- `Text` — [Текстовое доказательство слоевого разбиения C_13 (1 + 1 + 4 + 7 = 13)](proofs/17b-electron-rotor-1-1-4-7-text.md)
+- `Machine` — [Машинная проверка CKM и моментов нуклонов (ParticleSpectrum.lean)](proofs/17c-baryon-clique-k3-and-ckm-lean4.md)
+- `Text` — [Текстовый вывод CKM и моментов нуклонов из M_hat = 4^2 + 9^2](proofs/17c-baryon-clique-k3-and-ckm-text.md)
+- `Text` — [Текстовый вывод угла Вайнберга и сильной связи alpha_s](proofs/17d-electroweak-and-strong-couplings-text.md)
+- `Machine` — [Машинная проверка знаменателей распадов (ParticleSpectrum.lean)](proofs/17e-weak-decay-channels-without-pi3-lean4.md)
+- `Text` — [Текстовый вывод целочисленных знаменателей слабых распадов](proofs/17e-weak-decay-channels-without-pi3-text.md)
+- `Machine` — [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](proofs/17f-pmns-and-koide-from-c13-lean4.md)
+- `Text` — [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](proofs/17f-pmns-and-koide-from-c13-text.md)
 
 ## Сущности (`Entity`)
 

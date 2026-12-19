@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
-    - **Источник в монографии:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -20,9 +18,17 @@ $$
 Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
 $$
 
-## Вывод (`TextProof`, по `06-si-sm.tex`)
+## Доказательство (`Machine`): [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](../proofs/17f-pmns-and-koide-from-c13-lean4.md)
 
-1. Отношения мощностей слоёв $d_{\mathrm{same}}(V) = 4$ и $d_{\mathrm{out}}(V) = 7$ из [17b](17b-electron-rotor-1-1-4-7.md) к полной ёмкости $N_\varphi = 13$ напрямую дают $\sin^2\theta_{12} = 4/13$ (PDG: $0{,}307 \pm 0{,}013$) и $\sin^2\theta_{23} = 7/13$ (PDG: $0{,}546 \pm 0{,}021$).
+*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator`
+
+Формальная проверка рациональных дробей `pmnsSinSq12RatOp` (`4/13`), `pmnsSinSq23RatOp` (`7/13`), `pmnsSinSq13RatOp` (`1/46`) и `koideInvariantRatOp` (`2/3`).
+
+## Доказательство (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
+
+*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+
+1. Отношения мощностей слоёв $d_{\mathrm{same}}(V) = 4$ и $d_{\mathrm{out}}(V) = 7$ из [17b](../claims/17b-electron-rotor-1-1-4-7.md) к полной ёмкости $N_\varphi = 13$ напрямую дают $\sin^2\theta_{12} = 4/13$ (PDG: $0{,}307 \pm 0{,}013$) и $\sin^2\theta_{23} = 7/13$ (PDG: $0{,}546 \pm 0{,}021$).
 2. Реакторный угол смешивания $\sin^2\theta_{13}$ равен отношению центральной пары $(1_{\mathrm{core}} + d_{\mathrm{in}}(V) = 2)$ к полной ёмкости третьей координационной сферы $N_{\mathrm{shell}}(3) = 92$, что даёт $2/92 = 1/46 \approx 0{,}02174$ (PDG: $0{,}0220 \pm 0{,}0007$).
 3. По $d = 3$ ортогональным осям ротора ($g \in \{0, 1, 2\}$) три поколения лептонов $(e, \mu, \tau)$ удовлетворяют соотношению Коидэ $Q_{\mathrm{Koide}} = (d - 1)/d = 2/3$.
 
