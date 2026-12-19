@@ -31,7 +31,7 @@
 | 17 | `quantum-dynamics` | `M` | `Theorem` | [10. Теорема A13: единственность двухшагового симплектического закона Верле](claims/10-symplectic-verlet-a13.md) | [02c](claims/02c-reversible-two-step-evolution.md), [04a](claims/04a-z512-phase-ring.md), [09a](claims/09a-a5-vacuum-floor.md), [09b](claims/09b-a3-unitarity.md), [09c](claims/09c-a4-spinor-coherence.md) | [11b](claims/11b-a6-pauli-ceiling-mixing.md), [11d](claims/11d-a14-u1-cpt-symmetry.md), [13](claims/13-bijection-and-poincare-recurrence.md) |
 | 18 | `quantum-dynamics` | `M` | `Theorem` | [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](claims/11a-a7-density-ceiling.md) | [04a](claims/04a-z512-phase-ring.md), [09b](claims/09b-a3-unitarity.md) | [11e](claims/11e-a16-pauli-exclusion.md), [16](claims/16-zigzag-mass-mechanism.md) |
 | 19 | `quantum-dynamics` | `M` | `Theorem` | [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](claims/11b-a6-pauli-ceiling-mixing.md) | [04a](claims/04a-z512-phase-ring.md), [10](claims/10-symplectic-verlet-a13.md) | [11c](claims/11c-a8-heisenberg-deadband-41.md) |
-| 20 | `quantum-dynamics` | `M` | `Theorem` | [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](claims/11c-a8-heisenberg-deadband-41.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md), [11b](claims/11b-a6-pauli-ceiling-mixing.md) | [11e](claims/11e-a16-pauli-exclusion.md), [16a](claims/16a-floor0-energy-ladder-ne.md) |
+| 20 | `quantum-dynamics` | `M` | `Theorem` | [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](claims/11c-a8-heisenberg-deadband-41.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md), [11b](claims/11b-a6-pauli-ceiling-mixing.md) | [11e](claims/11e-a16-pauli-exclusion.md), [16a](claims/16a-floor0-energy-ladder-ne.md), [18a](claims/18a-natural-units-ladder.md) |
 | 21 | `quantum-dynamics` | `M` | `Theorem` | [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](claims/11d-a14-u1-cpt-symmetry.md) | [09c](claims/09c-a4-spinor-coherence.md), [10](claims/10-symplectic-verlet-a13.md) | — |
 | 22 | `quantum-dynamics` | `M` | `Theorem` | [11e. Теорема A16: стационарность фермионного запрета Паули](claims/11e-a16-pauli-exclusion.md) | [11a](claims/11a-a7-density-ceiling.md), [11c](claims/11c-a8-heisenberg-deadband-41.md) | — |
 | 23 | `electrodynamics` | `M` | `Theorem` | [12a. Теорема A10: целочисленное квантование потока и заряда](claims/12a-a10-flux-quantization.md) | [01](claims/01-no-external-observer.md), [04a](claims/04a-z512-phase-ring.md) | [12b](claims/12b-a11-vortex-stability.md), [12c](claims/12c-a9-discrete-cauchy-riemann.md), [14](claims/14-measurement-commutativity-bn.md) |
@@ -50,8 +50,10 @@
 | 36 | `quantum-dynamics` | `M` | `Theorem` | [17c. Барионная клика K_3, три цвета и матрица CKM из гауссова разложения M_hat = 4^2 + 9^2 = 97](claims/17c-baryon-clique-k3-and-ckm.md) | [17a](claims/17a-c13-clique-atlas-k4-k5.md), [15a](claims/15a-coulomb-force-channels-m97.md) | — |
 | 37 | `electrodynamics` | `M->T` | `Theorem` | [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](claims/17d-electroweak-and-strong-couplings.md) | [17a](claims/17a-c13-clique-atlas-k4-k5.md), [15b](claims/15b-fine-structure-alpha-q-sqrt2.md) | — |
 | 38 | `quantum-dynamics` | `M->T` | `Theorem` | [17e. Целочисленные каналы слабых распадов без фактора pi^3](claims/17e-weak-decay-channels-without-pi3.md) | [04a](claims/04a-z512-phase-ring.md), [17a](claims/17a-c13-clique-atlas-k4-k5.md), [17b](claims/17b-electron-rotor-1-1-4-7.md) | — |
-| 39 | `genetics` | `M` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
-| 40 | `genetics` | `M` | `Theorem` | [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md) | [z4](definitions/z4-base-register-and-rumer-octets.md) | — |
+| 39 | `foundations` | `M` | `Theorem` | [18a. Естественная система единиц от одной ступени действия A_0](claims/18a-natural-units-ladder.md) | [natural](definitions/natural-coordinates.md), [11c](claims/11c-a8-heisenberg-deadband-41.md) | [18b](claims/18b-planck-si-bridge.md) |
+| 40 | `electrodynamics` | `M->T` | `Theorem` | [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](claims/18b-planck-si-bridge.md) | [18a](claims/18a-natural-units-ladder.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md), [fine](definitions/fine-structure-constant-t.md), [measurement](operators/measurement-operator-bn.md) | — |
+| 41 | `genetics` | `M` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
+| 42 | `genetics` | `M` | `Theorem` | [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md) | [z4](definitions/z4-base-register-and-rumer-octets.md) | — |
 
 ## Сущности (`Entity`)
 
@@ -76,6 +78,7 @@
 - `electrodynamics` — [Голономия (сорт T)](definitions/holonomy-t.md) · Wikidata [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 - `quantum-dynamics` — [Световой конус (сорт M)](definitions/light-cone-m.md)
 - `quantum-dynamics` — [Световой конус (сорт T)](definitions/light-cone-t.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
+- `foundations` — [Естественные координаты носителя (dh, dt и регистр ячейки)](definitions/natural-coordinates.md)
 - `quantum-dynamics` — [Спинор (сорт M)](definitions/spinor-m.md)
 - `quantum-dynamics` — [Спинор (сорт T)](definitions/spinor-t.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 - `model-theory` — [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](definitions/two-sorted-maltsev-model.md)

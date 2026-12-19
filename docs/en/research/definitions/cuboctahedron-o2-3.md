@@ -40,6 +40,7 @@ $$
 - [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](../claims/15a-coulomb-force-channels-m97.md)
 - [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](../claims/16b-floor1-dressing-radius-and-cloud.md)
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](../claims/17a-c13-clique-atlas-k4-k5.md)
+- [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Световой конус (сорт M)](light-cone-m.md)

@@ -29,4 +29,4 @@
 
 ---
 
-← [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](17d-electroweak-and-strong-couplings.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →
+← [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](17d-electroweak-and-strong-couplings.md) | [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md) →

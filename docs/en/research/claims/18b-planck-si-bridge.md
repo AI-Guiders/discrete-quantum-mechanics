@@ -1,0 +1,32 @@
+# 18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Источник в монографии:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md)
+- [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
+- [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)
+- [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
+
+## Утверждение
+
+При отождествлении шага решётки с планковской длиной $dh := \ell_P$ геометрический коэффициент вписанной и описанной сфер однотактового кубооктаэдра $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$ однозначно связывает естественные масштабы носителя $\mathcal{M}$ с единицами системы СИ в $\mathcal{T}$:
+
+$$
+dt = \kappa\,t_P = \frac{t_P}{\sqrt{2}}, \qquad
+E_0 = \kappa\,E_P = \frac{E_P}{\sqrt{2}}, \qquad
+c = \kappa\,c_0 \implies c_0 = \sqrt{2}\,c.
+$$
+
+## Доказательство (`TextProof`)
+
+1. На ГЦК-решётке $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md)) изотропный сферический фронт вписан в однотактовый кубооктаэдр с отношением радиусов $\kappa = 1/\sqrt{2}$. Поэтому макроскопическая скорость света $c$ меньше тактовой скорости переноса по ребру $c_0 = \ell_P/dt$ в $\sqrt{2}$ раз: $c = \kappa\,c_0$.
+2. Отсюда истинный такт автомата равен $dt = \ell_P / c_0 = \kappa\,(\ell_P/c) = \kappa\,t_P$, а первичный квант энергии равен $E_0 = \frac{\mathcal{A}_0}{dt} = \frac{\hbar/2}{t_P/\sqrt{2}} = \frac{1}{\sqrt{2}}\,\frac{\hbar}{t_P} = \kappa\,E_P$, что воспроизводит все размерности СИ $(\mathrm{L}, \mathrm{T}, \mathrm{M})$ через $(\ell_P, dt, \mathcal{A}_0)$ ([18a](18a-natural-units-ladder.md)).
+3. Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md)) играет роль переводного множителя от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
+
+---
+
+← [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →
