@@ -55,8 +55,8 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 ## Operators (`Operator`)
 
 - `electrodynamics` — [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](operators/coboundary-operators.md) (`C^k -> C^{k+1} (k = 0, 1, 2)`)
-- `lattice-geometry` — [Дискретный оператор Лапласа Delta_{O_2}](operators/discrete-laplacian.md) (`F(Lambda_FCC) -> F(Lambda_FCC)`)
 - `quantum-dynamics` — [Оператор шага эволюции g : C -> C](operators/evolution-law-g.md) (`C -> C`)
+- `lattice-geometry` — [Оператор Лапласа (Delta_{O_2} / nabla^2)](operators/laplace-operator.md) (`F -> F`)
 - `model-theory` — [Оператор макроизмерения B_N (прибор разрешения N >= 1)](operators/measurement-operator-bn.md) (`F(Lambda_FCC) -> T`)
 
 ## Research Diary

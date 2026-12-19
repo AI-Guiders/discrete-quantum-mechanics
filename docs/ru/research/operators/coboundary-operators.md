@@ -40,4 +40,4 @@
 ## Следствия (где используется)
 
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
-- [Дискретный оператор Лапласа Delta_{O_2}](discrete-laplacian.md)
+- [Оператор Лапласа (Delta_{O_2} / nabla^2)](laplace-operator.md)

@@ -40,6 +40,6 @@ $$
 - [Световой конус](light-cone.md)
 - [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
-- [Дискретный оператор Лапласа Delta_{O_2}](../operators/discrete-laplacian.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
+- [Оператор Лапласа (Delta_{O_2} / nabla^2)](../operators/laplace-operator.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
