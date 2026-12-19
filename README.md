@@ -55,9 +55,9 @@ In Discrete Quantum Mechanics (DQM) on the two-sorted algebraic carrier structur
 
 ---
 
-## 2. "Making Of" — The 8-Volume Discovery Chronicle (`book/out/pdf/making-of/`)
+## 2. Research Diary — The 8-Volume Living Investigation Log (`book/out/pdf/making-of/`)
 
-The historical 8-volume expedition chronicle showing how the eight traditional separate disciplines step-by-step collapsed into a single Natural Science (*"How It Was Created / Фильм о фильме"*):
+The eight Research Diary volumes preserve the living research and construction log of the theory — thought experiments, falsified dead-end hypotheses, counterexamples, intermediate derivations, CODATA/PDG audit logs, and step-by-step physical checks (stored under `making-of/` for link compatibility):
 
 1. [`making-of/construction.pdf`](book/out/pdf/making-of/construction.pdf) — **Vol. I: Construction** (Carrier geometry, evolution law $g$, $M \to T$ projection, $\alpha_{\mathrm{fs}}^{-1}$, SI bridge)
 2. [`making-of/floors.pdf`](book/out/pdf/making-of/floors.pdf) — **Vol. II: Floors** (Coordination shells, simplicial clique atlas $\mathcal{C}_{13}$, Standard Model gauge algebra)

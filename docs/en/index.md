@@ -27,9 +27,9 @@ Welcome to the documentation portal of **`AI-Guiders/discrete-quantum-mechanics`
 
 ---
 
-## Making-Of Series: 8 Historical Volumes (Research & Derivation Logs)
+## Research Diary: 8 Volumes (Living Investigation & Derivation Logs)
 
-The eight Making-Of volumes preserve the complete research and construction history of the theory — including thought experiments, falsified dead-end hypotheses, counterexamples, intermediate derivations, CODATA/PDG audit logs, and step-by-step physical checks:
+The eight Research Diary volumes preserve the complete research and construction log of the theory — including thought experiments, falsified dead-end hypotheses, counterexamples, intermediate derivations, CODATA/PDG audit logs, and step-by-step physical checks:
 
 | Volume | Title & Scope | Chapters | Web Book (MkDocs) | Formula Index |
 | :--- | :--- | :---: | :---: | :---: |

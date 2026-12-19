@@ -22,7 +22,13 @@ nav:
       - "Formula Index": books/book5-mathematics/formulas.md
   - "Scientific Papers (11 Papers)":
       - "@(en|ru)/papers/p*.md"
-  - "Making-Of (8 Historical Volumes)":
+  - "Research Bundle (Claim Graph)":
+      - "@(en|ru)/research/index.md"
+      - "@(en|ru)/research/theories/*.md"
+      - "@(en|ru)/research/claims/*.md"
+      - "@(en|ru)/research/next-steps/*.md"
+      - "@(en|ru)/research/diary/*.md"
+  - "Research Diary (8 Volumes)":
       - "Vol 1. Construction (Quantum Ladder, Law g & SI Closure)":
           - "@(en|ru)/making-of/vol1-construction/ch*.md"
           - "Formula Index": making-of/vol1-construction/formulas.md
