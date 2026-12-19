@@ -4,7 +4,7 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Lean 4:** [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata:** [`Q622741`](https://www.wikidata.org/wiki/Q622741)
+    - **Wikidata / Справочники:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

@@ -4,6 +4,7 @@
 #r "C:\Users\dkara\.nuget\packages\sharpyaml\3.18.0\lib\net8.0\SharpYaml.dll"
 
 using System.Text;
+using System.Text.Json;
 using OpenKnowledgeFormat;
 
 var repoRoot = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory()));
@@ -15,6 +16,9 @@ if (!Directory.Exists(Path.Combine(repoRoot, "research")))
 var researchRoot = Path.Combine(repoRoot, "research");
 var docsRuResearch = Path.Combine(repoRoot, "docs", "ru", "research");
 var docsEnResearch = Path.Combine(repoRoot, "docs", "en", "research");
+var wikidataCachePath = Path.Combine(repoRoot, "tools", "terminology", "wikidata_terms.json");
+
+var wikidataByQid = LoadWikidataCache(wikidataCachePath);
 
 const string LeanGithubBase = "https://github.com/AI-Guiders/dqm-lean/blob/main/";
 const string BookGithubBase = "https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/";
@@ -99,7 +103,7 @@ foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResea
 
     for (var i = 0; i < topoClaims.Count; i++)
     {
-        RenderConceptPage(outRoot, topoClaims[i], docs, bodies, graph, topoClaims, i);
+        RenderConceptPage(outRoot, topoClaims[i], docs, bodies, graph, topoClaims, i, wikidataByQid);
     }
 
     foreach (var rel in docs.Keys.OrderBy(k => k, StringComparer.Ordinal))
@@ -108,7 +112,7 @@ foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResea
         {
             continue;
         }
-        RenderConceptPage(outRoot, rel, docs, bodies, graph, topoClaims, null);
+        RenderConceptPage(outRoot, rel, docs, bodies, graph, topoClaims, null, wikidataByQid);
     }
 
     WritePortalIndex(outRoot, langCode, docs, graph, topoClaims);
@@ -157,6 +161,29 @@ static string RelLink(string fromRel, string toRel)
     return rel.Replace('\\', '/');
 }
 
+static Dictionary<string, (string Label, string MathWorld, string Eom, string ProofWiki, string Nlab, string Bre)> LoadWikidataCache(string path)
+{
+    var map = new Dictionary<string, (string, string, string, string, string, string)>(StringComparer.Ordinal);
+    if (!File.Exists(path)) return map;
+    using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+    foreach (var prop in doc.RootElement.EnumerateObject())
+    {
+        var el = prop.Value;
+        var qid = el.TryGetProperty("qid", out var q) ? q.GetString() ?? "" : "";
+        if (string.IsNullOrWhiteSpace(qid) || map.ContainsKey(qid)) continue;
+        var labelRu = el.TryGetProperty("label_ru", out var lr) ? lr.GetString() ?? "" : "";
+        var labelEn = el.TryGetProperty("label_en", out var le) ? le.GetString() ?? "" : "";
+        var label = !string.IsNullOrWhiteSpace(labelRu) ? labelRu : labelEn;
+        var mw = el.TryGetProperty("mathworld_id", out var m) ? m.GetString() ?? "" : "";
+        var eom = el.TryGetProperty("eom_id", out var e) ? e.GetString() ?? "" : "";
+        var pw = el.TryGetProperty("proofwiki_id", out var p) ? p.GetString() ?? "" : "";
+        var nl = el.TryGetProperty("nlab_id", out var n) ? n.GetString() ?? "" : "";
+        var bre = el.TryGetProperty("bre_id", out var b) ? b.GetString() ?? "" : "";
+        map[qid] = (label, mw, eom, pw, nl, bre);
+    }
+    return map;
+}
+
 static void RenderConceptPage(
     string outRoot,
     string rel,
@@ -164,7 +191,8 @@ static void RenderConceptPage(
     IReadOnlyDictionary<string, string> bodies,
     ConceptGraph graph,
     IReadOnlyList<string> topoClaims,
-    int? topoIndex)
+    int? topoIndex,
+    IReadOnlyDictionary<string, (string Label, string MathWorld, string Eom, string ProofWiki, string Nlab, string Bre)> wikidataByQid)
 {
     var doc = docs[rel];
     var fm = doc.Frontmatter!;
@@ -199,7 +227,26 @@ static void RenderConceptPage(
     var wikidata = GetExt(doc, "wikidata");
     if (!string.IsNullOrWhiteSpace(wikidata))
     {
-        lines.Add($"    - **Wikidata:** [`{wikidata}`](https://www.wikidata.org/wiki/{wikidata})");
+        if (wikidataByQid.TryGetValue(wikidata, out var wd))
+        {
+            var labelText = string.IsNullOrWhiteSpace(wd.Label) ? wikidata : $"{wd.Label} (`{wikidata}`)";
+            var refs = new List<string> { $"[{labelText}](https://www.wikidata.org/wiki/{wikidata})" };
+            if (!string.IsNullOrWhiteSpace(wd.MathWorld))
+                refs.Add($"[MathWorld](https://mathworld.wolfram.com/{wd.MathWorld}.html)");
+            if (!string.IsNullOrWhiteSpace(wd.Eom))
+                refs.Add($"[EoM](https://encyclopediaofmath.org/wiki/{wd.Eom})");
+            if (!string.IsNullOrWhiteSpace(wd.ProofWiki))
+                refs.Add($"[ProofWiki](https://proofwiki.org/wiki/{wd.ProofWiki})");
+            if (!string.IsNullOrWhiteSpace(wd.Nlab))
+                refs.Add($"[nLab](https://ncatlab.org/nlab/show/{Uri.EscapeDataString(wd.Nlab)})");
+            if (!string.IsNullOrWhiteSpace(wd.Bre))
+                refs.Add($"[БРЭ](https://bigenc.ru/c/{wd.Bre})");
+            lines.Add($"    - **Wikidata / Справочники:** {string.Join(" · ", refs)}");
+        }
+        else
+        {
+            lines.Add($"    - **Wikidata:** [`{wikidata}`](https://www.wikidata.org/wiki/{wikidata})");
+        }
     }
 
     var hoarePre = GetExt(doc, "hoare_pre");

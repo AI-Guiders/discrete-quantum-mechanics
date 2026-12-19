@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Источник в монографии:** [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
-    - **Wikidata:** [`Q180618`](https://www.wikidata.org/wiki/Q180618)
+    - **Wikidata / Справочники:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

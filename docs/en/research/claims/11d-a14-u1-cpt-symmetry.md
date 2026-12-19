@@ -4,7 +4,7 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata:** [`Q260060`](https://www.wikidata.org/wiki/Q260060)
+    - **Wikidata / Справочники:** [CPT-инвариантность (`Q260060`)](https://www.wikidata.org/wiki/Q260060) · [nLab](https://ncatlab.org/nlab/show/PCT%20theorem) · [БРЭ](https://bigenc.ru/c/cpt-teorema-5d14fd)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

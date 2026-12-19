@@ -6861,5 +6861,193 @@
       "Теорема Пифагора",
       "Gödel's incompleteness theorems (Q200787)"
     ]
+  },
+  "световой конус": {
+    "query": "световой конус",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1137903",
+    "label_ru": "световой конус",
+    "label_en": "light cone",
+    "aliases_ru": [
+      "светоподобный вектор",
+      "светоподобный"
+    ],
+    "aliases_en": [
+      "light cones",
+      "lightcone",
+      "light-cone"
+    ],
+    "mathworld_id": "LightCone",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "light cone",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Гипотеза Каталана": {
+    "query": "Гипотеза Каталана",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q174955",
+    "label_ru": "Гипотеза Каталана",
+    "label_en": "Catalan's conjecture",
+    "aliases_ru": [
+      "теорема Михэйлеску"
+    ],
+    "aliases_en": [
+      "Mihăilescu's theorem",
+      "Mihailescu's theorem"
+    ],
+    "mathworld_id": "CatalansConjecture",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "кубооктаэдр": {
+    "query": "кубооктаэдр",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q847941",
+    "label_ru": "кубооктаэдр",
+    "label_en": "cuboctahedron",
+    "aliases_ru": [
+      "кубоктаэдр",
+      "треугольный гиробикупол",
+      "гексагональный гиробикупол",
+      "трёхскатный повёрнутый бикупол"
+    ],
+    "aliases_en": [
+      "heptaparallelohedron",
+      "rectified cube",
+      "rectified octahedron",
+      "cantellated tetrahedron",
+      "rhombitetratetrahedron",
+      "triangular gyrobicupola",
+      "dymaxion"
+    ],
+    "mathworld_id": "Cuboctahedron",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "дискретный оператор Лапласа": {
+    "query": "дискретный оператор Лапласа",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q451881",
+    "label_ru": "дискретный оператор Лапласа",
+    "label_en": "discrete Laplace operator",
+    "aliases_ru": [
+      "дискретный лапласиан"
+    ],
+    "aliases_en": [
+      "discrete Laplacian"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Интегрирование Верле": {
+    "query": "Интегрирование Верле",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q2984997",
+    "label_ru": "Интегрирование Верле",
+    "label_en": "Verlet integration",
+    "aliases_ru": [
+      "Интеграция Верлета"
+    ],
+    "aliases_en": [
+      "Verlet algorithm"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "CPT-инвариантность": {
+    "query": "CPT-инвариантность",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q260060",
+    "label_ru": "CPT-инвариантность",
+    "label_en": "charge-parity-time symmetry",
+    "aliases_ru": [
+      "CPT-теорема"
+    ],
+    "aliases_en": [
+      "CPT theorem",
+      "CPT invariance",
+      "charge-parity-time theorem",
+      "CPT symmetry",
+      "charge-parity-time invariance",
+      "Lüders–Pauli theorem"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "PCT theorem",
+    "bre_id": "cpt-teorema-5d14fd",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "генетический код": {
+    "query": "генетический код",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q180618",
+    "label_ru": "генетический код",
+    "label_en": "genetic code",
+    "aliases_ru": [
+      "код генетический",
+      "наследственная информация"
+    ],
+    "aliases_en": [
+      "RNA codon table"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Сплайсинг": {
+    "query": "Сплайсинг",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q237218",
+    "label_ru": "Сплайсинг",
+    "label_en": "RNA splicing",
+    "aliases_ru": [
+      "Сплайсинг РНК"
+    ],
+    "aliases_en": [
+      "GO:0008380",
+      "splicing"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }
