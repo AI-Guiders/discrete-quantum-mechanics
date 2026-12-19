@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "proof_kind"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -41,6 +41,7 @@ var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
     ["definitions"] = "Definitions",
     ["operators"] = "Operators",
     ["claims"] = "Claims",
+    ["proofs"] = "Proofs",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
 };
@@ -240,6 +241,18 @@ static void RenderConceptPage(
         lines.Add($"    - **Сигнатура:** `{sig}`");
     }
 
+    var provesRef = GetExt(doc, "proves");
+    if (!string.IsNullOrWhiteSpace(provesRef) && docs.TryGetValue(provesRef, out var provesDoc))
+    {
+        lines.Add($"    - **Доказывает:** [{provesDoc.Frontmatter!.Title}]({RelLink(rel, provesRef)})");
+    }
+
+    var proofKind = GetExt(doc, "proof_kind");
+    if (!string.IsNullOrWhiteSpace(proofKind))
+    {
+        lines.Add($"    - **Вид доказательства:** `{proofKind}`");
+    }
+
     var entityRef = GetExt(doc, "entity");
     if (!string.IsNullOrWhiteSpace(entityRef) && docs.TryGetValue(entityRef, out var entityDoc))
     {
@@ -333,6 +346,36 @@ static void RenderConceptPage(
 
     lines.Add(StripLeadingH1(bodies[rel]));
     lines.Add("");
+
+    var attachedProofs = docs
+        .Where(kv => string.Equals(GetExt(kv.Value, "proves"), rel, StringComparison.Ordinal))
+        .OrderBy(kv => kv.Key, StringComparer.Ordinal)
+        .ToArray();
+    if (attachedProofs.Length > 0)
+    {
+        foreach (var (pRel, pDoc) in attachedProofs)
+        {
+            var pk = GetExt(pDoc, "proof_kind") ?? "Proof";
+            var pTitle = pDoc.Frontmatter?.Title ?? pRel;
+            lines.Add($"## Доказательство (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
+            lines.Add("");
+            var pLean = GetExt(pDoc, "lean_ref");
+            var pBook = GetExt(pDoc, "book_ref");
+            if (!string.IsNullOrWhiteSpace(pLean))
+            {
+                var pLeanRel = pLean.StartsWith("lean/", StringComparison.Ordinal) ? pLean[5..] : pLean;
+                lines.Add($"*Lean 4:* [`{pLean}`]({LeanGithubBase}{pLeanRel})");
+                lines.Add("");
+            }
+            if (!string.IsNullOrWhiteSpace(pBook))
+            {
+                lines.Add($"*Источник:* [`{pBook}`]({BookGithubBase}{pBook})");
+                lines.Add("");
+            }
+            lines.Add(StripLeadingH1(bodies[pRel]));
+            lines.Add("");
+        }
+    }
 
     if (!string.IsNullOrWhiteSpace(sortMRef) || !string.IsNullOrWhiteSpace(sortTRef))
     {
@@ -450,6 +493,20 @@ static void WritePortalIndex(
         if (string.IsNullOrEmpty(revLinks)) revLinks = "—";
 
         lines.Add($"| {i + 1} | `{dom}` | `{sortVal}` | `{kind}` | [{doc.Frontmatter!.Title}]({rel}) | {depLinks} | {revLinks} |");
+    }
+
+    var proofFiles = docs.Keys.Where(k => k.StartsWith("proofs/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (proofFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Proofs (`Proof`)" : "## Доказательства (`Proof`)");
+        lines.Add("");
+        foreach (var p in proofFiles)
+        {
+            var doc = docs[p];
+            var pk = GetExt(doc, "proof_kind") ?? "Proof";
+            lines.Add($"- `{pk}` — [{doc.Frontmatter!.Title}]({p})");
+        }
     }
 
     var entityFiles = docs.Keys.Where(k => k.StartsWith("entities/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();

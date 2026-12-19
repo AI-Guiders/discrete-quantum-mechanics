@@ -68,6 +68,12 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 54 | `genetics` | `M` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
 | 55 | `genetics` | `M` | `Theorem` | [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md) | [z4](definitions/z4-base-register-and-rumer-octets.md) | — |
 
+## Proofs (`Proof`)
+
+- `Lean4Proof` — [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md)
+- `Lean4Proof` — [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md)
+- `TextProof` — [Текстовое доказательство уравнения Каталана 1 + 2^d = d^2](proofs/03-catalan-equation-text.md)
+
 ## Entities (`Entity`)
 
 - `electrodynamics` — [Постоянная тонкой структуры α_fs](entities/fine-structure-constant.md)
