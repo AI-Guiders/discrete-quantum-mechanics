@@ -12,8 +12,6 @@ depends_on:
   - definitions/gauge-connection-m.md
   - definitions/holonomy-m.md
   - operators/coboundary-operators.md
-lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -29,8 +27,3 @@ generated:
 $$
 \Delta_t B_f + (d_1 E)_f \equiv 0.
 $$
-
-## Доказательство (`TextProof`)
-
-1. Кограничный оператор $d_1 : C^1 \to C^2$ ([оператор](../operators/coboundary-operators.md)) линеен и не зависит от дискретного времени $t \in \mathbb{Z}$, поэтому он перестановочен с конечной разностью $\Delta_t$: $\Delta_t (d_1 A)_f = (d_1\,\Delta_t A)_f$.
-2. Подставляя $B_f = (d_1 A)_f$ и $E_e = -\Delta_t A_e$, получаем $\Delta_t B_f + (d_1 E)_f = \Delta_t(d_1 A)_f - (d_1\,\Delta_t A)_f \equiv 0$ (в терминах чисел намотки и электрической циркуляции: $\Delta_t n_f = -(d_1 E)_f / 512$).

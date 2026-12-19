@@ -171,6 +171,14 @@ generated:
 * [Текстовое доказательство дискретных условий Коши–Римана A9](proofs/12c-a9-discrete-cauchy-riemann-text.md) - Точное l_1-тождество |C(A)| + |S(A)| = 128 и постоянство пифагоровой нормы C(A)^2 + S(A)^2 на квадратной грани.
 * [Машинное доказательство A12 (ContinuumPhysics.lean)](proofs/12d-a12-macro-isotropy-lean4.md) - Теорема cuboctahedron_second_moment_isotropy_tensor в lean/MtCarrier/ContinuumPhysics.lean.
 * [Текстовое доказательство макроизотропии дискретного лапласиана A12](proofs/12d-a12-macro-isotropy-text.md) - Изотропия второго момента оболочки O_2(3) и согласованное сцепление осей в четвёртом моменте.
+* [Машинное доказательство закона Фарадея (HolonomyMaxwell.lean)](proofs/12e-discrete-faraday-law-lean4.md) - Формальное доказательство instrument_convolution_faraday_law_exact в HolonomyMaxwell.lean.
+* [Текстовое доказательство дискретного закона Фарадея](proofs/12e-discrete-faraday-law-text.md) - Перестановочность линейной кограницы d_1 и временной разности Delta_t.
+* [Текстовое доказательство второй пары Максвелла на решётке](proofs/12f-discrete-ampere-gauss-electric-text.md) - Подстановка разложения связности (d_0 phi)_e = 512 k_e + A_e и потока B_f = 512 n_f в сопряжённые операторы d_0^dagger и d_1^dagger.
+* [Текстовое доказательство сохранения вихревого заряда](proofs/12g-discrete-charge-conservation-text.md) - Следствие двойственной нильпотентности d_0^dagger o d_1^dagger = (d_1 o d_0)^dagger = 0.
+* [Текстовое доказательство сохранения информации и возврата Пуанкаре](proofs/13-bijection-and-poincare-recurrence-text.md) - Биективность обратимого шага g, принцип Дирихле на конечном C и контрпример к суммарным интегралам.
+* [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](proofs/14-measurement-commutativity-bn-denom-lean4.md) - Формальное доказательство gravity_denominator_strictly_positive_floor_8192 в WorldTrajectory.lean.
+* [Машинное доказательство коммутативности B_N (HolonomyMaxwell.lean)](proofs/14-measurement-commutativity-bn-lean4.md) - Теоремы instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact и положительность знаменателя гравитации.
+* [Текстовое доказательство коммутативности макроизмерения B_N](proofs/14-measurement-commutativity-bn-text.md) - Линейность и трансляционная инвариантность конечной свёртки B_N с положительными весами W_N >= 0.
 
 # Research Diary
 

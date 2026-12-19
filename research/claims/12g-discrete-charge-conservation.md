@@ -10,8 +10,6 @@ osn_kind: Theorem
 depends_on:
   - claims/12f-discrete-ampere-gauss-electric.md
   - operators/coboundary-operators.md
-lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -27,8 +25,3 @@ generated:
 $$
 d_0^\dagger(d_1^\dagger B) = 512\,(d_0^\dagger d_1^\dagger n) \equiv 0.
 $$
-
-## Доказательство (`TextProof`)
-
-1. По свойству [кограничных операторов](../operators/coboundary-operators.md) комплекс де Рама точен на рёбрах и гранях: $d_1 \circ d_0 = 0$.
-2. Переход к сопряжённым операторам даёт $d_0^\dagger \circ d_1^\dagger = (d_1 \circ d_0)^\dagger \equiv 0$. Применяя это тождество к $B_f = 512\,n_f$ из [12f](12f-discrete-ampere-gauss-electric.md), получаем $d_0^\dagger(d_1^\dagger B) \equiv 0$.

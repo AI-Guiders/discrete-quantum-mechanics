@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,11 +17,25 @@ $$
 \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) \equiv 0, \qquad \Delta_t B_f^{(N)}(x,t) + \bigl(d_1 E^{(N)}\bigr)_f(x,t) \equiv 0.
 $$
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](../proofs/14-measurement-commutativity-bn-denom-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `gravity_denominator_strictly_positive_floor_8192`
+
+Формальная верификация строгой положительности знаменателя $D(y, t) \ge 8\,192 > 0$ для всех узлов и тактов эволюции.
+
+## Доказательство (`Machine`): [Машинное доказательство коммутативности B_N (HolonomyMaxwell.lean)](../proofs/14-measurement-commutativity-bn-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact`
+
+Формальная верификация точной перестановочности конечной свёртки $\mathcal{B}_N$ с законами Гаусса, Фарадея и квантованием потока.
+
+## Доказательство (`Text`): [Текстовое доказательство коммутативности макроизмерения B_N](../proofs/14-measurement-commutativity-bn-text.md)
+
+*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. Оператор $\mathcal{B}_N[F]\,(x) = \sum_{y \in \Lambda_{\mathrm{FCC}}} W_N(x-y)\,F(y)$ является линейной конечной свёрткой с постоянными рациональными коэффициентами $W_N(z) = 12^{-2N} w_z$ ($w_z \in \mathbb{Z}_{\ge 0}$), не зависящими ни от $x$, ни от $t$.
 2. Поскольку кограницы $d_0, d_1, d_2$ и шаг $\Delta_t$ также линейны и трансляционно-инвариантны на $\Lambda_{\mathrm{FCC}}$, конечная сумма по $y$ точно перестановочна с ними: $\mathcal{B}_N \circ d_k = d_k \circ \mathcal{B}_N$ и $\mathcal{B}_N \circ \Delta_t = \Delta_t \circ \mathcal{B}_N$.
-3. Применение $\mathcal{B}_N$ к целочисленным тождествам [12a](12a-a10-flux-quantization.md) (`instrument_convolution_plaquette_flux_exact`, `instrument_convolution_gauss_monopole_free_exact`, `instrument_convolution_faraday_law_exact`) даёт точное сохранение монопольной свободы и закона Фарадея при любом $N \ge 1$, а положительность весов $W_N \ge 0$ ($\sum W_N = 1$) сохраняет строгую положительность знаменателя $D \ge 8192 > 0$ (`gravity_denominator_strictly_positive_floor_8192`).
+3. Применение $\mathcal{B}_N$ к целочисленным тождествам [12a](../claims/12a-a10-flux-quantization.md) даёт точное сохранение монопольной свободы и закона Фарадея при любом $N \ge 1$, а положительность весов $W_N \ge 0$ ($\sum W_N = 1$) сохраняет строгую положительность знаменателя $D \ge 8192 > 0$.
 
 ## Следствия (где используется)
 

@@ -11,8 +11,6 @@ depends_on:
   - claims/12a-a10-flux-quantization.md
   - definitions/gauge-connection-m.md
   - operators/coboundary-operators.md
-lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -29,8 +27,3 @@ $$
 (d_0^\dagger E)_x = -(d_0^\dagger d_0\,\Delta_t\varphi)_x + 512\,\Delta_t(d_0^\dagger k)_x, \qquad
 (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
 $$
-
-## Доказательство (`TextProof`)
-
-1. Из разложения связности $(d_0\varphi)_e = 512\,k_e + A_e$ ([определение](../definitions/gauge-connection-m.md)) следует $E_e = -\Delta_t A_e = -(d_0\,\Delta_t\varphi)_e + 512\,\Delta_t k_e$; применение линейного оператора $d_0^\dagger$ даёт первое тождество (дискретный закон Гаусса для $E_e$).
-2. Подстановка $B_f = 512\,n_f$ ([12a](12a-a10-flux-quantization.md)) и $\Delta_t E_e = -\Delta_t^2 A_e$ в $d_1^\dagger B - \Delta_t E$ немедленно даёт $512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e$: в областях без вихрей ($n_f = 0$) правая волновая часть свободна от источников, а при $n_f \ne 0$ ротор $512\,(d_1^\dagger n)_e$ выступает источником тока.

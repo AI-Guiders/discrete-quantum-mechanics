@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [теорема Пуанкаре о возвращении (`Q226014`)](https://www.wikidata.org/wiki/Q226014)
 
 ## Предпосылки (сгенерировано из `depends_on`)
@@ -20,9 +18,11 @@
 2. Каждая [мировая линия](../definitions/world-line-m.md) $\Psi^t = g^t(\Psi^0)$ строго периодична с периодом $T(\Psi^0) \le |\mathcal{C}|$ (возврат Пуанкаре без тепловой смерти).
 3. У произвольной биекции на конечном $\mathcal{C}$ нет универсальных аддитивных первых интегралов вида $\sum_x f(z(x))$ без дополнительной динамической структуры.
 
-## Доказательство (`TextProof`)
+## Доказательство (`Text`): [Текстовое доказательство сохранения информации и возврата Пуанкаре](../proofs/13-bijection-and-poincare-recurrence-text.md)
 
-1. Существование обратного оператора $g^{-1}$ ([10](10-symplectic-verlet-a13.md)) означает, что $g$ — биекция на $\mathcal{C}$, поэтому $\Psi^t = g^{-1}(\Psi^{t+1})$ определено однозначно.
+*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+1. Существование обратного оператора $g^{-1}$ ([10](../claims/10-symplectic-verlet-a13.md)) означает, что $g$ — биекция на $\mathcal{C}$, поэтому $\Psi^t = g^{-1}(\Psi^{t+1})$ определено однозначно.
 2. Поскольку множество $\mathcal{C}$ конечно, орбита $\{g^t(\Psi^0)\}_{t \ge 0} \subseteq \mathcal{C}$ не может состоять более чем из $|\mathcal{C}|$ различных элементов. По принципу Дирихле найдутся $0 \le t_1 < t_2 \le |\mathcal{C}|$ с $g^{t_1}(\Psi^0) = g^{t_2}(\Psi^0)$; применяя $g^{-t_1}$, получаем $\Psi^0 = g^{t_2 - t_1}(\Psi^0)$, то есть строгий период $\le |\mathcal{C}|$ и отсутствие необратимого распада (тепловой смерти).
 3. Контрпример для суммарных интегралов: сдвиг на ненулевую константу или умножение на неединичный элемент в $\mathbb{Z}_{512}[i]$ биективны, но меняют $\sum |z|^2$.
 
