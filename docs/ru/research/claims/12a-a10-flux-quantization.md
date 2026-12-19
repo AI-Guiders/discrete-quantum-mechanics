@@ -28,6 +28,7 @@
 
 - [12b. Теорема A11: топологическая устойчивость вихрей](12b-a11-vortex-stability.md)
 - [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
+- [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

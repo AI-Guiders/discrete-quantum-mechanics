@@ -7049,5 +7049,41 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "спинор": {
+    "query": "спинор",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q604907",
+    "label_ru": "спинор",
+    "label_en": "spinor",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "Spinor",
+    "eom_id": "Spinor",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "инстантон": {
+    "query": "инстантон",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1192916",
+    "label_ru": "инстантон",
+    "label_en": "instanton",
+    "aliases_ru": [],
+    "aliases_en": [
+      "pseudoparticle"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "instanton",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

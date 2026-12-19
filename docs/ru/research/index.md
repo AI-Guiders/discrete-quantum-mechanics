@@ -27,7 +27,7 @@
 | 13 | `quantum-dynamics` | `Theorem` | [08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263](claims/08c-a15-iv263-seed.md) | [04a](claims/04a-z512-phase-ring.md), [04b](claims/04b-vacuum-quantum-mu-vac.md), [08b](claims/08b-a2-locality.md) | — |
 | 14 | `quantum-dynamics` | `Theorem` | [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](claims/09a-a5-vacuum-floor.md) | [04a](claims/04a-z512-phase-ring.md), [04b](claims/04b-vacuum-quantum-mu-vac.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md) | [09b](claims/09b-a3-unitarity.md), [10](claims/10-symplectic-verlet-a13.md) |
 | 15 | `quantum-dynamics` | `Theorem` | [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](claims/09b-a3-unitarity.md) | [04a](claims/04a-z512-phase-ring.md), [09a](claims/09a-a5-vacuum-floor.md) | [09c](claims/09c-a4-spinor-coherence.md), [10](claims/10-symplectic-verlet-a13.md), [11a](claims/11a-a7-density-ceiling.md) |
-| 16 | `quantum-dynamics` | `Theorem` | [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](claims/09c-a4-spinor-coherence.md) | [09b](claims/09b-a3-unitarity.md) | [10](claims/10-symplectic-verlet-a13.md), [11d](claims/11d-a14-u1-cpt-symmetry.md) |
+| 16 | `quantum-dynamics` | `Theorem` | [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](claims/09c-a4-spinor-coherence.md) | [09b](claims/09b-a3-unitarity.md), [spinor](definitions/spinor.md) | [10](claims/10-symplectic-verlet-a13.md), [11d](claims/11d-a14-u1-cpt-symmetry.md) |
 | 17 | `quantum-dynamics` | `Theorem` | [10. Теорема A13: единственность двухшагового симплектического закона Верле](claims/10-symplectic-verlet-a13.md) | [02c](claims/02c-reversible-two-step-evolution.md), [04a](claims/04a-z512-phase-ring.md), [09a](claims/09a-a5-vacuum-floor.md), [09b](claims/09b-a3-unitarity.md), [09c](claims/09c-a4-spinor-coherence.md) | [11b](claims/11b-a6-pauli-ceiling-mixing.md), [11d](claims/11d-a14-u1-cpt-symmetry.md) |
 | 18 | `quantum-dynamics` | `Theorem` | [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](claims/11a-a7-density-ceiling.md) | [04a](claims/04a-z512-phase-ring.md), [09b](claims/09b-a3-unitarity.md) | [11e](claims/11e-a16-pauli-exclusion.md) |
 | 19 | `quantum-dynamics` | `Theorem` | [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](claims/11b-a6-pauli-ceiling-mixing.md) | [04a](claims/04a-z512-phase-ring.md), [10](claims/10-symplectic-verlet-a13.md) | [11c](claims/11c-a8-heisenberg-deadband-41.md) |
@@ -45,6 +45,7 @@
 
 - `lattice-geometry` — [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](definitions/cuboctahedron-o2-3.md) · Wikidata [`Q847941`](https://www.wikidata.org/wiki/Q847941)
 - `quantum-dynamics` — [Световой конус](definitions/light-cone.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
+- `quantum-dynamics` — [Спинор](definitions/spinor.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 - `model-theory` — [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](definitions/two-sorted-maltsev-model.md)
 - `genetics` — [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](definitions/z4-base-register-and-rumer-octets.md) · Wikidata [`Q180618`](https://www.wikidata.org/wiki/Q180618)
 
@@ -56,3 +57,4 @@
 
 - `Hypothesis` — [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](next-steps/claude-conjectures-catalog1.md)
 - `Hypothesis` — [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](next-steps/dynamic-codon-step-length.md)
+- `Hypothesis` — [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](next-steps/qcd-instanton-branch-flip.md)

@@ -38,6 +38,7 @@
 - [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
 - [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](11b-a6-pauli-ceiling-mixing.md)
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Спинор](../definitions/spinor.md)
 - [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

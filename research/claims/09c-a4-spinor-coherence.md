@@ -8,6 +8,7 @@ domain: quantum-dynamics
 osn_kind: Theorem
 depends_on:
   - claims/09b-a3-unitarity.md
+  - definitions/spinor.md
 lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
@@ -20,7 +21,7 @@ generated:
 
 ## Утверждение
 
-Эволюция одним $9$-битным словом $\Phi \in \mathbb{Z}_{512}$ сохраняет спинорную пропорцию амплитуд и разность фаз между компонентами ($A_4$).
+Эволюция одним $9$-битным словом $\Phi \in \mathbb{Z}_{512}$ сохраняет пропорцию амплитуд и разность фаз между компонентами [спинора](../definitions/spinor.md) ($A_4$).
 
 ## Доказательство (`TextProof`)
 
