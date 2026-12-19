@@ -102,35 +102,64 @@ def build() -> None:
                 old.unlink()
         out_dir.mkdir(parents=True, exist_ok=True)
 
-    # Generate RU pages for claims, theories, diary
-    for idx_pos, rel in enumerate(topo_claims):
-        render_concept_page(rel, concepts, dependents, topo_claims, idx_pos)
+    # Generate RU and EN pages (EN shares bodies until translated, keeping i18n strict build clean)
+    for out_root, lang_code in ((DOCS_RU_RESEARCH, "ru"), (DOCS_EN_RESEARCH, "en")):
+        for idx_pos, rel in enumerate(topo_claims):
+            render_concept_page(out_root, lang_code, rel, concepts, dependents, topo_claims, idx_pos)
 
-    for rel in sorted(concepts):
-        if rel in claims or rel == "index.md":
-            continue
-        render_concept_page(rel, concepts, dependents, topo_claims, None)
+        for rel in sorted(concepts):
+            if rel in claims or rel == "index.md":
+                continue
+            render_concept_page(out_root, lang_code, rel, concepts, dependents, topo_claims, None)
 
-    # Generate docs/ru/research/index.md (with generated Claim Graph table)
-    ru_index_lines = [
-        "# Исследовательский граф DQM (OKF / OSN)",
-        "",
-        "Страницы этого раздела **автоматически сгенерированы** скриптом `tools/build_research_docs.py` из единого источника — OKF-бандла `research/`.",
-        "",
-        "## Единая теория",
-        "",
-    ]
+        write_index(out_root, lang_code, concepts, dependents, topo_claims)
+
+    print(f"Generated {len(concepts)} concept pages into docs/ru/research/ and docs/en/research/ (DAG: {len(topo_claims)} claims)")
+
+
+def write_index(
+    out_root: pathlib.Path,
+    lang_code: str,
+    concepts: dict[str, dict],
+    dependents: dict[str, list[str]],
+    topo_claims: list[str],
+) -> None:
     theory = concepts["theories/dqm.md"]["meta"]
-    ru_index_lines.extend([
-        f"- **[{theory['title']}](theories/dqm.md)** (`carrier: {theory.get('carrier')}`)",
-        f"  - **Предусловие `{{P}}`:** {theory.get('hoare_pre')}",
-        f"  - **Постусловие `{{Q}}`:** {theory.get('hoare_post')}",
-        "",
-        "## Топологическая цепь утверждений (`Claim Graph`)",
-        "",
-        "| № | Домен | Вид | Утверждение | Предпосылки (`depends_on`) | Следствия |",
-        "| :---: | :--- | :--- | :--- | :--- | :--- |",
-    ])
+    if lang_code == "en":
+        lines = [
+            "# DQM Research Bundle (OKF / OSN)",
+            "",
+            "Generated automatically from the single-source OKF bundle in `research/` (`tools/build_research_docs.py`). Proofs are currently authored in Russian (`ru-RU`).",
+            "",
+            "## Unified Theory",
+            "",
+            f"- **[{theory['title']}](theories/dqm.md)** (`carrier: {theory.get('carrier')}`)",
+            f"  - **Precondition `{{P}}`:** {theory.get('hoare_pre')}",
+            f"  - **Postcondition `{{Q}}`:** {theory.get('hoare_post')}",
+            "",
+            "## Topological Claim Chain (`Claim Graph`)",
+            "",
+            "| # | Domain | Kind | Claim | Prerequisites (`depends_on`) | Dependents |",
+            "| :---: | :--- | :--- | :--- | :--- | :--- |",
+        ]
+    else:
+        lines = [
+            "# Исследовательский граф DQM (OKF / OSN)",
+            "",
+            "Страницы этого раздела **автоматически сгенерированы** скриптом `tools/build_research_docs.py` из единого источника — OKF-бандла `research/`.",
+            "",
+            "## Единая теория",
+            "",
+            f"- **[{theory['title']}](theories/dqm.md)** (`carrier: {theory.get('carrier')}`)",
+            f"  - **Предусловие `{{P}}`:** {theory.get('hoare_pre')}",
+            f"  - **Постусловие `{{Q}}`:** {theory.get('hoare_post')}",
+            "",
+            "## Топологическая цепь утверждений (`Claim Graph`)",
+            "",
+            "| № | Домен | Вид | Утверждение | Предпосылки (`depends_on`) | Следствия |",
+            "| :---: | :--- | :--- | :--- | :--- | :--- |",
+        ]
+
     for i, rel in enumerate(topo_claims, 1):
         m = concepts[rel]["meta"]
         dom = m.get("domain", "—")
@@ -138,41 +167,27 @@ def build() -> None:
         dep_links = ", ".join(f"[{pathlib.PurePosixPath(d).stem.split('-')[0]}]({d})" for d in deps) or "—"
         rev = [r for r in dependents[rel] if r.startswith("claims/")]
         rev_links = ", ".join(f"[{pathlib.PurePosixPath(r).stem.split('-')[0]}]({r})" for r in rev) or "—"
-        ru_index_lines.append(f"| {i} | `{dom}` | `{m.get('osn_kind', m.get('type'))}` | [{m['title']}]({rel}) | {dep_links} | {rev_links} |")
+        lines.append(f"| {i} | `{dom}` | `{m.get('osn_kind', m.get('type'))}` | [{m['title']}]({rel}) | {dep_links} | {rev_links} |")
 
     diary_files = sorted(k for k in concepts if k.startswith("diary/"))
     if diary_files:
-        ru_index_lines.extend(["", "## Записи исследовательского дневника", ""])
+        lines.extend(["", "## Research Diary" if lang_code == "en" else "## Записи исследовательского дневника", ""])
         for d in diary_files:
-            ru_index_lines.append(f"- [{concepts[d]['meta']['title']}]({d})")
+            lines.append(f"- [{concepts[d]['meta']['title']}]({d})")
 
     next_files = sorted(k for k in concepts if k.startswith("next-steps/"))
     if next_files:
-        ru_index_lines.extend(["", "## Открытые гипотезы и следующие шаги (`next-steps/`)", ""])
+        lines.extend(["", "## Open Hypotheses & Next Steps (`next-steps/`)" if lang_code == "en" else "## Открытые гипотезы и следующие шаги (`next-steps/`)", ""])
         for n in next_files:
             m = concepts[n]["meta"]
-            ru_index_lines.append(f"- `{m.get('osn_kind', m.get('type'))}` — [{m['title']}]({n})")
+            lines.append(f"- `{m.get('osn_kind', m.get('type'))}` — [{m['title']}]({n})")
 
-    (DOCS_RU_RESEARCH / "index.md").write_text("\n".join(ru_index_lines) + "\n", encoding="utf-8")
-
-    # Lightweight EN index pointing to the RU OKF bundle (for i18n nav consistency)
-    en_index_lines = [
-        "# DQM Research Bundle (OKF / OSN)",
-        "",
-        "This section is generated from the single-source OKF bundle in `research/` (`tools/build_research_docs.py`).",
-        "",
-        "- **Full Russian Claim Graph & Proofs:** [open RU Research Bundle](../../ru/research/index.md)",
-        "- **Topological claim chain (`01..12` + genetics):**",
-    ]
-    for rel in topo_claims:
-        m = concepts[rel]["meta"]
-        en_index_lines.append(f"  - `{m.get('osn_kind', m.get('type'))}` — [{m['title']}](../../ru/research/{rel})")
-    (DOCS_EN_RESEARCH / "index.md").write_text("\n".join(en_index_lines) + "\n", encoding="utf-8")
-
-    print(f"Generated {len(concepts)} concept pages into docs/ru/research/ (DAG: {len(topo_claims)} claims)")
+    (out_root / "index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def render_concept_page(
+    out_root: pathlib.Path,
+    lang_code: str,
     rel: str,
     concepts: dict[str, dict],
     dependents: dict[str, list[str]],
@@ -238,7 +253,7 @@ def render_concept_page(
         if nav_parts:
             lines.extend(["---", "", " | ".join(nav_parts), ""])
 
-    out_path = DOCS_RU_RESEARCH / rel
+    out_path = out_root / rel
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
