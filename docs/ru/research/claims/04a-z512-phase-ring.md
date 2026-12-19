@@ -43,7 +43,7 @@
 - [Бинарная занятость ячейки b(x) ∈ {0, 1}](../definitions/binary-occupancy.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
-- [Естественные координаты носителя (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
+- [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
 - [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)

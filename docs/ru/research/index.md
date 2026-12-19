@@ -78,7 +78,7 @@
 - `electrodynamics` — [Голономия (сорт T)](definitions/holonomy-t.md) · Wikidata [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 - `quantum-dynamics` — [Световой конус (сорт M)](definitions/light-cone-m.md)
 - `quantum-dynamics` — [Световой конус (сорт T)](definitions/light-cone-t.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
-- `foundations` — [Естественные координаты носителя (dh, dt и регистр ячейки)](definitions/natural-coordinates.md)
+- `foundations` — [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](definitions/natural-coordinates.md)
 - `quantum-dynamics` — [Спинор (сорт M)](definitions/spinor-m.md)
 - `quantum-dynamics` — [Спинор (сорт T)](definitions/spinor-t.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 - `model-theory` — [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](definitions/two-sorted-maltsev-model.md)
