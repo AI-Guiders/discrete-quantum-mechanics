@@ -20,7 +20,7 @@ $$
 
 единственным натуральным решением которого является $d = 3$.
 
-## Доказательство (`Lean4Proof`): [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](../proofs/03-catalan-equation-lean4.md)
+## Доказательство (`MachineProof`): [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](../proofs/03-catalan-equation-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
 
@@ -29,7 +29,7 @@ $$
 - `catalan_lock_eq_branching_axis_cardinalities (d : Nat)` — равенство мощностей множеств ветвления и осевых переходов эквивалентно `CatalanLock d` (`1 + 2^d = d * d`);
 - `catalan_lock_iff_d3 (d : Nat)` и `eq_three_of_catalan_lock (d : Nat)` — конструктивное доказательство импликации `CatalanLock d → d = 3` для всех натуральных $d \in \mathbb{N}$ и цепного правила `CatalanLaw`.
 
-## Доказательство (`Lean4Proof`): [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](../proofs/03-catalan-equation-mathlib.md)
+## Доказательство (`MachineProof`): [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](../proofs/03-catalan-equation-mathlib.md)
 
 *Lean 4:* [`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MathlibBridge/MathlibBridge/CatalanBridge.lean)
 

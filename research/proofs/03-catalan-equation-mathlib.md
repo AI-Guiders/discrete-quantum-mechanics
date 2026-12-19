@@ -7,7 +7,7 @@ tags: [proof, lean4, mathlib, catalan, d3, dqm]
 domain: foundations
 sort: M
 osn_kind: Proof
-proof_kind: Lean4Proof
+proof_kind: MachineProof
 proves: "claims/03-catalan-equation.md"
 lean_ref: "lean/MathlibBridge/MathlibBridge/CatalanBridge.lean"
 language: ru-RU

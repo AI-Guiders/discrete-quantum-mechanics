@@ -70,9 +70,19 @@
 
 ## Доказательства (`Proof`)
 
-- `Lean4Proof` — [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md)
-- `Lean4Proof` — [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md)
+- `MachineProof` — [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](proofs/01-no-external-observer-lean4.md)
+- `TextProof` — [Текстовое доказательство отсутствия внешнего наблюдателя](proofs/01-no-external-observer-text.md)
+- `TextProof` — [Текстовое доказательство отсутствия внешней памяти](proofs/02a-no-external-memory-text.md)
+- `TextProof` — [Текстовое доказательство конечности локального регистра Z_{2^m}](proofs/02b-finite-cell-register-text.md)
+- `MachineProof` — [Формальное доказательство обратимости без тепловыделения Ландауэра в Lean 4](proofs/02c-reversible-two-step-evolution-lean4.md)
+- `TextProof` — [Текстовое доказательство обратимости и двухтактовости эволюции](proofs/02c-reversible-two-step-evolution-text.md)
+- `MachineProof` — [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md)
+- `MachineProof` — [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md)
 - `TextProof` — [Текстовое доказательство уравнения Каталана 1 + 2^d = d^2](proofs/03-catalan-equation-text.md)
+- `MachineProof` — [Формальное доказательство канонических констант Z_512 в Lean 4 (Spec.lean)](proofs/04a-z512-phase-ring-lean4.md)
+- `TextProof` — [Текстовое доказательство разрядности Z_512 и трёх разложений](proofs/04a-z512-phase-ring-text.md)
+- `MachineProof` — [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](proofs/04b-vacuum-quantum-mu-vac-lean4.md)
+- `TextProof` — [Текстовое доказательство вакуумного кванта mu_vac = 1](proofs/04b-vacuum-quantum-mu-vac-text.md)
 
 ## Сущности (`Entity`)
 

@@ -123,9 +123,19 @@ generated:
 
 # Proofs
 
+* [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](proofs/01-no-external-observer-lean4.md) - Машинная проверка замкнутости внутреннего наблюдателя в HardwarePhotovoltaics.lean и нильпотентности кограниц в HolonomyMaxwell.lean.
+* [Текстовое доказательство отсутствия внешнего наблюдателя](proofs/01-no-external-observer-text.md) - Замкнутость природы U по взаимодействиям и тождественно нулевой вклад невзаимодействующего ядра ker(Pi) в силу D_1 D_0 = 0, D_2 D_1 = 0.
+* [Текстовое доказательство отсутствия внешней памяти](proofs/02a-no-external-memory-text.md) - Вывод из теоремы 01: любое запоминающее устройство, обменивающееся состояниями с U, уже входит в U.
+* [Текстовое доказательство конечности локального регистра Z_{2^m}](proofs/02b-finite-cell-register-text.md) - Доказательство от противного: бесконечная двоичная запись вещественного числа требует либо бесконечной вложенности внутри S_cell, либо внешней памяти.
+* [Формальное доказательство обратимости без тепловыделения Ландауэра в Lean 4](proofs/02c-reversible-two-step-evolution-lean4.md) - Теорема reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator в ReversibleComputing.lean.
+* [Текстовое доказательство обратимости и двухтактовости эволюции](proofs/02c-reversible-two-step-evolution-text.md) - Биективность шага из отсутствия резервуара сброса стёртых бит и необходимость двух тактов (t - 1, t) для задания скорости.
 * [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md) - Машинная формализация без аксиомы выбора и sorry: теоремы catalan_lock_eq_branching_axis_cardinalities, catalan_lock_iff_d3 и eq_three_of_catalan_lock.
 * [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md) - Независимая проверка в контуре MathlibBridge: теоремы catalan_pow_eq_iff и catalanLock_iff_three через индуктивную оценку роста 2^d > d^2 при d >= 6.
 * [Текстовое доказательство уравнения Каталана 1 + 2^d = d^2](proofs/03-catalan-equation-text.md) - Вывод 1 + 2^d = d^2 из неделимости объёма (1), плотного заполнения (2^d) и базиса осевых переходов (d^2) без внешней памяти.
+* [Формальное доказательство канонических констант Z_512 в Lean 4 (Spec.lean)](proofs/04a-z512-phase-ring-lean4.md) - Теорема canonical_d3_constants в lean/MtCarrier/Spec.lean фиксирует nRing = 512, phiPauli = 256, kP = 64, qSquare = 128 и modBits = 9.
+* [Текстовое доказательство разрядности Z_512 и трёх разложений](proofs/04a-z512-phase-ring-text.md) - Вывод N_ring = 2^(d^2) = 512 при d = 3 и согласованных разбиений 1+8, 3+6 и 2+7.
+* [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](proofs/04b-vacuum-quantum-mu-vac-lean4.md) - Теорема canonical_d3_constants и star_boolean_density_lock_iff_d3 в lean/MtCarrier/Spec.lean.
+* [Текстовое доказательство вакуумного кванта mu_vac = 1](proofs/04b-vacuum-quantum-mu-vac-text.md) - Вывод mu_vac = d^2 - 2^d = 9 - 8 = 1 из уравнения Каталана.
 
 # Research Diary
 
