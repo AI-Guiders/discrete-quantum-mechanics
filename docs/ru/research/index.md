@@ -83,6 +83,15 @@
 - `TextProof` — [Текстовое доказательство разрядности Z_512 и трёх разложений](proofs/04a-z512-phase-ring-text.md)
 - `MachineProof` — [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](proofs/04b-vacuum-quantum-mu-vac-lean4.md)
 - `TextProof` — [Текстовое доказательство вакуумного кванта mu_vac = 1](proofs/04b-vacuum-quantum-mu-vac-text.md)
+- `TextProof` — [Текстовое доказательство шага по ближайшему двухосевому ребру](proofs/05-nearest-edge-step-text.md)
+- `TextProof` — [Текстовое доказательство совпадения числа плоскостей O_2(3) с d = 3](proofs/06-cuboctahedron-so3-dimension-text.md)
+- `MachineProof` — [Машинное доказательство изотропии и единственности O_2(3) в Lean 4](proofs/07-cuboctahedron-laplacian-isotropy-lean4.md)
+- `TextProof` — [Текстовое доказательство изотропии моментов O_2(3)](proofs/07-cuboctahedron-laplacian-isotropy-text.md)
+- `TextProof` — [Текстовое доказательство каузальности A1 на O_2(3)](proofs/08a-a1-causality-text.md)
+- `MachineProof` — [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](proofs/08b-a2-locality-lean4.md)
+- `TextProof` — [Текстовое доказательство локальности и центральной симметрии A2](proofs/08b-a2-locality-text.md)
+- `MachineProof` — [Машинное доказательство единственности IV(3) = 263 в Lean 4 (Spec.lean)](proofs/08c-a15-iv263-seed-lean4.md)
+- `TextProof` — [Текстовое доказательство единственности начального вектора IV(3) = 263](proofs/08c-a15-iv263-seed-text.md)
 
 ## Сущности (`Entity`)
 

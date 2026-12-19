@@ -136,6 +136,15 @@ generated:
 * [Текстовое доказательство разрядности Z_512 и трёх разложений](proofs/04a-z512-phase-ring-text.md) - Вывод N_ring = 2^(d^2) = 512 при d = 3 и согласованных разбиений 1+8, 3+6 и 2+7.
 * [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](proofs/04b-vacuum-quantum-mu-vac-lean4.md) - Теорема canonical_d3_constants и star_boolean_density_lock_iff_d3 в lean/MtCarrier/Spec.lean.
 * [Текстовое доказательство вакуумного кванта mu_vac = 1](proofs/04b-vacuum-quantum-mu-vac-text.md) - Вывод mu_vac = d^2 - 2^d = 9 - 8 = 1 из уравнения Каталана.
+* [Текстовое доказательство шага по ближайшему двухосевому ребру](proofs/05-nearest-edge-step-text.md) - Невозможность дробных шагов, перескока через узел и чисто осевого поворота без внешней памяти.
+* [Текстовое доказательство совпадения числа плоскостей O_2(3) с d = 3](proofs/06-cuboctahedron-so3-dimension-text.md) - Единственное решение уравнения C(d, 2) = d на натуральных числах d >= 2.
+* [Машинное доказательство изотропии и единственности O_2(3) в Lean 4](proofs/07-cuboctahedron-laplacian-isotropy-lean4.md) - Теоремы cuboctahedron_unique_isotropic_shell_d3 (Spec.lean) и cuboctahedron_second_moment_isotropy_tensor (ContinuumPhysics.lean).
+* [Текстовое доказательство изотропии моментов O_2(3)](proofs/07-cuboctahedron-laplacian-isotropy-text.md) - Сравнение орбит окрестности Мура (O_1, O_2, O_3) по второму и четвёртому моментам и делимости (1 + z) | (512 + 1 + z + 8).
+* [Текстовое доказательство каузальности A1 на O_2(3)](proofs/08a-a1-causality-text.md) - Ограниченность области зависимости 13-узловым ядром B_1(x) и индукция по числу тактов t >= d_FCC(x, y).
+* [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](proofs/08b-a2-locality-lean4.md) - Теорема fcc_cuboctahedron_centrosymmetric_and_planar_incidence в lean/MtCarrier/Spec.lean.
+* [Текстовое доказательство локальности и центральной симметрии A2](proofs/08b-a2-locality-text.md) - Зависимость шага от 13-узлового ядра B_1(3) и отсечение антикубооктаэдра ГПУ по центральной инверсии.
+* [Машинное доказательство единственности IV(3) = 263 в Lean 4 (Spec.lean)](proofs/08c-a15-iv263-seed-lean4.md) - Теорема a15_iv263_unique_9bit_catalan_seed_decomposition в lean/MtCarrier/Spec.lean.
+* [Текстовое доказательство единственности начального вектора IV(3) = 263](proofs/08c-a15-iv263-seed-text.md) - Разложение 263 = 256 + 7, согласованное с полуоборотом Паули Phi_Pauli = 256, 13-узловым ядром и вакуумным квантом mu_vac = 1.
 
 # Research Diary
 

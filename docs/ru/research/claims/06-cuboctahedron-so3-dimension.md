@@ -14,7 +14,9 @@
 
 Только в размерности $d = 3$ число независимых двухосевых плоскостей кубооктаэдра $O_2(3)$ совпадает с самой размерностью пространства: $\dim\mathrm{SO}(3) = 3$.
 
-## Доказательство (`TextProof`)
+## Доказательство (`TextProof`): [Текстовое доказательство совпадения числа плоскостей O_2(3) с d = 3](../proofs/06-cuboctahedron-so3-dimension-text.md)
+
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. В [определении кубооктаэдра](../definitions/cuboctahedron-o2-3.md) каждая четвёрка вершин $\pm\mathbf{e}_i \pm \mathbf{e}_j$ лежит в одной из $\binom{d}{2}$ координатных плоскостей вращения.
 2. Уравнение $\binom{d}{2} = d$ на $\mathbb{N}_{\ge 2}$ имеет единственное решение $d = 3$:
