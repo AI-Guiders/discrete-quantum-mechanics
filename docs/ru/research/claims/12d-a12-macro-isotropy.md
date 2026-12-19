@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -14,9 +12,17 @@
 
 Дискретный лапласиан $\Delta_{O_2}$ на координационной оболочке $O_2(3)$ изотропен в макропределе и свободен от кубической анизотропии ($A_{12}$).
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство A12 (ContinuumPhysics.lean)](../proofs/12d-a12-macro-isotropy-lean4.md)
 
-1. По [07](07-cuboctahedron-laplacian-isotropy.md) тензор второго момента оболочки $O_2(3)$ пропорционален единичной матрице $I_3$, а смешанный четвёртый момент обеспечивает согласованное сцепление осей.
+*Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `cuboctahedron_second_moment_isotropy_tensor`
+
+Формальная верификация изотропии тензора второго момента кубооктаэдра $O_2(d)$ по `CatalanLaw`.
+
+## Доказательство (`Text`): [Текстовое доказательство макроизотропии дискретного лапласиана A12](../proofs/12d-a12-macro-isotropy-text.md)
+
+*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+1. По [07](../claims/07-cuboctahedron-laplacian-isotropy.md) тензор второго момента оболочки $O_2(3)$ пропорционален единичной матрице $I_3$, а смешанный четвёртый момент обеспечивает согласованное сцепление осей.
 2. Следовательно, разностный оператор $\Delta_{O_2}$ точен на всех квадратичных формах без выделенных координатных направлений.
 
 ## Следствия (где используется)

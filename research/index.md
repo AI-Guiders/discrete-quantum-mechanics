@@ -163,6 +163,14 @@ generated:
 * [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](proofs/11d-a14-u1-cpt-symmetry-text.md) - Инвариантность разностей фаз при глобальном сдвиге, чётность C(a), нечётность S(a) и обратимость шага Верле.
 * [Машинное доказательство A16 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md) - Формальная верификация стационарности предиката Паули pauli_predicate_time_invariant.
 * [Текстовое доказательство стационарности запрета Паули A16](proofs/11e-a16-pauli-exclusion-text.md) - Временная инвариантность предиката Паули в полярном регистре и постоянный сдвиг 256 тиков.
+* [Машинное доказательство A10 (HolonomyMaxwell.lean)](proofs/12a-a10-flux-quantization-lean4.md) - Формальное доказательство plaquette_flux_eq_512_mul_winding и discrete_gauss_cube_divergence_zero.
+* [Текстовое доказательство квантования потока и закона Гаусса A10](proofs/12a-a10-flux-quantization-text.md) - Расщепление кограницы фазы (d_0 phi)_e = 512 k_e + A_e и нильпотентность D_2 D_1 = 0.
+* [Машинное доказательство A11 (HolonomyMaxwell.lean)](proofs/12b-a11-vortex-stability-lean4.md) - Формальное доказательство shared_edge_charge_conservation сохранения заряда при перебросе общего ребра.
+* [Текстовое доказательство топологической устойчивости вихрей A11](proofs/12b-a11-vortex-stability-text.md) - Целочисленность числа намотки n_f ∈ Z запрещает непрерывное размазывание вихревого заряда.
+* [Машинное доказательство A9 (FaceAlgebra.lean)](proofs/12c-a9-discrete-cauchy-riemann-lean4.md) - Теоремы l1_face_identity_all_512 и pythagorean_rotator_identity_all_512.
+* [Текстовое доказательство дискретных условий Коши–Римана A9](proofs/12c-a9-discrete-cauchy-riemann-text.md) - Точное l_1-тождество |C(A)| + |S(A)| = 128 и постоянство пифагоровой нормы C(A)^2 + S(A)^2 на квадратной грани.
+* [Машинное доказательство A12 (ContinuumPhysics.lean)](proofs/12d-a12-macro-isotropy-lean4.md) - Теорема cuboctahedron_second_moment_isotropy_tensor в lean/MtCarrier/ContinuumPhysics.lean.
+* [Текстовое доказательство макроизотропии дискретного лапласиана A12](proofs/12d-a12-macro-isotropy-text.md) - Изотропия второго момента оболочки O_2(3) и согласованное сцепление осей в четвёртом моменте.
 
 # Research Diary
 

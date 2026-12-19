@@ -110,6 +110,14 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `Text` — [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](proofs/11d-a14-u1-cpt-symmetry-text.md)
 - `Machine` — [Машинное доказательство A16 (PolarVerletParabola.lean)](proofs/11e-a16-pauli-exclusion-lean4.md)
 - `Text` — [Текстовое доказательство стационарности запрета Паули A16](proofs/11e-a16-pauli-exclusion-text.md)
+- `Machine` — [Машинное доказательство A10 (HolonomyMaxwell.lean)](proofs/12a-a10-flux-quantization-lean4.md)
+- `Text` — [Текстовое доказательство квантования потока и закона Гаусса A10](proofs/12a-a10-flux-quantization-text.md)
+- `Machine` — [Машинное доказательство A11 (HolonomyMaxwell.lean)](proofs/12b-a11-vortex-stability-lean4.md)
+- `Text` — [Текстовое доказательство топологической устойчивости вихрей A11](proofs/12b-a11-vortex-stability-text.md)
+- `Machine` — [Машинное доказательство A9 (FaceAlgebra.lean)](proofs/12c-a9-discrete-cauchy-riemann-lean4.md)
+- `Text` — [Текстовое доказательство дискретных условий Коши–Римана A9](proofs/12c-a9-discrete-cauchy-riemann-text.md)
+- `Machine` — [Машинное доказательство A12 (ContinuumPhysics.lean)](proofs/12d-a12-macro-isotropy-lean4.md)
+- `Text` — [Текстовое доказательство макроизотропии дискретного лапласиана A12](proofs/12d-a12-macro-isotropy-text.md)
 
 ## Entities (`Entity`)
 

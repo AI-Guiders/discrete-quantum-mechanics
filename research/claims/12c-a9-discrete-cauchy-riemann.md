@@ -11,8 +11,6 @@ wikidata: "Q622741"
 depends_on:
   - definitions/cuboctahedron-o2-3.md
   - claims/12a-a10-flux-quantization.md
-lean_ref: "lean/MtCarrier/FaceAlgebra.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -24,13 +22,3 @@ generated:
 ## Утверждение
 
 На квадратной грани оболочки $O_2(3)$ со стороной квадранта $Q_\square = 128$ выполняются дискретные соотношения Коши–Римана в виде точного целочисленного ротатора ($A_9$).
-
-## Доказательство (`TextProof`)
-
-1. В `FaceAlgebra.lean` для всех целочисленных фаз $A \in \mathbb{Z}$ без тригонометрических приближений выполняются $\ell_1$-тождество грани и постоянство пифагоровой нормы:
-
-    $$
-    |C(A)| + |S(A)| = 128, \qquad C(A)^2 + S(A)^2 = \text{const}.
-    $$
-
-2. Сопряжённые компоненты $(C, S)$ удовлетворяют дискретным разностным тождествам на решётке граней $O_2(3)$, переходящим в классические условия Коши–Римана в макропределе.

@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -16,15 +14,23 @@
 
 Деление с остатком на $N_{\mathrm{ring}} = 512$ квантует поток через грань и задаёт дискретный закон Гаусса сохранения целочисленного заряда ($A_{10}$).
 
-## Доказательство (`TextProof`)
+## Доказательство (`Machine`): [Машинное доказательство A10 (HolonomyMaxwell.lean)](../proofs/12a-a10-flux-quantization-lean4.md)
 
-1. Целочисленное деление с остатком на $512$ расщепляет кограницу фазы на связность $A_e \in \mathbb{Z}_{512}$ и целое число намотки $k_e, n_f \in \mathbb{Z}$ (`HolonomyMaxwell.lean`):
+*Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `plaquette_flux_eq_512_mul_winding, discrete_gauss_cube_divergence_zero`
+
+Формальная верификация тождества $(d_1 A)_f = 512\,n_f$ и дискретного закона Гаусса $\operatorname{div}_{\mathrm{cube}} n_f = 0$ в целых числах (без вещественных чисел и `sorry`).
+
+## Доказательство (`Text`): [Текстовое доказательство квантования потока и закона Гаусса A10](../proofs/12a-a10-flux-quantization-text.md)
+
+*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+1. Целочисленное деление с остатком на $512$ расщепляет кограницу фазы на [связность](../definitions/gauge-connection-m.md) $A_e \in \mathbb{Z}_{512}$ и целое [число намотки](../definitions/winding-number-m.md) $k_e, n_f \in \mathbb{Z}$:
 
     $$
     (d_0 \varphi)_e = 512\,k_e + A_e, \qquad (d_1 A)_f = 512\,n_f, \qquad \operatorname{div}_{\mathrm{cube}} n_f = 0.
     $$
 
-2. В силу нильпотентности $D_2 D_1 = 0$ ([01](01-no-external-observer.md)) дивергенция $n_f$ тождественно равна нулю, фиксируя квантование и сохранение топологического заряда.
+2. В силу нильпотентности $D_2 D_1 = 0$ ([01](../claims/01-no-external-observer.md)) дивергенция $n_f$ тождественно равна нулю, фиксируя квантование и сохранение топологического заряда.
 
 ## Следствия (где используется)
 

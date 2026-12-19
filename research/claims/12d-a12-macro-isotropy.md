@@ -10,8 +10,6 @@ osn_kind: Theorem
 depends_on:
   - claims/07-cuboctahedron-laplacian-isotropy.md
   - claims/12c-a9-discrete-cauchy-riemann.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -23,8 +21,3 @@ generated:
 ## Утверждение
 
 Дискретный лапласиан $\Delta_{O_2}$ на координационной оболочке $O_2(3)$ изотропен в макропределе и свободен от кубической анизотропии ($A_{12}$).
-
-## Доказательство (`TextProof`)
-
-1. По [07](07-cuboctahedron-laplacian-isotropy.md) тензор второго момента оболочки $O_2(3)$ пропорционален единичной матрице $I_3$, а смешанный четвёртый момент обеспечивает согласованное сцепление осей.
-2. Следовательно, разностный оператор $\Delta_{O_2}$ точен на всех квадратичных формах без выделенных координатных направлений.
