@@ -1,0 +1,28 @@
+# 11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](../claims/09c-a4-spinor-coherence.md)
+- [10. Теорема A13: единственность двухшагового симплектического закона Верле](../claims/10-symplectic-verlet-a13.md)
+
+## Утверждение
+
+Динамика на $O_2(3) \times \mathbb{Z}_{512}$ обладает глобальной калибровочной $U(1)$-инвариантностью и дискретной $C/P/T$-симметрией ($A_{14}$).
+
+## Доказательство (`TextProof`)
+
+1. Глобальный сдвиг фаз $\varphi \mapsto \varphi + c \pmod{512}$ оставляет разности фаз инвариантными (`a14_u1_global_phase_shift_invariance`), задавая $U(1)$-симметрию.
+2. Чётность и нечётность проекций грани $C(-a) = C(a)$, $S(-a) = -S(a)$ (`projC_even_projS_odd_interior`) вместе с точной обратимостью закона Верле [10](10-symplectic-verlet-a13.md) обеспечивают $C/P/T$-симметрию.
+
+## Следствия (где используется)
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md) | [11e. Теорема A16: стационарность фермионного запрета Паули](../claims/11e-a16-pauli-exclusion.md) →

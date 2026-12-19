@@ -18,11 +18,22 @@ depends_on:
   - claims/05-nearest-edge-step.md
   - claims/06-cuboctahedron-o2-3.md
   - claims/07-cuboctahedron-laplacian-isotropy.md
-  - claims/08-causal-lattice-a1-a2-a15.md
-  - claims/09-vacuum-floor-unitarity-spinor-a3-a4-a5.md
+  - claims/08a-a1-causality.md
+  - claims/08b-a2-locality.md
+  - claims/08c-a15-iv263-seed.md
+  - claims/09a-a5-vacuum-floor.md
+  - claims/09b-a3-unitarity.md
+  - claims/09c-a4-spinor-coherence.md
   - claims/10-symplectic-verlet-a13.md
-  - claims/11-ceilings-symmetry-pauli-a6-a7-a8-a14-a16.md
-  - claims/12-topological-cr-holonomy-a9-a10-a11-a12.md
+  - claims/11a-a7-density-ceiling.md
+  - claims/11b-a6-pauli-ceiling-mixing.md
+  - claims/11c-a8-heisenberg-deadband-41.md
+  - claims/11d-a14-u1-cpt-symmetry.md
+  - claims/11e-a16-pauli-exclusion.md
+  - claims/12a-a10-flux-quantization.md
+  - claims/12b-a11-vortex-stability.md
+  - claims/12c-a9-discrete-cauchy-riemann.md
+  - claims/12d-a12-macro-isotropy.md
   - claims/z4-base-register-and-rumer-octets.md
   - claims/splicing-branch-window-12-42.md
 language: ru-RU

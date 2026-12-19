@@ -9,7 +9,9 @@ osn_kind: Theorem
 depends_on:
   - claims/02-no-external-memory-and-finite-register.md
   - claims/04-z512-phase-ring.md
-  - claims/09-vacuum-floor-unitarity-spinor-a3-a4-a5.md
+  - claims/09a-a5-vacuum-floor.md
+  - claims/09b-a3-unitarity.md
+  - claims/09c-a4-spinor-coherence.md
 lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU

@@ -1,0 +1,27 @@
+# 12b. Теорема A11: топологическая устойчивость вихрей
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
+
+## Утверждение
+
+Вихревые трубки с ненулевым числом намотки $n_f \in \mathbb{Z}$ топологически устойчивы и не могут «размазываться» непрерывной деформацией ($A_{11}$).
+
+## Доказательство (`TextProof`)
+
+1. По [12a](12a-a10-flux-quantization.md) число намотки $n_f$ принимает строго целые значения $\mathbb{Z}$ (`HolonomyMaxwell.lean`).
+2. Целочисленный инвариант не способен изменяться малыми подпороговыми сдвигами внутри ячейки: изменение суммарного заряда области возможно исключительно при пересечении её границы вихревой линией.
+
+## Следствия (где используется)
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md) | [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](../claims/12c-a9-discrete-cauchy-riemann.md) →

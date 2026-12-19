@@ -1,0 +1,34 @@
+# 09c. Теорема A4: спинорная когерентность U(1) x SU(2)
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](../claims/09b-a3-unitarity.md)
+
+## Утверждение
+
+Эволюция одним $9$-битным словом $\Phi \in \mathbb{Z}_{512}$ сохраняет спинорную пропорцию амплитуд и разность фаз между компонентами ($A_4$).
+
+## Доказательство (`TextProof`)
+
+1. В [09b](09b-a3-unitarity.md) обе компоненты полярного регистра сдвигаются одним и тем же элементом $\Phi \in \mathbb{Z}_{512}$ (`a3_a4_from_single_9bit_catalan_word_action`), что даёт:
+
+    $$
+    \mu_0' \mu_1 = \mu_1' \mu_0, \qquad \varphi_1' - \varphi_0' \equiv \varphi_1 - \varphi_0 \pmod{512}.
+    $$
+
+2. Обратно, в $\mathbb{Z}^4$ при $\mu_c, \mu_c' \ge 1$ система из [09b](09b-a3-unitarity.md) и этих двух равенств однозначно фиксирует полярный шаг без амплитудного дрейфа ($\mu_0'=\mu_0,\ \mu_1'=\mu_1,\ \Delta\varphi_0 \equiv \Delta\varphi_1 \equiv \Phi \pmod{512}$).
+
+## Следствия (где используется)
+
+- [10. Теорема A13: единственность двухшагового симплектического закона Верле](../claims/10-symplectic-verlet-a13.md)
+- [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](../claims/09b-a3-unitarity.md) | [10. Теорема A13: единственность двухшагового симплектического закона Верле](../claims/10-symplectic-verlet-a13.md) →

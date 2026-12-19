@@ -1,0 +1,28 @@
+# 11e. Теорема A16: стационарность фермионного запрета Паули
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](../claims/11a-a7-density-ceiling.md)
+- [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md)
+
+## Утверждение
+
+Фермионный предикат запрета Паули стационарен вдоль траекторий эволюции и вносит постоянный сдвиг полуоборота $\Phi_{\mathrm{Pauli}} = 256$ тиков ($A_{16}$).
+
+## Доказательство (`TextProof`)
+
+1. В полярном регистре амплитуды $\mu_0, \mu_1$ и разность фаз $\varphi_1 - \varphi_0$ являются инвариантами времени ([09b](09b-a3-unitarity.md), [09c](09c-a4-spinor-coherence.md)).
+2. Поэтому предикат Паули ($\mu_0^2, \mu_1^2 > 2048,\ |\varphi_1 - \varphi_0| < 41$) стационарен и при совпадении состояний добавляет полупериод $\Phi_{\mathrm{Pauli}} = 256$ тиков ($\pi$ рад, $e^{i\pi} = -1$).
+
+## Следствия (где используется)
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md) | [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md) →

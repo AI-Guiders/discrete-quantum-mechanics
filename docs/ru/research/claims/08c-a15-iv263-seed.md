@@ -1,0 +1,32 @@
+# 08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [04. Девятибитный регистр Z_512 и вакуумный квант mu_vac = 1](../claims/04-z512-phase-ring.md)
+- [08b. Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md)
+
+## Утверждение
+
+В $9$-битном пространстве Каталана $\mathbb{Z}_{512}$ существует единственный начальный вектор, согласованный с локальным ядром $N_\phi(3) = 13$ и вакуумным квантом $\mu_{\mathrm{vac}} = 1$, а именно $\mathrm{IV}(3) = 263$ ($A_{15}$).
+
+## Доказательство (`TextProof`)
+
+1. В `Spec.lean` (`a15_iv263_unique_9bit_catalan_seed_decomposition`) проверяется перебор всех $9$-битных разложений, удовлетворяющих балансу полуоборота Паули $\Phi_{\mathrm{Pauli}} = 256$ и $7$-узловой нечётности границы.
+2. Единственное решение однозначно фиксирует нечётный начальный вектор:
+
+    $$
+    \mathrm{IV}(3) = 263 = 256 + 7, \qquad 263 \bmod 2 = 1.
+    $$
+
+## Следствия (где используется)
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [08b. Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md) | [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](../claims/09a-a5-vacuum-floor.md) →

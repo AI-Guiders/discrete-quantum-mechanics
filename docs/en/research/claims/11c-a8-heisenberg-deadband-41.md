@@ -1,0 +1,34 @@
+# 11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [06. Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../claims/06-cuboctahedron-o2-3.md)
+- [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](../claims/11b-a6-pauli-ceiling-mixing.md)
+
+## Утверждение
+
+Полный фазовый бюджет $13$-узлового ядра $B_1(3)$ задаёт целочисленный порог дискретности $\Delta\varphi_{\mathrm{disc}}(3) = 41$: движение с $|\Phi| < 41$ бездиссипативно, а при $|\Phi| \ge 41$ реализуется линейный макропредел ($A_8$).
+
+## Доказательство (`TextProof`)
+
+1. Сумма ёмкости кольца, размера локального ядра и октантного веса ($512 + 13 + 8 = 533$) делится на $N_\phi(3) = 13$ без остатка (`a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41`):
+
+    $$
+    \Delta\varphi_{\mathrm{disc}}(3) = \frac{533}{13} = 41, \qquad \Phi = 0 \;\lor\; |\Phi| \ge 41.
+    $$
+
+2. Подпороговые флуктуации ($|\Phi| < 41$) не пересекают затвор дискретности ($\widehat{n}_E = 0$), обеспечивая бездиссипативную мёртвую зону, тогда как сверхпороговые сдвиги дают линейную макродинамику.
+
+## Следствия (где используется)
+
+- [11e. Теорема A16: стационарность фермионного запрета Паули](../claims/11e-a16-pauli-exclusion.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](../claims/11b-a6-pauli-ceiling-mixing.md) | [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md) →
