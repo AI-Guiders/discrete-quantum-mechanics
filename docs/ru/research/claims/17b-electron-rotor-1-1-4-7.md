@@ -32,6 +32,10 @@ $$
     \sin^2\theta_{12}^{\mathrm{PMNS}} = \frac{4}{13}, \qquad \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{7}{13}, \qquad \sin^2\theta_{13}^{\mathrm{PMNS}} = \frac{1 + 1}{92} = \frac{1}{46}.
     $$
 
+## Следствия (где используется)
+
+- [17e. Целочисленные каналы слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
+
 ---
 
 ← [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md) | [17c. Барионная клика K_3, три цвета и матрица CKM из гауссова разложения M_hat = 4^2 + 9^2 = 97](17c-baryon-clique-k3-and-ckm.md) →
