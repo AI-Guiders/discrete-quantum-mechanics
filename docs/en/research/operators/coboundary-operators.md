@@ -39,7 +39,9 @@
 
 ## Следствия (где используется)
 
-- [12e. Полная система дискретных уравнений Максвелла на решётке](../claims/12e-discrete-maxwell-equations.md)
+- [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
+- [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
+- [12g. Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Голономия (сорт M)](../definitions/holonomy-m.md)

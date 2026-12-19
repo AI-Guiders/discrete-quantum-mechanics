@@ -28,7 +28,8 @@
 
 - [12b. Теорема A11: топологическая устойчивость вихрей](12b-a11-vortex-stability.md)
 - [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
-- [12e. Полная система дискретных уравнений Максвелла на решётке](12e-discrete-maxwell-equations.md)
+- [12e. Дискретный закон Фарадея на гранях решётки](12e-discrete-faraday-law.md)
+- [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](12f-discrete-ampere-gauss-electric.md)
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
