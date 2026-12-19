@@ -1,0 +1,21 @@
+---
+type: Proof
+title: "Машинное доказательство A3 и A4 в Lean 4 (PolarVerletParabola.lean)"
+description: "Теорема a3_a4_from_single_9bit_catalan_word_action в lean/MtCarrier/PolarVerletParabola.lean."
+status: stable
+tags: [proof, machine-proof, lean4, a3, unitarity, dqm]
+domain: quantum-dynamics
+sort: M
+osn_kind: Proof
+kind: Machine
+proves: "claims/09b-a3-unitarity.md"
+lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
+language: ru-RU
+generated:
+  by: opencode/gemini-4-hydrogen
+  at: "2026-12-20T02:00:00Z"
+---
+
+# Машинное доказательство $A_3$ в Lean 4 (`PolarVerletParabola.lean`)
+
+В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a3_a4_from_single_9bit_catalan_word_action` формально доказывает сохранение квадратичной нормы $\mu_0'^2 + \mu_1'^2 = \mu_0^2 + \mu_1^2$ при действии $9$-битного слова $\Phi \in \mathbb{Z}_{512}$.

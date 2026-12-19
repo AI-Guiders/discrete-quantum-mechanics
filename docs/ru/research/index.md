@@ -92,6 +92,14 @@
 - `Text` — [Текстовое доказательство локальности и центральной симметрии A2](proofs/08b-a2-locality-text.md)
 - `Machine` — [Машинное доказательство единственности IV(3) = 263 в Lean 4 (Spec.lean)](proofs/08c-a15-iv263-seed-lean4.md)
 - `Text` — [Текстовое доказательство единственности начального вектора IV(3) = 263](proofs/08c-a15-iv263-seed-text.md)
+- `Machine` — [Машинное доказательство A5 в Lean 4 (PolarVerletParabola.lean)](proofs/09a-a5-vacuum-floor-lean4.md)
+- `Text` — [Текстовое доказательство вакуумного пола A5 (mu >= 1)](proofs/09a-a5-vacuum-floor-text.md)
+- `Machine` — [Машинное доказательство A3 и A4 в Lean 4 (PolarVerletParabola.lean)](proofs/09b-a3-unitarity-lean4.md)
+- `Text` — [Текстовое доказательство дискретной унитарности A3](proofs/09b-a3-unitarity-text.md)
+- `Machine` — [Машинное доказательство спинорной когерентности A4 в Lean 4 (PolarVerletParabola.lean)](proofs/09c-a4-spinor-coherence-lean4.md)
+- `Text` — [Текстовое доказательство спинорной когерентности A4](proofs/09c-a4-spinor-coherence-text.md)
+- `Machine` — [Машинное доказательство единственности шага Верле A13 в Lean 4](proofs/10-symplectic-verlet-a13-lean4.md)
+- `Text` — [Текстовое доказательство единственности шага Верле A13](proofs/10-symplectic-verlet-a13-text.md)
 
 ## Сущности (`Entity`)
 

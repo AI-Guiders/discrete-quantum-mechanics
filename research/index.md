@@ -145,6 +145,14 @@ generated:
 * [Текстовое доказательство локальности и центральной симметрии A2](proofs/08b-a2-locality-text.md) - Зависимость шага от 13-узлового ядра B_1(3) и отсечение антикубооктаэдра ГПУ по центральной инверсии.
 * [Машинное доказательство единственности IV(3) = 263 в Lean 4 (Spec.lean)](proofs/08c-a15-iv263-seed-lean4.md) - Теорема a15_iv263_unique_9bit_catalan_seed_decomposition в lean/MtCarrier/Spec.lean.
 * [Текстовое доказательство единственности начального вектора IV(3) = 263](proofs/08c-a15-iv263-seed-text.md) - Разложение 263 = 256 + 7, согласованное с полуоборотом Паули Phi_Pauli = 256, 13-узловым ядром и вакуумным квантом mu_vac = 1.
+* [Машинное доказательство A5 в Lean 4 (PolarVerletParabola.lean)](proofs/09a-a5-vacuum-floor-lean4.md) - Теорема a5_vacuum_floor_from_ring_visibility_and_iv263 в lean/MtCarrier/PolarVerletParabola.lean.
+* [Текстовое доказательство вакуумного пола A5 (mu >= 1)](proofs/09a-a5-vacuum-floor-text.md) - Положительность l_1-нормы 128*mu на квадратной грани тогда и только тогда, когда mu >= 1.
+* [Машинное доказательство A3 и A4 в Lean 4 (PolarVerletParabola.lean)](proofs/09b-a3-unitarity-lean4.md) - Теорема a3_a4_from_single_9bit_catalan_word_action в lean/MtCarrier/PolarVerletParabola.lean.
+* [Текстовое доказательство дискретной унитарности A3](proofs/09b-a3-unitarity-text.md) - Сохранение полярных амплитуд и квадратичной нормы при действии одного 9-битного слова на Z_512.
+* [Машинное доказательство спинорной когерентности A4 в Lean 4 (PolarVerletParabola.lean)](proofs/09c-a4-spinor-coherence-lean4.md) - Теорема a3_a4_from_single_9bit_catalan_word_action в lean/MtCarrier/PolarVerletParabola.lean.
+* [Текстовое доказательство спинорной когерентности A4](proofs/09c-a4-spinor-coherence-text.md) - Сохранение пропорции амплитуд и разности фаз двух компонент спинора при сдвиге одним 9-битным словом Phi.
+* [Машинное доказательство единственности шага Верле A13 в Lean 4](proofs/10-symplectic-verlet-a13-lean4.md) - Теоремы verlet_coefficients_uniqueness_from_a13 и a13_verlet_from_clock_shift_and_unit_symplectic_det в PolarVerletParabola.lean.
+* [Текстовое доказательство единственности шага Верле A13](proofs/10-symplectic-verlet-a13-text.md) - Вывод (alpha, beta) = (2, -1) из сдвиговой инвариантности alpha + beta = 1 и сохранения фазового объёма det = -beta = 1.
 
 # Research Diary
 

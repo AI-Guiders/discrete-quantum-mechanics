@@ -11,7 +11,7 @@ depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
   - definitions/cuboctahedron-o2-3.md
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
+lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
@@ -24,12 +24,3 @@ generated:
 ## Утверждение
 
 На квадратной грани со стороной квадранта $Q_\square = 128$ $512$ фаз кольца $\mathbb{Z}_{512}$ не схлопываются в ноль тогда и только тогда, когда амплитуда удовлетворяет условию вакуумного пола $\mu \ge 1$ ($A_5$).
-
-## Доказательство (`TextProof`)
-
-1. На квадратной грани выполняется точное $\ell_1$-тождество $|C(\varphi)| + |S(\varphi)| = 128$.
-2. Следовательно, $\ell_1$-норма вектора грани равна $\mu\bigl(|C(\varphi)| + |S(\varphi)|\bigr) = 128\mu$, что строго положительно в $\mathbb{Z}_{\ge 0}$ тогда и только тогда, когда (`a5_vacuum_floor_from_ring_visibility_and_iv263`):
-
-    $$
-    \mu \ge 1.
-    $$
