@@ -41,6 +41,7 @@
 - [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](15a-coulomb-force-channels-m97.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
+- [Планкон (бинарная занятость ячейки)](../definitions/planckon.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
 - [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)
