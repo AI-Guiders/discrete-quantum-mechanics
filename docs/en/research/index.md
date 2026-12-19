@@ -88,6 +88,9 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 ## Research Diary
 
 - [2026-12-19: Встреча с Catalog I (Claude Conjectures) и запуск OKF-бандла](diary/2026-12-19-catalog1-genetic-codes-and-splicing.md)
+- [2026-12-19: От требований физики к уравнению Каталана и дискретному Максвеллу](diary/2026-12-19-core-axioms-catalan-and-maxwell.md)
+- [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](diary/2026-12-19-entity-and-two-sorted-definitions.md)
+- [2026-12-19: Путь к точной алгебраической формуле α_fs ∈ Q(√2)](diary/2026-12-19-fine-structure-alpha-path.md)
 
 ## Open Hypotheses & Next Steps (`next-steps/`)
 

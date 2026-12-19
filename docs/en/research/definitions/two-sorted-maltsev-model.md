@@ -40,6 +40,7 @@ $$
 - [Вихрь (сорт T)](vortex-t.md)
 - [Число намотки (сорт T)](winding-number-t.md)
 - [Мировая линия (сорт T)](world-line-t.md)
+- [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](../diary/2026-12-19-entity-and-two-sorted-definitions.md)
 - [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)
 - [Калибровочная связность](../entities/gauge-connection.md)
 - [Голономия](../entities/holonomy.md)
