@@ -25,7 +25,7 @@ nav:
   - "Scientific Papers (11 Papers)":
       - "@(en|ru)/papers/p*.md"
   - "Research Bundle (Claim Graph)":
-      - "Overview": "@(en|ru)/research/index.md"
+      - "Overview": research/index.md
       - "Theory":
           - "@(en|ru)/research/theories/*.md"
       - "Claims (Foundations & Physics)":
