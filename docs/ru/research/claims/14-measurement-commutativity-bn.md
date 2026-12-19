@@ -31,4 +31,4 @@ $$
 
 ---
 
-← [13. Сохранение информации, периодичность и возврат Пуанкаре](13-bijection-and-poincare-recurrence.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →
+← [13. Сохранение информации, периодичность и возврат Пуанкаре](13-bijection-and-poincare-recurrence.md) | [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](15a-coulomb-force-channels-m97.md) →

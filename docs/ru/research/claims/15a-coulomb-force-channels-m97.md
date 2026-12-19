@@ -1,0 +1,36 @@
+# 15a. Теорема M_hat = 97: полное число каналов кулоновской силы
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Lean 4:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
+    - **Источник в монографии:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [04a. Девятибитный регистр Z_512 и три его разложения](04a-z512-phase-ring.md)
+- [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
+- [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
+
+## Утверждение
+
+Полное число независимых каналов распределения силового импульса в однотактовом кластере носителя определяется координационным числом кубооктаэдра $z = |O_2(3)|$ и отношением сфер $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}}$ ($\kappa^{-6} = |\triangle| = \mathrm{mod\_bits} - 1$):
+
+$$
+\hat M = 1 + z\,(\mathrm{mod\_bits} - 1) = 1 + z\,|\triangle| = 1 + \frac{z}{\kappa^6}.
+$$
+
+В $d = 3$ ($z = 12$, $\kappa = 1/\sqrt{2}$, $|\triangle| = 8$) это даёт $\hat M = 1 + 12 \times 8 = 97$.
+
+## Доказательство (`TextProof`)
+
+1. В $9$-битном фазовом регистре $\mathbb{Z}_{512}$ ([04a](04a-z512-phase-ring.md)) один старший бит занят индикатором топологического ядра ($b = 1$), что даёт $1$ центральное место удержания импульса.
+2. На каждом из оставшихся $\mathrm{mod\_bits} - 1 = 8$ иерархических битов передача потока в пространство осуществляется по $z = 12$ рёбрам кубооктаэдра $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md)), что даёт $12 \times 8 = 96$ периферийных каналов.
+3. Суммарно $\hat M = 1 + 96 = 97$. При сферическом разведении потока на шаге $N \in \mathbb{N}$ сила между единичными зарядами равна $F = F_{\mathrm{prim}} / (\hat M\,N^2)$, а учёт отношения сфер кубооктаэдра $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$ даёт ведущее сферическое приближение $\alpha_0 = \kappa/\hat M$, откуда $\alpha_0^{-1} = 97\sqrt{2} \approx 137{,}179$.
+
+## Следствия (где используется)
+
+- [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
+
+---
+
+← [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md) | [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md) →

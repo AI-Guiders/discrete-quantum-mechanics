@@ -29,4 +29,4 @@ $$
 ## Следствия (где используется)
 
 - [13. Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
-- [Мировая линия (траектория)](../definitions/world-line.md)
+- [Мировая линия (сорт M)](../definitions/world-line-m.md)

@@ -17,17 +17,17 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 3 | `foundations` | `M` | `Theorem` | [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](claims/02b-finite-cell-register.md) | [02a](claims/02a-no-external-memory.md) | [02c](claims/02c-reversible-two-step-evolution.md), [03](claims/03-catalan-equation.md), [04a](claims/04a-z512-phase-ring.md), [05](claims/05-nearest-edge-step.md) |
 | 4 | `foundations` | `M` | `Theorem` | [02c. Обратимость и двухтактовость локальной эволюции](claims/02c-reversible-two-step-evolution.md) | [02a](claims/02a-no-external-memory.md), [02b](claims/02b-finite-cell-register.md) | [08a](claims/08a-a1-causality.md), [10](claims/10-symplectic-verlet-a13.md) |
 | 5 | `foundations` | `M` | `Theorem` | [03. Физическое происхождение уравнения Каталана и единственность d = 3](claims/03-catalan-equation.md) | [02b](claims/02b-finite-cell-register.md) | [04a](claims/04a-z512-phase-ring.md), [04b](claims/04b-vacuum-quantum-mu-vac.md) |
-| 6 | `foundations` | `M` | `Theorem` | [04a. Девятибитный регистр Z_512 и три его разложения](claims/04a-z512-phase-ring.md) | [02b](claims/02b-finite-cell-register.md), [03](claims/03-catalan-equation.md) | [04b](claims/04b-vacuum-quantum-mu-vac.md), [08c](claims/08c-a15-iv263-seed.md), [09a](claims/09a-a5-vacuum-floor.md), [09b](claims/09b-a3-unitarity.md), [10](claims/10-symplectic-verlet-a13.md), [11a](claims/11a-a7-density-ceiling.md), [11b](claims/11b-a6-pauli-ceiling-mixing.md), [12a](claims/12a-a10-flux-quantization.md) |
+| 6 | `foundations` | `M` | `Theorem` | [04a. Девятибитный регистр Z_512 и три его разложения](claims/04a-z512-phase-ring.md) | [02b](claims/02b-finite-cell-register.md), [03](claims/03-catalan-equation.md) | [04b](claims/04b-vacuum-quantum-mu-vac.md), [08c](claims/08c-a15-iv263-seed.md), [09a](claims/09a-a5-vacuum-floor.md), [09b](claims/09b-a3-unitarity.md), [10](claims/10-symplectic-verlet-a13.md), [11a](claims/11a-a7-density-ceiling.md), [11b](claims/11b-a6-pauli-ceiling-mixing.md), [12a](claims/12a-a10-flux-quantization.md), [15a](claims/15a-coulomb-force-channels-m97.md) |
 | 7 | `foundations` | `M` | `Theorem` | [04b. Вакуумный квант сдвига mu_vac = 1](claims/04b-vacuum-quantum-mu-vac.md) | [03](claims/03-catalan-equation.md), [04a](claims/04a-z512-phase-ring.md) | [08c](claims/08c-a15-iv263-seed.md), [09a](claims/09a-a5-vacuum-floor.md) |
 | 8 | `lattice-geometry` | `M` | `Lemma` | [05. Шаг эволюции строго по ближайшему двухосевому ребру](claims/05-nearest-edge-step.md) | [02b](claims/02b-finite-cell-register.md) | [08a](claims/08a-a1-causality.md) |
 | 9 | `lattice-geometry` | `M` | `Theorem` | [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](claims/06-cuboctahedron-so3-dimension.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md) | [07](claims/07-cuboctahedron-laplacian-isotropy.md) |
 | 10 | `lattice-geometry` | `M` | `Theorem` | [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](claims/07-cuboctahedron-laplacian-isotropy.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md), [06](claims/06-cuboctahedron-so3-dimension.md) | [12d](claims/12d-a12-macro-isotropy.md) |
-| 11 | `quantum-dynamics` | `M` | `Theorem` | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](claims/08a-a1-causality.md) | [02c](claims/02c-reversible-two-step-evolution.md), [05](claims/05-nearest-edge-step.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md), [light](definitions/light-cone.md) | [08b](claims/08b-a2-locality.md) |
+| 11 | `quantum-dynamics` | `M` | `Theorem` | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](claims/08a-a1-causality.md) | [02c](claims/02c-reversible-two-step-evolution.md), [05](claims/05-nearest-edge-step.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md), [light](definitions/light-cone-m.md) | [08b](claims/08b-a2-locality.md) |
 | 12 | `quantum-dynamics` | `M` | `Theorem` | [08b. Теорема A2: локальность и центральная симметрия O_2(3)](claims/08b-a2-locality.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md), [08a](claims/08a-a1-causality.md) | [08c](claims/08c-a15-iv263-seed.md) |
 | 13 | `quantum-dynamics` | `M` | `Theorem` | [08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263](claims/08c-a15-iv263-seed.md) | [04a](claims/04a-z512-phase-ring.md), [04b](claims/04b-vacuum-quantum-mu-vac.md), [08b](claims/08b-a2-locality.md) | — |
 | 14 | `quantum-dynamics` | `M` | `Theorem` | [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](claims/09a-a5-vacuum-floor.md) | [04a](claims/04a-z512-phase-ring.md), [04b](claims/04b-vacuum-quantum-mu-vac.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md) | [09b](claims/09b-a3-unitarity.md), [10](claims/10-symplectic-verlet-a13.md) |
 | 15 | `quantum-dynamics` | `M` | `Theorem` | [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](claims/09b-a3-unitarity.md) | [04a](claims/04a-z512-phase-ring.md), [09a](claims/09a-a5-vacuum-floor.md) | [09c](claims/09c-a4-spinor-coherence.md), [10](claims/10-symplectic-verlet-a13.md), [11a](claims/11a-a7-density-ceiling.md) |
-| 16 | `quantum-dynamics` | `M` | `Theorem` | [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](claims/09c-a4-spinor-coherence.md) | [09b](claims/09b-a3-unitarity.md), [spinor](definitions/spinor.md) | [10](claims/10-symplectic-verlet-a13.md), [11d](claims/11d-a14-u1-cpt-symmetry.md) |
+| 16 | `quantum-dynamics` | `M` | `Theorem` | [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](claims/09c-a4-spinor-coherence.md) | [09b](claims/09b-a3-unitarity.md), [spinor](definitions/spinor-m.md) | [10](claims/10-symplectic-verlet-a13.md), [11d](claims/11d-a14-u1-cpt-symmetry.md) |
 | 17 | `quantum-dynamics` | `M` | `Theorem` | [10. Теорема A13: единственность двухшагового симплектического закона Верле](claims/10-symplectic-verlet-a13.md) | [02c](claims/02c-reversible-two-step-evolution.md), [04a](claims/04a-z512-phase-ring.md), [09a](claims/09a-a5-vacuum-floor.md), [09b](claims/09b-a3-unitarity.md), [09c](claims/09c-a4-spinor-coherence.md) | [11b](claims/11b-a6-pauli-ceiling-mixing.md), [11d](claims/11d-a14-u1-cpt-symmetry.md), [13](claims/13-bijection-and-poincare-recurrence.md) |
 | 18 | `quantum-dynamics` | `M` | `Theorem` | [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](claims/11a-a7-density-ceiling.md) | [04a](claims/04a-z512-phase-ring.md), [09b](claims/09b-a3-unitarity.md) | [11e](claims/11e-a16-pauli-exclusion.md) |
 | 19 | `quantum-dynamics` | `M` | `Theorem` | [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](claims/11b-a6-pauli-ceiling-mixing.md) | [04a](claims/04a-z512-phase-ring.md), [10](claims/10-symplectic-verlet-a13.md) | [11c](claims/11c-a8-heisenberg-deadband-41.md) |
@@ -38,18 +38,44 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 24 | `electrodynamics` | `M` | `Theorem` | [12b. Теорема A11: топологическая устойчивость вихрей](claims/12b-a11-vortex-stability.md) | [12a](claims/12a-a10-flux-quantization.md) | — |
 | 25 | `electrodynamics` | `M|T` | `Theorem` | [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](claims/12c-a9-discrete-cauchy-riemann.md) | [cuboctahedron](definitions/cuboctahedron-o2-3.md), [12a](claims/12a-a10-flux-quantization.md) | [12d](claims/12d-a12-macro-isotropy.md) |
 | 26 | `electrodynamics` | `M|T` | `Theorem` | [12d. Теорема A12: макроизотропия дискретного лапласиана](claims/12d-a12-macro-isotropy.md) | [07](claims/07-cuboctahedron-laplacian-isotropy.md), [12c](claims/12c-a9-discrete-cauchy-riemann.md) | — |
-| 27 | `quantum-dynamics` | `M` | `Theorem` | [13. Сохранение информации, периодичность и возврат Пуанкаре](claims/13-bijection-and-poincare-recurrence.md) | [evolution](operators/evolution-law-g.md), [world](definitions/world-line.md), [10](claims/10-symplectic-verlet-a13.md) | — |
+| 27 | `quantum-dynamics` | `M` | `Theorem` | [13. Сохранение информации, периодичность и возврат Пуанкаре](claims/13-bijection-and-poincare-recurrence.md) | [evolution](operators/evolution-law-g.md), [world](definitions/world-line-m.md), [10](claims/10-symplectic-verlet-a13.md) | — |
 | 28 | `model-theory` | `M->T` | `Theorem` | [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](claims/14-measurement-commutativity-bn.md) | [measurement](operators/measurement-operator-bn.md), [coboundary](operators/coboundary-operators.md), [12a](claims/12a-a10-flux-quantization.md) | — |
-| 29 | `genetics` | `M` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
-| 30 | `genetics` | `M` | `Theorem` | [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md) | [z4](definitions/z4-base-register-and-rumer-octets.md) | — |
+| 29 | `electrodynamics` | `M` | `Theorem` | [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](claims/15a-coulomb-force-channels-m97.md) | [04a](claims/04a-z512-phase-ring.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md), [fine](definitions/fine-structure-constant-m.md) | [15b](claims/15b-fine-structure-alpha-q-sqrt2.md) |
+| 30 | `electrodynamics` | `M` | `Theorem` | [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](claims/15b-fine-structure-alpha-q-sqrt2.md) | [15a](claims/15a-coulomb-force-channels-m97.md), [fine](definitions/fine-structure-constant-m.md) | — |
+| 31 | `genetics` | `M` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
+| 32 | `genetics` | `M` | `Theorem` | [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md) | [z4](definitions/z4-base-register-and-rumer-octets.md) | — |
+
+## Entities (`Entity`)
+
+- `electrodynamics` — [Постоянная тонкой структуры α_fs](entities/fine-structure-constant.md)
+- `electrodynamics` — [Калибровочная связность](entities/gauge-connection.md)
+- `electrodynamics` — [Голономия](entities/holonomy.md) · Wikidata [`Q907926`](https://www.wikidata.org/wiki/Q907926)
+- `quantum-dynamics` — [Световой конус](entities/light-cone.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
+- `quantum-dynamics` — [Спинор](entities/spinor.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
+- `electrodynamics` — [Вихрь](entities/vortex.md)
+- `electrodynamics` — [Число намотки](entities/winding-number.md)
+- `quantum-dynamics` — [Мировая линия](entities/world-line.md) · Wikidata [`Q856292`](https://www.wikidata.org/wiki/Q856292)
 
 ## Definitions (`Definition`)
 
 - `lattice-geometry` — [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](definitions/cuboctahedron-o2-3.md) · Wikidata [`Q847941`](https://www.wikidata.org/wiki/Q847941)
-- `quantum-dynamics` — [Световой конус](definitions/light-cone.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
-- `quantum-dynamics` — [Спинор](definitions/spinor.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
+- `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт M)](definitions/fine-structure-constant-m.md)
+- `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт T)](definitions/fine-structure-constant-t.md)
+- `electrodynamics` — [Калибровочная связность (сорт M)](definitions/gauge-connection-m.md)
+- `electrodynamics` — [Калибровочная связность (сорт T)](definitions/gauge-connection-t.md)
+- `electrodynamics` — [Голономия (сорт M)](definitions/holonomy-m.md)
+- `electrodynamics` — [Голономия (сорт T)](definitions/holonomy-t.md) · Wikidata [`Q907926`](https://www.wikidata.org/wiki/Q907926)
+- `quantum-dynamics` — [Световой конус (сорт M)](definitions/light-cone-m.md)
+- `quantum-dynamics` — [Световой конус (сорт T)](definitions/light-cone-t.md) · Wikidata [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
+- `quantum-dynamics` — [Спинор (сорт M)](definitions/spinor-m.md)
+- `quantum-dynamics` — [Спинор (сорт T)](definitions/spinor-t.md) · Wikidata [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 - `model-theory` — [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](definitions/two-sorted-maltsev-model.md)
-- `quantum-dynamics` — [Мировая линия (траектория)](definitions/world-line.md) · Wikidata [`Q856292`](https://www.wikidata.org/wiki/Q856292)
+- `electrodynamics` — [Вихрь (сорт M)](definitions/vortex-m.md)
+- `electrodynamics` — [Вихрь (сорт T)](definitions/vortex-t.md)
+- `electrodynamics` — [Число намотки (сорт M)](definitions/winding-number-m.md)
+- `electrodynamics` — [Число намотки (сорт T)](definitions/winding-number-t.md)
+- `quantum-dynamics` — [Мировая линия (сорт M)](definitions/world-line-m.md)
+- `quantum-dynamics` — [Мировая линия (сорт T)](definitions/world-line-t.md) · Wikidata [`Q856292`](https://www.wikidata.org/wiki/Q856292)
 - `genetics` — [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](definitions/z4-base-register-and-rumer-octets.md) · Wikidata [`Q180618`](https://www.wikidata.org/wiki/Q180618)
 
 ## Operators (`Operator`)

@@ -10,7 +10,7 @@ osn_kind: Theorem
 wikidata: "Q226014"
 depends_on:
   - operators/evolution-law-g.md
-  - definitions/world-line.md
+  - definitions/world-line-m.md
   - claims/10-symplectic-verlet-a13.md
 lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
@@ -27,7 +27,7 @@ generated:
 Для конечного пространства конфигураций $\mathcal{C}$ и биективного оператора эволюции $g : \mathcal{C} \to \mathcal{C}$ ([оператор $g$](../operators/evolution-law-g.md)):
 
 1. Информация о начальном состоянии сохраняется точно: $\Psi^t$ однозначно восстанавливается из $\Psi^{t+1}$.
-2. Каждая [мировая линия](../definitions/world-line.md) $\Psi^t = g^t(\Psi^0)$ строго периодична с периодом $T(\Psi^0) \le |\mathcal{C}|$ (возврат Пуанкаре без тепловой смерти).
+2. Каждая [мировая линия](../definitions/world-line-m.md) $\Psi^t = g^t(\Psi^0)$ строго периодична с периодом $T(\Psi^0) \le |\mathcal{C}|$ (возврат Пуанкаре без тепловой смерти).
 3. У произвольной биекции на конечном $\mathcal{C}$ нет универсальных аддитивных первых интегралов вида $\sum_x f(z(x))$ без дополнительной динамической структуры.
 
 ## Доказательство (`TextProof`)

@@ -11,7 +11,7 @@ depends_on:
   - claims/02c-reversible-two-step-evolution.md
   - claims/05-nearest-edge-step.md
   - definitions/cuboctahedron-o2-3.md
-  - definitions/light-cone.md
+  - definitions/light-cone-m.md
 lean_ref: "lean/MtCarrier/Spec.lean"
 book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
@@ -36,4 +36,4 @@ generated:
     $$
 
 3. Если $y$ лежит вне единичного шара в метрике ГЦК-решётки $d_{\mathrm{FCC}}(x, y) = \max\bigl(\|x - y\|_\infty,\; \tfrac{1}{2}\|x - y\|_1\bigr) > 1$, то $y \notin B_1(x)$, поэтому значение $s_t(y)$ не входит в область аргументов $g_{\mathrm{loc}}$ и любое его изменение даёт тождественно нулевой вклад в $s_{t+1}(x)$.
-4. По индукции по числу тактов $t \ge 0$ возмущение из $y$ может достичь $x$ лишь за $t \ge d_{\mathrm{FCC}}(x, y)$ шагов. Это исключает мгновенное дальнодействие и задаёт конечный [световой конус](../definitions/light-cone.md) $d_{\mathrm{FCC}}(x, y) \le t$ с предельной скоростью фронта $c_0 = 1\text{ ребро/такт}$.
+4. По индукции по числу тактов $t \ge 0$ возмущение из $y$ может достичь $x$ лишь за $t \ge d_{\mathrm{FCC}}(x, y)$ шагов. Это исключает мгновенное дальнодействие и задаёт конечный [световой конус](../definitions/light-cone-m.md) $d_{\mathrm{FCC}}(x, y) \le t$ с предельной скоростью фронта $c_0 = 1\text{ ребро/такт}$.

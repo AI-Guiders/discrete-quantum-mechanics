@@ -31,12 +31,13 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
 {
     ["theories"] = "Theories",
+    ["entities"] = "Entities",
     ["definitions"] = "Definitions",
     ["operators"] = "Operators",
     ["claims"] = "Claims",
@@ -89,6 +90,25 @@ foreach (var c in scan.Concepts)
 }
 
 var graph = ConceptGraph.Build(docs, dependencyKey: "depends_on");
+foreach (var (path, doc) in docs)
+{
+    if (string.Equals(GetExt(doc, "sort"), "M", StringComparison.Ordinal))
+    {
+        foreach (var dep in graph.GetDependencies(path))
+        {
+            if (docs.TryGetValue(dep, out var depDoc))
+            {
+                var depSort = GetExt(depDoc, "sort");
+                if (string.Equals(depSort, "T", StringComparison.Ordinal)
+                    || string.Equals(depSort, "M->T", StringComparison.Ordinal))
+                {
+                    Console.Error.WriteLine($"Sort purity error: '{path}' (sort: M) cannot depend on '{dep}' (sort: {depSort}).");
+                    Environment.Exit(1);
+                }
+            }
+        }
+    }
+}
 var topoClaims = graph.TopologicalOrder((path, _) => path.StartsWith("claims/", StringComparison.Ordinal));
 
 // 5. Render portal pages into docs/ru/research and docs/en/research
@@ -220,6 +240,33 @@ static void RenderConceptPage(
         lines.Add($"    - **Сигнатура:** `{sig}`");
     }
 
+    var entityRef = GetExt(doc, "entity");
+    if (!string.IsNullOrWhiteSpace(entityRef) && docs.TryGetValue(entityRef, out var entityDoc))
+    {
+        lines.Add($"    - **Сущность:** [{entityDoc.Frontmatter!.Title}]({RelLink(rel, entityRef)})");
+        var mySort = GetExt(doc, "sort");
+        var twinKey = string.Equals(mySort, "M", StringComparison.Ordinal) ? "sort_t"
+            : string.Equals(mySort, "T", StringComparison.Ordinal) ? "sort_m" : null;
+        var twinRef = twinKey is not null ? GetExt(entityDoc, twinKey) : null;
+        if (!string.IsNullOrWhiteSpace(twinRef) && docs.TryGetValue(twinRef, out var twinDoc))
+        {
+            var twinSortLabel = string.Equals(mySort, "M", StringComparison.Ordinal) ? "T" : "M";
+            lines.Add($"    - **Парный сорт ({twinSortLabel}):** [{twinDoc.Frontmatter!.Title}]({RelLink(rel, twinRef)})");
+        }
+    }
+
+    var sortMRef = GetExt(doc, "sort_m");
+    if (!string.IsNullOrWhiteSpace(sortMRef) && docs.TryGetValue(sortMRef, out var sortMDoc))
+    {
+        lines.Add($"    - **Представление в сорте M:** [{sortMDoc.Frontmatter!.Title}]({RelLink(rel, sortMRef)})");
+    }
+
+    var sortTRef = GetExt(doc, "sort_t");
+    if (!string.IsNullOrWhiteSpace(sortTRef) && docs.TryGetValue(sortTRef, out var sortTDoc))
+    {
+        lines.Add($"    - **Представление в сорте T:** [{sortTDoc.Frontmatter!.Title}]({RelLink(rel, sortTRef)})");
+    }
+
     var leanRef = GetExt(doc, "lean_ref");
     if (!string.IsNullOrWhiteSpace(leanRef))
     {
@@ -286,6 +333,23 @@ static void RenderConceptPage(
 
     lines.Add(StripLeadingH1(bodies[rel]));
     lines.Add("");
+
+    if (!string.IsNullOrWhiteSpace(sortMRef) || !string.IsNullOrWhiteSpace(sortTRef))
+    {
+        lines.Add("## Представления по сортам (сгенерировано из `sort_m` / `sort_t`)");
+        lines.Add("");
+        if (!string.IsNullOrWhiteSpace(sortMRef) && docs.TryGetValue(sortMRef, out var sM))
+        {
+            var desc = string.IsNullOrWhiteSpace(sM.Frontmatter?.Description) ? "" : $" — {sM.Frontmatter!.Description}";
+            lines.Add($"- **Сорт $\\mathcal{{M}}$:** [{sM.Frontmatter!.Title}]({RelLink(rel, sortMRef)}){desc}");
+        }
+        if (!string.IsNullOrWhiteSpace(sortTRef) && docs.TryGetValue(sortTRef, out var sT))
+        {
+            var desc = string.IsNullOrWhiteSpace(sT.Frontmatter?.Description) ? "" : $" — {sT.Frontmatter!.Description}";
+            lines.Add($"- **Сорт $\\mathcal{{T}}$:** [{sT.Frontmatter!.Title}]({RelLink(rel, sortTRef)}){desc}");
+        }
+        lines.Add("");
+    }
 
     var revs = graph.GetDependents(rel);
     if (revs.Count > 0)
@@ -386,6 +450,22 @@ static void WritePortalIndex(
         if (string.IsNullOrEmpty(revLinks)) revLinks = "—";
 
         lines.Add($"| {i + 1} | `{dom}` | `{sortVal}` | `{kind}` | [{doc.Frontmatter!.Title}]({rel}) | {depLinks} | {revLinks} |");
+    }
+
+    var entityFiles = docs.Keys.Where(k => k.StartsWith("entities/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (entityFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Entities (`Entity`)" : "## Сущности (`Entity`)");
+        lines.Add("");
+        foreach (var e in entityFiles)
+        {
+            var doc = docs[e];
+            var dom = GetExt(doc, "domain") ?? "—";
+            var wd = GetExt(doc, "wikidata");
+            var wdStr = string.IsNullOrWhiteSpace(wd) ? "" : $" · Wikidata [`{wd}`](https://www.wikidata.org/wiki/{wd})";
+            lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({e}){wdStr}");
+        }
     }
 
     var defFiles = docs.Keys.Where(k => k.StartsWith("definitions/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();

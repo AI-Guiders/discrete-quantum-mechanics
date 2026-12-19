@@ -40,4 +40,7 @@
 ## Следствия (где используется)
 
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
+- [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
+- [Голономия (сорт M)](../definitions/holonomy-m.md)
+- [Число намотки (сорт M)](../definitions/winding-number-m.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](laplace-operator.md)

@@ -31,3 +31,11 @@ $$
 ## Следствия (где используется)
 
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
+- [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)
+- [Калибровочная связность (сорт T)](../definitions/gauge-connection-t.md)
+- [Голономия (сорт T)](../definitions/holonomy-t.md)
+- [Световой конус (сорт T)](../definitions/light-cone-t.md)
+- [Спинор (сорт T)](../definitions/spinor-t.md)
+- [Вихрь (сорт T)](../definitions/vortex-t.md)
+- [Число намотки (сорт T)](../definitions/winding-number-t.md)
+- [Мировая линия (сорт T)](../definitions/world-line-t.md)
