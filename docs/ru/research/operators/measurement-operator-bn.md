@@ -1,0 +1,33 @@
+# Оператор макроизмерения B_N (прибор разрешения N >= 1)
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Operator` (`Operator`) · **Домен:** `model-theory` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Сигнатура:** `F(Lambda_FCC) -> T`
+    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
+- [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
+
+**Оператор измерения (макроприбор) $\mathcal{B}_N$** с целым параметром разрешения $N \ge 1$ — линейный трансляционно-инвариантный оператор усреднения на решётке Браве $\Lambda_{\mathrm{FCC}}$, отображающий микрополе $F$ сорта $\mathcal{M}$ в наблюдаемые показания сорта $\mathcal{T}$ ([определение](../definitions/two-sorted-maltsev-model.md)):
+
+$$
+\mathcal{B}_N[F](x) = \sum_{y \in \Lambda_{\mathrm{FCC}}} W_N(x - y)\, F(y),
+$$
+
+где рациональное ядро $W_N(z)$ равно доле $2N$-шаговых блужданий на координационной оболочке $O_2(3)$, суммирующихся в вектор $z$:
+
+$$
+W_N(z) = 12^{-2N}\, \#\Bigl\{\, \gamma \in O_2(3)^{2N} \;\Big|\; \sum_{j=1}^{2N} \gamma_j = z \,\Bigr\}, \qquad \sum_{z \in \Lambda_{\mathrm{FCC}}} W_N(z) = 1.
+$$
+
+## Физический смысл параметра $N$
+
+1. $N \ge 1$ задаёт конечную пространственную и временную апертуру измерительного прибора (число элементарных ячеек/тактов в окне усреднения).
+2. При любом конечном $N \ge 1$ веса $12^{2N} W_N(z) \in \mathbb{Z}_{\ge 0}$ остаются строго целыми, а сама операция $\mathcal{B}_N$ реализует $\pi_{\mathcal{M}\to\mathcal{T}}$ без обращения к $\mathbb{R}$.
+
+## Следствия (где используется)
+
+- [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)

@@ -24,6 +24,7 @@
 
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
+- [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

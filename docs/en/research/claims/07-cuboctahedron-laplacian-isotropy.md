@@ -34,6 +34,7 @@
 ## Следствия (где используется)
 
 - [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
+- [Дискретный оператор Лапласа Delta_{O_2}](../operators/discrete-laplacian.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

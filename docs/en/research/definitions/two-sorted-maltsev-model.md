@@ -34,3 +34,6 @@ $$
 
 - [Световой конус](light-cone.md)
 - [Спинор](spinor.md)
+- [Мировая линия (траектория)](world-line.md)
+- [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
+- [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)

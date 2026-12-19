@@ -31,13 +31,14 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "carrier", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata"
+        "language", "domain", "wikidata", "signature"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
 {
     ["theories"] = "Theories",
     ["definitions"] = "Definitions",
+    ["operators"] = "Operators",
     ["claims"] = "Claims",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
@@ -210,6 +211,12 @@ static void RenderConceptPage(
         "!!! info \"Паспорт OKF / OSN\"",
         $"    - **Тип:** `{fm.Type}` (`{kind}`){domStr} · **Статус:** `{status}` · **Язык:** `{lang}`"
     };
+
+    var sig = GetExt(doc, "signature");
+    if (!string.IsNullOrWhiteSpace(sig))
+    {
+        lines.Add($"    - **Сигнатура:** `{sig}`");
+    }
 
     var leanRef = GetExt(doc, "lean_ref");
     if (!string.IsNullOrWhiteSpace(leanRef))
@@ -391,6 +398,22 @@ static void WritePortalIndex(
             var wd = GetExt(doc, "wikidata");
             var wdStr = string.IsNullOrWhiteSpace(wd) ? "" : $" · Wikidata [`{wd}`](https://www.wikidata.org/wiki/{wd})";
             lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({d}){wdStr}");
+        }
+    }
+
+    var opFiles = docs.Keys.Where(k => k.StartsWith("operators/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (opFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Operators (`Operator`)" : "## Операторы (`Operator`)");
+        lines.Add("");
+        foreach (var o in opFiles)
+        {
+            var doc = docs[o];
+            var dom = GetExt(doc, "domain") ?? "—";
+            var sig = GetExt(doc, "signature");
+            var sigStr = string.IsNullOrWhiteSpace(sig) ? "" : $" (`{sig}`)";
+            lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({o}){sigStr}");
         }
     }
 

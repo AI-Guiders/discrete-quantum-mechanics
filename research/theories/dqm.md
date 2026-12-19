@@ -36,6 +36,8 @@ depends_on:
   - claims/12b-a11-vortex-stability.md
   - claims/12c-a9-discrete-cauchy-riemann.md
   - claims/12d-a12-macro-isotropy.md
+  - claims/13-bijection-and-poincare-recurrence.md
+  - claims/14-measurement-commutativity-bn.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU

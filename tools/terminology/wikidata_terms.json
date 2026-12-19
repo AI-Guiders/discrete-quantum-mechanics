@@ -7085,5 +7085,91 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "Мировая линия": {
+    "query": "Мировая линия",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q856292",
+    "label_ru": "Мировая линия",
+    "label_en": "world line",
+    "aliases_ru": [
+      "Собственное время"
+    ],
+    "aliases_en": [
+      "worldline"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "теорема Пуанкаре о возвращении": {
+    "query": "теорема Пуанкаре о возвращении",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q226014",
+    "label_ru": "теорема Пуанкаре о возвращении",
+    "label_en": "Poincaré recurrence theorem",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Poincaré's recurrence theorem",
+      "Poincare recurrence theorem",
+      "Poincare recurrence"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "кограничный оператор": {
+    "query": "кограничный оператор",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q78322695",
+    "label_ru": "кограничный оператор",
+    "label_en": "coboundary operator",
+    "aliases_ru": [],
+    "aliases_en": [
+      "codifferential"
+    ],
+    "mathworld_id": "CoboundaryOperator",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "клеточный автомат": {
+    "query": "клеточный автомат",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q189156",
+    "label_ru": "клеточный автомат",
+    "label_en": "cellular automaton",
+    "aliases_ru": [],
+    "aliases_en": [
+      "cellular space",
+      "tessellation automaton",
+      "cellular structure",
+      "iterative array",
+      "cellular automata",
+      "homogeneous structure",
+      "tessellation structure"
+    ],
+    "mathworld_id": "CellularAutomaton",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }
