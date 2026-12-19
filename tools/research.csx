@@ -1,6 +1,6 @@
 #nullable enable
 #r "D:\Experiments\Personal Cursor Folder\open\open-knowledge-format\src\OpenKnowledgeFormat\bin\Debug\net11.0\OpenKnowledgeFormat.dll"
-#r "C:\Users\dkara\.nuget\packages\markdig\1.6.0\lib\net8.0\Markdig.dll"
+#r "C:\Users\dkara\.nuget\packages\markdig\1.7.1\lib\net10.0\Markdig.dll"
 #r "C:\Users\dkara\.nuget\packages\sharpyaml\3.18.0\lib\net8.0\SharpYaml.dll"
 
 using System.Text;
