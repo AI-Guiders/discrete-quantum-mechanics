@@ -29,7 +29,7 @@ var osnProfile = new KnowledgeProfile(
     extensionKeys: new[]
     {
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
-        "formula_id", "carrier", "hoare_pre", "hoare_post", "depends_on", "verified_by",
+        "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
         "language", "domain", "wikidata", "signature", "sort"
     });

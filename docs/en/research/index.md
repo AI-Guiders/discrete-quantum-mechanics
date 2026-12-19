@@ -4,7 +4,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 
 ## Unified Theory
 
-- **[Discrete Quantum Mechanics (DQM): Единое естествознание](theories/dqm.md)** (`carrier: Discrete`)
+- **[Discrete Quantum Mechanics (DQM): Единое естествознание](theories/dqm.md)** (`carrier: `)
   - **Precondition `{P}`:** U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим
   - **Postcondition `{Q}`:** d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция
 

@@ -5,7 +5,7 @@ description: "Единая дискретная модель <M, T> на реш�
 status: stable
 tags: [theory, osn, dqm, unified-natural-science]
 osn_kind: Theory
-carrier: Discrete
+sort: M|T
 lean_ref: "lean/MtCarrier/Spec.lean"
 hoare_pre: "U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим"
 hoare_post: "d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция"
