@@ -6,17 +6,32 @@
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
-1. **Число компонент $h_{ij}$ (лемма 20f):** по лемме [20f](../claims/20f-symmetric-strain-tensor-dof-lemma.md) пространственный тензор деформации $h_{ij}$ симметричен и в $d = 3$ имеет ровно $6 = |\square|$ независимых компонент. Для плоской волны $h_{ij}(x, t) = \operatorname{Re}\bigl(A_{ij}\,e^{i(\mathbf{k}\cdot\mathbf{x} - \omega t)}\bigr)$ выберем ось $z$ вдоль $\mathbf{k} = (0, 0, k)$.
-2. **Исключение $d = 3$ продольных мод (лемма 20e):** по лемме [20e](../claims/20e-transverse-wave-momentum-lemma.md) из сохранения импульса следуют $3$ условия поперечности $k_j A_{ij} = 0$:
+Рассмотрим плоскую гравитационную волну $h_{ij}^{\mathrm{wave}}(x, t) = \operatorname{Re}\bigl(A_{ij}\,e^{i(\mathbf{k}\cdot\mathbf{x} - \omega t)}\bigr)$ с ненулевым волновым вектором, направленным вдоль оси $z$: $\mathbf{k} = (0, 0, k)$.
 
-    $$
-    A_{13} = A_{31} = 0, \qquad A_{23} = A_{32} = 0, \qquad A_{33} = 0.
-    $$
+По лемме [20f](../claims/20f-symmetric-strain-tensor-dof-lemma.md) матрица амплитуд $A_{ij}$ симметрична ($A_{ij} = A_{ji}$) и образует $6$-мерное пространство с координатами $(A_{13}, A_{23}, A_{33}, A_{22}, A_{11}, A_{12})$ ($6 = |\square|$).
 
-3. **Исключение следа $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$ (лемма 20):** по лемме [20](../claims/20-incompressible-traceless-wave-lemma.md) при унитарном сохранении нормы ($A_3$) и потолке жёсткости $K_P$ ($A_7$) след безмассовой волны равен нулю:
+По лемме [20e](../claims/20e-transverse-wave-momentum-lemma.md) ($k_j A_{ij} = 0$) на эти координаты накладываются три линейных уравнения:
 
-    $$
-    \operatorname{Tr}(A) = A_{11} + A_{22} + A_{33} = 0 \quad\stackrel{A_{33}=0}{\Longrightarrow}\quad A_{22} = -A_{11}.
-    $$
+$$
+A_{13} = 0, \qquad A_{23} = 0, \qquad A_{33} = 0,
+$$
 
-4. **Две независимые моды ($+, \times$):** из $|\square| = 6$ компонент после наложения $3 + 1 = 4$ независимых линейных связей остаётся $N_{\mathrm{GW}} = 6 - 3 - 1 = 2$ физические степени свободы $(A_{11}, A_{12})$, задающие разложение $A = A_{11}\,e^+ + A_{12}\,e^\times$ по [поляризационному базису ($e^+, e^\times$)](../definitions/gw-polarizations-plus-cross.md).
+а по лемме [20](../claims/20-incompressible-traceless-wave-lemma.md) ($\operatorname{Tr}(h^{\mathrm{wave}}) = 0 \implies \operatorname{Tr}(A) = 0$) — ещё одно линейное уравнение:
+
+$$
+A_{11} + A_{22} + A_{33} = 0.
+$$
+
+Четыре полученных уравнения линейно независимы: в упорядоченном базисе $(A_{13}, A_{23}, A_{33}, A_{22}, A_{11}, A_{12})$ система имеет ступенчатый вид ранга $4$ с решением
+
+$$
+A_{13} = A_{31} = 0, \qquad A_{23} = A_{32} = 0, \qquad A_{33} = 0, \qquad A_{22} = -A_{11}.
+$$
+
+Следовательно, пространство допустимых амплитуд волны имеет размерность
+
+$$
+N_{\mathrm{GW}} = |\square| - d - 1 = 6 - 3 - 1 = 2
+$$
+
+и параметризуется двумя свободными координатами $(A_{11}, A_{12})$ в [поляризационном базисе ($e^+, e^\times$)](../definitions/gw-polarizations-plus-cross.md): $A = A_{11}\,e^+ + A_{12}\,e^\times$.
