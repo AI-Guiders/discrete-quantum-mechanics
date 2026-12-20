@@ -1,7 +1,7 @@
 # Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `36/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `36/139` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -66,6 +66,7 @@ $$
 - [Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](23c-baryon-asymmetry-eta-b.md)
 - [Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](24a-hydrogen-bond-and-life-windows.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](fcc-dirac-green-function.md)
+- [Безразмерная иерархия гравитации alpha_G через alpha_fs^20](gravitational-coupling-hierarchy-alpha-g.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](node-screening-zeff-and-ionization.md)
 - [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](../diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

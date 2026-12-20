@@ -1,7 +1,7 @@
 # Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/139` · **Language:** `ru-RU`
 
 ## Prerequisites
 

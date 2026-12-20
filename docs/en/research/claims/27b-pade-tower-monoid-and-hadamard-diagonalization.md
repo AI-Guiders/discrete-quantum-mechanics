@@ -1,7 +1,7 @@
 # Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/139` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Автономный отбор шести биометаллов в тетрапиррольной клетке N_4
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `114/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `115/139` · **Language:** `ru-RU`
 
 ## Prerequisites
 

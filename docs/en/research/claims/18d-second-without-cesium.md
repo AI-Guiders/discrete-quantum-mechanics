@@ -1,7 +1,7 @@
 # Эталон секунды дискретной модели без атома цезия-133 и G
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `49/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `49/139` · **Language:** `ru-RU`
 
 ## Prerequisites
 
