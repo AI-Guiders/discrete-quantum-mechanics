@@ -8,15 +8,13 @@
 - [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
 
-Для любого положительного четверть-периода $Q \in \mathbb{N}_+$ на циклическом кольце $\mathbb{Z}_{4Q}$ дискретный вронскиан единичного шага ротатора $\mathbf{u}_Q(\varphi)$ тождественно постоянен в каждой точке кольца (включая угловые вершины смены наклона):
-
 $$
+\forall Q \in \mathbb{N}_+,\ \forall \varphi \in \mathbb{Z}_{4Q}: \quad
 \mathcal{W}_Q(\varphi) := \det\bigl[\mathbf{u}_Q(\varphi),\; \mathbf{u}_Q(\varphi + 1)\bigr] = \mathbf{u}_Q(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_Q(\varphi) \equiv Q,
 $$
 
-а конечная сумма первой разности любой целочисленной функции $F : \mathbb{Z} \to \mathbb{Z}$ удовлетворяет точной формуле Ньютона–Лейбница:
-
 $$
+\forall F : \mathbb{Z} \to \mathbb{Z},\ \forall a \in \mathbb{Z},\ \forall N \in \mathbb{N}: \quad
 \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a).
 $$
 
