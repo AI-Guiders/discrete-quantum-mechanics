@@ -45,6 +45,10 @@ $$
 - [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
 - [Атомный эталон времени через период Ридберга водорода без G и цезия-133](rydberg-clock-ticks-without-g.md)
 - [Тождественное сокращение масштаба этажа K в геометрии O_2(3), кванте действия и операторе ворот](scale-invariance-action-and-cuboctahedron.md)
+- [Первичный квант энергии E_0](../definitions/primary-energy-quantum-e0.md)
+- [Первичный квант силы F_0](../definitions/primary-force-quantum-f0.md)
+- [Первичный квант инерциальной массы m_arg](../definitions/primary-mass-quantum-marg.md)
+- [Первичный квант импульса p_0](../definitions/primary-momentum-quantum-p0.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
