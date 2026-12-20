@@ -459,6 +459,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Формальная верификация пост-пикового разупрочнения в Lean 4](proofs/post-peak-strain-softening-128-to-256-lean4.md)
 - [Вывод пост-пикового разупрочнения на участке 128 < dphi < 256](proofs/post-peak-strain-softening-128-to-256-text.md)
 - [Вывод ступеней масс протона и электрона и кулоновской лестницы](proofs/proton-and-electron-mass-ladder-text.md)
+- [Вычислительная проверка переброса фазовой ветви при встречном столкновении на O_2(3) x Z/512Z](proofs/qcd-instanton-branch-flip-experimental.md)
 - [Вывод натяжения цветовой струны и Lambda_QCD](proofs/qcd-string-tension-and-lambda-qcd-text.md)
 - [Формальная верификация квантования заряда кварков и барионов в Lean 4](proofs/quark-and-baryon-charge-quantization-lean4.md)
 - [Вывод квантования заряда кварков и барионов на клике K_3](proofs/quark-and-baryon-charge-quantization-text.md)
