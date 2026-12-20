@@ -1,7 +1,7 @@
 # Канальный потолок времени удержания возбуждений на Этаже 1
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `105/166` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `105/167` · **Language:** `ru-RU`
 
 ## Prerequisites
 

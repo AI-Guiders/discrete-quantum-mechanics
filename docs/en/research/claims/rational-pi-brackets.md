@@ -1,7 +1,7 @@
 # Рациональные двусторонние вилки для числа pi на ротаторе
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `145/166` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `145/167` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Теорема M_hat = 97: полное число каналов кулоновской силы
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `35/166` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `35/167` · **Language:** `ru-RU`
 
 ## Prerequisites
 

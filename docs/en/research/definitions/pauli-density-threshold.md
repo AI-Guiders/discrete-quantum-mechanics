@@ -22,7 +22,7 @@ $$
 ## Dependents
 
 - [Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули](../claims/planetary-phase-geodynamo-pauli-flip.md)
-- [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
+- [Релятивистский предел вырождения, масштаб Чандрасекара и остановка коллапса на потолке A7](../claims/relativistic-degeneracy-and-chandrasekhar-limit.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

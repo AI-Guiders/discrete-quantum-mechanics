@@ -1,7 +1,7 @@
 # Энергия Ферми и давление вырождения в длинноволновом пределе сорта T
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `101/166` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `101/167` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -44,7 +44,7 @@ $$
 
 ## Dependents
 
-- [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
+- [Релятивистский предел вырождения, масштаб Чандрасекара и остановка коллапса на потолке A7](relativistic-degeneracy-and-chandrasekhar-limit.md)
 - [Классическая термодинамика и статистическая физика](../theories/classical-thermodynamics.md)
 
 *[DAG]: Directed Acyclic Graph

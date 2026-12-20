@@ -1,7 +1,7 @@
 # Квант водородной связи и фазовая диаграмма воды
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `160/166` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `161/167` · **Language:** `ru-RU`
 
 ## Prerequisites
 

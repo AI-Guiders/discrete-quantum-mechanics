@@ -1,7 +1,7 @@
 # Открытие каталитических ворот в инкапсулированном 3D-автомате
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `149/166` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `150/167` · **Language:** `ru-RU`
 
 ## Prerequisites
 
