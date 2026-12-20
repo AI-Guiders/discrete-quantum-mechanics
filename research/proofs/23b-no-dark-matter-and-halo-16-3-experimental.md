@@ -6,10 +6,9 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-c-02, ce-c-03, dark-matter, planck, dqm]
 domain: cosmology
 sort: M->T
-osn_kind: EmpiricalProof
-kind: Empirical
+osn_kind: BenchmarkProof
+kind: Benchmark
 proves: "claims/23b-no-dark-matter-and-halo-16-3.md"
-study_design: "observational_cosmology_and_direct_detection"
 dataset: "Planck-2018 (Omega_c h^2 / Omega_b h^2 = 5.364 +/- 0.06), WIMP direct searches"
 uncertainty: "0.52 sigma (halo), null excess in direct detectors"
 file: "docs/ru/making-of/vol3-cosmology/ch06.md"

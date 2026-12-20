@@ -21,13 +21,11 @@ $$
 
 В $d = 3$ ($\kappa = 1/\sqrt{2}$, $z = 12 \implies d_{\mathrm{soft}} = 7$, $\hat M = 97$) это алгебраическое число поля $\mathbb{Q}(\sqrt{2})$ даёт $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599918685\ldots$ (отклонение $+7{,}2\times 10^{-11}$ от CODATA-2022) и точную целую часть $\lfloor\alpha_{\mathrm{fs}}^{-1}\rfloor = 137$.
 
-## Доказательство (`Empirical`): [CE-M-02: безпараметрическая сверка alpha_fs^-1 с CODATA-2022](../proofs/15b-fine-structure-alpha-q-sqrt2-experimental.md)
+## Доказательство (`Benchmark`): [CE-M-02: безпараметрическая сверка alpha_fs^-1 с CODATA-2022](../proofs/15b-fine-structure-alpha-q-sqrt2-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
 *Критерий фальсификации:* Экспериментальное расхождение alpha_fs^-1 с 137.03599918685..., необъяснимое в Q(sqrt(2)) без свободных параметров (отклонение относительно CODATA-2022 составляет +7.2e-11).
-
-*Дизайн (DoE):* `metrology_benchmark`
 
 *Погрешность / мера согласия:* +7.2e-11 (0.47 sigma)
 

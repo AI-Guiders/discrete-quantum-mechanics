@@ -6,10 +6,9 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-f-04, ckm, pmns, pdg, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: EmpiricalProof
-kind: Empirical
+osn_kind: BenchmarkProof
+kind: Benchmark
 proves: "claims/17c-baryon-clique-k3-and-ckm.md"
-study_design: "observational_particle_physics_benchmark"
 dataset: "PDG-2024 (CKM Wolfenstein, nucleon magnetic moments)"
 uncertainty: "< 1 sigma across CKM (rho_bar, eta_bar, lambda, A, gamma)"
 file: "docs/ru/making-of/vol2-floors/ch07.md"
