@@ -40,6 +40,7 @@ $$
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
 - [Остров стабильности N_island = 184 из двухсферного уранового переноса](../claims/island-of-stability-184.md)
 - [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../claims/planetary-eutectic-s2-42.md)
+- [Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3](../claims/voronoi-self-similarity-and-hausdorff-dimension.md)
 
 *[FCC]: Face-Centered Cubic lattice
 *[OKF]: Open Knowledge Format

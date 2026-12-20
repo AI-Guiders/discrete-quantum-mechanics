@@ -9,6 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/chemical-bond-l1-and-saddle-128.md
+  - claims/scale-invariance-action-and-cuboctahedron.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

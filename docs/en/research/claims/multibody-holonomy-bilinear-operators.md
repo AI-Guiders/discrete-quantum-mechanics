@@ -1,11 +1,12 @@
 # Билинейные операторы многочастичного окружения и инвариантность масштаба
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `109/142` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `130/144` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
+- [Тождественное сокращение масштаба этажа K в геометрии O_2(3), кванте действия и операторе ворот](scale-invariance-action-and-cuboctahedron.md)
 
 Для центрального узла с амплитудой $\mu_x$ в произвольном многочастичном окружении $\mathrm{env} = [(\mu_e, d\varphi_e)]_{e=1}^m$ на кольце $\mathbb{Z}/512\mathbb{Z}$ с масштабом этажа $K$ и полом $\varepsilon(3) = K_P Q_\square = 8192$ билинейные операторы:
 

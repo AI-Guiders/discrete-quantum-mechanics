@@ -1,7 +1,7 @@
 # Дискретный закон Гесса на замкнутом цикле Z/512Z
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `94/142` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `94/144` · **Language:** `ru-RU`
 
 ## Prerequisites
 

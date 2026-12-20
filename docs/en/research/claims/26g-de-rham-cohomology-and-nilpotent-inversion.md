@@ -1,7 +1,7 @@
 # Матричный комплекс когомологий де Рама и обращение нильпотентных матриц
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/142` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/144` · **Language:** `ru-RU`
 
 ## Prerequisites
 

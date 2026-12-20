@@ -1,7 +1,7 @@
 # Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `9/142` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `9/144` · **Language:** `ru-RU`
 
 ## Prerequisites
 
