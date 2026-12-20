@@ -3,6 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+    - **Wikidata / Справочники:** [`Q3006714`](https://www.wikidata.org/wiki/Q3006714)
 
 ## Предпосылки
 

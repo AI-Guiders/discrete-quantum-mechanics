@@ -7,6 +7,7 @@ tags: [definition, fcc, lattice-geometry, cuboctahedron, cayley-metric, dqm]
 domain: lattice-geometry
 sort: M
 osn_kind: Definition
+wikidata: "Q3006714"
 depends_on:
   - definitions/cuboctahedron-o2-3.md
 file:
