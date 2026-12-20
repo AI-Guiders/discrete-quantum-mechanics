@@ -1,7 +1,7 @@
 # Целочисленные знаменатели слабых распадов без фактора pi^3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `44/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `44/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -17,6 +17,9 @@
 1.  распад мюона: $N_{\mathrm{open}}(\mu) = z\,(N_{\mathrm{ring}} - N_\varphi) = 12 \times 499 = 5988$ ($\tau_\mu \approx 2{,}1957\ \text{мкс}$, PDG $2{,}1970\ \text{мкс}$);
 2.  двухфотонный распад $\pi^0 \to 2\gamma$: $N_{\mathrm{open}}(\pi^0) = d_{\mathrm{in}}(\square)\,(N_{\mathrm{ring}} - 2|\triangle|) = 4 \times 496 = 1984$;
 3.  $\beta$-распад нейтрона: $g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156} \approx 1{,}27564$ и $N_{\mathrm{open}}(n) = 63 \times \frac{11}{12} = 57{,}75$ ($\tau_n \approx 875{,}0\ \text{с}$).
+
+
+*Открытый шаг:* требуется явный подсчёт фазового пространства распадов на 3D-автомате $g$ для вывода чисел $499$, $496$ и $g_A$.
 
 ## Proof (`Machine`): [Машинная проверка знаменателей распадов (ParticleSpectrum.lean)](../proofs/17e-weak-decay-channels-without-pi3-lean4.md)
 

@@ -2,7 +2,7 @@
 type: Claim
 title: "Целочисленные знаменатели слабых распадов без фактора pi^3"
 description: "На фазовом кольце Z_512 знаменатели фазового объёма слабых распадов выражаются целыми и рациональными числами кластера: N_open(mu) = 12*(512 - 13) = 5988, N_open(pi^0) = 4*(512 - 16) = 1984 и g_A = 5/4 + 1/39 = 199/156."
-status: stable
+status: draft
 tags: [claim, theorem, weak-decay, muon, neutron, z512, standard-model, dqm]
 domain: quantum-dynamics
 sort: M->T
@@ -26,3 +26,5 @@ generated:
 1. распад мюона: $N_{\mathrm{open}}(\mu) = z\,(N_{\mathrm{ring}} - N_\varphi) = 12 \times 499 = 5988$ ($\tau_\mu \approx 2{,}1957\ \text{мкс}$, PDG $2{,}1970\ \text{мкс}$);
 2. двухфотонный распад $\pi^0 \to 2\gamma$: $N_{\mathrm{open}}(\pi^0) = d_{\mathrm{in}}(\square)\,(N_{\mathrm{ring}} - 2|\triangle|) = 4 \times 496 = 1984$;
 3. $\beta$-распад нейтрона: $g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156} \approx 1{,}27564$ и $N_{\mathrm{open}}(n) = 63 \times \frac{11}{12} = 57{,}75$ ($\tau_n \approx 875{,}0\ \text{с}$).
+
+*Открытый шаг:* требуется явный подсчёт фазового пространства распадов на 3D-автомате $g$ для вывода чисел $499$, $496$ и $g_A$.

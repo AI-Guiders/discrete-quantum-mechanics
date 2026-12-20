@@ -1,7 +1,7 @@
 # Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `65/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `65/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -17,6 +17,9 @@
 $$
 \eta_B = \bar\eta \cdot \frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^4 = \frac{m \cdot d_{\mathrm{out}}(E)}{2\,N_\varphi\,|\triangle|}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \approx 6{,}135 \times 10^{-10}.
 $$
+
+
+*Открытый шаг:* требуется кинетический вывод коэффициента $45/208$ из эволюции 3D-автомата $g$ (бариогенеза на вихревых плакетах), а не только совпадение дроби.
 
 ## Proof (`Machine`): [Формальная верификация барион-фотонного отношения в Lean 4](../proofs/23c-baryon-asymmetry-eta-b-lean4.md)
 

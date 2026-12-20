@@ -2,7 +2,7 @@
 type: Claim
 title: "Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4"
 description: "Асимметрия барионов и фотонов определяется произведением мнимой части вершины CKM (9/26), фактора ветвления (5/8) и четвёртой степени alpha_fs."
-status: stable
+status: draft
 tags: [claim, theorem, cosmology, baryon-asymmetry, eta-b, dqm]
 domain: cosmology
 sort: M->T
@@ -26,3 +26,5 @@ generated:
 $$
 \eta_B = \bar\eta \cdot \frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^4 = \frac{m \cdot d_{\mathrm{out}}(E)}{2\,N_\varphi\,|\triangle|}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \approx 6{,}135 \times 10^{-10}.
 $$
+
+*Открытый шаг:* требуется кинетический вывод коэффициента $45/208$ из эволюции 3D-автомата $g$ (бариогенеза на вихревых плакетах), а не только совпадение дроби.

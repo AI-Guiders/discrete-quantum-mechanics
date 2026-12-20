@@ -1,7 +1,7 @@
 # Автономный отбор шести биометаллов в тетрапиррольной клетке N_4
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `114/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `114/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -18,6 +18,9 @@
 3.  $\mathrm{Ni}$ ($Z = 28$) в коферменте $F_{430}$: $28 + 28 = 56 = 2\,Z(\mathrm{Ni})$;
 4.  $\mathrm{Fe}$ ($Z = 26$) в оксигемоглобине $\mathrm{FeN_4O_2}$ ($28 + 26 + 16 = 70 = K_P + |\square|$) и кластерах $\mathrm{FeS}$ ($26 + 16 = 42 = S_2(3)$);
 5.  $\mathrm{Zn}$ ($Z = 30$) в цинковых пальцах $\mathrm{ZnS_2N_2}$ ($30 + 32 + 14 = 76 = K_P + |O_2(3)|$).
+
+
+*Открытый шаг:* проверена зарядовая арифметика комплексных ячеек, но не выведен механизм термодинамического/каталитического отбора этих ионов из динамики $g$ и $D(x)$.
 
 ## Proof (`Machine`): [Формальная верификация отбора шести биометаллов в Lean 4](../proofs/24b-tetrapyrrole-biometal-selection-lean4.md)
 

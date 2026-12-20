@@ -1,7 +1,7 @@
 # Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `43/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `43/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -25,6 +25,9 @@
        $$
    
        что с поправкой на шов кластера $(|\triangle|\,N_\varphi)^{-1} = 1/104$ на полюсе $M_Z$ даёт $\alpha_s(M_Z) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218$.
+
+
+*Открытый шаг:* требуется вывод калибровочных констант и бега $\alpha_s$ на полюсе $M_Z$ из динамики $g$ на $\mathcal{C}_{13}$, а не только из комбинаторных отношений слоёв.
 
 ## Proof (`Text`): [Текстовый вывод угла Вайнберга и сильной связи alpha_s](../proofs/17d-electroweak-and-strong-couplings-text.md)
 

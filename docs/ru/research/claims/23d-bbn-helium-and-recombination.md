@@ -1,7 +1,7 @@
 # Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `66/138` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `66/138` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -18,6 +18,9 @@ Y_p^{(0)} = \frac{1}{d_{\mathrm{in}}(\square)} = \frac{1}{4}, \qquad
 Y_p = \frac{d_{\mathrm{in}}(\square)\,N_\varphi - 1}{d_{\mathrm{in}}(\square)^2\,N_\varphi} = \frac{51}{208} \approx 0{,}24519, \qquad
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,|\triangle|} = \frac{3}{160} = 0{,}01875.
 $$
+
+
+*Открытый шаг:* требуется кинетический вывод $Y_p$ и $\Theta_{\mathrm{rec}}/E_{\mathrm{Ry}}$ из уравнений заморозки $n/p$ и равновесия Саха на дискретном носителе.
 
 ## Доказательство (`Machine`): [Формальная верификация BBN-гелия и рекомбинации в Lean 4](../proofs/23d-bbn-helium-and-recombination-lean4.md)
 

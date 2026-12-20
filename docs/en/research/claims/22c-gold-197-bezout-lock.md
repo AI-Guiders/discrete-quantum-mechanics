@@ -1,7 +1,7 @@
 # Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `63/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `63/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -19,6 +19,9 @@ $$
 417 \cdot 97 - 79 \cdot 512 = 1, \qquad
 N = A - Z = 197 - 79 = 118 = Q_\square - Z(\mathrm{Ne}).
 $$
+
+
+*Открытый шаг:* проверена взаимная простота $(197, 512)$ и $(79, 512)$, но не выведено из динамики ядра, почему именно $(79, 197)$ является единственным стабильным изотопом.
 
 ## Proof (`Machine`): [Формальная верификация тождеств Безу для 197_79 Au_118 в Lean 4](../proofs/22c-gold-197-bezout-lock-lean4.md)
 
