@@ -1,7 +1,7 @@
 # Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `66/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `66/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

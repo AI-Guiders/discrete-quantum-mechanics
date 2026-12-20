@@ -1,7 +1,7 @@
 # Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `43/190` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `43/191` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -51,7 +51,6 @@
 ## Следствия
 
 - [Инфракрасный порог сильной связи alpha_s^(IR) = 123/1024 и размерная трансмутация](alpha-s-ir-threshold-and-dimensional-transmutation.md)
-- [Сверка переброса фазовой ветви на O_2(3) и кликах K_3 с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф

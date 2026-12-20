@@ -1,7 +1,7 @@
 # Высшие разностные производные частного без полюсов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

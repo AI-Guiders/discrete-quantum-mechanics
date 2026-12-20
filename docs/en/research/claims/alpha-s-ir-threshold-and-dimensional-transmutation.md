@@ -1,7 +1,7 @@
 # Инфракрасный порог сильной связи alpha_s^(IR) = 123/1024 и размерная трансмутация
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `84/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `84/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -34,7 +34,6 @@ $$
 
 ## Dependents
 
-- [Сверка переброса фазовой ветви на O_2(3) и кликах K_3 с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
 
 *[DAG]: Directed Acyclic Graph

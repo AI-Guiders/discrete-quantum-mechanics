@@ -1,7 +1,7 @@
 # Натяжение цветовой струны и масштаб конфайнмента Lambda_QCD
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `156/190` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `157/191` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -20,6 +20,10 @@ $$
 *Источник:* [`docs/ru/making-of/vol1-construction/ch10.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch10.md)
 
 В барионном треугольнике $K_3$ распределение энергии протона $m_p$ ([лестница масс](../claims/proton-and-electron-mass-ladder.md)) по $d_{\mathrm{out}}(V) = 5$ внешним рёберным каналам даёт натяжение струны $\sqrt{\sigma_{\mathrm{string}}} = m_p / \sqrt{5} \approx 419{,}61\text{ МэВ}$ (решёточная КХД: $\approx 420\text{ МэВ}$), а по $d_{\mathrm{in}}(\square) = 4$ внутренним каналам квадратной грани — радиус протона $r_p = 4\hbar c / m_p$, откуда $\Lambda_{\mathrm{QCD}} = m_p / 4 \approx 234{,}6\text{ МэВ}$.
+
+## Следствия
+
+- [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

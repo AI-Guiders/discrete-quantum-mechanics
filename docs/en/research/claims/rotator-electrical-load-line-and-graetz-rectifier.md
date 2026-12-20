@@ -1,7 +1,7 @@
 # Нагрузочная прямая, реактивная ортогональность, выпрямитель Гретца и диагонализация 12 катушек на Z/512Z
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `161/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `162/191` · **Language:** `ru-RU`
     - **Wikidata / References:** [диодный мост (`Q1146554`)](https://www.wikidata.org/wiki/Q1146554)
 
 ## Prerequisites

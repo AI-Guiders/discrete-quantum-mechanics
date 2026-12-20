@@ -1,7 +1,7 @@
 # Линейная динамика ФМТ в классе P и необратимость макропроекции
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `146/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `147/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

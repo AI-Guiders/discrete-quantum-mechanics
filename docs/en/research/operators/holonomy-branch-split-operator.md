@@ -27,7 +27,9 @@ $$
 ## Dependents
 
 - [Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
+- [Двудольный перенос голономии между квадратными и треугольными гранями кубооктаэдра O_2(3) и точный потолок |Q_top| <= 6](../claims/cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md)
 - [Корпускулярно-волновой дуализм из сдвинутого деления на 512](../claims/wave-particle-duality-quotient-remainder.md)
+- [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

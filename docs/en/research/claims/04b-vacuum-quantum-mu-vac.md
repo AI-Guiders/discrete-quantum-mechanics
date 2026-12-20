@@ -1,7 +1,7 @@
 # Вакуумный квант сдвига mu_vac = 1
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `8/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `8/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

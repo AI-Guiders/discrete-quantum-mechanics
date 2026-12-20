@@ -1,7 +1,7 @@
 # Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `136/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `137/191` · **Language:** `ru-RU`
     - **Wikidata / References:** [flicker fusion threshold (`Q186129`)](https://www.wikidata.org/wiki/Q186129)
 
 ## Prerequisites

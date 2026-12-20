@@ -1,7 +1,7 @@
 # Целочисленные знаменатели слабых распадов без фактора pi^3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `44/190` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `44/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

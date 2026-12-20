@@ -1,21 +1,31 @@
 ---
 type: Proof
-title: "Стендовая проверка изотропии топологического сброса pm_nn на 3+1 ГЦК-лаборатории mt_ca.app.lab"
+title: Стендовая проверка изотропии топологического сброса pm_nn на 3+1 ГЦК-лаборатории mt_ca.app.lab
 description: "Прогон штатных сценариев mt_ca.app.lab и двухчастичного стенда floor1_two_body на соизмеримой решётке 26^3 (2 N_phi, habitat_boil): при топологической аннигиляции pm_nn (+1,-1 -> 0,0) макроизотропия возвращается к t_isotropy = 1.072 и 3D-сферичность ATLAS достигает D_DD = 0.9990..0.9998 против анизотропных контролей pp_nn (t_isotropy = 2.369 -> 1.487) и birth_plane_wave (D_DD = 0.9146)."
-status: stable
-tags: [proof, computational, instanton, branch-flip, sphericity-dd, lab, o2-3, dqm]
-domain: quantum-dynamics
-sort: M->T
-osn_kind: Proof
-kind: Computational
-proves: "next-steps/qcd-instanton-branch-flip.md"
-file: "python-physics/mt_ca/floor1_two_body.py"
-seed: "VACUUM_BOIL (habitat_boil, VOLUME_3P1, N = 26 = 2 * N_phi)"
-run_parameters: "mt_ca.app.lab.open_lab + mt_ca.floor1_two_body (birth_impulse, birth_plane_wave, pm_nn vs pp_nn, t = 0..72, cuda)"
-language: ru-RU
+tags:
+  - proof
+  - computational
+  - instanton
+  - branch-flip
+  - sphericity-dd
+  - lab
+  - o2-3
+  - dqm
 generated:
   by: opencode-go/gemini-4-argon
   at: "2026-12-20T16:32:00Z"
+status: draft
+domain: quantum-dynamics
+sort: "M->T"
+osn_kind: Proof
+kind: Computational
+proves: next-steps/qcd-instanton-branch-flip.md
+file:
+  - python-physics/mt_ca/carrier_core.py
+  - python-physics/mt_ca/floor1_two_body.py
+seed: "VACUUM_BOIL (habitat_boil, VOLUME_3P1, N = 26 = 2 * N_phi)"
+run_parameters: "mt_ca.app.lab.open_lab + mt_ca.floor1_two_body (birth_impulse, birth_plane_wave, pm_nn vs pp_nn, t = 0..72, cuda)"
+language: ru-RU
 ---
 
 На штатном лабораторном стенде `mt_ca.app.lab` (`open_lab` / `open_lab_from_spec` и `mt_ca.floor1_two_body.make_two_planckon_field`, `run_two_body_harness`) на соизмеримой 3+1 ГЦК-решётке $N = 26 = 2 N_\varphi$ (`LatticeDimension.VOLUME_3P1`, `habitat_boil`, CUDA) сопоставлены четыре режима по показаниям макроприбора `t_isotropy` (`mt_ca/instruments/t_panel.py`), собственным плакетам ГЦК ($6\square$ и треугольным $3$-кликам $8\triangle = K_3$) и 3D-сферичности ATLAS $D_{\mathrm{DD}} = 27\,\lambda_1\lambda_2\lambda_3$ тензора рёберной активности $O_2(3)$ над фоном `habitat_boil`:
@@ -31,3 +41,7 @@ generated:
    - макроприбор возвращается к изотропному значению `t_isotropy = 1.072` ($t = 72$);
    - собственные квадратные плакеты ГЦК выравниваются до `sq = (416, 430, 436)` ($32{,}4\% : 33{,}5\% : 34{,}0\%$) при связном возбуждении треугольных барионных граней `k3 = 2476`;
    - 3D-сферичность ATLAS выходит на потолок $O_2(3)$: $D_{\mathrm{DD}}^{(\mathrm{jump})} = 0{,}9990$ ($[0{,}3246,\; 0{,}3300,\; 0{,}3454]$) и $D_{\mathrm{DD}}^{(\mathrm{flux})} = 0{,}9998$ ($[0{,}3289,\; 0{,}3341,\; 0{,}3370]$).
+5. **Прямое сканирование плоскости прицельных параметров и насыщения затвора для двух барионных клик $K_3$ на чисто целочисленном носителе (`mt_ca/carrier_core.py`, `polar_step_core`, решётка $20^3$, `amp = 16`, `drive = 20`):**
+   - уединённая клика $K_3$ на подрешётке $\Lambda_{\mathrm{FCC}}$ даёт $0$ вихревых скачков на всех тактах $t = 0..4$;
+   - при встречном столкновении двух клик $K_3$ доля чисто столкновительных перебросов ветви $P_{\mathrm{flip}}(b_\perp)$ по $16$ начальным фазам $\Delta\varphi_0 \in \mathbb{Z}_{512}$ убывает от $11/16 = 0{,}6875$ ($b_\perp^2 = 0$) и $43/64 = 0{,}6719$ ($b_\perp^2 = 2$) до $36/128 = 0{,}2812$ ($b_\perp^2 = 10$) и $13/128 = 0{,}1016$ ($b_\perp^2 = 20$), обращаясь в **строгий ноль (`0/128`)** при всех $b_\perp^2 \ge 26$ за счёт мёртвой зоны Гейзенберга $\Delta\varphi_{\mathrm{disc}} = 41$;
+   - по всем $160$ событиям переброса в активном диске $0 \le b_\perp^2 \le 20$ излучённая в вакуум ($\mu = 1$) волна имеет 3D-сферичность $D_{\mathrm{DD}} \in [0{,}9638;\; 0{,}9932]$ (среднее $0{,}981$) и упирается в потолок одноячеечного затвора $\max n_E = 6$, а при превышении квадранта накачки (`drive >= 123`) когерентный двухчастичный избыток схлопывается в $\le 0$ из-за насыщения затвора Паули $|\Phi_{\mathrm{gate}}| \le 256$.

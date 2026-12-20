@@ -135,6 +135,7 @@ depends_on:
   - claims/z4-rumer-synonymy-14-of-16.md
   - claims/kraft-mcmillan-variable-step-codon-surgery.md
   - claims/codon-stem-hbond-stability-and-rumer-threshold.md
+  - claims/cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md
 file: lean/MtCarrier/Spec.lean
 language: ru-RU
 ---
