@@ -10,7 +10,7 @@ osn_kind: Proof
 kind: Machine
 prover: "Lean 4"
 file: "lean/MtCarrier/ParticleSpectrum.lean"
-theorem: "elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator"
+theorem: "ckm_and_nucleon_moments"
 proves: "claims/17c-baryon-clique-k3-and-ckm.md"
 language: ru-RU
 generated:

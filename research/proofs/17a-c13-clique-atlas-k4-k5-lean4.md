@@ -10,7 +10,7 @@ osn_kind: Proof
 kind: Machine
 prover: "Lean 4"
 file: "lean/MtCarrier/ParticleSpectrum.lean"
-theorem: "elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator"
+theorem: "c13_clique_atlas_and_no_surface_4cliques"
 proves: "claims/17a-c13-clique-atlas-k4-k5.md"
 language: ru-RU
 generated:

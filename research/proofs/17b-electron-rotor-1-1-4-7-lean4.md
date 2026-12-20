@@ -10,7 +10,7 @@ osn_kind: Proof
 kind: Machine
 prover: "Lean 4"
 file: "lean/MtCarrier/ParticleSpectrum.lean"
-theorem: "elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator"
+theorem: "c13_electron_rotor_partition_1_1_4_7"
 proves: "claims/17b-electron-rotor-1-1-4-7.md"
 language: ru-RU
 generated:

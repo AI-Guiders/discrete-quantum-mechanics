@@ -11,7 +11,7 @@ kind: Machine
 prover: "Lean 4"
 proves: "claims/11b-a6-pauli-ceiling-mixing.md"
 file: "lean/MtCarrier/WorldTrajectory.lean"
-theorem: "a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41"
+theorem: "a6_gate_pauli_ceiling_256"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

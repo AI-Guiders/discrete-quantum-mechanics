@@ -14,7 +14,7 @@
 
 ## Доказательство (`Machine`): [Машинное доказательство A3 и A4 в Lean 4 (PolarVerletParabola.lean)](../proofs/09b-a3-unitarity-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a3_a4_from_single_9bit_catalan_word_action`
+*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a3_unitarity_from_single_9bit_word`
 
 В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a3_a4_from_single_9bit_catalan_word_action` формально доказывает сохранение квадратичной нормы $\mu_0'^2 + \mu_1'^2 = \mu_0^2 + \mu_1^2$ при действии $9$-битного слова $\Phi \in \mathbb{Z}_{512}$.
 

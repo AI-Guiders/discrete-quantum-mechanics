@@ -24,7 +24,7 @@
 
 ## Доказательство (`Machine`): [Машинная проверка CKM и моментов нуклонов (ParticleSpectrum.lean)](../proofs/17c-baryon-clique-k3-and-ckm-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator`
+*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `ckm_and_nucleon_moments`
 
 Формальная проверка гауссовой нормы `dInSquare^2 + (modBits d)^2 = mHat d` (`4^2 + 9^2 = 97`), параметров Вольфенштейна (`35/156`, `5/6`, `(4+9i)/26`) и моментов нуклонов (`67/24`, `23/12`, сумма `7/8`).
 

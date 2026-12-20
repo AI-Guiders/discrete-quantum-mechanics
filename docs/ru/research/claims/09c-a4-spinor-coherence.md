@@ -14,7 +14,7 @@
 
 ## Доказательство (`Machine`): [Машинное доказательство спинорной когерентности A4 в Lean 4 (PolarVerletParabola.lean)](../proofs/09c-a4-spinor-coherence-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a3_a4_from_single_9bit_catalan_word_action`
+*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a4_spinor_coherence_from_single_9bit_word`
 
 В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a3_a4_from_single_9bit_catalan_word_action` доказывает эквивалентность сохранения пропорции $\mu_0'\mu_1 = \mu_1'\mu_0$, разности фаз $\Delta\varphi$ и общего сдвига на одно слово $\Phi \in \mathbb{Z}_{512}$.
 

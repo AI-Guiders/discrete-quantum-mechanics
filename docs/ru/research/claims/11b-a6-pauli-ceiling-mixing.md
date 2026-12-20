@@ -14,7 +14,7 @@
 
 ## Доказательство (`Machine`): [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](../proofs/11b-a6-pauli-ceiling-mixing-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41`
+*Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `a6_gate_pauli_ceiling_256`
 
 В `lean/MtCarrier/WorldTrajectory.lean` теорема `a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41` формально устанавливает потолок Паули $\Phi_{\mathrm{Pauli}}(3) = 256$ на затворе фазового кольца.
 

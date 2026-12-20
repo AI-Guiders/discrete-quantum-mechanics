@@ -10,7 +10,7 @@ osn_kind: Proof
 kind: Machine
 prover: "Lean 4"
 file: "lean/MtCarrier/ParticleSpectrum.lean"
-theorem: "elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator"
+theorem: "pmns_and_koide_ratios"
 proves: "claims/17f-pmns-and-koide-from-c13.md"
 language: ru-RU
 generated:

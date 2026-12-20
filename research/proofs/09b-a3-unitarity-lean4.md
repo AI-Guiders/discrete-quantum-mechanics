@@ -11,7 +11,7 @@ kind: Machine
 prover: "Lean 4"
 proves: "claims/09b-a3-unitarity.md"
 file: "lean/MtCarrier/PolarVerletParabola.lean"
-theorem: "a3_a4_from_single_9bit_catalan_word_action"
+theorem: "a3_unitarity_from_single_9bit_word"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

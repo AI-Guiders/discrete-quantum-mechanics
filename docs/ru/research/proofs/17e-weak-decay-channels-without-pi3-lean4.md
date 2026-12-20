@@ -6,6 +6,6 @@
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
-    - **Теорема:** `elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator`
+    - **Теорема:** `weak_decay_open_channels_and_gA`
 
 Формальная проверка целых и рациональных знаменателей `muonOpenDecayChannelsOp` (`5988`) и `neutronAxialCouplingRatOp` (`199/156`).

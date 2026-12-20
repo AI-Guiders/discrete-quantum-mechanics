@@ -19,7 +19,7 @@
 
 ## Доказательство (`Machine`): [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](../proofs/17a-c13-clique-atlas-k4-k5-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `elementary_particles_electron_rotor_clique_complex_and_nucleon_moments_operator`
+*Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `c13_clique_atlas_and_no_surface_4cliques`
 
 Генеративная проверка кликового комплекса $\mathcal{C}_{13}$ по `CatalanLaw`: `countOrderedSurface4CliquesOp = 0`, $(K_1, K_2, K_3, K_4) = (13, 36, 32, 8)$ и $\chi = 1$.
 
