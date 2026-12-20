@@ -2,7 +2,6 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Entity` (`Object`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proof kind:** `Object`
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Representation in sort M:** [Вихрь (сорт M)](../definitions/vortex-m.md)
     - **Representation in sort T:** [Вихрь (сорт T)](../definitions/vortex-t.md)

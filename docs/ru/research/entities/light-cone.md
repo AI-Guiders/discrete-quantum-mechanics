@@ -2,7 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Entity` (`Object`) · **Домен:** `quantum-dynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Вид доказательства:** `Object`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Представление в сорте M:** [Световой конус (сорт M)](../definitions/light-cone-m.md)
     - **Представление в сорте T:** [Световой конус (сорт T)](../definitions/light-cone-t.md)
