@@ -1,7 +1,7 @@
 # Барион-фотонное отношение η_B
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Entity` (`Constant`) · **Domain:** `cosmology` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Type:** `Entity` (`Constant`) · **Domain:** `cosmology` · **Status:** `draft` · **Language:** `ru-RU`
     - **Representation in sort M:** [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
     - **Representation in sort T:** [Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
     - **Wikidata / References:** [барионная асимметрия Вселенной (`Q809677`)](https://www.wikidata.org/wiki/Q809677) · [БРЭ](https://old.bigenc.ru/text/barionnaia-asimmetriia-vselennoi-a3fd19)
