@@ -1,7 +1,7 @@
 # Кулоновский замок размерности d = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `98/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `98/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

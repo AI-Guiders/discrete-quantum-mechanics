@@ -1,7 +1,7 @@
 # Теорема A10: целочисленное квантование потока и заряда
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `26/147` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `26/149` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -53,7 +53,9 @@
 - [Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md)
 - [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md)
+- [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 - [Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули](planetary-phase-geodynamo-pauli-flip.md)
+- [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
 - [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)

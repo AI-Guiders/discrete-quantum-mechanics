@@ -1,7 +1,7 @@
 # Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `43/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `43/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

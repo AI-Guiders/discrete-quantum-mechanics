@@ -1,7 +1,7 @@
 # Атомный эталон времени через период Ридберга водорода без G и цезия-133
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `129/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `131/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

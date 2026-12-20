@@ -1,7 +1,7 @@
 # Ступени масс протона и электрона и инфракрасная кулоновская лестница
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `126/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `127/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Энергия Ридберга водорода и переход Лайман-альфа
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `102/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `102/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

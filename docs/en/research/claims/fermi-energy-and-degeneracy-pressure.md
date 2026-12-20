@@ -1,7 +1,7 @@
 # Энергия Ферми и давление вырождения в длинноволновом пределе сорта T
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `97/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `97/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

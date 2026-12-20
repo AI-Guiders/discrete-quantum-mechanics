@@ -1,7 +1,7 @@
 # L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `86/147` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `86/149` · **Language:** `ru-RU`
 
 ## Prerequisites
 

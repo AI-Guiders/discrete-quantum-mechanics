@@ -1,7 +1,7 @@
 # Следствие: разрядность локального регистра ячейки m = 9 бит
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `6/147` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `6/149` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -31,6 +31,7 @@ $$
 ## Следствия
 
 - [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
+- [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](superconductor-stoichiometric-shells.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
