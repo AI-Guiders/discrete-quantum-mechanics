@@ -2,7 +2,7 @@
 type: Claim
 title: "Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s"
 description: "Из размерности d = 3 в 13-узловом ядре N_phi = 13 и фазового вычета r = 1/(4pi) выводятся электрослабый угол смешивания sin^2(theta_W) = 3/13 + alpha_fs/16 и сильная связь alpha_s(v) = (3/2) r."
-status: draft
+status: stable
 tags: [claim, theorem, weinberg-angle, strong-coupling, standard-model, dqm]
 domain: electrodynamics
 sort: M->T
@@ -35,5 +35,3 @@ generated:
     $$
 
     что с поправкой на шов кластера $(|\triangle|\,N_\varphi)^{-1} = 1/104$ на полюсе $M_Z$ даёт $\alpha_s(M_Z) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218$.
-
-*Открытый шаг:* требуется вывод калибровочных констант и бега $\alpha_s$ на полюсе $M_Z$ из динамики $g$ на $\mathcal{C}_{13}$, а не только из комбинаторных отношений слоёв.

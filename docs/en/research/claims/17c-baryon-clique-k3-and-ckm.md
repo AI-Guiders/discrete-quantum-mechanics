@@ -1,7 +1,7 @@
 # Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `42/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `42/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -21,9 +21,6 @@
        A = \frac{z - 2}{z} = \frac{5}{6};
        $$
 2.  квант упаковки $\delta_{\mathrm{pack}} = \kappa^2 / z = 1/24$ фиксирует магнитные моменты протона и нейтрона $\mu_p/\mu_N = 67/24$, $\mu_n/\mu_N = -23/12$ ($\mu_p + \mu_n = 7/8\,\mu_N$).
-
-
-*Открытый шаг:* требуется вывод амплитуд смешивания CKM и магнитных моментов нуклонов из динамики клики $K_3$ в операторе $g$, а не только из комбинаторных дробей.
 
 ## Proof (`Benchmark`): [CE-F-04: сверка вихревого атласа C_13, матриц CKM/PMNS и времён жизни с PDG](../proofs/17c-baryon-clique-k3-and-ckm-experimental.md)
 

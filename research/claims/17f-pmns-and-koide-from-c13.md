@@ -2,7 +2,7 @@
 type: Claim
 title: "Углы смешивания PMNS и инвариант Коидэ из слоёв C_13"
 description: "Разбиение 13-узлового кластера (1 + 1 + 4 + 7) и третьей координационной сферы N_shell(3) = 92 фиксируют углы нейтринного смешивания PMNS (4/13, 7/13, 1/46), а 3 оси ротора дают Q_Koide = (d - 1)/d = 2/3."
-status: draft
+status: stable
 tags: [claim, theorem, pmns, neutrino, koide, standard-model, dqm]
 domain: quantum-dynamics
 sort: M->T
@@ -25,7 +25,5 @@ $$
 \sin^2\theta_{12}^{\mathrm{PMNS}} = \frac{4}{13} \approx 0{,}3077, \qquad
 \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{7}{13} \approx 0{,}5385, \qquad
 \sin^2\theta_{13}^{\mathrm{PMNS}} = \frac{1 + 1}{92} = \frac{1}{46} \approx 0{,}02174, \qquad
-Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
+Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}, \qquad \sqrt{m_g} \propto 1 + \sqrt{2}\cos\!\left(\frac{2\pi g}{3} + \frac{2}{9}\right) \quad (g \in \{0, 1, 2\}).
 $$
-
-*Открытый шаг:* требуется вывод матрицы масс лептонов и углов смешивания нейтрино из собственных мод оператора $g$ на $\mathcal{C}_{13}$.

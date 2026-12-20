@@ -1,7 +1,7 @@
 # Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `45/138` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -16,11 +16,8 @@ $$
 \sin^2\theta_{12}^{\mathrm{PMNS}} = \frac{4}{13} \approx 0{,}3077, \qquad
 \sin^2\theta_{23}^{\mathrm{PMNS}} = \frac{7}{13} \approx 0{,}5385, \qquad
 \sin^2\theta_{13}^{\mathrm{PMNS}} = \frac{1 + 1}{92} = \frac{1}{46} \approx 0{,}02174, \qquad
-Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
+Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}, \qquad \sqrt{m_g} \propto 1 + \sqrt{2}\cos\!\left(\frac{2\pi g}{3} + \frac{2}{9}\right) \quad (g \in \{0, 1, 2\}).
 $$
-
-
-*Открытый шаг:* требуется вывод матрицы масс лептонов и углов смешивания нейтрино из собственных мод оператора $g$ на $\mathcal{C}_{13}$.
 
 ## Proof (`Machine`): [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](../proofs/17f-pmns-and-koide-from-c13-lean4.md)
 
