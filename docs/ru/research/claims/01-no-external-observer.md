@@ -36,3 +36,8 @@
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

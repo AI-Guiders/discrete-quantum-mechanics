@@ -60,3 +60,8 @@ $$
 
 - [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

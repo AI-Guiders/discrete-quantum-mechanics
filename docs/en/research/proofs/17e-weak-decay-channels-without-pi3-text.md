@@ -27,3 +27,6 @@
        $$
        N_{\mathrm{open}}(n) = (2^6 - 1)\,\frac{z - 1}{z} = 63 \cdot \frac{11}{12} = \frac{231}{4} = 57{,}75.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

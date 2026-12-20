@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/LagrangianHamiltonian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/LagrangianHamiltonian.lean)
     - **Theorem:** `world_field_lagrangian_hamiltonian_and_worldline_denom_balance_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

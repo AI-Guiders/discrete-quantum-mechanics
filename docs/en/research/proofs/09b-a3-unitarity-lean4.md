@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Theorem:** `a3_unitarity_from_single_9bit_word`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

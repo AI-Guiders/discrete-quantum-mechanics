@@ -42,3 +42,8 @@ $$
 
 - [Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](28a-planetary-frame-f3-and-hankel-vandermonde.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

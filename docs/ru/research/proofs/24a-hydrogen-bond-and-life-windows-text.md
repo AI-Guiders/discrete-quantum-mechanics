@@ -20,3 +20,6 @@ $$
 
 
 Для земного режима $m_{\mathrm{env}} = 0$ ($\widehat{\Lambda}_{\mathrm{soft}}^{(0)} = 126$) когерентное деление на число квантов от $N_\varphi = 13$ до $|\triangle| = 8$ даёт границы оптического окна $\widehat{\Lambda}_{13}^{(0)} = 126/13$ и $\widehat{\Lambda}_8^{(0)} = 126/8 = 63/4$. При ридберговском масштабе $\lambda_{\mathrm{Ry}} = 2\pi a_0 \alpha_{\mathrm{fs}}^{-1} \approx 45{,}56335\text{ нм}$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md "")) они отвечают длинам волн $\frac{126}{13}\,\lambda_{\mathrm{Ry}} \approx 441{,}61\text{ нм}$ и $\frac{63}{4}\,\lambda_{\mathrm{Ry}} \approx 717{,}62\text{ нм}$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

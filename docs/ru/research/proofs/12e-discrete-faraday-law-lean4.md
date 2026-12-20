@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
     - **Теорема:** `instrument_convolution_faraday_law_exact`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

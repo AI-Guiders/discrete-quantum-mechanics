@@ -13,3 +13,6 @@
        \frac{d(d - 1)}{2} = d \quad\Longleftrightarrow\quad d(d - 3) = 0.
        $$
 3.  При $d \ge 2$ это уравнение имеет единственное решение $d = 3$, где $\dim\mathrm{SO}(3) = \binom{3}{2} = 3$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

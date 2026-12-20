@@ -35,3 +35,6 @@ $$
 $$
 |\theta_{\mathrm{def}}| = (1 + \gamma_{\mathrm{PPN}})\,\frac{2GM}{c^2 b}.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

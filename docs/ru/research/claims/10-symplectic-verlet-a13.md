@@ -52,3 +52,8 @@ $$
 - [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

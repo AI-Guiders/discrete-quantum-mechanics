@@ -27,3 +27,7 @@ $$
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 
 Прямая подстановка атомных номеров даёт $Z(\mathrm{Mg}) + Z(\mathrm{Si}) = 12 + 14 = 26 = 2 \cdot 13 = Z(\mathrm{Fe}) = 2\,Z(\mathrm{Al})$ и $Z(\mathrm{Ni}) = 28 = 4 \cdot 7$.
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

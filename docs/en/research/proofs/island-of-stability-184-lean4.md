@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean)
     - **Theorem:** `superheavy_synthesis_recipes_and_uranium_shell_transfer_to_island_184`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

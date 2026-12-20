@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Теорема:** `verlet_coefficients_uniqueness_from_a13, a13_verlet_from_clock_shift_and_unit_symplectic_det`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

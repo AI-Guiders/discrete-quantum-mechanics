@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4 (Mathlib)`
     - **File:** [`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MathlibBridge/MathlibBridge/CatalanBridge.lean)
     - **Theorem:** `catalan_pow_eq_iff, catalanLock_iff_three`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

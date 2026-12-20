@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Теорема:** `a8_heisenberg_deadband_41, a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

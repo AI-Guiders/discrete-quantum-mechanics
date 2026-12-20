@@ -10,3 +10,6 @@
     - **Dataset:** `PDG-2024 (CKM Wolfenstein, nucleon magnetic moments)`
 
 Сверка комбинаторных предсказаний $\mathcal{C}_{13}$ и $\hat M = 4^2 + 9^2 = 97$ с данными PDG подтверждает согласие без свободных параметров: $\bar\rho = 0{,}1538$ (PDG $0{,}159 \pm 0{,}010$), $\bar\eta = 0{,}3462$ (PDG $0{,}348 \pm 0{,}010$), $\lambda = 0{,}22436$ (PDG $0{,}22500 \pm 0{,}00067$), $\gamma = 66{,}04^\circ$ (PDG $65{,}4^\circ \pm 2{,}5^\circ$).
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -33,3 +33,7 @@ $$
 ## Dependents
 
 - [Неупругое внутреннее трение и предел прочности Q_□ = 128](inelastic-friction-and-uts-peak-128.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

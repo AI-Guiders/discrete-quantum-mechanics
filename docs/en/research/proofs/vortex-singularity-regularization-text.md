@@ -13,3 +13,6 @@
 2.  каузальный предел скорости $|\mathbf{v}| < c_0$ ([08a](../claims/08a-a1-causality.md ""));
 3.  потолок плотности $\rho_q \le 4096$ ([11a](../claims/11a-a7-density-ceiling.md ""));
 4.  дискретность вихревой трубки $n \in \mathbb{Z}$ ([определение](../definitions/vortex-m.md "")), что исключает сингулярность $|\mathbf{v}| \to \infty$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

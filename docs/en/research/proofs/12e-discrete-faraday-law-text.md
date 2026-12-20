@@ -21,3 +21,6 @@
        $$
        \Delta_t B_f(t) = -\sum_{e \in \partial f} \sigma_{f,e}\,E_e(t) = -(d_1 E)_f(t) \quad\Longrightarrow\quad \Delta_t B_f(t) + (d_1 E)_f(t) \equiv 0.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

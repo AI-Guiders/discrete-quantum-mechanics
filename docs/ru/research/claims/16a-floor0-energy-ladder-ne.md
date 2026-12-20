@@ -44,3 +44,8 @@ $$
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Пороговое происхождение правила Борна на 13 фазовых классах вакуума](threshold-born-rule.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

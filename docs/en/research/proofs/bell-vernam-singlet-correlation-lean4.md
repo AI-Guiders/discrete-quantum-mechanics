@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
     - **Theorem:** `bell_vernam_key_cancellation_and_antiparallel_singlet_correlation`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/ModelTheoreticLimit.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ModelTheoreticLimit.lean)
     - **Theorem:** `thm41_constructive_projective_real_intervals_stern_brocot_and_s1_isomorphism`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

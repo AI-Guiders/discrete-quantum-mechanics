@@ -15,3 +15,6 @@
 $$
 \mu_0'^2 + \mu_1'^2 = \mu_0^2 + \mu_1^2.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
     - **Теорема:** `plaquette_flux_eq_512_mul_winding, discrete_gauss_cube_divergence_zero`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

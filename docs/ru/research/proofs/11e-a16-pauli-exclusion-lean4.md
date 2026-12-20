@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Теорема:** `pauli_predicate_time_invariant`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

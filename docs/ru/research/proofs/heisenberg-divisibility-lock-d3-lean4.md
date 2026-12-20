@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Теорема:** `heisenberg_divisibility_lock_unique_d3_up_to_8, heisenberg_divisibility_d3`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

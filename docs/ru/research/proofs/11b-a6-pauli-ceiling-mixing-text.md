@@ -12,3 +12,6 @@
        |\Phi| \le \Phi_{\mathrm{Pauli}}(3) = 256.
        $$
 2.  В связке с обратимым шагом Верле [10](../claims/10-symplectic-verlet-a13.md "") сверхпороговые сдвиги закручивают фазу по всему кольцу $\mathbb{Z}_{512}$, порождая обратимое фазовое перемешивание без потери информации.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

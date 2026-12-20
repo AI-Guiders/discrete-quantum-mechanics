@@ -44,3 +44,8 @@ $$
 - [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](29a-multiscrew-monoid-and-extremal-drift-envelope.md)
 - [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

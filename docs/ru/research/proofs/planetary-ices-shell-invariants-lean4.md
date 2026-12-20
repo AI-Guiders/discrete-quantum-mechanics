@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
     - **Теорема:** `planetogenesis_all_planetary_cores_and_mantle_invariants_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

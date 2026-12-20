@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean)
     - **Theorem:** `thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

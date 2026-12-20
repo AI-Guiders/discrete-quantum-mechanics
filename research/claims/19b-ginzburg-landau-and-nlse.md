@@ -7,6 +7,9 @@ tags: [claim, theorem, ginzburg-landau, nlse, schrodinger, macro-limit, dqm]
 domain: quantum-dynamics
 sort: M->T
 osn_kind: Theorem
+abbr:
+  НУШ: "Нелинейное уравнение Шрёдингера"
+  NLSE: "Nonlinear Schrödinger Equation"
 depends_on:
   - claims/11d-a14-u1-cpt-symmetry.md
   - claims/14-measurement-commutativity-bn.md

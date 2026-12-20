@@ -14,3 +14,6 @@
 | $r_{\mathrm{cov}}(\mathrm{Si, P, S})$ ($Z=14\dots 16$) | $1.123,\ 1.065,\ 1.007\text{ \AA}$ | $1.110,\ 1.070,\ 1.025\text{ \AA}$ | $0.47\text{--}1.7\%$ |
 | Кратные связи $\mathrm{C=C},\ \mathrm{C=O},\ \mathrm{N\equiv N}$ | $1.346,\ 1.246,\ 1.079\text{ \AA}$ | $1.339,\ 1.235,\ 1.098\text{ \AA}$ | $0.53\text{--}1.67\%$ |
 | Углы $\mathrm{CH}_4,\ \mathrm{NH}_3,\ \mathrm{H}_2\mathrm{O}$ | $109.47^\circ,\ 106.96^\circ,\ 104.48^\circ$ | $109.47^\circ,\ 107.28^\circ,\ 104.45^\circ$ | $0.00^\circ,\ -0.32^\circ,\ +0.03^\circ$ |
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

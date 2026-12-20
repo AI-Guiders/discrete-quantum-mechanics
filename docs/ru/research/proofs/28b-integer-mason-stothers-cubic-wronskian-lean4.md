@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/AbcPlanetaryWronskian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean)
     - **Теорема:** `thm13_integer_mason_stothers_cubic_wronskian_and_fourth_power_det`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

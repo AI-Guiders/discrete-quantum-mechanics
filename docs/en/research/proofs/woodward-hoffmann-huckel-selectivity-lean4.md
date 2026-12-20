@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
     - **Theorem:** `woodward_hoffmann_and_valence_123_stability_from_d3`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

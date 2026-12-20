@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean)
     - **Theorem:** `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

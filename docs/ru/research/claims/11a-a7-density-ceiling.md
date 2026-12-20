@@ -50,3 +50,9 @@ $$
 - [Полупорог плотности Паули P_Pauli(3) = 2048](../definitions/pauli-density-threshold.md)
 - [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[CQM]: Continuous Quantum Mechanics (непрерывная квантовая механика)
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

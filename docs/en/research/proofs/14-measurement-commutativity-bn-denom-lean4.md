@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Theorem:** `gravity_denominator_strictly_positive_floor_8192`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

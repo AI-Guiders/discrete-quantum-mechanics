@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean)
     - **Theorem:** `thm3_continuum_integration_from_cuboctahedron_archimedes_layers`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

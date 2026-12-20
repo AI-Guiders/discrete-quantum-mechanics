@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/CollatzGearMonoid.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean)
     - **Theorem:** `thm31_collatz_binary_gear_word_extremal_drift_envelope_and_cycle_squeeze`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

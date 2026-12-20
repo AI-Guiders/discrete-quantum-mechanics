@@ -33,3 +33,7 @@ $$
 ## Dependents
 
 - [Пост-пиковое разупрочнение на участке 128 < dphi < 256](post-peak-strain-softening-128-to-256.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

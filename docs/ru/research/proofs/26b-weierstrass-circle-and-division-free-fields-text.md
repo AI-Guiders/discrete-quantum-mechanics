@@ -21,3 +21,6 @@ $$
 \operatorname{gaussFieldInv}(X, Y, R) = (R X,\, -R Y,\, X^2 + Y^2), \qquad
 \operatorname{quadFieldInv}_m(a, b, D) = (D a,\, -D b,\, a^2 - m b^2).
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -6,6 +6,12 @@ status: stable
 tags: [theory, osn, dqm, unified-natural-science]
 osn_kind: Theory
 sort: M|T
+abbr:
+  DQM: "Discrete Quantum Mechanics (дискретная квантовая механика)"
+  ДКМ: "Дискретная квантовая механика"
+  OKF: "Open Knowledge Format"
+  OSN: "Open Science Network"
+  DAG: "Ориентированный ациклический граф (Directed Acyclic Graph)"
 hoare_pre: "U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим"
 hoare_post: "d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция"
 depends_on:

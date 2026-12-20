@@ -18,3 +18,7 @@
 
 
 Здесь же закрылся давний концептуальный узел с непрерывной квантовой механикой (CQM): вместо спора интерпретаций в духе «дискретное против непрерывного» CQM была оформлена как отдельная предельная теория со своей тройкой Хоара $\{P_{\mathrm{CQM}}\}\,\mathrm{CQM}\,\{Q_{\mathrm{CQM}}\}$ ([25a](../claims/25a-cqm-applicability-hoare-triple.md "")), а параллельно в граф вошли явные законы сохранения энергии, импульса, момента, дискретная теорема Нётер и второе/третье начала термодинамики ([21a](../claims/21a-conservation-of-energy.md "")–[21e](../claims/21e-second-and-third-laws-of-thermodynamics.md "")).
+
+*[CQM]: Continuous Quantum Mechanics (непрерывная квантовая механика)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

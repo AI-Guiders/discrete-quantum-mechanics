@@ -32,3 +32,7 @@ $$
 - [Калибровочная связность (сорт T)](gauge-connection-t.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Число намотки (сорт M)](winding-number-m.md)
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

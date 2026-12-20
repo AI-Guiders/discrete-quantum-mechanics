@@ -23,3 +23,6 @@ $$
 $$
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{3}{160} = 0{,}01875.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

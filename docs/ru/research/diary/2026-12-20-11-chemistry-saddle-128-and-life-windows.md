@@ -21,3 +21,6 @@
 
 
 В химической кинетике $\ell_1$-тождество грани $|C| + |S| = 128$ превратилось в закон сохранения связи и реакционного тока с седлом переходного состояния $|A^\ddagger| = 128$, дискретным законом Гесса и когерентным схлопыванием барьера под углом $139$ тиков ([связь и седло $128$](../claims/chemical-bond-l1-and-saddle-128.md ""), [закон Гесса](../claims/discrete-hess-law-cycle.md ""), [22e](../claims/22e-coherent-barrier-collapse-139.md "")). Над этим порогом делитель водородной связи $N_{\mathrm{HB}} = 63$ задал три планетарных фотонных окна $7 : 2 : 1$ ([24a](../claims/24a-hydrogen-bond-and-life-windows.md "")), тетрапиррол $N_4$ однозначно отобрал шесть биометаллов ([24b](../claims/24b-tetrapyrrole-biometal-selection.md "")), а трёхсферный шар $B_3 = 147$ совпал с длиной ДНК в нуклеосоме, оказавшись недостижимым для капсидов Каспара–Клуга $10k^2 + 2$ ([нуклеосома 147](../claims/chromatin-nucleosome-ball-147.md ""), [капсиды Каспара–Клуга](../claims/caspar-klug-capsid-mismatch.md "")).
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

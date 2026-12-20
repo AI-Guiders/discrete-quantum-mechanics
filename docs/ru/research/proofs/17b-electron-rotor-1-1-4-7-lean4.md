@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
     - **Теорема:** `c13_electron_rotor_partition_1_1_4_7`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

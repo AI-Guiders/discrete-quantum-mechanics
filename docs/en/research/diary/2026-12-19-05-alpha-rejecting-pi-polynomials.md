@@ -12,3 +12,6 @@
 
 
 Точно так же отпала попытка отождествить $\alpha_{\mathrm{fs}}$ с фазовым вычетом одного такта $r = \Delta\varphi_{\min}/(2\pi) = 1/(4\pi)$. Вычет $r$ отвечает за нормировку гауссова окна и входит в петлевую поправку Швингера $a_e^{(1)} = 2r\,\alpha_{\mathrm{fs}}$, но сам по себе не является долей кулоновского сцепления вихрей ([определение](../definitions/fine-structure-constant-m.md "")).
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -15,3 +15,6 @@
 
 
 Когда мы убрали из картины внешний компьютер с бесконечной памятью и внешнего наблюдателя вне системы ([01](../claims/01-no-external-observer.md ""), [02a](../claims/02a-no-external-memory.md "")), правило оказалось жёстким: локальный узел обязан обходиться конечным регистром $\mathbb{Z}_{2^m}$ ([02b](../claims/02b-finite-cell-register.md "")), а шаг эволюции — быть обратимой биекцией без резервуара сброса ([02c](../claims/02c-reversible-two-step-evolution.md "")).
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

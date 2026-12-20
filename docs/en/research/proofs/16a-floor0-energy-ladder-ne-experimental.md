@@ -9,3 +9,6 @@
     - **Run parameters:** `suite: Excitations_full_quantization; |Phi| in [0..256]`
 
 В серии прогонов `Excitations_full_quantization` (suite `carrier`) подтверждены точная отсечка подпороговых флуктуаций при $|\Phi| \le 40$ ($n_E = 0$) и дискретная лестница $n_E = \lfloor |\Phi| / 41 \rfloor \in \mathbb{Z}_{\ge 0}$ при надпороговых сдвигах.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

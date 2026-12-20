@@ -15,3 +15,6 @@ $$
 
 
 что после деления на $2Q$ даёт точное значение фазового угла $\varphi$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
     - **Теорема:** `generative_biometal_discovery_and_multi_regime_allometry_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

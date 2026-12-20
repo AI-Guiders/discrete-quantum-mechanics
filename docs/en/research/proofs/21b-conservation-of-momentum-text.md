@@ -23,3 +23,8 @@ $$
 $$
 \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
 $$
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

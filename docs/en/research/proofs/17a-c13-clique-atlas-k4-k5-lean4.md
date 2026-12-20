@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
     - **Theorem:** `c13_clique_atlas_and_no_surface_4cliques`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Теорема:** `canonical_d3_constants`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

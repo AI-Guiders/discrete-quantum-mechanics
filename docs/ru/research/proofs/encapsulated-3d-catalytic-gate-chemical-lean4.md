@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
     - **Теорема:** `catalytic_reaction_gate_opening_on_cuboctahedron`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

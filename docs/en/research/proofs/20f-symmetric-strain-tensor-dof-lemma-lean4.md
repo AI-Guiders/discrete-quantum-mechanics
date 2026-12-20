@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Theorem:** `gravitational_strain_tensor_lock_iff_d3`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

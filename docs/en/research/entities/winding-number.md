@@ -16,3 +16,6 @@
 ## Dependents
 
 - [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](../diary/2026-12-19-entity-and-two-sorted-definitions.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

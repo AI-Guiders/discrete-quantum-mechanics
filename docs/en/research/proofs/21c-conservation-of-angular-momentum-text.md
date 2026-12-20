@@ -31,3 +31,6 @@ $$
 
 
 поскольку свёртка антисимметричного $\varepsilon_{ijk}$ с симметричным $\sigma_{jk}$ тождественно равна нулю. С учётом спиновой плотности $\mathbf{s}$ полный момент $\mathbf{J}$ сохраняется.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

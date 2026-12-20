@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean)
     - **Теорема:** `no_dark_matter_and_vacuum_holonomy_halo`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

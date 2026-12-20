@@ -20,3 +20,6 @@ $$
 $$
 \rho_q = \mu_0^2 + \mu_1^2 \le K_P^2 = 64^2 = 4096.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

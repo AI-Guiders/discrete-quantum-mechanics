@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Theorem:** `alpha_fs_exact_z_sqrt2_canonical_form_and_floor_137`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

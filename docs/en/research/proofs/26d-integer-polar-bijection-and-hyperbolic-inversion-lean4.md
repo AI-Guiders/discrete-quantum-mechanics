@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/InverseTrigHyperbolic.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean)
     - **Theorem:** `exact_inverse_trig_and_rootfree_hyperbolic_calculus`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

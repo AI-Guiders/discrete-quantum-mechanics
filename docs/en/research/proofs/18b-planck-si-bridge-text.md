@@ -18,3 +18,7 @@ $$
 
 
 Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md "")) служит переводным множителем от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

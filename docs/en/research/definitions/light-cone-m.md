@@ -36,3 +36,8 @@ $$
 - [Теорема A1: каузальность одношаговой эволюции на O_2(3)](../claims/08a-a1-causality.md)
 - [Световой конус (сорт T)](light-cone-t.md)
 - [Мировая линия (сорт M)](world-line-m.md)
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

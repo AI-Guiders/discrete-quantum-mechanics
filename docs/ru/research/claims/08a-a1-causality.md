@@ -52,3 +52,10 @@
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](vortex-singularity-regularization.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

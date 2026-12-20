@@ -46,3 +46,7 @@
 - [Голономия (сорт M)](../definitions/holonomy-m.md)
 - [Число намотки (сорт M)](../definitions/winding-number-m.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](laplace-operator.md)
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

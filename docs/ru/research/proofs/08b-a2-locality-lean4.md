@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Теорема:** `fcc_cuboctahedron_centrosymmetric_and_planar_incidence`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

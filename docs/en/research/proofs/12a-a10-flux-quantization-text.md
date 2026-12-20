@@ -27,3 +27,6 @@
    
        Поскольку $k_e \in \mathbb{Z}$, [число намотки](../definitions/winding-number-m.md "") $n_f$ принимает строго целые значения.
 3.  **Дискретный закон Гаусса $d_2 B \equiv 0$:** на границе любого элементарного $3$-клеточного объёма (куба или $14$-гранной оболочки кубооктаэдра $8\triangle \cup 6\square$) каждое ребро $e$ инцидентно ровно двум смежным граням $f_+, f_-$ с противоположными ориентациями обхода ($+e$ и $-e$). В сумме $(d_2 B)_{\mathrm{cube}} = \sum_{f \in \partial\mathrm{cube}} (d_1 A)_f$ вклады каждого ребра $A_e + A_{-e} = A_e - A_e = 0$ попарно сокращаются, откуда $(d_2 B)_{\mathrm{cube}} = 512\operatorname{div}_{\mathrm{cube}} n_f \equiv 0$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

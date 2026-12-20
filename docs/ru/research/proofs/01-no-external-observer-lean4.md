@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean)
     - **Теорема:** `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -26,3 +26,6 @@ $$
 ## Dependents
 
 - [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

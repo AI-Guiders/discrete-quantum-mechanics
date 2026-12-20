@@ -16,3 +16,6 @@
 
 
 Во всех случаях $|C(A)| + |S(A)| = 128$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

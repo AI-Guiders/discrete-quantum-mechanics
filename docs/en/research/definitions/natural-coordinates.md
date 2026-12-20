@@ -26,3 +26,6 @@
 - [Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
 - [Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
 - [Тактовая скорость звена c_0 (сорт M)](speed-of-light-m.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

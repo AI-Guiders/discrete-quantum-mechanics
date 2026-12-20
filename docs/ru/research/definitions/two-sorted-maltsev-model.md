@@ -61,3 +61,6 @@ $$
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](../operators/laplace-operator.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

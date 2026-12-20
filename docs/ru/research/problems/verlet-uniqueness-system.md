@@ -52,3 +52,6 @@ $$
 $$
 q = p', \qquad p \equiv 2p' - q' + \Phi \pmod{512}.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

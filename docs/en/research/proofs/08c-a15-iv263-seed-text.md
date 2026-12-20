@@ -15,3 +15,6 @@
 $$
 \mathrm{IV}(3) = 263 = 256 + 7, \qquad 263 \bmod 2 = 1.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

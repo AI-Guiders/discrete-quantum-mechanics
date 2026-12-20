@@ -31,3 +31,6 @@ $$
 
 - [Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
 - [Задача: ядро матрицы связей гравитационной волны Ma = 0](../problems/gw-kernel-matrix-m.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

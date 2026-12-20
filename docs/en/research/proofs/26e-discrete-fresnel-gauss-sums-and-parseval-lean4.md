@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/ProjectiveFieldCalculus.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean)
     - **Theorem:** `thm40_table_free_continuum_fresnel_cornu_brackets_and_gauss_sum_bridge`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

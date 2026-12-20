@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/SuperconductorBioCad.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/SuperconductorBioCad.lean)
     - **Теорема:** `generative_materials_cooper_pairing_and_superconductor_shells_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

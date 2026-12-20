@@ -19,3 +19,6 @@
    
        Сравнивая с тактовой частотой из сшивки $\Delta t = t_P / \sqrt{2}$ ([18b](../claims/18b-planck-si-bridge.md ""), [18c](../claims/18c-two-speeds-c0-and-c.md "")), $1/\Delta t = \sqrt{2}/t_P \approx 2{,}62317 \times 10^{43}\text{ с}^{-1}$, относительное расхождение составляет $\approx 1{,}7 \times 10^{-4}$ ($0{,}017\%$).
 3.  **Эпистемическая граница:** данная формула является комбинаторным эталоном масштаба из `course/04-stage4-particles-cosmos.tex` (статус `draft`), в `lean/` не формализована.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

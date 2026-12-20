@@ -10,3 +10,6 @@
     - **Dataset:** `WIMP / axion direct detection null searches (LZ, XENONnT, PandaX)`
 
 Модель предсказывает строгое отсутствие калибровочно-стерильных частиц тёмной материи ($N_{\mathrm{DM\text{-}particles}} \equiv 0$) во всех прямых детекторах.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

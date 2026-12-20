@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/PillaiDiophantine.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean)
     - **Теорема:** `thm6_pillai_skeletal_matrix_decomposition_and_parabolic_sl2_jordan_triptych`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

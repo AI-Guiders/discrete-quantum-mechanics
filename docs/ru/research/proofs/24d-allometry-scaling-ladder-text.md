@@ -17,3 +17,6 @@ $$
 \frac{4 - 1}{4} = \frac{3}{4}, \qquad
 \frac{5 - 1}{5} = \frac{4}{5}.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

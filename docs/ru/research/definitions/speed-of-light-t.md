@@ -26,3 +26,6 @@ $$
 ## Следствия
 
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](../claims/18c-two-speeds-c0-and-c.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

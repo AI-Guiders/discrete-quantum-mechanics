@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean)
     - **Theorem:** `closed_form_organism_genesis_in_environment_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

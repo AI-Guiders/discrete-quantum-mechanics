@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Theorem:** `a14_u1_global_phase_shift_invariance`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

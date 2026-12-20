@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/PillaiDiophantine.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean)
     - **Теорема:** `thm10c_pillai_arbitrary_floor_closed_cubic_residual_and_annihilation_condition`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

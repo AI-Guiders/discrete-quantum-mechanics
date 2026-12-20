@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
     - **Теорема:** `weak_decay_open_channels_and_gA`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

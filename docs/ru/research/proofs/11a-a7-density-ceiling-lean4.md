@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Теорема:** `a7_quarter_disk_step_invariant`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

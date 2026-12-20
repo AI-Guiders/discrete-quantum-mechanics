@@ -21,3 +21,6 @@
 
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Мировая линия (сорт $\mathcal{M}$)](world-line-m.md "").
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

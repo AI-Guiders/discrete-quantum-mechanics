@@ -20,3 +20,6 @@
        (K_1, K_2, K_3, K_4) = (1 + 12,\; 12 + 24,\; 24 + 8,\; 8) = (13, 36, 32, 8), \qquad
        \chi(\mathcal{C}_{13}) = 13 - 36 + 32 - 8 = 1.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

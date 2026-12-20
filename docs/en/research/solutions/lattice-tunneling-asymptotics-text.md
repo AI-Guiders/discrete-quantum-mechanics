@@ -34,3 +34,7 @@ $$
        $$
        \tau^{2N} \simeq (2u)^{-2N} \to 0.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ВКБ]: Приближение Вентцеля–Крамерса–Бриллюэна

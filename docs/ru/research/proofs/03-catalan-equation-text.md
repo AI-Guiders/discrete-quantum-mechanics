@@ -31,3 +31,6 @@
 
 
 Таким образом, $d = 3$ — единственное натуральное решение уравнения $1 + 2^d = d^2$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

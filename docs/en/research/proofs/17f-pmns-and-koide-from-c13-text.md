@@ -22,3 +22,6 @@
        $$
        Q_{\mathrm{Koide}} = \frac{\sum_{g=0}^2 m_g}{\left(\sum_{g=0}^2 \sqrt{m_g}\right)^2} = \frac{3\mu_0^2\bigl(1 + 2\cdot \frac{1}{2}\bigr)}{9\mu_0^2} = \frac{2}{3} = \frac{d - 1}{d}.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

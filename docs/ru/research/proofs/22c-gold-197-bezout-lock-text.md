@@ -19,3 +19,6 @@ $$
 
 
 Разность массового числа $A = 197$ и заряда $Z = 79$ даёт число нейтронов $N = 197 - 79 = 118 = 128 - 10 = Q_\square - Z(\mathrm{Ne})$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

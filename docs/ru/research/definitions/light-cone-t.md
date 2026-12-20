@@ -29,3 +29,6 @@ $$
 ## Следствия
 
 - [Мировая линия (сорт T)](world-line-t.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

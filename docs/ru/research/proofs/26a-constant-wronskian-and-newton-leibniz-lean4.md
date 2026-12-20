@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean)
     - **Теорема:** `thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -56,3 +56,6 @@ $$
 
 
 Единственное решение — орбита кубооктаэдра $O_2(3)$ ($z = 12$, $1 + z = 13$).
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

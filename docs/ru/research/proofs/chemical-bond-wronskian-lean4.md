@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
     - **Теорема:** `chemical_bond_holonomy_conservation_and_saddle_128`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -23,3 +23,6 @@
 - [Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](../claims/15b-fine-structure-alpha-q-sqrt2.md)
 - [Постоянная тонкой структуры α_fs (сорт T)](fine-structure-constant-t.md)
 - [2026-12-19: Почему отбросили полиномы от pi и вычет 1/(4pi) для α_fs](../diary/2026-12-19-05-alpha-rejecting-pi-polynomials.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

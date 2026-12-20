@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Theorem:** `iv263_full_3d_lattice_t0_t1_t2_census, t2_vortex_loop_census_and_eta_b_rational`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

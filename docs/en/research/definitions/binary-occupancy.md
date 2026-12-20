@@ -22,3 +22,7 @@
 
 - [Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](../claims/16-zigzag-mass-mechanism.md)
 - [Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](../claims/16a-floor0-energy-ladder-ne.md)
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

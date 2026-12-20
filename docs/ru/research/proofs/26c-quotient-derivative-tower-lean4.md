@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/ProjectiveFieldCalculus.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean)
     - **Теорема:** `thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

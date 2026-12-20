@@ -18,3 +18,6 @@
 
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Вихрь (сорт $\mathcal{M}$)](vortex-m.md "") при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

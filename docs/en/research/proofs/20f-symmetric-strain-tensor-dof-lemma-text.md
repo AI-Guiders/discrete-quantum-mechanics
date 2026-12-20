@@ -20,3 +20,6 @@
        $$
    
        При $d = 3$ это даёт $\frac{3 \cdot 4}{2} = 6$, что совпадает с числом квадратных граней $|\square| = 6$ кубооктаэдра $O_2(3)$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

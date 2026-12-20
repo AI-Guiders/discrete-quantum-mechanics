@@ -4,3 +4,6 @@
     - **Type:** `Publication` (`Publication`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 В статье строится матричный комплекс когомологий де Рама и конструктивное обращение нильпотентных возмущений в кольце $M_n(\mathbb{Z})$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

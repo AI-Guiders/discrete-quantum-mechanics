@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/AbcPlanetaryWronskian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean)
     - **Теорема:** `thm16_weierstrass_stereographic_abc_embedding_into_z512_rotator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

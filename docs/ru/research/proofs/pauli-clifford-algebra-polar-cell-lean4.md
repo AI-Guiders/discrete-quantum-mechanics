@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Теорема:** `pauli_clifford_algebra_on_polar_cell`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

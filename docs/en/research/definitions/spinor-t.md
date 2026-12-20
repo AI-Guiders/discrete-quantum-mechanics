@@ -28,3 +28,6 @@ $$
 
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Спинор (сорт $\mathcal{M}$)](spinor-m.md "").
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

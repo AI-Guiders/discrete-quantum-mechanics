@@ -29,3 +29,6 @@ $$
 ## Dependents
 
 - [Вихрь (сорт T)](vortex-t.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

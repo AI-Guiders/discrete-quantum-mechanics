@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean)
     - **Theorem:** `catalan_equivalence_halo_16_3_and_automaton_vacuum_acceleration`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

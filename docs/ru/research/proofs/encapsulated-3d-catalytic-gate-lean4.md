@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean)
     - **Теорема:** `encapsulated_automaton_input_output_theorem`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

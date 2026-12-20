@@ -12,3 +12,6 @@
 $$
 m = d^2 = 3^2 = 9.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

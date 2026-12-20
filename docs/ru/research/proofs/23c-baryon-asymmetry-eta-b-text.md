@@ -15,3 +15,6 @@
 $$
 \eta_B = \frac{9}{26} \cdot \frac{5}{8}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \approx 6{,}135 \times 10^{-10} \quad (\text{Planck 2018: } 6{,}12 \times 10^{-10}).
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

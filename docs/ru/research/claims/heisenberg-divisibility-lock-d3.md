@@ -28,3 +28,7 @@ $$
 
 1.  При $d = 3$: $N_{\mathrm{ring}}(3) = 512$, $N_\varphi(3) = 13$, $|\triangle(3)| = 8$, откуда сумма равна $512 + 13 + 8 = 533 = 13 \cdot 41$, делится нацело с частным $\Delta\varphi_{\mathrm{disc}}(3) = 41$.
 2.  Для $d \in \{2, 4, 5, 6, 7\}$ остаток $(2^{d^2} + 1 + 2d(d-1) + 2^d) \bmod (1 + 2d(d-1))$ отличен от нуля. Следовательно, на $2 \le d \le 7$ условие эквивалентно $d = 3$.
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

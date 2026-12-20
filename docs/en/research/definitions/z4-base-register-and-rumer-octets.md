@@ -22,3 +22,6 @@
 ## Dependents
 
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

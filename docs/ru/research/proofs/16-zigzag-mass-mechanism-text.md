@@ -18,3 +18,6 @@
        \rho_{\mathrm{cell}} = \frac{m_{\arg}}{\mathrm{d}V} = \frac{m_P / \sqrt{2}}{\ell_P^3 / \sqrt{2}} = \frac{m_P}{\ell_P^3} = \mu_P.
        $$
 4.  На масштабе электрослабого порога после $8$ битовых ступеней ослабления $\alpha_{\mathrm{fs}}^8$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md "")) макроскопическая пена даёт шкалу $v = r^{-1/2}\alpha_{\mathrm{fs}}^8 E_0$ и $m_H^{(\mathrm{bare})} = \kappa^2 v = v/2$, что на $\sim 6{,}89\times 10^{16}$ порядков слабее первичного кванта $E_0$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

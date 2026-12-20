@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Theorem:** `sm_and_cosmology_closed_rational_operators`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

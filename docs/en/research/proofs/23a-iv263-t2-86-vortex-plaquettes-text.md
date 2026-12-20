@@ -18,3 +18,6 @@ $$
 
 
 В силу точной нильпотентности $d_2 d_1 = 0$ ([12a](../claims/12a-a10-flux-quantization.md "")) дивергенция $n_f$ на каждом элементарном кубе равна нулю.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

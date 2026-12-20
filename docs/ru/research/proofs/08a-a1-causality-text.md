@@ -31,3 +31,8 @@
 
 
 Следовательно, при $d_{\mathrm{FCC}}(y, x) > t$ изменение в $y$ вносит тождественно нулевой вклад в $s_t(x)$, что задаёт [световой конус](../definitions/light-cone-m.md "") с предельной скоростью $c_0 = 1\text{ ребро/такт}$.
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

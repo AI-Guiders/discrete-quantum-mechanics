@@ -11,3 +11,6 @@
 
 1.  на полуобороте Паули $\Delta\varphi = 256$ имеем $C(256) = -128$, сырая сумма отрицательна, и обрезка $\max(\cdot, \varepsilon(3))$ фиксирует $D_{\mathrm{shell}}(64, 256) = \varepsilon(3) = 8192 > 0$;
 2.  при нулевом сдвиге $\Delta\varphi = 0$ имеем $C(0) = +128$, откуда $D_{\mathrm{shell}}(64, 0) = 8192 + 128 \cdot 4096 + 12 \cdot 128 \cdot 4096 = 8192 \cdot (1 + 64 + 768) = 8192 \cdot 833$, что даёт отношение $833 = 49 \cdot 17$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

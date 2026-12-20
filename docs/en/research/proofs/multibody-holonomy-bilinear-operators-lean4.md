@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean)
     - **Theorem:** `universal_operator_linearity_and_multilinearity, scale_invariance_of_holonomy_and_gate_operators`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

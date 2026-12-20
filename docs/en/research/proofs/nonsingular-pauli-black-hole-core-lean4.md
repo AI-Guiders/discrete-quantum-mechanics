@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean)
     - **Theorem:** `post_island_cavitated_hypernuclei_neutron_pasta_and_nonsingular_black_hole_core`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

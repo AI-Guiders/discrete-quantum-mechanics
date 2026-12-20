@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Theorem:** `mHat_d3_gaussian_factorization`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

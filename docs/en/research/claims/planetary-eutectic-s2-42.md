@@ -26,3 +26,8 @@ $$
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 
 Прямое суммирование атомных номеров даёт $Z(\mathrm{FeS}) = 26 + 16 = 42$, $Z(\mathrm{NiSi}) = 28 + 14 = 42$, $Z(\mathrm{MgCO}_3) = 12 + 6 + 3 \cdot 8 = 42 = 10 \cdot 2^2 + 2 = N_{\mathrm{shell}}(2)$.
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

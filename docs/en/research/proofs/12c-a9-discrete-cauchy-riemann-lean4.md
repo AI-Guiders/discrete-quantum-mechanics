@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean)
     - **Theorem:** `l1_face_identity_all_512, pythagorean_rotator_identity_all_512`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

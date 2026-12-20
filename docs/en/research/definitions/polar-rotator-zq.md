@@ -31,3 +31,6 @@ $$
 ## Dependents
 
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

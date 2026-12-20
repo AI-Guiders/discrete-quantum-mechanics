@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Theorem:** `coherent_cuboctahedron_barrier_collapse_587x`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

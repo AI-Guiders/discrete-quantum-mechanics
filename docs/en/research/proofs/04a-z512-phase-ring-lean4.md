@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Theorem:** `canonical_d3_constants`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

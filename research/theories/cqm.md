@@ -7,6 +7,11 @@ tags: [theory, cqm, continuum, hoare-triple, dqm]
 domain: model-theory
 sort: T
 osn_kind: Theory
+abbr:
+  CQM: "Continuous Quantum Mechanics (непрерывная квантовая механика)"
+  НКМ: "Непрерывная квантовая механика"
+  ВКБ: "Приближение Вентцеля–Крамерса–Бриллюэна"
+  WKB: "Wentzel–Kramers–Brillouin approximation"
 depends_on:
   - claims/19b-ginzburg-landau-and-nlse.md
   - claims/lattice-tunneling-arccosh.md

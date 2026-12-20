@@ -31,3 +31,6 @@
        $$
        \frac{\mu_n}{\mu_N} = \frac{7}{8} - \frac{67}{24} = \frac{21 - 67}{24} = -\frac{46}{24} = -\frac{23}{12} \approx -1{,}9167.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

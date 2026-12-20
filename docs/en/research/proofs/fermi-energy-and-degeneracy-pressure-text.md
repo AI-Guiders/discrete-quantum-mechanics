@@ -23,3 +23,8 @@ $$
 $$
 P_{\mathrm{deg}} = -\left(\frac{\partial U}{\partial V}\right)_{N_f} = \frac{2}{5}\,\frac{U}{V} = \frac{2}{5}\,n\,E_F.
 $$
+
+*[FCC]: Face-Centered Cubic lattice
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
+*[НУШ]: Нелинейное уравнение Шрёдингера

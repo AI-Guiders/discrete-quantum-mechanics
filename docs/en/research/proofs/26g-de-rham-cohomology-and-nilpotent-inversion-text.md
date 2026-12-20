@@ -12,3 +12,6 @@
 $$
 (I_n + N_{\mathrm{nil}})(I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2) = I_n + N_{\mathrm{nil}}^3 = I_n.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

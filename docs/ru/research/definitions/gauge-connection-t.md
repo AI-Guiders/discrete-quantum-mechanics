@@ -24,3 +24,6 @@
 ## Следствия
 
 - [Голономия (сорт T)](holonomy-t.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

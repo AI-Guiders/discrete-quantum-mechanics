@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Theorem:** `a6_gate_pauli_ceiling_256`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

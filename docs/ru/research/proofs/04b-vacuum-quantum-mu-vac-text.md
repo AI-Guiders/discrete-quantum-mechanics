@@ -12,3 +12,6 @@
        $$
        \mu_{\mathrm{vac}} = d^2 - 2^d = 9 - 8 = 1.
        $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

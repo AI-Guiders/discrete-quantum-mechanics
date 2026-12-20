@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/MinkowskiCounterwaveCascade.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/MinkowskiCounterwaveCascade.lean)
     - **Theorem:** `counterwave_cascade_orthogonality_dichotomy_and_independence_models`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

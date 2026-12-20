@@ -27,3 +27,7 @@ $$
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 
 Прямое суммирование атомных номеров даёт $Z(\mathrm{CH}_4) = 6 + 4 = 10$, $Z(\mathrm{NH}_3) = 7 + 3 = 10$, $Z(\mathrm{H}_2\mathrm{O}) = 2 + 8 = 10 = Z(\mathrm{Ne})$ и $Z(\mathrm{N}_2) = 14$, $Z(\mathrm{CO}) = 6 + 8 = 14 = Z(\mathrm{Si})$.
+
+*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

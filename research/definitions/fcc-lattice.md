@@ -8,6 +8,9 @@ domain: lattice-geometry
 sort: M
 osn_kind: Definition
 wikidata: "Q3006714"
+abbr:
+  ГЦК: "Гранецентрированная кубическая решётка"
+  FCC: "Face-Centered Cubic lattice"
 depends_on:
   - definitions/cuboctahedron-o2-3.md
 file:

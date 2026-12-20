@@ -7,3 +7,6 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/UnifiedOperators.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/UnifiedOperators.lean)
     - **Теорема:** `quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

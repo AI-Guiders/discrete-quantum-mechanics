@@ -47,3 +47,6 @@ $$
 $$
 A = A_{11}\,e^+ + A_{12}\,e^\times.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

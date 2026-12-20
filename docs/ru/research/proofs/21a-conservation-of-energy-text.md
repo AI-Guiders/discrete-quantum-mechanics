@@ -31,3 +31,6 @@ $$
 $$
 \partial_t \mathcal{E} + \nabla \cdot \mathbf{S} = 0.
 $$
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

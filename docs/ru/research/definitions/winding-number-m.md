@@ -29,3 +29,6 @@ $$
 - [Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [Вихрь (сорт M)](vortex-m.md)
 - [Число намотки (сорт T)](winding-number-t.md)
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

@@ -18,3 +18,6 @@
 
 
 Поскольку кривизна зависит только от *относительного* отклонения $\varepsilon_e$, однородный кипящий океан не даёт космологической вакуумной катастрофы ($\Lambda_{\mathcal{M}} \equiv 0$, [обнуление вакуумной кривизны](../claims/vacuum-curvature-cancellation-lambda-m.md ""), [кривизна пузыря](../claims/causal-bubble-horizon-lambda.md "")). При этом сид $\mathrm{IV}(3) = 263$ породил на втором такте $86$ вихревых плакетов ([23a](../claims/23a-iv263-t2-86-vortex-plaquettes.md "")), а голономное напряжение вакуума воспроизвело отношение $\Omega_{\mathrm{halo}}/\Omega_b = 16/3$ без частиц тёмной материи ([запрет тёмной материи](../claims/no-sterile-dark-matter-particles.md ""), [гало 16/3](../claims/holonomic-halo-ratio-16-3.md "")), вместе с $\eta_B = \frac{45}{208}\alpha_{\mathrm{fs}}^4$ и $Y_p = 51/208$ ([23c](../claims/23c-baryon-asymmetry-eta-b.md ""), [23d](../claims/23d-bbn-helium-and-recombination.md "")).
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

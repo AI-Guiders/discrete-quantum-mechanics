@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Theorem:** `energy_operator_spectrum_0_to_6_squares`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

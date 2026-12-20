@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/Constructive/LogicCohomology.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean)
     - **Theorem:** `thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

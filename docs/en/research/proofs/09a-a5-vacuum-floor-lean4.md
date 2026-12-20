@@ -7,3 +7,6 @@
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Theorem:** `a5_vacuum_floor_from_ring_visibility_and_iv263`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network
