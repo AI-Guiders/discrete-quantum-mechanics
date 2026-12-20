@@ -1,7 +1,7 @@
 # Второе и третье начала термодинамики при обратимой микродинамике
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `62/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `62/135` · **Language:** `ru-RU`
 
 ## Prerequisites
 

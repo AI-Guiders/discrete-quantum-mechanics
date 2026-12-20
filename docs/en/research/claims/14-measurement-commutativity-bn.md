@@ -1,7 +1,7 @@
 # Точная коммутативность оператора измерения B_N при конечном N >= 1
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `34/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `34/135` · **Language:** `ru-RU`
 
 ## Prerequisites
 

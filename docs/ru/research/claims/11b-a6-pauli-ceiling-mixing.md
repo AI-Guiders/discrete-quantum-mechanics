@@ -1,7 +1,7 @@
 # Теорема A6: полупериод насыщения 256 и фазовое перемешивание
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `22/134` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `22/135` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -36,4 +36,5 @@
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833](nonsingular-pauli-black-hole-core.md)
 - [Предел разрушения Паули и скачок дислокации Бюргерса](pauli-fracture-ceiling-and-burgers-jump.md)
+- [Фазовое геодинамо и инверсии магнитного поля на пороге Паули](planetary-phase-geodynamo-pauli-flip.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

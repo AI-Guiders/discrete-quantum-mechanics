@@ -1,7 +1,7 @@
 # Гравитация как упругая деформация океана и дискретный тензор Эйнштейна
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `52/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `52/135` · **Language:** `ru-RU`
 
 ## Prerequisites
 

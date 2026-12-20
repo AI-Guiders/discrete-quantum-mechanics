@@ -1,7 +1,7 @@
 # Следствие: разрядность локального регистра ячейки m = 9 бит
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/135` · **Language:** `ru-RU`
 
 ## Prerequisites
 
