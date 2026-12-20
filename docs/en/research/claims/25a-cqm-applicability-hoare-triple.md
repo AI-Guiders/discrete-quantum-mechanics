@@ -26,7 +26,7 @@ $$
 3. при высоких барьерах ($u \gg 1$, [19c](19c-lattice-tunneling-and-born-rule.md)) корневой закон ВКБ $\sqrt{2u}$ сменяется логарифмическим $\ln(2u)$ на одном шаге;
 4. при $\chi \to 1$ ([19](19-bohm-pressure-lemma.md)) гладкое приближение Шрёдингера–Навье–Стокса теряет силу и вступают в действие решёточные барьеры сорта $\mathcal{M}$.
 
-## Доказательство (`Text`): [Вывод границ применимости CQM из четырёх порогов регистра и шкалы chi](../proofs/25a-cqm-applicability-hoare-triple-text.md)
+## Доказательство (`Text`): [Вывод границ применимости CQM из порогов регистра и длинноволнового предела](../proofs/25a-cqm-applicability-hoare-triple-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 

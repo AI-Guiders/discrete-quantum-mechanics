@@ -223,7 +223,7 @@
 - `Text` — [Доказательство мощности нуклеосомы B_3 = 147 и несовпадения с 10k^2 + 2](proofs/24c-chromatin-nucleosome-147-and-capsids-text.md)
 - `Machine` — [Формальная верификация аллометрической лестницы (k-1)/k в Lean 4](proofs/24d-allometry-scaling-ladder-lean4.md)
 - `Text` — [Вывод аллометрической лестницы (k - 1)/k для k = 3, 4, 5](proofs/24d-allometry-scaling-ladder-text.md)
-- `Text` — [Вывод границ применимости CQM из четырёх порогов регистра и шкалы chi](proofs/25a-cqm-applicability-hoare-triple-text.md)
+- `Text` — [Вывод границ применимости CQM из порогов регистра и длинноволнового предела](proofs/25a-cqm-applicability-hoare-triple-text.md)
 - `Machine` — [Формальная верификация предела Цирельсона S_QM^2 = 2 * S_LHV^2 в Lean 4](proofs/25b-tsirelson-bound-2sqrt2-from-kappa-lean4.md)
 - `Text` — [Вывод лестницы Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa = 1/sqrt(2)](proofs/25b-tsirelson-bound-2sqrt2-from-kappa-text.md)
 - `Text` — [Текстовое доказательство синонимичности 14/16 и сохранения октетов Румера](proofs/z4-rumer-synonymy-14-of-16-text.md)
