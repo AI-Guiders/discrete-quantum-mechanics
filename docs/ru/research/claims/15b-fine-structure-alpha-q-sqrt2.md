@@ -70,8 +70,8 @@ $$
 - [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](../diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[ГЦК]: Гранецентрированная кубическая решётка

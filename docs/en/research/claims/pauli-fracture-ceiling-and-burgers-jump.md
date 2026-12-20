@@ -33,6 +33,6 @@ $$
 
 При $d\varphi = 256 = \Phi_{\mathrm{Pauli}}$ имеем $S(256) = 0$, $U_{\mathrm{el}}(1, 256) = 256$, а сдвинутое евклидово деление на $512$ даёт $q_e(256) = \lfloor(256 + 255)/512\rfloor = 0$. На следующем тике $d\varphi = 257$ остаток заворачивается в отрицательную полуплоскость, и частное скачком увеличивается на единицу: $q_e(257) = +1$.
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

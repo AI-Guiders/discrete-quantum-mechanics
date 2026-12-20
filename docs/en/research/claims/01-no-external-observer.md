@@ -37,7 +37,7 @@
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DAG]: Directed Acyclic Graph
+*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

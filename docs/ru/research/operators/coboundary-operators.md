@@ -47,6 +47,6 @@
 - [Число намотки (сорт M)](../definitions/winding-number-m.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](laplace-operator.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

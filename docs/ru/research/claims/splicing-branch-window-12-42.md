@@ -19,7 +19,7 @@ $$
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](../next-steps/claude-conjectures-catalog1.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

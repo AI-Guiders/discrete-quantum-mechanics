@@ -32,6 +32,6 @@ $$
 - [Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
 - [Мировая линия (сорт M)](../definitions/world-line-m.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

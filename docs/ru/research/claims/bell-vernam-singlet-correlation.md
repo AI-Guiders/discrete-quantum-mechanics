@@ -37,6 +37,6 @@ $$
 1.  Прямое вычитание фаз двух узлов синглетной пары с общим ключом $\varphi_{\mathrm{key}}$ и полупериодом $\Phi_{\mathrm{Pauli}} = 256$ тождественно сокращает $\varphi_{\mathrm{key}}$: $(\varphi_{\mathrm{key}} + 256 - \theta_B) - (\varphi_{\mathrm{key}} - \theta_A) = 256 + (\theta_A - \theta_B)$.
 2.  На кольце $\mathbb{Z}/512\mathbb{Z}$ сдвиг аргумента кусочно-линейного косинуса $C(\delta)$ на полупериод $256$ инвертирует его знак во всех $512$ точках: $C(256 + \delta) = -C(\delta)$.
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

@@ -54,6 +54,7 @@ $$
    -  кипение: $T_{\mathrm{boil}} = \frac{4}{3 d^2} T_{\mathrm{HB}} = \frac{4}{27} T_{\mathrm{HB}} \approx 371{,}3\text{ К}$;
    -  критическая точка: $T_{\mathrm{crit}} = \frac{|\triangle|}{2^5 - 1} T_{\mathrm{HB}} = \frac{8}{31} T_{\mathrm{HB}} \approx 646{,}7\text{ К}$.
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Ориентированный ациклический граф
+*[NIST]: Национальный институт стандартов и технологий США
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

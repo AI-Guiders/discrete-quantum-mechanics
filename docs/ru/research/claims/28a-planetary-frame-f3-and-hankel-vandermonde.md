@@ -47,7 +47,7 @@ $$
 - [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

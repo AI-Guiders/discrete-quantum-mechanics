@@ -28,6 +28,6 @@
    -  при $N_\pi = 4n + 2$ ($6$-вершинный гексагональный срез $\{111\}$ кубооктаэдра, $[4+2]$): $\Phi_{\mathrm{ring}} \equiv 512n + 512 \equiv 0 \pmod{512}$, $C(0) = +128$;
    -  при $N_\pi = 4n$ ($4$-вершинная квадратная грань $\square$, $[2+2]$): $\Phi_{\mathrm{ring}} \equiv 512n + 256 \equiv 256 \pmod{512}$, $C(256) = -128$ (требуется фотохимическое возбуждение на $6$ квантов).
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

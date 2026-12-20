@@ -37,7 +37,7 @@ $$
 - [Световой конус (сорт T)](light-cone-t.md)
 - [Мировая линия (сорт M)](world-line-m.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[ГЦК]: Гранецентрированная кубическая решётка

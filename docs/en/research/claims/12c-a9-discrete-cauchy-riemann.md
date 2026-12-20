@@ -49,7 +49,7 @@
 - [Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DAG]: Directed Acyclic Graph
+*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

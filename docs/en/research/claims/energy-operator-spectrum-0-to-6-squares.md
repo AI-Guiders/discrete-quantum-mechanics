@@ -28,6 +28,6 @@ $$
 1.  Из порогового затвора ворот ($|\Phi_{\mathrm{gate}}| \le \Phi_{\mathrm{Pauli}} = 256$) и делимости $256 / 41 = 6$ с остатком $10$ следует верхняя граница $n_E(\Phi_{\mathrm{gate}}) = \lfloor |\Phi_{\mathrm{gate}}| / 41 \rfloor \le 6 = |\square|$.
 2.  В силу мёртвой зоны Гейзенберга ([11c](../claims/11c-a8-heisenberg-deadband-41.md "")) либо $\Phi_{\mathrm{gate}} = 0$, либо $|\Phi_{\mathrm{gate}}| \ge 41$, откуда $n_E(\Phi_{\mathrm{gate}}) = 0 \iff \Phi_{\mathrm{gate}} = 0$.
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

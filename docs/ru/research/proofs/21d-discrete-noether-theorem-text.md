@@ -15,6 +15,6 @@
 4.  $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ в макропределе обеспечивает симметрию тензора напряжений и сохранение полного момента импульса $\mathbf{J}$ ([21c](../claims/21c-conservation-of-angular-momentum.md "")).
 5.  Целочисленность скачка ветви $k_e \in \mathbb{Z}$ при расщеплении $(d_0\varphi)_e = 512\,k_e + A_e$ ([12a](../claims/12a-a10-flux-quantization.md "")) фиксирует сохранение топологического заряда $n_f \in \mathbb{Z}$.
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

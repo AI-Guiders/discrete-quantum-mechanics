@@ -17,4 +17,3 @@
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
-*[ГЦК]: Гранецентрированная кубическая решётка

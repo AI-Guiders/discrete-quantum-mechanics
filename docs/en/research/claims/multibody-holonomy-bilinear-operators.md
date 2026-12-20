@@ -45,6 +45,6 @@ $$
 - [Открытие каталитических ворот в инкапсулированном 3D-автомате](encapsulated-3d-catalytic-gate.md)
 - [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

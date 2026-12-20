@@ -37,4 +37,3 @@ $$
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
-*[ВКБ]: Приближение Вентцеля–Крамерса–Бриллюэна

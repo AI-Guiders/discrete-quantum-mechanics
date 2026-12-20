@@ -59,6 +59,6 @@
 
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](dynamic-codon-step-length.md)
 
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

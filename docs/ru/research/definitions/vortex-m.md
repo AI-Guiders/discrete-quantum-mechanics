@@ -28,6 +28,6 @@
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Вихрь (сорт T)](vortex-t.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

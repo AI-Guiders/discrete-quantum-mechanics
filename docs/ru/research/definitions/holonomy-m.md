@@ -37,6 +37,6 @@
 - [Голономия (сорт T)](holonomy-t.md)
 - [Вихрь (сорт M)](vortex-m.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

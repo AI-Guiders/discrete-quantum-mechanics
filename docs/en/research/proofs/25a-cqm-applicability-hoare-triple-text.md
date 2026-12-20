@@ -17,7 +17,6 @@
 
 При выходе за любой из этих четырёх пределов линейный континуальный формализм CQM нарушается, уступая место дискретной механике сорта $\mathcal{M}$.
 
-*[CQM]: Continuous Quantum Mechanics (непрерывная квантовая механика)
+*[CQM]: Continuous Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
-*[ВКБ]: Приближение Вентцеля–Крамерса–Бриллюэна

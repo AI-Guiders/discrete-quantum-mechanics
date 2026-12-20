@@ -51,6 +51,6 @@ $$
 - [Число намотки (сорт T)](../definitions/winding-number-t.md)
 - [Мировая линия (сорт T)](../definitions/world-line-t.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

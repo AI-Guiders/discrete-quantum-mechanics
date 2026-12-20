@@ -31,8 +31,8 @@ $$
 
 - [Длины периодов таблицы Менделеева и пороги восьмого периода](madelung-periods-and-eighth-period-thresholds.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[FCC]: Face-Centered Cubic lattice
+*[DAG]: Ориентированный ациклический граф
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[ГЦК]: Гранецентрированная кубическая решётка

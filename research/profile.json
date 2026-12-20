@@ -17,5 +17,40 @@
       "base_url": "https://github.com/AI-Guiders/dqm-lean/blob/main/",
       "label": "Lean 4"
     }
-  ]
+  ],
+  "abbr": {
+    "ru": {
+      "DQM": "Дискретная квантовая механика (Discrete Quantum Mechanics)",
+      "ДКМ": "Дискретная квантовая механика",
+      "CQM": "Непрерывная квантовая механика (Continuous Quantum Mechanics)",
+      "НКМ": "Непрерывная квантовая механика",
+      "OKF": "Open Knowledge Format",
+      "OSN": "Open Science Network",
+      "DAG": "Ориентированный ациклический граф",
+      "ГЦК": "Гранецентрированная кубическая решётка",
+      "FCC": "Гранецентрированная кубическая решётка (Face-Centered Cubic)",
+      "НУШ": "Нелинейное уравнение Шрёдингера",
+      "NLSE": "Нелинейное уравнение Шрёдингера",
+      "ВКБ": "Приближение Вентцеля–Крамерса–Бриллюэна",
+      "WKB": "Приближение Вентцеля–Крамерса–Бриллюэна",
+      "DFT": "Метод функционала плотности (Density Functional Theory)",
+      "NIST": "Национальный институт стандартов и технологий США",
+      "QED": "Квантовая электродинамика",
+      "QCD": "Квантовая хромодинамика"
+    },
+    "en": {
+      "DQM": "Discrete Quantum Mechanics",
+      "CQM": "Continuous Quantum Mechanics",
+      "OKF": "Open Knowledge Format",
+      "OSN": "Open Science Network",
+      "DAG": "Directed Acyclic Graph",
+      "FCC": "Face-Centered Cubic lattice",
+      "NLSE": "Nonlinear Schrödinger Equation",
+      "WKB": "Wentzel–Kramers–Brillouin approximation",
+      "DFT": "Density Functional Theory",
+      "NIST": "National Institute of Standards and Technology",
+      "QED": "Quantum Electrodynamics",
+      "QCD": "Quantum Chromodynamics"
+    }
+  }
 }

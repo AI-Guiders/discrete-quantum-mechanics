@@ -51,7 +51,8 @@ $$
 - [Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13](peptide-backbone-diophantine-13.md)
 - [Подавление бокового pi-перекрывания в третьем периоде](silicon-pi-bond-suppression.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Ориентированный ациклический граф
+*[NIST]: Национальный институт стандартов и технологий США
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[ГЦК]: Гранецентрированная кубическая решётка

@@ -46,8 +46,8 @@ $$
 - [Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части](../problems/alpha-fs-q-sqrt2-reduction.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[DAG]: Directed Acyclic Graph
+*[DQM]: Discrete Quantum Mechanics
 *[FCC]: Face-Centered Cubic lattice
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

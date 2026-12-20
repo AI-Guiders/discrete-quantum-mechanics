@@ -33,6 +33,6 @@ $$
 - [Голономия (сорт M)](holonomy-m.md)
 - [Число намотки (сорт M)](winding-number-m.md)
 
-*[FCC]: Face-Centered Cubic lattice
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

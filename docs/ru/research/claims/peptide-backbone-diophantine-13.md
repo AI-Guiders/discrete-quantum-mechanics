@@ -31,6 +31,6 @@ $$
 
 Так как $\gcd(2, 13) = 1$ и $10 \le Z_1 + Z_2 \le 16$, дробь $\frac{2(Z_1+Z_2)}{13}$ целая тогда и только тогда, когда $Z_1 + Z_2 = 13$, что выделяет пары $\mathrm{C\text{--}N}$ ($6+7=13$) и $\mathrm{B\text{--}O}$ ($5+8=13$).
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

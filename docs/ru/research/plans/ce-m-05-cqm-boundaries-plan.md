@@ -29,8 +29,8 @@
 2.  **Пороговое правило Борна (`VACUUM_BOIL`):** вероятность срабатывания суперъячейки имеет нижний порог $A_0$ и верхнее насыщение при $\rho_q \to 4096$, выходя на параболу $(A - A_0)^2$ ($R^2 \approx 0{,}98$) на рабочем участке.
 3.  **Высокий барьер ($u \gg 1$):** декремент на шаге следует $\operatorname{arccosh}(1 + u) \simeq \ln(2u)$ вместо $\sqrt{2u}$.
 
-*[CQM]: Continuous Quantum Mechanics (непрерывная квантовая механика)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[CQM]: Непрерывная квантовая механика (Continuous Quantum Mechanics)
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[ВКБ]: Приближение Вентцеля–Крамерса–Бриллюэна

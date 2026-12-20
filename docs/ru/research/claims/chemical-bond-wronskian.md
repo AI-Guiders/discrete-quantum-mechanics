@@ -26,6 +26,6 @@ $$
 
 Для единичной связи ($b = \mu_x = \mu_y = 1$) имеем $\mathcal{E}_{\mathrm{bond}}(\varphi) = C(\varphi)$ и $\mathcal{J}_{\mathrm{rxn}}(\varphi) = S(\varphi)$, которые образуют дискретный ротатор на $\mathbb{Z}/512\mathbb{Z}$ с параметром $Q = Q_\square = 128$. По [теореме о постоянном вронскиане](../claims/26a-constant-wronskian-and-newton-leibniz.md "") разностный вронскиан $C(\varphi)S(\varphi+1) - S(\varphi)C(\varphi+1) \equiv 128$ во всех точках $\mathbb{Z}/512\mathbb{Z}$.
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

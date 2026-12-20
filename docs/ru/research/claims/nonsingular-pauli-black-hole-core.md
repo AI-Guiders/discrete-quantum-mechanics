@@ -45,6 +45,6 @@ $$
 
 - [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

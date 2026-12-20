@@ -25,6 +25,6 @@ $$
 \frac{E_\pi(\mathrm{Si})/E_\sigma(\mathrm{Si})}{E_\pi(\mathrm{C})/E_\sigma(\mathrm{C})} = \left(\frac{r_{\mathrm{cov}}^{(1)}(\mathrm{C})}{r_{\mathrm{cov}}^{(1)}(\mathrm{Si})}\right)^{\!2} = \left(\frac{27}{39}\right)^{\!2} = \left(\frac{9}{13}\right)^{\!2} = \frac{81}{169} \approx 0{,}479 < \frac{1}{2}.
 $$
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

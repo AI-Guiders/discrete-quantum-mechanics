@@ -64,6 +64,6 @@ $$
 
    что за $t = 1$ такт переводит центр за седло переходного состояния ($C(\Phi_{\mathrm{gate}}) = 128 - 160 = -32 < 0$).
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
+*[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

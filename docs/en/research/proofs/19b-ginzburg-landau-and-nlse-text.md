@@ -22,4 +22,3 @@
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
-*[НУШ]: Нелинейное уравнение Шрёдингера

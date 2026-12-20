@@ -46,8 +46,8 @@ $$
 
 - [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
 
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[FCC]: Face-Centered Cubic lattice
+*[DAG]: Ориентированный ациклический граф
+*[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[НУШ]: Нелинейное уравнение Шрёдингера

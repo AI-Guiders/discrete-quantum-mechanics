@@ -16,5 +16,6 @@
 | $T_{\mathrm{boil}}$ | $\frac{4}{27}\,T_{\mathrm{HB}}$ | $371.3\text{ К}$ | $373.15\text{ К}$ | $-0.50\%$ |
 | $T_{\mathrm{crit}}$ | $\frac{8}{31}\,T_{\mathrm{HB}}$ | $646.7\text{ К}$ | $647.1\text{ К}$ | $-0.06\%$ |
 
+*[NIST]: Национальный институт стандартов и технологий США
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

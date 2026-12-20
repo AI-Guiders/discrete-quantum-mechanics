@@ -30,9 +30,9 @@ $$
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
-*[CQM]: Continuous Quantum Mechanics (непрерывная квантовая механика)
-*[DAG]: Ориентированный ациклический граф (Directed Acyclic Graph)
-*[DQM]: Discrete Quantum Mechanics (дискретная квантовая механика)
+*[CQM]: Непрерывная квантовая механика (Continuous Quantum Mechanics)
+*[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
 *[ВКБ]: Приближение Вентцеля–Крамерса–Бриллюэна
