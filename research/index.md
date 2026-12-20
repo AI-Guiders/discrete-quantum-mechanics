@@ -255,6 +255,14 @@ generated:
 * [2026-12-19: Встреча с Catalog I (Claude Conjectures) и запуск OKF-бандла](diary/2026-12-19-catalog1-genetic-codes-and-splicing.md) - Дневниковая запись о переосмыслении making-of как живого исследовательского дневника и первом внешнем прогоне против conjectures.claude.com.
 * [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](diary/2026-12-19-entity-and-two-sorted-definitions.md) - Как разрешился конфликт между единством понятия и чистотой сортов в OKF-бандле: почему отказались от склейки M|T в одном файле и пришли к графу Entity -> (M, T).
 
+# Solutions
+
+* [Приведение alpha_fs^-1 к виду в Z[sqrt(2)] и проверка 137](solutions/alpha-fs-q-sqrt2-reduction-text.md) - Пошаговое вычисление целых коэффициентов (17351739044 - 679 sqrt(2)) / (131726 + 89441954 sqrt(2)) и двусторонняя оценка целой части 137.
+* [Вычисление эйконального интеграла отклонения света](solutions/eikonal-light-deflection-integral-text.md) - Показатель преломления n(r) = 1 + (1 + gamma_PPN) GM / (c^2 r) и тригонометрическая подстановка z = b tan phi.
+* [Блочное решение системы Ma = 0 и параметризация ядра](solutions/gw-kernel-matrix-m-text.md) - Разбиение M = (T K) с треугольным блоком T (det T = 1), нахождение rank M = 4, dim ker M = 2 и выражение a_dep = -T^-1 K a_free.
+* [Решение уравнения затухания и асимптотики туннелирования](solutions/lattice-tunneling-asymptotics-text.md) - Отбор корня tau < 1 квадратного уравнения tau^2 - 2(1+u)tau + 1 = 0, предел ВКБ (u << 1) и логарифмический предел (u >> 1).
+* [Перебор 7 объединений орбит Мура по делимости 520](solutions/moore-orbits-isotropy-divisibility-text.md) - Факторизация 520 = 2^3 * 5 * 13 и проверка всех 7 непустых комбинаций орбит O_1, O_2, O_3.
+
 # Theories
 
 * [Discrete Quantum Mechanics (DQM): Единое естествознание](theories/dqm.md) - Единая дискретная модель <M, T> на решётке O_2(3) x Z_512 с тройкой Хоара {P} T {Q}; все домены естествознания выводятся из одного Claim Graph.

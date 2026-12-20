@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "solves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -43,6 +43,7 @@ var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
     ["claims"] = "Claims",
     ["proofs"] = "Proofs",
     ["problems"] = "Problems",
+    ["solutions"] = "Solutions",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
 };
@@ -248,10 +249,17 @@ static void RenderConceptPage(
         lines.Add($"    - **Доказывает:** [{provesDoc.Frontmatter!.Title}]({RelLink(rel, provesRef)})");
     }
 
+    var solvesRef = GetExt(doc, "solves");
+    if (!string.IsNullOrWhiteSpace(solvesRef) && docs.TryGetValue(solvesRef, out var solvesDoc))
+    {
+        lines.Add($"    - **Решает:** [{solvesDoc.Frontmatter!.Title}]({RelLink(rel, solvesRef)})");
+    }
+
     var proofKind = GetExt(doc, "kind");
     if (!string.IsNullOrWhiteSpace(proofKind))
     {
-        lines.Add($"    - **Вид доказательства:** `{proofKind}`");
+        var kindLabel = !string.IsNullOrWhiteSpace(solvesRef) ? "Вид решения" : "Вид доказательства";
+        lines.Add($"    - **{kindLabel}:** `{proofKind}`");
     }
 
     var verifier = GetExt(doc, "prover") ?? GetExt(doc, "verifier");
@@ -381,17 +389,20 @@ static void RenderConceptPage(
     lines.Add(StripLeadingH1(bodies[rel]));
     lines.Add("");
 
-    var attachedProofs = docs
-        .Where(kv => string.Equals(GetExt(kv.Value, "proves"), rel, StringComparison.Ordinal))
+    var attachedItems = docs
+        .Where(kv => string.Equals(GetExt(kv.Value, "proves"), rel, StringComparison.Ordinal)
+                  || string.Equals(GetExt(kv.Value, "solves"), rel, StringComparison.Ordinal))
         .OrderBy(kv => kv.Key, StringComparer.Ordinal)
         .ToArray();
-    if (attachedProofs.Length > 0)
+    if (attachedItems.Length > 0)
     {
-        foreach (var (pRel, pDoc) in attachedProofs)
+        foreach (var (pRel, pDoc) in attachedItems)
         {
-            var pk = GetExt(pDoc, "kind") ?? "Proof";
+            var isSol = !string.IsNullOrWhiteSpace(GetExt(pDoc, "solves"));
+            var pk = GetExt(pDoc, "kind") ?? (isSol ? "Solution" : "Proof");
+            var headingVerb = isSol ? "Решение" : "Доказательство";
             var pTitle = pDoc.Frontmatter?.Title ?? pRel;
-            lines.Add($"## Доказательство (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
+            lines.Add($"## {headingVerb} (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
             lines.Add("");
             var pLean = GetExt(pDoc, "lean_ref");
             var pFile = GetExt(pDoc, "file");
