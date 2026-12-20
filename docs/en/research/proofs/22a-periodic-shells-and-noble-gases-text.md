@@ -1,10 +1,10 @@
 # Вывод ёмкостей подоболочек и атомных номеров благородных газов
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](../claims/22a-periodic-shells-and-noble-gases.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](../claims/22a-periodic-shells-and-noble-gases.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
 В кубооктаэдре $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md "")) число вершин равно $|O_2(3)| = 12$, число квадратных граней $|\square| = 6$, число треугольных граней $|\triangle| = 8$, мощность одетого ядра $N_\varphi = 13$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md "")), а разрядность регистра $m = 9$ ([04d](../claims/04d-cell-register-bitwidth.md "")).
 

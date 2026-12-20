@@ -1,9 +1,9 @@
 # Задача: отбор объединений орбит Мура по делимости (1 + z) | 520
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
@@ -25,7 +25,7 @@ $$
 \bigl(512 + (1 + z) + 8\bigr) \equiv 0 \pmod{1 + z}.
 $$
 
-## Решение (`Text`): [Перебор 7 объединений орбит Мура по делимости 520](../solutions/moore-orbits-isotropy-divisibility-text.md)
+## Solution (`Text`): [Перебор 7 объединений орбит Мура по делимости 520](../solutions/moore-orbits-isotropy-divisibility-text.md)
 
 Поскольку $(1 + z) \equiv 0 \pmod{1 + z}$, условие делимости сводится к
 

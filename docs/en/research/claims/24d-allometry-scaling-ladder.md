@@ -1,9 +1,9 @@
 # 24d. Аллометрическая лестница (k - 1)/k для режимов метаболизма
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `78/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `78/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 - [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](24b-tetrapyrrole-biometal-selection.md)
@@ -19,11 +19,11 @@ $$
 \beta_{\mathrm{met}}(5) = \frac{4}{5}\ (\text{высоконагруженный}).
 $$
 
-## Доказательство (`Machine`): [Формальная верификация аллометрической лестницы (k-1)/k в Lean 4](../proofs/24d-allometry-scaling-ladder-lean4.md)
+## Proof (`Machine`): [Формальная верификация аллометрической лестницы (k-1)/k в Lean 4](../proofs/24d-allometry-scaling-ladder-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean) · `generative_biometal_discovery_and_multi_regime_allometry_operator`
 
-## Доказательство (`Text`): [Вывод аллометрической лестницы (k - 1)/k для k = 3, 4, 5](../proofs/24d-allometry-scaling-ladder-text.md)
+## Proof (`Text`): [Вывод аллометрической лестницы (k - 1)/k для k = 3, 4, 5](../proofs/24d-allometry-scaling-ladder-text.md)
 
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 
@@ -39,6 +39,6 @@ $$
 \frac{5 - 1}{5} = \frac{4}{5}.
 $$
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

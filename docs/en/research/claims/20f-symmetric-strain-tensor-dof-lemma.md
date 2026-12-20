@@ -1,9 +1,9 @@
 # 20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `57/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `57/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
@@ -17,7 +17,7 @@ $$
 \dim_{\mathrm{sym}}(h) = \frac{d(d + 1)}{2} = 6 = |\square|.
 $$
 
-## Доказательство (`Text`): [Вывод симметрии h_ij = h_ji и подсчёт d(d+1)/2 = 6 компонент](../proofs/20f-symmetric-strain-tensor-dof-lemma-text.md)
+## Proof (`Text`): [Вывод симметрии h_ij = h_ji и подсчёт d(d+1)/2 = 6 компонент](../proofs/20f-symmetric-strain-tensor-dof-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -36,7 +36,7 @@ $$
    
        При $d = 3$ это даёт $\frac{3 \cdot 4}{2} = 6$, что совпадает с числом квадратных граней $|\square| = 6$ кубооктаэдра $O_2(3)$.
 
-## Следствия
+## Dependents
 
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

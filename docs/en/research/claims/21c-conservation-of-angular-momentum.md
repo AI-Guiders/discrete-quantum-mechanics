@@ -1,9 +1,9 @@
 # 21c. Закон сохранения момента импульса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `63/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `63/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
 - [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
@@ -26,7 +26,7 @@
        \frac{\mathrm{d}}{\mathrm{d}t}\int_V \bigl(\mathbf{r} \times \boldsymbol{\pi} + \mathbf{s}\bigr)\,\mathrm{d}^3 x = \mathbf{0}.
        $$
 
-## Доказательство (`Text`): [Вывод закона сохранения момента импульса из изотропии O_2(3)](../proofs/21c-conservation-of-angular-momentum-text.md)
+## Proof (`Text`): [Вывод закона сохранения момента импульса из изотропии O_2(3)](../proofs/21c-conservation-of-angular-momentum-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
@@ -56,7 +56,7 @@ $$
 
 поскольку свёртка антисимметричного $\varepsilon_{ijk}$ с симметричным $\sigma_{jk}$ тождественно равна нулю. С учётом спиновой плотности $\mathbf{s}$ полный момент $\mathbf{J}$ сохраняется.
 
-## Следствия
+## Dependents
 
 - [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

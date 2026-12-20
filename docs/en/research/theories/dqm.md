@@ -1,12 +1,12 @@
 # Discrete Quantum Mechanics (DQM): Единое естествознание
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Theory` (`Theory`) · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Предусловие `{P}`:** U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим
-    - **Постусловие `{Q}`:** d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция
+    - **Type:** `Theory` (`Theory`) · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+    - **Precondition `{P}`:** U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим
+    - **Postcondition `{Q}`:** d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция
 
-## Предпосылки
+## Prerequisites
 
 - [01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](../claims/01-no-external-observer.md)
 - [02a. Отсутствие внешней памяти у физической природы](../claims/02a-no-external-memory.md)

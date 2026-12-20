@@ -1,10 +1,10 @@
 # Доказательство изотропного конуса и жорданова семейства в SL_2(Z)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](../claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](../claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
 
 Выражая элементы матрицы $\widetilde{P}$ через полуслед $\tau = \frac{1}{2}\operatorname{Tr}\widetilde{P}$ и координаты $(X, Y, T)$, получаем:
 

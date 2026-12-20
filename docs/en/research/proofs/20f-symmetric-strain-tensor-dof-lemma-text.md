@@ -1,10 +1,10 @@
 # Вывод симметрии h_ij = h_ji и подсчёт d(d+1)/2 = 6 компонент
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](../claims/20f-symmetric-strain-tensor-dof-lemma.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](../claims/20f-symmetric-strain-tensor-dof-lemma.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  **Симметрия $h_{ij} = h_{ji}$:** по определению звёздного тензора деформации ([20a](../claims/20a-gravity-elastic-regge-einstein.md "")) на оболочке $O_2(3)$:
    

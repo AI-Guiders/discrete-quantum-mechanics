@@ -1,9 +1,9 @@
 # 02b. Неделимость ячейки и конечность локального регистра Z_{2^m}
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `3/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `3/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md)
 
@@ -14,7 +14,7 @@
 
 Состояние элементарной ячейки на каждом такте не может кодироваться вещественным числом $x \in \mathbb{R}$ бесконечной разрядности, а хранится в конечном двоичном слове на циклическом кольце вычетов $\mathbb{Z}_{2^m}$.
 
-## Доказательство (`Text`): [Текстовое доказательство конечности локального регистра Z_{2^m}](../proofs/02b-finite-cell-register-text.md)
+## Proof (`Text`): [Текстовое доказательство конечности локального регистра Z_{2^m}](../proofs/02b-finite-cell-register-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
@@ -22,7 +22,7 @@
 2.  Хранение и обновление этого бесконечного хвоста разрядов требовало бы либо (а) бесконечной матрёшки физически независимых подъячеек внутри $\mathcal{S}_{\mathrm{cell}}$, либо (б) выноса разрядов во внешнее хранилище за пределами $\mathfrak{U}$.
 3.  Вариант (а) исключён постулатом неделимости $\mathcal{S}_{\mathrm{cell}}$; вариант (б) исключён теоремой [02a](../claims/02a-no-external-memory.md ""). Следовательно, регистр ячейки конечен ($N = 2^m$ состояний на $\mathbb{Z}_{2^m}$).
 
-## Следствия
+## Dependents
 
 - [02c. Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md)
 - [03. Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)

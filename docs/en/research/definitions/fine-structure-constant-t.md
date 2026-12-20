@@ -1,12 +1,12 @@
 # Постоянная тонкой структуры α_fs (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
-    - **Сущность:** [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)
-    - **Парный сорт (M):** [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+    - **Entity:** [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)
+    - **Paired sort (M):** [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)
@@ -22,6 +22,6 @@ $$
 
 В двусортной модели это соотношение выступает условием согласования макроскопической единицы заряда (кулона) с уже заданным в сорте $\mathcal{M}$ решёточным законом сцепления вихрей.
 
-## Следствия
+## Dependents
 
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)

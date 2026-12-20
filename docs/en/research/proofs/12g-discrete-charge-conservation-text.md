@@ -1,10 +1,10 @@
 # Текстовое доказательство сохранения вихревого заряда
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [12g. Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [12g. Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  На дискретном комплексе коцепей $C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2$ со стандартным скалярным произведением $\langle \cdot, \cdot \rangle_k$ сопряжённые операторы $d_0^\dagger : C^1 \to C^0$ и $d_1^\dagger : C^2 \to C^1$ по определению удовлетворяют для любых финитных коцепей $\psi \in C^0$, $u \in C^1$, $v \in C^2$:
    

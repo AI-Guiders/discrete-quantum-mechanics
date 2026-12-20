@@ -1,9 +1,9 @@
 # 07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `13/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
@@ -23,7 +23,7 @@
        \eta_{\mathrm{surf}} := \frac{4\pi R_{\mathrm{in}}^2}{A_{\mathrm{cuboct}}} = \frac{\pi}{d + \sqrt{d}} = \frac{\pi}{3 + \sqrt{3}} = \frac{(3 - \sqrt{3})\pi}{6}.
        $$
 
-## Доказательство (`Text`): [Вычисление R_in, R_out, kappa = 1/sqrt(2) и eta_surf для O_2(3)](../proofs/07b-cuboctahedron-spheres-and-surface-text.md)
+## Proof (`Text`): [Вычисление R_in, R_out, kappa = 1/sqrt(2) и eta_surf для O_2(3)](../proofs/07b-cuboctahedron-spheres-and-surface-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -45,7 +45,7 @@
        \eta_{\mathrm{surf}} = \frac{4\pi}{4\,(3 + \sqrt{3})} = \frac{\pi}{3 + \sqrt{3}} = \frac{(3 - \sqrt{3})\,\pi}{6}.
        $$
 
-## Следствия
+## Dependents
 
 - [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)

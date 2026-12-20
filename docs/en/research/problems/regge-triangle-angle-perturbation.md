@@ -1,14 +1,14 @@
 # Задача: линейная поправка к углу треугольника Редже K_3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
 
 Рассмотрим почти равносторонний треугольник с длинами сторон $\ell_a = \ell_P(1 + \varepsilon_a)$, $\ell_b = \ell_P(1 + \varepsilon_b)$, $\ell_c = \ell_P(1 + \varepsilon_c)$ при малых деформациях $|\varepsilon_i| \ll 1$.
 
 
 Найти линейную часть разложения угла $\theta_f^{(c)}$ напротив ребра $c$ по степеням $(\varepsilon_a, \varepsilon_b, \varepsilon_c)$.
 
-## Решение (`Text`): [Вывод угловой поправки Редже из теоремы косинусов](../solutions/regge-triangle-angle-perturbation-text.md)
+## Solution (`Text`): [Вывод угловой поправки Редже из теоремы косинусов](../solutions/regge-triangle-angle-perturbation-text.md)
 
 По теореме косинусов для угла $\theta_f^{(c)}$ напротив ребра $c$:
 

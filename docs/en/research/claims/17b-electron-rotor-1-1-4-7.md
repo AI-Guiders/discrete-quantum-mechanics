@@ -1,9 +1,9 @@
 # 17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `41/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `41/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
@@ -18,11 +18,11 @@ $$
 N_\varphi = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V) = 1 + 1 + 4 + 7 = 13.
 $$
 
-## Доказательство (`Machine`): [Машинное доказательство разбиения 1 + 1 + 4 + 7 = 13 (ParticleSpectrum.lean)](../proofs/17b-electron-rotor-1-1-4-7-lean4.md)
+## Proof (`Machine`): [Машинное доказательство разбиения 1 + 1 + 4 + 7 = 13 (ParticleSpectrum.lean)](../proofs/17b-electron-rotor-1-1-4-7-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `c13_electron_rotor_partition_1_1_4_7`
 
-## Доказательство (`Text`): [Текстовое доказательство слоевого разбиения C_13 (1 + 1 + 4 + 7 = 13)](../proofs/17b-electron-rotor-1-1-4-7-text.md)
+## Proof (`Text`): [Текстовое доказательство слоевого разбиения C_13 (1 + 1 + 4 + 7 = 13)](../proofs/17b-electron-rotor-1-1-4-7-text.md)
 
 *Источник:* [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
@@ -33,7 +33,7 @@ $$
    -  $d_{\mathrm{out}}(V) = 7$ ($\langle u, v_0 \rangle \le 0$, $\|u - v_0\|_2^2 \ge 4$): оставшиеся $12 - 1 - 4 = 7$ несмежных внешних вершин.
 2.  С добавлением центрального узла $1_{\mathrm{core}}$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md "")) полная мощность кластера равна $N_\varphi = 1 + 1 + 4 + 7 = 13$.
 
-## Следствия
+## Dependents
 
 - [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
 - [17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](17f-pmns-and-koide-from-c13.md)

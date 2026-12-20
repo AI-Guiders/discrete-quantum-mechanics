@@ -1,11 +1,11 @@
 # Оператор макроизмерения B_N (прибор разрешения N >= 1)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Operator` (`Operator`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Сигнатура:** `F(Lambda_FCC) -> T`
-    - **Файлы:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Operator` (`Operator`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Signature:** `F(Lambda_FCC) -> T`
+    - **Files:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
-## Предпосылки
+## Prerequisites
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
@@ -31,7 +31,7 @@ $$
 1.  $N \ge 1$ задаёт конечную пространственную и временную апертуру измерительного прибора (число элементарных ячеек/тактов в окне усреднения).
 2.  При любом конечном $N \ge 1$ веса $12^{2N} W_N(z) \in \mathbb{Z}_{\ge 0}$ остаются строго целыми, а сама операция $\mathcal{B}_N$ реализует $\pi_{\mathcal{M}\to\mathcal{T}}$ без обращения к $\mathbb{R}$.
 
-## Следствия
+## Dependents
 
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)

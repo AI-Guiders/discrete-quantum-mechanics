@@ -1,9 +1,9 @@
 # Вычисление механической лестницы и планковских множителей kappa
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)
+    - **Solution kind:** `Text`
 
 Из $c = \kappa\,c_0$ и $c_0 = \ell_P / dt$ с учётом $t_P = \ell_P / c$ находим такт времени и тактовую скорость:
 

@@ -1,9 +1,9 @@
 # 17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `40/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [08b. Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
@@ -18,11 +18,11 @@
 2.  всякая тетраэдрическая $4$-клика $K_4$ в $\mathcal{C}_{13}$ обязана содержать центральный узел $\{0\}$, поэтому клики размерности $\ge 5$ не существуют ($K_{\ge 5}(\mathcal{C}_{13}) = 0$);
 3.  полная перепись клик равна $(K_1, K_2, K_3, K_4) = (13, 36, 32, 8)$ с симплициальной характеристикой Эйлера $\chi(\mathcal{C}_{13}) = K_1 - K_2 + K_3 - K_4 = 1$.
 
-## Доказательство (`Machine`): [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](../proofs/17a-c13-clique-atlas-k4-k5-lean4.md)
+## Proof (`Machine`): [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](../proofs/17a-c13-clique-atlas-k4-k5-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `c13_clique_atlas_and_no_surface_4cliques`
 
-## Доказательство (`Text`): [Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик](../proofs/17a-c13-clique-atlas-k4-k5-text.md)
+## Proof (`Text`): [Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик](../proofs/17a-c13-clique-atlas-k4-k5-text.md)
 
 *Источник:* [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
@@ -41,7 +41,7 @@
        \chi(\mathcal{C}_{13}) = 13 - 36 + 32 - 8 = 1.
        $$
 
-## Следствия
+## Dependents
 
 - [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](17b-electron-rotor-1-1-4-7.md)
 - [17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](17c-baryon-clique-k3-and-ckm.md)

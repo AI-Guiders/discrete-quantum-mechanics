@@ -1,10 +1,10 @@
 # Вывод закона сохранения связи |E_bond| + |J_rxn| = 128 b mu_x mu_y и закона Гесса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
+    - **Proof kind:** `Text`
+    - **File:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
 
 По лемме [04c](../claims/04c-square-face-l1-identity.md "") для любого целого сдвига $A \in \mathbb{Z}$ выполняется точное $\ell_1$-тождество $|C(A)| + |S(A)| = 128$. Умножая обе части на $b\,\mu_x\mu_y > 0$, получаем закон сохранения:
 

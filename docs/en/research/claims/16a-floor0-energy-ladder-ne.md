@@ -1,9 +1,9 @@
 # 16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `38/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Бинарная занятость ячейки b(x) ∈ {0, 1}](../definitions/binary-occupancy.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
@@ -18,17 +18,17 @@ $$
 n_E = \left\lfloor \frac{|\Phi|}{\Delta\varphi_{\mathrm{disc}}} \right\rfloor \in \mathbb{Z}_{\ge 0}, \qquad \Delta\varphi_{\mathrm{disc}} = 41.
 $$
 
-## Доказательство (`Computational`): [CE-M-04: полное квантование возбуждений по порогу 41 на сорте M](../proofs/16a-floor0-energy-ladder-ne-experimental.md)
+## Proof (`Computational`): [CE-M-04: полное квантование возбуждений по порогу 41 на сорте M](../proofs/16a-floor0-energy-ladder-ne-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
-*Критерий фальсификации:* Обнаружение на затворе дискретности устойчивого возбуждения с дробным квантом энергии 0 < n_E < 1 или ненулевого диссипативного сдвига при |Phi| <= 40 тиках.
+*Falsification:* Обнаружение на затворе дискретности устойчивого возбуждения с дробным квантом энергии 0 < n_E < 1 или ненулевого диссипативного сдвига при |Phi| <= 40 тиках.
 
-*Параметры:* параметры `suite: Excitations_full_quantization; |Phi| in [0..256]`
+*Parameters:* parameters `suite: Excitations_full_quantization; |Phi| in [0..256]`
 
 В серии прогонов `Excitations_full_quantization` (suite `carrier`) подтверждены точная отсечка подпороговых флуктуаций при $|\Phi| \le 40$ ($n_E = 0$) и дискретная лестница $n_E = \lfloor |\Phi| / 41 \rfloor \in \mathbb{Z}_{\ge 0}$ при надпороговых сдвигах.
 
-## Доказательство (`Text`): [Текстовое доказательство лестницы энергии n_E в занятой ячейке](../proofs/16a-floor0-energy-ladder-ne-text.md)
+## Proof (`Text`): [Текстовое доказательство лестницы энергии n_E в занятой ячейке](../proofs/16a-floor0-energy-ladder-ne-text.md)
 
 *Источник:* [`book/sources/chapters/10-floor0.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/10-floor0.tex)
 
@@ -36,7 +36,7 @@ $$
 2.  Возмущения с $|\Phi| < 41$ дают $n_E = 0$ (подпороговая зона без перехода), а полная энергия события считывается как целое число пороговых квантов $n_E = \lfloor |\Phi| / 41 \rfloor$.
 3.  Оба регистра (импульсное кольцо $\mathbb{Z}_{512}$ и внутренняя $\mathrm{SU}(2)$-ориентация спинора) разделяют единый $9$-битный бюджет ячейки и подчиняются запрету Паули ($A_{16}$).
 
-## Следствия
+## Dependents
 
 - [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
 - [19c. Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md)

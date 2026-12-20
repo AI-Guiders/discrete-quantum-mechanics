@@ -1,10 +1,10 @@
 # Вывод оценки квантового давления Бома на гладкой модуляции
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 1.  Положим $k := 2\pi/\lambda$, $\theta := kx$ и $u(\theta) := \sqrt{\rho(x)/\rho_0} = \sqrt{1 + \eta\cos\theta}$. Тогда $\partial_x = k\,\partial_\theta$ и $\partial_x^2 = k^2\,\partial_\theta^2$.
 2.  При $|\eta| < 1$ разложим $(1 + \eta\cos\theta)^{1/2}$ по степеням $\eta$:

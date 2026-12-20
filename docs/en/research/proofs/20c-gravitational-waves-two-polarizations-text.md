@@ -1,10 +1,10 @@
 # Текстовое доказательство двух поляризаций гравитационных волн
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [20c. Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [20c. Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 Рассмотрим плоскую гравитационную волну с ненулевым волновым вектором вдоль оси $z$, $\mathbf{k} = (0, 0, k)$:
 

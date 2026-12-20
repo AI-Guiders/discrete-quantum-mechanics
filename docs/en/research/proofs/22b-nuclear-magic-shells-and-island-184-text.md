@@ -1,10 +1,10 @@
 # Вывод ядерных магических чисел и острова стабильности N = 184
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [22b. Ядерные магические оболочки и остров стабильности N = 184](../claims/22b-nuclear-magic-shells-and-island-184.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [22b. Ядерные магические оболочки и остров стабильности N = 184](../claims/22b-nuclear-magic-shells-and-island-184.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
 Вычисление полиномиальных ветвей в $d = 3$ даёт стандартный ряд ядерных магических чисел:
 

@@ -1,9 +1,9 @@
 # 23d. Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `74/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `74/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 - [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
@@ -19,11 +19,11 @@ Y_p = \frac{d_{\mathrm{in}}(\square)\,N_\varphi - 1}{d_{\mathrm{in}}(\square)^2\
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,|\triangle|} = \frac{3}{160} = 0{,}01875.
 $$
 
-## Доказательство (`Machine`): [Формальная верификация BBN-гелия и рекомбинации в Lean 4](../proofs/23d-bbn-helium-and-recombination-lean4.md)
+## Proof (`Machine`): [Формальная верификация BBN-гелия и рекомбинации в Lean 4](../proofs/23d-bbn-helium-and-recombination-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `sm_and_cosmology_closed_rational_operators`
 
-## Доказательство (`Text`): [Вывод первичного гелия Y_p = 51/208 и рекомбинации 3/160](../proofs/23d-bbn-helium-and-recombination-text.md)
+## Proof (`Text`): [Вывод первичного гелия Y_p = 51/208 и рекомбинации 3/160](../proofs/23d-bbn-helium-and-recombination-text.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
 
@@ -45,6 +45,6 @@ $$
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{3}{160} = 0{,}01875.
 $$
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

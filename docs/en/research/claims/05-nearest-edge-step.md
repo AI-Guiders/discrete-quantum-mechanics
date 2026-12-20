@@ -1,9 +1,9 @@
 # 05. Шаг эволюции строго по ближайшему двухосевому ребру
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `10/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `10/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
 
@@ -11,7 +11,7 @@
 
 За один элементарный такт $\tau$ возбуждение переходит только к непосредственному соседу вдоль ребра $\mathbf{e} = \pm\mathbf{e}_i \pm \mathbf{e}_j$ ($i < j$).
 
-## Доказательство (`Text`): [Текстовое доказательство шага по ближайшему двухосевому ребру](../proofs/05-nearest-edge-step-text.md)
+## Proof (`Text`): [Текстовое доказательство шага по ближайшему двухосевому ребру](../proofs/05-nearest-edge-step-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
@@ -20,7 +20,7 @@
 
 На чисто осевой кубической сетке ($\pm\mathbf{e}_i$) поворот траектории на ортогональную ось требует двух тактов: в промежуточном узле автомат был бы вынужден хранить ось прихода во внешней памяти, что запрещено утверждением [02b](../claims/02b-finite-cell-register.md ""). Следовательно, каждый элементарный шаг обязан иметь ненулевые проекции на две ортогональные оси сразу, то есть происходить по ближайшему двухосевому ребру.
 
-## Следствия
+## Dependents
 
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)

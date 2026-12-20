@@ -1,9 +1,9 @@
 # 24c. Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `77/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 
@@ -22,11 +22,11 @@
        10k^2 + 2 \ne 147 \qquad \forall\,k \in \mathbb{N}.
        $$
 
-## Доказательство (`Machine`): [Формальная верификация шара B_3 = 147 и морфогенеза в Lean 4](../proofs/24c-chromatin-nucleosome-147-and-capsids-lean4.md)
+## Proof (`Machine`): [Формальная верификация шара B_3 = 147 и морфогенеза в Lean 4](../proofs/24c-chromatin-nucleosome-147-and-capsids-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean) · `closed_form_organism_genesis_in_environment_operator`
 
-## Доказательство (`Text`): [Доказательство мощности нуклеосомы B_3 = 147 и несовпадения с 10k^2 + 2](../proofs/24c-chromatin-nucleosome-147-and-capsids-text.md)
+## Proof (`Text`): [Доказательство мощности нуклеосомы B_3 = 147 и несовпадения с 10k^2 + 2](../proofs/24c-chromatin-nucleosome-147-and-capsids-text.md)
 
 *Источник:* [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 
@@ -48,7 +48,7 @@ $$
 
 Следовательно, ни при каком $k \in \mathbb{N}$ оболочка вирусного капсида Каспара–Клуга не совпадает с $147$.
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

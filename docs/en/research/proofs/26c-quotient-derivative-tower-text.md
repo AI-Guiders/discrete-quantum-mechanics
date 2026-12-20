@@ -1,10 +1,10 @@
 # Доказательство формулы высших разностных производных частного
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Высшие разностные производные частного без полюсов](../claims/26c-quotient-derivative-tower.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Высшие разностные производные частного без полюсов](../claims/26c-quotient-derivative-tower.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
 Из определения $G_n(x) = \prod_{j=0}^n g(x+j)$ следует сдвиговое соотношение:
 

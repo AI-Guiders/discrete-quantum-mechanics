@@ -1,9 +1,9 @@
 # 20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `53/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `53/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
@@ -22,7 +22,7 @@ $$
 
 где дефицит угла $\delta_c = 2\pi - \sum_{f \ni c} \theta_f^{(c)}$ в сорте $\mathcal{T}$ порождает дискретный тензор Эйнштейна $G_{\mu\nu} = 8\pi\ell_P^2 T_{\mu\nu}$.
 
-## Доказательство (`Text`): [Текстовый вывод упругой деформации океана и шаблона Редже](../proofs/20a-gravity-elastic-regge-einstein-text.md)
+## Proof (`Text`): [Текстовый вывод упругой деформации океана и шаблона Редже](../proofs/20a-gravity-elastic-regge-einstein-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -34,7 +34,7 @@ $$
        $$
 3.  Суммирование угловых дефицитов $\delta_c = 2\pi - \sum_{f \ni c} \theta_f^{(c)}$ по всем треугольным граням $K_3$ вокруг ребра $c$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md "")) задаёт дискретное действие Редже. При макроскопическом осреднении $\mathcal{B}_N$ в сшивке [18b](../claims/18b-planck-si-bridge.md "") с $G = \ell_P c^2 / m_P = \kappa\,dh\,c^2 / m_{\arg}$ вариация действия по длинам рёбер воспроизводит уравнения Эйнштейна $G_{\mu\nu} = 8\pi\ell_P^2 T_{\mu\nu}$ без введения пятого квантового поля в сорте $\mathcal{M}$.
 
-## Следствия
+## Dependents
 
 - [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](20-incompressible-traceless-wave-lemma.md)
 - [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](20b-gravity-ppn-gamma-1-light-deflection.md)

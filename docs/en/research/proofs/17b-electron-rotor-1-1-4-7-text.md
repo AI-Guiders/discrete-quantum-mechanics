@@ -1,10 +1,10 @@
 # Текстовое доказательство слоевого разбиения C_13 (1 + 1 + 4 + 7 = 13)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
 1.  Вершины $O_2(3)$ образованы $12$ векторами с двумя координатами $\pm 1$ и одним нулём, поэтому $\|u\|_2^2 = 2$ для всех $u \in O_2(3)$. В силу транзитивности группы симметрии $O_h$ выберем без ограничения общности опорную вершину $v_0 = (0, 1, 1)$. Тогда квадрат расстояния равен $\|u - v_0\|_2^2 = \|u\|_2^2 + \|v_0\|_2^2 - 2\langle u, v_0 \rangle = 4 - 2\langle u, v_0 \rangle$, что разбивает $12$ вершин оболочки ровно на три слоя:
    

@@ -1,9 +1,9 @@
 # 24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `76/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `76/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 - [22b. Ядерные магические оболочки и остров стабильности N = 184](22b-nuclear-magic-shells-and-island-184.md)
@@ -19,11 +19,11 @@
 4.  $\mathrm{Fe}$ ($Z = 26$) в оксигемоглобине $\mathrm{FeN_4O_2}$ ($28 + 26 + 16 = 70 = K_P + |\square|$) и кластерах $\mathrm{FeS}$ ($26 + 16 = 42 = S_2(3)$);
 5.  $\mathrm{Zn}$ ($Z = 30$) в цинковых пальцах $\mathrm{ZnS_2N_2}$ ($30 + 32 + 14 = 76 = K_P + |O_2(3)|$).
 
-## Доказательство (`Machine`): [Формальная верификация отбора шести биометаллов в Lean 4](../proofs/24b-tetrapyrrole-biometal-selection-lean4.md)
+## Proof (`Machine`): [Формальная верификация отбора шести биометаллов в Lean 4](../proofs/24b-tetrapyrrole-biometal-selection-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean) · `generative_biometal_discovery_and_multi_regime_allometry_operator`
 
-## Доказательство (`Text`): [Вывод однозначного отбора шести биометаллов в клетках N_4 и Cys_2His_2](../proofs/24b-tetrapyrrole-biometal-selection-text.md)
+## Proof (`Text`): [Вывод однозначного отбора шести биометаллов в клетках N_4 и Cys_2His_2](../proofs/24b-tetrapyrrole-biometal-selection-text.md)
 
 *Источник:* [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 
@@ -36,7 +36,7 @@
 4.  оксигемоглобин ($K_P + |\square| = 70$) и кластер $\mathrm{FeS}$ ($S_2 = 42$): $Z = 70 - 28 - 16 = 26$ и $Z = 42 - 16 = 26$ ($\mathrm{Fe}$);
 5.  цинковый палец $\mathrm{ZnS_2N_2}$ ($K_P + |O_2(3)| = 76$, $Z(S_2N_2) = 32 + 14 = 46$): $Z = 76 - 46 = 30$ ($\mathrm{Zn}$).
 
-## Следствия
+## Dependents
 
 - [24d. Аллометрическая лестница (k - 1)/k для режимов метаболизма](24d-allometry-scaling-ladder.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)

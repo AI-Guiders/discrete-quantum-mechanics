@@ -1,9 +1,9 @@
 # 17e. Целочисленные знаменатели слабых распадов без фактора pi^3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `44/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `44/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
@@ -18,11 +18,11 @@
 2.  двухфотонный распад $\pi^0 \to 2\gamma$: $N_{\mathrm{open}}(\pi^0) = d_{\mathrm{in}}(\square)\,(N_{\mathrm{ring}} - 2|\triangle|) = 4 \times 496 = 1984$;
 3.  $\beta$-распад нейтрона: $g_A = \frac{d_{\mathrm{out}}(E)}{d_{\mathrm{in}}(\square)} + \frac{1}{d\,N_\varphi} = \frac{5}{4} + \frac{1}{39} = \frac{199}{156} \approx 1{,}27564$ и $N_{\mathrm{open}}(n) = 63 \times \frac{11}{12} = 57{,}75$ ($\tau_n \approx 875{,}0\ \text{с}$).
 
-## Доказательство (`Machine`): [Машинная проверка знаменателей распадов (ParticleSpectrum.lean)](../proofs/17e-weak-decay-channels-without-pi3-lean4.md)
+## Proof (`Machine`): [Машинная проверка знаменателей распадов (ParticleSpectrum.lean)](../proofs/17e-weak-decay-channels-without-pi3-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `weak_decay_open_channels_and_gA`
 
-## Доказательство (`Text`): [Текстовый вывод целочисленных знаменателей слабых распадов](../proofs/17e-weak-decay-channels-without-pi3-text.md)
+## Proof (`Text`): [Текстовый вывод целочисленных знаменателей слабых распадов](../proofs/17e-weak-decay-channels-without-pi3-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -48,7 +48,7 @@
        N_{\mathrm{open}}(n) = (2^6 - 1)\,\frac{z - 1}{z} = 63 \cdot \frac{11}{12} = \frac{231}{4} = 57{,}75.
        $$
 
-## Следствия
+## Dependents
 
 - [23d. Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](23d-bbn-helium-and-recombination.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)

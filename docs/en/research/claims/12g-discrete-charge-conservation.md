@@ -1,9 +1,9 @@
 # 12g. Тождественное сохранение вихревого заряда без внешних источников
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `32/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `32/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](12f-discrete-ampere-gauss-electric.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
@@ -17,7 +17,7 @@ $$
 d_0^\dagger(d_1^\dagger B) = 512\,(d_0^\dagger d_1^\dagger n) \equiv 0.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство сохранения вихревого заряда](../proofs/12g-discrete-charge-conservation-text.md)
+## Proof (`Text`): [Текстовое доказательство сохранения вихревого заряда](../proofs/12g-discrete-charge-conservation-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -38,6 +38,6 @@ $$
        \bigl(d_0^\dagger(d_1^\dagger B)\bigr)_x = 512\,\bigl(d_0^\dagger d_1^\dagger n\bigr)_x \equiv 0.
        $$
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

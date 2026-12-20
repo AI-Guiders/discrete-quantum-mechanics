@@ -1,10 +1,10 @@
 # Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 Глобальный калибровочный сдвиг всех фаз на константу $c \in \mathbb{Z}_{512}$ ($\varphi(x) \mapsto \varphi(x) + c \pmod{512}$) оставляет инвариантными все рёберные разности фаз:
 

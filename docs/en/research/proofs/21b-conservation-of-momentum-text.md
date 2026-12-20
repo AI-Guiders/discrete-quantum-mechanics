@@ -1,10 +1,10 @@
 # Вывод закона сохранения импульса из трансляционной инвариантности FCC
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [21b. Закон сохранения импульса](../claims/21b-conservation-of-momentum.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [21b. Закон сохранения импульса](../claims/21b-conservation-of-momentum.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 По [08b](../claims/08b-a2-locality.md "") оператор шага эволюции $g$ полностью локален на $13$-узловом ядре $B_1(3) = \{0\} \cup O_2(3)$ и одинаков во всех узлах ГЦК-решётки $\Lambda_{\mathrm{FCC}}$ (коммутирует с любым решёточным сдвигом $T_{\mathbf{a}} \Psi(x) := \Psi(x - \mathbf{a})$ при $\mathbf{a} \in \Lambda_{\mathrm{FCC}}$).
 

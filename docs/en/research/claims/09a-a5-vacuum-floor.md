@@ -1,9 +1,9 @@
 # 09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `17/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `17/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
@@ -14,11 +14,11 @@
 
 На квадратной грани со стороной квадранта $Q_\square = 128$ $512$ фаз кольца $\mathbb{Z}_{512}$ не схлопываются в ноль тогда и только тогда, когда амплитуда удовлетворяет условию вакуумного пола $\mu \ge 1$ ($A_5$).
 
-## Доказательство (`Machine`): [Машинное доказательство A5 в Lean 4 (PolarVerletParabola.lean)](../proofs/09a-a5-vacuum-floor-lean4.md)
+## Proof (`Machine`): [Машинное доказательство A5 в Lean 4 (PolarVerletParabola.lean)](../proofs/09a-a5-vacuum-floor-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a5_vacuum_floor_from_ring_visibility_and_iv263`
 
-## Доказательство (`Text`): [Доказательство вакуумного пола A5 (mu >= 1)](../proofs/09a-a5-vacuum-floor-text.md)
+## Proof (`Text`): [Доказательство вакуумного пола A5 (mu >= 1)](../proofs/09a-a5-vacuum-floor-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -30,7 +30,7 @@
        $$
 3.  При $\mu \in \mathbb{Z}_{\ge 0}$ величина $128\,\mu$ отлична от нуля тогда и только тогда, когда $\mu \ge 1$. Тем самым ни одна из $512$ фаз кольца не схлопывается в ноль именно при условии вакуумного пола $\mu \ge 1$.
 
-## Следствия
+## Dependents
 
 - [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)

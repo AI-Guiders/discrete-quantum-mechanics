@@ -1,9 +1,9 @@
 # Вычисление эйконального интеграла отклонения света
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: эйкональный интеграл гравитационного отклонения света](../problems/eikonal-light-deflection-integral.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: эйкональный интеграл гравитационного отклонения света](../problems/eikonal-light-deflection-integral.md)
+    - **Solution kind:** `Text`
 
 Из условия нулевого интервала $\mathrm{d}s^2 = 0$ скорость координатного луча равна $c / n(r)$, где в первом порядке по $GM/(c^2 r)$:
 

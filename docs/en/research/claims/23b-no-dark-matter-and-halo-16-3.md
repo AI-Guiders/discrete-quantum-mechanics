@@ -1,9 +1,9 @@
 # 23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `72/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `72/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
@@ -22,21 +22,21 @@
        \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2|\triangle|}{d} = \frac{16}{3} \approx 5{,}333.
        $$
 
-## Доказательство (`Benchmark`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
+## Proof (`Benchmark`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
 
-*Критерий фальсификации:* Прямое экспериментальное обнаружение калибровочно-стерильной частицы тёмной материи (mu > 1, delta K_xy = 0), либо выход космологических данных за пределы Omega_halo / Omega_b = 16/3 и eta_B = (45/208) alpha_fs^4.
+*Falsification:* Прямое экспериментальное обнаружение калибровочно-стерильной частицы тёмной материи (mu > 1, delta K_xy = 0), либо выход космологических данных за пределы Omega_halo / Omega_b = 16/3 и eta_B = (45/208) alpha_fs^4.
 
-*Погрешность / мера согласия:* 0.52 sigma (halo), null excess in direct detectors
+*Uncertainty / agreement:* 0.52 sigma (halo), null excess in direct detectors
 
 Модель предсказывает строгое отсутствие калибровочно-стерильных частиц тёмной материи ($N_{\mathrm{DM\text{-}particles}} \equiv 0$) во всех прямых детекторах и воспроизводит по данным Planck 2018 отношение гало к барионам $\Omega_{\mathrm{halo}}/\Omega_b = 16/3 \approx 5{,}333$ (набл.: $5{,}364 \pm 0{,}06$).
 
-## Доказательство (`Machine`): [Формальная верификация запрета тёмной материи и гало 16/3 в Lean 4](../proofs/23b-no-dark-matter-and-halo-16-3-lean4.md)
+## Proof (`Machine`): [Формальная верификация запрета тёмной материи и гало 16/3 в Lean 4](../proofs/23b-no-dark-matter-and-halo-16-3-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean) · `catalan_equivalence_halo_16_3_and_automaton_vacuum_acceleration, no_dark_matter_and_vacuum_holonomy_halo`
 
-## Доказательство (`Text`): [Вывод запрета тёмной материи D_dark = 0 и отношения гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-text.md)
+## Proof (`Text`): [Вывод запрета тёмной материи D_dark = 0 и отношения гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-text.md)
 
 *Источник:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 
@@ -53,7 +53,7 @@ $$
 \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2048}{384} = \frac{16}{3} \approx 5{,}333 \quad (\text{Planck 2018: } 5{,}364 \pm 0{,}06).
 $$
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Гравитация Редже, две поляризации (+, x) и гало 16/3 без тёмной материи](../diary/2026-12-20-10-gravity-gw-polarizations-and-halo.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

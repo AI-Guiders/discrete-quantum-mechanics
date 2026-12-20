@@ -1,9 +1,9 @@
 # 12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `31/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `31/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
@@ -19,7 +19,7 @@ $$
 (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство второй пары Максвелла как тождества ветвей](../proofs/12f-discrete-ampere-gauss-electric-text.md)
+## Proof (`Text`): [Текстовое доказательство второй пары Максвелла как тождества ветвей](../proofs/12f-discrete-ampere-gauss-electric-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -46,7 +46,7 @@ $$
        (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
        $$
 
-## Следствия
+## Dependents
 
 - [12g. Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

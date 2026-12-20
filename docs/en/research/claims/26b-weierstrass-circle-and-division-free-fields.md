@@ -1,9 +1,9 @@
 # Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `82/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `82/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 
@@ -24,11 +24,11 @@ $$
 \zeta_8 = \frac{1 + i}{\sqrt{2}} \in \mathbb{Q}(i,\sqrt{2}), \qquad \zeta_8^2 = i, \quad \zeta_8^8 = 1.
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство обращения в полях Q(i, sqrt(2)) в Lean 4](../proofs/26b-weierstrass-circle-and-division-free-fields-lean4.md)
+## Proof (`Machine`): [Формальное доказательство обращения в полях Q(i, sqrt(2)) в Lean 4](../proofs/26b-weierstrass-circle-and-division-free-fields-lean4.md)
 
 *Lean 4:* [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean) · `thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields`
 
-## Доказательство (`Text`): [Доказательство параметризации Вейерштрасса и матричного обращения полей](../proofs/26b-weierstrass-circle-and-division-free-fields-text.md)
+## Proof (`Text`): [Доказательство параметризации Вейерштрасса и матричного обращения полей](../proofs/26b-weierstrass-circle-and-division-free-fields-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
@@ -48,7 +48,7 @@ $$
 \operatorname{quadFieldInv}_m(a, b, D) = (D a,\, -D b,\, a^2 - m b^2).
 $$
 
-## Следствия
+## Dependents
 
 - [Высшие разностные производные частного без полюсов](26c-quotient-derivative-tower.md)
 - [Целочисленная биекция полярных координат и обращение гиперболических функций](26d-integer-polar-bijection-and-hyperbolic-inversion.md)

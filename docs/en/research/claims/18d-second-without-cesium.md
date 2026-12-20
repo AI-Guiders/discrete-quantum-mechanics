@@ -1,9 +1,9 @@
 # 18d. Эталон секунды дискретной модели без атома цезия-133 и G
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `49/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `49/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
@@ -21,7 +21,7 @@ $$
 
 что согласуется с $1/\Delta t = \sqrt{2}/t_P$ с точностью лучше $0{,}017\%$.
 
-## Доказательство (`Text`): [Текстовый расчёт эталона секунды без цезия-133 и G](../proofs/18d-second-without-cesium-text.md)
+## Proof (`Text`): [Текстовый расчёт эталона секунды без цезия-133 и G](../proofs/18d-second-without-cesium-text.md)
 
 *Источник:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 
@@ -39,7 +39,7 @@ $$
        Сравнивая с тактовой частотой из сшивки $\Delta t = t_P / \sqrt{2}$ ([18b](../claims/18b-planck-si-bridge.md ""), [18c](../claims/18c-two-speeds-c0-and-c.md "")), $1/\Delta t = \sqrt{2}/t_P \approx 2{,}62317 \times 10^{43}\text{ с}^{-1}$, относительное расхождение составляет $\approx 1{,}7 \times 10^{-4}$ ($0{,}017\%$).
 3.  **Эпистемическая граница:** данная формула является комбинаторным эталоном масштаба из `course/04-stage4-particles-cosmos.tex` (статус `draft`), в `lean/` не формализована.
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

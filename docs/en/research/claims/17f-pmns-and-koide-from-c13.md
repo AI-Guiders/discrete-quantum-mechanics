@@ -1,9 +1,9 @@
 # 17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `45/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](17b-electron-rotor-1-1-4-7.md)
 
@@ -19,11 +19,11 @@ $$
 Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
 $$
 
-## Доказательство (`Machine`): [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](../proofs/17f-pmns-and-koide-from-c13-lean4.md)
+## Proof (`Machine`): [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](../proofs/17f-pmns-and-koide-from-c13-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `pmns_and_koide_ratios`
 
-## Доказательство (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
+## Proof (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -44,6 +44,6 @@ $$
        Q_{\mathrm{Koide}} = \frac{\sum_{g=0}^2 m_g}{\left(\sum_{g=0}^2 \sqrt{m_g}\right)^2} = \frac{3\mu_0^2\bigl(1 + 2\cdot \frac{1}{2}\bigr)}{9\mu_0^2} = \frac{2}{3} = \frac{d - 1}{d}.
        $$
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

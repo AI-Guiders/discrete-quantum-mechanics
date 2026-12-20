@@ -1,9 +1,9 @@
 # 25a. Границы применимости непрерывной квантовой механики (CQM)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `79/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `79/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
 - [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
@@ -29,15 +29,15 @@ $$
 3.  при высоких барьерах ($u \gg 1$, [19c](19c-lattice-tunneling-and-born-rule.md "")) корневой закон ВКБ $\sqrt{2u}$ сменяется логарифмическим $\ln(2u)$ на одном шаге;
 4.  при $\chi \to 1$ ([19](19-bohm-pressure-lemma.md "")) гладкое приближение Шрёдингера–Навье–Стокса теряет силу и вступают в действие решёточные барьеры сорта $\mathcal{M}$.
 
-## План эксперимента (`ExperimentPlan`): [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
+## Experiment Plan (`ExperimentPlan`): [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
-*Критерий фальсификации:* Сохранение линейного правила Борна |Psi|^2 без порога A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение закона ВКБ sqrt(2u) при u >> 1.
+*Falsification:* Сохранение линейного правила Борна |Psi|^2 без порога A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение закона ВКБ sqrt(2u) при u >> 1.
 
-*Дизайн (DoE):* `computational_factorial_sweep`
+*Study design (DoE):* `computational_factorial_sweep`
 
-*Параметры:* параметры `seed=VACUUM_BOIL, |Phi| in [0..256], rho_q <= 4096, u in [0.01..100]`
+*Parameters:* parameters `seed=VACUUM_BOIL, |Phi| in [0..256], rho_q <= 4096, u in [0.01..100]`
 
 Протокол предусматривает три независимых вычислительных теста на масштабно-инвариантном автомате $O_2(3) \times \mathbb{Z}_{512}$:
 
@@ -46,21 +46,21 @@ $$
 2.  **Кривая отклика детектора (`VACUUM_BOIL`):** варьирование амплитуды $A$ от порога $A_0$ до потолка $\rho_q = 4096$ с проверкой квадратичного участка $(A - A_0)^2$ и верхнего насыщения.
 3.  **Барьерное затухание:** измерение коэффициента прохождения $\tau^N$ при $u \gg 1$ для различения $\ln(2u)$ и $\sqrt{2u}$.
 
-## Доказательство (`Computational`): [CE-M-05: проверяемые расхождения DQM и CQM на границах регистра](../proofs/25a-cqm-applicability-hoare-triple-experimental.md)
+## Proof (`Computational`): [CE-M-05: проверяемые расхождения DQM и CQM на границах регистра](../proofs/25a-cqm-applicability-hoare-triple-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
-*Критерий фальсификации:* Сохранение линейного правила Борна |Psi|^2 без порога отсечки A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение корневого закона ВКБ sqrt(2u) при u >> 1.
+*Falsification:* Сохранение линейного правила Борна |Psi|^2 без порога отсечки A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение корневого закона ВКБ sqrt(2u) при u >> 1.
 
-*План эксперимента:* [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
+*Experiment Plan:* [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
 
-*Параметры:* сид `VACUUM_BOIL` · параметры `|Phi| in [0..256], rho_q <= 4096, u in [0.01..100]`
+*Parameters:* seed `VACUUM_BOIL` · parameters `|Phi| in [0..256], rho_q <= 4096, u in [0.01..100]`
 
 1.  **Мёртвая зона ($|\Phi| \le 40$):** импульсы ниже порога $41$ проходят без срабатывания детектора ($n_E = 0$).
 2.  **Пороговое правило Борна (`VACUUM_BOIL`):** вероятность срабатывания суперъячейки имеет нижний порог $A_0$ и верхнее насыщение при $\rho_q \to 4096$, выходя на параболу $(A - A_0)^2$ ($R^2 \approx 0{,}98$) на рабочем участке.
 3.  **Высокий барьер ($u \gg 1$):** декремент на шаге следует $\operatorname{arccosh}(1 + u) \simeq \ln(2u)$ вместо $\sqrt{2u}$.
 
-## Доказательство (`Text`): [Вывод границ применимости CQM из порогов регистра и длинноволнового предела](../proofs/25a-cqm-applicability-hoare-triple-text.md)
+## Proof (`Text`): [Вывод границ применимости CQM из порогов регистра и длинноволнового предела](../proofs/25a-cqm-applicability-hoare-triple-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
@@ -75,7 +75,7 @@ $$
 
 При выходе за любой из этих четырёх пределов линейный континуальный формализм CQM нарушается, уступая место дискретной механике сорта $\mathcal{M}$.
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)

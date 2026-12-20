@@ -1,10 +1,10 @@
 # 2026-12-19: Почему отбросили полиномы от pi и вычет 1/(4pi) для α_fs
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+    - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
-## Предпосылки
+## Prerequisites
 
 - [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
 

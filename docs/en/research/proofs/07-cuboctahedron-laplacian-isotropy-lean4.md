@@ -1,9 +1,9 @@
 # Машинное доказательство изотропии и единственности O_2(3) в Lean 4
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](../claims/07-cuboctahedron-laplacian-isotropy.md)
-    - **Вид доказательства:** `Machine`
-    - **Прувер / верификатор:** `Lean 4`
-    - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Теорема:** `cuboctahedron_unique_isotropic_shell_d3`
+    - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](../claims/07-cuboctahedron-laplacian-isotropy.md)
+    - **Proof kind:** `Machine`
+    - **Prover / verifier:** `Lean 4`
+    - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+    - **Theorem:** `cuboctahedron_unique_isotropic_shell_d3`

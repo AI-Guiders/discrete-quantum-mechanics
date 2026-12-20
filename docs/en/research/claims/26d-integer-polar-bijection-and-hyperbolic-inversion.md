@@ -1,9 +1,9 @@
 # Целочисленная биекция полярных координат и обращение гиперболических функций
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `84/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `84/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](26b-weierstrass-circle-and-division-free-fields.md)
 
@@ -27,11 +27,11 @@ $$
 \operatorname{invHyp}_Q(\mathcal{Ch}_Q, \mathcal{Sh}_Q, D_{\mathrm{hyp}}) := \frac{\mathcal{Ch}_Q + \mathcal{Sh}_Q - D_{\mathrm{hyp}}}{2 Q} \equiv \varphi.
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство биекции и обращения гиперболических функций в Lean 4](../proofs/26d-integer-polar-bijection-and-hyperbolic-inversion-lean4.md)
+## Proof (`Machine`): [Формальное доказательство биекции и обращения гиперболических функций в Lean 4](../proofs/26d-integer-polar-bijection-and-hyperbolic-inversion-lean4.md)
 
 *Lean 4:* [`lean/Constructive/InverseTrigHyperbolic.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean) · `exact_inverse_trig_and_rootfree_hyperbolic_calculus`
 
-## Доказательство (`Text`): [Доказательство целочисленной биекции и обращения гиперболических функций](../proofs/26d-integer-polar-bijection-and-hyperbolic-inversion-text.md)
+## Proof (`Text`): [Доказательство целочисленной биекции и обращения гиперболических функций](../proofs/26d-integer-polar-bijection-and-hyperbolic-inversion-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
@@ -45,6 +45,6 @@ $$
 
 что после деления на $2Q$ даёт точное значение фазового угла $\varphi$.
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

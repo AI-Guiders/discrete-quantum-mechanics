@@ -1,10 +1,10 @@
 # Текстовое доказательство шага по ближайшему двухосевому ребру
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [05. Шаг эволюции строго по ближайшему двухосевому ребру](../claims/05-nearest-edge-step.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [05. Шаг эволюции строго по ближайшему двухосевому ребру](../claims/05-nearest-edge-step.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 В силу дискретности и неделимости элементарного объёма ([02b](../claims/02b-finite-cell-register.md "")) промежуточных дробных положений между узлами решётки не существует, а локальность причинного взаимодействия за один такт допускает передачу состояния только непосредственному соседу без перескока через узел.
 

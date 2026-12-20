@@ -1,9 +1,9 @@
 # 16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `37/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `37/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Бинарная занятость ячейки b(x) ∈ {0, 1}](../definitions/binary-occupancy.md)
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
@@ -14,7 +14,7 @@
 
 Инерция и масса покоя $m_{\mathrm{rest}}$ на микроуровне $\mathcal{M}$ не требуют отдельного скалярного поля Хиггса: они возникают как внутреннее запирание энергии локализованного топологического дефекта ([занятая ячейка $b = 1$](../definitions/binary-occupancy.md "")) за счёт многократных отражений (зигзага) фазового потока в упругой ячейке $K_P$, а наблюдаемый в $\mathcal{T}$ бозон Хиггса $m_H \approx 125{,}31\ \mathrm{ГэВ}$ является вторичным макрорезонансом на восьмой ступени иерархии ослабления $\alpha_{\mathrm{fs}}^8$.
 
-## Доказательство (`Text`): [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](../proofs/16-zigzag-mass-mechanism-text.md)
+## Proof (`Text`): [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](../proofs/16-zigzag-mass-mechanism-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
@@ -31,7 +31,7 @@
        $$
 4.  На масштабе электрослабого порога после $8$ битовых ступеней ослабления $\alpha_{\mathrm{fs}}^8$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md "")) макроскопическая пена даёт шкалу $v = r^{-1/2}\alpha_{\mathrm{fs}}^8 E_0$ и $m_H^{(\mathrm{bare})} = \kappa^2 v = v/2$, что на $\sim 6{,}89\times 10^{16}$ порядков слабее первичного кванта $E_0$.
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

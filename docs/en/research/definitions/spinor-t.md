@@ -1,13 +1,13 @@
 # Спинор (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Спинор](../entities/spinor.md)
-    - **Парный сорт (M):** [Спинор (сорт M)](spinor-m.md)
-    - **Wikidata / Справочники:** [спинор (`Q604907`)](https://www.wikidata.org/wiki/Q604907) · [MathWorld](https://mathworld.wolfram.com/Spinor.html) · [EoM](https://encyclopediaofmath.org/wiki/Spinor)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Спинор](../entities/spinor.md)
+    - **Paired sort (M):** [Спинор (сорт M)](spinor-m.md)
+    - **Wikidata / References:** [спинор (`Q604907`)](https://www.wikidata.org/wiki/Q604907) · [MathWorld](https://mathworld.wolfram.com/Spinor.html) · [EoM](https://encyclopediaofmath.org/wiki/Spinor)
 
-## Предпосылки
+## Prerequisites
 
 - [Спинор (сорт M)](spinor-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)

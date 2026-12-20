@@ -1,10 +1,10 @@
 # Вывод второго и третьего начал термодинамики из B_N, A_6 и порога 41
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [21e. Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/02-axioms/sec-thermo-micro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-thermo-micro.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [21e. Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/02-axioms/sec-thermo-micro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-thermo-micro.tex)
 
 1.  По [13](../claims/13-bijection-and-poincare-recurrence.md "") закон эволюции $g$ в сорте $\mathcal{M}$ является биекцией на конечном пространстве конфигураций, поэтому микроскопическая энтропия (логарифм числа различимых микросостояний) в $\mathcal{M}$ не убывает и не растёт при точном знании микросостояния. Однако при фазовом перемешивании $A_6$ ([11b](../claims/11b-a6-pauli-ceiling-mixing.md "")) упорядоченные начальные фазы распределяются по $512$ состояниям кольца $\mathbb{Z}_{512}$, а оператор макроизмерения $\mathcal{B}_N$ ([14](../claims/14-measurement-commutativity-bn.md "")) не инъективен и усредняет мелкомасштабные моды в конечной окрестности. Число микросостояний в $\mathcal{M}$, совместимых с наблюдаемым макросостоянием в $\mathcal{T}$, увеличивается, откуда в $\mathcal{T}$ выполняется второе начало:
    

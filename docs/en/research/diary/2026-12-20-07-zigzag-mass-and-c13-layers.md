@@ -1,10 +1,10 @@
 # 2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex) · [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
+    - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex) · [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
 
-## Предпосылки
+## Prerequisites
 
 - [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](../claims/16-zigzag-mass-mechanism.md)
 - [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](../claims/16b-floor1-dressing-radius-and-cloud.md)

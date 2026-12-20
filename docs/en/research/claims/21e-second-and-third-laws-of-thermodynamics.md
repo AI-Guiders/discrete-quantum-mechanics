@@ -1,9 +1,9 @@
 # 21e. Второе и третье начала термодинамики при обратимой микродинамике
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `65/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `65/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
@@ -21,7 +21,7 @@
        $$
 2.  **Третье начало термодинамики (теорема Нернста–Планка):** при стремлении температуры к нулю ($T \to 0$) все надпороговые возбуждения вымерзают ниже затвора дискретности $|\Phi_0| < 41$ ([11c](11c-a8-heisenberg-deadband-41.md "")), оставляя единственный осциллирующий вакуумный фон $\mu_{\mathrm{vac}} = 1$ ([04b](04b-vacuum-quantum-mu-vac.md ""), [09a](09a-a5-vacuum-floor.md "")), так что равновесная макроэнтропия стремится к конечному пределу, не зависящему от внешних параметров (в нормировке Планка $S_{\mathcal{T}} \to 0$).
 
-## Доказательство (`Text`): [Вывод второго и третьего начал термодинамики из B_N, A_6 и порога 41](../proofs/21e-second-and-third-laws-of-thermodynamics-text.md)
+## Proof (`Text`): [Вывод второго и третьего начал термодинамики из B_N, A_6 и порога 41](../proofs/21e-second-and-third-laws-of-thermodynamics-text.md)
 
 *Источник:* [`book/sources/chapters/02-axioms/sec-thermo-micro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-thermo-micro.tex)
 
@@ -32,6 +32,6 @@
        $$
 2.  При стремлении температуры к нулю ($T \to 0$) тепловые возбуждения с амплитудой выше затвора дискретности $|\Phi_0| \ge 41$ ([11c](../claims/11c-a8-heisenberg-deadband-41.md "")) релаксируют и исчезают, оставляя все узлы в подпороговой области $|\Phi_0| < 41$ с единственным невырожденным вакуумным полом $\mu_{\mathrm{vac}} = 1$ ([04b](../claims/04b-vacuum-quantum-mu-vac.md ""), [09a](../claims/09a-a5-vacuum-floor.md "")). Поскольку число доступных макросостояний перестаёт зависеть от внешних параметров, макроэнтропия $S_{\mathcal{T}}$ стремится к конечному пределу (третье начало Нернста–Планка).
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

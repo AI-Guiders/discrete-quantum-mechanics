@@ -1,9 +1,9 @@
 # 18a. Естественная система единиц от одной ступени действия A_0
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `46/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `46/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
 - [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
@@ -20,7 +20,7 @@ F_0 = \frac{\mathcal{A}_0}{dh \cdot dt}, \qquad
 m_{\arg} = \frac{2\,\mathcal{A}_0\,dt}{dh^2}.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство механической лестницы от ступени действия A_0](../proofs/18a-natural-units-ladder-text.md)
+## Proof (`Text`): [Текстовое доказательство механической лестницы от ступени действия A_0](../proofs/18a-natural-units-ladder-text.md)
 
 *Источник:* [`book/sources/chapters/00-descent/sec-coords-dh-dt.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-descent/sec-coords-dh-dt.tex)
 
@@ -37,7 +37,7 @@ $$
 
 В естественных безразмерных единицах автомата ($dh = dt = \mathcal{A}_0 = 1$) все механические кванты переноса сводятся к единице, а три базовые размерности $(\mathrm{L}, \mathrm{T}, \mathrm{M})$ классической механики возникают лишь как внешние проекции пары $(dh, dt)$ и масштаба $\mathcal{A}_0$.
 
-## Следствия
+## Dependents
 
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
 - [21a. Закон сохранения энергии](21a-conservation-of-energy.md)

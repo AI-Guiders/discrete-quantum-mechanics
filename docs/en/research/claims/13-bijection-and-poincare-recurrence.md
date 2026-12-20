@@ -1,10 +1,10 @@
 # 13. Сохранение информации, периодичность и возврат Пуанкаре
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `33/98` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [теорема Пуанкаре о возвращении (`Q226014`)](https://www.wikidata.org/wiki/Q226014)
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `33/98` · **Language:** `ru-RU`
+    - **Wikidata / References:** [теорема Пуанкаре о возвращении (`Q226014`)](https://www.wikidata.org/wiki/Q226014)
 
-## Предпосылки
+## Prerequisites
 
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Мировая линия (сорт M)](../definitions/world-line-m.md)
@@ -19,7 +19,7 @@
 2.  Каждая [мировая линия](../definitions/world-line-m.md "") $\Psi^t = g^t(\Psi^0)$ строго периодична с периодом $T(\Psi^0) \le |\mathcal{C}|$ (возврат Пуанкаре без тепловой смерти).
 3.  У произвольной биекции на конечном $\mathcal{C}$ нет универсальных аддитивных первых интегралов вида $\sum_x f(z(x))$ без дополнительной динамической структуры.
 
-## Доказательство (`Text`): [Текстовое доказательство сохранения информации и возврата Пуанкаре](../proofs/13-bijection-and-poincare-recurrence-text.md)
+## Proof (`Text`): [Текстовое доказательство сохранения информации и возврата Пуанкаре](../proofs/13-bijection-and-poincare-recurrence-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -33,7 +33,7 @@
        Таким образом, каждая орбита строго периодична с конечным периодом возврата $\le |\mathcal{C}|$, и необратимый распад («тепловая смерть») невозможен.
 3.  **Неэквивалентность биективности и суммарных интегралов (контрпример):** биекция конечного множества не обязана сохранять произвольный квадратичный функционал вида $\sum_x |z_x|^2$. Например, на кольце $\mathbb{Z}_{512}[i]$ отображение сдвига $z_x \mapsto z_x + 1$ во всех узлах имеет явный обратный $w_x \mapsto w_x - 1$ (биекция), но переводит конфигурацию $z \equiv 0$ с $\sum_x |z_x|^2 = 0$ в конфигурацию с $\sum_x |1|^2 = |\Lambda| > 0$.
 
-## Следствия
+## Dependents
 
 - [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -1,9 +1,9 @@
 # 22b. Ядерные магические оболочки и остров стабильности N = 184
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `67/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `67/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
@@ -23,11 +23,11 @@
        N_{\mathrm{island}} = 2\,N(^{238}\mathrm{U}) - 2\,(S_1 + S_2) = 2\,S_3(3) = 184.
        $$
 
-## Доказательство (`Machine`): [Формальная верификация ядерных оболочек и острова стабильности N = 184 в Lean 4](../proofs/22b-nuclear-magic-shells-and-island-184-lean4.md)
+## Proof (`Machine`): [Формальная верификация ядерных оболочек и острова стабильности N = 184 в Lean 4](../proofs/22b-nuclear-magic-shells-and-island-184-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean) · `superheavy_synthesis_recipes_and_uranium_shell_transfer_to_island_184`
 
-## Доказательство (`Text`): [Вывод ядерных магических чисел и острова стабильности N = 184](../proofs/22b-nuclear-magic-shells-and-island-184-text.md)
+## Proof (`Text`): [Вывод ядерных магических чисел и острова стабильности N = 184](../proofs/22b-nuclear-magic-shells-and-island-184-text.md)
 
 *Источник:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
@@ -50,7 +50,7 @@ $$
 N_{\mathrm{island}} = 2 \cdot 146 - 108 = 292 - 108 = 184 = 2\,S_3(3).
 $$
 
-## Следствия
+## Dependents
 
 - [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](24b-tetrapyrrole-biometal-selection.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)

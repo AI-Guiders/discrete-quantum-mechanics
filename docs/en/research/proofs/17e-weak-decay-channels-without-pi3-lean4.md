@@ -1,9 +1,9 @@
 # Машинная проверка знаменателей распадов (ParticleSpectrum.lean)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](../claims/17e-weak-decay-channels-without-pi3.md)
-    - **Вид доказательства:** `Machine`
-    - **Прувер / верификатор:** `Lean 4`
-    - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
-    - **Теорема:** `weak_decay_open_channels_and_gA`
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](../claims/17e-weak-decay-channels-without-pi3.md)
+    - **Proof kind:** `Machine`
+    - **Prover / verifier:** `Lean 4`
+    - **File:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
+    - **Theorem:** `weak_decay_open_channels_and_gA`

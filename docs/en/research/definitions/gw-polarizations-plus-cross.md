@@ -1,9 +1,9 @@
 # Поляризационный базис гравитационной волны (e^+, e^×)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `gravity` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Definition` (`Definition`) · **Domain:** `gravity` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](../claims/20a-gravity-elastic-regge-einstein.md)
 
@@ -26,7 +26,7 @@ $$
 A = A_{11}\,e^+ + A_{12}\,e^\times = \begin{pmatrix} A_{11} & A_{12} & 0 \\ A_{12} & -A_{11} & 0 \\ 0 & 0 & 0 \end{pmatrix}.
 $$
 
-## Следствия
+## Dependents
 
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
 - [Задача: ядро матрицы связей гравитационной волны Ma = 0](../problems/gw-kernel-matrix-m.md)

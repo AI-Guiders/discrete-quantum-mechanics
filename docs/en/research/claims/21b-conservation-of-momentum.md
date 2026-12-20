@@ -1,9 +1,9 @@
 # 21b. Закон сохранения импульса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `59/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `59/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [08b. Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
@@ -26,7 +26,7 @@
        \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
        $$
 
-## Доказательство (`Text`): [Вывод закона сохранения импульса из трансляционной инвариантности FCC](../proofs/21b-conservation-of-momentum-text.md)
+## Proof (`Text`): [Вывод закона сохранения импульса из трансляционной инвариантности FCC](../proofs/21b-conservation-of-momentum-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
@@ -48,7 +48,7 @@ $$
 \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
 $$
 
-## Следствия
+## Dependents
 
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
 - [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)

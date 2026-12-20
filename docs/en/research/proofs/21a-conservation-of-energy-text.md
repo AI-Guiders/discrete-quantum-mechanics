@@ -1,10 +1,10 @@
 # Вывод закона сохранения энергии из шага Верле и квантовой лестницы
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [21a. Закон сохранения энергии](../claims/21a-conservation-of-energy.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [21a. Закон сохранения энергии](../claims/21a-conservation-of-energy.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 По [10](../claims/10-symplectic-verlet-a13.md "") локальная эволюция без внешней памяти имеет вид двухшаговой схемы Верле на $\mathbb{Z}_{512}$ с постоянным тактом $\Delta t$ ([18a](../claims/18a-natural-units-ladder.md "")). Для линейной колебательной моды с упругой возвращающей силой $\Phi_t = -\omega^2 q_t$ закон шага $q_{t+1} - 2q_t + q_{t-1} = -\omega^2 q_t$ обладает точным дискретным инвариантом (модифицированным гамильтонианом):
 

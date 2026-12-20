@@ -1,9 +1,9 @@
 # 20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `54/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
@@ -19,7 +19,7 @@ $$
 \operatorname{Tr}\bigl(h^{\mathrm{wave}}\bigr) = 6\,\frac{\delta\rho}{\rho_{\mathrm{vac}}} = 0.
 $$
 
-## Доказательство (`Text`): [Доказательство запрета объёмного сжатия и условия Tr(h^wave) = 0](../proofs/20-incompressible-traceless-wave-lemma-text.md)
+## Proof (`Text`): [Доказательство запрета объёмного сжатия и условия Tr(h^wave) = 0](../proofs/20-incompressible-traceless-wave-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -36,7 +36,7 @@ $$
    -  Одновременно предельная мантисса $K_P = 64$ ($A_7$, [11a](../claims/11a-a7-density-ceiling.md "")) задаёт конечную жёсткость среды: любое ненулевое объёмное сжатие $\bar{\varepsilon} \ne 0$ порождает локальную плотность энергии упругого сжатия $\propto K_P^2\,\bar{\varepsilon}^2$ и восстанавливающую продольную силу давления (т.е. либо продольную моду, либо массивную щель, не лежащую на безмассовом световом конусе $\omega = c k$).
    -  Для свободного безмассового волнового фронта в пустом океане плотность обязана оставаться на равновесном фоне ($\bar{\varepsilon} = \delta\rho/\rho_{\mathrm{vac}} = 0$), откуда немедленно следует $\operatorname{Tr}(h^{\mathrm{wave}}) = 6\bar{\varepsilon} = 0$.
 
-## Следствия
+## Dependents
 
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

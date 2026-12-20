@@ -1,9 +1,9 @@
 # 23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `73/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `73/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
 - [17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](17c-baryon-clique-k3-and-ckm.md)
@@ -18,11 +18,11 @@ $$
 \eta_B = \bar\eta \cdot \frac{d_{\mathrm{out}}(E)}{|\triangle|}\,\alpha_{\mathrm{fs}}^4 = \frac{m \cdot d_{\mathrm{out}}(E)}{2\,N_\varphi\,|\triangle|}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \approx 6{,}135 \times 10^{-10}.
 $$
 
-## Доказательство (`Machine`): [Формальная верификация барион-фотонного отношения в Lean 4](../proofs/23c-baryon-asymmetry-eta-b-lean4.md)
+## Proof (`Machine`): [Формальная верификация барион-фотонного отношения в Lean 4](../proofs/23c-baryon-asymmetry-eta-b-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `sm_and_cosmology_closed_rational_operators`
 
-## Доказательство (`Text`): [Вывод барион-фотонного отношения eta_B = (45/208) alpha_fs^4](../proofs/23c-baryon-asymmetry-eta-b-text.md)
+## Proof (`Text`): [Вывод барион-фотонного отношения eta_B = (45/208) alpha_fs^4](../proofs/23c-baryon-asymmetry-eta-b-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -36,6 +36,6 @@ $$
 \eta_B = \frac{9}{26} \cdot \frac{5}{8}\,\alpha_{\mathrm{fs}}^4 = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4 \approx 6{,}135 \times 10^{-10} \quad (\text{Planck 2018: } 6{,}12 \times 10^{-10}).
 $$
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

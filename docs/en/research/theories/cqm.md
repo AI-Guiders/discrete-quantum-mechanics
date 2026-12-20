@@ -1,9 +1,9 @@
 # Continuous Quantum Mechanics (CQM): эффективная предельная теория
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Theory` (`Theory`) · **Домен:** `model-theory` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Theory` (`Theory`) · **Domain:** `model-theory` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)
 - [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)

@@ -1,9 +1,9 @@
 # Задача: ядро матрицы связей гравитационной волны Ma = 0
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `gravity` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `gravity` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Поляризационный базис гравитационной волны (e^+, e^×)](../definitions/gw-polarizations-plus-cross.md)
 
@@ -30,7 +30,7 @@ $$
 
 Найти $\operatorname{rank} M$, размерность ядра $\dim\ker M$ и параметризацию общего решения в свободных координатах $(A_{11}, A_{12})$.
 
-## Решение (`Text`): [Блочное решение системы Ma = 0 и параметризация ядра](../solutions/gw-kernel-matrix-m-text.md)
+## Solution (`Text`): [Блочное решение системы Ma = 0 и параметризация ядра](../solutions/gw-kernel-matrix-m-text.md)
 
 Разобьём матрицу $M = \begin{pmatrix} T & K \end{pmatrix}$ и вектор $a = \begin{pmatrix} a_{\mathrm{dep}} \\ a_{\mathrm{free}} \end{pmatrix}$ на блоки для зависимых координат $a_{\mathrm{dep}} = (A_{13}, A_{23}, A_{33}, A_{22})^T$ и свободных координат $a_{\mathrm{free}} = (A_{11}, A_{12})^T$:
 

@@ -1,10 +1,10 @@
 # Доказательство порога дискретности 41 и мёртвой зоны Гейзенберга A8
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Происхождение числа $533$ и порога $41$:** в $d = 3$ полный однотактовый бюджет складывается из мощности фазового кольца $N_{\mathrm{ring}} = 512$ ([04a](../claims/04a-z512-phase-ring.md "")), числа узлов локального ядра $N_\varphi(3) = 1 + 12 = 13$ ([определение $O_2(3)$](../definitions/cuboctahedron-o2-3.md "")) и числа октантов плотного заполнения $2^3 = 8$:
    

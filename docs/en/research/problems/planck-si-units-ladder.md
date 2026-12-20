@@ -1,9 +1,9 @@
 # Задача: размерная лестница квантов от действия A_0 и планковская сшивка
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](../claims/07b-cuboctahedron-spheres-and-surface.md)
 
@@ -17,7 +17,7 @@ $$
 
 Выразить такт времени $dt$, тактовую скорость $c_0$, кванты импульса $p_0$, энергии $E_0$, силы $F_0$ и инерциальной массы $m_{\arg} = E_0 / c^2$ через планковские единицы $(t_P, E_P, m_P, c)$.
 
-## Решение (`Text`): [Вычисление механической лестницы и планковских множителей kappa](../solutions/planck-si-units-ladder-text.md)
+## Solution (`Text`): [Вычисление механической лестницы и планковских множителей kappa](../solutions/planck-si-units-ladder-text.md)
 
 Из $c = \kappa\,c_0$ и $c_0 = \ell_P / dt$ с учётом $t_P = \ell_P / c$ находим такт времени и тактовую скорость:
 

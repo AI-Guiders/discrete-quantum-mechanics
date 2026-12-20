@@ -1,9 +1,9 @@
 # Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `94/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `94/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
 
@@ -28,11 +28,11 @@ $$
 
 3.  Прямой дрейф $D_L$ и двойственный верхний дефект $E_L$ удовлетворяют закону сохранения $D_L + E_L \equiv (U_L - Q_L)q_0$ и $(U_L - P_L)D_L = (P_L - Q_L)E_L$.
 
-## Доказательство (`Machine`): [Формальное доказательство вилки дрейфа многовинтового каскада в Lean 4](../proofs/29a-multiscrew-monoid-and-extremal-drift-envelope-lean4.md)
+## Proof (`Machine`): [Формальное доказательство вилки дрейфа многовинтового каскада в Lean 4](../proofs/29a-multiscrew-monoid-and-extremal-drift-envelope-lean4.md)
 
 *Lean 4:* [`lean/Constructive/CollatzGearMonoid.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean) · `thm31_collatz_binary_gear_word_extremal_drift_envelope_and_cycle_squeeze`
 
-## Доказательство (`Text`): [Доказательство моноида многовинтовых каскадов и вилки дрейфа](../proofs/29a-multiscrew-monoid-and-extremal-drift-envelope-text.md)
+## Proof (`Text`): [Доказательство моноида многовинтовых каскадов и вилки дрейфа](../proofs/29a-multiscrew-monoid-and-extremal-drift-envelope-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch05.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch05.tex)
 
@@ -46,7 +46,7 @@ $$
 
 Подстановка коммутатора $M_{\mathrm{odd}}M_{\mathrm{even}} - M_{\mathrm{even}}M_{\mathrm{odd}} = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ между матрицами левого и правого подслов $w_1, w_2$ даёт в правом верхнем углу произведение $P_{\mathrm{tot}}(L(w_1)) \cdot 1 \cdot Q_{\mathrm{tot}}(L(w_2)) \ge 1$, откуда экстремальные значения вилки достигаются при сортировке всех чётных и нечётных ступеней к концам слова.
 
-## Следствия
+## Dependents
 
 - [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

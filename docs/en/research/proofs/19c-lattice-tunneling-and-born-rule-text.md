@@ -1,10 +1,10 @@
 # Вывод решёточного туннелирования и порогового правила Борна
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 Внутри потенциального барьера $V > E$ аналитическое продолжение волнового числа $k = i\kappa_{\mathrm{tun}}$ переводит решёточное уравнение дисперсии в уравнение для множителя затухания на одном шаге $\tau := e^{-\kappa_{\mathrm{tun}} h_L} \in (0, 1)$:
 

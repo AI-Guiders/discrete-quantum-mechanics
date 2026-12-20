@@ -1,9 +1,9 @@
 # 04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `7/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04d. Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md)
 
@@ -16,11 +16,11 @@ $$
 N_{\mathrm{ring}} = 512.
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4](../proofs/04a-z512-phase-ring-lean4.md)
+## Proof (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4](../proofs/04a-z512-phase-ring-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants`
 
-## Доказательство (`Text`): [Текстовое доказательство мощности фазовой группы N_ring = 512](../proofs/04a-z512-phase-ring-text.md)
+## Proof (`Text`): [Текстовое доказательство мощности фазовой группы N_ring = 512](../proofs/04a-z512-phase-ring-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
@@ -34,7 +34,7 @@ $$
 
 Локальная эволюция использует только аддитивные сдвиги по модулю $512$ (структуру циклической группы $\mathbb{Z}/512\mathbb{Z}$), без введения кольцевого умножения на самом регистре.
 
-## Следствия
+## Dependents
 
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)

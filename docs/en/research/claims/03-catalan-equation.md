@@ -1,10 +1,10 @@
 # 03. Физическое происхождение уравнения Каталана и единственность d = 3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `5/98` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Гипотеза Каталана (`Q174955`)](https://www.wikidata.org/wiki/Q174955) · [MathWorld](https://mathworld.wolfram.com/CatalansConjecture.html)
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/98` · **Language:** `ru-RU`
+    - **Wikidata / References:** [Гипотеза Каталана (`Q174955`)](https://www.wikidata.org/wiki/Q174955) · [MathWorld](https://mathworld.wolfram.com/CatalansConjecture.html)
 
-## Предпосылки
+## Prerequisites
 
 - [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
 
@@ -20,9 +20,9 @@ $$
 
 единственным натуральным решением которого является $d = 3$.
 
-## Доказательство (`External`): [Теорема Михайлеску (бывшая гипотеза Каталана)](../proofs/03-catalan-equation-external.md)
+## Proof (`External`): [Теорема Михайлеску (бывшая гипотеза Каталана)](../proofs/03-catalan-equation-external.md)
 
-*Публикация:* Mihăilescu, P. (2004). Primary Cyclotomic Units and a Proof of Catalan's Conjecture. J. Reine Angew. Math. (Crelle), 572, 167–195. ([источник](https://mathworld.wolfram.com/CatalansConjecture.html))
+*Citation:* Mihăilescu, P. (2004). Primary Cyclotomic Units and a Proof of Catalan's Conjecture. J. Reine Angew. Math. (Crelle), 572, 167–195. ([source](https://mathworld.wolfram.com/CatalansConjecture.html))
 
 **Формулировка (теорема Михайлеску, 2002):** уравнение в натуральных числах
 
@@ -37,15 +37,15 @@ $$
 
 В частности, для $1 + 2^d = d^2$ это гарантирует, что $d = 3$ остаётся единственным решением даже при отказе от фиксации показателей $(p, q) = (2, d)$ в классе всех совершенных степеней.
 
-## Доказательство (`Machine`): [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](../proofs/03-catalan-equation-lean4.md)
+## Proof (`Machine`): [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](../proofs/03-catalan-equation-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `catalan_lock_iff_d3, eq_three_of_catalan_lock`
 
-## Доказательство (`Machine`): [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](../proofs/03-catalan-equation-mathlib.md)
+## Proof (`Machine`): [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](../proofs/03-catalan-equation-mathlib.md)
 
 *Lean 4 (Mathlib):* [`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MathlibBridge/MathlibBridge/CatalanBridge.lean) · `catalan_pow_eq_iff, catalanLock_iff_three`
 
-## Доказательство (`Text`): [Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3](../proofs/03-catalan-equation-text.md)
+## Proof (`Text`): [Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3](../proofs/03-catalan-equation-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
@@ -75,7 +75,7 @@ $$
 
 Таким образом, $d = 3$ — единственное натуральное решение уравнения $1 + 2^d = d^2$.
 
-## Следствия
+## Dependents
 
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
 - [04d. Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md)

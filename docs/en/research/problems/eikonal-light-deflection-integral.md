@@ -1,11 +1,11 @@
 # Задача: эйкональный интеграл гравитационного отклонения света
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
 
 В слабой изотропной метрике $\mathrm{d}s^2 = -(1 + h_{00})c^2\mathrm{d}t^2 + (1 + h_{rr})\mathrm{d}\mathbf{x}^2$ с $h_{00} = -2GM/(c^2 r)$ и $h_{rr} = 2\gamma_{\mathrm{PPN}}\,GM/(c^2 r)$ найти эффективный показатель преломления $n(r)$ и вычислить полный угол отклонения луча света на прицельном параметре $b \gg GM/c^2$.
 
-## Решение (`Text`): [Вычисление эйконального интеграла отклонения света](../solutions/eikonal-light-deflection-integral-text.md)
+## Solution (`Text`): [Вычисление эйконального интеграла отклонения света](../solutions/eikonal-light-deflection-integral-text.md)
 
 Из условия нулевого интервала $\mathrm{d}s^2 = 0$ скорость координатного луча равна $c / n(r)$, где в первом порядке по $GM/(c^2 r)$:
 

@@ -1,9 +1,9 @@
 # Решение уравнения затухания и асимптотики туннелирования
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: множитель затухания на решётке и асимптотики туннелирования](../problems/lattice-tunneling-asymptotics.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: множитель затухания на решётке и асимптотики туннелирования](../problems/lattice-tunneling-asymptotics.md)
+    - **Solution kind:** `Text`
 
 Умножая уравнение на $2\tau$, получаем квадратное уравнение:
 

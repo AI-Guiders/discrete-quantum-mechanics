@@ -1,10 +1,10 @@
 # 2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
-## Предпосылки
+## Prerequisites
 
 - [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)

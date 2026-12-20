@@ -1,9 +1,9 @@
 # 19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `50/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `50/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
@@ -18,7 +18,7 @@ $$
 \sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O\!\left(\frac{\chi}{\lambda}\right).
 $$
 
-## Доказательство (`Text`): [Вывод оценки квантового давления Бома на гладкой модуляции](../proofs/19-bohm-pressure-lemma-text.md)
+## Proof (`Text`): [Вывод оценки квантового давления Бома на гладкой модуляции](../proofs/19-bohm-pressure-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
@@ -44,7 +44,7 @@ $$
    
        а дифференцирование по $x$ (выносящее множитель $k = 2\pi/\lambda$) даёт $\sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O(\chi/\lambda)$.
 
-## Следствия
+## Dependents
 
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
 - [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)

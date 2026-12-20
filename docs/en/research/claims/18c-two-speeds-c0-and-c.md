@@ -1,9 +1,9 @@
 # 18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `48/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
 - [Тактовая скорость звена c_0 (сорт M)](../definitions/speed-of-light-m.md)
@@ -25,22 +25,22 @@
        причём $\kappa$ определяется геометрией $O_2(3)$, а не является свободным параметром;
 2.  неравенство $c_0 > c$ **не** порождает в $\mathcal{T}$ состояний со сверхсветовой групповой скоростью $v > c$, так как наблюдатель в $\mathcal{T}$ не имеет прямого кинематического доступа к отдельному тактовому звену в $\mathcal{M}$.
 
-## Доказательство (`Computational`): [CE-M-00 / CE-M-01: две скорости (c_0 = sqrt(2) c) и макросветовой конус](../proofs/18c-two-speeds-c0-and-c-experimental.md)
+## Proof (`Computational`): [CE-M-00 / CE-M-01: две скорости (c_0 = sqrt(2) c) и макросветовой конус](../proofs/18c-two-speeds-c0-and-c-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
-*Критерий фальсификации:* Обнаружение сверхсветовой групповой сигнализации v > c в макронаблюдаемых сорта T после осреднения B_N либо отклонение c_0 / c от sqrt(2) при сшивке с СИ.
+*Falsification:* Обнаружение сверхсветовой групповой сигнализации v > c в макронаблюдаемых сорта T после осреднения B_N либо отклонение c_0 / c от sqrt(2) при сшивке с СИ.
 
-*Параметры:* параметры `suites: Kappa_bottom_up, t_macro; B_N (N >= 1)`
+*Parameters:* parameters `suites: Kappa_bottom_up, t_macro; B_N (N >= 1)`
 
 1.  **CE-M-00 (`Kappa_bottom_up`):** независимая сшивка такта $dt = t_P / \sqrt{2}$ и шага $dh = \ell_P$ воспроизводит скорость света $c = \kappa\,c_0 = c_0 / \sqrt{2}$ без кругового ввода констант СИ.
 2.  **CE-M-01 (suite `t_macro`):** прогон волновых пакетов в 3D-автомате после пространственного осреднения $\mathcal{B}_N$ ($N \ge 1$) подтверждает изотропный фронт со скоростью $c$ без превышения светового конуса.
 
-## Доказательство (`Machine`): [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](../proofs/18c-two-speeds-c0-and-c-lean4.md)
+## Proof (`Machine`): [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](../proofs/18c-two-speeds-c0-and-c-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/UnifiedOperators.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/UnifiedOperators.lean) · `quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound`
 
-## Доказательство (`Text`): [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](../proofs/18c-two-speeds-c0-and-c-text.md)
+## Proof (`Text`): [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](../proofs/18c-two-speeds-c0-and-c-text.md)
 
 *Источник:* [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
 
@@ -51,7 +51,7 @@
        $$
 2.  **Запрет сверхсветового доступа к $c_0$ из $\mathcal{T}$:** любой макроскопический прибор в сорте $\mathcal{T}$ извлекает наблюдаемые через линейный оператор осреднения $\mathcal{B}_N$ ([14](../claims/14-measurement-commutativity-bn.md "")) на пространственных масштабах $N \gg 1$. Поскольку $\mathcal{B}_N$ усредняет по всем $12$ направлениям на каждом шаге и в силу каузальности $A_1$ ([08a](../claims/08a-a1-causality.md "")) ни одно изотропное возмущение не может выходить за вписанную сферу радиуса $c\,\Delta t$, групповая скорость переноса сигнала в $\mathcal{T}$ ограничена сверху величиной $c$: замена $c \mapsto c_0$ не входит в допустимые проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
 
-## Следствия
+## Dependents
 
 - [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)
 - [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)

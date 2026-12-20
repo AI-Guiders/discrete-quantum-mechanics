@@ -1,9 +1,9 @@
 # 22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `68/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `68/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](15a-coulomb-force-channels-m97.md)
@@ -20,11 +20,11 @@ $$
 N = A - Z = 197 - 79 = 118 = Q_\square - Z(\mathrm{Ne}).
 $$
 
-## Доказательство (`Machine`): [Формальная верификация тождеств Безу для 197_79 Au_118 в Lean 4](../proofs/22c-gold-197-bezout-lock-lean4.md)
+## Proof (`Machine`): [Формальная верификация тождеств Безу для 197_79 Au_118 в Lean 4](../proofs/22c-gold-197-bezout-lock-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `laplace_demon_impossibility_and_geometric_maxwell_demon_operator`
 
-## Доказательство (`Text`): [Проверка тождеств Безу для золота 197_79 Au_118 на Z_512](../proofs/22c-gold-197-bezout-lock-text.md)
+## Proof (`Text`): [Проверка тождеств Безу для золота 197_79 Au_118 на Z_512](../proofs/22c-gold-197-bezout-lock-text.md)
 
 *Источник:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
@@ -42,6 +42,6 @@ $$
 
 Разность массового числа $A = 197$ и заряда $Z = 79$ даёт число нейтронов $N = 197 - 79 = 118 = 128 - 10 = Q_\square - Z(\mathrm{Ne})$.
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

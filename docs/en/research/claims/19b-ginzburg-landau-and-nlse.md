@@ -1,9 +1,9 @@
 # 19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `51/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `51/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](11d-a14-u1-cpt-symmetry.md)
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md)
@@ -21,7 +21,7 @@
        $$
 2.  необратимость крупномасштабного осреднения $\mathcal{B}_N$ добавляет в макроскопическое уравнение диссипативный член $\nu_{\mathrm{CA}}\nabla^2\Phi$ без введения диссипации в обратимый закон $g$ сорта $\mathcal{M}$.
 
-## Доказательство (`Text`): [Вывод функционала Гинзбурга–Ландау и НУШ с диссипацией осреднения](../proofs/19b-ginzburg-landau-and-nlse-text.md)
+## Proof (`Text`): [Вывод функционала Гинзбурга–Ландау и НУШ с диссипацией осреднения](../proofs/19b-ginzburg-landau-and-nlse-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
@@ -39,7 +39,7 @@
        Подстановка в динамическое уравнение $i\hbar\,\partial_t\Phi = \delta\mathcal{F}_{\mathrm{GL}}/\delta\Phi^*$ даёт консервативное нелинейное уравнение Шрёдингера.
 3.  **Диссипация осреднения $\nu_{\mathrm{CA}}\nabla^2\Phi$:** поскольку оператор макроизмерения $\mathcal{B}_N$ ([14](../claims/14-measurement-commutativity-bn.md "")) отбрасывает мелкомасштабные моды (не инъективен на $\mathcal{T}$), учёт крупномасштабного огрубления добавляет к проекции в $\mathcal{T}$ эффективную кинематическую вязкость $\nu_{\mathrm{CA}}\nabla^2\Phi$ при сохранении строгой биективности закона $g$ в $\mathcal{M}$.
 
-## Следствия
+## Dependents
 
 - [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)

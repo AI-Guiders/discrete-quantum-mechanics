@@ -1,10 +1,10 @@
 # Текстовое доказательство макроизотропии дискретного лапласиана A12
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [12d. Теорема A12: макроизотропия дискретного лапласиана](../claims/12d-a12-macro-isotropy.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [12d. Теорема A12: макроизотропия дискретного лапласиана](../claims/12d-a12-macro-isotropy.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Разложение Тейлора на оболочке $O_2(3)$:** пусть $\{\hat e\}_{e \in O_2(3)}$ — $12$ единичных направлений кубооктаэдра $O_2(3) = \{(\pm 1, \pm 1, 0), (\pm 1, 0, \pm 1), (0, \pm 1, \pm 1)\} / \sqrt{2}$ с шагом решётки $h_L$. Для гладкой функции $f$ в окрестности узла $x$:
    

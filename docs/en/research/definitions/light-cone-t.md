@@ -1,13 +1,13 @@
 # Световой конус (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Световой конус](../entities/light-cone.md)
-    - **Парный сорт (M):** [Световой конус (сорт M)](light-cone-m.md)
-    - **Wikidata / Справочники:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](<https://ncatlab.org/nlab/show/light cone>)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Световой конус](../entities/light-cone.md)
+    - **Paired sort (M):** [Световой конус (сорт M)](light-cone-m.md)
+    - **Wikidata / References:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](<https://ncatlab.org/nlab/show/light cone>)
 
-## Предпосылки
+## Prerequisites
 
 - [Световой конус (сорт M)](light-cone-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)
@@ -26,6 +26,6 @@ $$
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Световой конус (сорт $\mathcal{M}$)](light-cone-m.md "") при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
 
-## Следствия
+## Dependents
 
 - [Мировая линия (сорт T)](world-line-t.md)

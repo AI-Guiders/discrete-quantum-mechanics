@@ -1,10 +1,10 @@
 # Вывод барион-фотонного отношения eta_B = (45/208) alpha_fs^4
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 По [17c](../claims/17c-baryon-clique-k3-and-ckm.md "") мнимая (CP-нарушающая) координата вершины треугольника унитарности CKM равна $\bar\eta = \frac{m}{2N_\varphi} = \frac{9}{26}$.
 

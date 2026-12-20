@@ -1,10 +1,10 @@
 # Доказательство моноида многовинтовых каскадов и вилки дрейфа
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](../claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book5-mathematics/ru/ch05.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch05.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](../claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book5-mathematics/ru/ch05.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch05.tex)
 
 Гомоморфизм $(P_{\mathrm{tot}}, Q_{\mathrm{tot}}, D_{\mathrm{tot}})$ следует из умножения верхнетреугольных матриц:
 

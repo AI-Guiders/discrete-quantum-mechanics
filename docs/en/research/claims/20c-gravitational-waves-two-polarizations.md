@@ -1,9 +1,9 @@
 # 20c. Две поперечные поляризации гравитационных волн (+, x)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `62/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `62/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Поляризационный базис гравитационной волны (e^+, e^×)](../definitions/gw-polarizations-plus-cross.md)
 - [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](20f-symmetric-strain-tensor-dof-lemma.md)
@@ -19,7 +19,7 @@ $$
 N_{\mathrm{GW}} = |\square| - d - 1 = 6 - 3 - 1 = 2.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство двух поляризаций гравитационных волн](../proofs/20c-gravitational-waves-two-polarizations-text.md)
+## Proof (`Text`): [Текстовое доказательство двух поляризаций гравитационных волн](../proofs/20c-gravitational-waves-two-polarizations-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -65,7 +65,7 @@ $$
 A = A_{11}\,e^+ + A_{12}\,e^\times.
 $$
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Гравитация Редже, две поляризации (+, x) и гало 16/3 без тёмной материи](../diary/2026-12-20-10-gravity-gw-polarizations-and-halo.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

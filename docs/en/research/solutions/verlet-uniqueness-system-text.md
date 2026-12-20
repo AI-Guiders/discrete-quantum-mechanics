@@ -1,9 +1,9 @@
 # Вывод (alpha, beta) = (2, -1) и инволютивной обратимости шага Верле
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг](../problems/verlet-uniqueness-system.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг](../problems/verlet-uniqueness-system.md)
+    - **Solution kind:** `Text`
 
 Подстановка сдвинутых координат $(q + c,\; p + c)$ в первое уравнение даёт:
 

@@ -1,9 +1,9 @@
 # Матричный комплекс когомологий де Рама и обращение нильпотентных матриц
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `87/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `87/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
 
@@ -16,11 +16,11 @@ D_2 D_1 = 0, \qquad
 (I_n + N_{\mathrm{nil}})^{-1} = I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \quad (N_{\mathrm{nil}}^3 = 0).
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство комплекса де Рама в Lean 4](../proofs/26g-de-rham-cohomology-and-nilpotent-inversion-lean4.md)
+## Proof (`Machine`): [Формальное доказательство комплекса де Рама в Lean 4](../proofs/26g-de-rham-cohomology-and-nilpotent-inversion-lean4.md)
 
 *Lean 4:* [`lean/Constructive/LogicCohomology.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/LogicCohomology.lean) · `thm5_constructive_de_rham_cohomology_nilpotent_algebra_and_banach_tarski_free_measure`
 
-## Доказательство (`Text`): [Доказательство комплекса де Рама и обращения нильпотентных матриц](../proofs/26g-de-rham-cohomology-and-nilpotent-inversion-text.md)
+## Proof (`Text`): [Доказательство комплекса де Рама и обращения нильпотентных матриц](../proofs/26g-de-rham-cohomology-and-nilpotent-inversion-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
@@ -31,6 +31,6 @@ $$
 (I_n + N_{\mathrm{nil}})(I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2) = I_n + N_{\mathrm{nil}}^3 = I_n.
 $$
 
-## Следствия
+## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

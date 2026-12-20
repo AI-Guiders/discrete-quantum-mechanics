@@ -1,7 +1,7 @@
 # Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 Рассмотрим линейный двухтактовый закон эволюции на фазовом торе $\mathbb{Z}_{512}^2$:
 
@@ -20,7 +20,7 @@ $$
 
 Найти единственную пару коэффициентов $(\alpha, \beta)$ и явную формулу обратного отображения $(q', p') \mapsto (q, p)$.
 
-## Решение (`Text`): [Вывод (alpha, beta) = (2, -1) и инволютивной обратимости шага Верле](../solutions/verlet-uniqueness-system-text.md)
+## Solution (`Text`): [Вывод (alpha, beta) = (2, -1) и инволютивной обратимости шага Верле](../solutions/verlet-uniqueness-system-text.md)
 
 Подстановка сдвинутых координат $(q + c,\; p + c)$ в первое уравнение даёт:
 

@@ -1,12 +1,12 @@
 # Спинор (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Спинор](../entities/spinor.md)
-    - **Парный сорт (T):** [Спинор (сорт T)](spinor-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Спинор](../entities/spinor.md)
+    - **Paired sort (T):** [Спинор (сорт T)](spinor-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)
 
@@ -23,7 +23,7 @@ $$
 
 Проекция в сорт макроприбора: [Спинор (сорт $\mathcal{T}$)](spinor-t.md "").
 
-## Следствия
+## Dependents
 
 - [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](../claims/09c-a4-spinor-coherence.md)
 - [16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](../claims/16a-floor0-energy-ladder-ne.md)

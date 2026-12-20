@@ -1,9 +1,9 @@
 # 12b. Теорема A11: топологическая устойчивость вихрей
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `27/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `27/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
@@ -12,11 +12,11 @@
 
 Вихревые трубки с ненулевым числом намотки $n_f \in \mathbb{Z}$ топологически устойчивы и не могут «размазываться» непрерывной деформацией ($A_{11}$).
 
-## Доказательство (`Machine`): [Машинное доказательство A11 (HolonomyMaxwell.lean)](../proofs/12b-a11-vortex-stability-lean4.md)
+## Proof (`Machine`): [Машинное доказательство A11 (HolonomyMaxwell.lean)](../proofs/12b-a11-vortex-stability-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `shared_edge_charge_conservation`
 
-## Доказательство (`Text`): [Текстовое доказательство топологической устойчивости вихрей A11](../proofs/12b-a11-vortex-stability-text.md)
+## Proof (`Text`): [Текстовое доказательство топологической устойчивости вихрей A11](../proofs/12b-a11-vortex-stability-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -36,7 +36,7 @@
        Суммируя это равенство по произвольному связному $3$-комплексу $\Omega$, получаем баланс потока на его границе $\partial\Omega$: вихревая трубка ($n_f \ne 0$) не может оборваться внутри решётки — она либо замыкается в петлю, либо выходит на границу $\partial\Omega$.
 3.  **Дискретный перенос при скачке ветви:** изменение $n_f$ возможно только при пересечении фазой разреза $\pm 256$ на некотором ребре $e$, когда $k_e \mapsto k_e \pm 1$. Это одновременно меняет $n_f$ на $\mp 1$ на всех плакетах звезды ребра $e$, сдвигая или пересоединяя вихревую трубку целиком с сохранением суммарного топологического инварианта.
 
-## Следствия
+## Dependents
 
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
 - [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)

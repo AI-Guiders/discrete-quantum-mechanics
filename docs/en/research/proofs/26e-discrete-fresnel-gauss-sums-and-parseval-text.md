@@ -1,10 +1,10 @@
 # Доказательство квадратичной суммы Гаусса и интегралов Френеля
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](../claims/26e-discrete-fresnel-gauss-sums-and-parseval.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](../claims/26e-discrete-fresnel-gauss-sums-and-parseval.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
 Раскрытие квадрата нечётного кратного даёт тождество:
 

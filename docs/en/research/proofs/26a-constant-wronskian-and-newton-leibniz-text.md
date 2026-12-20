@@ -1,10 +1,10 @@
 # Доказательство постоянства разностного вронскиана на Z_4Q
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
 Внутри первого квадранта ($0 \le m < Q$) вектор $\mathbf{u}_Q(m) = (Q - m, m)^{\mathsf{T}}$ и его сдвиг $\mathbf{u}_Q(m+1) = (Q - m - 1, m + 1)^{\mathsf{T}}$ дают определитель:
 

@@ -1,9 +1,9 @@
 # 09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `18/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `18/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
@@ -12,11 +12,11 @@
 
 Действие одного $9$-битного слова $\Phi \in \mathbb{Z}_{512}$ на полярное состояние ячейки сохраняет квадратичную норму $\mu_0'^2 + \mu_1'^2 = \mu_0^2 + \mu_1^2$ ($A_3$).
 
-## Доказательство (`Machine`): [Машинное доказательство A3 и A4 в Lean 4 (PolarVerletParabola.lean)](../proofs/09b-a3-unitarity-lean4.md)
+## Proof (`Machine`): [Машинное доказательство A3 и A4 в Lean 4 (PolarVerletParabola.lean)](../proofs/09b-a3-unitarity-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a3_unitarity_from_single_9bit_word`
 
-## Доказательство (`Text`): [Текстовое доказательство дискретной унитарности A3](../proofs/09b-a3-unitarity-text.md)
+## Proof (`Text`): [Текстовое доказательство дискретной унитарности A3](../proofs/09b-a3-unitarity-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -30,7 +30,7 @@ $$
 \mu_0'^2 + \mu_1'^2 = \mu_0^2 + \mu_1^2.
 $$
 
-## Следствия
+## Dependents
 
 - [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](09c-a4-spinor-coherence.md)
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)

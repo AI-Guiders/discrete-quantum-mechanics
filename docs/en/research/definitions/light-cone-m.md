@@ -1,12 +1,12 @@
 # Световой конус (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Световой конус](../entities/light-cone.md)
-    - **Парный сорт (T):** [Световой конус (сорт T)](light-cone-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Световой конус](../entities/light-cone.md)
+    - **Paired sort (T):** [Световой конус (сорт T)](light-cone-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](cuboctahedron-o2-3.md)
 
@@ -31,7 +31,7 @@ $$
 
 Проекция в сорт макроприбора: [Световой конус (сорт $\mathcal{T}$)](light-cone-t.md "").
 
-## Следствия
+## Dependents
 
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](../claims/08a-a1-causality.md)
 - [Световой конус (сорт T)](light-cone-t.md)

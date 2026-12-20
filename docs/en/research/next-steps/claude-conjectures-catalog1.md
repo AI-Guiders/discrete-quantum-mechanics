@@ -1,9 +1,9 @@
 # Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 - [Окно ветвления сплайсинга интронов 12..42](../claims/splicing-branch-window-12-42.md)
@@ -55,6 +55,6 @@
   
   -  **VIII.IV:** 42-остаточный пептид ($S_2(3) = 42$), полностью сохранённый у позвоночных.
 
-## Следствия
+## Dependents
 
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](dynamic-codon-step-length.md)

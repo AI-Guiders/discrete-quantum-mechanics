@@ -1,9 +1,9 @@
 # 19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `60/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `60/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
 - [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
@@ -24,7 +24,7 @@
        поэтому при $\chi \to 0$ ведущим описанием в сорте $\mathcal{T}$ становятся классические уравнения гидродинамики Эйлера / Навье–Стокса.
 2.  **Снятие вихревой сингулярности:** при сжатии трёхмерного вихревого шнура к шагу решётки ($\lambda_\perp \to \Delta x$, $\chi \to 1$) асимптотика $\chi \ll 1$ нарушается, и вихрь стабилизируется на радиусе $R_{\min} \ge \Delta x$ в виде квантованной вихревой нити с целым числом намотки $n \in \mathbb{Z}$ без ухода скорости в бесконечность.
 
-## Доказательство (`Text`): [Вывод предела Навье–Стокса и снятия вихревой сингулярности](../proofs/19a-navier-stokes-and-vortex-regularization-text.md)
+## Proof (`Text`): [Вывод предела Навье–Стокса и снятия вихревой сингулярности](../proofs/19a-navier-stokes-and-vortex-regularization-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
@@ -37,7 +37,7 @@
    -  потолок плотности $\rho_q \le 4096$ ([11a](../claims/11a-a7-density-ceiling.md "")).
          В результате вихревой шнур стабилизируется на радиусе $R_{\min} \ge \Delta x$ с целым числом намотки $n \in \mathbb{Z}$.
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

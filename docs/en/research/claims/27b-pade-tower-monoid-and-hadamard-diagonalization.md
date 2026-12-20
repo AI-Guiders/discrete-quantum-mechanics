@@ -1,9 +1,9 @@
 # Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `89/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
 
@@ -19,11 +19,11 @@ P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) \equiv \Pi_+(\mathcal{R})\,(U + V)
 P_{\mathcal{R}}(U, V) - Q_{\mathcal{R}}(U, V) \equiv \Pi_-(\mathcal{R})\,C.
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство моноида и башни Паде в Lean 4](../proofs/27b-pade-tower-monoid-and-hadamard-diagonalization-lean4.md)
+## Proof (`Machine`): [Формальное доказательство моноида и башни Паде в Lean 4](../proofs/27b-pade-tower-monoid-and-hadamard-diagonalization-lean4.md)
 
 *Lean 4:* [`lean/Constructive/PillaiDiophantine.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean) · `thm7_pillai_recursive_descent_hankel_wronskian_farey_bezout_and_pade_thue_tower`
 
-## Доказательство (`Text`): [Доказательство моноида башни Паде и диагонализации в базисе Адамара](../proofs/27b-pade-tower-monoid-and-hadamard-diagonalization-text.md)
+## Proof (`Text`): [Доказательство моноида башни Паде и диагонализации в базисе Адамара](../proofs/27b-pade-tower-monoid-and-hadamard-diagonalization-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
 
@@ -38,7 +38,7 @@ $$
 
 Поскольку все $T_r$ симметричны и диагонализуются в одном и том же ортогональном базисе $\{\mathbf{e}_+, \mathbf{e}_-\}$, они попарно коммутируют, а проекции $\mathbf{e}_\pm^{\mathsf{T}} T_{\mathcal{R}} (U, V)^{\mathsf{T}}$ умножают $(U \pm V)$ на произведения собственных чисел $\Pi_\pm(\mathcal{R})$.
 
-## Следствия
+## Dependents
 
 - [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](27c-root-free-cubic-pade-and-adjacent-escape.md)
 - [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](29a-multiscrew-monoid-and-extremal-drift-envelope.md)

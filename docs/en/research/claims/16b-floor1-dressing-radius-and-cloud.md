@@ -1,9 +1,9 @@
 # 16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `39/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `39/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
@@ -18,7 +18,7 @@ $$
 R_{\mathrm{dress}} = R_{\min} = \Delta x, \qquad N_{\mathrm{star}} = 12.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство минимального радиуса одевания R_dress = dx](../proofs/16b-floor1-dressing-radius-and-cloud-text.md)
+## Proof (`Text`): [Текстовое доказательство минимального радиуса одевания R_dress = dx](../proofs/16b-floor1-dressing-radius-and-cloud-text.md)
 
 *Источник:* [`book/sources/chapters/11-floor1.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/11-floor1.tex)
 
@@ -32,7 +32,7 @@ $$
        вся первая координационная сфера соседей лежит строго выше гейзенберговского порога и входит в пороговое облако $\rho_\Theta(x) = 1$: «голый» точечный заряд без $12$-узлового одевающего ореола невозможен.
 3.  По локальности $A_1$ ([08a](../claims/08a-a1-causality.md "")) возмущение за один такт не выходит за первую звезду $O_2(3)$, что фиксирует минимальный радиус одевания $R_{\mathrm{dress}} = \Delta x$ и формирует вокруг центрального ядра $13$-узловой одетый кластер $\mathcal{C}_{13}$.
 
-## Следствия
+## Dependents
 
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)

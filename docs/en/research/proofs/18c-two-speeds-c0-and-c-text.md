@@ -1,10 +1,10 @@
 # Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](../claims/18c-two-speeds-c0-and-c.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](../claims/18c-two-speeds-c0-and-c.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
 
 1.  **Геометрическое отношение $c_0 / c = \sqrt{2}$:** за один такт $\Delta t$ локальное обновление состояния в сорте $\mathcal{M}$ переносится вдоль $12$ рёберных связей кубооктаэдра $O_2(3)$ с радиусом описанной сферы $R_{\mathrm{out}} = \sqrt{2}$ (в единицах полуцелочисленной ГЦК-сетки). Максимальный изотропный волновой фронт, вписанный в однотактовую оболочку $O_2(3)$, по лемме [07b](../claims/07b-cuboctahedron-spheres-and-surface.md "") имеет радиус $R_{\mathrm{in}} = 1$, откуда $\kappa = R_{\mathrm{in}} / R_{\mathrm{out}} = 1/\sqrt{2}$. При сшивке с макроскопическим световым конусом ([18b](../claims/18b-planck-si-bridge.md "")):
    

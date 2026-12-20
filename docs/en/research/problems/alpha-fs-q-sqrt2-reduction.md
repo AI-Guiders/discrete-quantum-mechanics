@@ -1,9 +1,9 @@
 # Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](../claims/15a-coulomb-force-channels-m97.md)
 
@@ -17,7 +17,7 @@ $$
 
 к отношению целых линейных форм в $\mathbb{Z}[\sqrt{2}]$ и доказать, что $\lfloor \alpha_{\mathrm{fs}}^{-1} \rfloor = 137$.
 
-## Решение (`Text`): [Приведение alpha_fs^-1 к виду в Z[sqrt(2)] и проверка 137](../solutions/alpha-fs-q-sqrt2-reduction-text.md)
+## Solution (`Text`): [Приведение alpha_fs^-1 к виду в Z[sqrt(2)] и проверка 137](../solutions/alpha-fs-q-sqrt2-reduction-text.md)
 
 Вычислим промежуточные произведения:
 

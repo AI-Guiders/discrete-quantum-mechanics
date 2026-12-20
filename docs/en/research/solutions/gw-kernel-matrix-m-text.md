@@ -1,9 +1,9 @@
 # Блочное решение системы Ma = 0 и параметризация ядра
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `gravity` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: ядро матрицы связей гравитационной волны Ma = 0](../problems/gw-kernel-matrix-m.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `gravity` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: ядро матрицы связей гравитационной волны Ma = 0](../problems/gw-kernel-matrix-m.md)
+    - **Solution kind:** `Text`
 
 Разобьём матрицу $M = \begin{pmatrix} T & K \end{pmatrix}$ и вектор $a = \begin{pmatrix} a_{\mathrm{dep}} \\ a_{\mathrm{free}} \end{pmatrix}$ на блоки для зависимых координат $a_{\mathrm{dep}} = (A_{13}, A_{23}, A_{33}, A_{22})^T$ и свободных координат $a_{\mathrm{free}} = (A_{11}, A_{12})^T$:
 

@@ -1,12 +1,12 @@
 # Калибровочная связность (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Калибровочная связность](../entities/gauge-connection.md)
-    - **Парный сорт (T):** [Калибровочная связность (сорт T)](gauge-connection-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Калибровочная связность](../entities/gauge-connection.md)
+    - **Paired sort (T):** [Калибровочная связность (сорт T)](gauge-connection-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
@@ -24,7 +24,7 @@ $$
 
 Проекция в сорт макроприбора: [Калибровочная связность (сорт $\mathcal{T}$)](gauge-connection-t.md "").
 
-## Следствия
+## Dependents
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)

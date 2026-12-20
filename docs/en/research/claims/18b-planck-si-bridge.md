@@ -1,9 +1,9 @@
 # 18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `47/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `47/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
@@ -21,7 +21,7 @@ E_0 = \kappa\,E_P = \frac{E_P}{\sqrt{2}}, \qquad
 c = \kappa\,c_0 \implies c_0 = \sqrt{2}\,c.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство планковской сшивки с системой СИ](../proofs/18b-planck-si-bridge-text.md)
+## Proof (`Text`): [Текстовое доказательство планковской сшивки с системой СИ](../proofs/18b-planck-si-bridge-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -38,7 +38,7 @@ $$
 
 Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md "")) служит переводным множителем от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
 
-## Следствия
+## Dependents
 
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
 - [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)

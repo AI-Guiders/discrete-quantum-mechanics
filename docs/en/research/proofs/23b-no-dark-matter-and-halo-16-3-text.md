@@ -1,10 +1,10 @@
 # Вывод запрета тёмной материи D_dark = 0 и отношения гало 16/3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 
 В $9$-битном регистре $\mathbb{Z}_{512}$ гравитационный знаменатель импеданса $D(x)$ полностью выражается через локальную барионную амплитуду $\mu \ge \mu_{\mathrm{vac}} = 1$ ([09a](../claims/09a-a5-vacuum-floor.md "")) и калибровочный дефицит Бома по $12$ рёбрам $O_2(3)$ ([04c](../claims/04c-square-face-l1-identity.md "")), не оставляя свободных разрядов для небарионного остатка ($D_{\mathrm{dark}}(x) \equiv 0$).
 

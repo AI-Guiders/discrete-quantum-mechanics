@@ -1,9 +1,9 @@
 # Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](claude-conjectures-catalog1.md)

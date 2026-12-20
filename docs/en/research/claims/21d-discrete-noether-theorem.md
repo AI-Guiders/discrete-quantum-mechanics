@@ -1,9 +1,9 @@
 # 21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `64/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `64/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](11d-a14-u1-cpt-symmetry.md)
@@ -23,7 +23,7 @@
 4.  $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ $\implies$ сохранение момента импульса $\mathbf{J}$ ([21c](21c-conservation-of-angular-momentum.md ""));
 5.  целочисленность скачка ветви $k_e \in \mathbb{Z}$ на фазовом кольце $\mathbb{Z}_{512}$ $\implies$ сохранение топологического заряда $n_f \in \mathbb{Z}$ ([12a](12a-a10-flux-quantization.md "")).
 
-## Доказательство (`Text`): [Доказательство дискретной теоремы Нётер на O_2(3) x Z_512](../proofs/21d-discrete-noether-theorem-text.md)
+## Proof (`Text`): [Доказательство дискретной теоремы Нётер на O_2(3) x Z_512](../proofs/21d-discrete-noether-theorem-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
@@ -36,7 +36,7 @@
 4.  $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ в макропределе обеспечивает симметрию тензора напряжений и сохранение полного момента импульса $\mathbf{J}$ ([21c](../claims/21c-conservation-of-angular-momentum.md "")).
 5.  Целочисленность скачка ветви $k_e \in \mathbb{Z}$ при расщеплении $(d_0\varphi)_e = 512\,k_e + A_e$ ([12a](../claims/12a-a10-flux-quantization.md "")) фиксирует сохранение топологического заряда $n_f \in \mathbb{Z}$.
 
-## Следствия
+## Dependents
 
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

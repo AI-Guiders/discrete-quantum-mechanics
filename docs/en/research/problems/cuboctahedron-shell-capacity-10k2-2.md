@@ -1,9 +1,9 @@
 # Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Problem` (`Problem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Problem` (`Problem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
@@ -12,7 +12,7 @@
 
 Найти замкнутую формулу для полного числа узлов $N_{\mathrm{shell}}(k)$ на $k$-й оболочке и вычислить $N_{\mathrm{shell}}(3)$.
 
-## Решение (`Text`): [Подсчёт узлов по вершинам, рёбрам и граням кубооктаэдра](../solutions/cuboctahedron-shell-capacity-10k2-2-text.md)
+## Solution (`Text`): [Подсчёт узлов по вершинам, рёбрам и граням кубооктаэдра](../solutions/cuboctahedron-shell-capacity-10k2-2-text.md)
 
 Разобьём узлы $k$-й оболочки кубооктаэдра на четыре непересекающихся класса:
 

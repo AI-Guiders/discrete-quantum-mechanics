@@ -1,9 +1,9 @@
 # 15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `36/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `36/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
 - [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](15a-coulomb-force-channels-m97.md)
@@ -23,21 +23,21 @@ $$
 
 В $d = 3$ ($\kappa = 1/\sqrt{2}$, $z = 12 \implies d_{\mathrm{soft}} = 7$, $\hat M = 97$) это алгебраическое число поля $\mathbb{Q}(\sqrt{2})$ даёт $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599918685\ldots$ (отклонение $+7{,}2\times 10^{-11}$ от CODATA-2022) и точную целую часть $\lfloor\alpha_{\mathrm{fs}}^{-1}\rfloor = 137$.
 
-## Доказательство (`Benchmark`): [CE-M-02: безпараметрическая сверка alpha_fs^-1 с CODATA-2022](../proofs/15b-fine-structure-alpha-q-sqrt2-experimental.md)
+## Proof (`Benchmark`): [CE-M-02: безпараметрическая сверка alpha_fs^-1 с CODATA-2022](../proofs/15b-fine-structure-alpha-q-sqrt2-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
-*Критерий фальсификации:* Экспериментальное расхождение alpha_fs^-1 с 137.03599918685..., необъяснимое в Q(sqrt(2)) без свободных параметров (отклонение относительно CODATA-2022 составляет +7.2e-11).
+*Falsification:* Экспериментальное расхождение alpha_fs^-1 с 137.03599918685..., необъяснимое в Q(sqrt(2)) без свободных параметров (отклонение относительно CODATA-2022 составляет +7.2e-11).
 
-*Погрешность / мера согласия:* +7.2e-11 (0.47 sigma)
+*Uncertainty / agreement:* +7.2e-11 (0.47 sigma)
 
 Сверка алгебраического значения $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599918685\ldots$ из инвариантов $(\hat M, d_{\mathrm{soft}}, \kappa) = (97, 7, 1/\sqrt{2})$ с рекомендованным значением CODATA-2022 ($\alpha_{\mathrm{fs}}^{-1} = 137{,}035999177(21)$) даёт относительное расхождение $+7{,}2 \times 10^{-11}$ ($0{,}47\sigma$) без единого подгоночного параметра.
 
-## Доказательство (`Machine`): [Машинное доказательство рационализации alpha_fs и целой части 137 (ContinuumPhysics.lean)](../proofs/15b-fine-structure-alpha-q-sqrt2-lean4.md)
+## Proof (`Machine`): [Машинное доказательство рационализации alpha_fs и целой части 137 (ContinuumPhysics.lean)](../proofs/15b-fine-structure-alpha-q-sqrt2-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `alpha_fs_exact_z_sqrt2_canonical_form_and_floor_137`
 
-## Доказательство (`Text`): [Вывод аргументов, сведение к задаче в Q(sqrt(2)) и статус анзаца alpha_fs](../proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
+## Proof (`Text`): [Вывод аргументов, сведение к задаче в Q(sqrt(2)) и статус анзаца alpha_fs](../proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
 
 *Источник:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
@@ -59,7 +59,7 @@ $$
 
 Как явно отмечено в `book/sources/chapters/07-alpha.tex`, сама дробно-рациональная комбинация от $(\hat M, \kappa, d_{\mathrm{soft}})$ является мотивированным анзацем разложения, а не единственно возможным выводом из локальной динамики; проверяется он совпадением с CODATA-2022 до $+7{,}2 \times 10^{-11}$ без подгоночных параметров.
 
-## Следствия
+## Dependents
 
 - [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](16-zigzag-mass-mechanism.md)
 - [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](17d-electroweak-and-strong-couplings.md)

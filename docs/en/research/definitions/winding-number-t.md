@@ -1,12 +1,12 @@
 # Число намотки (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Число намотки](../entities/winding-number.md)
-    - **Парный сорт (M):** [Число намотки (сорт M)](winding-number-m.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Число намотки](../entities/winding-number.md)
+    - **Paired sort (M):** [Число намотки (сорт M)](winding-number-m.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Число намотки (сорт M)](winding-number-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)
@@ -25,6 +25,6 @@ $$
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Число намотки (сорт $\mathcal{M}$)](winding-number-m.md "").
 
-## Следствия
+## Dependents
 
 - [Вихрь (сорт T)](vortex-t.md)

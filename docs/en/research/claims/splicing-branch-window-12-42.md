@@ -1,8 +1,8 @@
 # Окно ветвления сплайсинга интронов 12..42
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Prediction`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `draft` · **Порядок в DAG:** `97/98` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Сплайсинг (`Q237218`)](https://www.wikidata.org/wiki/Q237218)
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `97/98` · **Language:** `ru-RU`
+    - **Wikidata / References:** [Сплайсинг (`Q237218`)](https://www.wikidata.org/wiki/Q237218)
 
 Из первой и второй координационных сфер кубооктаэдра $O_2(3)$ ($S_1(3) = 12$, $S_2(3) = 42$) расстояние от точки ветвления до 3'-акцепторного сайта сплайсинга лежит в окне:
 
@@ -14,7 +14,7 @@ $$
 
 ширина окна составляет $S_2(3) - S_1(3) = 30$ нуклеотидов, а оценка минимальной длины полного интрона с учётом 5'-плеча ($\ge S_1(3)$) даёт порог порядка $42 + 12 = 54$ нуклеотидов.
 
-## Следствия
+## Dependents
 
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](../next-steps/claude-conjectures-catalog1.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

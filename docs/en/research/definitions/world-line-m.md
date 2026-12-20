@@ -1,12 +1,12 @@
 # Мировая линия (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Мировая линия](../entities/world-line.md)
-    - **Парный сорт (T):** [Мировая линия (сорт T)](world-line-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Мировая линия](../entities/world-line.md)
+    - **Paired sort (T):** [Мировая линия (сорт T)](world-line-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Световой конус (сорт M)](light-cone-m.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
@@ -24,7 +24,7 @@
 
 Проекция в сорт макроприбора: [Мировая линия (сорт $\mathcal{T}$)](world-line-t.md "").
 
-## Следствия
+## Dependents
 
 - [13. Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
 - [Мировая линия (сорт T)](world-line-t.md)

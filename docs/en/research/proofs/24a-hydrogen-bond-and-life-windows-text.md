@@ -1,10 +1,10 @@
 # Вывод делителя N_HB = 63 и трёх фотонных окон жизни
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 
 По [11a](../claims/11a-a7-density-ceiling.md "") и [04b](../claims/04b-vacuum-quantum-mu-vac.md "") предельная амплитуда равна $K_P = 64$, а вакуумный пол равен $\mu_{\mathrm{vac}} = 1$, откуда делитель водородной связи составляет $N_{\mathrm{HB}} = 64 - 1 = 63 = 7 \cdot 9$.
 

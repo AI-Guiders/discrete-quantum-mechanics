@@ -1,10 +1,10 @@
 # Вывод закона сохранения момента импульса из изотропии O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [21c. Закон сохранения момента импульса](../claims/21c-conservation-of-angular-momentum.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [21c. Закон сохранения момента импульса](../claims/21c-conservation-of-angular-momentum.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 На микроуровне $\mathcal{M}$ дискретная геометрия $O_2(3)$ инвариантна относительно конечной группы октаэдра $O_h$, а внутренний спинорный регистр ([16a](../claims/16a-floor0-energy-ladder-ne.md "")) несёт представление $\mathrm{SU}(2)$ с полуцелым собственным моментом $S_z = \pm\frac{1}{2}\hbar$. Для замкнутого вращения вокруг оси симметрии оболочки проекция орбитального момента на дискретном шаге квантуется кратно естественному масштабу $L_0$:
 

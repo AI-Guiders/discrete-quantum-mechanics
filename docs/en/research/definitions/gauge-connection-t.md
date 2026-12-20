@@ -1,12 +1,12 @@
 # Калибровочная связность (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Калибровочная связность](../entities/gauge-connection.md)
-    - **Парный сорт (M):** [Калибровочная связность (сорт M)](gauge-connection-m.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Калибровочная связность](../entities/gauge-connection.md)
+    - **Paired sort (M):** [Калибровочная связность (сорт M)](gauge-connection-m.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Калибровочная связность (сорт M)](gauge-connection-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)
@@ -20,6 +20,6 @@
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Калибровочная связность (сорт $\mathcal{M}$)](gauge-connection-m.md "").
 
-## Следствия
+## Dependents
 
 - [Голономия (сорт T)](holonomy-t.md)

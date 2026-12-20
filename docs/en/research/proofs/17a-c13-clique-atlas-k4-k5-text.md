@@ -1,10 +1,10 @@
 # Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](../claims/17a-c13-clique-atlas-k4-k5.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](../claims/17a-c13-clique-atlas-k4-k5.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
 1.  **Отсутствие поверхностных $4$-клик на $O_2(3)$:** на оболочке $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md "")) две вершины $u, v$ смежны тогда и только тогда, когда $\|u - v\|_2^2 = 2$. По транзитивности группы октаэдра $O_h$ на $12$ вершинах достаточно проверить окрестность вершины $v_0 = (0, 1, 1)$ на $O_2(3)$. Её $4$ соседа:
    

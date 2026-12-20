@@ -1,9 +1,9 @@
 # 25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `80/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `80/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
@@ -19,11 +19,11 @@ S_{\mathrm{LHV}} = d - 1 = 2, \qquad
 S_{\mathrm{QM}} = \frac{d - 1}{\kappa} = \frac{c_0}{c}\,S_{\mathrm{LHV}} = 2\sqrt{2}.
 $$
 
-## Доказательство (`Machine`): [Формальная верификация предела Цирельсона S_QM^2 = 2 * S_LHV^2 в Lean 4](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-lean4.md)
+## Proof (`Machine`): [Формальная верификация предела Цирельсона S_QM^2 = 2 * S_LHV^2 в Lean 4](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean) · `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator`
 
-## Доказательство (`Text`): [Вывод лестницы Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa = 1/sqrt(2)](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-text.md)
+## Proof (`Text`): [Вывод лестницы Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa = 1/sqrt(2)](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
@@ -40,7 +40,7 @@ $$
 S_{\mathrm{QM}} = \frac{S_{\mathrm{LHV}}}{\kappa} = 2\sqrt{2}, \qquad S_{\mathrm{QM}}^2 = \left(\frac{c_0}{c}\right)^2 S_{\mathrm{LHV}}^2 = 8.
 $$
 
-## Следствия
+## Dependents
 
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

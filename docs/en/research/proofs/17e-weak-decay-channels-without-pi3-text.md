@@ -1,10 +1,10 @@
 # Текстовый вывод целочисленных знаменателей слабых распадов
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](../claims/17e-weak-decay-channels-without-pi3.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](../claims/17e-weak-decay-channels-without-pi3.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  **Распад мюона ($N_{\mathrm{open}}(\mu) = 5988$):** на фазовом кольце $\mathbb{Z}_{512}$ ([04a](../claims/04a-z512-phase-ring.md "")) из $N_{\mathrm{ring}} = 512$ позиций в каждом из $z = 12$ лучей звезды $O_2(3)$ заняты $N_\varphi = 13$ позиций центрального ядра ([17a](../claims/17a-c13-clique-atlas-k4-k5.md "")), оставляя:
    

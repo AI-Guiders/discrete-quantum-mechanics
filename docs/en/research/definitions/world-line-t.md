@@ -1,13 +1,13 @@
 # Мировая линия (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Мировая линия](../entities/world-line.md)
-    - **Парный сорт (M):** [Мировая линия (сорт M)](world-line-m.md)
-    - **Wikidata / Справочники:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Мировая линия](../entities/world-line.md)
+    - **Paired sort (M):** [Мировая линия (сорт M)](world-line-m.md)
+    - **Wikidata / References:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
 
-## Предпосылки
+## Prerequisites
 
 - [Мировая линия (сорт M)](world-line-m.md)
 - [Световой конус (сорт T)](light-cone-t.md)

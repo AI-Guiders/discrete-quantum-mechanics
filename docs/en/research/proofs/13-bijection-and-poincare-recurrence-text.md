@@ -1,10 +1,10 @@
 # Текстовое доказательство сохранения информации и возврата Пуанкаре
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [13. Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [13. Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Биективность и сохранение информации:** по [10](../claims/10-symplectic-verlet-a13.md "") шаг локальной эволюции на конечном конфигурационном пространстве $\mathcal{C}$ задаётся явно обратимым симплектическим правилом $g^{-1}$. Следовательно, $g : \mathcal{C} \to \mathcal{C}$ инъективно и сюръективно (биекция), так что по любому состоянию $\Psi^{t+1}$ предыдущее состояние $\Psi^t = g^{-1}(\Psi^{t+1})$ восстанавливается однозначно без потери информации.
 2.  **Теорема о возврате Пуанкаре (принцип Дирихле):** пусть $|\mathcal{C}| < \infty$ — число всех допустимых конфигураций конечной области решётки. Рассмотрим первые $|\mathcal{C}| + 1$ шагов орбиты $\Psi^0, g(\Psi^0), \dots, g^{|\mathcal{C}|}(\Psi^0) \in \mathcal{C}$. По принципу Дирихле среди $|\mathcal{C}| + 1$ элементов в множестве из $|\mathcal{C}|$ состояний найдутся два индекса $0 \le t_1 < t_2 \le |\mathcal{C}|$ таких, что $g^{t_1}(\Psi^0) = g^{t_2}(\Psi^0)$. Применяя обратную биекцию $g^{-t_1}$ к обеим частям, получаем:

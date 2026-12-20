@@ -1,9 +1,9 @@
 # 20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `61/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `61/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
 - [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
@@ -20,7 +20,7 @@ $$
 
 которые исключают все $d = 3$ продольные компоненты тензора амплитуд (в системе координат с $\mathbf{k} = (0, 0, k)$ это $A_{13} = A_{23} = A_{33} = 0$).
 
-## Доказательство (`Text`): [Вывод поперечности k_j A_ij = 0 из сохранения импульса и тензора напряжений](../proofs/20e-transverse-wave-momentum-lemma-text.md)
+## Proof (`Text`): [Вывод поперечности k_j A_ij = 0 из сохранения импульса и тензора напряжений](../proofs/20e-transverse-wave-momentum-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
@@ -34,7 +34,7 @@ $$
    
        При выборе оси $z$ вдоль волнового вектора $\mathbf{k} = (0, 0, k)$ ($k \ne 0$) отсюда следует $A_{13} = A_{23} = A_{33} = 0$ (и $A_{31} = A_{32} = 0$).
 
-## Следствия
+## Dependents
 
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

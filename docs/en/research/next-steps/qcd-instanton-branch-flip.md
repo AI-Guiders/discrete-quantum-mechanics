@@ -1,10 +1,10 @@
 # Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [инстантон (`Q1192916`)](https://www.wikidata.org/wiki/Q1192916) · [nLab](https://ncatlab.org/nlab/show/instanton)
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Wikidata / References:** [инстантон (`Q1192916`)](https://www.wikidata.org/wiki/Q1192916) · [nLab](https://ncatlab.org/nlab/show/instanton)
 
-## Предпосылки
+## Prerequisites
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [12b. Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)

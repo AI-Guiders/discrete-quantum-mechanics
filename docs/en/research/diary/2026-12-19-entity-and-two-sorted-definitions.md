@@ -1,9 +1,9 @@
 # 2026-12-19: Разделение определений по сортам через Entity -> (M, T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Световой конус](../entities/light-cone.md)

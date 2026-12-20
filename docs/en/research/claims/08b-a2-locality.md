@@ -1,9 +1,9 @@
 # 08b. Теорема A2: локальность и центральная симметрия O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `15/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `15/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
@@ -12,11 +12,11 @@
 
 Оператор шага эволюции полностью локален на $13$-узловом ядре $B_1(3) = \{0\} \cup O_2(3)$ и инвариантен относительно центральной инверсии $-O_2(3) = O_2(3)$ ($A_2$).
 
-## Доказательство (`Machine`): [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](../proofs/08b-a2-locality-lean4.md)
+## Proof (`Machine`): [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](../proofs/08b-a2-locality-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `fcc_cuboctahedron_centrosymmetric_and_planar_incidence`
 
-## Доказательство (`Text`): [Текстовое доказательство локальности и центральной симметрии A2](../proofs/08b-a2-locality-text.md)
+## Proof (`Text`): [Текстовое доказательство локальности и центральной симметрии A2](../proofs/08b-a2-locality-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -33,7 +33,7 @@ $$
 
 Напротив, у антикубооктаэдра гексагональной плотной упаковки (ГПУ) нижнее треугольное основание повёрнуто на $60^\circ$, и инверсия $e \mapsto -e$ выводит из оболочки. Требование центральной симметрии однозначно отсекает ГПУ-упаковку и фиксирует ГЦК-звезду $O_2(3)$ с попарно противоположно ориентированными рёбрами $(+e, -e)$.
 
-## Следствия
+## Dependents
 
 - [08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263](08c-a15-iv263-seed.md)
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)

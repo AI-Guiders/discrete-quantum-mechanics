@@ -1,9 +1,9 @@
 # 04d. Следствие: разрядность локального регистра ячейки m = 9 бит
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `6/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
 - [03. Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
@@ -17,7 +17,7 @@ $$
 m = d^2 = 9\text{ бит}.
 $$
 
-## Доказательство (`Text`): [Текстовое доказательство разрядности регистра m = 9](../proofs/04d-cell-register-bitwidth-text.md)
+## Proof (`Text`): [Текстовое доказательство разрядности регистра m = 9](../proofs/04d-cell-register-bitwidth-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
@@ -28,7 +28,7 @@ $$
 m = d^2 = 3^2 = 9.
 $$
 
-## Следствия
+## Dependents
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md)

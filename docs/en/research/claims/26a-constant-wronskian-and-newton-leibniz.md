@@ -1,9 +1,9 @@
 # Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `81/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `81/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
@@ -19,11 +19,11 @@ $$
 \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a).
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство постоянного вронскиана и Ньютона–Лейбница в Lean 4](../proofs/26a-constant-wronskian-and-newton-leibniz-lean4.md)
+## Proof (`Machine`): [Формальное доказательство постоянного вронскиана и Ньютона–Лейбница в Lean 4](../proofs/26a-constant-wronskian-and-newton-leibniz-lean4.md)
 
 *Lean 4:* [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean) · `thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz`
 
-## Доказательство (`Text`): [Доказательство постоянства разностного вронскиана на Z_4Q](../proofs/26a-constant-wronskian-and-newton-leibniz-text.md)
+## Proof (`Text`): [Доказательство постоянства разностного вронскиана на Z_4Q](../proofs/26a-constant-wronskian-and-newton-leibniz-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
@@ -37,7 +37,7 @@ $$
 
 Поскольку поворот на четверть периода задаётся унимодулярной матрицей $J \in \mathrm{SL}_2(\mathbb{Z})$ ($\det J = 1$), для любого $\varphi$ имеем $\mathcal{W}_Q(\varphi + Q) = \det(J)\, \mathcal{W}_Q(\varphi) = \mathcal{W}_Q(\varphi) = Q$, включая граничные вершины $\varphi \equiv 0 \pmod Q$. Тождество Ньютона–Лейбница следует по индукции по $N$ из взаимного сокращения промежуточных слагаемых.
 
-## Следствия
+## Dependents
 
 - [Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](26b-weierstrass-circle-and-division-free-fields.md)
 - [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](26e-discrete-fresnel-gauss-sums-and-parseval.md)

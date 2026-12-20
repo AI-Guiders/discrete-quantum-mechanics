@@ -1,12 +1,12 @@
 # Число намотки (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Число намотки](../entities/winding-number.md)
-    - **Парный сорт (T):** [Число намотки (сорт T)](winding-number-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Число намотки](../entities/winding-number.md)
+    - **Paired sort (T):** [Число намотки (сорт T)](winding-number-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Калибровочная связность (сорт M)](gauge-connection-m.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
@@ -24,7 +24,7 @@ $$
 
 Проекция в сорт макроприбора: [Число намотки (сорт $\mathcal{T}$)](winding-number-t.md "").
 
-## Следствия
+## Dependents
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [Вихрь (сорт M)](vortex-m.md)

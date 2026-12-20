@@ -1,9 +1,9 @@
 # 08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `14/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `14/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [02c. Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md)
 - [05. Шаг эволюции строго по ближайшему двухосевому ребру](05-nearest-edge-step.md)
@@ -14,7 +14,7 @@
 
 В дискретной модели $O_2(3) \times \mathbb{Z}_{512}$ сигнал за один такт эволюции распространяется не дальше одного ребра координационной оболочки $O_2(3)$ ($A_1$).
 
-## Доказательство (`Text`): [Текстовое доказательство каузальности A1 на O_2(3)](../proofs/08a-a1-causality-text.md)
+## Proof (`Text`): [Текстовое доказательство каузальности A1 на O_2(3)](../proofs/08a-a1-causality-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -44,7 +44,7 @@
 
 Следовательно, при $d_{\mathrm{FCC}}(y, x) > t$ изменение в $y$ вносит тождественно нулевой вклад в $s_t(x)$, что задаёт [световой конус](../definitions/light-cone-m.md "") с предельной скоростью $c_0 = 1\text{ ребро/такт}$.
 
-## Следствия
+## Dependents
 
 - [08b. Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
 - [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](16-zigzag-mass-mechanism.md)

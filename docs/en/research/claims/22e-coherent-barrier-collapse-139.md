@@ -1,9 +1,9 @@
 # 22e. Когерентное схлопывание барьера реакции на угле A_coh = 139
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `70/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
 - [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
@@ -21,11 +21,11 @@ $$
 
 При таком $12$-лучевом когерентном сдвиге знаменатель импеданса ворот сбрасывается с фонового уровня до квантового пола $\varepsilon = K_P Q_\square = 8192$.
 
-## Доказательство (`Machine`): [Формальная верификация когерентного схлопывания барьера 139 в Lean 4](../proofs/22e-coherent-barrier-collapse-139-lean4.md)
+## Proof (`Machine`): [Формальная верификация когерентного схлопывания барьера 139 в Lean 4](../proofs/22e-coherent-barrier-collapse-139-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `coherent_cuboctahedron_barrier_collapse_587x`
 
-## Доказательство (`Text`): [Вывод когерентного схлопывания барьера при A_coh = 139](../proofs/22e-coherent-barrier-collapse-139-text.md)
+## Proof (`Text`): [Вывод когерентного схлопывания барьера при A_coh = 139](../proofs/22e-coherent-barrier-collapse-139-text.md)
 
 *Источник:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
@@ -47,7 +47,7 @@ $$
 
 При когерентном выравнивании всех $12$ лучей на $A_{\mathrm{coh}} = 139$ отрицательный вклад $12\,C(139) = -132$ перевешивает положительный барьер $Q_\square = 128$ в числителе голономного импеданса (а при больших $\mu \le K_P = 64$, [11a](../claims/11a-a7-density-ceiling.md "")), сбрасывая знаменатель до защитного квантового пола $\varepsilon = K_P Q_\square = 64 \cdot 128 = 8192$.
 
-## Следствия
+## Dependents
 
 - [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

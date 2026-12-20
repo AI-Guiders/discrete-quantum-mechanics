@@ -1,10 +1,10 @@
 # Текстовый вывод угла Вайнберга и сильной связи alpha_s
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](../claims/17d-electroweak-and-strong-couplings.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](../claims/17d-electroweak-and-strong-couplings.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  **Электрослабый угол Вайнберга $\sin^2\theta_W(M_Z)$:** в $13$-узловом ядре $\mathcal{C}_{13}$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md "")) ровно $d = 3$ из $N_\varphi = 13$ узлов задают независимые пространственные оси, что фиксирует древесное отношение $\sin^2\theta_W^{(0)} = 3/13 \approx 0{,}230769$. Учёт однотактовой спинорной поправки через $\kappa^2 = 1/2$, $|\triangle| = 8$ и $\alpha_{\mathrm{fs}} \approx 1/137{,}035999$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md "")) даёт:
    

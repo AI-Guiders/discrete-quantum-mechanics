@@ -1,9 +1,9 @@
 # 11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `22/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `22/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
@@ -12,11 +12,11 @@
 
 На кольце $\mathbb{Z}_{512}$ направленный фазовый сдвиг ограничен полупериодом $\Phi_{\mathrm{Pauli}}(3) = 256$, выше которого наступает фазовое перемешивание при сохранении обратимости ($A_6$).
 
-## Доказательство (`Machine`): [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](../proofs/11b-a6-pauli-ceiling-mixing-lean4.md)
+## Proof (`Machine`): [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](../proofs/11b-a6-pauli-ceiling-mixing-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `a6_gate_pauli_ceiling_256`
 
-## Доказательство (`Text`): [Текстовое доказательство полупериода Паули A6 (256 тиков)](../proofs/11b-a6-pauli-ceiling-mixing-text.md)
+## Proof (`Text`): [Текстовое доказательство полупериода Паули A6 (256 тиков)](../proofs/11b-a6-pauli-ceiling-mixing-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -27,7 +27,7 @@
        $$
 2.  В связке с обратимым шагом Верле [10](../claims/10-symplectic-verlet-a13.md "") сверхпороговые сдвиги закручивают фазу по всему кольцу $\mathbb{Z}_{512}$, порождая обратимое фазовое перемешивание без потери информации.
 
-## Следствия
+## Dependents
 
 - [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 - [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)

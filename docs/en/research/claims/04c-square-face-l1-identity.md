@@ -1,9 +1,9 @@
 # 04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `9/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 
@@ -24,11 +24,11 @@ $$
 |C(A)| + |S(A)| = 128.
 $$
 
-## Доказательство (`Machine`): [Верификация l_1-тождества грани в Lean 4 (FaceAlgebra.lean)](../proofs/04c-square-face-l1-identity-lean4.md)
+## Proof (`Machine`): [Верификация l_1-тождества грани в Lean 4 (FaceAlgebra.lean)](../proofs/04c-square-face-l1-identity-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_int`
 
-## Доказательство (`Text`): [Поквадрантный вывод |C(A)| + |S(A)| = 128 на Z_512](../proofs/04c-square-face-l1-identity-text.md)
+## Proof (`Text`): [Поквадрантный вывод |C(A)| + |S(A)| = 128 на Z_512](../proofs/04c-square-face-l1-identity-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -43,7 +43,7 @@ $$
 
 Во всех случаях $|C(A)| + |S(A)| = 128$.
 
-## Следствия
+## Dependents
 
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
 - [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)

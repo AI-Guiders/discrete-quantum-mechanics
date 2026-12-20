@@ -1,12 +1,12 @@
 # Вихрь (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Вихрь](../entities/vortex.md)
-    - **Парный сорт (T):** [Вихрь (сорт T)](vortex-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Вихрь](../entities/vortex.md)
+    - **Paired sort (T):** [Вихрь (сорт T)](vortex-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Число намотки (сорт M)](winding-number-m.md)
 - [Голономия (сорт M)](holonomy-m.md)
@@ -20,7 +20,7 @@
 
 Проекция в сорт макроприбора: [Вихрь (сорт $\mathcal{T}$)](vortex-t.md "").
 
-## Следствия
+## Dependents
 
 - [12b. Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)
 - [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)

@@ -1,10 +1,10 @@
 # Вывод поперечности k_j A_ij = 0 из сохранения импульса и тензора напряжений
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](../claims/20e-transverse-wave-momentum-lemma.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](../claims/20e-transverse-wave-momentum-lemma.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  В макроскопической линейной теории упругости океана ([20a](../claims/20a-gravity-elastic-regge-einstein.md ""), [19a](../claims/19a-navier-stokes-and-vortex-regularization.md "")) изотропный тензор напряжений выражается через деформацию $h_{ij}$ формулой Ламе $\sigma_{ij} = \lambda\,\delta_{ij}\operatorname{Tr}(h) + 2\mu\,h_{ij}$ с ненулевым модулем сдвига $\mu > 0$.
 2.  В свободной волне без внешних массовых источников и без продольного переноса импульса дивергенция сдвиговых напряжений на фронте равна нулю: $\partial_j \sigma_{ij} = 0$ (иначе возникало бы продольное ускорение $\partial_t \pi_i \ne 0$ вдоль $\mathbf{k}$). При $\operatorname{Tr}(h) = 0$ и $\mu > 0$ это сводится к $\partial_j h_{ij} = 0$.

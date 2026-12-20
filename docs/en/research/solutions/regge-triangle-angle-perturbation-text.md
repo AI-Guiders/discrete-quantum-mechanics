@@ -1,9 +1,9 @@
 # Вывод угловой поправки Редже из теоремы косинусов
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: линейная поправка к углу треугольника Редже K_3](../problems/regge-triangle-angle-perturbation.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: линейная поправка к углу треугольника Редже K_3](../problems/regge-triangle-angle-perturbation.md)
+    - **Solution kind:** `Text`
 
 По теореме косинусов для угла $\theta_f^{(c)}$ напротив ребра $c$:
 

@@ -1,11 +1,11 @@
 # Двухбитный регистр основания и октеты Румера на Z_4 / Z_16
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
-    - **Wikidata / Справочники:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
+    - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
-## Предпосылки
+## Prerequisites
 
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)
 
@@ -19,6 +19,6 @@
    -  **Октет I (4-кратно вырожденный):** `AC*`, `UC*`, `CU*`, `GG*`, `GU*`, `GC*`, `CC*`, `CG*`;
    -  **Октет II (расщепляемый по 3-й позиции $b_{\mathrm{keto}}$):** `UG*` ($s=2 \leftrightarrow 13$ `AC*`), `AG*` ($s=14 \leftrightarrow 1$ `UC*`), `GA*` ($s=11 \leftrightarrow 4$ `CU*`), `AU*` ($s=12 \leftrightarrow 3$ `UA*`), `UU*`, `CA*`, `AA*`, `UA*`.
 
-## Следствия
+## Dependents
 
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)

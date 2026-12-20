@@ -1,10 +1,10 @@
 # Вывод однозначного отбора шести биометаллов в клетках N_4 и Cys_2His_2
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 
 Тетрапиррольное кольцо из четырёх атомов азота имеет суммарный заряд $Z(N_4) = 4 \cdot 7 = 28$, а две молекулы диоксигена $O_2$ в гемоглобине дают $2 \cdot 8 = 16$. Для каждого биологического комплекса уравнение замыкания целевой оболочки однозначно определяет заряд металла $Z \in [0, 64)$:
 

@@ -1,9 +1,9 @@
 # 11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `23/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](11b-a6-pauli-ceiling-mixing.md)
@@ -12,11 +12,11 @@
 
 Полный фазовый бюджет $13$-узлового ядра $B_1(3)$ задаёт целочисленный порог дискретности $\Delta\varphi_{\mathrm{disc}}(3) = 41$: движение с $|\Phi| < 41$ бездиссипативно, а при $|\Phi| \ge 41$ реализуется линейный макропредел ($A_8$).
 
-## Доказательство (`Machine`): [Машинное доказательство A8 и единственности делимости 41 в Lean 4](../proofs/11c-a8-heisenberg-deadband-41-lean4.md)
+## Proof (`Machine`): [Машинное доказательство A8 и единственности делимости 41 в Lean 4](../proofs/11c-a8-heisenberg-deadband-41-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `a8_heisenberg_deadband_41`
 
-## Доказательство (`Text`): [Доказательство порога дискретности 41 и мёртвой зоны Гейзенберга A8](../proofs/11c-a8-heisenberg-deadband-41-text.md)
+## Proof (`Text`): [Доказательство порога дискретности 41 и мёртвой зоны Гейзенберга A8](../proofs/11c-a8-heisenberg-deadband-41-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -36,7 +36,7 @@
    -  При $|\Phi_0| < 41$ имеем $\widehat{n}_E = 0$, откуда $\Phi = 0$: подпороговые флуктуации не вызывают сдвига фазы на кольце (бездиссипативная мёртвая зона).
    -  При $|\Phi_0| \ge 41$ имеем $\widehat{n}_E \ge 1$, откуда $\Phi = \Phi_0$, что переводит узел в линейный надпороговый режим эволюции.
 
-## Следствия
+## Dependents
 
 - [11e. Теорема A16: стационарность фермионного запрета Паули](11e-a16-pauli-exclusion.md)
 - [16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)

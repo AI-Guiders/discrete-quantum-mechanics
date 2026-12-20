@@ -1,13 +1,13 @@
 # Мировая линия
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Entity` (`Entity`) · **Домен:** `quantum-dynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Представление в сорте M:** [Мировая линия (сорт M)](../definitions/world-line-m.md)
-    - **Представление в сорте T:** [Мировая линия (сорт T)](../definitions/world-line-t.md)
-    - **Wikidata / Справочники:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
+    - **Type:** `Entity` (`Entity`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Representation in sort M:** [Мировая линия (сорт M)](../definitions/world-line-m.md)
+    - **Representation in sort T:** [Мировая линия (сорт T)](../definitions/world-line-t.md)
+    - **Wikidata / References:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
 
-## Предпосылки
+## Prerequisites
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 

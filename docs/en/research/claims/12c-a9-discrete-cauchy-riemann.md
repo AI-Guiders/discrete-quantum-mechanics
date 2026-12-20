@@ -1,10 +1,10 @@
 # 12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Порядок в DAG:** `28/98` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **DAG order:** `28/98` · **Language:** `ru-RU`
+    - **Wikidata / References:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
@@ -14,11 +14,11 @@
 
 На квадратной грани оболочки $O_2(3)$ со стороной квадранта $Q_\square = 128$ выполняются дискретные соотношения Коши–Римана в виде точного целочисленного ротатора ($A_9$).
 
-## Доказательство (`Machine`): [Машинное доказательство A9 (FaceAlgebra.lean)](../proofs/12c-a9-discrete-cauchy-riemann-lean4.md)
+## Proof (`Machine`): [Машинное доказательство A9 (FaceAlgebra.lean)](../proofs/12c-a9-discrete-cauchy-riemann-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_all_512, pythagorean_rotator_identity_all_512`
 
-## Доказательство (`Text`): [Вывод тождеств квадратной грани C(A), S(A) и пифагорова ротатора](../proofs/12c-a9-discrete-cauchy-riemann-text.md)
+## Proof (`Text`): [Вывод тождеств квадратной грани C(A), S(A) и пифагорова ротатора](../proofs/12c-a9-discrete-cauchy-riemann-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
@@ -44,7 +44,7 @@
    
        а при $C(A) = 0$ (то есть $|a| = 128 \implies |S(A)| = 128$) получаем $P_x = 0$, $P_y = \pm 2\cdot 128^2$, $P_r = 2\cdot 128^2$, так что $P_x^2 + P_y^2 = P_r^2$ выполняется для всех $A \in \mathbb{Z}$.
 
-## Следствия
+## Dependents
 
 - [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

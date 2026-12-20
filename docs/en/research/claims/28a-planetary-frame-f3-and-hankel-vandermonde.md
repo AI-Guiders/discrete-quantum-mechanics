@@ -1,9 +1,9 @@
 # Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `91/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `91/98` · **Language:** `ru-RU`
 
-## Предпосылки
+## Prerequisites
 
 - [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](27c-root-free-cubic-pade-and-adjacent-escape.md)
 
@@ -26,11 +26,11 @@ $$
 -\det\mathcal{H}_3 \equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2.
 $$
 
-## Доказательство (`Machine`): [Формальное доказательство репера F_3 и матрицы Ганкеля в Lean 4](../proofs/28a-planetary-frame-f3-and-hankel-vandermonde-lean4.md)
+## Proof (`Machine`): [Формальное доказательство репера F_3 и матрицы Ганкеля в Lean 4](../proofs/28a-planetary-frame-f3-and-hankel-vandermonde-lean4.md)
 
 *Lean 4:* [`lean/Constructive/AbcPlanetaryWronskian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean) · `thm8_unified_3x3_pillai_abc_skeletal_matrix_and_radical_floor_embedding`
 
-## Доказательство (`Text`): [Доказательство тождества Лагранжа для F_3 и факторизации Ганкеля H_3](../proofs/28a-planetary-frame-f3-and-hankel-vandermonde-text.md)
+## Proof (`Text`): [Доказательство тождества Лагранжа для F_3 и факторизации Ганкеля H_3](../proofs/28a-planetary-frame-f3-and-hankel-vandermonde-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
 
@@ -41,7 +41,7 @@ $$
 \det\mathcal{H}_3 = \det(V^{\mathsf{T}} D V) = (\det D)(\det V)^2 = -\widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2.
 $$
 
-## Следствия
+## Dependents
 
 - [Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан](28b-integer-mason-stothers-cubic-wronskian.md)
 - [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)

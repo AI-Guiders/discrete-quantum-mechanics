@@ -1,10 +1,10 @@
 # Единственность совпадения числа плоскостей вращения O_2(d) с d = 3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
+    - **Proof kind:** `Text`
+    - **File:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1.  В $d$-мерном пространстве ([определение кубооктаэдра](../definitions/cuboctahedron-o2-3.md "")) двухосевые вершины $\pm\mathbf{e}_i \pm \mathbf{e}_j$ ($1 \le i < j \le d$) лежат по четвёркам в координатных плоскостях $(e_i, e_j)$. Число таких независимых плоскостей вращения совпадает с размерностью алгебры Ли $\mathfrak{so}(d)$ и равно биномиальному коэффициенту $\binom{d}{2} = \frac{d(d - 1)}{2}$.
 2.  Условие представимости бивектора вращения (ротора) обычным вектором того же $d$-мерного пространства требует равенства числа плоскостей числу осей:

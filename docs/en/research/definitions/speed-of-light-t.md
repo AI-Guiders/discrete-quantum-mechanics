@@ -1,12 +1,12 @@
 # Макроскопическая скорость света c (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файл:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
-    - **Сущность:** [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
-    - **Парный сорт (M):** [Тактовая скорость звена c_0 (сорт M)](speed-of-light-m.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **File:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
+    - **Entity:** [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
+    - **Paired sort (M):** [Тактовая скорость звена c_0 (сорт M)](speed-of-light-m.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Тактовая скорость звена c_0 (сорт M)](speed-of-light-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)
@@ -22,6 +22,6 @@ $$
 
 В системе СИ (до отвязки эталона времени от атома цезия-$133$) $c$ фиксируется как точная константа $299\,792\,458\ \text{м/с}$, что при $c_0 = \sqrt{2}\,c$ задаёт истинный такт $\Delta t = \kappa\,t_P$.
 
-## Следствия
+## Dependents
 
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](../claims/18c-two-speeds-c0-and-c.md)

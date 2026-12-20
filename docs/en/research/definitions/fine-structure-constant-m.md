@@ -1,12 +1,12 @@
 # Постоянная тонкой структуры α_fs (сорт M)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
-    - **Сущность:** [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)
-    - **Парный сорт (T):** [Постоянная тонкой структуры α_fs (сорт T)](fine-structure-constant-t.md)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+    - **Entity:** [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)
+    - **Paired sort (T):** [Постоянная тонкой структуры α_fs (сорт T)](fine-structure-constant-t.md)
 
-## Предпосылки
+## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](cuboctahedron-o2-3.md)
 - [Вихрь (сорт M)](vortex-m.md)
@@ -17,7 +17,7 @@
 
 Величина $\alpha_{\mathrm{fs}} \in \mathbb{Q}(\sqrt{2})$ определяется исключительно геометрическими и комбинаторными инвариантами решётки $O_2(3) \times \mathbb{Z}_{512}$ ($\kappa = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$, $z = 12$, $\mathrm{mod\_bits} = 9$) без привлечения размерных эталонов СИ.
 
-## Следствия
+## Dependents
 
 - [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](../claims/15a-coulomb-force-channels-m97.md)
 - [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](../claims/15b-fine-structure-alpha-q-sqrt2.md)

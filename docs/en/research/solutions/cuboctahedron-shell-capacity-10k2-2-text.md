@@ -1,9 +1,9 @@
 # Подсчёт узлов по вершинам, рёбрам и граням кубооктаэдра
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Solution` (`Solution`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Решает:** [Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2](../problems/cuboctahedron-shell-capacity-10k2-2.md)
-    - **Вид решения:** `Text`
+    - **Type:** `Solution` (`Solution`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Solves:** [Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2](../problems/cuboctahedron-shell-capacity-10k2-2.md)
+    - **Solution kind:** `Text`
 
 Разобьём узлы $k$-й оболочки кубооктаэдра на четыре непересекающихся класса:
 

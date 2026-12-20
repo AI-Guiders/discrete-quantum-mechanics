@@ -1,13 +1,13 @@
 # Голономия (сорт T)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Definition` (`Definition`) · **Домен:** `electrodynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Сущность:** [Голономия](../entities/holonomy.md)
-    - **Парный сорт (M):** [Голономия (сорт M)](holonomy-m.md)
-    - **Wikidata / Справочники:** [`Q907926`](https://www.wikidata.org/wiki/Q907926)
+    - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Entity:** [Голономия](../entities/holonomy.md)
+    - **Paired sort (M):** [Голономия (сорт M)](holonomy-m.md)
+    - **Wikidata / References:** [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 
-## Предпосылки
+## Prerequisites
 
 - [Голономия (сорт M)](holonomy-m.md)
 - [Калибровочная связность (сорт T)](gauge-connection-t.md)

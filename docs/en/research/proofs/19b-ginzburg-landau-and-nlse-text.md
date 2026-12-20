@@ -1,10 +1,10 @@
 # Вывод функционала Гинзбурга–Ландау и НУШ с диссипацией осреднения
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)
-    - **Вид доказательства:** `Text`
-    - **Файл:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)
+    - **Proof kind:** `Text`
+    - **File:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 1.  **Построение функционала $\mathcal{F}_{\mathrm{GL}}[\Phi]$:** медленное поле $\Phi = \mathcal{B}_N z$ преобразуется глобальным сдвигом фазы $\mathrm{U}(1)$ ([11d](../claims/11d-a14-u1-cpt-symmetry.md "")) как $\Phi \mapsto \Phi e^{i\theta}$. Инвариантность плотности свободной энергии от $\theta$ и малость старших производных после $\mathcal{B}_N$ оставляют в разложении лишь $|\Phi|^2$, ведущий член насыщения фазы $|\Phi|^4$ (при $\rho_E \ll K_P$) и первый градиент $|\nabla\Phi|^2$:
    

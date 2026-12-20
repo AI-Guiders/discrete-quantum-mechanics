@@ -1,12 +1,12 @@
 # Оператор Лапласа (Delta_{O_2} / nabla^2)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Operator` (`Operator`) · **Домен:** `lattice-geometry` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Сигнатура:** `F -> F`
-    - **Файлы:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata / Справочники:** [оператор Лапласа (`Q203484`)](https://www.wikidata.org/wiki/Q203484) · [MathWorld](https://mathworld.wolfram.com/Laplacian.html) · [EoM](https://encyclopediaofmath.org/wiki/Laplace_operator) · [ProofWiki](https://proofwiki.org/wiki/Definition:Laplacian) · [nLab](<https://ncatlab.org/nlab/show/Laplace operator>) · [БРЭ](https://old.bigenc.ru/text/operator-laplasa-8b92b1)
+    - **Type:** `Operator` (`Operator`) · **Domain:** `lattice-geometry` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Signature:** `F -> F`
+    - **Files:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Wikidata / References:** [оператор Лапласа (`Q203484`)](https://www.wikidata.org/wiki/Q203484) · [MathWorld](https://mathworld.wolfram.com/Laplacian.html) · [EoM](https://encyclopediaofmath.org/wiki/Laplace_operator) · [ProofWiki](https://proofwiki.org/wiki/Definition:Laplacian) · [nLab](<https://ncatlab.org/nlab/show/Laplace operator>) · [БРЭ](https://old.bigenc.ru/text/operator-laplasa-8b92b1)
 
-## Предпосылки
+## Prerequisites
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)

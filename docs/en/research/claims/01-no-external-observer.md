@@ -1,17 +1,17 @@
 # 01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Axiom`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `1/98` · **Язык:** `ru-RU`
+    - **Type:** `Claim` (`Axiom`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `1/98` · **Language:** `ru-RU`
 
 ## Утверждение
 
 Внешнего наблюдателя за пределами физической природы $\mathfrak{U}$ не существует: любой наблюдатель, прибор и носитель сигнала сам состоит из элементов $\mathfrak{U}$ и взаимодействует внутри неё.
 
-## Доказательство (`Machine`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
+## Proof (`Machine`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator`
 
-## Доказательство (`Text`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
+## Proof (`Text`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
@@ -28,7 +28,7 @@
 
 Следовательно, описание системы обязано строиться строго изнутри $\mathfrak{U}$, без обращения к внешнему наблюдателю или внешнему оракулу.
 
-## Следствия
+## Dependents
 
 - [02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md)
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
