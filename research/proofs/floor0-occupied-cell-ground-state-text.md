@@ -1,14 +1,14 @@
 ---
 type: Proof
-title: "Вывод основного состояния планкона (n_E = 0 при b = 1)"
+title: "Вывод основного состояния занятой ячейки (n_E = 0 при b = 1)"
 description: "Сочетание бинарной занятости b = 1, топологической устойчивости вихря n = +-1 и обнуления n_E в мёртвой зоне |Delta_phi| < 41."
 status: stable
-tags: [proof, text-proof, quantum-dynamics, floor0, planckon, dqm]
+tags: [proof, text-proof, quantum-dynamics, floor0, occupied-cell, dqm]
 domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Text
-proves: "claims/floor0-planckon-ground-state.md"
+proves: "claims/floor0-occupied-cell-ground-state.md"
 file: "docs/ru/making-of/vol2-floors/ch02.md"
 language: ru-RU
 generated:

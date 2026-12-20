@@ -1,8 +1,8 @@
-# Вывод основного состояния планкона (n_E = 0 при b = 1)
+# Вывод основного состояния занятой ячейки (n_E = 0 при b = 1)
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Основное состояние планкона (n_E = 0 при b = 1 и |n| = 1)](../claims/floor0-planckon-ground-state.md)
+    - **Proves:** [Основное состояние занятой ячейки (n_E = 0 при b = 1 и |n| = 1)](../claims/floor0-occupied-cell-ground-state.md)
     - **Proof kind:** `Text`
     - **File:** [`docs/ru/making-of/vol2-floors/ch02.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch02.md)
 
