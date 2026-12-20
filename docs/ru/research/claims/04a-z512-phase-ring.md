@@ -16,7 +16,15 @@
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants`
 
-В `lean/MtCarrier/Spec.lean` теорема `canonical_d3_constants (d : Nat)` по цепному закону `CatalanLaw` фиксирует точные значения параметров $9$-битного регистра: `modBits = 9`, `nRing = 512`, `phiPauli = 256`, `qSquare = 128` и `kP = 64`.
+В `Spec.lean` (строки 237–250) теорема `canonical_d3_constants (d : Nat)` доказывает для произвольного `d : Nat` эквивалентность `CatalanLaw` с системой операторных тождеств:
+
+- `modBits d = d * d`
+- `nRing d = dInSquare * qSquare d`
+- `nRing d = 2 * phiPauli d`
+- `2 ^ (nNeighbors d) = (kP d) ^ 2`
+- `epsDenom d = kP d * qSquare d`
+
+В сочетании с `eq_three_of_catalan_lock : CatalanLock d → d = 3` (строка 253) при `d = 3` это даёт `modBits 3 = 9`, `nRing 3 = 512`, `phiPauli 3 = 256`, `qSquare 3 = 128`, `kP 3 = 64` (конструктивно, без `Classical.choice` и `sorryAx`).
 
 ## Доказательство (`Text`): [Текстовое доказательство разрядности Z_512 и трёх разложений](../proofs/04a-z512-phase-ring-text.md)
 
