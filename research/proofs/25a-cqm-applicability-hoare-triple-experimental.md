@@ -1,7 +1,7 @@
 ---
 type: Proof
 title: "CE-M-05: проверяемые расхождения DQM и CQM на границах регистра"
-description: "Эксперименты на сиде VACUUM_BOIL: мёртвая зона Зенона |Phi| <= 40, пороговая активация Борна (R^2 ≈ 0.98) с насыщением Бекенштейна и логарифмическое туннелирование ln(2u)."
+description: "Эксперименты на сиде VACUUM_BOIL: мёртвая зона Гейзенберга (эффект Зенона) |Phi| <= 40, пороговая активация Борна (R^2 ≈ 0.98) с насыщением Бекенштейна и логарифмическое туннелирование ln(2u)."
 status: stable
 tags: [proof, experimental, critical-experiment, ce-m-05, cqm, born-rule, tunneling, dqm]
 domain: model-theory
