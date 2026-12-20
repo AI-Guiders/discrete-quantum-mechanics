@@ -144,7 +144,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `Machine` — [Машинное доказательство M_hat = 97 (Spec.lean)](proofs/15a-coulomb-force-channels-m97-lean4.md)
 - `Text` — [Текстовое доказательство числа каналов силы M_hat = 97](proofs/15a-coulomb-force-channels-m97-text.md)
 - `Machine` — [Машинное доказательство рационализации alpha_fs и целой части 137 (ContinuumPhysics.lean)](proofs/15b-fine-structure-alpha-q-sqrt2-lean4.md)
-- `Text` — [Вывод аргументов, точная форма в Q(sqrt(2)) и оценка 137 < alpha_fs^-1 < 138](proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
+- `Text` — [Вывод аргументов, сведение к задаче в Q(sqrt(2)) и статус анзаца alpha_fs](proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
 - `Text` — [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](proofs/16-zigzag-mass-mechanism-text.md)
 - `Text` — [Текстовое доказательство лестницы энергии n_E в занятой ячейке](proofs/16a-floor0-energy-ladder-ne-text.md)
 - `Text` — [Текстовое доказательство минимального радиуса одевания R_dress = dx](proofs/16b-floor1-dressing-radius-and-cloud-text.md)
@@ -230,7 +230,11 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 
 ## Problems (`Problem`)
 
+- `electrodynamics` — [Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части](problems/alpha-fs-q-sqrt2-reduction.md)
+- `gravity` — [Задача: эйкональный интеграл гравитационного отклонения света](problems/eikonal-light-deflection-integral.md)
 - `gravity` — [Задача: ядро матрицы связей гравитационной волны Ma = 0](problems/gw-kernel-matrix-m.md)
+- `quantum-dynamics` — [Задача: множитель затухания на решётке и асимптотики туннелирования](problems/lattice-tunneling-asymptotics.md)
+- `lattice-geometry` — [Задача: отбор объединений орбит Мура по делимости (1 + z) | 520](problems/moore-orbits-isotropy-divisibility.md)
 
 ## Research Diary
 

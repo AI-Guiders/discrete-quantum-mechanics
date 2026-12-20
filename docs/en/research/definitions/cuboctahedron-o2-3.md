@@ -55,3 +55,4 @@ $$
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](../operators/laplace-operator.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
+- [Задача: отбор объединений орбит Мура по делимости (1 + z) | 520](../problems/moore-orbits-isotropy-divisibility.md)
