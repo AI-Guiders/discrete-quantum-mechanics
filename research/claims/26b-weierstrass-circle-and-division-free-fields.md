@@ -15,7 +15,7 @@ generated:
   at: "2026-12-20T18:00:00Z"
 ---
 
-Для любого $Q \in \mathbb{N}_+$ однородный вектор Вейерштрасса $(X_T, Y_T, R_T)^{\mathsf{T}} = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\, 2\mathcal{C}_Q\mathcal{S}_Q,\, \|\mathbf{u}_Q\|_2^2)^{\mathsf{T}}$ тождественно лежит на рациональной окружности $S^1(\mathbb{Q})$ и не имеет делителей нуля на алмазе $L^1$:
+Для любого $Q \in \mathbb{N}_+$ однородный вектор Вейерштрасса $(X_T, Y_T, R_T)^{\mathsf{T}} = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\, 2\mathcal{C}_Q\mathcal{S}_Q,\, \|\mathbf{u}_Q\|_2^2)^{\mathsf{T}}$ тождественно лежит на рациональной окружности $S^1(\mathbb{Q})$ и не имеет делителей нуля на $L^1$-окружности $S_{L^1}(Q)$:
 
 $$
 X_T^2 + Y_T^2 \equiv R_T^2, \qquad
