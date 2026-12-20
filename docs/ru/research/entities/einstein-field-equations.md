@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Entity` (`Equation`) · **Домен:** `gravity` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Представление в сорте M:** [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
+    - **Представление в сорте M:** [Оператор упругой деформации и дискретной кривизны Редже–Эйнштейна](../operators/regge-einstein-strain-operator.md)
     - **Представление в сорте T:** [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](../claims/20a-gravity-elastic-regge-einstein.md)
     - **Wikidata / Справочники:** [Уравнения Эйнштейна (`Q273711`)](https://www.wikidata.org/wiki/Q273711) · [MathWorld](https://mathworld.wolfram.com/EinsteinFieldEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Einstein_equations) · [nLab](<https://ncatlab.org/nlab/show/Einstein equation>) · [БРЭ](https://old.bigenc.ru/text/uravneniia-einshteina-af338a)
 

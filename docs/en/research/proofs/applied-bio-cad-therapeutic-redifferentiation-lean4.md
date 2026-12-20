@@ -1,0 +1,12 @@
+# Формальная верификация противофазной терапии Bio-CAD и эпигенетического сброса CpG в Lean 4
+
+!!! info "OKF / OSN Passport"
+    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](../claims/saturation-mutagenesis-and-counterphase-bio-cad.md)
+    - **Proof kind:** `Machine`
+    - **Prover / verifier:** `Lean 4`
+    - **File:** [`lean/MtCarrier/SuperconductorBioCad.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/SuperconductorBioCad.lean)
+    - **Theorem:** `applied_bio_cad_therapeutic_redifferentiation_and_epigenetic_reset_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

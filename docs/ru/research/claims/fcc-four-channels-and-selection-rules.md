@@ -1,12 +1,13 @@
 # Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `100/167` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `101/175` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
 - [Гранецентрированная кубическая решётка Lambda_FCC](../definitions/fcc-lattice.md)
 - [Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
+- [Четырёхканальный нильпотентный каскадный оператор M_chan = I_4 + N_nil](../operators/four-channel-nilpotent-cascade-operator.md)
 
 На $k$-й координационной сфере $S_k$ ($k \ge 1$) ГЦК-решётки $\Lambda_{\mathrm{FCC}}$ с графовым расстоянием $k = \max\bigl(a, \frac{a+b+c}{2}\bigr)$:
 
@@ -36,6 +37,7 @@ $$
 
 ## Следствия
 
+- [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](cotranslational-linear-protein-folding-and-pauling-corey.md)
 - [Канальный потолок времени удержания возбуждений на Этаже 1](floor1-excitation-channel-lifetime-ceiling.md)
 
 *[DAG]: Ориентированный ациклический граф

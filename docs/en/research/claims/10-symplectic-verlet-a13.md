@@ -1,7 +1,7 @@
 # Теорема A13: единственность двухшагового симплектического закона Верле
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `20/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `20/175` · **Language:** `ru-RU`
     - **Wikidata / References:** [Интегрирование Верле (`Q2984997`)](https://www.wikidata.org/wiki/Q2984997)
 
 ## Prerequisites
@@ -54,6 +54,7 @@ $$
 - [Квадратура с треугольным ядром Грина, парабола Верле с периодом 1024 и тетраэдральное действие](verlet-parabola-period-1024-and-action.md)
 - [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
+- [Симплектический шаг Верле и полевые операторы Лагранжа и Гамильтона (L_world, H_world)](../operators/verlet-lagrangian-hamiltonian-operators.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

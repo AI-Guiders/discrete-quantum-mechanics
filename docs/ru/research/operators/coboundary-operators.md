@@ -42,9 +42,12 @@
 - [Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
 - [Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
 - [Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
+- [Матричный комплекс когомологий де Рама и обращение нильпотентных матриц](../claims/26g-de-rham-cohomology-and-nilpotent-inversion.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Голономия (сорт M)](../definitions/holonomy-m.md)
 - [Число намотки (сорт M)](../definitions/winding-number-m.md)
+- [Сопряжённые кограничные операторы d_0^dagger, d_1^dagger (кодифференциалы)](codifferential-operators.md)
+- [Оператор евклидова расщепления голономии (ветвь k_e и остаток A_e)](holonomy-branch-split-operator.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](laplace-operator.md)
 
 *[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)

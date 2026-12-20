@@ -1,7 +1,7 @@
 # Полное квантование фазового пространства и всех наблюдаемых в сорте M
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `128/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `131/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -9,6 +9,7 @@
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833](nonsingular-pauli-black-hole-core.md)
+- [Оператор расщепления фазового пространства Вейля–Швингера на Z_512 <-> Z_8 x Z_64](../operators/weyl-schwinger-phase-space-operator.md)
 
 На носителе $O_2(3) \times \mathbb{Z}/512\mathbb{Z}$ в сорте $\mathcal{M}$ все наблюдаемые квантованы по конечному или дискретному целочисленному спектру:
 

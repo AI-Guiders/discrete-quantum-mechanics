@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/22e-coherent-barrier-collapse-139.md
   - claims/multibody-holonomy-bilinear-operators.md
+  - operators/heisenberg-pauli-gate-and-energy-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

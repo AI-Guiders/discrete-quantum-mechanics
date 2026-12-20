@@ -12,6 +12,7 @@ depends_on:
   - claims/04a-z512-phase-ring.md
   - definitions/gauge-connection-m.md
   - definitions/winding-number-m.md
+  - operators/holonomy-branch-split-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

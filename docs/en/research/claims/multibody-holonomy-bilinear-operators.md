@@ -1,7 +1,7 @@
 # Билинейные операторы многочастичного окружения
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `149/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `154/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -38,6 +38,7 @@ $$
 ## Dependents
 
 - [Открытие каталитических ворот в инкапсулированном 3D-автомате](encapsulated-3d-catalytic-gate.md)
+- [Аддитивный гомоморфизм многокомпонентной внешней среды и достаточность одеяла Маркова](markov-blanket-environment-homomorphism.md)
 - [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](../theories/kohn-sham-dft.md)
 

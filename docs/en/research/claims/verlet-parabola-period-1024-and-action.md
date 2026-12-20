@@ -1,12 +1,13 @@
 # Квадратура с треугольным ядром Грина, парабола Верле с периодом 1024 и тетраэдральное действие
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `158/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `164/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
 - [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
+- [Симплектический шаг Верле и полевые операторы Лагранжа и Гамильтона (L_world, H_world)](../operators/verlet-lagrangian-hamiltonian-operators.md)
 
 Для двухтактовой схемы Верле на кольце $\mathbb{Z}/512\mathbb{Z}$ при старте из состояния покоя:
 

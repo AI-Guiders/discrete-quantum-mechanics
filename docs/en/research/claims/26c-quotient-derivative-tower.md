@@ -1,11 +1,12 @@
 # Высшие разностные производные частного без полюсов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](26b-weierstrass-circle-and-division-free-fields.md)
+- [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)
 
 Для целочисленных функций $f, g : \mathbb{Z} \to \mathbb{Z}$ с разностным оператором $(Df)(x) = f(x+1) - f(x)$ и однородными числителями и знаменателями высших разностных производных частного:
 

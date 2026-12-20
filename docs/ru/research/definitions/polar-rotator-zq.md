@@ -33,6 +33,8 @@ $$
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
 - [Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности](../claims/discrete-euler-identity.md)
 - [Рациональные двусторонние вилки для числа pi на ротаторе](../claims/rational-pi-brackets.md)
+- [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)
+- [Полярно-проективный оператор Вейерштрасса (M, phi) <-> [X : Y : R]](../operators/weierstrass-polar-projective-operator.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

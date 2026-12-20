@@ -1,11 +1,12 @@
 # Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
+- [Полярно-проективный оператор Вейерштрасса (M, phi) <-> [X : Y : R]](../operators/weierstrass-polar-projective-operator.md)
 
 Для любого $Q \in \mathbb{N}_+$ однородный вектор Вейерштрасса $(X_T, Y_T, R_T)^{\mathsf{T}} = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\, 2\mathcal{C}_Q\mathcal{S}_Q,\, \|\mathbf{u}_Q\|_2^2)^{\mathsf{T}}$ тождественно лежит на рациональной окружности $S^1(\mathbb{Q})$ и не имеет делителей нуля на $L^1$-окружности $S_{L^1}(Q)$:
 

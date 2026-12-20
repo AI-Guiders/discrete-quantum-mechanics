@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/worldline-potential-denominator-balance.md
   - definitions/fcc-lattice.md
+  - operators/verlet-lagrangian-hamiltonian-operators.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

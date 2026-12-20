@@ -1,7 +1,7 @@
 # Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `41/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `41/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 

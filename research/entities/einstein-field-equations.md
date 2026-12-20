@@ -8,7 +8,7 @@ domain: gravity
 osn_kind: Entity
 kind: Equation
 wikidata: "Q273711"
-sort_m: "definitions/cuboctahedron-o2-3.md"
+sort_m: "operators/regge-einstein-strain-operator.md"
 sort_t: "claims/20a-gravity-elastic-regge-einstein.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md

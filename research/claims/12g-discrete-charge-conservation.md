@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/12f-discrete-ampere-gauss-electric.md
   - operators/coboundary-operators.md
+  - operators/codifferential-operators.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

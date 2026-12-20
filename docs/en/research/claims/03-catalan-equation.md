@@ -1,7 +1,7 @@
 # Физическое происхождение уравнения Каталана и единственность d = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/175` · **Language:** `ru-RU`
     - **Wikidata / References:** [Гипотеза Каталана (`Q174955`)](https://www.wikidata.org/wiki/Q174955) · [MathWorld](https://mathworld.wolfram.com/CatalansConjecture.html)
 
 ## Prerequisites
@@ -82,6 +82,7 @@ $$
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Кулоновский замок размерности d = 3](gaussian-coulomb-lock-d3.md)
 - [Замок делимости Гейзенберга на d = 3](heisenberg-divisibility-lock-d3.md)
+- [Эквивалентность Каталана для замыкания 21 смыслового класса Румера на второй сфере S_2(3) = 42](rumer-21-classes-second-shell-catalan-equivalence.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

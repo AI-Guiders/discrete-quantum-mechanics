@@ -11,6 +11,7 @@ depends_on:
   - claims/09a-a5-vacuum-floor.md
   - claims/17a-c13-clique-atlas-k4-k5.md
   - claims/18b-planck-si-bridge.md
+  - operators/regge-einstein-strain-operator.md
   - operators/measurement-operator-bn.md
 language: ru-RU
 generated:

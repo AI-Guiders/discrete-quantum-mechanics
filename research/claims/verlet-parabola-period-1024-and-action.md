@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/10-symplectic-verlet-a13.md
   - claims/04a-z512-phase-ring.md
+  - operators/verlet-lagrangian-hamiltonian-operators.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

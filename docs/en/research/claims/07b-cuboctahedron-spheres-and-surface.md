@@ -1,7 +1,7 @@
 # Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `13/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `13/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -52,9 +52,12 @@
 - [Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](26f-simpson-cubature-on-o2d.md)
 - [Матричный комплекс когомологий де Рама и обращение нильпотентных матриц](26g-de-rham-cohomology-and-nilpotent-inversion.md)
+- [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](b-dna-helix-geometry-and-major-groove-barcode.md)
 - [Горизонтная кривизна каузального пузыря Lambda_bubble](causal-bubble-horizon-lambda.md)
 - [Ковалентные радиусы первых трёх периодов и кратных связей](covalent-radii-periods-1-to-3.md)
 - [Валентные углы гидридов из кванта упаковки кубооктаэдра](hydride-bond-angles.md)
+- [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](morphogenesis-topologies-and-cortical-column-41.md)
+- [Эквивалентность Каталана для замыкания 21 смыслового класса Румера на второй сфере S_2(3) = 42](rumer-21-classes-second-shell-catalan-equivalence.md)
 - [Тождественное сокращение масштаба этажа K в геометрии O_2(3), кванте действия и операторе ворот](scale-invariance-action-and-cuboctahedron.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)

@@ -1,12 +1,13 @@
 # Синонимичность 14/16 стеблей и сохранение октетов Румера
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `167/167` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `174/175` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Предпосылки
 
 - [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Биомолекулярные операторы инволюции Румера на Z_4 / Z_16 и укладки в пазы K_4](../operators/rumer-z4-k4-folding-operators.md)
 
 ## Утверждение
 
@@ -22,6 +23,7 @@
 
 ## Следствия
 
+- [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](saturation-mutagenesis-and-counterphase-bio-cad.md)
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](../next-steps/claude-conjectures-catalog1.md)
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](../next-steps/dynamic-codon-step-length.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

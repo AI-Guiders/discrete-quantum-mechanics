@@ -11,6 +11,7 @@ depends_on:
   - claims/12a-a10-flux-quantization.md
   - definitions/gauge-connection-m.md
   - operators/coboundary-operators.md
+  - operators/codifferential-operators.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

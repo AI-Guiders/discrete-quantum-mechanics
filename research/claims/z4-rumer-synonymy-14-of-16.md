@@ -10,6 +10,7 @@ osn_kind: Theorem
 wikidata: "Q180618"
 depends_on:
   - definitions/z4-base-register-and-rumer-octets.md
+  - operators/rumer-z4-k4-folding-operators.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

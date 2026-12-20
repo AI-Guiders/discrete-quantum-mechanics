@@ -12,6 +12,7 @@ depends_on:
   - claims/energy-operator-spectrum-0-to-6-squares.md
   - claims/12a-a10-flux-quantization.md
   - claims/nonsingular-pauli-black-hole-core.md
+  - operators/weyl-schwinger-phase-space-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

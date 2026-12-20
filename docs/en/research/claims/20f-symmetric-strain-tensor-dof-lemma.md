@@ -1,7 +1,7 @@
 # Лемма: симметрия тензора деформации h_ij и 6 степеней свободы
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 

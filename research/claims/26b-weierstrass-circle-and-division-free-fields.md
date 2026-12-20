@@ -9,6 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/26a-constant-wronskian-and-newton-leibniz.md
+  - operators/weierstrass-polar-projective-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

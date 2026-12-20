@@ -8,7 +8,7 @@ domain: chemistry
 osn_kind: Entity
 kind: Equation
 wikidata: "Q272621"
-sort_m: "claims/fcc-dirac-green-function.md"
+sort_m: "operators/fcc-graph-dirac-operator.md"
 sort_t: "claims/09c-a4-spinor-coherence.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md

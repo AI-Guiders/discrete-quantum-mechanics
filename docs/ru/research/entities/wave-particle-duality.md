@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Entity` (`Object`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Представление в сорте M:** [Корпускулярно-волновой дуализм из сдвинутого деления на 512](../claims/wave-particle-duality-quotient-remainder.md)
+    - **Представление в сорте M:** [Оператор евклидова расщепления голономии (ветвь k_e и остаток A_e)](../operators/holonomy-branch-split-operator.md)
     - **Представление в сорте T:** [Пороговое происхождение правила Борна на 13 фазовых классах вакуума](../claims/threshold-born-rule.md)
     - **Wikidata / Справочники:** [корпускулярно-волновой дуализм (`Q193068`)](https://www.wikidata.org/wiki/Q193068) · [ProofWiki](https://proofwiki.org/wiki/Definition:Wave-Particle_Duality)
 

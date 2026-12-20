@@ -11,6 +11,7 @@ depends_on:
   - definitions/cuboctahedron-o2-3.md
   - definitions/fcc-lattice.md
   - claims/15b-fine-structure-alpha-q-sqrt2.md
+  - operators/fcc-graph-dirac-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

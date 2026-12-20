@@ -11,6 +11,7 @@ depends_on:
   - claims/11b-a6-pauli-ceiling-mixing.md
   - claims/11c-a8-heisenberg-deadband-41.md
   - claims/16a-floor0-energy-ladder-ne.md
+  - operators/heisenberg-pauli-gate-and-energy-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

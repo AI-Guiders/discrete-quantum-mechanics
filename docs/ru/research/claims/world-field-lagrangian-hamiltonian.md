@@ -1,12 +1,13 @@
 # Полевые плотности Лагранжиана и Гамильтониана на решётке FCC
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `166/167` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `173/175` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
 - [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)
 - [Гранецентрированная кубическая решётка Lambda_FCC](../definitions/fcc-lattice.md)
+- [Симплектический шаг Верле и полевые операторы Лагранжа и Гамильтона (L_world, H_world)](../operators/verlet-lagrangian-hamiltonian-operators.md)
 
 Для трёхмерного поля на решётке $\Lambda_{\mathrm{FCC}}$ в $13$-узловой звезде $\mathcal{C}_{13} = \{0\} \cup O_2(3)$:
 

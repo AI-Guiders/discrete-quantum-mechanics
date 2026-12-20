@@ -9,6 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/26b-weierstrass-circle-and-division-free-fields.md
+  - operators/weierstrass-polar-projective-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

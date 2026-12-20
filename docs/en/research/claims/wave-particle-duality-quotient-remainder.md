@@ -1,12 +1,13 @@
 # Корпускулярно-волновой дуализм из сдвинутого деления на 512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `162/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `169/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
+- [Оператор евклидова расщепления голономии (ветвь k_e и остаток A_e)](../operators/holonomy-branch-split-operator.md)
 
 Для любой разности фаз $\delta = \varphi_y - \varphi_x \in (-512, 512)$ на рёбрах решётки $\Lambda_{\mathrm{FCC}}$ единственное сдвинутое деление с остатком на $N_{\mathrm{ring}} = 512$:
 

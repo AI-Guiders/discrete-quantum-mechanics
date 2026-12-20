@@ -1,11 +1,13 @@
 # Матричный комплекс когомологий де Рама и обращение нильпотентных матриц
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
+- [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
+- [Четырёхканальный нильпотентный каскадный оператор M_chan = I_4 + N_nil](../operators/four-channel-nilpotent-cascade-operator.md)
 
 Граничные матрицы инцидентности $D_0$ (рёбра), $D_1$ (грани) и $D_2$ (трёхмерные ячейки) удовлетворяют условиям комплекса де Рама, а любая унипотентная матрица с нильпотентной добавкой третьей степени обращается в кольце $M_n(\mathbb{Z})$ без деления:
 

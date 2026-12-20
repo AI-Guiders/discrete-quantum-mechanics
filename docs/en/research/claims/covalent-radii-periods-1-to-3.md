@@ -1,7 +1,7 @@
 # Ковалентные радиусы первых трёх периодов и кратных связей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `93/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `93/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -48,9 +48,12 @@ $$
 
 ## Dependents
 
+- [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](b-dna-helix-geometry-and-major-groove-barcode.md)
+- [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](cotranslational-linear-protein-folding-and-pauling-corey.md)
 - [Энергия диссоциации молекулы водорода H_2](hydrogen-molecule-dissociation-h2.md)
 - [Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13](peptide-backbone-diophantine-13.md)
 - [Подавление бокового pi-перекрывания в третьем периоде](silicon-pi-bond-suppression.md)
+- [Квант водородной связи, гидролиз АТФ и фазовые переходы воды](water-phase-transitions-and-atp-quantum.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](../theories/kohn-sham-dft.md)
 
 *[DAG]: Directed Acyclic Graph

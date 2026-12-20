@@ -1,12 +1,13 @@
 # Открытие каталитических ворот в инкапсулированном 3D-автомате
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `150/167` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `155/175` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
 - [Билинейные операторы многочастичного окружения](multibody-holonomy-bilinear-operators.md)
+- [Пороговый затвор Гейзенберга–Паули Phi_gate и оператор энергии n_E](../operators/heisenberg-pauli-gate-and-energy-operator.md)
 
 Для центральной молекулы с амплитудой $\mu_{\mathrm{center}} = N_\varphi = 13$ на входе инкапсулированного 3D-автомата $\Psi_{\mathrm{out}} = \mathrm{runCarrierAutomatonOp}(3, t, \Psi_{\mathrm{in}})$:
 
@@ -66,6 +67,7 @@ $$
 
 ## Dependents
 
+- [Аддитивный гомоморфизм многокомпонентной внешней среды и достаточность одеяла Маркова](markov-blanket-environment-homomorphism.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](../theories/kohn-sham-dft.md)
 
 *[DAG]: Directed Acyclic Graph

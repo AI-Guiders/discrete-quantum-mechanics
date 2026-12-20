@@ -8,7 +8,7 @@ domain: quantum-dynamics
 osn_kind: Entity
 kind: Object
 wikidata: "Q193068"
-sort_m: "claims/wave-particle-duality-quotient-remainder.md"
+sort_m: "operators/holonomy-branch-split-operator.md"
 sort_t: "claims/threshold-born-rule.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md

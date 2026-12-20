@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - definitions/fcc-lattice.md
   - claims/08a-a1-causality.md
+  - operators/four-channel-nilpotent-cascade-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

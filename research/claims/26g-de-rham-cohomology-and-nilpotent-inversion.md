@@ -9,6 +9,8 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/07b-cuboctahedron-spheres-and-surface.md
+  - operators/coboundary-operators.md
+  - operators/four-channel-nilpotent-cascade-operator.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

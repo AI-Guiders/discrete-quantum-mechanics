@@ -31,6 +31,7 @@ $$
 
 - [Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
 - [Мировая линия (сорт M)](../definitions/world-line-m.md)
+- [Симплектический шаг Верле и полевые операторы Лагранжа и Гамильтона (L_world, H_world)](verlet-lagrangian-hamiltonian-operators.md)
 
 *[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format

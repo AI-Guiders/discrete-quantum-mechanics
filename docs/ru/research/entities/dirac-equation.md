@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Entity` (`Equation`) · **Домен:** `chemistry` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Представление в сорте M:** [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
+    - **Представление в сорте M:** [Графовый оператор Дирака H_Dirac^FCC(Z) на координационных сферах ГЦК](../operators/fcc-graph-dirac-operator.md)
     - **Представление в сорте T:** [Теорема A4: спинорная когерентность U(1) x SU(2)](../claims/09c-a4-spinor-coherence.md)
     - **Wikidata / Справочники:** [уравнение Дирака (`Q272621`)](https://www.wikidata.org/wiki/Q272621) · [MathWorld](https://mathworld.wolfram.com/DiracEquation.html) · [nLab](<https://ncatlab.org/nlab/show/Dirac equation>)
 
