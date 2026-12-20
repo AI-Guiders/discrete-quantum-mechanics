@@ -506,6 +506,7 @@
 - `quantum-dynamics` — [Предельная скорость распространения сигнала (c_0 и c)](entities/speed-of-light.md)
 - `quantum-dynamics` — [Спинор](entities/spinor.md)
 - `electrodynamics` — [Константа сильного взаимодействия α_s](entities/strong-coupling-alpha-s.md)
+- `model-theory` — [Машина Тьюринга (ФМТ | АМТ)](entities/turing-machine.md)
 - `electrodynamics` — [Вихрь](entities/vortex.md)
 - `quantum-dynamics` — [Корпускулярно-волновой дуализм](entities/wave-particle-duality.md)
 - `electrodynamics` — [Угол Вайнберга sin²θ_W](entities/weinberg-angle.md)

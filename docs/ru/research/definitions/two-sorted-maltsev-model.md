@@ -70,6 +70,7 @@ $$
 - [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
 - [Спинор](../entities/spinor.md)
 - [Константа сильного взаимодействия α_s](../entities/strong-coupling-alpha-s.md)
+- [Машина Тьюринга (ФМТ | АМТ)](../entities/turing-machine.md)
 - [Вихрь](../entities/vortex.md)
 - [Корпускулярно-волновой дуализм](../entities/wave-particle-duality.md)
 - [Угол Вайнберга sin²θ_W](../entities/weinberg-angle.md)
@@ -81,3 +82,5 @@ $$
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
+*[АМТ]: Абстрактная машина Тьюринга
+*[ФМТ]: Физическая машина Тьюринга

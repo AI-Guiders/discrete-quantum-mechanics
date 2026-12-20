@@ -24,9 +24,12 @@
 - [Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
 - [Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md)
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
+- [Машина Тьюринга (ФМТ | АМТ)](../entities/turing-machine.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
+*[АМТ]: Абстрактная машина Тьюринга
+*[ФМТ]: Физическая машина Тьюринга

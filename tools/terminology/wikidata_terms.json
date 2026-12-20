@@ -7535,5 +7535,26 @@
     "bre_id": "neperovo-chislo-1ba02c",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "машина Тьюринга": {
+    "query": "машина Тьюринга",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q163310",
+    "label_ru": "машина Тьюринга",
+    "label_en": "Turing machine",
+    "aliases_ru": [
+      "детерминированная машина Тьюринга"
+    ],
+    "aliases_en": [
+      "deterministic Turing machine"
+    ],
+    "mathworld_id": "TuringMachine",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Turing_Machine",
+    "nlab_id": "",
+    "bre_id": "mashina-t-iuringa-0191da",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }
