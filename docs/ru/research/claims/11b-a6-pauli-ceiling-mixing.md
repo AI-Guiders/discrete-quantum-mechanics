@@ -36,5 +36,5 @@
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833](nonsingular-pauli-black-hole-core.md)
 - [Предел разрушения Паули и скачок дислокации Бюргерса](pauli-fracture-ceiling-and-burgers-jump.md)
-- [Полупорог плотности состояний Паули P_Pauli(3) = 2048](../definitions/pauli-density-threshold.md)
+- [Полупорог плотности Паули P_Pauli(3) = 2048](../definitions/pauli-density-threshold.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

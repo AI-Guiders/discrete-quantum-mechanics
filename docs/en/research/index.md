@@ -451,7 +451,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - `quantum-dynamics` — [Световой конус (сорт M)](definitions/light-cone-m.md)
 - `quantum-dynamics` — [Световой конус (сорт T)](definitions/light-cone-t.md)
 - `foundations` — [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](definitions/natural-coordinates.md)
-- `quantum-dynamics` — [Полупорог плотности состояний Паули P_Pauli(3) = 2048](definitions/pauli-density-threshold.md)
+- `quantum-dynamics` — [Полупорог плотности Паули P_Pauli(3) = 2048](definitions/pauli-density-threshold.md)
 - `foundations` — [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](definitions/polar-rotator-zq.md)
 - `quantum-dynamics` — [Тактовая скорость звена c_0 (сорт M)](definitions/speed-of-light-m.md)
 - `quantum-dynamics` — [Макроскопическая скорость света c (сорт T)](definitions/speed-of-light-t.md)
