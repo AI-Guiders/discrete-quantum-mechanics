@@ -55,6 +55,7 @@
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](../claims/18c-two-speeds-c0-and-c.md)
 - [18d. Эталон секунды дискретной модели без атома цезия-133 и G](../claims/18d-second-without-cesium.md)
+- [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](../claims/19a-navier-stokes-and-vortex-regularization.md)
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)
 - [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)

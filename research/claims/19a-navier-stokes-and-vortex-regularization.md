@@ -11,6 +11,7 @@ depends_on:
   - claims/08a-a1-causality.md
   - claims/11a-a7-density-ceiling.md
   - claims/16b-floor1-dressing-radius-and-cloud.md
+  - claims/19-bohm-pressure-lemma.md
   - definitions/vortex-m.md
   - operators/measurement-operator-bn.md
 language: ru-RU

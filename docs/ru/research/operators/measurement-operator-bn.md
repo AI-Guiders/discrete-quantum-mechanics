@@ -32,6 +32,7 @@ $$
 
 - [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
+- [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](../claims/19a-navier-stokes-and-vortex-regularization.md)
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)
 - [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)

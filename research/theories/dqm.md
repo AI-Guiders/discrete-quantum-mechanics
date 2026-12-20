@@ -57,6 +57,7 @@ depends_on:
   - claims/18b-planck-si-bridge.md
   - claims/18c-two-speeds-c0-and-c.md
   - claims/18d-second-without-cesium.md
+  - claims/19-bohm-pressure-lemma.md
   - claims/19a-navier-stokes-and-vortex-regularization.md
   - claims/19b-ginzburg-landau-and-nlse.md
   - claims/19c-lattice-tunneling-and-born-rule.md
