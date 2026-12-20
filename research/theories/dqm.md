@@ -89,6 +89,20 @@ depends_on:
   - claims/24d-allometry-scaling-ladder.md
   - claims/25a-cqm-applicability-hoare-triple.md
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
+  - claims/26a-constant-wronskian-and-newton-leibniz.md
+  - claims/26b-weierstrass-circle-and-division-free-fields.md
+  - claims/26c-quotient-derivative-tower-and-simpson-derham.md
+  - claims/26d-integer-polar-bijection-and-hyperbolic-inversion.md
+  - claims/26e-discrete-fresnel-gauss-sums-and-parseval.md
+  - claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md
+  - claims/27b-pade-tower-monoid-and-hadamard-diagonalization.md
+  - claims/27c-root-free-cubic-pade-and-adjacent-escape.md
+  - claims/28a-planetary-frame-f3-and-hankel-vandermonde.md
+  - claims/28b-integer-mason-stothers-cubic-wronskian.md
+  - claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md
+  - claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md
+  - claims/29b-counterwave-dichotomy-and-model-independence.md
+  - claims/29c-constructive-reals-stern-brocot-and-malcev.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 file: "lean/MtCarrier/Spec.lean"

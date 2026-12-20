@@ -1,7 +1,7 @@
 # 06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `11/82` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `11/96` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [кубооктаэдр (`Q847941`)](https://www.wikidata.org/wiki/Q847941) · [MathWorld](https://mathworld.wolfram.com/Cuboctahedron.html)
 
 ## Предпосылки (сгенерировано из `depends_on`)

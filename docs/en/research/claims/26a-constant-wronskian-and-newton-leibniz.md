@@ -1,0 +1,47 @@
+# 26a. Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `81/96` · **Язык:** `ru-RU`
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
+
+Для любого положительного четверть-периода $Q \in \mathbb{N}_+$ на циклическом кольце $\mathbb{Z}_{4Q}$ дискретный вронскиан единичного шага ротатора $\mathbf{u}_Q(\varphi)$ тождественно постоянен в каждой точке кольца (включая угловые вершины смены наклона):
+
+$$
+\mathcal{W}_Q(\varphi) := \det\bigl[\mathbf{u}_Q(\varphi),\; \mathbf{u}_Q(\varphi + 1)\bigr] = \mathbf{u}_Q(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_Q(\varphi) \equiv Q,
+$$
+
+а конечная сумма первой разности любой целочисленной функции $F : \mathbb{Z} \to \mathbb{Z}$ удовлетворяет точной формуле Ньютона–Лейбница:
+
+$$
+\sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a).
+$$
+
+
+## Доказательство (`Machine`): [Формальное доказательство постоянного вронскиана и Ньютона–Лейбница в Lean 4](../proofs/26a-constant-wronskian-and-newton-leibniz-lean4.md)
+
+*Lean 4:* [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean) · `thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz`
+
+## Доказательство (`Text`): [Доказательство постоянства разностного вронскиана на Z_4Q](../proofs/26a-constant-wronskian-and-newton-leibniz-text.md)
+
+*Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
+
+Внутри первого квадранта ($0 \le m < Q$) вектор $\mathbf{u}_Q(m) = (Q - m, m)^{\mathsf{T}}$ и его сдвиг $\mathbf{u}_Q(m+1) = (Q - m - 1, m + 1)^{\mathsf{T}}$ дают определитель:
+
+$$
+\det\begin{pmatrix} Q - m & Q - m - 1 \\ m & m + 1 \end{pmatrix} = (Q - m)(m + 1) - m(Q - m - 1) = Q.
+$$
+
+Поскольку поворот на четверть периода задаётся унимодулярной матрицей $J \in \mathrm{SL}_2(\mathbb{Z})$ ($\det J = 1$), для любого $\varphi$ имеем $\mathcal{W}_Q(\varphi + Q) = \det(J)\, \mathcal{W}_Q(\varphi) = \mathcal{W}_Q(\varphi) = Q$, включая граничные вершины $\varphi \equiv 0 \pmod Q$. Тождество Ньютона–Лейбница следует по индукции по $N$ из взаимного сокращения промежуточных слагаемых.
+
+
+## Следствия (где используется)
+
+- [26b. Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](26b-weierstrass-circle-and-division-free-fields.md)
+- [26e. Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](26e-discrete-fresnel-gauss-sums-and-parseval.md)
+- [27a. Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
+- [28c. Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
