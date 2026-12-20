@@ -1,7 +1,7 @@
 # Алгебра Клиффорда–Паули на полярной ячейке
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `119/140` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `118/139` · **Language:** `ru-RU`
 
 ## Prerequisites
 

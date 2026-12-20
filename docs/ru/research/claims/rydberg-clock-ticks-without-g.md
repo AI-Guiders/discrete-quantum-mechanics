@@ -1,7 +1,7 @@
 # Атомный эталон времени через период Ридберга водорода без G и цезия-133
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Prediction`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `128/140` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Prediction`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `127/139` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -50,6 +50,12 @@ $$
 N_{\mathrm{Ry}} = 8\pi\,\frac{26\sqrt{41}}{\sqrt{512}}\,\alpha_{\mathrm{fs}}^{-12}.
 $$
 
+## Следствия
+
+- [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
 *[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

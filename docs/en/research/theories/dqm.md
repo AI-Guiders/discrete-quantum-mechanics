@@ -56,7 +56,7 @@
 - [Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
 - [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](../claims/18c-two-speeds-c0-and-c.md)
-- [Эталон секунды дискретной модели без атома цезия-133 и G](../claims/18d-second-without-cesium.md)
+- [Атомный эталон времени через период Ридберга водорода без G и цезия-133](../claims/rydberg-clock-ticks-without-g.md)
 - [Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
 - [Гидродинамический предел Навье–Стокса в сорте T](../claims/navier-stokes-hydrodynamic-limit.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](../claims/vortex-singularity-regularization.md)

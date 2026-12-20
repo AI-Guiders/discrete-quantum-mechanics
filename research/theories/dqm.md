@@ -63,7 +63,7 @@ depends_on:
   - claims/18a-natural-units-ladder.md
   - claims/18b-planck-si-bridge.md
   - claims/18c-two-speeds-c0-and-c.md
-  - claims/18d-second-without-cesium.md
+  - claims/rydberg-clock-ticks-without-g.md
   - claims/19-bohm-pressure-lemma.md
   - claims/navier-stokes-hydrodynamic-limit.md
   - claims/vortex-singularity-regularization.md
