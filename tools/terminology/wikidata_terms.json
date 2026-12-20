@@ -7448,5 +7448,92 @@
     "bre_id": "barionnaia-asimmetriia-vselennoi-a3fd19",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "пи": {
+    "query": "пи",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q167",
+    "label_ru": "пи",
+    "label_en": "pi",
+    "aliases_ru": [
+      "Лудольфово число",
+      "пи (число)",
+      "число пи"
+    ],
+    "aliases_en": [
+      "Archimedes' constant",
+      "π",
+      "pi number",
+      "ratio of circumference to diameter",
+      "3.14...",
+      "tau over two",
+      "tau/2",
+      "0.5tau",
+      "(1/2)tau"
+    ],
+    "mathworld_id": "Pi",
+    "eom_id": "Pi(number)",
+    "proofwiki_id": "Definition:Pi",
+    "nlab_id": "pi",
+    "bre_id": "chislo-p-bf3bee",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "мнимая единица": {
+    "query": "мнимая единица",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q193796",
+    "label_ru": "мнимая единица",
+    "label_en": "imaginary unit",
+    "aliases_ru": [],
+    "aliases_en": [
+      "unit imaginary number",
+      "square root of negative one",
+      "square root of minus one",
+      "square root of -1"
+    ],
+    "mathworld_id": "ImaginaryUnit",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Complex_Number/Imaginary_Unit",
+    "nlab_id": "imaginary unit",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "число Эйлера": {
+    "query": "число Эйлера",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q82435",
+    "label_ru": "число Эйлера",
+    "label_en": "Euler's number",
+    "aliases_ru": [
+      "Эйлера число",
+      "число е",
+      "неперово число",
+      "основание натуральных логарифмов",
+      "число Непера"
+    ],
+    "aliases_en": [
+      "Napier's constant",
+      "Euler number",
+      "base of natural logarithm",
+      "natural logarithm base",
+      "number e",
+      "e number",
+      "e constant",
+      "Euler constant",
+      "constant e",
+      "Euler's constant"
+    ],
+    "mathworld_id": "e",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Euler's_Number",
+    "nlab_id": "e",
+    "bre_id": "neperovo-chislo-1ba02c",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

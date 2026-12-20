@@ -1,7 +1,7 @@
 # Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `108/136` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `109/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 

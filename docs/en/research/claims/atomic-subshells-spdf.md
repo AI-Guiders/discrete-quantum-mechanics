@@ -1,7 +1,7 @@
 # Ёмкости атомных подоболочек (s, p, d, f) из инвариантов O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `85/136` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `85/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -31,6 +31,8 @@ $$
 ## Dependents
 
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
+- [Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности](../claims/discrete-euler-identity.md)
+- [Рациональные двусторонние вилки для числа pi на ротаторе](../claims/rational-pi-brackets.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

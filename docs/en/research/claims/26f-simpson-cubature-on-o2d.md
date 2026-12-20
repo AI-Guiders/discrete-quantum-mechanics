@@ -1,7 +1,7 @@
 # Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `73/136` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `73/138` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -38,6 +38,7 @@ $$
 ## Dependents
 
 - [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](26e-discrete-fresnel-gauss-sums-and-parseval.md)
+- [Рациональные двусторонние вилки для числа pi на ротаторе](rational-pi-brackets.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph
