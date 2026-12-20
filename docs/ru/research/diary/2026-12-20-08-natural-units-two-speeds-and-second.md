@@ -4,7 +4,7 @@
     - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файлы:** [`book/sources/chapters/00-descent/sec-coords-dh-dt.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-descent/sec-coords-dh-dt.tex) · [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](../claims/07b-cuboctahedron-spheres-and-surface.md)
 - [18a. Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)

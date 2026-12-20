@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Световой конус](../entities/light-cone.md)

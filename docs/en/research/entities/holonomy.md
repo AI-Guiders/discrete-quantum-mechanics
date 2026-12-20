@@ -7,7 +7,7 @@
     - **Представление в сорте T:** [Голономия (сорт T)](../definitions/holonomy-t.md)
     - **Wikidata / Справочники:** [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 

@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Problem` (`Problem`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](../claims/07b-cuboctahedron-spheres-and-surface.md)
 

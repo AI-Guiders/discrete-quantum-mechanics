@@ -4,7 +4,7 @@
     - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
 

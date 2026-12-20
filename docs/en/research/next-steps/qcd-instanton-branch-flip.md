@@ -4,7 +4,7 @@
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [инстантон (`Q1192916`)](https://www.wikidata.org/wiki/Q1192916) · [nLab](https://ncatlab.org/nlab/show/instanton)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [12b. Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)

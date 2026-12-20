@@ -4,7 +4,7 @@
     - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/00-axiom-rationale.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-axiom-rationale.tex)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](../claims/01-no-external-observer.md)
 - [02a. Отсутствие внешней памяти у физической природы](../claims/02a-no-external-memory.md)

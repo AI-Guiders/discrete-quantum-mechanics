@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `34/98` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
@@ -57,7 +57,7 @@ $$
        D^{(N)}(x, t) = \sum_{z \in \Omega_N} W_N(z)\,D(x - z, t) \ge \left(\sum_{z \in \Omega_N} W_N(z)\right) \cdot 8192 = 8192 > 0.
        $$
 
-## Следствия (где используется)
+## Следствия
 
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
 - [21a. Закон сохранения энергии](21a-conservation-of-energy.md)

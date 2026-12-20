@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `30/98` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
@@ -43,6 +43,6 @@ $$
        \Delta_t B_f(t) = -\sum_{e \in \partial f} \sigma_{f,e}\,E_e(t) = -(d_1 E)_f(t) \quad\Longrightarrow\quad \Delta_t B_f(t) + (d_1 E)_f(t) \equiv 0.
        $$
 
-## Следствия (где используется)
+## Следствия
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

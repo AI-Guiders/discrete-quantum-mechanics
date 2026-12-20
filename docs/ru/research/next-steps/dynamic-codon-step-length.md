@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](claude-conjectures-catalog1.md)

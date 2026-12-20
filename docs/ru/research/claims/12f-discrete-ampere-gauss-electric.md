@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `31/98` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
@@ -46,7 +46,7 @@ $$
        (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
        $$
 
-## Следствия (где используется)
+## Следствия
 
 - [12g. Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

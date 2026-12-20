@@ -4,7 +4,7 @@
     - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
 - [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)

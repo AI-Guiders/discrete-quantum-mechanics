@@ -7,7 +7,7 @@
     - **Парный сорт (M):** [Спинор (сорт M)](spinor-m.md)
     - **Wikidata / Справочники:** [спинор (`Q604907`)](https://www.wikidata.org/wiki/Q604907) · [MathWorld](https://mathworld.wolfram.com/Spinor.html) · [EoM](https://encyclopediaofmath.org/wiki/Spinor)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Спинор (сорт M)](spinor-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)

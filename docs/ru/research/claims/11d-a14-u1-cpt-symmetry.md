@@ -4,7 +4,7 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `24/98` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [CPT-инвариантность (`Q260060`)](https://www.wikidata.org/wiki/Q260060) · [nLab](<https://ncatlab.org/nlab/show/PCT theorem>) · [БРЭ](https://old.bigenc.ru/text/cpt-teorema-5d14fd)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](09c-a4-spinor-coherence.md)
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
@@ -43,7 +43,7 @@ $$
 2.  пространственная инверсия $P$ ($x \mapsto -x$) сохраняет координационную оболочку по [08b](../claims/08b-a2-locality.md "") ($-O_2(3) = O_2(3)$);
 3.  обращение времени $T$ задаётся точной инволюцией симплектического шага Верле ([10](../claims/10-symplectic-verlet-a13.md "")): замена $(q', p') \leftrightarrow (q, p)$ переводит прямой шаг $q' \equiv 2q - p + \Phi$ в обратный $p \equiv 2p' - q' + \Phi \pmod{512}$.
 
-## Следствия (где используется)
+## Следствия
 
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
 - [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)

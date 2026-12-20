@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `43/98` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 - [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
@@ -47,6 +47,6 @@
        \alpha_s(M_Z) = \frac{3}{8\pi}\left(1 - \frac{1}{|\triangle|\,N_\varphi}\right) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218 \quad (\text{PDG: } 0{,}1179(9)).
        $$
 
-## Следствия (где используется)
+## Следствия
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

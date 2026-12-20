@@ -6,7 +6,7 @@
     - **Представление в сорте M:** [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
     - **Представление в сорте T:** [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 

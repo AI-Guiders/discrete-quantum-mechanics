@@ -6,7 +6,7 @@
     - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [кограничный оператор (`Q78322695`)](https://www.wikidata.org/wiki/Q78322695) · [MathWorld](https://mathworld.wolfram.com/CoboundaryOperator.html)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](../claims/01-no-external-observer.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
@@ -36,7 +36,7 @@
 
 В сорте макроприбора $\mathcal{T}$ при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$ ([определение](../definitions/two-sorted-maltsev-model.md "")) тройка $(d_0, d_1, d_2)$ переходит в $(\nabla, \nabla\times, \nabla\cdot)$.
 
-## Следствия (где используется)
+## Следствия
 
 - [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
 - [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)

@@ -7,7 +7,7 @@
     - **Парный сорт (M):** [Световой конус (сорт M)](light-cone-m.md)
     - **Wikidata / Справочники:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](<https://ncatlab.org/nlab/show/light cone>)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Световой конус (сорт M)](light-cone-m.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](two-sorted-maltsev-model.md)
@@ -26,6 +26,6 @@ $$
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Световой конус (сорт $\mathcal{M}$)](light-cone-m.md "") при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
 
-## Следствия (где используется)
+## Следствия
 
 - [Мировая линия (сорт T)](world-line-t.md)

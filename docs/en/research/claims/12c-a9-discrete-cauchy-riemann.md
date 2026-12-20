@@ -4,7 +4,7 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Порядок в DAG:** `28/98` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
@@ -44,7 +44,7 @@
    
        а при $C(A) = 0$ (то есть $|a| = 128 \implies |S(A)| = 128$) получаем $P_x = 0$, $P_y = \pm 2\cdot 128^2$, $P_r = 2\cdot 128^2$, так что $P_x^2 + P_y^2 = P_r^2$ выполняется для всех $A \in \mathbb{Z}$.
 
-## Следствия (где используется)
+## Следствия
 
 - [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

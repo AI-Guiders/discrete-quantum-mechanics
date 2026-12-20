@@ -4,7 +4,7 @@
     - **Тип:** `Definition` (`Definition`) · **Домен:** `model-theory` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](../claims/01-no-external-observer.md)
 - [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](../claims/02b-finite-cell-register.md)
@@ -36,7 +36,7 @@ $$
 
 > **Замечание о границах модели:** на два сорта $\mathcal{M}$ и $\mathcal{T}$ делится исключительно математическое описание $\mathfrak{A}$, тогда как сама физическая природа $\mathfrak{U}$ едина ([01](../claims/01-no-external-observer.md "")).
 
-## Следствия (где используется)
+## Следствия
 
 - [Постоянная тонкой структуры α_fs (сорт T)](fine-structure-constant-t.md)
 - [Калибровочная связность (сорт T)](gauge-connection-t.md)

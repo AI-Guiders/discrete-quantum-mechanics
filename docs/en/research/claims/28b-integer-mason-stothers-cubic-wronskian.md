@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `92/98` · **Язык:** `ru-RU`
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](28a-planetary-frame-f3-and-hankel-vandermonde.md)
 
@@ -31,6 +31,6 @@ $$
 
 При подстановке $\alpha(t)$ и $\beta(t)$ слагаемые с параметром $t$ взаимно сокращаются: $w_x(t w_y) - w_y(t w_x) = 0$, оставляя $d_{\mathrm{Bez}} Z^2$. Умножение на $(X Y)^2$ и подстановка $A = \widetilde{A}X^3$, $B = \widetilde{B}Y^3$ дают $W^*(t) = d_{\mathrm{Bez}}(X^2 Y^2 Z^2)$ и $d_{\mathrm{Bez}}(A B C) = R_{\mathrm{full}} W^*(t)$. Тождество для $-\det\mathcal{W}_{\mathrm{MS}}$ проверяется прямым раскрытием в $\mathbb{Z}$.
 
-## Следствия (где используется)
+## Следствия
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

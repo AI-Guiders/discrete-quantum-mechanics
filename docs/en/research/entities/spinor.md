@@ -7,7 +7,7 @@
     - **Представление в сорте T:** [Спинор (сорт T)](../definitions/spinor-t.md)
     - **Wikidata / Справочники:** [спинор (`Q604907`)](https://www.wikidata.org/wiki/Q604907) · [MathWorld](https://mathworld.wolfram.com/Spinor.html) · [EoM](https://encyclopediaofmath.org/wiki/Spinor)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 

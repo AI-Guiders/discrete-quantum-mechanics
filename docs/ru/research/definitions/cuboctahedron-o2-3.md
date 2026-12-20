@@ -5,7 +5,7 @@
     - **Файлы:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
     - **Wikidata / Справочники:** [кубооктаэдр (`Q847941`)](https://www.wikidata.org/wiki/Q847941) · [MathWorld](https://mathworld.wolfram.com/Cuboctahedron.html)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
 - [05. Шаг эволюции строго по ближайшему двухосевому ребру](../claims/05-nearest-edge-step.md)
@@ -28,7 +28,7 @@ $$
 2.  Это серединные точки $12$ рёбер куба вокруг центра $(0,0,0)$ — архимедов многогранник **кубооктаэдр** ($6$ квадратных граней и $8$ равносторонних треугольных граней), порождающий ГЦК-решётку $\Lambda_{\mathrm{FCC}}$.
 3.  Расстояние от центра до всех $12$ вершин и между любыми соседними вершинами оболочки одинаково и равно $\sqrt{2}$.
 
-## Следствия (где используется)
+## Следствия
 
 - [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
 - [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](../claims/07-cuboctahedron-laplacian-isotropy.md)

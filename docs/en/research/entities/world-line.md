@@ -7,7 +7,7 @@
     - **Представление в сорте T:** [Мировая линия (сорт T)](../definitions/world-line-t.md)
     - **Wikidata / Справочники:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 

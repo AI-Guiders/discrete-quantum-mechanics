@@ -4,7 +4,7 @@
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `11/98` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [кубооктаэдр (`Q847941`)](https://www.wikidata.org/wiki/Q847941) · [MathWorld](https://mathworld.wolfram.com/Cuboctahedron.html)
 
-## Предпосылки (сгенерировано из `depends_on`)
+## Предпосылки
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
@@ -24,7 +24,7 @@
        $$
 3.  При $d \ge 2$ это уравнение имеет единственное решение $d = 3$, где $\dim\mathrm{SO}(3) = \binom{3}{2} = 3$.
 
-## Следствия (где используется)
+## Следствия
 
 - [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
