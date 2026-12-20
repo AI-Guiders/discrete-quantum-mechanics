@@ -1,7 +1,7 @@
 # Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `47/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `47/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

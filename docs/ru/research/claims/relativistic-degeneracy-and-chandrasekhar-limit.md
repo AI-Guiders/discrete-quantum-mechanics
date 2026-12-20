@@ -1,7 +1,7 @@
 # Релятивистский предел вырождения, масштаб Чандрасекара и остановка коллапса на потолке A7
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `157/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `159/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -38,6 +38,11 @@ $$
 2.  Из [лестницы масс](../claims/proton-and-electron-mass-ladder.md "") и [Этажа 2](../claims/electroweak-scale-and-higgs-mass-ladder.md "") имеем $\frac{m_p}{m_P} = \frac{25}{48}\alpha_{\mathrm{fs}}\sqrt{\frac{512}{41}}\alpha_{\mathrm{fs}}^8\frac{1}{\sqrt{2}} = \frac{25}{3\sqrt{41}}\alpha_{\mathrm{fs}}^9$, откуда чистый масштаб Чандрасекара равен $\frac{m_P^3}{m_p^2} = \frac{9 \cdot 41}{625}\,\alpha_{\mathrm{fs}}^{-18}\,m_P = \frac{369}{625}\,\alpha_{\mathrm{fs}}^{-18}\,m_P \approx 1{,}877\,M_\odot$ (в макропределе сорта $\mathcal{T}$ интегрирование сферического равновесия шара при $P \propto \rho^{4/3}$ вводит стандартный геометрический фактор $\approx 3{,}098 / \mu_e^2$).
 3.  При дальнейшем сжатии до $\Delta x = \ell_P$ плотность на ячейке ограничена потолком $A_7$ ($K_P^2 = 4096$), а превышение [полупорога Паули](../definitions/pauli-density-threshold.md "") $2048$ переводит ядро в несингулярное состояние $D_{\min} = 8192$ ([ядро чёрной дыры](../claims/nonsingular-pauli-black-hole-core.md "")).
 
+## Следствия
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
 *[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

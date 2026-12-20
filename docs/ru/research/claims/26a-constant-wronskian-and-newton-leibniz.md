@@ -1,7 +1,7 @@
 # Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `68/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `68/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -43,7 +43,9 @@ $$
 - [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](26e-discrete-fresnel-gauss-sums-and-parseval.md)
 - [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
 - [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
+- [Голономия встречных волн Кэли–Вейерштрасса на Z_4q, поток вронскиана Коши–Римана и минимум энергии Парсеваля](cayley-weierstrass-counterwave-holonomy-and-parseval-minimum.md)
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
+- [Двухдуговой хордовый вронскиан Пиллаи, встречная склейка Безу и сохранение двойственного дрейфа нечётного ядра](two-arc-pillai-wronskian-and-dual-core-drift-splice.md)
 - [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)
 - [Полярно-проективный оператор Вейерштрасса (M, phi) <-> [X : Y : R]](../operators/weierstrass-polar-projective-operator.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

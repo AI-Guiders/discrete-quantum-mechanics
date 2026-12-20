@@ -1,7 +1,7 @@
 # Аллометрическая лестница (k - 1)/k для режимов метаболизма
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `133/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `135/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -42,11 +42,6 @@ $$
 \frac{5 - 1}{5} = \frac{4}{5}.
 $$
 
-## Следствия
-
-- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
 *[DAG]: Ориентированный ациклический граф
-*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

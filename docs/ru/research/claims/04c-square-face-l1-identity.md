@@ -1,7 +1,7 @@
 # Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -56,9 +56,11 @@ $$
 - [Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)](no-sterile-dark-matter-particles.md)
 - [Функциональная полнота Поста на Z/512Z, редукция 3-SAT и ветвление 7^T](post-completeness-and-3sat-channel-branching.md)
 - [Нагрузочная прямая, реактивная ортогональность, выпрямитель Гретца и диагонализация 12 катушек на Z/512Z](rotator-electrical-load-line-and-graetz-rectifier.md)
+- [Ряд сферического сжатия Гаусса–Грина, межсферная ёмкость ГЦК и стенка отскока Паули](shell-compression-gauss-flux-and-pauli-rebound.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
+*[ГЦК]: Гранецентрированная кубическая решётка

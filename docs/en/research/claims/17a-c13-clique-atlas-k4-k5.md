@@ -1,7 +1,7 @@
 # Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

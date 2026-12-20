@@ -31,6 +31,7 @@ $$
 ## Dependents
 
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
+- [Голономия встречных волн Кэли–Вейерштрасса на Z_4q, поток вронскиана Коши–Римана и минимум энергии Парсеваля](../claims/cayley-weierstrass-counterwave-holonomy-and-parseval-minimum.md)
 - [Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности](../claims/discrete-euler-identity.md)
 - [Рациональные двусторонние вилки для числа pi на ротаторе](../claims/rational-pi-brackets.md)
 - [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)

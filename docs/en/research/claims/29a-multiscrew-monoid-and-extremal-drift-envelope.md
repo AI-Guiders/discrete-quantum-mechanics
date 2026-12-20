@@ -1,7 +1,7 @@
 # Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `81/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `81/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -49,6 +49,7 @@ $$
 ## Dependents
 
 - [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
+- [Двухдуговой хордовый вронскиан Пиллаи, встречная склейка Безу и сохранение двойственного дрейфа нечётного ядра](two-arc-pillai-wronskian-and-dual-core-drift-splice.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

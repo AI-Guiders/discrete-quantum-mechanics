@@ -1,7 +1,7 @@
 ---
 type: Publication
 title: "Квантовая химия без эмпирических функционалов DFT на решётке O_2(3) x Z/512Z"
-description: "Замкнутый вывод периодической системы, графового оператора Дирака, потенциалов ионизации, ковалентных радиусов, углов гидридов, фазовой диаграммы воды и многочастичных операторов катализа без эмпирического E_xc[rho]."
+description: "Замкнутый вывод периодической системы, графового оператора Дирака, ряда сферического сжатия Гаусса–Грина, потенциалов ионизации, ковалентных радиусов, углов гидридов, диссоциации H_2 и многочастичных операторов катализа без эмпирического E_xc[rho]."
 status: stable
 tags: [publication, paper, chemistry, dft-free, lean4, nist, dqm]
 domain: chemistry
@@ -24,18 +24,18 @@ sections:
       - claims/fcc-dirac-green-function.md
       - claims/madelung-periods-and-eighth-period-thresholds.md
       - claims/nuclear-magic-numbers.md
-      - claims/island-of-stability-184.md
-  - heading: "2. Экранирование Z_eff, потенциалы ионизации, ковалентные радиусы и вода"
-    intro: "Без подгоночных параметров выводятся первые потенциалы ионизации 1–2 периодов, ковалентные радиусы 1–3 периодов, углы гидридов, диофантов отбор полимерных хребтов Z_1 + Z_2 = 13 и фазовые точки воды."
+      - claims/shell-compression-gauss-flux-and-pauli-rebound.md
+  - heading: "2. Экранирование Z_eff, потенциалы ионизации, ковалентные радиусы и молекула H_2"
+    intro: "Без подгоночных параметров выводятся энергия Ридберга, первые потенциалы ионизации 1–2 периодов, энергия диссоциации H_2, ковалентные радиусы 1–3 периодов, углы гидридов и диофантов отбор полимерных хребтов Z_1 + Z_2 = 13."
     include_proofs: true
     nodes:
+      - claims/hydrogen-rydberg-and-lyman-alpha.md
       - claims/node-screening-zeff-and-ionization.md
+      - claims/hydrogen-molecule-dissociation-h2.md
       - claims/covalent-radii-periods-1-to-3.md
       - claims/hydride-bond-angles.md
       - claims/peptide-backbone-diophantine-13.md
       - claims/silicon-pi-bond-suppression.md
-      - claims/24a-hydrogen-bond-and-life-windows.md
-      - claims/water-hydrogen-bond-phase-diagram.md
   - heading: "3. Операторная алгебра связи, многочастичное окружение и катализ"
     intro: "Химическая связь и каталитическое переключение на Z/512Z описываются точными билинейными операторами с постоянным вронскианом, законом Гесса, селективностью Вудворда–Хоффмана и инкапсулированным 3D-автоматом."
     include_proofs: true

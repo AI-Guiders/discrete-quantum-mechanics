@@ -1,7 +1,7 @@
 # Сохранение информации, периодичность и возврат Пуанкаре
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `33/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `33/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [теорема Пуанкаре о возвращении (`Q226014`)](https://www.wikidata.org/wiki/Q226014)
 
 ## Prerequisites
@@ -36,6 +36,7 @@
 ## Dependents
 
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
+- [Двухэпоховое прохождение затравки IV(3) = 263 через полупериодное горлышко Паули t = 256 (CE-C-04)](iv263-two-epoch-pauli-bottleneck.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

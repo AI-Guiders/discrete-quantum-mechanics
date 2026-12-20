@@ -1,7 +1,7 @@
 # Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `139/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `141/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [аденозинтрифосфат (`Q80863`)](https://www.wikidata.org/wiki/Q80863)
 
 ## Prerequisites

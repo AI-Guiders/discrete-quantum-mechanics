@@ -1,7 +1,7 @@
 # Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `62/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `62/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -45,11 +45,6 @@ $$
 
 Разность массового числа $A = 197$ и заряда $Z = 79$ даёт число нейтронов $N = 197 - 79 = 118 = 128 - 10 = Q_\square - Z(\mathrm{Ne})$.
 
-## Dependents
-
-- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
 *[DAG]: Directed Acyclic Graph
-*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

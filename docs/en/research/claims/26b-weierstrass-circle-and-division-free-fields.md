@@ -1,7 +1,7 @@
 # Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -54,6 +54,7 @@ $$
 - [Высшие разностные производные частного без полюсов](26c-quotient-derivative-tower.md)
 - [Целочисленная биекция полярных координат и обращение гиперболических функций](26d-integer-polar-bijection-and-hyperbolic-inversion.md)
 - [Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](29c-constructive-reals-stern-brocot-and-malcev.md)
+- [Голономия встречных волн Кэли–Вейерштрасса на Z_4q, поток вронскиана Коши–Римана и минимум энергии Парсеваля](cayley-weierstrass-counterwave-holonomy-and-parseval-minimum.md)
 - [Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности](discrete-euler-identity.md)
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

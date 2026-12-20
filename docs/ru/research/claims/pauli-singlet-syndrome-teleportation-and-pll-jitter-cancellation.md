@@ -1,7 +1,7 @@
 # Синдромная телепортация на синглете Паули, бескоординатная ФАПЧ и компенсация джиттера каскада
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `137/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `139/187` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Квантовая телепортация (`Q1135332`)](https://www.wikidata.org/wiki/Q1135332)
 
 ## Предпосылки
@@ -35,6 +35,11 @@ $$
 1.  В кольце $\mathbb{Z}/512\mathbb{Z}$ маскирующий одноразовый ключ $a + 256$ сокращается в сумме $(a + 256) + (\psi_{\mathrm{src}} - a - 256) = \psi_{\mathrm{src}}$ (для цепочки промежуточных ретрансляторов $r_1, r_2$ телескопическая сумма $(r_2 + P) + (r_1 - r_2) + (a - r_1) + (\psi_{\mathrm{src}} - a - P) \equiv \psi_{\mathrm{src}}$ также не раскрывает $\psi_{\mathrm{src}}$ ни в одном промежуточном узле). Обмен $(\mu_{\mathrm{src}}, 1) \mapsto (1, \mu_{\mathrm{src}})$ сохраняет $\mu_A^2 + \mu_B^2$ и исключает дублирование состояния.
 2.  По индукции вдоль списка задержек $J = [j_1, \dots, j_m]$ имеем $(\varphi_{\mathrm{target}} - \sum J) + \sum J \equiv \varphi_{\mathrm{target}}$ и $(\varphi_{\mathrm{atom}} + \Delta\varphi_{\mathrm{mode}}) - \varphi_{\mathrm{atom}} \equiv \Delta\varphi_{\mathrm{mode}}$ (`book3-engineering/ch09.md`, `HardwarePhotovoltaics.lean` и `ReversibleComputing.lean`).
 
+## Следствия
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
 *[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

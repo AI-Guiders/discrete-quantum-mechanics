@@ -1,7 +1,7 @@
 # Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `65/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `65/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -48,11 +48,6 @@ $$
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{3}{160} = 0{,}01875.
 $$
 
-## Следствия
-
-- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
 *[DAG]: Ориентированный ациклический граф
-*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

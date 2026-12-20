@@ -1,7 +1,7 @@
 # Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `103/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `104/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [фолдинг белка (`Q847556`)](https://www.wikidata.org/wiki/Q847556)
 
 ## Prerequisites

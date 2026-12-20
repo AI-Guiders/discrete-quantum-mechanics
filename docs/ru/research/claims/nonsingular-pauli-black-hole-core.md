@@ -1,7 +1,7 @@
 # Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `129/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `131/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -44,8 +44,10 @@ $$
 
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 - [Релятивистский предел вырождения, масштаб Чандрасекара и остановка коллапса на потолке A7](relativistic-degeneracy-and-chandrasekhar-limit.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Общая теория относительности (уравнения Эйнштейна)](../theories/general-relativity.md)
 
 *[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

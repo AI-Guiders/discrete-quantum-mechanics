@@ -1,7 +1,7 @@
 # Несовпадение нуклеосомного шара 147 с капсидами Каспара–Клуга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `92/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `93/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -28,9 +28,7 @@ $$
 ## Следствия
 
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
-- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф
-*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

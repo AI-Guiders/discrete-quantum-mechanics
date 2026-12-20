@@ -86,23 +86,26 @@ depends_on:
   - claims/atomic-subshells-spdf.md
   - claims/noble-gas-atomic-numbers.md
   - claims/nuclear-magic-numbers.md
-  - claims/island-of-stability-184.md
-  - claims/22c-gold-197-bezout-lock.md
+  - claims/shell-compression-gauss-flux-and-pauli-rebound.md
   - claims/chemical-bond-l1-and-saddle-128.md
   - claims/discrete-hess-law-cycle.md
   - claims/22e-coherent-barrier-collapse-139.md
   - claims/23a-iv263-t2-86-vortex-plaquettes.md
+  - claims/iv263-two-epoch-pauli-bottleneck.md
   - claims/no-sterile-dark-matter-particles.md
-  - claims/holonomic-halo-ratio-16-3.md
-  - claims/23c-baryon-asymmetry-eta-b.md
-  - claims/23d-bbn-helium-and-recombination.md
-  - claims/24a-hydrogen-bond-and-life-windows.md
-  - claims/24b-tetrapyrrole-biometal-selection.md
-  - claims/chromatin-nucleosome-ball-147.md
-  - claims/caspar-klug-capsid-mismatch.md
-  - claims/24d-allometry-scaling-ladder.md
+  - claims/nonsingular-pauli-black-hole-core.md
+  - claims/relativistic-degeneracy-and-chandrasekhar-limit.md
+  - claims/markov-blanket-environment-homomorphism.md
   - claims/25a-cqm-applicability-hoare-triple.md
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
+  - claims/double-slit-interference-threshold.md
+  - claims/para-positronium-two-photon-lifetime-and-dipole-bridge.md
+  - claims/balanced-ternary-4trit-subthreshold-codec-and-shield-833.md
+  - claims/four-causal-cone-inversion-barriers-laplace-demon.md
+  - claims/rotator-electrical-load-line-and-graetz-rectifier.md
+  - claims/chiral-floor-phase-ratchet-and-plaquette-accumulator.md
+  - claims/four-channel-nilpotent-holonomy-tomography.md
+  - claims/pauli-singlet-syndrome-teleportation-and-pll-jitter-cancellation.md
   - claims/26a-constant-wronskian-and-newton-leibniz.md
   - claims/26b-weierstrass-circle-and-division-free-fields.md
   - claims/26c-quotient-derivative-tower.md
@@ -117,9 +120,10 @@ depends_on:
   - claims/28b-integer-mason-stothers-cubic-wronskian.md
   - claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md
   - claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md
+  - claims/two-arc-pillai-wronskian-and-dual-core-drift-splice.md
+  - claims/cayley-weierstrass-counterwave-holonomy-and-parseval-minimum.md
   - claims/29b-counterwave-dichotomy-and-model-independence.md
   - claims/29c-constructive-reals-stern-brocot-and-malcev.md
-  - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 file: "lean/MtCarrier/Spec.lean"
 language: ru-RU

@@ -1,7 +1,7 @@
 # Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `condensed-matter` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `90/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `condensed-matter` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `91/187` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Броуновский храповик (`Q1777915`)](https://www.wikidata.org/wiki/Q1777915)
 
 ## Предпосылки
@@ -42,7 +42,9 @@ $$
 ## Следствия
 
 - [Синдромная телепортация на синглете Паули, бескоординатная ФАПЧ и компенсация джиттера каскада](pauli-singlet-syndrome-teleportation-and-pll-jitter-cancellation.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

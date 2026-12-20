@@ -1,7 +1,7 @@
 # Пять внутренних представлений фундаментальной единицы mu_vac = 1
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `106/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `146/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `148/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [Демон Лапласа (`Q44666`)](https://www.wikidata.org/wiki/Q44666)
 
 ## Prerequisites
@@ -32,6 +32,11 @@
 2.  Число неразличимых состояний одной ячейки равно $64 \cdot (2 \cdot 41 - 1) = 8^2 \cdot 9^2 = 72^2 = 5184$.
 3.  Сигнал вдоль рёбер $O_2(3)$ распространяется не быстрее одного ребра за такт ($c_0$), поэтому за время доставки $\Delta t \ge T$ радиус причинного конуса возрастает до $T + \Delta t \ge 2T$, а необратимая склейка $7 \to 1$ даёт $7^3 = 343 > 147$ ветвей прообраза на глубине $T = 3$ (`book1-monograph/ch10.md` и `HardwarePhotovoltaics.lean`).
 
+## Dependents
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
 *[DAG]: Directed Acyclic Graph
+*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

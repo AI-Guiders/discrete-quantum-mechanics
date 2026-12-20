@@ -1,7 +1,7 @@
 # Аддитивный гомоморфизм многокомпонентной внешней среды и достаточность одеяла Маркова
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `164/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `166/187` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Марковское ограждение (`Q3001792`)](https://www.wikidata.org/wiki/Q3001792)
 
 ## Предпосылки
@@ -44,7 +44,9 @@ $$
 ## Следствия
 
 - [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](saturation-mutagenesis-and-counterphase-bio-cad.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф
+*[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

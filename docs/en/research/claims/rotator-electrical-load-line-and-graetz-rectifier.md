@@ -1,7 +1,7 @@
 # Нагрузочная прямая, реактивная ортогональность, выпрямитель Гретца и диагонализация 12 катушек на Z/512Z
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `158/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `160/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [диодный мост (`Q1146554`)](https://www.wikidata.org/wiki/Q1146554)
 
 ## Prerequisites
@@ -39,6 +39,11 @@ $$
 3.  На положительном полупериоде $\varphi \in [0, 256]$ треугольная волна $\mathcal{S}_3(\varphi) = 128 - |\varphi - 128|$ имеет сумму $128 + 2\sum_{m=1}^{127} m = 128 + 127 \cdot 128 = 128^2 = 16\,384$ ($16\,384 / 512 = 32$); учёт обоих полупериодов удваивает сумму до $32\,768$ ($32\,768 / 512 = 64$).
 4.  Относительно выбранной пары антиподов $\pm v_0 \in O_2(3)$ остальные $10$ вершин разбиваются на $4$ ближайших соседа ($\cos\theta = +1/2$), $2$ экваториальных ($\cos\theta = 0$) и $4$ антисоседа ($\cos\theta = -1/2$), что зануляет перекрёстную индуктивность (`book3-engineering/ch02.md` и `HardwarePhotovoltaics.lean`).
 
+## Dependents
+
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
 *[DAG]: Directed Acyclic Graph
+*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

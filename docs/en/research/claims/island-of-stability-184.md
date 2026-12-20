@@ -1,7 +1,7 @@
 # Остров стабильности N_island = 184 из двухсферного уранового переноса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Prediction`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `134/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `136/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -33,9 +33,7 @@ $$
 ## Dependents
 
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
-- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph
-*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

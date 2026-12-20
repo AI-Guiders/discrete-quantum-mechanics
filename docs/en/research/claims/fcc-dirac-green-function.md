@@ -1,7 +1,7 @@
 # Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `101/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `102/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -31,6 +31,7 @@ $$
 ## Dependents
 
 - [Длины периодов таблицы Менделеева и пороги восьмого периода](madelung-periods-and-eighth-period-thresholds.md)
+- [Ряд сферического сжатия Гаусса–Грина, межсферная ёмкость ГЦК и стенка отскока Паули](shell-compression-gauss-flux-and-pauli-rebound.md)
 
 *[DAG]: Directed Acyclic Graph
 *[FCC]: Face-Centered Cubic lattice

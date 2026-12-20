@@ -1,7 +1,7 @@
 # Когерентное схлопывание барьера реакции на угле A_coh = 139
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
