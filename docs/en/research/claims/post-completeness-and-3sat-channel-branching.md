@@ -30,6 +30,7 @@
 
 - [Линейная динамика ФМТ в классе P и необратимость макропроекции](fmt-linear-dynamics-and-projection-irreversibility.md)
 - [Теоремы Гёделя и Тарского внутри ФМТ и необходимость внешнего арбитража](godel-tarski-limit-and-external-arbiter.md)
+- [Физическая машина Тьюринга ФМТ (сорт M)](../definitions/turing-machine-m.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
