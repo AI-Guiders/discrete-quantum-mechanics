@@ -13,7 +13,7 @@
 - [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](../claims/02b-finite-cell-register.md)
 - [02c. Обратимость и двухтактовость локальной эволюции](../claims/02c-reversible-two-step-evolution.md)
 - [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
-- [04a. Девятибитный регистр Z_512 и три его разложения](../claims/04a-z512-phase-ring.md)
+- [04a. Девятибитный регистр Z_512](../claims/04a-z512-phase-ring.md)
 - [04b. Вакуумный квант сдвига mu_vac = 1](../claims/04b-vacuum-quantum-mu-vac.md)
 - [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](../claims/04c-square-face-l1-identity.md)
 - [05. Шаг эволюции строго по ближайшему двухосевому ребру](../claims/05-nearest-edge-step.md)
