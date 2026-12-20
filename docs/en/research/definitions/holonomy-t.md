@@ -5,7 +5,7 @@
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Голономия](../entities/holonomy.md)
     - **Paired sort (M):** [Голономия (сорт M)](holonomy-m.md)
-    - **Wikidata / References:** [`Q907926`](https://www.wikidata.org/wiki/Q907926)
+    - **Wikidata / References:** [голономия (`Q907926`)](https://www.wikidata.org/wiki/Q907926) · [MathWorld](https://mathworld.wolfram.com/Holonomy.html) · [ProofWiki](https://proofwiki.org/wiki/Definition:Holonomy) · [nLab](https://ncatlab.org/nlab/show/holonomy)
 
 ## Prerequisites
 

@@ -1,4 +1,4 @@
-{
+﻿{
   "матрица Грама": {
     "query": "матрица Грама",
     "ok": true,
@@ -485,36 +485,12 @@
     "qudt_dimension": "",
     "did_you_mean": []
   },
-  "условия Коши — Римана": {
-    "query": "условия Коши — Римана",
-    "ok": true,
-    "source": "wikidata",
-    "qid": "Q622741",
-    "label_ru": "условия Коши — Римана",
-    "label_en": "Cauchy–Riemann equations",
-    "aliases_ru": [
-      "условия д’Аламбера — Эйлера",
-      "условия Коши-Римана",
-      "условие Коши-Римана"
-    ],
-    "aliases_en": [
-      "d'Alembert–Euler conditions",
-      "Cauchy–Riemann conditions"
-    ],
-    "mathworld_id": "Cauchy-RiemannEquations",
-    "eom_id": "Cauchy-Riemann_equations",
-    "proofwiki_id": "Cauchy-Riemann_Equations",
-    "nlab_id": "",
-    "bre_id": "",
-    "qudt_dimension": "",
-    "did_you_mean": []
-  },
   "теорема Шеннона": {
     "query": "теорема Шеннона",
     "ok": true,
     "source": "wikidata",
     "qid": "Q1756194",
-    "label_ru": "Теорема Шеннона — Хартли",
+    "label_ru": "Теорема Шеннона\u00A0— Хартли",
     "label_en": "Shannon–Hartley theorem",
     "aliases_ru": [
       "Граница Шеннона",
@@ -1534,26 +1510,19 @@
     "qudt_dimension": "",
     "did_you_mean": []
   },
-  "Коши — Риман": {
-    "query": "Коши — Риман",
+  "голономия": {
+    "query": "голономия",
     "ok": true,
     "source": "wikidata",
-    "qid": "Q622741",
-    "label_ru": "условия Коши — Римана",
-    "label_en": "Cauchy–Riemann equations",
-    "aliases_ru": [
-      "условия д’Аламбера — Эйлера",
-      "условия Коши-Римана",
-      "условие Коши-Римана"
-    ],
-    "aliases_en": [
-      "d'Alembert–Euler conditions",
-      "Cauchy–Riemann conditions"
-    ],
-    "mathworld_id": "Cauchy-RiemannEquations",
-    "eom_id": "Cauchy-Riemann_equations",
-    "proofwiki_id": "Cauchy-Riemann_Equations",
-    "nlab_id": "",
+    "qid": "Q907926",
+    "label_ru": "голономия",
+    "label_en": "holonomy",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "Holonomy",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Holonomy",
+    "nlab_id": "holonomy",
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
@@ -1926,8 +1895,8 @@
     "qudt_dimension": "",
     "did_you_mean": []
   },
-  "принцип Паули": {
-    "query": "принцип Паули",
+  "Принцип Паули": {
+    "query": "Принцип Паули",
     "ok": true,
     "source": "wikidata",
     "qid": "Q131594",
@@ -5035,8 +5004,8 @@
     "qudt_dimension": "",
     "did_you_mean": []
   },
-  "условие Коши — Римана": {
-    "query": "условие Коши — Римана",
+  "условия Коши — Римана": {
+    "query": "условия Коши — Римана",
     "ok": true,
     "source": "wikidata",
     "qid": "Q622741",
