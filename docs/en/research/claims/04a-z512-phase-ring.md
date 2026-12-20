@@ -1,7 +1,7 @@
 # Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -49,7 +49,7 @@ $$
 - [Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
 - [Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)
 - [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](22c-gold-197-bezout-lock.md)
-- [Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md)
+- [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
 - [Бинарная занятость ячейки b(x) ∈ {0, 1}](../definitions/binary-occupancy.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)

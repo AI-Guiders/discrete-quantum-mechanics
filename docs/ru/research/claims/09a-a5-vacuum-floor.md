@@ -1,7 +1,7 @@
 # Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `17/123` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `17/134` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -35,7 +35,7 @@
 - [Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
 - [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
-- [Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
-- [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
+- [Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)](no-sterile-dark-matter-particles.md)
+- [Тождественный нуль вакуумной кривизны в сорте M (Lambda_M = 0)](vacuum-curvature-cancellation-lambda-m.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

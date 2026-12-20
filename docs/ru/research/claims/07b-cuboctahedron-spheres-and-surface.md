@@ -1,7 +1,7 @@
 # Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/123` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/134` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -49,10 +49,10 @@
 
 - [Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
-- [Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
 - [Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](26f-simpson-cubature-on-o2d.md)
 - [Матричный комплекс когомологий де Рама и обращение нильпотентных матриц](26g-de-rham-cohomology-and-nilpotent-inversion.md)
+- [Горизонтная кривизна каузального пузыря Lambda_bubble](causal-bubble-horizon-lambda.md)
 - [Ковалентные радиусы первых трёх периодов и кратных связей](covalent-radii-periods-1-to-3.md)
 - [Валентные углы гидридов из кванта упаковки кубооктаэдра](hydride-bond-angles.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)

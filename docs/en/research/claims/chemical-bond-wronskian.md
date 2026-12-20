@@ -1,11 +1,11 @@
 # Постоянный разностный вронскиан химической связи на Z/512Z
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `98/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md)
+- [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 
 Для единичной химической связи ($b = \mu_x = \mu_y = 1$) со связывающей энергией $\mathcal{E}_{\mathrm{bond}}(\varphi) = C(\varphi)$ и реакционным током $\mathcal{J}_{\mathrm{rxn}}(\varphi) = S(\varphi)$ разностный вронскиан тождественно постоянен на всём кольце $\mathbb{Z}/512\mathbb{Z}$:

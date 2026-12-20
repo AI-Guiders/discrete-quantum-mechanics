@@ -19,10 +19,12 @@ sections:
     include_proofs: true
     nodes:
       - definitions/fcc-lattice.md
-      - claims/22a-periodic-shells-and-noble-gases.md
+      - claims/atomic-subshells-spdf.md
+      - claims/noble-gas-atomic-numbers.md
       - claims/fcc-dirac-green-function.md
       - claims/madelung-periods-and-eighth-period-thresholds.md
-      - claims/22b-nuclear-magic-shells-and-island-184.md
+      - claims/nuclear-magic-numbers.md
+      - claims/island-of-stability-184.md
   - heading: "2. Экранирование Z_eff, потенциалы ионизации, ковалентные радиусы и вода"
     intro: "Без подгоночных параметров выводятся первые потенциалы ионизации 1–2 периодов, ковалентные радиусы 1–3 периодов, углы гидридов, диофантов отбор полимерных хребтов Z_1 + Z_2 = 13 и фазовые точки воды."
     include_proofs: true
@@ -38,7 +40,8 @@ sections:
     intro: "Химическая связь и каталитическое переключение на Z/512Z описываются точными билинейными операторами с постоянным вронскианом, законом Гесса, селективностью Вудворда–Хоффмана и инкапсулированным 3D-автоматом."
     include_proofs: true
     nodes:
-      - claims/22d-chemical-bond-saddle-128-and-hess-law.md
+      - claims/chemical-bond-l1-and-saddle-128.md
+      - claims/discrete-hess-law-cycle.md
       - claims/chemical-bond-wronskian.md
       - claims/multibody-holonomy-bilinear-operators.md
       - claims/woodward-hoffmann-huckel-selectivity.md

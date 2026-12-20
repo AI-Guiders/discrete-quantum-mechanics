@@ -1,7 +1,7 @@
 # Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `55/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 

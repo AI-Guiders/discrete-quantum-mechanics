@@ -1,9 +1,0 @@
-# Формальная верификация оболочечных инвариантов планетогенеза в Lean 4
-
-!!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Оболочечные инварианты ядер и мантий планет](../claims/planetary-core-mantle-shell-invariants.md)
-    - **Proof kind:** `Machine`
-    - **Prover / verifier:** `Lean 4`
-    - **File:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
-    - **Theorem:** `planetogenesis_all_planetary_cores_and_mantle_invariants_operator`

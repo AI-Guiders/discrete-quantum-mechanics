@@ -1,7 +1,7 @@
 # Предел разрушения Паули и скачок дислокации Бюргерса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `117/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `122/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 

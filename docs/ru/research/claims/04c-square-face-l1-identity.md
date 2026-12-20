@@ -1,7 +1,7 @@
 # Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/123` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/134` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -47,11 +47,11 @@ $$
 
 - [Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
 - [Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
-- [Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md)
 - [Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
-- [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 - [Синглетная корреляция Белла–Вернама на кольце Z/512Z](bell-vernam-singlet-correlation.md)
-- [Куперовское 2e-спаривание и оболочечные замыкания сверхпроводников](cooper-pairing-superconductor-shells.md)
+- [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
+- [Куперовский 2e-ротатор на фазовом кольце Z/512Z](cooper-pair-2e-rotator.md)
 - [Неупругое внутреннее трение и предел прочности Q_□ = 128](inelastic-friction-and-uts-peak-128.md)
+- [Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)](no-sterile-dark-matter-particles.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

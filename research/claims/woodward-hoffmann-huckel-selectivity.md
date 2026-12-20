@@ -9,7 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/11c-a8-heisenberg-deadband-41.md
-  - claims/22d-chemical-bond-saddle-128-and-hess-law.md
+  - claims/chemical-bond-l1-and-saddle-128.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

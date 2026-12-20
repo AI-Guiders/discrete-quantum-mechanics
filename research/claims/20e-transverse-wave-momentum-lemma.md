@@ -20,7 +20,7 @@ generated:
 
 ## Утверждение
 
-Если на однородном фоне кубооктаэдрического океана ([20a](20a-gravity-elastic-regge-einstein.md)) без внешних источников распространяется плоская линейная волна деформации $h_{ij}(x, t) = \operatorname{Re}\bigl(A_{ij}\,e^{i(\mathbf{k}\cdot\mathbf{x} - \omega t)}\bigr)$ с ненулевым волновым вектором $\mathbf{k} \ne 0$, то из макроскопического закона сохранения импульса ([19a](19a-navier-stokes-and-vortex-regularization.md)) следует $d = 3$ независимых условия поперечности:
+Если на однородном фоне кубооктаэдрического океана ([20a](20a-gravity-elastic-regge-einstein.md)) без внешних источников распространяется плоская линейная волна деформации $h_{ij}(x, t) = \operatorname{Re}\bigl(A_{ij}\,e^{i(\mathbf{k}\cdot\mathbf{x} - \omega t)}\bigr)$ с ненулевым волновым вектором $\mathbf{k} \ne 0$, то из макроскопического закона сохранения импульса ([предел Навье–Стокса](navier-stokes-hydrodynamic-limit.md)) следует $d = 3$ независимых условия поперечности:
 
 $$
 k_j A_{ij} = 0 \qquad (i = 1, 2, 3),

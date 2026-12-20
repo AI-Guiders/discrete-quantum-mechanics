@@ -9,7 +9,8 @@ sort: T
 osn_kind: Theory
 depends_on:
   - claims/19b-ginzburg-landau-and-nlse.md
-  - claims/19c-lattice-tunneling-and-born-rule.md
+  - claims/lattice-tunneling-arccosh.md
+  - claims/threshold-born-rule.md
   - claims/25a-cqm-applicability-hoare-triple.md
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
 language: ru-RU
@@ -23,4 +24,4 @@ generated:
 В стандарте Open Science Network (OSN) непрерывная квантовая механика (НКМ / CQM) оформлена как континуальная эффективная теория (`CarrierType: Continuum`, сорт $\mathcal{T}$), являющаяся асимптотическим пределом [единой дискретной теории (DQM)](dqm.md) на области применимости, заданной тройкой Хоара $\{P_{\mathrm{CQM}}\}\,\mathrm{CQM}\,\{Q_{\mathrm{CQM}}\}$ ([25a](../claims/25a-cqm-applicability-hoare-triple.md)):
 
 - **Предусловие $P_{\mathrm{CQM}}$:** длинноволновый режим $\chi = (\Delta x/\lambda)^2 \ll 1$, надпороговые импульсы $|\Phi| \ge 41$, плотность ниже потолка $\rho_q \ll 4096$ и макроскопическое осреднение $\mathcal{B}_N$ ($N \gg 1$).
-- **Постусловие $Q_{\mathrm{CQM}}$:** линейное уравнение Шрёдингера / Гинзбурга–Ландау ([19b](../claims/19b-ginzburg-landau-and-nlse.md)), квадратичное правило Борна, туннелирование ВКБ ([19c](../claims/19c-lattice-tunneling-and-born-rule.md)) и предел Цирельсона $2\sqrt{2}$ ([25b](../claims/25b-tsirelson-bound-2sqrt2-from-kappa.md)).
+- **Постусловие $Q_{\mathrm{CQM}}$:** линейное уравнение Шрёдингера / Гинзбурга–Ландау ([19b](../claims/19b-ginzburg-landau-and-nlse.md)), квадратичное правило Борна ([пороговое правило](../claims/threshold-born-rule.md)), туннелирование ВКБ ([решёточное туннелирование](../claims/lattice-tunneling-arccosh.md)) и предел Цирельсона $2\sqrt{2}$ ([25b](../claims/25b-tsirelson-bound-2sqrt2-from-kappa.md)).

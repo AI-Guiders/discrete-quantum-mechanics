@@ -1,12 +1,12 @@
 # Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `121/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `132/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
-- [Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md)
+- [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
 
 На фазовом кольце $\mathbb{Z}_{512}$ с квантом порога $\Delta\varphi_{\mathrm{disc}} = 41$ и седловой точкой $Q_\square = 128$:
 

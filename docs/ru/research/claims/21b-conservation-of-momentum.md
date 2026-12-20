@@ -1,7 +1,7 @@
 # Закон сохранения импульса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `59/123` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `57/134` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -50,8 +50,8 @@ $$
 
 ## Следствия
 
-- [Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
 - [Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)
 - [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
+- [Гидродинамический предел Навье–Стокса в сорте T](navier-stokes-hydrodynamic-limit.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

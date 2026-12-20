@@ -10,7 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/04c-square-face-l1-identity.md
   - claims/11a-a7-density-ceiling.md
-  - claims/22d-chemical-bond-saddle-128-and-hess-law.md
+  - claims/chemical-bond-l1-and-saddle-128.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

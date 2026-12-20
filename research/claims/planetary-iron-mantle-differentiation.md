@@ -1,0 +1,23 @@
+---
+type: Claim
+title: "Дифференциация железного ядра и силикатной мантии планет"
+description: "Заряды ядра (Fe = 2 N_phi = 26, Ni = 28) и силикатно-алюминиевой мантии удовлетворяют точному тождеству Z(Mg) + Z(Si) = 2 Z(Al) = Z(Fe) = 26."
+status: stable
+tags: [claim, theorem, cosmology, planetogenesis, mantle, iron-core, dqm]
+domain: cosmology
+sort: M
+osn_kind: Theorem
+depends_on:
+  - claims/17a-c13-clique-atlas-k4-k5.md
+language: ru-RU
+generated:
+  by: opencode/gemini-4-hydrogen
+  at: "2026-12-20T23:35:00Z"
+---
+
+Зарядовые инварианты металлического ядра и силикатно-алюминиевой мантии планет земной группы связаны точным балансом:
+
+$$
+Z(\mathrm{Fe}) = 2\,N_\varphi = 26 = Z(\mathrm{Mg}) + Z(\mathrm{Si}) = 2\,Z(\mathrm{Al}), \qquad
+Z(\mathrm{Ni}) = 4 \cdot 7 = 28.
+$$

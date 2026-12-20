@@ -59,14 +59,17 @@ depends_on:
   - claims/18c-two-speeds-c0-and-c.md
   - claims/18d-second-without-cesium.md
   - claims/19-bohm-pressure-lemma.md
-  - claims/19a-navier-stokes-and-vortex-regularization.md
+  - claims/navier-stokes-hydrodynamic-limit.md
+  - claims/vortex-singularity-regularization.md
   - claims/19b-ginzburg-landau-and-nlse.md
-  - claims/19c-lattice-tunneling-and-born-rule.md
+  - claims/lattice-tunneling-arccosh.md
+  - claims/threshold-born-rule.md
   - claims/20-incompressible-traceless-wave-lemma.md
   - claims/20a-gravity-elastic-regge-einstein.md
   - claims/20b-gravity-ppn-gamma-1-light-deflection.md
   - claims/20c-gravitational-waves-two-polarizations.md
-  - claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md
+  - claims/vacuum-curvature-cancellation-lambda-m.md
+  - claims/causal-bubble-horizon-lambda.md
   - claims/20e-transverse-wave-momentum-lemma.md
   - claims/20f-symmetric-strain-tensor-dof-lemma.md
   - claims/21a-conservation-of-energy.md
@@ -74,18 +77,23 @@ depends_on:
   - claims/21c-conservation-of-angular-momentum.md
   - claims/21d-discrete-noether-theorem.md
   - claims/21e-second-and-third-laws-of-thermodynamics.md
-  - claims/22a-periodic-shells-and-noble-gases.md
-  - claims/22b-nuclear-magic-shells-and-island-184.md
+  - claims/atomic-subshells-spdf.md
+  - claims/noble-gas-atomic-numbers.md
+  - claims/nuclear-magic-numbers.md
+  - claims/island-of-stability-184.md
   - claims/22c-gold-197-bezout-lock.md
-  - claims/22d-chemical-bond-saddle-128-and-hess-law.md
+  - claims/chemical-bond-l1-and-saddle-128.md
+  - claims/discrete-hess-law-cycle.md
   - claims/22e-coherent-barrier-collapse-139.md
   - claims/23a-iv263-t2-86-vortex-plaquettes.md
-  - claims/23b-no-dark-matter-and-halo-16-3.md
+  - claims/no-sterile-dark-matter-particles.md
+  - claims/holonomic-halo-ratio-16-3.md
   - claims/23c-baryon-asymmetry-eta-b.md
   - claims/23d-bbn-helium-and-recombination.md
   - claims/24a-hydrogen-bond-and-life-windows.md
   - claims/24b-tetrapyrrole-biometal-selection.md
-  - claims/24c-chromatin-nucleosome-147-and-capsids.md
+  - claims/chromatin-nucleosome-ball-147.md
+  - claims/caspar-klug-capsid-mismatch.md
   - claims/24d-allometry-scaling-ladder.md
   - claims/25a-cqm-applicability-hoare-triple.md
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md

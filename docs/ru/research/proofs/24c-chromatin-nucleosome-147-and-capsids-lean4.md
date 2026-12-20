@@ -1,9 +1,0 @@
-# Формальная верификация шара B_3 = 147 и морфогенеза в Lean 4
-
-!!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга](../claims/24c-chromatin-nucleosome-147-and-capsids.md)
-    - **Вид доказательства:** `Machine`
-    - **Прувер / верификатор:** `Lean 4`
-    - **Файл:** [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean)
-    - **Теорема:** `closed_form_organism_genesis_in_environment_operator`

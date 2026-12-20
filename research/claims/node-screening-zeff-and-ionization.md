@@ -10,7 +10,7 @@ osn_kind: Theorem
 depends_on:
   - definitions/cuboctahedron-o2-3.md
   - claims/15b-fine-structure-alpha-q-sqrt2.md
-  - claims/22a-periodic-shells-and-noble-gases.md
+  - claims/noble-gas-atomic-numbers.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

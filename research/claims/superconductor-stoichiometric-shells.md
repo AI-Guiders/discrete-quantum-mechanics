@@ -1,0 +1,28 @@
+---
+type: Claim
+title: "Оболочечные зарядовые замыкания сверхпроводников и сплавов"
+description: "Суммарные атомные заряды формульных единиц сверхпроводников и сплавов с памятью формы совпадают с инвариантами O_2(3): TiNi = 50, MgB_2 = 22, CuO_2 = 45, CaCuO_2 = 65, FeS = 42."
+status: stable
+tags: [claim, theorem, condensed-matter, superconductivity, alloys, dqm]
+domain: condensed-matter
+sort: M
+osn_kind: Theorem
+depends_on:
+  - definitions/cuboctahedron-o2-3.md
+  - claims/04d-cell-register-bitwidth.md
+  - claims/11a-a7-density-ceiling.md
+language: ru-RU
+generated:
+  by: opencode/gemini-4-hydrogen
+  at: "2026-12-20T23:35:00Z"
+---
+
+Суммарные заряды формульных единиц функциональных сплавов и сверхпроводников совпадают с инвариантами оболочек $O_2(3)$ и $9$-битного регистра:
+
+$$
+Z(\mathrm{TiNi}) = 50, \qquad
+Z(\mathrm{MgB}_2) = 22 = Z(\mathrm{Ti}), \qquad
+Z(\mathrm{CuO}_2) = 45 = m \cdot d_{\mathrm{out}}(E), \qquad
+Z(\mathrm{CaCuO}_2) = 65 = K_P + \mu_{\mathrm{vac}}, \qquad
+Z(\mathrm{FeS}) = 42 = N_{\mathrm{shell}}(2).
+$$

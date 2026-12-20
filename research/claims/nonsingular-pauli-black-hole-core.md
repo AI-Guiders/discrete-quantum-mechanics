@@ -10,7 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/11a-a7-density-ceiling.md
   - claims/11b-a6-pauli-ceiling-mixing.md
-  - claims/22b-nuclear-magic-shells-and-island-184.md
+  - claims/island-of-stability-184.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

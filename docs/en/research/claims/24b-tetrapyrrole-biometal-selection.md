@@ -1,12 +1,12 @@
 # Автономный отбор шести биометаллов в тетрапиррольной клетке N_4
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `76/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `112/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
-- [Ядерные магические оболочки и остров стабильности N = 184](22b-nuclear-magic-shells-and-island-184.md)
+- [Ядерные магические оболочки на кубооктаэдрическом носителе](nuclear-magic-numbers.md)
 
 ## Утверждение
 

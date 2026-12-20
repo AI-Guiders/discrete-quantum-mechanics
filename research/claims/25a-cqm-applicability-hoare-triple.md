@@ -12,7 +12,8 @@ depends_on:
   - claims/11c-a8-heisenberg-deadband-41.md
   - claims/19-bohm-pressure-lemma.md
   - claims/19b-ginzburg-landau-and-nlse.md
-  - claims/19c-lattice-tunneling-and-born-rule.md
+  - claims/lattice-tunneling-arccosh.md
+  - claims/threshold-born-rule.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
@@ -33,5 +34,5 @@ $$
 
 1. при $|\Phi| \le 40$ ($n_E = 0$, [11c](11c-a8-heisenberg-deadband-41.md)) включается бездиссипативная мёртвая зона без срабатывания детектора;
 2. при $\rho_q \to 4096$ ([11a](11a-a7-density-ceiling.md)) наступает верхнее насыщение Бекенштейна–Паули и отклонение от линейного правила Борна;
-3. при высоких барьерах ($u \gg 1$, [19c](19c-lattice-tunneling-and-born-rule.md)) корневой закон ВКБ $\sqrt{2u}$ сменяется логарифмическим $\ln(2u)$ на одном шаге;
+3. при высоких барьерах ($u \gg 1$, [решёточное туннелирование](lattice-tunneling-arccosh.md)) корневой закон ВКБ $\sqrt{2u}$ сменяется логарифмическим $\ln(2u)$ на одном шаге;
 4. при $\chi \to 1$ ([19](19-bohm-pressure-lemma.md)) гладкое приближение Шрёдингера–Навье–Стокса теряет силу и вступают в действие решёточные барьеры сорта $\mathcal{M}$.

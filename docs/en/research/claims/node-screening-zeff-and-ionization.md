@@ -1,13 +1,13 @@
 # Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `111/123` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `110/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
-- [Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md)
+- [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
 
 Для первых двух периодов ($Z \in \{1,\dots,10\}$) с энергией Ридберга $\mathrm{BE}_{\mathrm{H}}$ и кластерным швом $\frac{1}{N_{12}N_\varphi} = \frac{1}{156}$:
 

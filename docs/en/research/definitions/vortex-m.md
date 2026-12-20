@@ -24,6 +24,6 @@
 
 - [Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)
 - [Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)
-- [Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](../claims/19a-navier-stokes-and-vortex-regularization.md)
+- [Снятие вихревой сингулярности на решётке O_2(3)](../claims/vortex-singularity-regularization.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Вихрь (сорт T)](vortex-t.md)

@@ -8,7 +8,7 @@ domain: chemistry
 sort: M
 osn_kind: Theorem
 depends_on:
-  - claims/22a-periodic-shells-and-noble-gases.md
+  - claims/atomic-subshells-spdf.md
   - claims/fcc-dirac-green-function.md
 language: ru-RU
 generated:

@@ -9,7 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/11c-a8-heisenberg-deadband-41.md
-  - claims/22b-nuclear-magic-shells-and-island-184.md
+  - claims/nuclear-magic-numbers.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
