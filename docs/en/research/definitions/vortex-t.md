@@ -5,6 +5,7 @@
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Вихрь](../entities/vortex.md)
     - **Paired sort (M):** [Вихрь (сорт M)](vortex-m.md)
+    - **Wikidata / References:** [вихрь (`Q732722`)](https://www.wikidata.org/wiki/Q732722)
 
 ## Prerequisites
 

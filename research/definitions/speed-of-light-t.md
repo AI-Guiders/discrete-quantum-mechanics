@@ -7,6 +7,7 @@ tags: [definition, speed-of-light, c, sort-t, dqm]
 domain: quantum-dynamics
 sort: T
 osn_kind: Definition
+wikidata: "Q2111"
 entity: "entities/speed-of-light.md"
 depends_on:
   - definitions/speed-of-light-m.md

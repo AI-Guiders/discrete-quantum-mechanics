@@ -7,6 +7,7 @@ tags: [entity, speed-of-light, causality, two-speeds, dqm]
 domain: quantum-dynamics
 sort: M|T
 osn_kind: Entity
+wikidata: "Q2111"
 sort_m: "definitions/speed-of-light-m.md"
 sort_t: "definitions/speed-of-light-t.md"
 depends_on:

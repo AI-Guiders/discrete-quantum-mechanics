@@ -3,6 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `model-theory` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Wikidata / Справочники:** [алгебраическая система (`Q205464`)](https://www.wikidata.org/wiki/Q205464) · [MathWorld](https://mathworld.wolfram.com/Structure.html) · [EoM](https://encyclopediaofmath.org/wiki/Structure) · [nLab](<https://ncatlab.org/nlab/show/algebraic structure>)
 
 ## Предпосылки
 

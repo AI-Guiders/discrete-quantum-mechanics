@@ -7,6 +7,7 @@ tags: [definition, gravity, gravitational-waves, polarizations, basis, dqm]
 domain: gravity
 sort: T
 osn_kind: Definition
+wikidata: "Q190035"
 depends_on:
   - claims/20a-gravity-elastic-regge-einstein.md
 language: ru-RU

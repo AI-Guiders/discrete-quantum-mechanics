@@ -7,6 +7,7 @@ tags: [definition, model-theory, maltsev, two-sorted, dqm]
 domain: model-theory
 sort: M|T
 osn_kind: Definition
+wikidata: "Q205464"
 depends_on:
   - claims/01-no-external-observer.md
   - claims/02b-finite-cell-register.md

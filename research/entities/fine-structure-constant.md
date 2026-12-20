@@ -7,6 +7,7 @@ tags: [entity, fine-structure-constant, alpha, electromagnetism, dqm]
 domain: electrodynamics
 sort: M|T
 osn_kind: Entity
+wikidata: "Q5997"
 sort_m: "definitions/fine-structure-constant-m.md"
 sort_t: "definitions/fine-structure-constant-t.md"
 depends_on:

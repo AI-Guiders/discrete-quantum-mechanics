@@ -3,6 +3,7 @@
 !!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `model-theory` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Wikidata / References:** [алгебраическая система (`Q205464`)](https://www.wikidata.org/wiki/Q205464) · [MathWorld](https://mathworld.wolfram.com/Structure.html) · [EoM](https://encyclopediaofmath.org/wiki/Structure) · [nLab](<https://ncatlab.org/nlab/show/algebraic structure>)
 
 ## Prerequisites
 

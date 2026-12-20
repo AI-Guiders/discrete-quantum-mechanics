@@ -7164,5 +7164,170 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "гравитационная волна": {
+    "query": "гравитационная волна",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q190035",
+    "label_ru": "гравитационная волна",
+    "label_en": "gravitational wave",
+    "aliases_ru": [
+      "гравитационное излучение",
+      "гравитационные волны"
+    ],
+    "aliases_en": [
+      "gravitational waves",
+      "gravitational wave communication",
+      "gravitational radiation"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "gravitational wave",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "алгебраическая система": {
+    "query": "алгебраическая система",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q205464",
+    "label_ru": "алгебраическая система",
+    "label_en": "algebraic structure",
+    "aliases_ru": [
+      "алгебраические системы",
+      "алгебраическая структура",
+      "алгебраические структуры"
+    ],
+    "aliases_en": [
+      "algebra",
+      "universal algebra"
+    ],
+    "mathworld_id": "Structure",
+    "eom_id": "Structure",
+    "proofwiki_id": "",
+    "nlab_id": "algebraic structure",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "скорость света": {
+    "query": "скорость света",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q2111",
+    "label_ru": "скорость света",
+    "label_en": "speed of light in vacuum",
+    "aliases_ru": [
+      "скорость света в вакууме",
+      "электродинамическая постоянная",
+      "планковская скорость"
+    ],
+    "aliases_en": [
+      "lightspeed",
+      "Planck speed",
+      "light speed",
+      "speed of electromagnetic waves in vacuum",
+      "vacuum speed of light",
+      "speed of light in a vacuum",
+      "velocity of light",
+      "luminal speed",
+      "light speed in vacuum",
+      "speed of light"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Speed_of_Light",
+    "nlab_id": "speed of light",
+    "bre_id": "skorost-sveta-a676e2",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "векторный потенциал": {
+    "query": "векторный потенциал",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q521126",
+    "label_ru": "векторный потенциал",
+    "label_en": "vector potential",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "VectorPotential",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Порядок точки относительно кривой": {
+    "query": "Порядок точки относительно кривой",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q576728",
+    "label_ru": "Порядок точки относительно кривой",
+    "label_en": "winding number",
+    "aliases_ru": [
+      "индекс кривой относительно точки",
+      "число кручения",
+      "число намоток"
+    ],
+    "aliases_en": [
+      "winding index"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "winding number",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "постоянная тонкой структуры": {
+    "query": "постоянная тонкой структуры",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q5997",
+    "label_ru": "постоянная тонкой структуры",
+    "label_en": "fine-structure constant",
+    "aliases_ru": [
+      "тонкой структуры постоянная",
+      "постоянная Зоммерфельда"
+    ],
+    "aliases_en": [
+      "fine structure constant",
+      "Sommerfeld's constant",
+      "Sommerfeld fine structure constant"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Fine-Structure_Constant",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "вихрь": {
+    "query": "вихрь",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q732722",
+    "label_ru": "вихрь",
+    "label_en": "vortex",
+    "aliases_ru": [
+      "вихрь (гидродинамика)"
+    ],
+    "aliases_en": [
+      "vortices"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

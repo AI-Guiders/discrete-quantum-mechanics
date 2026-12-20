@@ -7,6 +7,7 @@ tags: [definition, winding-number, topological-invariant, sort-t, dqm]
 domain: electrodynamics
 sort: T
 osn_kind: Definition
+wikidata: "Q576728"
 entity: "entities/winding-number.md"
 depends_on:
   - definitions/winding-number-m.md

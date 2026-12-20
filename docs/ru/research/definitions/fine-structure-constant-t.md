@@ -5,6 +5,7 @@
     - **Файл:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
     - **Сущность:** [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)
     - **Парный сорт (M):** [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
+    - **Wikidata / Справочники:** [постоянная тонкой структуры (`Q5997`)](https://www.wikidata.org/wiki/Q5997) · [ProofWiki](https://proofwiki.org/wiki/Definition:Fine-Structure_Constant)
 
 ## Предпосылки
 

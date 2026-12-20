@@ -7,6 +7,7 @@ tags: [definition, fine-structure-constant, alpha, sommerfeld, sort-t, dqm]
 domain: electrodynamics
 sort: T
 osn_kind: Definition
+wikidata: "Q5997"
 entity: "entities/fine-structure-constant.md"
 depends_on:
   - definitions/fine-structure-constant-m.md

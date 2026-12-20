@@ -2,6 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `gravity` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Wikidata / Справочники:** [гравитационная волна (`Q190035`)](https://www.wikidata.org/wiki/Q190035) · [nLab](<https://ncatlab.org/nlab/show/gravitational wave>)
 
 ## Предпосылки
 

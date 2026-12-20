@@ -5,6 +5,7 @@
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Число намотки](../entities/winding-number.md)
     - **Paired sort (M):** [Число намотки (сорт M)](winding-number-m.md)
+    - **Wikidata / References:** [Порядок точки относительно кривой (`Q576728`)](https://www.wikidata.org/wiki/Q576728) · [nLab](<https://ncatlab.org/nlab/show/winding number>)
 
 ## Prerequisites
 
