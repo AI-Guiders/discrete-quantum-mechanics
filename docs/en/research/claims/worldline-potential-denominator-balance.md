@@ -1,12 +1,12 @@
 # Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `143/144` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `143/145` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
-- [Билинейные операторы многочастичного окружения и инвариантность масштаба](multibody-holonomy-bilinear-operators.md)
+- [Билинейные операторы многочастичного окружения](multibody-holonomy-bilinear-operators.md)
 
 В каждой точке $x \in \Lambda_{\mathrm{FCC}}$ и на каждом такте эволюции $t$ сумма пространственного градиентного потенциала $\mathcal{U}_{\mathrm{grad}}(x, t)$ и сырого знаменателя ворот $D_{\mathrm{raw}}(x, t)$ определяется только амплитудами $M(x)$ и $\Sigma_\mu(x)$:
 
@@ -27,6 +27,10 @@ $$
 *Lean 4:* [`lean/MtCarrier/LagrangianHamiltonian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/LagrangianHamiltonian.lean)
 
 В каждой точке $x \in \Lambda_{\mathrm{FCC}}$ сумма пространственного градиентного потенциала $\mathcal{U}_{\mathrm{grad}}(x, t) = \sum_{y \in O_2(3)} M(x) M(x+y)\bigl(Q_\square - C(d\varphi_y)\bigr)$ и знаменателя $D_{\mathrm{raw}}(x, t) = \varepsilon(3) + Q_\square M(x)^2 + \sum_{y \in O_2(3)} M(x) M(x+y)\,C(d\varphi_y)$ тождественно сокращает все фазовые проекции $C(d\varphi_y)$, оставляя $Q_\square M(x)\bigl(\Sigma_\mu(x) + M(x)\bigr) + \varepsilon(3)$, не зависящее от такта $t$.
+
+## Dependents
+
+- [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](world-field-lagrangian-hamiltonian.md)
 
 *[DAG]: Directed Acyclic Graph
 *[FCC]: Face-Centered Cubic lattice

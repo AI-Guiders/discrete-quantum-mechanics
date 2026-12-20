@@ -1,7 +1,7 @@
 # Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `83/144` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `83/145` · **Language:** `ru-RU`
 
 ## Prerequisites
 

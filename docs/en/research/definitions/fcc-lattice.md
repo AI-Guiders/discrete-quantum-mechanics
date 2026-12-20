@@ -41,6 +41,7 @@ $$
 - [Остров стабильности N_island = 184 из двухсферного уранового переноса](../claims/island-of-stability-184.md)
 - [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../claims/planetary-eutectic-s2-42.md)
 - [Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3](../claims/voronoi-self-similarity-and-hausdorff-dimension.md)
+- [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](../claims/world-field-lagrangian-hamiltonian.md)
 
 *[FCC]: Face-Centered Cubic lattice
 *[OKF]: Open Knowledge Format

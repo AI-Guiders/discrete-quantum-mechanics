@@ -1,7 +1,7 @@
-# Билинейные операторы многочастичного окружения и инвариантность масштаба
+# Билинейные операторы многочастичного окружения
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `130/144` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `129/145` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -23,23 +23,17 @@ D^{(K)} = \max\bigl(\zeta_{\mathrm{real}} + Q_\square \mu_x^2 + K^2 \varepsilon(
 $$
 
 
-строго линейны по суперпозиции окружений $\alpha\,\mathrm{env}_1 \mathbin{++} \beta\,\mathrm{env}_2$, а при масштабировании $(\mu_x, \Sigma\mu) \mapsto (K\mu_x, K\Sigma\mu)$ множитель $K^2$ тождественно сокращается:
-
-
-$$
-z_{\mathrm{drive}}^{(K)} \cdot D^{(1)} \equiv z_{\mathrm{drive}}^{(1)} \cdot D^{(K)}.
-$$
+строго линейны по суперпозиции окружений $\alpha\,\mathrm{env}_1 \mathbin{++} \beta\,\mathrm{env}_2$ (а сокращение масштаба $K^2$ следует из [общей теоремы о сокращении масштаба](scale-invariance-action-and-cuboctahedron.md "")).
 
 ## Доказательство (`Machine`): [Формальная верификация билинейных операторов окружения и масштабной инвариантности в Lean 4](../proofs/multibody-holonomy-bilinear-operators-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean) · `universal_operator_linearity_and_multilinearity, scale_invariance_of_holonomy_and_gate_operators`
 
-## Доказательство (`Text`): [Вывод билинейности операторов окружения и масштабной инвариантности](../proofs/multibody-holonomy-bilinear-operators-text.md)
+## Доказательство (`Text`): [Вывод билинейности операторов окружения](../proofs/multibody-holonomy-bilinear-operators-text.md)
 
 *Lean 4:* [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean)
 
-1.  Операторы $\zeta_{\mathrm{real}}(\mu_x, \mathrm{env})$ и $\zeta_{\mathrm{imag}}(\mu_x, \mathrm{env})$ определены как конечные суммы по элементам списка $\mathrm{env}$, откуда следует строгая линейность по суперпозиции $\alpha\,\mathrm{env}_1 \mathbin{++} \beta\,\mathrm{env}_2$.
-2.  При масштабировании $(\mu_x, \mu_e) \mapsto (K\mu_x, K\mu_e)$ все слагаемые в $\zeta_{\mathrm{real}}, \zeta_{\mathrm{imag}}, Q_\square\mu_x\Sigma\mu, Q_\square\mu_x^2$ и $K^2\varepsilon(3)$ умножаются на $K^2$, откуда $z_{\mathrm{drive}}^{(K)} = K^2 z_{\mathrm{drive}}^{(1)}$ и $D^{(K)} = K^2 D^{(1)}$, следовательно $z_{\mathrm{drive}}^{(K)} D^{(1)} \equiv z_{\mathrm{drive}}^{(1)} D^{(K)}$.
+Операторы $\zeta_{\mathrm{real}}(\mu_x, \mathrm{env})$ и $\zeta_{\mathrm{imag}}(\mu_x, \mathrm{env})$ определены как конечные суммы по элементам списка $\mathrm{env}$, откуда следует строгая линейность по суперпозиции $\alpha\,\mathrm{env}_1 \mathbin{++} \beta\,\mathrm{env}_2$.
 
 ## Следствия
 

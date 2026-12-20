@@ -1,12 +1,12 @@
 # Открытие каталитических ворот в инкапсулированном 3D-автомате
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `131/144` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `130/145` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
 - [Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
-- [Билинейные операторы многочастичного окружения и инвариантность масштаба](multibody-holonomy-bilinear-operators.md)
+- [Билинейные операторы многочастичного окружения](multibody-holonomy-bilinear-operators.md)
 
 Для центральной молекулы с амплитудой $\mu_{\mathrm{center}} = N_\varphi = 13$ на входе инкапсулированного 3D-автомата $\Psi_{\mathrm{out}} = \mathrm{runCarrierAutomatonOp}(3, t, \Psi_{\mathrm{in}})$:
 

@@ -42,7 +42,7 @@ sections:
     nodes:
       - claims/chemical-bond-l1-and-saddle-128.md
       - claims/discrete-hess-law-cycle.md
-      - claims/chemical-bond-wronskian.md
+      - claims/26a-constant-wronskian-and-newton-leibniz.md
       - claims/multibody-holonomy-bilinear-operators.md
       - claims/woodward-hoffmann-huckel-selectivity.md
       - claims/22e-coherent-barrier-collapse-139.md

@@ -1,7 +1,7 @@
 # Тождественное сокращение масштаба этажа K в геометрии O_2(3), кванте действия и операторе ворот
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `129/144` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `128/145` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -36,7 +36,7 @@ $$
 
 ## Dependents
 
-- [Билинейные операторы многочастичного окружения и инвариантность масштаба](multibody-holonomy-bilinear-operators.md)
+- [Билинейные операторы многочастичного окружения](multibody-holonomy-bilinear-operators.md)
 - [Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3](voronoi-self-similarity-and-hausdorff-dimension.md)
 
 *[DAG]: Directed Acyclic Graph
