@@ -64,7 +64,7 @@ $$
 - [Уравнения Максвелла](../entities/maxwell-equations.md)
 - [Уравнения Навье–Стокса](../entities/navier-stokes-equations.md)
 - [Число π](../entities/pi-constant.md)
-- [Постоянная Планка ħ](../entities/planck-constant.md)
+- [Постоянная Планка h](../entities/planck-constant.md)
 - [Уравнение Шрёдингера](../entities/schrodinger-equation.md)
 - [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
 - [Спинор](../entities/spinor.md)

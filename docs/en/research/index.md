@@ -452,7 +452,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - `electrodynamics` — [Уравнения Максвелла](entities/maxwell-equations.md)
 - `quantum-dynamics` — [Уравнения Навье–Стокса](entities/navier-stokes-equations.md)
 - `math` — [Число π](entities/pi-constant.md)
-- `foundations` — [Постоянная Планка ħ](entities/planck-constant.md)
+- `foundations` — [Постоянная Планка h](entities/planck-constant.md)
 - `quantum-dynamics` — [Уравнение Шрёдингера](entities/schrodinger-equation.md)
 - `quantum-dynamics` — [Предельная скорость распространения сигнала (c_0 и c)](entities/speed-of-light.md)
 - `quantum-dynamics` — [Спинор](entities/spinor.md)
