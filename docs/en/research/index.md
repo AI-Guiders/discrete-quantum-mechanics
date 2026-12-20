@@ -125,7 +125,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `Text` — [Текстовое доказательство макроизотропии дискретного лапласиана A12](proofs/12d-a12-macro-isotropy-text.md)
 - `Machine` — [Машинное доказательство закона Фарадея (HolonomyMaxwell.lean)](proofs/12e-discrete-faraday-law-lean4.md)
 - `Text` — [Текстовое доказательство дискретного закона Фарадея](proofs/12e-discrete-faraday-law-text.md)
-- `Text` — [Текстовое доказательство второй пары Максвелла на решётке](proofs/12f-discrete-ampere-gauss-electric-text.md)
+- `Text` — [Текстовое доказательство второй пары Максвелла как тождества ветвей](proofs/12f-discrete-ampere-gauss-electric-text.md)
 - `Text` — [Текстовое доказательство сохранения вихревого заряда](proofs/12g-discrete-charge-conservation-text.md)
 - `Text` — [Текстовое доказательство сохранения информации и возврата Пуанкаре](proofs/13-bijection-and-poincare-recurrence-text.md)
 - `Machine` — [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](proofs/14-measurement-commutativity-bn-denom-lean4.md)

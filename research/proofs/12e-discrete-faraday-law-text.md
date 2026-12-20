@@ -1,7 +1,7 @@
 ---
 type: Proof
 title: "Текстовое доказательство дискретного закона Фарадея"
-description: "Перестановочность линейной кограницы d_1 и временной разности Delta_t."
+description: "Покомпонентный вывод Delta_t B_f + (d_1 E)_f = 0 из определения B_f = (d_1 A)_f, E_e = -Delta_t A_e и линейности кограницы d_1."
 status: stable
 tags: [proof, text-proof, maxwell, faraday, dqm]
 domain: electrodynamics
@@ -13,8 +13,23 @@ file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
-  at: "2026-12-20T03:30:00Z"
+  at: "2026-12-20T07:50:00Z"
 ---
 
-1. Кограничный оператор $d_1 : C^1 \to C^2$ ([оператор](../operators/coboundary-operators.md)) линеен и не зависит от дискретного времени $t \in \mathbb{Z}$, поэтому он перестановочен с конечной разностью $\Delta_t$: $\Delta_t (d_1 A)_f = (d_1\,\Delta_t A)_f$.
-2. Подставляя $B_f = (d_1 A)_f$ и $E_e = -\Delta_t A_e$, получаем $\Delta_t B_f + (d_1 E)_f = \Delta_t(d_1 A)_f - (d_1\,\Delta_t A)_f \equiv 0$ (в терминах чисел намотки и электрической циркуляции: $\Delta_t n_f = -(d_1 E)_f / 512$).
+1. Для каждой ориентированной грани $f \in 8\triangle \cup 6\square$ с границей $\partial f = \sum_{e \in \partial f} \sigma_{f,e}\,e$ ($\sigma_{f,e} \in \{+1, -1\}$) плакетная голономия на такте $t$ равна:
+
+    $$
+    B_f(t) = (d_1 A)_f(t) = \sum_{e \in \partial f} \sigma_{f,e}\,A_e(t).
+    $$
+
+2. Поскольку ориентация рёбер $\sigma_{f,e}$ фиксирована геометрией решётки и не зависит от такта $t$, временна́я разность $\Delta_t B_f(t) := B_f(t + 1) - B_f(t)$ перестановочна с суммированием по $\partial f$:
+
+    $$
+    \Delta_t B_f(t) = \sum_{e \in \partial f} \sigma_{f,e}\,\bigl(A_e(t + 1) - A_e(t)\bigr) = \sum_{e \in \partial f} \sigma_{f,e}\,(\Delta_t A)_e(t).
+    $$
+
+3. Подставляя определение дискретного электрического поля $E_e(t) := -(\Delta_t A)_e(t)$, получаем:
+
+    $$
+    \Delta_t B_f(t) = -\sum_{e \in \partial f} \sigma_{f,e}\,E_e(t) = -(d_1 E)_f(t) \quad\Longrightarrow\quad \Delta_t B_f(t) + (d_1 E)_f(t) \equiv 0.
+    $$
