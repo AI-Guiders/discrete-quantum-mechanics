@@ -21,9 +21,6 @@ $$
 
 что согласуется с $1/\Delta t = \sqrt{2}/t_P$ с точностью лучше $0{,}017\%$.
 
-
-*Примечание:* данная формула даёт численную аппроксимацию цезиевой секунды в базе $512$, тогда как физический вывод эталона времени без $G$ и $^{133}\mathrm{Cs}$ через период Ридберга водорода приведён в [водородном эталоне времени](rydberg-clock-ticks-without-g.md "").
-
 ## Доказательство (`Text`): [Текстовый расчёт эталона секунды без цезия-133 и G](../proofs/18d-second-without-cesium-text.md)
 
 *Источник:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
