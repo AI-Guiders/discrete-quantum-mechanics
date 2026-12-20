@@ -64,6 +64,11 @@ $$
 
    что за $t = 1$ такт переводит центр за седло переходного состояния ($C(\Phi_{\mathrm{gate}}) = 128 - 160 = -32 < 0$).
 
+## Следствия
+
+- [Метод функционала плотности (DFT Кон–Шэма)](../theories/kohn-sham-dft.md)
+
 *[DAG]: Ориентированный ациклический граф
+*[DFT]: Метод функционала плотности (Density Functional Theory)
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

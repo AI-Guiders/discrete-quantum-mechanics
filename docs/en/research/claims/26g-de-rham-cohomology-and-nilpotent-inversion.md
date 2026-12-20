@@ -34,6 +34,7 @@ $$
 ## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)
 
 *[DAG]: Directed Acyclic Graph
 *[DQM]: Discrete Quantum Mechanics

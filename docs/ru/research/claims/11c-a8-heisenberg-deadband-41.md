@@ -54,6 +54,7 @@
 - [Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512](woodward-hoffmann-huckel-selectivity.md)
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)
 
 *[CQM]: Непрерывная квантовая механика (Continuous Quantum Mechanics)
 *[DAG]: Ориентированный ациклический граф

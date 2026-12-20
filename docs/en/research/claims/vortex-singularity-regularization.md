@@ -28,6 +28,7 @@
 
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Гидродинамика (уравнения Навье–Стокса и Эйлера)](../theories/hydrodynamics-navier-stokes.md)
 
 *[CQM]: Continuous Quantum Mechanics
 *[DAG]: Directed Acyclic Graph

@@ -49,6 +49,7 @@ $$
 ## Следствия
 
 - [Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
+- [Классическая электродинамика (уравнения Максвелла)](../theories/classical-electrodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Ориентированный ациклический граф

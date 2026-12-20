@@ -17,7 +17,13 @@
 -  **Предусловие $P_{\mathrm{CQM}}$:** длинноволновый режим $\chi = (\Delta x/\lambda)^2 \ll 1$, надпороговые импульсы $|\Phi| \ge 41$, плотность ниже потолка $\rho_q \ll 4096$ и макроскопическое осреднение $\mathcal{B}_N$ ($N \gg 1$).
 -  **Постусловие $Q_{\mathrm{CQM}}$:** линейное уравнение Шрёдингера / Гинзбурга–Ландау ([19b](../claims/19b-ginzburg-landau-and-nlse.md "")), квадратичное правило Борна ([пороговое правило](../claims/threshold-born-rule.md "")), туннелирование ВКБ ([решёточное туннелирование](../claims/lattice-tunneling-arccosh.md "")) и предел Цирельсона $2\sqrt{2}$ ([25b](../claims/25b-tsirelson-bound-2sqrt2-from-kappa.md "")).
 
+## Dependents
+
+- [Метод функционала плотности (DFT Кон–Шэма)](kohn-sham-dft.md)
+- [Теория возмущений (квантовая механика)](perturbation-theory.md)
+
 *[CQM]: Continuous Quantum Mechanics
+*[DFT]: Density Functional Theory
 *[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

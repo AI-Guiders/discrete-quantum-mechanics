@@ -34,6 +34,7 @@
 
 ## Dependents
 
+- [Классическая термодинамика и статистическая физика](../theories/classical-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

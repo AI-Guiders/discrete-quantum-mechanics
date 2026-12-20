@@ -32,6 +32,7 @@ $$
 
 - [Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы](bose-einstein-and-stefan-boltzmann-no-uv.md)
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
+- [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

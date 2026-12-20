@@ -34,6 +34,7 @@ $$
 ## Следствия
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)

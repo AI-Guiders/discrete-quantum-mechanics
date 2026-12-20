@@ -7556,5 +7556,139 @@
     "bre_id": "mashina-t-iuringa-0191da",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "теория функционала плотности": {
+    "query": "теория функционала плотности",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1048589",
+    "label_ru": "теория функционала плотности",
+    "label_en": "density functional theory",
+    "aliases_ru": [
+      "Метод функционала плотности"
+    ],
+    "aliases_en": [
+      "DFT"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "density functional theory",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "общая теория относительности": {
+    "query": "общая теория относительности",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q11452",
+    "label_ru": "общая теория относительности",
+    "label_en": "general relativity",
+    "aliases_ru": [
+      "ОТО"
+    ],
+    "aliases_en": [
+      "general theory of relativity",
+      "GR",
+      "GTR",
+      "Einstein's general theory of relativity"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Relativity_Theory/General",
+    "nlab_id": "",
+    "bre_id": "obshchaia-teoriia-otnositel-nosti-2e3eea",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "термодинамика": {
+    "query": "термодинамика",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q11473",
+    "label_ru": "термодинамика",
+    "label_en": "thermodynamics",
+    "aliases_ru": [],
+    "aliases_en": [
+      "thermo-dynamics",
+      "thermal science",
+      "pyro-dynamics"
+    ],
+    "mathworld_id": "",
+    "eom_id": "Thermodynamics,_mathematical_problems_in",
+    "proofwiki_id": "Definition:Thermodynamics",
+    "nlab_id": "",
+    "bre_id": "termodinamika-afefb5",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "гидроаэродинамика": {
+    "query": "гидроаэродинамика",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q216320",
+    "label_ru": "гидроаэродинамика",
+    "label_en": "fluid dynamics",
+    "aliases_ru": [
+      "динамика жидкостей и газов",
+      "механика жидкостей и газов",
+      "МЖГ",
+      "аэрогидродинамика",
+      "гидрогазодинамика",
+      "газогидродинамика",
+      "динамика флюидов"
+    ],
+    "aliases_en": [
+      "fluid property"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Fluid_Dynamics",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "электродинамика": {
+    "query": "электродинамика",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q377930",
+    "label_ru": "электродинамика",
+    "label_en": "classical electromagnetism",
+    "aliases_ru": [
+      "классическая электродинамика"
+    ],
+    "aliases_en": [
+      "electrodynamics",
+      "electromagnetic field theory"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Стационарная теория возмущений в квантовой механике": {
+    "query": "Стационарная теория возмущений в квантовой механике",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q911364",
+    "label_ru": "Стационарная теория возмущений в квантовой механике",
+    "label_en": "perturbation theory",
+    "aliases_ru": [],
+    "aliases_en": [
+      "quantum mechanics perturbation theory"
+    ],
+    "mathworld_id": "PerturbationTheory",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

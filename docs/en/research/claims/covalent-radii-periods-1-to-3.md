@@ -51,8 +51,10 @@ $$
 - [Энергия диссоциации молекулы водорода H_2](hydrogen-molecule-dissociation-h2.md)
 - [Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13](peptide-backbone-diophantine-13.md)
 - [Подавление бокового pi-перекрывания в третьем периоде](silicon-pi-bond-suppression.md)
+- [Метод функционала плотности (DFT Кон–Шэма)](../theories/kohn-sham-dft.md)
 
 *[DAG]: Directed Acyclic Graph
+*[DFT]: Density Functional Theory
 *[NIST]: National Institute of Standards and Technology
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

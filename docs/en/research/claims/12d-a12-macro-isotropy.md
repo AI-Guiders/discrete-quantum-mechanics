@@ -38,6 +38,7 @@
 ## Dependents
 
 - [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Классическая электродинамика (уравнения Максвелла)](../theories/classical-electrodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

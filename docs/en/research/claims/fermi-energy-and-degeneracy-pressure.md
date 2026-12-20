@@ -45,6 +45,7 @@ $$
 ## Dependents
 
 - [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
+- [Классическая термодинамика и статистическая физика](../theories/classical-thermodynamics.md)
 
 *[DAG]: Directed Acyclic Graph
 *[FCC]: Face-Centered Cubic lattice
