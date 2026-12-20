@@ -1,7 +1,7 @@
 # Замок делимости Гейзенберга на d = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `112/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `112/189` · **Language:** `ru-RU`
 
 ## Prerequisites
 

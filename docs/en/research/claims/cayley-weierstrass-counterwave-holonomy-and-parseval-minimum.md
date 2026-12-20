@@ -1,7 +1,7 @@
 # Голономия встречных волн Кэли–Вейерштрасса на Z_4q, поток вронскиана Коши–Римана и минимум энергии Парсеваля
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `88/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `88/189` · **Language:** `ru-RU`
     - **Wikidata / References:** [Gozo Football League First Division (`Q847239`)](https://www.wikidata.org/wiki/Q847239)
 
 ## Prerequisites

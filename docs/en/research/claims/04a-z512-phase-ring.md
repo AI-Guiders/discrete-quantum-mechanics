@@ -1,7 +1,7 @@
 # Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/189` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Тождественное сокращение масштаба этажа K в геометрии O_2(3), кванте действия и операторе ворот
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `164/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `164/189` · **Language:** `ru-RU`
 
 ## Prerequisites
 

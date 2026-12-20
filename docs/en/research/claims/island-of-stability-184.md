@@ -1,7 +1,7 @@
 # Остров стабильности N_island = 184 из двухсферного уранового переноса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Prediction`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `135/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `135/189` · **Language:** `ru-RU`
 
 ## Prerequisites
 

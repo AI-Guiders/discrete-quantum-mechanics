@@ -126,6 +126,7 @@ depends_on:
   - claims/29b-counterwave-dichotomy-and-model-independence.md
   - claims/29c-constructive-reals-stern-brocot-and-malcev.md
   - claims/z4-rumer-synonymy-14-of-16.md
+  - claims/kraft-mcmillan-variable-step-codon-surgery.md
 file: "lean/MtCarrier/Spec.lean"
 language: ru-RU
 generated:

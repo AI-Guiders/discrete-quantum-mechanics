@@ -1,7 +1,7 @@
 # Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `102/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `102/189` · **Language:** `ru-RU`
 
 ## Prerequisites
 

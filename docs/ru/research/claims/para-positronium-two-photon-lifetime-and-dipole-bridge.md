@@ -1,7 +1,7 @@
 # Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `155/188` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `155/189` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [позитроний (`Q624990`)](https://www.wikidata.org/wiki/Q624990) · [БРЭ](https://old.bigenc.ru/text/pozitronii-24dbec)
 
 ## Предпосылки

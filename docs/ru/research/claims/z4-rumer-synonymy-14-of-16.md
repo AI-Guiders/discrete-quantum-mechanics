@@ -1,7 +1,7 @@
 # Синонимичность 14/16 стеблей и сохранение октетов Румера
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `187/188` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `187/189` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Предпосылки
@@ -23,6 +23,7 @@
 
 ## Следствия
 
+- [Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера](kraft-mcmillan-variable-step-codon-surgery.md)
 - [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](saturation-mutagenesis-and-counterphase-bio-cad.md)
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](../next-steps/claude-conjectures-catalog1.md)
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](../next-steps/dynamic-codon-step-length.md)

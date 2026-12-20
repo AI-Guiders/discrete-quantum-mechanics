@@ -1,7 +1,7 @@
 # Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `49/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `49/189` · **Language:** `ru-RU`
 
 ## Prerequisites
 

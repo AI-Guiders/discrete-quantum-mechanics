@@ -16,7 +16,7 @@
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](theories/quantum-field-theory.md)
 - [Специальная теория относительности (СТО)](theories/special-relativity.md)
 
-## Граф утверждений (топологический порядок, 188 шт.)
+## Граф утверждений (топологический порядок, 189 шт.)
 
 1. `Axiom` (`foundations`, `M`) — [Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](claims/01-no-external-observer.md)
 2. `Theorem` (`foundations`, `M`) — [Отсутствие внешней памяти у физической природы](claims/02a-no-external-memory.md)
@@ -205,7 +205,8 @@
 185. `Theorem` (`quantum-dynamics`, `M`) — [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](claims/worldline-potential-denominator-balance.md)
 186. `Theorem` (`quantum-dynamics`, `M`) — [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](claims/world-field-lagrangian-hamiltonian.md)
 187. `Theorem` (`genetics`, `M`) — [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md)
-188. `Hypothesis` (`biology`, `M->T`) — [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](claims/saturation-mutagenesis-and-counterphase-bio-cad.md)
+188. `Theorem` (`genetics`, `M`) — [Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера](claims/kraft-mcmillan-variable-step-codon-surgery.md)
+189. `Hypothesis` (`biology`, `M->T`) — [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](claims/saturation-mutagenesis-and-counterphase-bio-cad.md)
 
 ## Публикации (Publication)
 
@@ -467,6 +468,7 @@
 - [Вывод острова стабильности N_island = 184 из уранового переноса](proofs/island-of-stability-184-text.md)
 - [CE-C-04: прямое 3D-моделирование двухэпохового каскада IV = 263 через горлышко t = 256](proofs/iv263-two-epoch-pauli-bottleneck-computational.md)
 - [Аналитический вывод полупериодного горлышка t = 256 и удвоения каузальных часов (c_0/c)^2 = 2](proofs/iv263-two-epoch-pauli-bottleneck-text.md)
+- [Вывод сохранения четверичной меры Крафта K_1024 = 1024, биекции на окнах Z_4^5 и критерия Октета I Румера](proofs/kraft-mcmillan-variable-step-codon-surgery-text.md)
 - [Вывод преодоления предела Ландауэра и 12-лучевого демона Максвелла](proofs/landauer-bypass-and-maxwell-demon-o2-3-text.md)
 - [Вывод регулярного решёточного туннелирования](proofs/lattice-tunneling-arccosh-text.md)
 - [Формальная верификация порогов восьмого периода в Lean 4](proofs/madelung-periods-and-eighth-period-thresholds-lean4.md)

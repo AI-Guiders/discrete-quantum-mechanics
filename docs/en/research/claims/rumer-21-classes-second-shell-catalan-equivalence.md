@@ -1,7 +1,7 @@
 # Эквивалентность Каталана для замыкания 21 смыслового класса Румера на второй сфере S_2(3) = 42
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `162/188` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `162/189` · **Language:** `ru-RU`
     - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Prerequisites
