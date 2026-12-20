@@ -1,7 +1,7 @@
 ---
 type: Proof
 title: "Текстовое доказательство макроизотропии дискретного лапласиана A12"
-description: "Изотропия второго момента оболочки O_2(3) и согласованное сцепление осей в четвёртом моменте."
+description: "Разложение Тейлора на 12 векторах O_2(3), зануление нечётных моментов по центральной симметрии, SO(3)-инвариантность второго момента и сцепление осей в четвёртом моменте."
 status: stable
 tags: [proof, text-proof, a12, isotropy, laplacian, dqm]
 domain: electrodynamics
@@ -13,8 +13,21 @@ file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
-  at: "2026-12-20T03:15:00Z"
+  at: "2026-12-20T07:35:00Z"
 ---
 
-1. По [07](../claims/07-cuboctahedron-laplacian-isotropy.md) тензор второго момента оболочки $O_2(3)$ пропорционален единичной матрице $I_3$, а смешанный четвёртый момент обеспечивает согласованное сцепление осей.
-2. Следовательно, разностный оператор $\Delta_{O_2}$ точен на всех квадратичных формах без выделенных координатных направлений.
+1. **Разложение Тейлора на оболочке $O_2(3)$:** пусть $\{\hat e\}_{e \in O_2(3)}$ — $12$ единичных направлений кубооктаэдра $O_2(3) = \{(\pm 1, \pm 1, 0), (\pm 1, 0, \pm 1), (0, \pm 1, \pm 1)\} / \sqrt{2}$ с шагом решётки $h_L$. Для гладкой функции $f$ в окрестности узла $x$:
+
+    $$
+    f(x + h_L \hat e) - f(x) = h_L \hat e_i \partial_i f(x) + \frac{h_L^2}{2}\hat e_i \hat e_j \partial_i \partial_j f(x) + \frac{h_L^3}{6}\hat e_i \hat e_j \hat e_k \partial_i \partial_j \partial_k f(x) + \frac{h_L^4}{24}\hat e_i \hat e_j \hat e_k \hat e_l \partial_i \partial_j \partial_k \partial_l f(x) + O(h_L^5).
+    $$
+
+2. **Зануление нечётных моментов:** оболочка $O_2(3)$ центрально-симметрична ($\hat e \in O_2(3) \iff -\hat e \in O_2(3)$), поэтому все нечётные суммы $\sum \hat e_i = 0$ и $\sum \hat e_i \hat e_j \hat e_k = 0$ тождественно обращаются в нуль.
+3. **Изотропия второго момента и точность на квадратичных формах:** по [07](../claims/07-cuboctahedron-laplacian-isotropy.md) тензор второго момента строго изотропен: $\sum_{e \in O_2(3)} \hat e_i \hat e_j = 4\,\delta_{ij}$. Поэтому нормированный разностный оператор
+
+    $$
+    \Delta_{O_2} f(x) := \frac{1}{2 h_L^2}\sum_{e \in O_2(3)} \bigl(f(x + h_L \hat e) - f(x)\bigr) = \nabla^2 f(x) + O(h_L^2)
+    $$
+
+    воспроизводит $\mathrm{SO}(3)$-инвариантный лапласиан $\nabla^2 f$ с точностью до $O(h_L^2)$. На любой квадратичной форме $f(x) = \frac{1}{2} x^T Q x$ старшие производные порядка $\ge 3$ равны нулю, и $\Delta_{O_2} f \equiv \operatorname{Tr}(Q)$ не зависит от ориентации осей.
+4. **Сцепление ортогональных осей в четвёртом моменте:** в порядке $O(h_L^2)$ сумма $\sum_{e \in O_2(3)} \hat e_i \hat e_j \hat e_k \hat e_l$ по [07](../claims/07-cuboctahedron-laplacian-isotropy.md) имеет ненулевые смешанные компоненты $\sum \hat e_i^2 \hat e_j^2 = 1$ ($i \ne j$) при $\sum \hat e_i^4 = 2$, что даёт перекрёстное сцепление $\partial_x^2 \partial_y^2 + \partial_y^2 \partial_z^2 + \partial_z^2 \partial_x^2$ и исключает расщепление динамики вдоль выделенных кубических осей.
