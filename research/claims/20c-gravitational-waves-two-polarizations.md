@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/20a-gravity-elastic-regge-einstein.md
   - claims/20-incompressible-traceless-wave-lemma.md
+  - claims/20e-transverse-wave-momentum-lemma.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

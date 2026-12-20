@@ -65,6 +65,7 @@
 - [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
 - [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](../claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
+- [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](../claims/20e-transverse-wave-momentum-lemma.md)
 - [Окно ветвления сплайсинга интронов 12..42](../claims/splicing-branch-window-12-42.md)
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 

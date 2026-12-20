@@ -19,4 +19,4 @@ $$
 
 ---
 
-← [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md) | [Синонимичность 14/16 стеблей и сохранение октетов Румера](z4-rumer-synonymy-14-of-16.md) →
+← [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md) | [Синонимичность 14/16 стеблей и сохранение октетов Румера](z4-rumer-synonymy-14-of-16.md) →

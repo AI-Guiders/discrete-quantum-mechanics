@@ -37,4 +37,4 @@
 
 ---
 
-← [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →
+← [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](20b-gravity-ppn-gamma-1-light-deflection.md) | [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md) →
