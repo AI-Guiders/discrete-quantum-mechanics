@@ -10,14 +10,17 @@
 
 Для встречных волн $\mathbf{W}_\pm(\delta) = \mathbf{C}_\Sigma \pm \delta\,\mathbf{A}_\Sigma$ с квадратами норм $U_{\mathrm{vec}}(\delta) = \|\mathbf{W}_+(\delta)\|_2^2$, $V_{\mathrm{vec}}(\delta) = \|\mathbf{W}_-(\delta)\|_2^2$ после прохождения через башню Паде $T_R$:
 
-1. Чётная часть матрицы Грама сокращается в разности, и выходная разность каскада факторизуется в тройную дихотомию:
+
+1.  Чётная часть матрицы Грама сокращается в разности, и выходная разность каскада факторизуется в тройную дихотомию:
+
 
 $$
 U_{\mathrm{vec}}(\delta) - V_{\mathrm{vec}}(\delta) \equiv 4\,\langle\mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta, \qquad
 P_R - Q_R \equiv 4\,\Pi_-(R)\,\langle\mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle\,\delta.
 $$
 
-2. Обращение сдвига $\delta = 0$ модельно-теоретически независимо от аксиом встречно-волновой симметрии и матричного каскада: в коллинеарной модели ($\langle\mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 1$) условие $P_R = Q_R$ эквивалентно $\delta = 0$, тогда как в ортогональной модели ($\langle\mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 0$) равенство $P_R = Q_R$ выполняется при $\delta = 1 \ne 0$.
+
+2.  Обращение сдвига $\delta = 0$ модельно-теоретически независимо от аксиом встречно-волновой симметрии и матричного каскада: в коллинеарной модели ($\langle\mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 1$) условие $P_R = Q_R$ эквивалентно $\delta = 0$, тогда как в ортогональной модели ($\langle\mathbf{C}_\Sigma, \mathbf{A}_\Sigma\rangle = 0$) равенство $P_R = Q_R$ выполняется при $\delta = 1 \ne 0$.
 
 ## Доказательство (`Machine`): [Формальное доказательство тройной дихотомии и независимости моделей в Lean 4](../proofs/29b-counterwave-dichotomy-and-model-independence-lean4.md)
 

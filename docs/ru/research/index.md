@@ -2,8 +2,7 @@
 
 Сгенерировано автоматически из OKF-бандла с помощью `OpenScienceNetwork`.
 
-
-## Теории (`Theory`)
+## Теории (Theory)
 
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](theories/dqm.md)
@@ -109,12 +108,19 @@
 97. `Prediction` (`genetics`, `M`) — [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md)
 98. `Theorem` (`genetics`, `M`) — [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md)
 
-## Планы экспериментов (`ExperimentPlan`)
+## Публикации (Publication)
+
+- `foundations` — [Матричный комплекс когомологий де Рама и обращение нильпотентных матриц в M_n(Z)](publications/de-rham-cohomology-paper.md)
+- `foundations` — [Целочисленная полярная биекция на L^1-окружности и обращение гиперболических функций без логарифмов](publications/hyperbolic-polar-calculus-paper.md)
+- `foundations` — [Матрица инцидентности и многомерная кубатура Симпсона на координационной оболочке O_2(d)](publications/o2d-simpson-cubature-paper.md)
+- `foundations` — [Проективное исчисление на Z_4Q: дискретный ротатор, постоянный вронскиан и замкнутые квадратуры](publications/rotator-quadrature-paper.md)
+
+## Планы экспериментов (ExperimentPlan)
 
 - `cosmology` — [План CE-C-01 / CE-C-04: 3D-прогон сида IV(3) = 263 и контроль хиральности](plans/ce-c-01-iv263-3d-plan.md)
 - `model-theory` — [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](plans/ce-m-05-cqm-boundaries-plan.md)
 
-## Доказательства (`Proof`)
+## Доказательства (Proof)
 
 - [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](proofs/01-no-external-observer-lean4.md)
 - [Текстовое доказательство отсутствия внешнего наблюдателя](proofs/01-no-external-observer-text.md)
@@ -286,7 +292,7 @@
 - [Доказательство конструктивного построения R/C и теоремы Мальцева](proofs/29c-constructive-reals-stern-brocot-and-malcev-text.md)
 - [Текстовое доказательство синонимичности 14/16 и сохранения октетов Румера](proofs/z4-rumer-synonymy-14-of-16-text.md)
 
-## Задачи (`Problem`)
+## Задачи (Problem)
 
 - `electrodynamics` — [Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части](problems/alpha-fs-q-sqrt2-reduction.md)
 - `lattice-geometry` — [Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2](problems/cuboctahedron-shell-capacity-10k2-2.md)
@@ -298,7 +304,7 @@
 - `gravity` — [Задача: линейная поправка к углу треугольника Редже K_3](problems/regge-triangle-angle-perturbation.md)
 - `quantum-dynamics` — [Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг](problems/verlet-uniqueness-system.md)
 
-## Решения (`Solution`)
+## Решения (Solution)
 
 - [Приведение alpha_fs^-1 к виду в Z[sqrt(2)] и проверка 137](solutions/alpha-fs-q-sqrt2-reduction-text.md)
 - [Подсчёт узлов по вершинам, рёбрам и граням кубооктаэдра](solutions/cuboctahedron-shell-capacity-10k2-2-text.md)
@@ -310,7 +316,7 @@
 - [Вывод угловой поправки Редже из теоремы косинусов](solutions/regge-triangle-angle-perturbation-text.md)
 - [Вывод (alpha, beta) = (2, -1) и инволютивной обратимости шага Верле](solutions/verlet-uniqueness-system-text.md)
 
-## Сущности (`Entity`)
+## Сущности (Entity)
 
 - `electrodynamics` — [Постоянная тонкой структуры α_fs](entities/fine-structure-constant.md)
 - `electrodynamics` — [Калибровочная связность](entities/gauge-connection.md)
@@ -322,7 +328,7 @@
 - `electrodynamics` — [Число намотки](entities/winding-number.md)
 - `quantum-dynamics` — [Мировая линия](entities/world-line.md)
 
-## Определения (`Definition`)
+## Определения (Definition)
 
 - `quantum-dynamics` — [Бинарная занятость ячейки b(x) ∈ {0, 1}](definitions/binary-occupancy.md)
 - `lattice-geometry` — [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](definitions/cuboctahedron-o2-3.md)
@@ -350,7 +356,7 @@
 - `quantum-dynamics` — [Мировая линия (сорт T)](definitions/world-line-t.md)
 - `genetics` — [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](definitions/z4-base-register-and-rumer-octets.md)
 
-## Операторы (`Operator`)
+## Операторы (Operator)
 
 - `electrodynamics` — [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](operators/coboundary-operators.md)
 - `quantum-dynamics` — [Оператор шага эволюции g : C -> C](operators/evolution-law-g.md)
@@ -373,7 +379,7 @@
 - [2026-12-20: Гравитация Редже, две поляризации (+, x) и гало 16/3 без тёмной материи](diary/2026-12-20-10-gravity-gw-polarizations-and-halo.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 
-## Открытые гипотезы (`next-steps/`)
+## Открытые гипотезы (next-steps/)
 
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](next-steps/claude-conjectures-catalog1.md)
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](next-steps/dynamic-codon-step-length.md)

@@ -8,22 +8,27 @@
 - [Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](28a-planetary-frame-f3-and-hankel-vandermonde.md)
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 
-1. Обращение матрицы Вандермонда по интерполяционной формуле Лагранжа выражает валы $(A, B, C)$ через дефекты трёх этажей $S_1, S_2, S_3$:
+1.  Обращение матрицы Вандермонда по интерполяционной формуле Лагранжа выражает валы $(A, B, C)$ через дефекты трёх этажей $S_1, S_2, S_3$:
+
 
 $$
 A(X - Y)(X - Z) \equiv X^2\bigl(S_1 Y Z - S_2(Y + Z) + S_3\bigr), \qquad
 C(Z - X)(Z - Y) \equiv Z^2\bigl(S_2(X + Y) - S_1 X Y - S_3\bigr),
 $$
 
+
 и аналогично для $B(Y - X)(Y - Z)$.
 
-2. При стереографическом вложении баланса $\mathcal{C} := \mathcal{A} + \mathcal{B}$ в ротатор $\mathbb{Z}_{4Q}$ с определителем $I_{\mathrm{rot}} = \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}$ и формой Безу $g = \mathcal{A}v - \mathcal{B}u$:
+
+2.  При стереографическом вложении баланса $\mathcal{C} := \mathcal{A} + \mathcal{B}$ в ротатор $\mathbb{Z}_{4Q}$ с определителем $I_{\mathrm{rot}} = \mathcal{B}\mathcal{C}_{\mathrm{rot}} - \mathcal{A}\mathcal{S}_{\mathrm{rot}}$ и формой Безу $g = \mathcal{A}v - \mathcal{B}u$:
+
 
 $$
 Q\,\mathcal{A} \equiv \mathcal{C}\,\mathcal{C}_{\mathrm{rot}} - I_{\mathrm{rot}}, \qquad
 Q\,\mathcal{B} \equiv \mathcal{C}\,\mathcal{S}_{\mathrm{rot}} + I_{\mathrm{rot}}, \qquad
 \mathcal{C}\,\Delta_{\mathrm{rot}} - (u + v)\,I_{\mathrm{rot}} \equiv g\,Q,
 $$
+
 
 где $\Delta_{\mathrm{rot}} = \mathcal{C}_{\mathrm{rot}} v - \mathcal{S}_{\mathrm{rot}} u$.
 

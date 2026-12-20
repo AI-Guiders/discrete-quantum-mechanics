@@ -8,11 +8,14 @@
 
 Раскрытие квадратов даёт тождество Брахмагупты:
 
+
 $$
 (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 = \mathcal{C}_Q^4 + 2\mathcal{C}_Q^2\mathcal{S}_Q^2 + \mathcal{S}_Q^4 = (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 = R_T^2.
 $$
 
+
 Из $|\mathcal{C}_Q| + |\mathcal{S}_Q| = Q \ge 1$ следует $\max(|\mathcal{C}_Q + \mathcal{S}_Q|, |\mathcal{C}_Q - \mathcal{S}_Q|) = Q$, откуда $2R_T \ge Q^2 \ge 1$. Для регулярного матричного представления $L_{a+b\sqrt{m}} = \begin{pmatrix} a & m b \\ b & a \end{pmatrix}$ тождество $L_z \operatorname{adj}(L_z) = \det(L_z) I_n$ даёт обращение без деления:
+
 
 $$
 \operatorname{gaussFieldInv}(X, Y, R) = (R X,\, -R Y,\, X^2 + Y^2), \qquad

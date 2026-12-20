@@ -9,8 +9,10 @@
 
 Для симметричных матриц этажей башни аппроксимантов Паде $T_r = \begin{pmatrix} 1 & r - 1 \\ r - 1 & 1 \end{pmatrix} \in M_2(\mathbb{Z})$ и произведения $T_{\mathcal{R}} = T_{r_M}\cdots T_{r_1}$, действующего на вектор $(U, V)^{\mathsf{T}}$ с разностью $C = U - V$:
 
-1. Конкатенация списков этажей задаёт гомоморфизм моноидов $T_{\mathcal{R}_1 \mathbin{+\!+} \mathcal{R}_2} = T_{\mathcal{R}_2}\,T_{\mathcal{R}_1}$.
-2. Все матрицы $T_r$ коммутируют и имеют общий собственный базис Адамара $\mathbf{e}_+ = (1, 1)^{\mathsf{T}}$, $\mathbf{e}_- = (1, -1)^{\mathsf{T}}$ с собственными значениями $r$ и $2 - r$, откуда:
+
+1.  Конкатенация списков этажей задаёт гомоморфизм моноидов $T_{\mathcal{R}_1 \mathbin{+\!+} \mathcal{R}_2} = T_{\mathcal{R}_2}\,T_{\mathcal{R}_1}$.
+2.  Все матрицы $T_r$ коммутируют и имеют общий собственный базис Адамара $\mathbf{e}_+ = (1, 1)^{\mathsf{T}}$, $\mathbf{e}_- = (1, -1)^{\mathsf{T}}$ с собственными значениями $r$ и $2 - r$, откуда:
+
 
 $$
 P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) \equiv \Pi_+(\mathcal{R})\,(U + V), \qquad
@@ -27,10 +29,12 @@ $$
 
 Гомоморфизм $T_{\mathcal{R}_1 \mathbin{+\!+} \mathcal{R}_2} = T_{\mathcal{R}_2}\,T_{\mathcal{R}_1}$ следует из ассоциативности умножения матриц в $M_2(\mathbb{Z})$. Непосредственная проверка даёт:
 
+
 $$
 T_r \begin{pmatrix} 1 \\ 1 \end{pmatrix} = \begin{pmatrix} r \\ r \end{pmatrix} = r\,\mathbf{e}_+, \qquad
 T_r \begin{pmatrix} 1 \\ -1 \end{pmatrix} = \begin{pmatrix} 2 - r \\ r - 2 \end{pmatrix} = (2 - r)\,\mathbf{e}_-.
 $$
+
 
 Поскольку все $T_r$ симметричны и диагонализуются в одном и том же ортогональном базисе $\{\mathbf{e}_+, \mathbf{e}_-\}$, они попарно коммутируют, а проекции $\mathbf{e}_\pm^{\mathsf{T}} T_{\mathcal{R}} (U, V)^{\mathsf{T}}$ умножают $(U \pm V)$ на произведения собственных чисел $\Pi_\pm(\mathcal{R})$.
 

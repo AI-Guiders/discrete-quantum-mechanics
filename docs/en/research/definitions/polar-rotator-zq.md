@@ -5,21 +5,26 @@
 
 Пусть $Q \in \mathbb{N}_+$. **Окружность радиуса $Q$ в норме $L^1$** ($L^1$-ромб):
 
+
 $$
 S_{L^1}(Q) := \bigl\{(x, y) \in \mathbb{Z}^2 : |x| + |y| = Q\bigr\}.
 $$
 
+
 **Дискретный ротатор** $\mathbf{u}_Q : \mathbb{Z}/4Q\mathbb{Z} \to S_{L^1}(Q)$:
+
 
 $$
 \mathbf{u}_Q(\varphi) = \begin{pmatrix} \mathcal{C}_Q(\varphi) \\ \mathcal{S}_Q(\varphi) \end{pmatrix}, \qquad
 \mathbf{u}_Q(\varphi) = \begin{pmatrix} Q - \varphi \\ \varphi \end{pmatrix} \quad (0 \le \varphi \le Q),
 $$
 
+
 $$
 \mathbf{u}_Q(\varphi + Q) = J\,\mathbf{u}_Q(\varphi), \qquad
 J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z}), \qquad J^2 = -I_2.
 $$
+
 
 **Полярные координаты** $(M, \varphi)$ вектора $\mathbf{x} = (X, Y)^{\mathsf{T}} = M\,\mathbf{u}_Q(\varphi)$ определяются через $\|\mathbf{x}\|_1 = |X| + |Y| = M Q$.
 

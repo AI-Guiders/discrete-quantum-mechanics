@@ -9,12 +9,15 @@
 
 Для любого $Q \in \mathbb{N}_+$ однородный вектор Вейерштрасса $(X_T, Y_T, R_T)^{\mathsf{T}} = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\, 2\mathcal{C}_Q\mathcal{S}_Q,\, \|\mathbf{u}_Q\|_2^2)^{\mathsf{T}}$ тождественно лежит на рациональной окружности $S^1(\mathbb{Q})$ и не имеет делителей нуля на $L^1$-окружности $S_{L^1}(Q)$:
 
+
 $$
 X_T^2 + Y_T^2 \equiv R_T^2, \qquad
 2 R_T = (\mathcal{C}_Q + \mathcal{S}_Q)^2 + (\mathcal{C}_Q - \mathcal{S}_Q)^2 \ge Q^2 \ge 1.
 $$
 
+
 Каждый однородный элемент полей $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt{m})$ и $\mathbb{Q}(i,\sqrt{2})$ представляется регулярной матрицей умножения $L_z \in M_n(\mathbb{Z})$ ($n = 2, 4$) с обращением без деления через присоединённую матрицу $\operatorname{adj}(L_z)$ и определитель:
+
 
 $$
 [L_z : D]^{-1} = \bigl[D\,\operatorname{adj}(L_z) : \det(L_z)\bigr], \qquad
@@ -31,11 +34,14 @@ $$
 
 Раскрытие квадратов даёт тождество Брахмагупты:
 
+
 $$
 (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 = \mathcal{C}_Q^4 + 2\mathcal{C}_Q^2\mathcal{S}_Q^2 + \mathcal{S}_Q^4 = (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 = R_T^2.
 $$
 
+
 Из $|\mathcal{C}_Q| + |\mathcal{S}_Q| = Q \ge 1$ следует $\max(|\mathcal{C}_Q + \mathcal{S}_Q|, |\mathcal{C}_Q - \mathcal{S}_Q|) = Q$, откуда $2R_T \ge Q^2 \ge 1$. Для регулярного матричного представления $L_{a+b\sqrt{m}} = \begin{pmatrix} a & m b \\ b & a \end{pmatrix}$ тождество $L_z \operatorname{adj}(L_z) = \det(L_z) I_n$ даёт обращение без деления:
+
 
 $$
 \operatorname{gaussFieldInv}(X, Y, R) = (R X,\, -R Y,\, X^2 + Y^2), \qquad

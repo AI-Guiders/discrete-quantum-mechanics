@@ -13,6 +13,7 @@ $$
 \mathcal{W}_Q(\varphi) := \det\bigl[\mathbf{u}_Q(\varphi),\; \mathbf{u}_Q(\varphi + 1)\bigr] = \mathbf{u}_Q(\varphi)^{\mathsf{T}} J^{\mathsf{T}} \Delta\mathbf{u}_Q(\varphi) \equiv Q,
 $$
 
+
 $$
 \forall F : \mathbb{Z} \to \mathbb{Z},\ \forall a \in \mathbb{Z},\ \forall N \in \mathbb{N}: \quad
 \sum_{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a).
@@ -28,9 +29,11 @@ $$
 
 Внутри первого квадранта ($0 \le m < Q$) вектор $\mathbf{u}_Q(m) = (Q - m, m)^{\mathsf{T}}$ и его сдвиг $\mathbf{u}_Q(m+1) = (Q - m - 1, m + 1)^{\mathsf{T}}$ дают определитель:
 
+
 $$
 \det\begin{pmatrix} Q - m & Q - m - 1 \\ m & m + 1 \end{pmatrix} = (Q - m)(m + 1) - m(Q - m - 1) = Q.
 $$
+
 
 Поскольку поворот на четверть периода задаётся унимодулярной матрицей $J \in \mathrm{SL}_2(\mathbb{Z})$ ($\det J = 1$), для любого $\varphi$ имеем $\mathcal{W}_Q(\varphi + Q) = \det(J)\, \mathcal{W}_Q(\varphi) = \mathcal{W}_Q(\varphi) = Q$, включая граничные вершины $\varphi \equiv 0 \pmod Q$. Тождество Ньютона–Лейбница следует по индукции по $N$ из взаимного сокращения промежуточных слагаемых.
 
