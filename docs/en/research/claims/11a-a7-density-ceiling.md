@@ -1,7 +1,7 @@
 # Теорема A7: потолок плотности четверть-диска rho_q <= 4096
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `21/120` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `21/123` · **Language:** `ru-RU`
 
 ## Prerequisites
 

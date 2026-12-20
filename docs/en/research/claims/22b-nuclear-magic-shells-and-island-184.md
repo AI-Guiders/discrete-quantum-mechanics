@@ -1,7 +1,7 @@
 # Ядерные магические оболочки и остров стабильности N = 184
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `67/120` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `67/123` · **Language:** `ru-RU`
 
 ## Prerequisites
 

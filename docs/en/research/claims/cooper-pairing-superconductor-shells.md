@@ -1,7 +1,7 @@
 # Куперовское 2e-спаривание и оболочечные замыкания сверхпроводников
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `99/120` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `99/123` · **Language:** `ru-RU`
 
 ## Prerequisites
 

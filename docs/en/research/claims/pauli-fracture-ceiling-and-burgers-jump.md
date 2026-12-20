@@ -1,0 +1,34 @@
+# Предел разрушения Паули и скачок дислокации Бюргерса
+
+!!! info "OKF / OSN Passport"
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `117/123` · **Language:** `ru-RU`
+
+## Prerequisites
+
+- [Пост-пиковое разупрочнение на участке 128 < dphi < 256](post-peak-strain-softening-128-to-256.md)
+- [Теорема A6: полупериод насыщения 256 и фазовое перемешивание](11b-a6-pauli-ceiling-mixing.md)
+
+На границе полуоборота Паули $\Phi_{\mathrm{Pauli}} = 256$ кольца $\mathbb{Z}/512\mathbb{Z}$:
+
+
+$$
+F_{\mathrm{el}}(1, 256) = 0, \qquad U_{\mathrm{el}}(1, 256) = 256, \qquad q_e(256) = 0,
+$$
+
+
+а при переходе через полуоборот ($d\varphi = 257$) происходит топологический скачок ветви (рождение единичной дислокации Бюргерса):
+
+
+$$
+q_e(257) = +1.
+$$
+
+## Proof (`Machine`): [Формальная верификация предела Паули и скачка Бюргерса в Lean 4](../proofs/pauli-fracture-ceiling-and-burgers-jump-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/MechanicsElasticity.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MechanicsElasticity.lean) · `nonlinear_elasticity_four_regimes_metal_fatigue_and_coupled_pendulum_operator`
+
+## Proof (`Text`): [Вывод предела Паули и скачка дислокации Бюргерса](../proofs/pauli-fracture-ceiling-and-burgers-jump-text.md)
+
+*Lean 4:* [`lean/MtCarrier/MechanicsElasticity.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MechanicsElasticity.lean)
+
+При $d\varphi = 256 = \Phi_{\mathrm{Pauli}}$ имеем $S(256) = 0$, $U_{\mathrm{el}}(1, 256) = 256$, а сдвинутое евклидово деление на $512$ даёт $q_e(256) = \lfloor(256 + 255)/512\rfloor = 0$. На следующем тике $d\varphi = 257$ остаток заворачивается в отрицательную полуплоскость, и частное скачком увеличивается на единицу: $q_e(257) = +1$.

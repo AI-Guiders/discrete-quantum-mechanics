@@ -1,7 +1,7 @@
 # Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/120` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/123` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -53,4 +53,5 @@ $$
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 - [Синглетная корреляция Белла–Вернама на кольце Z/512Z](bell-vernam-singlet-correlation.md)
 - [Куперовское 2e-спаривание и оболочечные замыкания сверхпроводников](cooper-pairing-superconductor-shells.md)
+- [Неупругое внутреннее трение и предел прочности Q_□ = 128](inelastic-friction-and-uts-peak-128.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -1,8 +1,8 @@
-# Формальная верификация четырёх режимов нелинейной упругости в Lean 4
+# Формальная верификация коридора Гука в Lean 4
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Четыре режима нелинейной упругости на фазовом кольце Z/512Z](../claims/nonlinear-elasticity-four-regimes.md)
+    - **Proves:** [Бездиссипативный коридор Гука ниже порога 41](../claims/hooke-lossless-corridor-41.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/MechanicsElasticity.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MechanicsElasticity.lean)

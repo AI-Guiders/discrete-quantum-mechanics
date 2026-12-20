@@ -1,7 +1,7 @@
 # Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `66/120` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `66/123` · **Language:** `ru-RU`
 
 ## Prerequisites
 
