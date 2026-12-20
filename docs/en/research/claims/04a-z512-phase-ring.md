@@ -1,7 +1,7 @@
 # Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/149` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/150` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -50,6 +50,7 @@ $$
 - [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](22c-gold-197-bezout-lock.md)
 - [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
 - [Квадратура с треугольным ядром Грина, парабола Верле с периодом 1024 и тетраэдральное действие](verlet-parabola-period-1024-and-action.md)
+- [Корпускулярно-волновой дуализм из сдвинутого деления на 512](wave-particle-duality-quotient-remainder.md)
 - [Бинарная занятость ячейки b(x) ∈ {0, 1}](../definitions/binary-occupancy.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)

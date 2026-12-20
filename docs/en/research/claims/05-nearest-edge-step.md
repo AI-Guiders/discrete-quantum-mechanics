@@ -1,7 +1,7 @@
 # Шаг эволюции строго по ближайшему двухосевому ребру
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `10/149` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `10/150` · **Language:** `ru-RU`
 
 ## Prerequisites
 

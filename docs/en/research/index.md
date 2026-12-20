@@ -7,7 +7,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](theories/dqm.md)
 
-## Claim Graph (topological order, 149 claims)
+## Claim Graph (topological order, 150 claims)
 
 1. `Axiom` (`foundations`, `M`) — [Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](claims/01-no-external-observer.md)
 2. `Theorem` (`foundations`, `M`) — [Отсутствие внешней памяти у физической природы](claims/02a-no-external-memory.md)
@@ -154,10 +154,11 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 143. `Theorem` (`lattice-geometry`, `M`) — [Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3](claims/voronoi-self-similarity-and-hausdorff-dimension.md)
 144. `Theorem` (`quantum-dynamics`, `M->T`) — [Снятие вихревой сингулярности на решётке O_2(3)](claims/vortex-singularity-regularization.md)
 145. `Theorem` (`chemistry`, `M->T`) — [Квант водородной связи и фазовая диаграмма воды](claims/water-hydrogen-bond-phase-diagram.md)
-146. `Theorem` (`chemistry`, `M`) — [Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512](claims/woodward-hoffmann-huckel-selectivity.md)
-147. `Theorem` (`quantum-dynamics`, `M`) — [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](claims/worldline-potential-denominator-balance.md)
-148. `Theorem` (`quantum-dynamics`, `M`) — [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](claims/world-field-lagrangian-hamiltonian.md)
-149. `Theorem` (`genetics`, `M`) — [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md)
+146. `Theorem` (`quantum-dynamics`, `M`) — [Корпускулярно-волновой дуализм из сдвинутого деления на 512](claims/wave-particle-duality-quotient-remainder.md)
+147. `Theorem` (`chemistry`, `M`) — [Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512](claims/woodward-hoffmann-huckel-selectivity.md)
+148. `Theorem` (`quantum-dynamics`, `M`) — [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](claims/worldline-potential-denominator-balance.md)
+149. `Theorem` (`quantum-dynamics`, `M`) — [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](claims/world-field-lagrangian-hamiltonian.md)
+150. `Theorem` (`genetics`, `M`) — [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md)
 
 ## Publications (Publication)
 
@@ -430,6 +431,8 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Вывод самоподобия ячеек Вороного и размерности Хаусдорфа D_H = 3](proofs/voronoi-self-similarity-and-hausdorff-dimension-text.md)
 - [Вывод снятия вихревой сингулярности на решётке O_2(3)](proofs/vortex-singularity-regularization-text.md)
 - [Вывод энтальпий и фазовых точек воды из кванта водородной связи](proofs/water-hydrogen-bond-phase-diagram-text.md)
+- [Формальная верификация сдвинутого деления на 512 в Lean 4](proofs/wave-particle-duality-quotient-remainder-lean4.md)
+- [Вывод корпускулярно-волнового дуализма из сдвинутого деления на 512](proofs/wave-particle-duality-quotient-remainder-text.md)
 - [Формальная верификация селективности Вудворда–Хоффмана в Lean 4](proofs/woodward-hoffmann-huckel-selectivity-lean4.md)
 - [Вывод селективности Хюккеля и Вудворда–Хоффмана из порога 41 и седла 128](proofs/woodward-hoffmann-huckel-selectivity-text.md)
 - [Формальная верификация полевых Лагранжиана и Гамильтониана в Lean 4](proofs/world-field-lagrangian-hamiltonian-lean4.md)
@@ -486,6 +489,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - `quantum-dynamics` — [Спинор](entities/spinor.md)
 - `electrodynamics` — [Константа сильного взаимодействия α_s](entities/strong-coupling-alpha-s.md)
 - `electrodynamics` — [Вихрь](entities/vortex.md)
+- `quantum-dynamics` — [Корпускулярно-волновой дуализм](entities/wave-particle-duality.md)
 - `electrodynamics` — [Угол Вайнберга sin²θ_W](entities/weinberg-angle.md)
 - `electrodynamics` — [Число намотки](entities/winding-number.md)
 - `quantum-dynamics` — [Мировая линия](entities/world-line.md)

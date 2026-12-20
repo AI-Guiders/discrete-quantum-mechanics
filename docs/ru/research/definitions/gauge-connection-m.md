@@ -29,6 +29,7 @@ $$
 - [Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
 - [Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
 - [Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
+- [Корпускулярно-волновой дуализм из сдвинутого деления на 512](../claims/wave-particle-duality-quotient-remainder.md)
 - [Калибровочная связность (сорт T)](gauge-connection-t.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Число намотки (сорт M)](winding-number-m.md)

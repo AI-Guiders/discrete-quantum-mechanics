@@ -71,6 +71,7 @@ $$
 - [Спинор](../entities/spinor.md)
 - [Константа сильного взаимодействия α_s](../entities/strong-coupling-alpha-s.md)
 - [Вихрь](../entities/vortex.md)
+- [Корпускулярно-волновой дуализм](../entities/wave-particle-duality.md)
 - [Угол Вайнберга sin²θ_W](../entities/weinberg-angle.md)
 - [Число намотки](../entities/winding-number.md)
 - [Мировая линия](../entities/world-line.md)

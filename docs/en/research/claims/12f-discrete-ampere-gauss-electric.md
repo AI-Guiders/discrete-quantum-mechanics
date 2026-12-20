@@ -1,7 +1,7 @@
 # Вторая пара Максвелла как тождество скачков ветви k_e и n_f
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `31/149` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `31/150` · **Language:** `ru-RU`
 
 ## Prerequisites
 
