@@ -6,6 +6,11 @@
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
-1. В $d = 3$ невозмущённая равносторонняя грань $K_3$ кубооктаэдра $O_2(3)$ имеет внутренний угол $\pi/3 = \pi/d$.
-2. Линейное варьирование длин рёбер $\ell_a = \ell_P(1 + \varepsilon_a)$ по закону косинусов даёт угловую поправку $\frac{\kappa^2}{\kappa_{\mathrm{hex}}}(2\varepsilon_c - \varepsilon_a - \varepsilon_b)$, где $\kappa^2/\kappa_{\mathrm{hex}} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}}$.
-3. Суммирование дефицитов угла $\delta_c = 2\pi - \sum_{f \ni c}\theta_f^{(c)}$ по всем граням, сходящимся на ребре $c$, воспроизводит дискретную кривизну Редже и уравнения Эйнштейна при макроосреднении $\mathcal{B}_N$ ([18b](../claims/18b-planck-si-bridge.md)).
+1. В сорте $\mathcal{M}$ локальная плотность океана в окрестности узла с вакуумным полом $\rho_{\mathrm{vac}} > 0$ ([09a](../claims/09a-a5-vacuum-floor.md)) испытывает вокруг массивных кластеров упругую относительную деформацию $\varepsilon_e = (\rho_e - \rho_{\mathrm{vac}}) / \rho_{\mathrm{vac}}$, меняющую эффективную длину ребра как $\ell_e = \ell_P(1 + \varepsilon_e)$.
+2. Линейная поправка к внутреннему углу $\theta_f^{(c)}$ равносторонней грани $K_3$ ($\theta_0 = \pi/3$) найдена в задаче [линейной поправки к углу треугольника Редже](../problems/regge-triangle-angle-perturbation.md):
+
+    $$
+    \theta_f^{(c)} = \frac{\pi}{d} + \frac{\kappa^2}{\kappa_{\mathrm{hex}}}\bigl(2\varepsilon_c - \varepsilon_a - \varepsilon_b\bigr) + O(\varepsilon^2).
+    $$
+
+3. Суммирование угловых дефицитов $\delta_c = 2\pi - \sum_{f \ni c} \theta_f^{(c)}$ по всем треугольным граням $K_3$ вокруг ребра $c$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md)) задаёт дискретное действие Редже. При макроскопическом осреднении $\mathcal{B}_N$ в сшивке [18b](../claims/18b-planck-si-bridge.md) с $G = \ell_P c^2 / m_P = \kappa\,dh\,c^2 / m_{\arg}$ вариация действия по длинам рёбер воспроизводит уравнения Эйнштейна $G_{\mu\nu} = 8\pi\ell_P^2 T_{\mu\nu}$ без введения пятого квантового поля в сорте $\mathcal{M}$.

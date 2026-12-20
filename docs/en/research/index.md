@@ -231,10 +231,12 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 ## Problems (`Problem`)
 
 - `electrodynamics` — [Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части](problems/alpha-fs-q-sqrt2-reduction.md)
+- `lattice-geometry` — [Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2](problems/cuboctahedron-shell-capacity-10k2-2.md)
 - `gravity` — [Задача: эйкональный интеграл гравитационного отклонения света](problems/eikonal-light-deflection-integral.md)
 - `gravity` — [Задача: ядро матрицы связей гравитационной волны Ma = 0](problems/gw-kernel-matrix-m.md)
 - `quantum-dynamics` — [Задача: множитель затухания на решётке и асимптотики туннелирования](problems/lattice-tunneling-asymptotics.md)
 - `lattice-geometry` — [Задача: отбор объединений орбит Мура по делимости (1 + z) | 520](problems/moore-orbits-isotropy-divisibility.md)
+- `gravity` — [Задача: линейная поправка к углу треугольника Редже K_3](problems/regge-triangle-angle-perturbation.md)
 
 ## Research Diary
 
