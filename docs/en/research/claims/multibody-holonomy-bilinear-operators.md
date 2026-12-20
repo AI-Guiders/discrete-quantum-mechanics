@@ -1,7 +1,7 @@
 # Билинейные операторы многочастичного окружения
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `136/153` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `138/155` · **Language:** `ru-RU`
 
 ## Prerequisites
 

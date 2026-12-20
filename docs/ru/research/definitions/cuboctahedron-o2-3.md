@@ -48,6 +48,7 @@ $$
 - [Ёмкости атомных подоболочек (s, p, d, f) из инвариантов O_2(3)](../claims/atomic-subshells-spdf.md)
 - [Структурный фактор O_2(3) и устойчивый закон дисперсии в зоне Бриллюэна](../claims/brillouin-dispersion-o2-3-stability.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
+- [Преодоление предела Ландауэра и 12-лучевой демон Максвелла без памяти](../claims/landauer-bypass-and-maxwell-demon-o2-3.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](../claims/node-screening-zeff-and-ionization.md)
 - [Зарядовые инварианты планетарных льдов](../claims/planetary-ices-shell-invariants.md)
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](../claims/superconductor-stoichiometric-shells.md)

@@ -1,7 +1,7 @@
 # Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `127/153` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `129/155` · **Language:** `ru-RU`
 
 ## Prerequisites
 

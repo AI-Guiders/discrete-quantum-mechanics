@@ -1,7 +1,7 @@
 # Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/153` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/155` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -54,6 +54,7 @@
 - [Аллометрическая лестница (k - 1)/k для режимов метаболизма](24d-allometry-scaling-ladder.md)
 - [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](chromatin-nucleosome-ball-147.md)
 - [Ковалентные радиусы первых трёх периодов и кратных связей](covalent-radii-periods-1-to-3.md)
+- [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
 - [Ядерные магические оболочки на кубооктаэдрическом носителе](nuclear-magic-numbers.md)
 - [Дифференциация железного ядра и силикатной мантии планет](planetary-iron-mantle-differentiation.md)

@@ -1,7 +1,7 @@
 # Физическое происхождение уравнения Каталана и единственность d = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/153` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/155` · **Language:** `ru-RU`
     - **Wikidata / References:** [Гипотеза Каталана (`Q174955`)](https://www.wikidata.org/wiki/Q174955) · [MathWorld](https://mathworld.wolfram.com/CatalansConjecture.html)
 
 ## Prerequisites
@@ -79,6 +79,7 @@ $$
 
 - [Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
 - [Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md)
+- [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Кулоновский замок размерности d = 3](gaussian-coulomb-lock-d3.md)
 - [Замок делимости Гейзенберга на d = 3](heisenberg-divisibility-lock-d3.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
