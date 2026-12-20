@@ -84,6 +84,10 @@ depends_on:
   - claims/23b-no-dark-matter-and-halo-16-3.md
   - claims/23c-baryon-asymmetry-eta-b.md
   - claims/23d-bbn-helium-and-recombination.md
+  - claims/24a-hydrogen-bond-and-life-windows.md
+  - claims/24b-tetrapyrrole-biometal-selection.md
+  - claims/24c-chromatin-nucleosome-147-and-capsids.md
+  - claims/24d-allometry-scaling-ladder.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU
