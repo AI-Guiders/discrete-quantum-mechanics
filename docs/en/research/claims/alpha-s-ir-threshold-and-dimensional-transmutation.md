@@ -37,6 +37,7 @@ $$
 
 ## Dependents
 
+- [Сверка переброса фазовой ветви на O_2(3) и кликах K_3 с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
 
 *[DAG]: Directed Acyclic Graph
