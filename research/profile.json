@@ -1,0 +1,13 @@
+{
+  "profile": "open-science-network/v1",
+  "default_file_base": "https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/",
+  "default_label": "Источник",
+  "file_prefix_mappings": [
+    {
+      "prefix": "lean/",
+      "strip_prefix": true,
+      "base_url": "https://github.com/AI-Guiders/dqm-lean/blob/main/",
+      "label": "Lean 4"
+    }
+  ]
+}

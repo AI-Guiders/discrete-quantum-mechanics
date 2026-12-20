@@ -19,9 +19,7 @@ var docsEnResearch = Path.Combine(repoRoot, "docs", "en", "research");
 var wikidataCachePath = Path.Combine(repoRoot, "tools", "terminology", "wikidata_terms.json");
 
 var wikidataByQid = LoadWikidataCache(wikidataCachePath);
-
-const string LeanGithubBase = "https://github.com/AI-Guiders/dqm-lean/blob/main/";
-const string BookGithubBase = "https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/";
+var sourceProfile = LoadSourceProfile(Path.Combine(researchRoot, "profile.json"));
 
 // 1. Profile specialization: open-science-network/v1
 var osnProfile = new KnowledgeProfile(
@@ -128,7 +126,7 @@ foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResea
 
     for (var i = 0; i < topoClaims.Count; i++)
     {
-        RenderConceptPage(outRoot, topoClaims[i], docs, bodies, graph, topoClaims, i, wikidataByQid);
+        RenderConceptPage(outRoot, topoClaims[i], docs, bodies, graph, topoClaims, i, wikidataByQid, sourceProfile);
     }
 
     foreach (var rel in docs.Keys.OrderBy(k => k, StringComparer.Ordinal))
@@ -137,7 +135,7 @@ foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResea
         {
             continue;
         }
-        RenderConceptPage(outRoot, rel, docs, bodies, graph, topoClaims, null, wikidataByQid);
+        RenderConceptPage(outRoot, rel, docs, bodies, graph, topoClaims, null, wikidataByQid, sourceProfile);
     }
 
     WritePortalIndex(outRoot, langCode, docs, graph, topoClaims);
@@ -190,10 +188,61 @@ static IReadOnlyList<string> GetExtList(ConceptDocument doc, string key)
     return string.IsNullOrWhiteSpace(fallback) ? Array.Empty<string>() : new[] { fallback };
 }
 
-static string ResolveSourceUrl(string fileRef) =>
-    fileRef.StartsWith("lean/", StringComparison.Ordinal)
-        ? $"{LeanGithubBase}{fileRef[5..]}"
-        : $"{BookGithubBase}{fileRef}";
+static string ResolveSourceUrl(string fileRef, SourceProfile profile)
+{
+    foreach (var m in profile.Mappings)
+    {
+        if (fileRef.StartsWith(m.Prefix, StringComparison.Ordinal))
+        {
+            var rel = m.StripPrefix ? fileRef[m.Prefix.Length..] : fileRef;
+            return $"{m.BaseUrl}{rel}";
+        }
+    }
+    return string.IsNullOrWhiteSpace(profile.DefaultFileBase) ? fileRef : $"{profile.DefaultFileBase}{fileRef}";
+}
+
+static string ResolveSourceLabel(string fileRef, SourceProfile profile)
+{
+    foreach (var m in profile.Mappings)
+    {
+        if (fileRef.StartsWith(m.Prefix, StringComparison.Ordinal) && !string.IsNullOrWhiteSpace(m.Label))
+        {
+            return m.Label;
+        }
+    }
+    return profile.DefaultLabel;
+}
+
+static SourceProfile LoadSourceProfile(string path)
+{
+    if (!File.Exists(path))
+    {
+        return new SourceProfile("", "Источник", Array.Empty<PrefixMapping>());
+    }
+    using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+    var root = doc.RootElement;
+    var defBase = root.TryGetProperty("default_file_base", out var db) ? (db.GetString() ?? "") : "";
+    var defLabel = root.TryGetProperty("default_label", out var dl) ? (dl.GetString() ?? "Источник") : "Источник";
+    var list = new List<PrefixMapping>();
+    if (root.TryGetProperty("file_prefix_mappings", out var arr) && arr.ValueKind == JsonValueKind.Array)
+    {
+        foreach (var item in arr.EnumerateArray())
+        {
+            var p = item.TryGetProperty("prefix", out var pv) ? (pv.GetString() ?? "") : "";
+            var sp = item.TryGetProperty("strip_prefix", out var sv) && sv.GetBoolean();
+            var bu = item.TryGetProperty("base_url", out var bv) ? (bv.GetString() ?? "") : "";
+            var lb = item.TryGetProperty("label", out var lv) ? (lv.GetString() ?? "") : "";
+            if (!string.IsNullOrWhiteSpace(p) && !string.IsNullOrWhiteSpace(bu))
+            {
+                list.Add(new PrefixMapping(p, sp, bu, lb));
+            }
+        }
+    }
+    return new SourceProfile(defBase, defLabel, list);
+}
+
+record PrefixMapping(string Prefix, bool StripPrefix, string BaseUrl, string Label);
+record SourceProfile(string DefaultFileBase, string DefaultLabel, IReadOnlyList<PrefixMapping> Mappings);
 
 static string StripLeadingH1(string body)
 {
@@ -249,7 +298,8 @@ static void RenderConceptPage(
     ConceptGraph graph,
     IReadOnlyList<string> topoClaims,
     int? topoIndex,
-    IReadOnlyDictionary<string, (string Label, string MathWorld, string Eom, string ProofWiki, string Nlab, string Bre)> wikidataByQid)
+    IReadOnlyDictionary<string, (string Label, string MathWorld, string Eom, string ProofWiki, string Nlab, string Bre)> wikidataByQid,
+    SourceProfile sourceProfile)
 {
     var doc = docs[rel];
     var fm = doc.Frontmatter!;
@@ -313,11 +363,11 @@ static void RenderConceptPage(
     if (fileRefs.Count == 1)
     {
         var fileRef = fileRefs[0];
-        lines.Add($"    - **Файл:** [`{fileRef}`]({ResolveSourceUrl(fileRef)})");
+        lines.Add($"    - **Файл:** [`{fileRef}`]({ResolveSourceUrl(fileRef, sourceProfile)})");
     }
     else if (fileRefs.Count > 1)
     {
-        var links = string.Join(" · ", fileRefs.Select(f => $"[`{f}`]({ResolveSourceUrl(f)})"));
+        var links = string.Join(" · ", fileRefs.Select(f => $"[`{f}`]({ResolveSourceUrl(f, sourceProfile)})"));
         lines.Add($"    - **Файлы:** {links}");
     }
 
@@ -448,9 +498,9 @@ static void RenderConceptPage(
                 var firstFile = pFiles[0];
                 var verPrefix = !string.IsNullOrWhiteSpace(pVerifier)
                     ? pVerifier
-                    : (firstFile.StartsWith("lean/", StringComparison.Ordinal) ? "Lean 4" : "Источник");
+                    : ResolveSourceLabel(firstFile, sourceProfile);
                 var thmSuffix = string.IsNullOrWhiteSpace(pTheorem) ? "" : $" · `{pTheorem}`";
-                var fileLinks = string.Join(" · ", pFiles.Select(f => $"[`{f}`]({ResolveSourceUrl(f)})"));
+                var fileLinks = string.Join(" · ", pFiles.Select(f => $"[`{f}`]({ResolveSourceUrl(f, sourceProfile)})"));
                 lines.Add($"*{verPrefix}:* {fileLinks}{thmSuffix}");
                 lines.Add("");
             }
