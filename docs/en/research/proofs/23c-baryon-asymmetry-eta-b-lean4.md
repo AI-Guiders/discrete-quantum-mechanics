@@ -1,6 +1,6 @@
 # Формальная верификация барион-фотонного отношения в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
     - **Proof kind:** `Machine`

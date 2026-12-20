@@ -1,6 +1,6 @@
 # Текстовое доказательство отсутствия внешней памяти
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [02a. Отсутствие внешней памяти у физической природы](../claims/02a-no-external-memory.md)
     - **Proof kind:** `Text`

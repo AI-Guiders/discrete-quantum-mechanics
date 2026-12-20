@@ -1,6 +1,6 @@
 # Текстовое доказательство минимального радиуса одевания R_dress = dx
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](../claims/16b-floor1-dressing-radius-and-cloud.md)
     - **Proof kind:** `Text`

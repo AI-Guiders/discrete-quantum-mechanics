@@ -3,8 +3,6 @@
   "research_dir": "research",
   "wikidata_cache": "tools/terminology/wikidata_terms.json",
   "default_file_base": "https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/",
-  "default_label": "Источник",
-  "passport_title": "Паспорт OKF / OSN",
   "outputs": [
     { "dir": "docs/ru/research", "lang": "ru" },
     { "dir": "docs/en/research", "lang": "en" }

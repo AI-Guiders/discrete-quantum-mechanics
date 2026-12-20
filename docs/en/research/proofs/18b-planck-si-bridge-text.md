@@ -1,6 +1,6 @@
 # Текстовое доказательство планковской сшивки с системой СИ
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
     - **Proof kind:** `Text`

@@ -1,6 +1,6 @@
 # 12b. Теорема A11: топологическая устойчивость вихрей
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `27/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -18,7 +18,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство топологической устойчивости вихрей A11](../proofs/12b-a11-vortex-stability-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Дискретность числа намотки:** по [12a](../claims/12a-a10-flux-quantization.md "") плакетный поток связности $A_e \in (-256, +256]$ принимает только квантованные значения:
    

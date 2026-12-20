@@ -1,6 +1,6 @@
 # Continuous Quantum Mechanics (CQM): эффективная предельная теория
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `model-theory` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

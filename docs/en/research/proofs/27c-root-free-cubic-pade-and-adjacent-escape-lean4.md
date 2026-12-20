@@ -1,6 +1,6 @@
 # Формальное доказательство кубического сжатия Паде в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](../claims/27c-root-free-cubic-pade-and-adjacent-escape.md)
     - **Proof kind:** `Machine`

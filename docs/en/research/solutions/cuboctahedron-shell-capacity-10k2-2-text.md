@@ -1,6 +1,6 @@
 # Подсчёт узлов по вершинам, рёбрам и граням кубооктаэдра
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2](../problems/cuboctahedron-shell-capacity-10k2-2.md)
     - **Solution kind:** `Text`

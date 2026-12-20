@@ -1,6 +1,6 @@
 # Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](../claims/11b-a6-pauli-ceiling-mixing.md)
     - **Proof kind:** `Machine`

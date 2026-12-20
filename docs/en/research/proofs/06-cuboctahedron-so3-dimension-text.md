@@ -1,6 +1,6 @@
 # Единственность совпадения числа плоскостей вращения O_2(d) с d = 3
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
     - **Proof kind:** `Text`

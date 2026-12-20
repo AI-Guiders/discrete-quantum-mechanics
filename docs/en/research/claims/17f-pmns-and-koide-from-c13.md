@@ -1,6 +1,6 @@
 # 17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -25,7 +25,7 @@ $$
 
 ## Proof (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  Слоевое разбиение $13$-узлового кластера $\mathcal{C}_{13}$ по скалярному произведению ([17b](../claims/17b-electron-rotor-1-1-4-7.md "")) даёт $N_\varphi = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V) = 1 + 1 + 4 + 7 = 13$. Доли тангенциального и внешнего слоёв фиксируют солнечный и атмосферный углы смешивания нейтрино:
    

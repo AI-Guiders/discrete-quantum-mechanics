@@ -1,6 +1,6 @@
 # 07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `13/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -25,7 +25,7 @@
 
 ## Proof (`Text`): [Вычисление R_in, R_out, kappa = 1/sqrt(2) и eta_surf для O_2(3)](../proofs/07b-cuboctahedron-spheres-and-surface-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  **Описанная сфера $R_{\mathrm{out}}$ и длина ребра $a$:** каждая из $12$ вершин $v \in O_2(3)$ является перестановкой координат $(\pm 1, \pm 1, 0)$, поэтому расстояние от центра $(0,0,0)$ до любой вершины равно $R_{\mathrm{out}} = \sqrt{1^2 + 1^2 + 0^2} = \sqrt{2}$. Расстояние между ближайшими вершинами, например $(1, 1, 0)$ и $(1, 0, 1)$, равно $a = \sqrt{0^2 + 1^2 + 1^2} = \sqrt{2}$.
 2.  **Вписанная сфера $R_{\mathrm{in}}$ и отношение $\kappa$:**

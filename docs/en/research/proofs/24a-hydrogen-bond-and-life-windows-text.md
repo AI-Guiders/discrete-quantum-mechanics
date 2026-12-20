@@ -1,6 +1,6 @@
 # Вывод делителя N_HB = 63 и трёх фотонных окон жизни
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
     - **Proof kind:** `Text`

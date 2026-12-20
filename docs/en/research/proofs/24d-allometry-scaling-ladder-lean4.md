@@ -1,6 +1,6 @@
 # Формальная верификация аллометрической лестницы (k-1)/k в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [24d. Аллометрическая лестница (k - 1)/k для режимов метаболизма](../claims/24d-allometry-scaling-ladder.md)
     - **Proof kind:** `Machine`

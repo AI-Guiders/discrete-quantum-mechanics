@@ -1,6 +1,6 @@
 # Текстовое доказательство механизма массы через зигзаг Arg-натяжения
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](../claims/16-zigzag-mass-mechanism.md)
     - **Proof kind:** `Text`

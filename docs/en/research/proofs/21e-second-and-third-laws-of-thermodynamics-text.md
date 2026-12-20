@@ -1,6 +1,6 @@
 # Вывод второго и третьего начал термодинамики из B_N, A_6 и порога 41
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [21e. Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
     - **Proof kind:** `Text`

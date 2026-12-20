@@ -1,6 +1,6 @@
 # Подсчёт 86 вихревых плакетов из IV(3) = 263 на такте t = 2
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
     - **Proof kind:** `Text`

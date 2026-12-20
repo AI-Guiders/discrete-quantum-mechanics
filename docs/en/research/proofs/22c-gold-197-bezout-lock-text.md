@@ -1,6 +1,6 @@
 # Проверка тождеств Безу для золота 197_79 Au_118 на Z_512
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../claims/22c-gold-197-bezout-lock.md)
     - **Proof kind:** `Text`

@@ -1,6 +1,6 @@
 # 12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **DAG order:** `28/98` · **Language:** `ru-RU`
     - **Wikidata / References:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
 
@@ -20,7 +20,7 @@
 
 ## Proof (`Text`): [Вывод тождеств квадратной грани C(A), S(A) и пифагорова ротатора](../proofs/12c-a9-discrete-cauchy-riemann-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Закрытые формулы проекций грани ($Q_\square = 128$):** пусть $\mathrm{wrap}_{512}(A) := 256 - ((256 - A) \bmod 512) \in (-256, +256]$ — канонический представитель фазы $A \in \mathbb{Z}$. Определим чётную и нечётную проекции:
    

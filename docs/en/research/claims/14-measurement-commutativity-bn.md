@@ -1,6 +1,6 @@
 # 14. Точная коммутативность оператора измерения B_N при конечном N >= 1
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `34/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -28,7 +28,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство коммутативности макроизмерения B_N](../proofs/14-measurement-commutativity-bn-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Явный вид оператора $\mathcal{B}_N$:** при любом конечном $N \ge 1$ оператор макроизмерения определяется как конечная пространственная свёртка по узлам решётки $\Lambda_{\mathrm{FCC}}$:
    

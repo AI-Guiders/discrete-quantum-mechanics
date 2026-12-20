@@ -1,6 +1,6 @@
 # Доказательство интерполяционных проекторов Лагранжа и вложения в ротатор
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](../claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
     - **Proof kind:** `Text`

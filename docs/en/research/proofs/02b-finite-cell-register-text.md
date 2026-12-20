@@ -1,6 +1,6 @@
 # Текстовое доказательство конечности локального регистра Z_{2^m}
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](../claims/02b-finite-cell-register.md)
     - **Proof kind:** `Text`

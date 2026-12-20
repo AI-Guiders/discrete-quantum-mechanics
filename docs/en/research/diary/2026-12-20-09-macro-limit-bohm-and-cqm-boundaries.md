@@ -1,6 +1,6 @@
 # 2026-12-20: Макропредел, законы сохранения и границы применимости CQM
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 

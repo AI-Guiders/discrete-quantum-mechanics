@@ -1,6 +1,6 @@
 # Текстовое доказательство слоевого разбиения C_13 (1 + 1 + 4 + 7 = 13)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)
     - **Proof kind:** `Text`

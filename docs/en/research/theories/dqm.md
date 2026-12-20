@@ -1,6 +1,6 @@
 # Discrete Quantum Mechanics (DQM): Единое естествознание
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Precondition `{P}`:** U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим

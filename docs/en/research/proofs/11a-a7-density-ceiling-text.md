@@ -1,6 +1,6 @@
 # Текстовое доказательство потолка плотности четверть-диска A7
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](../claims/11a-a7-density-ceiling.md)
     - **Proof kind:** `Text`

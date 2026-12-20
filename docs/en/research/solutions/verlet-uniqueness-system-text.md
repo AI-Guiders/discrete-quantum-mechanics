@@ -1,6 +1,6 @@
 # Вывод (alpha, beta) = (2, -1) и инволютивной обратимости шага Верле
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг](../problems/verlet-uniqueness-system.md)
     - **Solution kind:** `Text`

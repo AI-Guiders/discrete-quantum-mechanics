@@ -1,6 +1,6 @@
 # 2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

@@ -1,6 +1,6 @@
 # Вывод тождеств квадратной грани C(A), S(A) и пифагорова ротатора
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](../claims/12c-a9-discrete-cauchy-riemann.md)
     - **Proof kind:** `Text`

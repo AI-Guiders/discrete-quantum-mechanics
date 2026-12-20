@@ -1,6 +1,6 @@
 # Формальная верификация отбора шести биометаллов в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
     - **Proof kind:** `Machine`

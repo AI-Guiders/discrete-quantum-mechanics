@@ -1,6 +1,6 @@
 # Текстовое доказательство шага по ближайшему двухосевому ребру
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [05. Шаг эволюции строго по ближайшему двухосевому ребру](../claims/05-nearest-edge-step.md)
     - **Proof kind:** `Text`

@@ -1,6 +1,6 @@
 # Окно ветвления сплайсинга интронов 12..42
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Prediction`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `97/98` · **Language:** `ru-RU`
     - **Wikidata / References:** [Сплайсинг (`Q237218`)](https://www.wikidata.org/wiki/Q237218)
 

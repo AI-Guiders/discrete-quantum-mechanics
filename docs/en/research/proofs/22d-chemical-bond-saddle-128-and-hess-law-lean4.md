@@ -1,6 +1,6 @@
 # Формальная верификация закона связи, седла 128 и закона Гесса в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
     - **Proof kind:** `Machine`

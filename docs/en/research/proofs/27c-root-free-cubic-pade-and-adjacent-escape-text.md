@@ -1,6 +1,6 @@
 # Доказательство кубического сжатия Паде и закона ухода на соседний этаж
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](../claims/27c-root-free-cubic-pade-and-adjacent-escape.md)
     - **Proof kind:** `Text`

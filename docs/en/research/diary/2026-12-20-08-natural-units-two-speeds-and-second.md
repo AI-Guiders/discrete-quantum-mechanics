@@ -1,6 +1,6 @@
 # 2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
     - **Files:** [`book/sources/chapters/00-descent/sec-coords-dh-dt.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-descent/sec-coords-dh-dt.tex) · [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
 

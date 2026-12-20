@@ -1,6 +1,6 @@
 # Вывод решёточного туннелирования и порогового правила Борна
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [19c. Туннелирование на решётке и пороговое происхождение правила Борна](../claims/19c-lattice-tunneling-and-born-rule.md)
     - **Proof kind:** `Text`

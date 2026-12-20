@@ -1,6 +1,6 @@
 # Вычисление механической лестницы и планковских множителей kappa
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)
     - **Solution kind:** `Text`

@@ -1,6 +1,6 @@
 # 25a. Границы применимости непрерывной квантовой механики (CQM)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `79/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -31,7 +31,7 @@ $$
 
 ## Experiment Plan (`ExperimentPlan`): [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
 
-*Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
 *Falsification:* Сохранение линейного правила Борна |Psi|^2 без порога A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение закона ВКБ sqrt(2u) при u >> 1.
 
@@ -48,7 +48,7 @@ $$
 
 ## Proof (`Computational`): [CE-M-05: проверяемые расхождения DQM и CQM на границах регистра](../proofs/25a-cqm-applicability-hoare-triple-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
 *Falsification:* Сохранение линейного правила Борна |Psi|^2 без порога отсечки A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение корневого закона ВКБ sqrt(2u) при u >> 1.
 
@@ -62,7 +62,7 @@ $$
 
 ## Proof (`Text`): [Вывод границ применимости CQM из порогов регистра и длинноволнового предела](../proofs/25a-cqm-applicability-hoare-triple-text.md)
 
-*Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+*Source:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 Внутри области $P_{\mathrm{CQM}}$ выполняются одновременно четыре условия сходимости дискретной динамики к линейной непрерывной квантовой механике:
 

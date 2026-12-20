@@ -1,6 +1,6 @@
 # Текстовый вывод целочисленных знаменателей слабых распадов
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](../claims/17e-weak-decay-channels-without-pi3.md)
     - **Proof kind:** `Text`

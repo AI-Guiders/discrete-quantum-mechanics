@@ -1,6 +1,6 @@
 # Перебор 7 объединений орбит Мура по делимости 520
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: отбор объединений орбит Мура по делимости (1 + z) | 520](../problems/moore-orbits-isotropy-divisibility.md)
     - **Solution kind:** `Text`

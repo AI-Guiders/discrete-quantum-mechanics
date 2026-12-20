@@ -1,6 +1,6 @@
 # 16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -20,7 +20,7 @@ $$
 
 ## Proof (`Computational`): [CE-M-04: полное квантование возбуждений по порогу 41 на сорте M](../proofs/16a-floor0-energy-ladder-ne-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
 *Falsification:* Обнаружение на затворе дискретности устойчивого возбуждения с дробным квантом энергии 0 < n_E < 1 или ненулевого диссипативного сдвига при |Phi| <= 40 тиках.
 
@@ -30,7 +30,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство лестницы энергии n_E в занятой ячейке](../proofs/16a-floor0-energy-ladder-ne-text.md)
 
-*Источник:* [`book/sources/chapters/10-floor0.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/10-floor0.tex)
+*Source:* [`book/sources/chapters/10-floor0.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/10-floor0.tex)
 
 1.  По [11c](../claims/11c-a8-heisenberg-deadband-41.md "") минимальный разрешённый фазовый скачок $\Delta\varphi_{\min} = 1/2$ рад на $512$-тиковом кольце соответствует дискретному порогу $\Delta\varphi_{\mathrm{disc}} = \lfloor 512 / (4\pi) \rfloor = 41$ тик, один скачок которого несёт один первичный квант энергии $E_0$.
 2.  Возмущения с $|\Phi| < 41$ дают $n_E = 0$ (подпороговая зона без перехода), а полная энергия события считывается как целое число пороговых квантов $n_E = \lfloor |\Phi| / 41 \rfloor$.

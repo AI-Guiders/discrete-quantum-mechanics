@@ -1,6 +1,6 @@
 # 17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `42/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -24,7 +24,7 @@
 
 ## Proof (`Benchmark`): [CE-F-04: сверка вихревого атласа C_13, матриц CKM/PMNS и времён жизни с PDG](../proofs/17c-baryon-clique-k3-and-ckm-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol2-floors/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch07.md)
+*Source:* [`docs/ru/making-of/vol2-floors/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch07.md)
 
 *Falsification:* Статистически значимое (выше 3 sigma) отклонение параметров CKM (bar_rho = 2/13, bar_eta = 9/26, lambda = 35/156, A = 5/6) или моментов нуклонов (67/24, -23/12) от данных PDG при отсутствии поправок на высшие этажи.
 
@@ -38,7 +38,7 @@
 
 ## Proof (`Text`): [Текстовый вывод CKM и моментов нуклонов из M_hat = 4^2 + 9^2](../proofs/17c-baryon-clique-k3-and-ckm-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  **Гауссова факторизация $\hat M = 97$ и вершина треугольника унитарности:** по [15a](../claims/15a-coulomb-force-channels-m97.md "") число каналов силы равно $\hat M = 97$, которое в гауссовом кольце $\mathbb{Z}[i]$ единственным образом (с точностью до ассоциирования и сопряжения) раскладывается на сумму квадратов внутреннего ветвления квадратной грани $d_{\mathrm{in}}(\square) = 4$ и разрядности регистра $\mathrm{mod\_bits} = 9$:
    

@@ -1,6 +1,6 @@
 # 24c. Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -28,7 +28,7 @@
 
 ## Proof (`Text`): [Доказательство мощности нуклеосомы B_3 = 147 и несовпадения с 10k^2 + 2](../proofs/24c-chromatin-nucleosome-147-and-capsids-text.md)
 
-*Источник:* [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
+*Source:* [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 
 По решению задачи [числа узлов координационной сферы кубооктаэдра](../problems/cuboctahedron-shell-capacity-10k2-2.md "") ёмкость $k$-й оболочки равна $S_k(3) = 10k^2 + 2$ ($S_1 = 12$, $S_2 = 42$, $S_3 = 92$). Суммирование по центральному узлу и первым трём сферам даёт:
 

@@ -1,6 +1,6 @@
 # Формальное доказательство теоремы Мейсона–Стотерса в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан](../claims/28b-integer-mason-stothers-cubic-wronskian.md)
     - **Proof kind:** `Machine`

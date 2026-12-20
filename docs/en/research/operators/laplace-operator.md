@@ -1,6 +1,6 @@
 # Оператор Лапласа (Delta_{O_2} / nabla^2)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Operator` (`Operator`) · **Domain:** `lattice-geometry` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Signature:** `F -> F`
     - **Files:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)

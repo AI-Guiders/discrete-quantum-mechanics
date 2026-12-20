@@ -1,6 +1,6 @@
 # Доказательство моноида многовинтовых каскадов и вилки дрейфа
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](../claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md)
     - **Proof kind:** `Text`

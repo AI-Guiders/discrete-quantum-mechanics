@@ -1,6 +1,6 @@
 # 19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `60/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -26,7 +26,7 @@
 
 ## Proof (`Text`): [Вывод предела Навье–Стокса и снятия вихревой сингулярности](../proofs/19a-navier-stokes-and-vortex-regularization-text.md)
 
-*Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+*Source:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 1.  **Гидродинамический предел ($\chi \ll 1$):** подстановка разложения Маделунга $\Phi = \sqrt{\rho}\,e^{iS/\hbar}$ для медленного поля $\Phi = \mathcal{B}_N z$ даёт в сорте $\mathcal{T}$ систему из уравнения непрерывности для $\rho$ и уравнения импульса для скорости $v = \partial_x S / m_{\mathrm{eff}}$ с силой квантового давления $-\partial_x Q_{\mathrm{Bohm}}$, градиентом упругого давления и вязкостью $\nu_{\mathrm{CA}}$ от осреднения $\mathcal{B}_N$. По лемме [19](../claims/19-bohm-pressure-lemma.md "") при $\chi = (\Delta x/\lambda)^2 \ll 1$ имеем $\sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O(\chi/\lambda) \to 0$, поэтому инерционный член $\rho(v\cdot\nabla)v$ и вязкий член $\nu_{\mathrm{CA}}\nabla^2 v$ доминируют, и ведущим описанием становятся уравнения Навье–Стокса / Эйлера.
 2.  **Снятие вихревой сингулярности ($\chi \to 1$):** в континуальной модели ($\Delta x = 0$, $c_0 = \infty$) при закручивании вихревого шнура ничто не ограничивает утончение поперечного радиуса $\lambda_\perp \to 0$, что ведёт к расходимости $|v| \to \infty$ за конечное время. На дискретной решётке при $\lambda_\perp \to \Delta x$ ($\chi \to 1$) асимптотика $\chi \ll 1$ нарушается и вступают в силу четыре барьера сорта $\mathcal{M}$:

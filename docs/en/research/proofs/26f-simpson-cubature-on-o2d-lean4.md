@@ -1,6 +1,6 @@
 # Формальное доказательство кубатуры Симпсона на O_2(d) в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](../claims/26f-simpson-cubature-on-o2d.md)
     - **Proof kind:** `Machine`

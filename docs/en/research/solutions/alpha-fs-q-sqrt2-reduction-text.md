@@ -1,6 +1,6 @@
 # Приведение alpha_fs^-1 к виду в Z[sqrt(2)] и проверка 137
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части](../problems/alpha-fs-q-sqrt2-reduction.md)
     - **Solution kind:** `Text`

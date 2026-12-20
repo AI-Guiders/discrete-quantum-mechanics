@@ -1,6 +1,6 @@
 # Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
     - **Proof kind:** `Text`

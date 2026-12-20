@@ -1,6 +1,6 @@
 # Доказательство запрета объёмного сжатия и условия Tr(h^wave) = 0
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](../claims/20-incompressible-traceless-wave-lemma.md)
     - **Proof kind:** `Text`

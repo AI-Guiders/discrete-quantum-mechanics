@@ -1,6 +1,6 @@
 # Текстовое доказательство сохранения вихревого заряда
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [12g. Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
     - **Proof kind:** `Text`

@@ -1,6 +1,6 @@
 # 11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/98` · **Language:** `ru-RU`
     - **Wikidata / References:** [CPT-инвариантность (`Q260060`)](https://www.wikidata.org/wiki/Q260060) · [nLab](<https://ncatlab.org/nlab/show/PCT theorem>) · [БРЭ](https://old.bigenc.ru/text/cpt-teorema-5d14fd)
 
@@ -19,7 +19,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](../proofs/11d-a14-u1-cpt-symmetry-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 Глобальный калибровочный сдвиг всех фаз на константу $c \in \mathbb{Z}_{512}$ ($\varphi(x) \mapsto \varphi(x) + c \pmod{512}$) оставляет инвариантными все рёберные разности фаз:
 

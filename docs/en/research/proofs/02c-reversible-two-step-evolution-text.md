@@ -1,6 +1,6 @@
 # Текстовое доказательство обратимости и двухтактовости эволюции
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [02c. Обратимость и двухтактовость локальной эволюции](../claims/02c-reversible-two-step-evolution.md)
     - **Proof kind:** `Text`

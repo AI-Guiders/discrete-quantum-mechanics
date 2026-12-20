@@ -1,6 +1,6 @@
 # Вывод закона сохранения момента импульса из изотропии O_2(3)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [21c. Закон сохранения момента импульса](../claims/21c-conservation-of-angular-momentum.md)
     - **Proof kind:** `Text`

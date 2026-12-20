@@ -1,6 +1,6 @@
 # 2026-12-20: Гравитация Редже, две поляризации (+, x) и гало 16/3 без тёмной материи
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
     - **Files:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex) · [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean)
 

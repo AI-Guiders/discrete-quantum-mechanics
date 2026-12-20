@@ -1,6 +1,6 @@
 # Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
     - **Proof kind:** `Machine`

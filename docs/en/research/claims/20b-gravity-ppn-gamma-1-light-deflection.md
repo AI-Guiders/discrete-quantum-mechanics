@@ -1,6 +1,6 @@
 # 20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `55/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -20,7 +20,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство gamma_PPN = 1 и отклонения света](../proofs/20b-gravity-ppn-gamma-1-light-deflection-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 Двенадцать единичных направлений оболочки $O_2(3)$ распадаются на три четвёрки вида $(\pm 1, \pm 1, 0)/\sqrt{2}$, $(\pm 1, 0, \pm 1)/\sqrt{2}$, $(0, \pm 1, \pm 1)/\sqrt{2}$. Для диагональных компонент ($i = j$) ненулевой вклад вносят $8$ векторов с $\hat e_i^2 = 1/2$, а для недиагональных ($i \ne j$) суммы знаков попарно сокращаются, что даёт точное тензорное тождество:
 

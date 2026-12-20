@@ -1,6 +1,6 @@
 # 2026-12-19: Встреча с Catalog I (Claude Conjectures) и запуск OKF-бандла
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `draft` · **Language:** `ru-RU`
 
 1.  Серия `making-of` по сути является не «историей создания задним числом», а живым исследовательским дневником (**Research Diary / Исследовательский дневник**).

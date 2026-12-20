@@ -1,6 +1,6 @@
 # 15a. Теорема M_hat = 97: полное число каналов кулоновской силы
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `35/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -27,7 +27,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство числа каналов силы M_hat = 97](../proofs/15a-coulomb-force-channels-m97-text.md)
 
-*Источник:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+*Source:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
 1.  **Геометрический подсчёт $\hat M = 97$:** на однотактовом кубооктаэдре $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md "")) число лучей звезды равно $z = |O_2(3)| = 12$, а по лемме [07b](../claims/07b-cuboctahedron-spheres-and-surface.md "") отношение вписанной и описанной сфер равно $\kappa = 1/\sqrt{2}$, откуда объёмный фактор равен $\kappa^{-6} = (\sqrt{2})^6 = 8$. Тогда геометрическое число каналов силы равно:
    

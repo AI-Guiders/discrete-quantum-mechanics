@@ -1,6 +1,6 @@
 # 20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `53/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -24,7 +24,7 @@ $$
 
 ## Proof (`Text`): [Текстовый вывод упругой деформации океана и шаблона Редже](../proofs/20a-gravity-elastic-regge-einstein-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  В сорте $\mathcal{M}$ локальная плотность океана в окрестности узла с вакуумным полом $\rho_{\mathrm{vac}} > 0$ ([09a](../claims/09a-a5-vacuum-floor.md "")) испытывает вокруг массивных кластеров упругую относительную деформацию $\varepsilon_e = (\rho_e - \rho_{\mathrm{vac}}) / \rho_{\mathrm{vac}}$, меняющую эффективную длину ребра как $\ell_e = \ell_P(1 + \varepsilon_e)$.
 2.  Линейная поправка к внутреннему углу $\theta_f^{(c)}$ равносторонней грани $K_3$ ($\theta_0 = \pi/3$) найдена в задаче [линейной поправки к углу треугольника Редже](../problems/regge-triangle-angle-perturbation.md ""):

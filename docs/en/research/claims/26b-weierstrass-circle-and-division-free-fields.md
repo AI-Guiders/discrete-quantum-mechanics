@@ -1,6 +1,6 @@
 # Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `82/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -30,7 +30,7 @@ $$
 
 ## Proof (`Text`): [Доказательство параметризации Вейерштрасса и матричного обращения полей](../proofs/26b-weierstrass-circle-and-division-free-fields-text.md)
 
-*Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
+*Source:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
 Раскрытие квадратов даёт тождество Брахмагупты:
 

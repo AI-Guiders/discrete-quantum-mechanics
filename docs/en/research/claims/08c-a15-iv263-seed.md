@@ -1,6 +1,6 @@
 # 08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `16/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -19,7 +19,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство единственности начального вектора IV(3) = 263](../proofs/08c-a15-iv263-seed-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 В $9$-битном пространстве Каталана $\mathbb{Z}_{512}$ ([04a](../claims/04a-z512-phase-ring.md "")) старший бит задаёт полуоборот Паули $\Phi_{\mathrm{Pauli}} = 256$, а $7$-узловая нечётность границы $13$-узлового ядра ($13 - 6 = 7$, маска октантов $\mathrm{mask}_8 = 7 = \mathtt{00000111}_2$) фиксирует младшую часть.
 

@@ -1,6 +1,6 @@
 # Машинное доказательство A11 (HolonomyMaxwell.lean)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [12b. Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)
     - **Proof kind:** `Machine`

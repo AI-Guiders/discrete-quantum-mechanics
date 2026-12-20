@@ -1,6 +1,6 @@
 # 22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `68/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -26,7 +26,7 @@ $$
 
 ## Proof (`Text`): [Проверка тождеств Безу для золота 197_79 Au_118 на Z_512](../proofs/22c-gold-197-bezout-lock-text.md)
 
-*Источник:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
+*Source:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
 Поскольку $\gcd(13, 512) = 1$ и $\gcd(97, 512) = 1$ ($N_\varphi = 13$ из [17a](../claims/17a-c13-clique-atlas-k4-k5.md ""), $\hat M = 97$ из [15a](../claims/15a-coulomb-force-channels-m97.md ""), $N_{\mathrm{ring}} = 512$ из [04a](../claims/04a-z512-phase-ring.md "")), линейные диофантовы уравнения Безу на кольце $\mathbb{Z}_{512}$ разрешимы однозначно по модулю $512$.
 

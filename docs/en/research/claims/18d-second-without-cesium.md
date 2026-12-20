@@ -1,6 +1,6 @@
 # 18d. Эталон секунды дискретной модели без атома цезия-133 и G
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `49/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -23,7 +23,7 @@ $$
 
 ## Proof (`Text`): [Текстовый расчёт эталона секунды без цезия-133 и G](../proofs/18d-second-without-cesium-text.md)
 
-*Источник:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
+*Source:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 
 1.  **Комбинаторные инварианты решётки и кольца:** на решётке $O_2(3) \times \mathbb{Z}_{512}$ ([04a](../claims/04a-z512-phase-ring.md "")) число вершин оболочки равно $|O_2(3)| = 12$, внутреннее ветвление квадратной грани равно $d_{\mathrm{in}}(\square) = 4$, внешнее ветвление ребра равно $d_{\mathrm{out}}(E) = 5$, а число каскадных циклов равно $d_{\mathrm{in}}(\square)^2 = 2|\triangle| = 16$. Полное число тактов за $16$ оборотов кольца $\mathbb{Z}_{512}$:
    

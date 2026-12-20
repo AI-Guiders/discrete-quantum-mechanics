@@ -1,6 +1,6 @@
 # Доказательство моноида башни Паде и диагонализации в базисе Адамара
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](../claims/27b-pade-tower-monoid-and-hadamard-diagonalization.md)
     - **Proof kind:** `Text`

@@ -1,6 +1,6 @@
 # Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 Рассмотрим линейный двухтактовый закон эволюции на фазовом торе $\mathbb{Z}_{512}^2$:

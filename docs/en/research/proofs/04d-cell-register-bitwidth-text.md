@@ -1,6 +1,6 @@
 # Текстовое доказательство разрядности регистра m = 9
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [04d. Следствие: разрядность локального регистра ячейки m = 9 бит](../claims/04d-cell-register-bitwidth.md)
     - **Proof kind:** `Text`

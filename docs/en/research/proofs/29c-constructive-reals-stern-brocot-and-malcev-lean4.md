@@ -1,6 +1,6 @@
 # Формальное доказательство построения R/C и дерева Штерна–Броко в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](../claims/29c-constructive-reals-stern-brocot-and-malcev.md)
     - **Proof kind:** `Machine`

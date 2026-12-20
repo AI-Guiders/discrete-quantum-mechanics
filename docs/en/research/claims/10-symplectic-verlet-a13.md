@@ -1,6 +1,6 @@
 # 10. Теорема A13: единственность двухшагового симплектического закона Верле
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `20/98` · **Language:** `ru-RU`
     - **Wikidata / References:** [Интегрирование Верле (`Q2984997`)](https://www.wikidata.org/wiki/Q2984997)
 
@@ -22,7 +22,7 @@
 
 ## Proof (`Text`): [Доказательство единственности симплектического шага Верле A13](../proofs/10-symplectic-verlet-a13-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 В силу [02c](../claims/02c-reversible-two-step-evolution.md "") локальная эволюция без внешней памяти имеет вид линейной двухшаговой рекурсии на фазовом торе $\mathbb{Z}_{512}^2$:
 

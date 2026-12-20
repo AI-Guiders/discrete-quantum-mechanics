@@ -1,6 +1,6 @@
 # 22e. Когерентное схлопывание барьера реакции на угле A_coh = 139
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -27,7 +27,7 @@ $$
 
 ## Proof (`Text`): [Вывод когерентного схлопывания барьера при A_coh = 139](../proofs/22e-coherent-barrier-collapse-139-text.md)
 
-*Источник:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
+*Source:* [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 
 В силу [04c](../claims/04c-square-face-l1-identity.md "") для сдвига $A_{\mathrm{coh}} = Q_\square + (|O_2(3)| - 1) = 128 + 11 = 139 \in (128, 256]$ проекция квадратной грани равна:
 

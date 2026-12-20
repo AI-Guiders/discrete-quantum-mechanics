@@ -1,6 +1,6 @@
 # Тактовая скорость звена c_0 (сорт M)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
     - **Entity:** [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)

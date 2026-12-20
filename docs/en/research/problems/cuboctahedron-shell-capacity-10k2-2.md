@@ -1,6 +1,6 @@
 # Задача: число узлов k-й координационной сферы кубооктаэдра 10k^2 + 2
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

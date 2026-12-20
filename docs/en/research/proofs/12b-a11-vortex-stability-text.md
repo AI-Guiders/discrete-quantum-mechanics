@@ -1,6 +1,6 @@
 # Текстовое доказательство топологической устойчивости вихрей A11
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [12b. Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)
     - **Proof kind:** `Text`

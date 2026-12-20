@@ -1,6 +1,6 @@
 # 18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -27,7 +27,7 @@
 
 ## Proof (`Computational`): [CE-M-00 / CE-M-01: две скорости (c_0 = sqrt(2) c) и макросветовой конус](../proofs/18c-two-speeds-c0-and-c-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
 *Falsification:* Обнаружение сверхсветовой групповой сигнализации v > c в макронаблюдаемых сорта T после осреднения B_N либо отклонение c_0 / c от sqrt(2) при сшивке с СИ.
 
@@ -42,7 +42,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](../proofs/18c-two-speeds-c0-and-c-text.md)
 
-*Источник:* [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
+*Source:* [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
 
 1.  **Геометрическое отношение $c_0 / c = \sqrt{2}$:** за один такт $\Delta t$ локальное обновление состояния в сорте $\mathcal{M}$ переносится вдоль $12$ рёберных связей кубооктаэдра $O_2(3)$ с радиусом описанной сферы $R_{\mathrm{out}} = \sqrt{2}$ (в единицах полуцелочисленной ГЦК-сетки). Максимальный изотропный волновой фронт, вписанный в однотактовую оболочку $O_2(3)$, по лемме [07b](../claims/07b-cuboctahedron-spheres-and-surface.md "") имеет радиус $R_{\mathrm{in}} = 1$, откуда $\kappa = R_{\mathrm{in}} / R_{\mathrm{out}} = 1/\sqrt{2}$. При сшивке с макроскопическим световым конусом ([18b](../claims/18b-planck-si-bridge.md "")):
    

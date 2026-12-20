@@ -1,6 +1,6 @@
 # Текстовый расчёт эталона секунды без цезия-133 и G
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
     - **Proves:** [18d. Эталон секунды дискретной модели без атома цезия-133 и G](../claims/18d-second-without-cesium.md)
     - **Proof kind:** `Text`

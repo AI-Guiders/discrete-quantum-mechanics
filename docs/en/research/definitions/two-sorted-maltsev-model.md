@@ -1,6 +1,6 @@
 # Двусортная алгебраическая система по А. И. Мальцеву (M -> T)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `model-theory` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

@@ -1,6 +1,6 @@
 # Вычисление эйконального интеграла отклонения света
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: эйкональный интеграл гравитационного отклонения света](../problems/eikonal-light-deflection-integral.md)
     - **Solution kind:** `Text`

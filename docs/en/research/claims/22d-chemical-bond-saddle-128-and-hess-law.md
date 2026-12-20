@@ -1,6 +1,6 @@
 # 22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/98` · **Language:** `ru-RU`
 
 ## Prerequisites

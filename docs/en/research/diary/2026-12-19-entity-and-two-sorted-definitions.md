@@ -1,6 +1,6 @@
 # 2026-12-19: Разделение определений по сортам через Entity -> (M, T)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

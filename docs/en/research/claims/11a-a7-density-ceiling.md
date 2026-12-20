@@ -1,6 +1,6 @@
 # 11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `21/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -18,7 +18,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство потолка плотности четверть-диска A7](../proofs/11a-a7-density-ceiling-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 Из разбиения $9$-битного регистра ячейки на $3$ старших октантных бита и $6$ младших битов мантиссы ([04a](../claims/04a-z512-phase-ring.md "")) максимальная амплитуда одной компоненты ограничена ёмкостью $6$-битной мантиссы:
 

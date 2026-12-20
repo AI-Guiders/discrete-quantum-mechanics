@@ -1,6 +1,6 @@
 # Решение уравнения затухания и асимптотики туннелирования
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: множитель затухания на решётке и асимптотики туннелирования](../problems/lattice-tunneling-asymptotics.md)
     - **Solution kind:** `Text`

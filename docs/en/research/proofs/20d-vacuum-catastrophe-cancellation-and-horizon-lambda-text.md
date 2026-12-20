@@ -1,6 +1,6 @@
 # Текстовое доказательство обнуления Lambda_M и оценки кривизны пузыря
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](../claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
     - **Proof kind:** `Text`

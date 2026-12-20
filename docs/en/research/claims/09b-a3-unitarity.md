@@ -1,6 +1,6 @@
 # 09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `18/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -18,7 +18,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство дискретной унитарности A3](../proofs/09b-a3-unitarity-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 По замку Каталана $1 + 2^3 = 3^2 = 9$ ([03](../claims/03-catalan-equation.md "")) и разрядности кольца $\mathbb{Z}_{512}$ ([04a](../claims/04a-z512-phase-ring.md "")) динамический канал ячейки за один такт передаёт одно групповое фазовое слово $\Phi \in \mathbb{Z}_{512}$.
 

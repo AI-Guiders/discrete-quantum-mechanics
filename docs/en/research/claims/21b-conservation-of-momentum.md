@@ -1,6 +1,6 @@
 # 21b. Закон сохранения импульса
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `59/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -28,7 +28,7 @@
 
 ## Proof (`Text`): [Вывод закона сохранения импульса из трансляционной инвариантности FCC](../proofs/21b-conservation-of-momentum-text.md)
 
-*Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
+*Source:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 По [08b](../claims/08b-a2-locality.md "") оператор шага эволюции $g$ полностью локален на $13$-узловом ядре $B_1(3) = \{0\} \cup O_2(3)$ и одинаков во всех узлах ГЦК-решётки $\Lambda_{\mathrm{FCC}}$ (коммутирует с любым решёточным сдвигом $T_{\mathbf{a}} \Psi(x) := \Psi(x - \mathbf{a})$ при $\mathbf{a} \in \Lambda_{\mathrm{FCC}}$).
 

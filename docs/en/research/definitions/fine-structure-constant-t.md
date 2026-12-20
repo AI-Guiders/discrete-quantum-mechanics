@@ -1,6 +1,6 @@
 # Постоянная тонкой структуры α_fs (сорт T)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `electrodynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
     - **Entity:** [Постоянная тонкой структуры α_fs](../entities/fine-structure-constant.md)

@@ -1,6 +1,6 @@
 # Вывод поперечности k_j A_ij = 0 из сохранения импульса и тензора напряжений
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](../claims/20e-transverse-wave-momentum-lemma.md)
     - **Proof kind:** `Text`

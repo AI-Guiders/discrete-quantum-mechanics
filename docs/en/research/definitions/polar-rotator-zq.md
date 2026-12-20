@@ -1,6 +1,6 @@
 # Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 Пусть $Q \in \mathbb{N}_+$. **Окружность радиуса $Q$ в норме $L^1$** ($L^1$-ромб):

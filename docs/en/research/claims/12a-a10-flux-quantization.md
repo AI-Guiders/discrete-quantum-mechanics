@@ -1,6 +1,6 @@
 # 12a. Теорема A10: целочисленное квантование потока и заряда
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `26/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -20,7 +20,7 @@
 
 ## Proof (`Text`): [Доказательство квантования потока и дискретного закона Гаусса A10](../proofs/12a-a10-flux-quantization-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Расщепление кограницы $(d_0\varphi)_e$:** для каждого ориентированного ребра $e = (x \to y)$ сдвинутое евклидово деление $(d_0\varphi)_e = \varphi(y) - \varphi(x)$ на $512$ даёт:
    

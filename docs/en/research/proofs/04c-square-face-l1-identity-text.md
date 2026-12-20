@@ -1,6 +1,6 @@
 # Поквадрантный вывод |C(A)| + |S(A)| = 128 на Z_512
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](../claims/04c-square-face-l1-identity.md)
     - **Proof kind:** `Text`

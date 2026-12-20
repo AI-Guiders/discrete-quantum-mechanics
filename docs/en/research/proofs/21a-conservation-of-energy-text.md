@@ -1,6 +1,6 @@
 # Вывод закона сохранения энергии из шага Верле и квантовой лестницы
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [21a. Закон сохранения энергии](../claims/21a-conservation-of-energy.md)
     - **Proof kind:** `Text`

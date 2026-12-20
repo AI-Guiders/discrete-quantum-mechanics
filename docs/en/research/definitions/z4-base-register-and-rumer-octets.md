@@ -1,6 +1,6 @@
 # Двухбитный регистр основания и октеты Румера на Z_4 / Z_16
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
     - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)

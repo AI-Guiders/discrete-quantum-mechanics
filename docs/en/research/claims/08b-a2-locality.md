@@ -1,6 +1,6 @@
 # 08b. Теорема A2: локальность и центральная симметрия O_2(3)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `15/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -18,7 +18,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство локальности и центральной симметрии A2](../proofs/08b-a2-locality-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 По теореме каузальности [08a](../claims/08a-a1-causality.md "") за один такт состояние ячейки $x$ на шаге $t + 1$ зависит исключительно от состояния самой ячейки $x$ и её $12$ ближайших соседей на оболочке $O_2(3)$, то есть от $13$-узлового ядра $B_1(3) = \{0\} \cup O_2(3)$ ($N_\varphi(3) = 1 + 12 = 13$).
 

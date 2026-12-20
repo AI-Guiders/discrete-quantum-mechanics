@@ -1,6 +1,6 @@
 # Задача: размерная лестница квантов от действия A_0 и планковская сшивка
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

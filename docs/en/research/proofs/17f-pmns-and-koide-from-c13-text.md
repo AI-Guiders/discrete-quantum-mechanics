@@ -1,6 +1,6 @@
 # Текстовый вывод углов PMNS и инварианта Коидэ из C_13
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](../claims/17f-pmns-and-koide-from-c13.md)
     - **Proof kind:** `Text`

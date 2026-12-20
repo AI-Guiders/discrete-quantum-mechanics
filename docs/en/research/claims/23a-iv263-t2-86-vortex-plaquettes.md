@@ -1,6 +1,6 @@
 # 23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Corollary`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `71/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -20,7 +20,7 @@ $$
 
 ## Experiment Plan (`ExperimentPlan`): [План CE-C-01 / CE-C-04: 3D-прогон сида IV(3) = 263 и контроль хиральности](../plans/ce-c-01-iv263-3d-plan.md)
 
-*Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
+*Source:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
 
 *Falsification:* Рождение ненулевого топологического заряда из однородного сдвига без стыка K_3, необращение знака sum n при инверсии 263 -> 7 или разрушение горлышка tau_neck = 256.
 
@@ -36,7 +36,7 @@ $$
 
 ## Proof (`Computational`): [CE-C-01 / CE-C-04: 3D-прогон сида IV(3) = 263 против IV = 7 и горлышко 256](../proofs/23a-iv263-t2-86-vortex-plaquettes-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
+*Source:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
 
 *Falsification:* Рождение ненулевого топологического заряда b = 1 из однородного сдвига без стыка K_3, необращение знака sum n при инверсии хиральности 263 -> 7, либо разрушение горлышка tau_neck = 256 на кубах 36^3..60^3.
 
@@ -53,7 +53,7 @@ $$
 
 ## Proof (`Text`): [Подсчёт 86 вихревых плакетов из IV(3) = 263 на такте t = 2](../proofs/23a-iv263-t2-86-vortex-plaquettes-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 При старте от единственного начального слова $\mathrm{IV}(3) = 263$ ([08c](../claims/08c-a15-iv263-seed.md "")) на тактах $t = 0, 1, 2$ детерминированного 3D-шага по [12a](../claims/12a-a10-flux-quantization.md "") на каждом плакете вычисляется целое число намотки $n_f = -(d_1 k)_f \in \mathbb{Z}$.
 

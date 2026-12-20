@@ -1,6 +1,6 @@
 # Формальное доказательство высших разностных производных частного в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Высшие разностные производные частного без полюсов](../claims/26c-quotient-derivative-tower.md)
     - **Proof kind:** `Machine`

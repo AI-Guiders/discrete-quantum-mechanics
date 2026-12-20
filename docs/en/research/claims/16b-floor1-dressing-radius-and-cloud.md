@@ -1,6 +1,6 @@
 # 16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `39/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -20,7 +20,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство минимального радиуса одевания R_dress = dx](../proofs/16b-floor1-dressing-radius-and-cloud-text.md)
 
-*Источник:* [`book/sources/chapters/11-floor1.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/11-floor1.tex)
+*Source:* [`book/sources/chapters/11-floor1.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/11-floor1.tex)
 
 1.  Полный оборот $2\pi$ вокруг ядра распределяется по $z = 12$ связям кубооктаэдра $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md "")), что даёт угловой шаг на соседа $\Delta\varphi_{\mathrm{ring}} = 2\pi / 12 = \pi/6 \approx 0{,}5236$ рад.
 2.  По порогу дискретности [16a](../claims/16a-floor0-energy-ladder-ne.md "") минимальный ненулевой шаг фазы равен $\Delta\varphi_{\min} = 1/2 = 0{,}5$ рад. Поскольку

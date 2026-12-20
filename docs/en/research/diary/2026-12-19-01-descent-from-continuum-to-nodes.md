@@ -1,6 +1,6 @@
 # 2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Note` (`Observation`) · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/00-axiom-rationale.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-axiom-rationale.tex)
 

@@ -1,6 +1,6 @@
 # Доказательство изотропного конуса и жорданова семейства в SL_2(Z)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](../claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md)
     - **Proof kind:** `Text`

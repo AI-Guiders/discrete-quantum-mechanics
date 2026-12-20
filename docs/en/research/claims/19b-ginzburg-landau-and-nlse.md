@@ -1,6 +1,6 @@
 # 19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `51/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -23,7 +23,7 @@
 
 ## Proof (`Text`): [Вывод функционала Гинзбурга–Ландау и НУШ с диссипацией осреднения](../proofs/19b-ginzburg-landau-and-nlse-text.md)
 
-*Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+*Source:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 1.  **Построение функционала $\mathcal{F}_{\mathrm{GL}}[\Phi]$:** медленное поле $\Phi = \mathcal{B}_N z$ преобразуется глобальным сдвигом фазы $\mathrm{U}(1)$ ([11d](../claims/11d-a14-u1-cpt-symmetry.md "")) как $\Phi \mapsto \Phi e^{i\theta}$. Инвариантность плотности свободной энергии от $\theta$ и малость старших производных после $\mathcal{B}_N$ оставляют в разложении лишь $|\Phi|^2$, ведущий член насыщения фазы $|\Phi|^4$ (при $\rho_E \ll K_P$) и первый градиент $|\nabla\Phi|^2$:
    

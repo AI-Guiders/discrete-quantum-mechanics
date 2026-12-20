@@ -1,6 +1,6 @@
 # Доказательство квадратичной суммы Гаусса и интегралов Френеля
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](../claims/26e-discrete-fresnel-gauss-sums-and-parseval.md)
     - **Proof kind:** `Text`

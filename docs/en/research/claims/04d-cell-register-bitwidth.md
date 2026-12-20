@@ -1,6 +1,6 @@
 # 04d. Следствие: разрядность локального регистра ячейки m = 9 бит
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -19,7 +19,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство разрядности регистра m = 9](../proofs/04d-cell-register-bitwidth-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Source:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 По [02b](../claims/02b-finite-cell-register.md "") регистр ячейки конечен, а по [03](../claims/03-catalan-equation.md "") единственное решение уравнения Каталана $1 + 2^d = d^2$ фиксирует $d = 3$, откуда:
 

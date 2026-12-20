@@ -1,6 +1,6 @@
 # 12e. Дискретный закон Фарадея на гранях решётки
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `30/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -25,7 +25,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство дискретного закона Фарадея](../proofs/12e-discrete-faraday-law-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  Для каждой ориентированной грани $f \in 8\triangle \cup 6\square$ с границей $\partial f = \sum_{e \in \partial f} \sigma_{f,e}\,e$ ($\sigma_{f,e} \in \{+1, -1\}$) плакетная голономия на такте $t$ равна:
    

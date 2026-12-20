@@ -1,6 +1,6 @@
 # Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `91/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -32,7 +32,7 @@ $$
 
 ## Proof (`Text`): [Доказательство тождества Лагранжа для F_3 и факторизации Ганкеля H_3](../proofs/28a-planetary-frame-f3-and-hankel-vandermonde-text.md)
 
-*Источник:* [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
+*Source:* [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
 
 Тождество Лагранжа для $F_3$ следует из разложения $\|\mathbf{r} \times \boldsymbol{\omega}\|_2^2 + (\mathbf{r}^{\mathsf{T}}\boldsymbol{\omega})^2 = \|\mathbf{r}\|_2^2\|\boldsymbol{\omega}\|_2^2$. Конгруэнтное разложение матрицы Ганкеля $\mathcal{H}_3 = V^{\mathsf{T}} \operatorname{diag}(\widetilde{A}, \widetilde{B}, -\widetilde{C}) V$ в $M_3(\mathbb{Z})$ даёт:
 

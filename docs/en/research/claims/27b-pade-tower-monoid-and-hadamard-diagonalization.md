@@ -1,6 +1,6 @@
 # Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -25,7 +25,7 @@ $$
 
 ## Proof (`Text`): [Доказательство моноида башни Паде и диагонализации в базисе Адамара](../proofs/27b-pade-tower-monoid-and-hadamard-diagonalization-text.md)
 
-*Источник:* [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
+*Source:* [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
 
 Гомоморфизм $T_{\mathcal{R}_1 \mathbin{+\!+} \mathcal{R}_2} = T_{\mathcal{R}_2}\,T_{\mathcal{R}_1}$ следует из ассоциативности умножения матриц в $M_2(\mathbb{Z})$. Непосредственная проверка даёт:
 

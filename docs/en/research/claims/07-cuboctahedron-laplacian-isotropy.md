@@ -1,6 +1,6 @@
 # 07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/98` · **Language:** `ru-RU`
     - **Wikidata / References:** [дискретный оператор Лапласа (`Q451881`)](https://www.wikidata.org/wiki/Q451881)
 
@@ -19,7 +19,7 @@
 
 ## Proof (`Text`): [Вывод изотропии моментов и единственности O_2(3) среди орбит Мура](../proofs/07-cuboctahedron-laplacian-isotropy-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Source:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 Множество $26$ ненулевых векторов окрестности Мура $\{-1, 0, +1\}^3 \setminus \{\mathbf{0}\}$ распадается на три $O_h$-орбиты: $O_1(3)$ ($6$ осевых векторов, $\|e\|_1 = 1$), $O_2(3)$ ($12$ двухосевых векторов, $\|e\|_1 = 2$) и $O_3(3)$ ($8$ диагональных векторов, $\|e\|_1 = 3$).
 

@@ -1,6 +1,6 @@
 # 18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `47/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -23,7 +23,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство планковской сшивки с системой СИ](../proofs/18b-planck-si-bridge-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 На ГЦК-решётке $O_2(3)$ изотропный сферический фронт вписан в однотактовый кубооктаэдр с отношением радиусов $\kappa = 1/\sqrt{2}$ ([07b](../claims/07b-cuboctahedron-spheres-and-surface.md "")), поэтому макроскопическая скорость света $c$ связана с тактовой скоростью переноса по ребру $c_0 = \ell_P / dt$ соотношением $c = \kappa\,c_0$.
 

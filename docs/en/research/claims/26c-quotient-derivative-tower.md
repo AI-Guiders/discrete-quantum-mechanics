@@ -1,6 +1,6 @@
 # Высшие разностные производные частного без полюсов
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `83/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -33,7 +33,7 @@ $$
 
 ## Proof (`Text`): [Доказательство формулы высших разностных производных частного](../proofs/26c-quotient-derivative-tower-text.md)
 
-*Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
+*Source:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 
 Из определения $G_n(x) = \prod_{j=0}^n g(x+j)$ следует сдвиговое соотношение:
 

@@ -1,6 +1,6 @@
 # Текстовый вывод угла Вайнберга и сильной связи alpha_s
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](../claims/17d-electroweak-and-strong-couplings.md)
     - **Proof kind:** `Text`

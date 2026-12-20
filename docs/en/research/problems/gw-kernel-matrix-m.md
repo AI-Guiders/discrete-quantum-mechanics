@@ -1,6 +1,6 @@
 # Задача: ядро матрицы связей гравитационной волны Ma = 0
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `gravity` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

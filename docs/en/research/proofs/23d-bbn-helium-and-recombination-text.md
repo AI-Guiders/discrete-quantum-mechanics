@@ -1,6 +1,6 @@
 # Вывод первичного гелия Y_p = 51/208 и рекомбинации 3/160
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [23d. Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](../claims/23d-bbn-helium-and-recombination.md)
     - **Proof kind:** `Text`

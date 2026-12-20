@@ -1,6 +1,6 @@
 # 17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -24,7 +24,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство кликового атласа C_13 и отсутствия 5-клик](../proofs/17a-c13-clique-atlas-k4-k5-text.md)
 
-*Источник:* [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
+*Source:* [`book/sources/chapters/12-floor2.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/12-floor2.tex)
 
 1.  **Отсутствие поверхностных $4$-клик на $O_2(3)$:** на оболочке $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md "")) две вершины $u, v$ смежны тогда и только тогда, когда $\|u - v\|_2^2 = 2$. По транзитивности группы октаэдра $O_h$ на $12$ вершинах достаточно проверить окрестность вершины $v_0 = (0, 1, 1)$ на $O_2(3)$. Её $4$ соседа:
    

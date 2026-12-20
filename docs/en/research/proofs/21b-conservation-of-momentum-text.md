@@ -1,6 +1,6 @@
 # Вывод закона сохранения импульса из трансляционной инвариантности FCC
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [21b. Закон сохранения импульса](../claims/21b-conservation-of-momentum.md)
     - **Proof kind:** `Text`

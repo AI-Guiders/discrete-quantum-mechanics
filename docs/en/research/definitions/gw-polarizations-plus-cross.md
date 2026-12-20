@@ -1,6 +1,6 @@
 # Поляризационный базис гравитационной волны (e^+, e^×)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `gravity` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

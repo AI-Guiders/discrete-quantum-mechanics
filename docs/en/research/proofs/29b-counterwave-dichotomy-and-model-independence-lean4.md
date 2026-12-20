@@ -1,6 +1,6 @@
 # Формальное доказательство тройной дихотомии и независимости моделей в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](../claims/29b-counterwave-dichotomy-and-model-independence.md)
     - **Proof kind:** `Machine`

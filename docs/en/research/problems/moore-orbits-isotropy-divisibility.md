@@ -1,6 +1,6 @@
 # Задача: отбор объединений орбит Мура по делимости (1 + z) | 520
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

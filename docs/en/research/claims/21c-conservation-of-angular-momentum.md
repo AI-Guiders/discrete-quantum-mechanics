@@ -1,6 +1,6 @@
 # 21c. Закон сохранения момента импульса
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `63/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -28,7 +28,7 @@
 
 ## Proof (`Text`): [Вывод закона сохранения момента импульса из изотропии O_2(3)](../proofs/21c-conservation-of-angular-momentum-text.md)
 
-*Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
+*Source:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 На микроуровне $\mathcal{M}$ дискретная геометрия $O_2(3)$ инвариантна относительно конечной группы октаэдра $O_h$, а внутренний спинорный регистр ([16a](../claims/16a-floor0-energy-ladder-ne.md "")) несёт представление $\mathrm{SU}(2)$ с полуцелым собственным моментом $S_z = \pm\frac{1}{2}\hbar$. Для замкнутого вращения вокруг оси симметрии оболочки проекция орбитального момента на дискретном шаге квантуется кратно естественному масштабу $L_0$:
 

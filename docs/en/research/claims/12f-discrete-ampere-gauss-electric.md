@@ -1,6 +1,6 @@
 # 12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `31/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -21,7 +21,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство второй пары Максвелла как тождества ветвей](../proofs/12f-discrete-ampere-gauss-electric-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Source:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1.  **Электрический закон Гаусса ($d_0^\dagger E$):** из расщепления кограницы фазы $(d_0\varphi)_e = 512\,k_e + A_e$ ([12a](../claims/12a-a10-flux-quantization.md "")) выражаем связность $A_e = (d_0\varphi)_e - 512\,k_e$. Применяя временну́ю разность $-\Delta_t$ и пользуясь перестановочностью $\Delta_t$ с пространственной кограницей $d_0$:
    

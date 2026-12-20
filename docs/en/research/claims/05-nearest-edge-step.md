@@ -1,6 +1,6 @@
 # 05. Шаг эволюции строго по ближайшему двухосевому ребру
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `10/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -13,7 +13,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство шага по ближайшему двухосевому ребру](../proofs/05-nearest-edge-step-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Source:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 В силу дискретности и неделимости элементарного объёма ([02b](../claims/02b-finite-cell-register.md "")) промежуточных дробных положений между узлами решётки не существует, а локальность причинного взаимодействия за один такт допускает передачу состояния только непосредственному соседу без перескока через узел.
 

@@ -1,6 +1,6 @@
 # Вывод ядерных магических чисел и острова стабильности N = 184
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [22b. Ядерные магические оболочки и остров стабильности N = 184](../claims/22b-nuclear-magic-shells-and-island-184.md)
     - **Proof kind:** `Text`

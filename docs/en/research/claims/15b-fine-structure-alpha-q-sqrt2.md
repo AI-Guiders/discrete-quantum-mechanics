@@ -1,6 +1,6 @@
 # 15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `36/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -25,7 +25,7 @@ $$
 
 ## Proof (`Benchmark`): [CE-M-02: безпараметрическая сверка alpha_fs^-1 с CODATA-2022](../proofs/15b-fine-structure-alpha-q-sqrt2-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
 *Falsification:* Экспериментальное расхождение alpha_fs^-1 с 137.03599918685..., необъяснимое в Q(sqrt(2)) без свободных параметров (отклонение относительно CODATA-2022 составляет +7.2e-11).
 
@@ -39,7 +39,7 @@ $$
 
 ## Proof (`Text`): [Вывод аргументов, сведение к задаче в Q(sqrt(2)) и статус анзаца alpha_fs](../proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
 
-*Источник:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+*Source:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
 По лемме [07b](../claims/07b-cuboctahedron-spheres-and-surface.md "") отношение вписанной и описанной сфер кубооктаэдра $O_2(3)$ равно $\kappa = 1/\sqrt{2}$, откуда $\kappa^2 = 1/2$ и $\kappa^6 = 1/8$. По теореме [15a](../claims/15a-coulomb-force-channels-m97.md "") при $z = |O_2(3)| = 12$ эти геометрические инварианты однозначно фиксируют число каналов силы и показатель мягкой грани:
 

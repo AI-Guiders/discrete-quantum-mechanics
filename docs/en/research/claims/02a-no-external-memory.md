@@ -1,6 +1,6 @@
 # 02a. Отсутствие внешней памяти у физической природы
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `2/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -13,7 +13,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство отсутствия внешней памяти](../proofs/02a-no-external-memory-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
+*Source:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1.  Всякое устройство памяти, с которым система $\mathfrak{U}$ способна обмениваться состояниями (записывать или считывать данные), физически взаимодействует с $\mathfrak{U}$.
 2.  По [01](../claims/01-no-external-observer.md "") любая физически взаимодействующая подсистема уже является частью $\mathfrak{U}$, а любая внешняя сущность $\mathcal{E}_{\mathrm{ext}} \notin \mathfrak{U}$ лежит в ядре проекции $\ker\Pi$ и даёт тождественно нулевой вклад во все физические потоки.

@@ -1,6 +1,6 @@
 # 19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `50/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -20,7 +20,7 @@ $$
 
 ## Proof (`Text`): [Вывод оценки квантового давления Бома на гладкой модуляции](../proofs/19-bohm-pressure-lemma-text.md)
 
-*Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+*Source:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 1.  Положим $k := 2\pi/\lambda$, $\theta := kx$ и $u(\theta) := \sqrt{\rho(x)/\rho_0} = \sqrt{1 + \eta\cos\theta}$. Тогда $\partial_x = k\,\partial_\theta$ и $\partial_x^2 = k^2\,\partial_\theta^2$.
 2.  При $|\eta| < 1$ разложим $(1 + \eta\cos\theta)^{1/2}$ по степеням $\eta$:

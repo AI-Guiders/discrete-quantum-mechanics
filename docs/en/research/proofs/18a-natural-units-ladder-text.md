@@ -1,6 +1,6 @@
 # Текстовое доказательство механической лестницы от ступени действия A_0
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [18a. Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
     - **Proof kind:** `Text`

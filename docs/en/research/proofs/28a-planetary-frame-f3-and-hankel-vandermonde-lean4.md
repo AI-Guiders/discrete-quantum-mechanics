@@ -1,6 +1,6 @@
 # Формальное доказательство репера F_3 и матрицы Ганкеля в Lean 4
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](../claims/28a-planetary-frame-f3-and-hankel-vandermonde.md)
     - **Proof kind:** `Machine`

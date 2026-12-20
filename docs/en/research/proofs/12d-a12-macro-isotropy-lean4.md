@@ -1,6 +1,6 @@
 # Машинное доказательство A12 (ContinuumPhysics.lean)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [12d. Теорема A12: макроизотропия дискретного лапласиана](../claims/12d-a12-macro-isotropy.md)
     - **Proof kind:** `Machine`

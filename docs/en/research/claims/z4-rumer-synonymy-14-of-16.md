@@ -1,6 +1,6 @@
 # Синонимичность 14/16 стеблей и сохранение октетов Румера
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `98/98` · **Language:** `ru-RU`
     - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
@@ -14,7 +14,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство синонимичности 14/16 и сохранения октетов Румера](../proofs/z4-rumer-synonymy-14-of-16-text.md)
 
-*Источник:* [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
+*Source:* [`book/sources/chapters/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-stage6-biology.tex)
 
 1.  В [определении регистра оснований и октетов Румера](../definitions/z4-base-register-and-rumer-octets.md "") $8$ стеблей Октета I полностью вырождены по 3-й букве.
 2.  В Октете II пурин/пиримидиновый сдвиг $b_3 \mapsto b_3 \oplus 1$ сохраняет смысл для $6$ из $8$ стеблей (исключения — `AU*` и `UG*`), что в сумме даёт $14/16$ стеблей ($60/64$ кодонов).

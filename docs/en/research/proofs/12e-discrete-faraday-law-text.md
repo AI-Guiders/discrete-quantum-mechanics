@@ -1,6 +1,6 @@
 # Текстовое доказательство дискретного закона Фарадея
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Proves:** [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
     - **Proof kind:** `Text`

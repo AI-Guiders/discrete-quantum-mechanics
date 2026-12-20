@@ -1,6 +1,6 @@
 # 23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `72/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -24,7 +24,7 @@
 
 ## Proof (`Benchmark`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
 
-*Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
+*Source:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
 
 *Falsification:* Прямое экспериментальное обнаружение калибровочно-стерильной частицы тёмной материи (mu > 1, delta K_xy = 0), либо выход космологических данных за пределы Omega_halo / Omega_b = 16/3 и eta_B = (45/208) alpha_fs^4.
 
@@ -38,7 +38,7 @@
 
 ## Proof (`Text`): [Вывод запрета тёмной материи D_dark = 0 и отношения гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-text.md)
 
-*Источник:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
+*Source:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 
 В $9$-битном регистре $\mathbb{Z}_{512}$ гравитационный знаменатель импеданса $D(x)$ полностью выражается через локальную барионную амплитуду $\mu \ge \mu_{\mathrm{vac}} = 1$ ([09a](../claims/09a-a5-vacuum-floor.md "")) и калибровочный дефицит Бома по $12$ рёбрам $O_2(3)$ ([04c](../claims/04c-square-face-l1-identity.md "")), не оставляя свободных разрядов для небарионного остатка ($D_{\mathrm{dark}}(x) \equiv 0$).
 

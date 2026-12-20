@@ -1,6 +1,6 @@
 # Задача: линейная поправка к углу треугольника Редже K_3
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
 
 Рассмотрим почти равносторонний треугольник с длинами сторон $\ell_a = \ell_P(1 + \varepsilon_a)$, $\ell_b = \ell_P(1 + \varepsilon_b)$, $\ell_c = \ell_P(1 + \varepsilon_c)$ при малых деформациях $|\varepsilon_i| \ll 1$.

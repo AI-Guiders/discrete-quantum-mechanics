@@ -1,6 +1,6 @@
 # Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Problem` (`Problem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
 
 ## Prerequisites

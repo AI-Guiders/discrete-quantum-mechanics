@@ -1,6 +1,6 @@
 # Блочное решение системы Ma = 0 и параметризация ядра
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Solution` (`Solution`) · **Domain:** `gravity` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Solves:** [Задача: ядро матрицы связей гравитационной волны Ma = 0](../problems/gw-kernel-matrix-m.md)
     - **Solution kind:** `Text`

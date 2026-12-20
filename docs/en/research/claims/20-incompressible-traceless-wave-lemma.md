@@ -1,6 +1,6 @@
 # 20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -21,7 +21,7 @@ $$
 
 ## Proof (`Text`): [Доказательство запрета объёмного сжатия и условия Tr(h^wave) = 0](../proofs/20-incompressible-traceless-wave-lemma-text.md)
 
-*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Source:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1.  **Вычисление следа $\operatorname{Tr}(h)$ на звезде $O_2(3)$:** по определению усреднённого по $12$-лучевой звезде тензора деформации $h_{ij} = \frac{2d}{|O_2(3)|}\sum_{e \in O_2(3)} \varepsilon_e\,\hat e_i \hat e_j$ при $d = 3$, $|O_2(3)| = 12$ и единичной длине направляющих векторов ($\sum_{i=1}^3 \hat e_i^2 = 1$) взятие следа даёт:
    

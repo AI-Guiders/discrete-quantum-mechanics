@@ -1,6 +1,6 @@
 # 04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/98` · **Language:** `ru-RU`
 
 ## Prerequisites
@@ -22,7 +22,7 @@ $$
 
 ## Proof (`Text`): [Текстовое доказательство мощности фазовой группы N_ring = 512](../proofs/04a-z512-phase-ring-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Source:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 Для двоичного регистра разрядности $m = 9$ бит ([04d](../claims/04d-cell-register-bitwidth.md "")) число различных состояний равно:
 

@@ -1,6 +1,6 @@
 # 01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)
 
-!!! info "Паспорт OKF / OSN"
+!!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Axiom`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `1/98` · **Language:** `ru-RU`
 
 ## Утверждение
@@ -13,7 +13,7 @@
 
 ## Proof (`Text`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
+*Source:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1.  Пусть совокупная физическая природа $\mathfrak{U}$ определена как множество всех физически взаимодействующих подсистем (замкнутый по взаимодействиям граф).
 2.  Предположим, что существует некоторая внешняя сущность $\mathcal{E}_{\mathrm{ext}}$, способная наблюдать систему (считывать её состояние) или воздействовать на её эволюцию. Любой такой обмен информацией представляет собой физическое причинное взаимодействие, следовательно, $\mathcal{E}_{\mathrm{ext}} \in \mathfrak{U}$ вопреки допущению «вне $\mathfrak{U}$».
