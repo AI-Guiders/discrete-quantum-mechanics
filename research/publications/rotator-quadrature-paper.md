@@ -31,7 +31,6 @@ sections:
     nodes:
       - claims/26c-quotient-derivative-tower.md
       - claims/26d-integer-polar-bijection-and-hyperbolic-inversion.md
-      - claims/26f-simpson-cubature-on-o2d.md
       - claims/26e-discrete-fresnel-gauss-sums-and-parseval.md
     outro: "Таким образом, весь цикл квадратур и дифференциального исчисления замкнут в целых числах поверх ротатора Z_4Q."
 ---
