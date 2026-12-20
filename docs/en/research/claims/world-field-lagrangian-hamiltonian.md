@@ -1,7 +1,7 @@
 # Полевые плотности Лагранжиана и Гамильтониана на решётке FCC
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `187/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `186/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

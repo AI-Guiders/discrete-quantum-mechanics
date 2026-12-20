@@ -1,7 +1,7 @@
 # Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `190/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `189/191` · **Language:** `ru-RU`
     - **Wikidata / References:** [психостимулятор (`Q211036`)](https://www.wikidata.org/wiki/Q211036)
 
 ## Prerequisites
@@ -48,6 +48,7 @@ $$
 
 ## Dependents
 
+- [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](splicing-branch-window-12-42.md)
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](../next-steps/dynamic-codon-step-length.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

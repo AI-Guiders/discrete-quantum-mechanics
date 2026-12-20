@@ -1,7 +1,7 @@
 # Тождественный нуль вакуумной кривизны в сорте M (Lambda_M = 0)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `177/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `176/191` · **Language:** `ru-RU`
 
 ## Prerequisites
 

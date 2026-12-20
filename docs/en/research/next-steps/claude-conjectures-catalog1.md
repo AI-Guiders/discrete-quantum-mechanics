@@ -1,12 +1,12 @@
 # Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
-- [Окно ветвления сплайсинга интронов 12..42](../claims/splicing-branch-window-12-42.md)
+- [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](../claims/splicing-branch-window-12-42.md)
 
 Рабочая гипотеза и полный срез по внешнему каталогу `conjectures.claude.com` (Catalog I: *Genome Gazing*, декабрь 2026) — до лабораторной проверки этих кандидатов.
 

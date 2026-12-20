@@ -1,7 +1,7 @@
 # Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
 
 ## Prerequisites
 

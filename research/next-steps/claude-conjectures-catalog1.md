@@ -13,7 +13,7 @@ generated:
   at: "2026-12-19T14:45:00Z"
 status: draft
 domain: biology
-sort: M
+sort: "M->T"
 osn_kind: Hypothesis
 depends_on:
   - claims/z4-rumer-synonymy-14-of-16.md
