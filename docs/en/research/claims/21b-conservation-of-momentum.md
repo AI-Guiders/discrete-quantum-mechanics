@@ -1,7 +1,7 @@
 # Закон сохранения импульса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `57/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `57/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -53,5 +53,6 @@ $$
 - [Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)
 - [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
+- [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
 - [Гидродинамический предел Навье–Стокса в сорте T](navier-stokes-hydrodynamic-limit.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

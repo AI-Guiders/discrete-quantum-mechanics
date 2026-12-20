@@ -1,7 +1,7 @@
 # Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `108/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `109/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 

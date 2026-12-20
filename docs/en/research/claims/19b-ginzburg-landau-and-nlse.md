@@ -1,7 +1,7 @@
 # Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `51/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `51/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -42,5 +42,6 @@
 ## Dependents
 
 - [Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
+- [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

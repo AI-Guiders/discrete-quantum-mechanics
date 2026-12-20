@@ -1,7 +1,7 @@
 # Естественная система единиц от одной ступени действия A_0
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `46/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `46/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -42,5 +42,6 @@ $$
 - [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
 - [Закон сохранения энергии](21a-conservation-of-energy.md)
 - [Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

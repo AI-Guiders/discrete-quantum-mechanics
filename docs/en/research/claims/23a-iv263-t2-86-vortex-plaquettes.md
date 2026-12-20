@@ -1,7 +1,7 @@
 # Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `64/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `64/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 

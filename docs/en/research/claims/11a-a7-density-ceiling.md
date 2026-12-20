@@ -1,7 +1,7 @@
 # Теорема A7: потолок плотности четверть-диска rho_q <= 4096
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `21/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `21/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -48,5 +48,5 @@ $$
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](superconductor-stoichiometric-shells.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](vortex-singularity-regularization.md)
 - [Полупорог плотности Паули P_Pauli(3) = 2048](../definitions/pauli-density-threshold.md)
-- [Вывод энергии Ферми и предела вырождения из запрета Паули A16 и потолка A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
+- [Высокоплотностной предел вырождения и переход Чандрасекара на потолке A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

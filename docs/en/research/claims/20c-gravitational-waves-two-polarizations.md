@@ -1,7 +1,7 @@
 # Две поперечные поляризации гравитационных волн (+, x)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `59/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `59/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 

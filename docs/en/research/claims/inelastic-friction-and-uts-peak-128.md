@@ -1,7 +1,7 @@
 # Неупругое внутреннее трение и предел прочности Q_□ = 128
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `101/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `102/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 

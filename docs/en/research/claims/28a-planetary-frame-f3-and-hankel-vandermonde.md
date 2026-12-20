@@ -1,7 +1,7 @@
 # Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 

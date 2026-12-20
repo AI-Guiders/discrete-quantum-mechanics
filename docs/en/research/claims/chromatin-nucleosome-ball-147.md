@@ -1,7 +1,7 @@
 # Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/136` · **Language:** `ru-RU`
 
 ## Prerequisites
 

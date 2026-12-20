@@ -1,7 +1,7 @@
 # Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/135` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/136` · **Language:** `ru-RU`
     - **Wikidata / References:** [CPT-инвариантность (`Q260060`)](https://www.wikidata.org/wiki/Q260060) · [nLab](<https://ncatlab.org/nlab/show/PCT theorem>) · [БРЭ](https://old.bigenc.ru/text/cpt-teorema-5d14fd)
 
 ## Prerequisites

@@ -1,7 +1,7 @@
 # Теорема A16: стационарность фермионного запрета Паули
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `25/135` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `25/136` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Принцип Паули (`Q131594`)](https://www.wikidata.org/wiki/Q131594) · [nLab](<https://ncatlab.org/nlab/show/Pauli exclusion principle>) · [БРЭ](https://old.bigenc.ru/text/printsip-pauli-c24b81)
 
 ## Предпосылки
@@ -30,5 +30,5 @@
 
 ## Следствия
 
-- [Вывод энергии Ферми и предела вырождения из запрета Паули A16 и потолка A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
+- [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
