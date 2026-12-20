@@ -1,0 +1,11 @@
+# Формальная верификация барион-фотонного отношения в Lean 4
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Доказывает:** [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
+    - **Вид доказательства:** `Machine`
+    - **Прувер / верификатор:** `Lean 4`
+    - **Файл:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
+    - **Теорема:** `sm_and_cosmology_closed_rational_operators`
+
+

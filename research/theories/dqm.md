@@ -80,6 +80,10 @@ depends_on:
   - claims/22c-gold-197-bezout-lock.md
   - claims/22d-chemical-bond-saddle-128-and-hess-law.md
   - claims/22e-coherent-barrier-collapse-139.md
+  - claims/23a-iv263-t2-86-vortex-plaquettes.md
+  - claims/23b-no-dark-matter-and-halo-16-3.md
+  - claims/23c-baryon-asymmetry-eta-b.md
+  - claims/23d-bbn-helium-and-recombination.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU

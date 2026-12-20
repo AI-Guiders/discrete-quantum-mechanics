@@ -78,6 +78,10 @@
 - [22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../claims/22c-gold-197-bezout-lock.md)
 - [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
 - [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](../claims/22e-coherent-barrier-collapse-139.md)
+- [23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
+- [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
+- [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
+- [23d. Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](../claims/23d-bbn-helium-and-recombination.md)
 - [Окно ветвления сплайсинга интронов 12..42](../claims/splicing-branch-window-12-42.md)
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 
