@@ -1,7 +1,7 @@
 # Ковалентные радиусы первых трёх периодов и кратных связей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `98/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `100/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 

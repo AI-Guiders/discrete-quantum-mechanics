@@ -11,7 +11,7 @@ kind: Machine
 prover: "Lean 4"
 proves: "claims/11c-a8-heisenberg-deadband-41.md"
 file: "lean/MtCarrier/WorldTrajectory.lean"
-theorem: "a8_heisenberg_deadband_41"
+theorem: "a8_heisenberg_deadband_41, a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

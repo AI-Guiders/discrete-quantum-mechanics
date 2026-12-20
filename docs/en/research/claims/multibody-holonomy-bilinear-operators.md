@@ -1,7 +1,7 @@
 # Билинейные операторы многочастичного окружения и инвариантность масштаба
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `102/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -43,3 +43,4 @@ $$
 ## Dependents
 
 - [Открытие каталитических ворот в инкапсулированном 3D-автомате](encapsulated-3d-catalytic-gate.md)
+- [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)

@@ -1,7 +1,7 @@
 # Теорема A6: полупериод насыщения 256 и фазовое перемешивание
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `22/110` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `22/120` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -31,4 +31,8 @@
 
 - [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
+- [Синглетная корреляция Белла–Вернама на кольце Z/512Z](bell-vernam-singlet-correlation.md)
+- [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
+- [Четыре режима нелинейной упругости на фазовом кольце Z/512Z](nonlinear-elasticity-four-regimes.md)
+- [Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833](nonsingular-pauli-black-hole-core.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

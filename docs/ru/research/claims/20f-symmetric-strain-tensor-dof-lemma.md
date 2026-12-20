@@ -1,7 +1,7 @@
 # Лемма: симметрия тензора деформации h_ij и 6 степеней свободы
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `57/110` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `57/120` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -16,6 +16,10 @@
 $$
 \dim_{\mathrm{sym}}(h) = \frac{d(d + 1)}{2} = 6 = |\square|.
 $$
+
+## Доказательство (`Machine`): [Формальная верификация симметрии и 6 степеней свободы тензора деформации в Lean 4](../proofs/20f-symmetric-strain-tensor-dof-lemma-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `gravitational_strain_tensor_lock_iff_d3`
 
 ## Доказательство (`Text`): [Вывод симметрии h_ij = h_ji и подсчёт d(d+1)/2 = 6 компонент](../proofs/20f-symmetric-strain-tensor-dof-lemma-text.md)
 

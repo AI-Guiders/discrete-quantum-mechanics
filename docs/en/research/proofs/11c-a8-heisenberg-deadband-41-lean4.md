@@ -6,4 +6,4 @@
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
-    - **Theorem:** `a8_heisenberg_deadband_41`
+    - **Theorem:** `a8_heisenberg_deadband_41, a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41`

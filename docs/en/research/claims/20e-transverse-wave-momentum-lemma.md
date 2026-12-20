@@ -1,7 +1,7 @@
 # Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `61/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `61/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 

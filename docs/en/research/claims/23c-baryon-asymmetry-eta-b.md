@@ -1,7 +1,7 @@
 # Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `73/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `73/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 

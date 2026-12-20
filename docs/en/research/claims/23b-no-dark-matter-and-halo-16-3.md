@@ -1,7 +1,7 @@
 # Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `72/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `72/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Axiom`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `1/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Axiom`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `1/120` · **Language:** `ru-RU`
 
 ## Утверждение
 

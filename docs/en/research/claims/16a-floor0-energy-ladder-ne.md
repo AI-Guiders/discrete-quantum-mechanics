@@ -1,7 +1,7 @@
 # Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -42,4 +42,5 @@ $$
 - [Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md)
 - [Закон сохранения энергии](21a-conservation-of-energy.md)
 - [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

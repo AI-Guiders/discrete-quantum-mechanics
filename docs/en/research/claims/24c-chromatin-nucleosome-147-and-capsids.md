@@ -1,7 +1,7 @@
 # Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 

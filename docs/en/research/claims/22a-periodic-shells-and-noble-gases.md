@@ -1,7 +1,7 @@
 # Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `66/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `66/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -69,7 +69,9 @@ $$
 ## Dependents
 
 - [Ядерные магические оболочки и остров стабильности N = 184](22b-nuclear-magic-shells-and-island-184.md)
+- [Куперовское 2e-спаривание и оболочечные замыкания сверхпроводников](cooper-pairing-superconductor-shells.md)
 - [Длины периодов таблицы Менделеева и пороги восьмого периода](madelung-periods-and-eighth-period-thresholds.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](node-screening-zeff-and-ionization.md)
+- [Оболочечные инварианты ядер и мантий планет](planetary-core-mantle-shell-invariants.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

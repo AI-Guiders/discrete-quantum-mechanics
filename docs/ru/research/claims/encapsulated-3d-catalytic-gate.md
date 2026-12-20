@@ -1,7 +1,7 @@
 # Открытие каталитических ворот в инкапсулированном 3D-автомате
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `103/110` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `108/120` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -25,6 +25,10 @@ $$
 $$
 |\Phi_{\mathrm{gate}}| = 160 > Q_\square = 128 \implies C(\Phi_{\mathrm{gate}}) = -32 < 0.
 $$
+
+## Доказательство (`Machine`): [Формальная верификация открытия каталитических ворот на O_2(3) в Lean 4](../proofs/encapsulated-3d-catalytic-gate-chemical-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean) · `catalytic_reaction_gate_opening_on_cuboctahedron`
 
 ## Доказательство (`Machine`): [Формальная верификация открытия каталитических ворот в 3D-автомате в Lean 4](../proofs/encapsulated-3d-catalytic-gate-lean4.md)
 

@@ -1,7 +1,7 @@
 # Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `56/110` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `56/120` · **Language:** `ru-RU`
 
 ## Prerequisites
 
