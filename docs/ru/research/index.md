@@ -228,6 +228,10 @@
 - `lattice-geometry` — [Оператор Лапласа (Delta_{O_2} / nabla^2)](operators/laplace-operator.md) (`F -> F`)
 - `model-theory` — [Оператор макроизмерения B_N (прибор разрешения N >= 1)](operators/measurement-operator-bn.md) (`F(Lambda_FCC) -> T`)
 
+## Задачи (`Problem`)
+
+- `gravity` — [Задача: ядро матрицы связей гравитационной волны Ma = 0](problems/gw-kernel-matrix-m.md)
+
 ## Записи исследовательского дневника
 
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](diary/2026-12-19-01-descent-from-continuum-to-nodes.md)

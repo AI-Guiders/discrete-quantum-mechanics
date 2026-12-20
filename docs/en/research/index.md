@@ -228,6 +228,10 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `lattice-geometry` — [Оператор Лапласа (Delta_{O_2} / nabla^2)](operators/laplace-operator.md) (`F -> F`)
 - `model-theory` — [Оператор макроизмерения B_N (прибор разрешения N >= 1)](operators/measurement-operator-bn.md) (`F(Lambda_FCC) -> T`)
 
+## Problems (`Problem`)
+
+- `gravity` — [Задача: ядро матрицы связей гравитационной волны Ma = 0](problems/gw-kernel-matrix-m.md)
+
 ## Research Diary
 
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](diary/2026-12-19-01-descent-from-continuum-to-nodes.md)

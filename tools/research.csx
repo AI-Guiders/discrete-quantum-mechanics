@@ -42,6 +42,7 @@ var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
     ["operators"] = "Operators",
     ["claims"] = "Claims",
     ["proofs"] = "Proofs",
+    ["problems"] = "Problems",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
 };
@@ -618,6 +619,20 @@ static void WritePortalIndex(
             var sig = GetExt(doc, "signature");
             var sigStr = string.IsNullOrWhiteSpace(sig) ? "" : $" (`{sig}`)";
             lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({o}){sigStr}");
+        }
+    }
+
+    var problemFiles = docs.Keys.Where(k => k.StartsWith("problems/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (problemFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Problems (`Problem`)" : "## Задачи (`Problem`)");
+        lines.Add("");
+        foreach (var p in problemFiles)
+        {
+            var doc = docs[p];
+            var dom = GetExt(doc, "domain") ?? "general";
+            lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({p})");
         }
     }
 
