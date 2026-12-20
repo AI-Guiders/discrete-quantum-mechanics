@@ -41,6 +41,7 @@ $$
 - [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](../claims/16b-floor1-dressing-radius-and-cloud.md)
 - [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](../claims/17a-c13-clique-atlas-k4-k5.md)
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
+- [20. Лемма: запрет объёмного сжатия на безмассовом волновом фронте (Tr h = 0)](../claims/20-incompressible-traceless-wave-lemma.md)
 - [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Голономия (сорт M)](holonomy-m.md)

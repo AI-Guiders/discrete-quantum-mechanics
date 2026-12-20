@@ -9,8 +9,7 @@ sort: M->T
 osn_kind: Theorem
 depends_on:
   - claims/20a-gravity-elastic-regge-einstein.md
-  - claims/09b-a3-unitarity.md
-  - claims/11a-a7-density-ceiling.md
+  - claims/20-incompressible-traceless-wave-lemma.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -61,6 +61,7 @@ depends_on:
   - claims/19a-navier-stokes-and-vortex-regularization.md
   - claims/19b-ginzburg-landau-and-nlse.md
   - claims/19c-lattice-tunneling-and-born-rule.md
+  - claims/20-incompressible-traceless-wave-lemma.md
   - claims/20a-gravity-elastic-regge-einstein.md
   - claims/20b-gravity-ppn-gamma-1-light-deflection.md
   - claims/20c-gravitational-waves-two-polarizations.md

@@ -52,4 +52,4 @@ $$
 
 ---
 
-← [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md) | [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md) →
+← [20. Лемма: запрет объёмного сжатия на безмассовом волновом фронте (Tr h = 0)](20-incompressible-traceless-wave-lemma.md) | [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md) →
