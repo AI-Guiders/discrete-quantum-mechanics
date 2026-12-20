@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -16,13 +14,13 @@
 
 ## Доказательство (`Machine`): [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](../proofs/04b-vacuum-quantum-mu-vac-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+*Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants, star_boolean_density_lock_iff_d3`
 
 В `lean/MtCarrier/Spec.lean` теоремы `canonical_d3_constants` и `star_boolean_density_lock_iff_d3` фиксируют минимальный вакуумный квант `muVac d = 1` в ядре регистра при $d = 3$.
 
 ## Доказательство (`Text`): [Текстовое доказательство вакуумного кванта mu_vac = 1](../proofs/04b-vacuum-quantum-mu-vac-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. В [03](../claims/03-catalan-equation.md) уравнение Каталана $1 + 2^d = d^2$ при $d = 3$ связывает $8$-битный октантный регистр $2^3$ с полным $9$-битным словом $3^2$ ([04a](../claims/04a-z512-phase-ring.md)).
 2. Разность между числом бит полного слова и числом бит октантных ячеек задаёт неделимый вакуумный квант:

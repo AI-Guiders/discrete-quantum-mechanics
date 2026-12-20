@@ -8,8 +8,10 @@ domain: foundations
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4 (Mathlib)"
 proves: "claims/03-catalan-equation.md"
-lean_ref: "lean/MathlibBridge/MathlibBridge/CatalanBridge.lean"
+file: "lean/MathlibBridge/MathlibBridge/CatalanBridge.lean"
+theorem: "catalan_pow_eq_iff, catalanLock_iff_three"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

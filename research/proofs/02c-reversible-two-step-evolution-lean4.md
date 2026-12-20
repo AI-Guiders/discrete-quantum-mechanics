@@ -8,8 +8,10 @@ domain: foundations
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/02c-reversible-two-step-evolution.md"
-lean_ref: "lean/MtCarrier/ReversibleComputing.lean"
+file: "lean/MtCarrier/ReversibleComputing.lean"
+theorem: "reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -10,8 +10,6 @@ osn_kind: Theorem
 wikidata: "Q174955"
 depends_on:
   - claims/02b-finite-cell-register.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

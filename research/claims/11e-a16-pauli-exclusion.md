@@ -11,8 +11,6 @@ wikidata: "Q131594"
 depends_on:
   - claims/11a-a7-density-ceiling.md
   - claims/11c-a8-heisenberg-deadband-41.md
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

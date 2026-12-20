@@ -11,8 +11,6 @@ wikidata: "Q451881"
 depends_on:
   - definitions/cuboctahedron-o2-3.md
   - claims/06-cuboctahedron-so3-dimension.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

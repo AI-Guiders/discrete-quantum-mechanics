@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/09c-a4-spinor-coherence.md"
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
+file: "lean/MtCarrier/PolarVerletParabola.lean"
+theorem: "a3_a4_from_single_9bit_catalan_word_action"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

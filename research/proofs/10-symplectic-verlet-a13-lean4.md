@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/10-symplectic-verlet-a13.md"
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
+file: "lean/MtCarrier/PolarVerletParabola.lean"
+theorem: "verlet_coefficients_uniqueness_from_a13, a13_verlet_from_clock_shift_and_unit_symplectic_det"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

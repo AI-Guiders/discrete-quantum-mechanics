@@ -8,8 +8,10 @@ domain: foundations
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/04b-vacuum-quantum-mu-vac.md"
-lean_ref: "lean/MtCarrier/Spec.lean"
+file: "lean/MtCarrier/Spec.lean"
+theorem: "canonical_d3_constants, star_boolean_density_lock_iff_d3"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

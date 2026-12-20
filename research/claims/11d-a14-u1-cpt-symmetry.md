@@ -11,8 +11,6 @@ wikidata: "Q260060"
 depends_on:
   - claims/09c-a4-spinor-coherence.md
   - claims/10-symplectic-verlet-a13.md
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

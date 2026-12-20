@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -17,13 +15,13 @@
 
 ## Доказательство (`Machine`): [Машинное доказательство A5 в Lean 4 (PolarVerletParabola.lean)](../proofs/09a-a5-vacuum-floor-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
+*Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a5_vacuum_floor_from_ring_visibility_and_iv263`
 
 В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a5_vacuum_floor_from_ring_visibility_and_iv263` формально доказывает эквивалентность невырожденности кольца на квадратной грани и условия $\mu \ge 1$ по закону `CatalanLaw`.
 
 ## Доказательство (`Text`): [Текстовое доказательство вакуумного пола A5 (mu >= 1)](../proofs/09a-a5-vacuum-floor-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. На квадратной грани выполняется точное $\ell_1$-тождество $|C(\varphi)| + |S(\varphi)| = 128$.
 2. Следовательно, $\ell_1$-норма вектора грани равна $\mu\bigl(|C(\varphi)| + |S(\varphi)|\bigr) = 128\mu$, что строго положительно в $\mathbb{Z}_{\ge 0}$ тогда и только тогда, когда:

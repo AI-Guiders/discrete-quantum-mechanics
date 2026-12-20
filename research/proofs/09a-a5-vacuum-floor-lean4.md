@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/09a-a5-vacuum-floor.md"
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
+file: "lean/MtCarrier/PolarVerletParabola.lean"
+theorem: "a5_vacuum_floor_from_ring_visibility_and_iv263"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

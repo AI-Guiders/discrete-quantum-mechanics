@@ -4,7 +4,7 @@
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [04a. Девятибитный регистр Z_512 и три его разложения](../claims/04a-z512-phase-ring.md)
     - **Вид доказательства:** `Text`
-    - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Файл:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. Из [02b](../claims/02b-finite-cell-register.md) локальный регистр ячейки конечен ($2^m$ состояний).
 2. Из [03](../claims/03-catalan-equation.md) число независимых бит в базисе осевых переходов при $d = 3$ равно $m = d^2 = 1 + 2^3 = 9$, откуда мощность кольца вычетов:

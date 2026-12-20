@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/11a-a7-density-ceiling.md"
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
+file: "lean/MtCarrier/PolarVerletParabola.lean"
+theorem: "a7_quarter_disk_step_invariant"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

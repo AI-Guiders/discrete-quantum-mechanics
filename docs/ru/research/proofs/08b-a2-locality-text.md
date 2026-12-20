@@ -4,7 +4,7 @@
     - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [08b. Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md)
     - **Вид доказательства:** `Text`
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. В силу [08a](../claims/08a-a1-causality.md) состояние ячейки на шаге $t+1$ определяется исключительно состоянием самой ячейки и её $12$ соседей в $O_2(3)$ на шаге $t$ ($N_\phi(3) = 13$ узлов).
 2. Требование центральной симметрии $-O_2(3) = O_2(3)$ (обратимость по направлению и антисимметричное расщепление связности) отсекает нецентрально-симметричный антикубооктаэдр (ГПУ) и фиксирует единый паспорт констант модели без свободных параметров.

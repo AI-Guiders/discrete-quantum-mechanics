@@ -8,8 +8,10 @@ domain: foundations
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/01-no-external-observer.md"
-lean_ref: "lean/MtCarrier/HardwarePhotovoltaics.lean"
+file: "lean/MtCarrier/HardwarePhotovoltaics.lean"
+theorem: "internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

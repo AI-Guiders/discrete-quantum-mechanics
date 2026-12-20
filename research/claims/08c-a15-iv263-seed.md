@@ -11,8 +11,6 @@ depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
   - claims/08b-a2-locality.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

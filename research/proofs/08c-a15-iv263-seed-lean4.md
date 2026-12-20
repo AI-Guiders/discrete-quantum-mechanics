@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/08c-a15-iv263-seed.md"
-lean_ref: "lean/MtCarrier/Spec.lean"
+file: "lean/MtCarrier/Spec.lean"
+theorem: "a15_iv263_unique_9bit_catalan_seed_decomposition"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

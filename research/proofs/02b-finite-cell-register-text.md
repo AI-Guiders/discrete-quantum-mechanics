@@ -9,7 +9,7 @@ sort: M
 osn_kind: Proof
 kind: Text
 proves: "claims/02b-finite-cell-register.md"
-book_ref: "books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex"
+file: "books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

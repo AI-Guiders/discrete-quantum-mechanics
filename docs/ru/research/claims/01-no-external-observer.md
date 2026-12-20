@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Axiom`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 ## Утверждение
 
@@ -11,14 +9,14 @@
 
 ## Доказательство (`Machine`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean)
+*Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator`
 
 - `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator` (`lean/MtCarrier/HardwarePhotovoltaics.lean`) — формализация невозможности внешнего наблюдателя вне решётки в рамках конструктивного контура `MtCarrier`.
 - `d1_d0_zero` и `discrete_gauss_law_cube_zero` (`lean/MtCarrier/HolonomyMaxwell.lean`) — машинная проверка точной нильпотентности кограничных операторов $d_1 \circ d_0 = 0$ и $d_2 \circ d_1 = 0$.
 
 ## Доказательство (`Text`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
 
-*Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
+*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1. Пусть совокупная физическая природа $\mathfrak{U}$ определена как множество всех физически взаимодействующих подсистем (замкнутый по взаимодействиям граф).
 2. Предположим, что существует некоторая внешняя сущность $\mathcal{E}_{\mathrm{ext}}$, способная наблюдать систему (считывать её состояние) или воздействовать на её эволюцию. Любой такой обмен информацией представляет собой физическое причинное взаимодействие, следовательно, $\mathcal{E}_{\mathrm{ext}} \in \mathfrak{U}$ вопреки допущению «вне $\mathfrak{U}$».

@@ -9,7 +9,7 @@ sort: M
 osn_kind: Proof
 kind: Text
 proves: "claims/04a-z512-phase-ring.md"
-book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
+file: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

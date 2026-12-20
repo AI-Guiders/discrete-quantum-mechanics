@@ -10,8 +10,6 @@ osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/10-symplectic-verlet-a13.md
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

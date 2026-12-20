@@ -2,8 +2,6 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -16,13 +14,13 @@
 
 ## Доказательство (`Machine`): [Машинное доказательство центральной симметрии O_2(3) в Lean 4 (Spec.lean)](../proofs/08b-a2-locality-lean4.md)
 
-*Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
+*Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `fcc_cuboctahedron_centrosymmetric_and_planar_incidence`
 
 В `lean/MtCarrier/Spec.lean` теорема `fcc_cuboctahedron_centrosymmetric_and_planar_incidence` формально доказывает центральную инвариантность `-O_2(3) = O_2(3)` (разбиение на $6$ коллинеарных пар $\pm e$) и инцидентность рёбер граням кубооктаэдра.
 
 ## Доказательство (`Text`): [Текстовое доказательство локальности и центральной симметрии A2](../proofs/08b-a2-locality-text.md)
 
-*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. В силу [08a](../claims/08a-a1-causality.md) состояние ячейки на шаге $t+1$ определяется исключительно состоянием самой ячейки и её $12$ соседей в $O_2(3)$ на шаге $t$ ($N_\phi(3) = 13$ узлов).
 2. Требование центральной симметрии $-O_2(3) = O_2(3)$ (обратимость по направлению и антисимметричное расщепление связности) отсекает нецентрально-симметричный антикубооктаэдр (ГПУ) и фиксирует единый паспорт констант модели без свободных параметров.

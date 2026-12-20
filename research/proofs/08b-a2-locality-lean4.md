@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/08b-a2-locality.md"
-lean_ref: "lean/MtCarrier/Spec.lean"
+file: "lean/MtCarrier/Spec.lean"
+theorem: "fcc_cuboctahedron_centrosymmetric_and_planar_incidence"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

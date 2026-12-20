@@ -9,7 +9,7 @@ sort: M
 osn_kind: Proof
 kind: Text
 proves: "claims/09a-a5-vacuum-floor.md"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

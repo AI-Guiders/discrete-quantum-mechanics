@@ -10,8 +10,6 @@ osn_kind: Theorem
 depends_on:
   - definitions/cuboctahedron-o2-3.md
   - claims/08a-a1-causality.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

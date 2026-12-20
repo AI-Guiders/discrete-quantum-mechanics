@@ -9,7 +9,7 @@ sort: M
 osn_kind: Proof
 kind: Text
 proves: "claims/11d-a14-u1-cpt-symmetry.md"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

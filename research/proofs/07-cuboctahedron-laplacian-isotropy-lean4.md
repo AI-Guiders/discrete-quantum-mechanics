@@ -8,8 +8,10 @@ domain: lattice-geometry
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/07-cuboctahedron-laplacian-isotropy.md"
-lean_ref: "lean/MtCarrier/Spec.lean"
+file: "lean/MtCarrier/Spec.lean"
+theorem: "cuboctahedron_unique_isotropic_shell_d3"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

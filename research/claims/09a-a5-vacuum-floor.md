@@ -11,8 +11,6 @@ depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
   - definitions/cuboctahedron-o2-3.md
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

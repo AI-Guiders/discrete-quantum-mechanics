@@ -8,8 +8,10 @@ domain: foundations
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/03-catalan-equation.md"
-lean_ref: "lean/MtCarrier/Spec.lean"
+file: "lean/MtCarrier/Spec.lean"
+theorem: "catalan_lock_iff_d3, eq_three_of_catalan_lock"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

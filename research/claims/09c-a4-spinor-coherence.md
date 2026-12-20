@@ -10,8 +10,6 @@ osn_kind: Theorem
 depends_on:
   - claims/09b-a3-unitarity.md
   - definitions/spinor-m.md
-lean_ref: "lean/MtCarrier/PolarVerletParabola.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -10,8 +10,6 @@ osn_kind: Theorem
 depends_on:
   - claims/02a-no-external-memory.md
   - claims/02b-finite-cell-register.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/11b-a6-pauli-ceiling-mixing.md"
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
+file: "lean/MtCarrier/WorldTrajectory.lean"
+theorem: "a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -8,8 +8,10 @@ domain: foundations
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/04a-z512-phase-ring.md"
-lean_ref: "lean/MtCarrier/Spec.lean"
+file: "lean/MtCarrier/Spec.lean"
+theorem: "canonical_d3_constants"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

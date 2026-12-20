@@ -8,8 +8,10 @@ domain: quantum-dynamics
 sort: M
 osn_kind: Proof
 kind: Machine
+prover: "Lean 4"
 proves: "claims/11d-a14-u1-cpt-symmetry.md"
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
+file: "lean/MtCarrier/WorldTrajectory.lean"
+theorem: "a14_u1_global_phase_shift_invariance"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

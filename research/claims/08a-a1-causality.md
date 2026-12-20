@@ -12,8 +12,6 @@ depends_on:
   - claims/05-nearest-edge-step.md
   - definitions/cuboctahedron-o2-3.md
   - definitions/light-cone-m.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

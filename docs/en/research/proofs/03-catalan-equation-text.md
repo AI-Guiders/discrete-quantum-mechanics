@@ -4,7 +4,7 @@
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
     - **Вид доказательства:** `Text`
-    - **Источник в монографии:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+    - **Файл:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. **Неделимость элементарного объёма (слагаемое $1$):** возбуждение занимает элементарный объём ячейки $\mathcal{S}_{\mathrm{cell}}$ целиком без частичной занятости, что даёт ровно одно неделимое состояние собственной занятости центра $\mathbf{0} = (0,\dots,0)^{\mathsf{T}}$.
 2. **Плотное заполнение без пустот (слагаемое $2^d$):** ячейки сомкнуты вплотную без зазоров, поэтому вдоль каждой из $d$ ортогональных осей есть ровно два противоположных направления ($\pm$). Их произведение образует $2^d$ знаковых октантов, и мощность множества неделимых состояний ветвления ячейки равна $|\mathcal{B}_{\mathrm{cell}}(d)| = 1 + 2^d$.
