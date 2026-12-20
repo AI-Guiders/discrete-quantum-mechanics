@@ -1,7 +1,7 @@
 # Границы применимости непрерывной квантовой механики (CQM)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `135/145` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `137/147` · **Language:** `ru-RU`
 
 ## Prerequisites
 

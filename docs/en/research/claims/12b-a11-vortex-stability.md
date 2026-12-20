@@ -1,7 +1,7 @@
 # Теорема A11: топологическая устойчивость вихрей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `27/145` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `27/147` · **Language:** `ru-RU`
 
 ## Prerequisites
 

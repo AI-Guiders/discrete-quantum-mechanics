@@ -1,7 +1,7 @@
 # Теорема A4: спинорная когерентность U(1) x SU(2)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `19/145` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `19/147` · **Language:** `ru-RU`
 
 ## Prerequisites
 

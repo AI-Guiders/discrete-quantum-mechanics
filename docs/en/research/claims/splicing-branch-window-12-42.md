@@ -1,7 +1,7 @@
 # Окно ветвления сплайсинга интронов 12..42
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Prediction`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `132/145` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `134/147` · **Language:** `ru-RU`
     - **Wikidata / References:** [Сплайсинг (`Q237218`)](https://www.wikidata.org/wiki/Q237218)
 
 Из первой и второй координационных сфер кубооктаэдра $O_2(3)$ ($S_1(3) = 12$, $S_2(3) = 42$) расстояние от точки ветвления до 3'-акцепторного сайта сплайсинга лежит в окне:

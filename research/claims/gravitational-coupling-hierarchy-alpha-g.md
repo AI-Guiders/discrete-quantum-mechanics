@@ -1,26 +1,28 @@
 ---
 type: Claim
 title: "Безразмерная иерархия гравитации alpha_G через alpha_fs^20"
-description: "Из соотношений v / E_0 = sqrt(512/41) alpha_fs^8, m_H^(bare)/v = 1/2, m_e/m_H = alpha_fs^2 / 13 и E_0 = E_P / sqrt(2) следует m_e / m_P = (8 / (13 sqrt(41))) alpha_fs^10 и alpha_G = (64 / 6929) alpha_fs^20."
-status: draft
-tags: [claim, prediction, gravity, hierarchy-problem, gravitational-constant, alpha-g, dqm]
+description: "Из электрослабой полки v/E_0 = sqrt(512/41) alpha_fs^8, физической массы m_H = (v/2) sqrt(1 + 16 alpha_fs/pi), массы электрона m_e = alpha_fs^2 m_H / 13 и E_0 = E_P/sqrt(2) следует m_e/m_P ≈ 4.191e-23 (+0.136% от CODATA) и alpha_G ≈ 1.757e-45."
+status: stable
+tags: [claim, theorem, gravity, hierarchy-problem, gravitational-constant, alpha-g, dqm]
 domain: gravity
 sort: M->T
-osn_kind: Prediction
+osn_kind: Theorem
 depends_on:
-  - claims/15b-fine-structure-alpha-q-sqrt2.md
+  - claims/electroweak-scale-and-higgs-mass-ladder.md
+  - claims/proton-and-electron-mass-ladder.md
   - claims/18b-planck-si-bridge.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
-  at: "2026-12-21T02:00:00Z"
+  at: "2026-12-21T04:35:00Z"
 ---
 
-Из иерархии масштабов электрослабого сектора ($\frac{v}{E_0} = \sqrt{\frac{512}{41}}\,\alpha_{\mathrm{fs}}^8$, $\frac{m_H^{(\mathrm{bare})}}{v} = \frac{1}{2}$, $\frac{m_e}{m_H} = \frac{\alpha_{\mathrm{fs}}^2}{13}$) и планковской сшивки $E_0 = E_P / \sqrt{2}$ ([18b](18b-planck-si-bridge.md)) отношение массы электрона к планковской массе и гравитационная постоянная тонкой структуры $\alpha_G := \frac{G m_e^2}{\hbar c} = \left(\frac{m_e}{m_P}\right)^2$ имеют вид:
+Из электрослабой полки $v/E_0 = \sqrt{512/41}\,\alpha_{\mathrm{fs}}^8$ ([Этаж 2](electroweak-scale-and-higgs-mass-ladder.md)), ступени массы электрона $m_e = \frac{\alpha_{\mathrm{fs}}^2 m_H}{13}$ ([лестница масс](proton-and-electron-mass-ladder.md)) и планковской сшивки $E_0 = E_P / \sqrt{2}$ ([18b](18b-planck-si-bridge.md)) отношение массы электрона к планковской массе и гравитационная постоянная тонкой структуры $\alpha_G := \frac{G m_e^2}{\hbar c} = \left(\frac{m_e}{m_P}\right)^2$ равны:
 
 $$
-\frac{m_e}{m_P} = \frac{8}{13\sqrt{41}}\,\alpha_{\mathrm{fs}}^{10} \approx 4{,}115 \times 10^{-23}, \qquad
-\alpha_G = \frac{64}{6929}\,\alpha_{\mathrm{fs}}^{20} \approx 1{,}694 \times 10^{-45}.
+\frac{m_e}{m_P} = \frac{8}{13\sqrt{41}}\sqrt{1 + \frac{16\,\alpha_{\mathrm{fs}}}{\pi}}\,\alpha_{\mathrm{fs}}^{10} \approx 4{,}1911 \times 10^{-23},
 $$
 
-*Открытый шаг:* вывести соотношение $\frac{v}{E_0} = \sqrt{\frac{512}{41}}\,\alpha_{\mathrm{fs}}^8$ и одевающую поправку к затравочному отношению $m_H^{(\mathrm{bare})}/v = 1/2$ ($\approx 1{,}7\%$ по $m_e/m_P$) в графе `research/`.
+$$
+\alpha_G = \frac{64}{6929}\left(1 + \frac{16\,\alpha_{\mathrm{fs}}}{\pi}\right)\alpha_{\mathrm{fs}}^{20} \approx 1{,}7566 \times 10^{-45}.
+$$

@@ -1,7 +1,7 @@
 # Пост-пиковое разупрочнение на участке 128 < dphi < 256
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `124/145` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `124/147` · **Language:** `ru-RU`
 
 ## Prerequisites
 
