@@ -29,7 +29,7 @@ $$
 2. Баланс гравитационной энергии с $P_{\mathrm{deg}}^{(\mathrm{rel})}$ и отношение $m_p / m_P = \frac{25}{3\sqrt{41}}\,\alpha_{\mathrm{fs}}^9$ ([лестница масс](proton-and-electron-mass-ladder.md)) задают масштаб Чандрасекара без $G$ через $\alpha_{\mathrm{fs}}^{-18}$:
 
 $$
-M_{\mathrm{scale}} = \frac{m_P^3}{m_p^2} = \frac{369}{625}\,\alpha_{\mathrm{fs}}^{-18}\,m_P \approx 3{,}732 \times 10^{30}\text{ кг} \approx 1{,}88\,M_\odot \qquad (M_{\mathrm{Ch}}|_{\mu_e=2} \approx 1{,}45\,M_\odot);
+M_{\mathrm{scale}} = \frac{m_P^3}{m_p^2} = \frac{369}{625}\,\alpha_{\mathrm{fs}}^{-18}\,m_P \approx 3{,}732 \times 10^{30}\text{ кг} \approx 1{,}88\,M_\odot;
 $$
 
 3. При сжатии выше $M_{\mathrm{Ch}}$ до планковского шага $\Delta x = \ell_P$ коллапс не уходит в сингулярность $R \to 0$, а останавливается потолком плотности $A_7$ ($\rho_q \le 4096$) и переключением [полупорога плотности Паули](../definitions/pauli-density-threshold.md) $P_{\mathrm{Pauli}}(3) = 2048$ ($\mu \ge 46$) в несингулярное ядро с $D_{\min} = \varepsilon(3) = 8192$ ([ядро чёрной дыры](nonsingular-pauli-black-hole-core.md)).
