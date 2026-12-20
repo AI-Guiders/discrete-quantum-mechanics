@@ -7,6 +7,7 @@ tags: [entity, light-cone, causality, dqm]
 domain: quantum-dynamics
 sort: M|T
 osn_kind: Entity
+kind: Object
 wikidata: "Q1137903"
 sort_m: "definitions/light-cone-m.md"
 sort_t: "definitions/light-cone-t.md"

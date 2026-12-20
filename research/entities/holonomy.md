@@ -7,6 +7,7 @@ tags: [entity, holonomy, flux, dqm]
 domain: electrodynamics
 sort: M|T
 osn_kind: Entity
+kind: Field
 wikidata: "Q907926"
 sort_m: "definitions/holonomy-m.md"
 sort_t: "definitions/holonomy-t.md"

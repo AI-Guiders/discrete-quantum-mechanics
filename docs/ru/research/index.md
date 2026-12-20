@@ -432,6 +432,7 @@
 - `electrodynamics` — [Калибровочная связность](entities/gauge-connection.md)
 - `electrodynamics` — [Голономия](entities/holonomy.md)
 - `quantum-dynamics` — [Световой конус](entities/light-cone.md)
+- `quantum-dynamics` — [Уравнение Шрёдингера](entities/schrodinger-equation.md)
 - `quantum-dynamics` — [Предельная скорость распространения сигнала (c_0 и c)](entities/speed-of-light.md)
 - `quantum-dynamics` — [Спинор](entities/spinor.md)
 - `electrodynamics` — [Вихрь](entities/vortex.md)

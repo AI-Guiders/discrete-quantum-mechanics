@@ -7,6 +7,7 @@ tags: [entity, spinor, su2, dqm]
 domain: quantum-dynamics
 sort: M|T
 osn_kind: Entity
+kind: Field
 wikidata: "Q604907"
 sort_m: "definitions/spinor-m.md"
 sort_t: "definitions/spinor-t.md"

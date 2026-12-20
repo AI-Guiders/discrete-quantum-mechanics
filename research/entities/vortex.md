@@ -7,6 +7,7 @@ tags: [entity, vortex, topological-defect, dqm]
 domain: electrodynamics
 sort: M|T
 osn_kind: Entity
+kind: Object
 wikidata: "Q732722"
 sort_m: "definitions/vortex-m.md"
 sort_t: "definitions/vortex-t.md"

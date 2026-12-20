@@ -1,7 +1,8 @@
 # Световой конус
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Entity` (`Entity`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Type:** `Entity` (`Object`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proof kind:** `Object`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Representation in sort M:** [Световой конус (сорт M)](../definitions/light-cone-m.md)
     - **Representation in sort T:** [Световой конус (сорт T)](../definitions/light-cone-t.md)

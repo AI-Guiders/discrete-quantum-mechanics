@@ -1,7 +1,8 @@
 # Предельная скорость распространения сигнала (c_0 и c)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Entity` (`Entity`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Type:** `Entity` (`Constant`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proof kind:** `Constant`
     - **File:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
     - **Representation in sort M:** [Тактовая скорость звена c_0 (сорт M)](../definitions/speed-of-light-m.md)
     - **Representation in sort T:** [Макроскопическая скорость света c (сорт T)](../definitions/speed-of-light-t.md)

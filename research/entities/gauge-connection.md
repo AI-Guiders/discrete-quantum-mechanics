@@ -7,6 +7,7 @@ tags: [entity, gauge-connection, vector-potential, dqm]
 domain: electrodynamics
 sort: M|T
 osn_kind: Entity
+kind: Field
 wikidata: "Q521126"
 sort_m: "definitions/gauge-connection-m.md"
 sort_t: "definitions/gauge-connection-t.md"

@@ -53,6 +53,7 @@ $$
 - [Калибровочная связность](../entities/gauge-connection.md)
 - [Голономия](../entities/holonomy.md)
 - [Световой конус](../entities/light-cone.md)
+- [Уравнение Шрёдингера](../entities/schrodinger-equation.md)
 - [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
 - [Спинор](../entities/spinor.md)
 - [Вихрь](../entities/vortex.md)

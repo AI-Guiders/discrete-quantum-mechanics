@@ -1,7 +1,8 @@
 # Спинор
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Entity` (`Entity`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Type:** `Entity` (`Field`) · **Domain:** `quantum-dynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proof kind:** `Field`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Representation in sort M:** [Спинор (сорт M)](../definitions/spinor-m.md)
     - **Representation in sort T:** [Спинор (сорт T)](../definitions/spinor-t.md)
