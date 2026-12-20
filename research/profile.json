@@ -52,7 +52,9 @@
       "DFT": "Density Functional Theory",
       "NIST": "National Institute of Standards and Technology",
       "QED": "Quantum Electrodynamics",
-      "QCD": "Quantum Chromodynamics"
+      "QCD": "Quantum Chromodynamics",
+      "PTM": "Physical Turing Machine",
+      "ATM": "Abstract Turing Machine"
     }
   }
 }
