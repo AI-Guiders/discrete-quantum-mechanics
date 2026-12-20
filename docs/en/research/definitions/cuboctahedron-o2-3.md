@@ -44,6 +44,7 @@ $$
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
 - [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](../claims/20-incompressible-traceless-wave-lemma.md)
 - [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
+- [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](../claims/20f-symmetric-strain-tensor-dof-lemma.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Световой конус (сорт M)](light-cone-m.md)

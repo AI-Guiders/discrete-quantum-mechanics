@@ -68,6 +68,7 @@ depends_on:
   - claims/20c-gravitational-waves-two-polarizations.md
   - claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md
   - claims/20e-transverse-wave-momentum-lemma.md
+  - claims/20f-symmetric-strain-tensor-dof-lemma.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU

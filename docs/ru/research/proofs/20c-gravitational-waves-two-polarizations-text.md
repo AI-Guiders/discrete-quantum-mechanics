@@ -6,14 +6,14 @@
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
-1. **Число степеней свободы симметричного тензора $h_{ij}$:** в размерности $d = 3$ пространственный симметричный тензор деформации $h_{ij} = h_{ji}$ имеет $\frac{d(d + 1)}{2} = 6$ независимых компонент, что совпадает с числом квадратных граней $|\square| = 6$ кубооктаэдра $O_2(3)$. Для плоской волны $h_{ij}(x, t) = \operatorname{Re}\bigl(A_{ij}\,e^{i(\mathbf{k}\cdot\mathbf{x} - \omega t)}\bigr)$ выберем ось $z$ вдоль волнового вектора $\mathbf{k} = (0, 0, k)$.
-2. **Исключение $d = 3$ продольных мод (лемма 20e):** по лемме [20e](../claims/20e-transverse-wave-momentum-lemma.md) закон сохранения импульса накладывает $d = 3$ независимых условия поперечности $k_j A_{ij} = 0$:
+1. **Число компонент $h_{ij}$ (лемма 20f):** по лемме [20f](../claims/20f-symmetric-strain-tensor-dof-lemma.md) пространственный тензор деформации $h_{ij}$ симметричен и в $d = 3$ имеет ровно $6 = |\square|$ независимых компонент. Для плоской волны $h_{ij}(x, t) = \operatorname{Re}\bigl(A_{ij}\,e^{i(\mathbf{k}\cdot\mathbf{x} - \omega t)}\bigr)$ выберем ось $z$ вдоль $\mathbf{k} = (0, 0, k)$.
+2. **Исключение $d = 3$ продольных мод (лемма 20e):** по лемме [20e](../claims/20e-transverse-wave-momentum-lemma.md) из сохранения импульса следуют $3$ условия поперечности $k_j A_{ij} = 0$:
 
     $$
     A_{13} = A_{31} = 0, \qquad A_{23} = A_{32} = 0, \qquad A_{33} = 0.
     $$
 
-3. **Исключение следа $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$:** по лемме [20](../claims/20-incompressible-traceless-wave-lemma.md) при унитарном сохранении нормы ($A_3$) и потолке жёсткости $K_P$ ($A_7$) след безмассовой волны равен нулю:
+3. **Исключение следа $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$ (лемма 20):** по лемме [20](../claims/20-incompressible-traceless-wave-lemma.md) при унитарном сохранении нормы ($A_3$) и потолке жёсткости $K_P$ ($A_7$) след безмассовой волны равен нулю:
 
     $$
     \operatorname{Tr}(A) = A_{11} + A_{22} + A_{33} = 0 \quad\stackrel{A_{33}=0}{\Longrightarrow}\quad A_{22} = -A_{11}.
