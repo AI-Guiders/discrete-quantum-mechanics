@@ -1,7 +1,7 @@
 # Полное квантование фазового пространства и всех наблюдаемых в сорте M
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `123/155` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `123/158` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -29,6 +29,11 @@
 2.  Деление с остатком $\varphi = 64\,q + r$ ($q \in [0, 8)$, $r \in [0, 64)$) задаёт биекцию $\mathbb{Z}/512\mathbb{Z} \leftrightarrow \mathbb{Z}_8 \times \mathbb{Z}_{64}$.
 3.  Ограниченность $n_E \in \{0,\dots,6\}$ следует из [спектра энергии](../claims/energy-operator-spectrum-0-to-6-squares.md ""), $B_f \in 512\mathbb{Z}$ — из [A10](../claims/12a-a10-flux-quantization.md ""), $D \ge 8192$ — из [теоремы о поле знаменателя](../claims/nonsingular-pauli-black-hole-core.md ""), а $k_e \in \{-1, 0, +1\}$ — из сдвинутого деления на $512$.
 
+## Следствия
+
+- [Линейная динамика ФМТ в классе P и необратимость макропроекции](fmt-linear-dynamics-and-projection-irreversibility.md)
+
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
+*[ФМТ]: Физическая машина Тьюринга

@@ -1,7 +1,7 @@
 # Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `42/155` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `42/158` · **Language:** `ru-RU`
 
 ## Prerequisites
 

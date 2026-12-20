@@ -1,7 +1,7 @@
 # Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `152/155` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `155/158` · **Language:** `ru-RU`
 
 ## Prerequisites
 

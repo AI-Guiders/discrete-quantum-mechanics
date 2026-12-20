@@ -1,7 +1,7 @@
 # Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Axiom`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `1/155` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Axiom`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `1/158` · **Language:** `ru-RU`
 
 ## Утверждение
 
@@ -32,6 +32,7 @@
 
 - [Отсутствие внешней памяти у физической природы](02a-no-external-memory.md)
 - [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Теоремы Гёделя и Тарского внутри ФМТ и необходимость внешнего арбитража](godel-tarski-limit-and-external-arbiter.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)

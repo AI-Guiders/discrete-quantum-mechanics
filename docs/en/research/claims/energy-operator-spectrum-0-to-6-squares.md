@@ -1,7 +1,7 @@
 # Ограниченный спектр оператора энергии в 6 квадратах
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `96/155` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `96/158` · **Language:** `ru-RU`
 
 ## Prerequisites
 

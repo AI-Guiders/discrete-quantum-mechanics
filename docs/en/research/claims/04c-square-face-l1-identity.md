@@ -1,7 +1,7 @@
 # Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `9/155` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `9/158` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -54,6 +54,7 @@ $$
 - [Куперовский 2e-ротатор на фазовом кольце Z/512Z](cooper-pair-2e-rotator.md)
 - [Неупругое внутреннее трение и предел прочности Q_□ = 128](inelastic-friction-and-uts-peak-128.md)
 - [Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)](no-sterile-dark-matter-particles.md)
+- [Функциональная полнота Поста на Z/512Z, редукция 3-SAT и ветвление 7^T](post-completeness-and-3sat-channel-branching.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

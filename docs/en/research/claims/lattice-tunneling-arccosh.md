@@ -1,7 +1,7 @@
 # Регулярное решёточное туннелирование cosh(kappa_tun * h_L) - 1 = u
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `111/155` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `111/158` · **Language:** `ru-RU`
 
 ## Prerequisites
 
