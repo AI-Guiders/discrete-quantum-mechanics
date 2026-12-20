@@ -1,7 +1,7 @@
 # Когерентное схлопывание барьера реакции на угле A_coh = 139
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `70/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -50,4 +50,5 @@ $$
 ## Dependents
 
 - [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
+- [Открытие каталитических ворот в инкапсулированном 3D-автомате](encapsulated-3d-catalytic-gate.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

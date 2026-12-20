@@ -46,6 +46,8 @@ $$
 - [Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
 - [Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](../claims/20f-symmetric-strain-tensor-dof-lemma.md)
 - [Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](../claims/22a-periodic-shells-and-noble-gases.md)
+- [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
+- [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](../claims/node-screening-zeff-and-ionization.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Световой конус (сорт M)](light-cone-m.md)

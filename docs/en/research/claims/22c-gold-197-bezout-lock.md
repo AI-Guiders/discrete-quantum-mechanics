@@ -1,7 +1,7 @@
 # Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `68/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `68/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 

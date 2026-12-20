@@ -1,7 +1,7 @@
 # Теорема A16: стационарность фермионного запрета Паули
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `25/98` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `25/110` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Принцип Паули (`Q131594`)](https://www.wikidata.org/wiki/Q131594) · [nLab](<https://ncatlab.org/nlab/show/Pauli exclusion principle>) · [БРЭ](https://old.bigenc.ru/text/printsip-pauli-c24b81)
 
 ## Предпосылки

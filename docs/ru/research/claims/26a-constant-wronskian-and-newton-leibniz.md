@@ -1,7 +1,7 @@
 # Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `81/98` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `81/110` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -43,4 +43,5 @@ $$
 - [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](26e-discrete-fresnel-gauss-sums-and-parseval.md)
 - [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
 - [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
+- [Постоянный разностный вронскиан химической связи на Z/512Z](chemical-bond-wronskian.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -1,7 +1,7 @@
 # Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -51,5 +51,8 @@ $$
 ## Dependents
 
 - [Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
+- [Постоянный разностный вронскиан химической связи на Z/512Z](chemical-bond-wronskian.md)
+- [Билинейные операторы многочастичного окружения и инвариантность масштаба](multibody-holonomy-bilinear-operators.md)
+- [Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512](woodward-hoffmann-huckel-selectivity.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

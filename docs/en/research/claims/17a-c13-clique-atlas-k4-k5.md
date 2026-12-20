@@ -1,7 +1,7 @@
 # Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `40/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -55,5 +55,6 @@
 - [Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](23d-bbn-helium-and-recombination.md)
 - [Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга](24c-chromatin-nucleosome-147-and-capsids.md)
 - [Аллометрическая лестница (k - 1)/k для режимов метаболизма](24d-allometry-scaling-ladder.md)
+- [Ковалентные радиусы первых трёх периодов и кратных связей](covalent-radii-periods-1-to-3.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

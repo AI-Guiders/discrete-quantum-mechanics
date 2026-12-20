@@ -1,7 +1,7 @@
 # Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `60/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `60/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 

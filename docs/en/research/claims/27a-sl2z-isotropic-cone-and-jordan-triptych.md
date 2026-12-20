@@ -1,7 +1,7 @@
 # Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `88/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `88/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 

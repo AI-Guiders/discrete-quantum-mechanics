@@ -1,7 +1,7 @@
 # Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/98` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/110` · **Language:** `ru-RU`
 
 ## Prerequisites
 
