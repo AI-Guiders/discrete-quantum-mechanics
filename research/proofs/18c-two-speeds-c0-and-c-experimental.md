@@ -6,10 +6,11 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-00, ce-m-01, two-speeds, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: ExperimentalProof
-kind: Experimental
+osn_kind: ComputationalProof
+kind: Computational
 proves: "claims/18c-two-speeds-c0-and-c.md"
 file: "docs/ru/making-of/vol1-construction/ch14.md"
+run_parameters: "suites: Kappa_bottom_up, t_macro; B_N (N >= 1)"
 falsification: "Обнаружение сверхсветовой групповой сигнализации v > c в макронаблюдаемых сорта T после осреднения B_N либо отклонение c_0 / c от sqrt(2) при сшивке с СИ."
 language: ru-RU
 generated:

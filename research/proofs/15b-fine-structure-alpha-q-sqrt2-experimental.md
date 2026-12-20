@@ -6,9 +6,12 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-02, alpha, codata, dqm]
 domain: electrodynamics
 sort: M
-osn_kind: ExperimentalProof
-kind: Experimental
+osn_kind: EmpiricalProof
+kind: Empirical
 proves: "claims/15b-fine-structure-alpha-q-sqrt2.md"
+study_design: "metrology_benchmark"
+dataset: "CODATA-2022 (alpha_fs^-1 = 137.035999177(21))"
+uncertainty: "+7.2e-11 (0.47 sigma)"
 file: "docs/ru/making-of/vol1-construction/ch14.md"
 falsification: "Экспериментальное расхождение alpha_fs^-1 с 137.03599918685..., необъяснимое в Q(sqrt(2)) без свободных параметров (отклонение относительно CODATA-2022 составляет +7.2e-11)."
 language: ru-RU

@@ -6,10 +6,13 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-05, cqm, born-rule, tunneling, dqm]
 domain: model-theory
 sort: M->T
-osn_kind: ExperimentalProof
-kind: Experimental
+osn_kind: ComputationalProof
+kind: Computational
 proves: "claims/25a-cqm-applicability-hoare-triple.md"
+plan: "plans/ce-m-05-cqm-boundaries-plan.md"
 file: "docs/ru/making-of/vol1-construction/ch14.md"
+seed: "VACUUM_BOIL"
+run_parameters: "|Phi| in [0..256], rho_q <= 4096, u in [0.01..100]"
 falsification: "Сохранение линейного правила Борна |Psi|^2 без порога отсечки A_0 и без верхнего насыщения при rho_q -> 4096, либо сохранение корневого закона ВКБ sqrt(2u) при u >> 1."
 language: ru-RU
 generated:

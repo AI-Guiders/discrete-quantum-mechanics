@@ -21,11 +21,15 @@
     \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2|\triangle|}{d} = \frac{16}{3} \approx 5{,}333.
     $$
 
-## Доказательство (`Experimental`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
+## Доказательство (`Empirical`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
 
 *Критерий фальсификации:* Прямое экспериментальное обнаружение калибровочно-стерильной частицы тёмной материи (mu > 1, delta K_xy = 0), либо выход космологических данных за пределы Omega_halo / Omega_b = 16/3 и eta_B = (45/208) alpha_fs^4.
+
+*Дизайн (DoE):* `observational_cosmology_and_direct_detection`
+
+*Погрешность / мера согласия:* 0.52 sigma (halo), null excess in direct detectors
 
 Модель предсказывает строгое отсутствие калибровочно-стерильных частиц тёмной материи ($N_{\mathrm{DM\text{-}particles}} \equiv 0$) во всех прямых детекторах и воспроизводит по данным Planck 2018 отношение гало к барионам $\Omega_{\mathrm{halo}}/\Omega_b = 16/3 \approx 5{,}333$ (набл.: $5{,}364 \pm 0{,}06$).
 

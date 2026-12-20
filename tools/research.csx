@@ -33,6 +33,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
+        "plan", "verifies", "study_design", "equipment", "uncertainty", "dataset", "seed", "run_parameters",
         "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "states", "solves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
     });
 
@@ -47,6 +48,7 @@ var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
     ["problems"] = "Problems",
     ["statements"] = "Statements",
     ["solutions"] = "Solutions",
+    ["plans"] = "Experiment Plans",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
 };
@@ -398,6 +400,18 @@ static void RenderConceptPage(
         lines.Add($"    - **Решает:** [{solvesDoc.Frontmatter!.Title}]({RelLink(rel, solvesRef)})");
     }
 
+    var verifiesRef = GetExt(doc, "verifies");
+    if (!string.IsNullOrWhiteSpace(verifiesRef) && docs.TryGetValue(verifiesRef, out var verifiesDoc))
+    {
+        lines.Add($"    - **Проверяет:** [{verifiesDoc.Frontmatter!.Title}]({RelLink(rel, verifiesRef)})");
+    }
+
+    var planRef = GetExt(doc, "plan");
+    if (!string.IsNullOrWhiteSpace(planRef) && docs.TryGetValue(planRef, out var planDoc))
+    {
+        lines.Add($"    - **План эксперимента:** [{planDoc.Frontmatter!.Title}]({RelLink(rel, planRef)})");
+    }
+
     var proofKind = GetExt(doc, "kind");
     if (!string.IsNullOrWhiteSpace(proofKind))
     {
@@ -447,6 +461,42 @@ static void RenderConceptPage(
     if (!string.IsNullOrWhiteSpace(falsification))
     {
         lines.Add($"    - **Критерий фальсификации:** {falsification}");
+    }
+
+    var studyDesign = GetExt(doc, "study_design");
+    if (!string.IsNullOrWhiteSpace(studyDesign))
+    {
+        lines.Add($"    - **Дизайн (DoE):** `{studyDesign}`");
+    }
+
+    var equipment = GetExt(doc, "equipment");
+    if (!string.IsNullOrWhiteSpace(equipment))
+    {
+        lines.Add($"    - **Оборудование:** {equipment}");
+    }
+
+    var uncertainty = GetExt(doc, "uncertainty");
+    if (!string.IsNullOrWhiteSpace(uncertainty))
+    {
+        lines.Add($"    - **Погрешность / мера согласия:** {uncertainty}");
+    }
+
+    var dataset = GetExt(doc, "dataset");
+    if (!string.IsNullOrWhiteSpace(dataset))
+    {
+        lines.Add($"    - **Набор данных:** `{dataset}`");
+    }
+
+    var seed = GetExt(doc, "seed");
+    if (!string.IsNullOrWhiteSpace(seed))
+    {
+        lines.Add($"    - **Сид / старт:** `{seed}`");
+    }
+
+    var expParams = GetExt(doc, "run_parameters");
+    if (!string.IsNullOrWhiteSpace(expParams))
+    {
+        lines.Add($"    - **Параметры прогона:** `{expParams}`");
     }
 
     var entityRef = GetExt(doc, "entity");
@@ -533,8 +583,10 @@ static void RenderConceptPage(
     var attachedItems = docs
         .Where(kv => string.Equals(GetExt(kv.Value, "proves"), rel, StringComparison.Ordinal)
                   || string.Equals(GetExt(kv.Value, "states"), rel, StringComparison.Ordinal)
-                  || string.Equals(GetExt(kv.Value, "solves"), rel, StringComparison.Ordinal))
-        .OrderBy(kv => !string.IsNullOrWhiteSpace(GetExt(kv.Value, "states")) ? 0 : 1)
+                  || string.Equals(GetExt(kv.Value, "solves"), rel, StringComparison.Ordinal)
+                  || string.Equals(GetExt(kv.Value, "verifies"), rel, StringComparison.Ordinal)
+                  || string.Equals(GetExt(kv.Value, "plan"), rel, StringComparison.Ordinal))
+        .OrderBy(kv => !string.IsNullOrWhiteSpace(GetExt(kv.Value, "states")) ? 0 : (!string.IsNullOrWhiteSpace(GetExt(kv.Value, "verifies")) ? 0 : 1))
         .ThenBy(kv => kv.Key, StringComparer.Ordinal)
         .ToArray();
     if (attachedItems.Length > 0)
@@ -543,8 +595,9 @@ static void RenderConceptPage(
         {
             var isState = !string.IsNullOrWhiteSpace(GetExt(pDoc, "states"));
             var isSol = !string.IsNullOrWhiteSpace(GetExt(pDoc, "solves"));
-            var pk = GetExt(pDoc, "kind") ?? (isState ? "Statement" : (isSol ? "Solution" : "Proof"));
-            var headingVerb = isState ? "Постановка" : (isSol ? "Решение" : "Доказательство");
+            var isPlan = !string.IsNullOrWhiteSpace(GetExt(pDoc, "verifies"));
+            var pk = GetExt(pDoc, "kind") ?? (isState ? "Statement" : (isSol ? "Solution" : (isPlan ? "ExperimentPlan" : "Proof")));
+            var headingVerb = isState ? "Постановка" : (isSol ? "Решение" : (isPlan ? "План эксперимента" : "Доказательство"));
             var pTitle = pDoc.Frontmatter?.Title ?? pRel;
             lines.Add($"## {headingVerb} (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
             lines.Add("");
@@ -587,6 +640,34 @@ static void RenderConceptPage(
             if (!string.IsNullOrWhiteSpace(pFals))
             {
                 lines.Add($"*Критерий фальсификации:* {pFals}");
+                lines.Add("");
+            }
+            var pPlan = GetExt(pDoc, "plan");
+            if (!string.IsNullOrWhiteSpace(pPlan) && docs.TryGetValue(pPlan, out var pPlanDoc))
+            {
+                lines.Add($"*План эксперимента:* [{pPlanDoc.Frontmatter!.Title}]({RelLink(rel, pPlan)})");
+                lines.Add("");
+            }
+            var pDesign = GetExt(pDoc, "study_design");
+            if (!string.IsNullOrWhiteSpace(pDesign))
+            {
+                lines.Add($"*Дизайн (DoE):* `{pDesign}`");
+                lines.Add("");
+            }
+            var pUncertainty = GetExt(pDoc, "uncertainty");
+            if (!string.IsNullOrWhiteSpace(pUncertainty))
+            {
+                lines.Add($"*Погрешность / мера согласия:* {pUncertainty}");
+                lines.Add("");
+            }
+            var pSeed = GetExt(pDoc, "seed");
+            var pParams = GetExt(pDoc, "run_parameters");
+            if (!string.IsNullOrWhiteSpace(pSeed) || !string.IsNullOrWhiteSpace(pParams))
+            {
+                var parts = new List<string>();
+                if (!string.IsNullOrWhiteSpace(pSeed)) parts.Add($"сид `{pSeed}`");
+                if (!string.IsNullOrWhiteSpace(pParams)) parts.Add($"параметры `{pParams}`");
+                lines.Add($"*Параметры:* {string.Join(" · ", parts)}");
                 lines.Add("");
             }
             lines.Add(StripLeadingH1(bodies[pRel]));
@@ -771,6 +852,20 @@ static void WritePortalIndex(
             var sig = GetExt(doc, "signature");
             var sigStr = string.IsNullOrWhiteSpace(sig) ? "" : $" (`{sig}`)";
             lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({o}){sigStr}");
+        }
+    }
+
+    var planFiles = docs.Keys.Where(k => k.StartsWith("plans/", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal).ToArray();
+    if (planFiles.Length > 0)
+    {
+        lines.Add("");
+        lines.Add(langCode == "en" ? "## Experiment Plans (`ExperimentPlan`)" : "## Планы экспериментов (`ExperimentPlan`)");
+        lines.Add("");
+        foreach (var p in planFiles)
+        {
+            var doc = docs[p];
+            var dom = GetExt(doc, "domain") ?? "general";
+            lines.Add($"- `{dom}` — [{doc.Frontmatter!.Title}]({p})");
         }
     }
 

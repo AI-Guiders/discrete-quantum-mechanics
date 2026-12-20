@@ -6,10 +6,11 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-04, quantization, deadband-41, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: ExperimentalProof
-kind: Experimental
+osn_kind: ComputationalProof
+kind: Computational
 proves: "claims/16a-floor0-energy-ladder-ne.md"
 file: "docs/ru/making-of/vol1-construction/ch14.md"
+run_parameters: "suite: Excitations_full_quantization; |Phi| in [0..256]"
 falsification: "Обнаружение на затворе дискретности устойчивого возбуждения с дробным квантом энергии 0 < n_E < 1 или ненулевого диссипативного сдвига при |Phi| <= 40 тиках."
 language: ru-RU
 generated:

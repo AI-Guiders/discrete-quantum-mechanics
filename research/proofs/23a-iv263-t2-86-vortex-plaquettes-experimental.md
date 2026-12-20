@@ -6,10 +6,13 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-c-01, ce-c-04, iv263, cosmology, dqm]
 domain: cosmology
 sort: M
-osn_kind: ExperimentalProof
-kind: Experimental
+osn_kind: ComputationalProof
+kind: Computational
 proves: "claims/23a-iv263-t2-86-vortex-plaquettes.md"
+plan: "plans/ce-c-01-iv263-3d-plan.md"
 file: "docs/ru/making-of/vol3-cosmology/ch06.md"
+seed: "IV(3) = 263 (control IV = 7)"
+run_parameters: "grid in {36^3, 48^3, 54^3, 60^3}, center_class=11, t in [0..512]"
 falsification: "Рождение ненулевого топологического заряда b = 1 из однородного сдвига без стыка K_3, необращение знака sum n при инверсии хиральности 263 -> 7, либо разрушение горлышка tau_neck = 256 на кубах 36^3..60^3."
 language: ru-RU
 generated:
