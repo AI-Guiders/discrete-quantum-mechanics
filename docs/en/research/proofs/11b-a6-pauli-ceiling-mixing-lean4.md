@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Теорема:** `a6_gate_pauli_ceiling_256`
 
-В `lean/MtCarrier/WorldTrajectory.lean` теорема `a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41` формально устанавливает потолок Паули $\Phi_{\mathrm{Pauli}}(3) = 256$ на затворе фазового кольца.
+

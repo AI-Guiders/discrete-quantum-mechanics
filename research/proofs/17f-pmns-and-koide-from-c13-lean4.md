@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:20:00Z"
 ---
-
-Формальная проверка рациональных дробей `pmnsSinSq12RatOp` (`4/13`), `pmnsSinSq23RatOp` (`7/13`), `pmnsSinSq13RatOp` (`1/46`) и `koideInvariantRatOp` (`2/3`).

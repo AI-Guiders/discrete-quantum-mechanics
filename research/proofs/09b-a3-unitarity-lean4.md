@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T02:00:00Z"
 ---
-
-В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a3_a4_from_single_9bit_catalan_word_action` формально доказывает сохранение квадратичной нормы $\mu_0'^2 + \mu_1'^2 = \mu_0^2 + \mu_1^2$ при действии $9$-битного слова $\Phi \in \mathbb{Z}_{512}$.

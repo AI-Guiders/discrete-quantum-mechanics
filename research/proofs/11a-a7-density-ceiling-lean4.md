@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T02:40:00Z"
 ---
-
-В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a7_quarter_disk_step_invariant` формально доказывает инвариантность ограничения четверть-диска $\mu_0^2 + \mu_1^2 \le K_P^2 = 4096$ на каждом шаге эволюции.

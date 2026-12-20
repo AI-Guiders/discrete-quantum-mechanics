@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
     - **Теорема:** `cuboctahedron_second_moment_isotropy_tensor`
 
-Формальная верификация изотропии тензора второго момента кубооктаэдра $O_2(d)$ по `CatalanLaw`.
+

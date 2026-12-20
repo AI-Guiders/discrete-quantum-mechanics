@@ -17,7 +17,7 @@
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `pauli_predicate_time_invariant`
 
-Формальная верификация инвариантности фермионного предиката Паули вдоль траекторий эволюции (без аксиомы выбора и `sorry`).
+
 
 ## Доказательство (`Text`): [Текстовое доказательство стационарности запрета Паули A16](../proofs/11e-a16-pauli-exclusion-text.md)
 

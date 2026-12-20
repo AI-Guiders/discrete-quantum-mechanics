@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T03:15:00Z"
 ---
-
-Формальная верификация тождества $(d_1 A)_f = 512\,n_f$ и дискретного закона Гаусса $\operatorname{div}_{\mathrm{cube}} n_f = 0$ в целых числах (без вещественных чисел и `sorry`).

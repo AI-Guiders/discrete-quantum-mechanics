@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
     - **Теорема:** `c13_electron_rotor_partition_1_1_4_7`
 
-Формальная проверка тождества `muVac d + electronRotorSelfLayerOp d + electronRotorSameLayerOp d + electronRotorOutLayerOp d = nPhi d` (`1 + 1 + 4 + 7 = 13`).
+

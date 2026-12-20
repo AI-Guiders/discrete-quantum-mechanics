@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:00:00Z"
 ---
-
-Формальная верификация тождества $\hat M(3) = 1 + 12 \times 8 = 97 = 4^2 + 9^2$ по закону `CatalanLaw`.

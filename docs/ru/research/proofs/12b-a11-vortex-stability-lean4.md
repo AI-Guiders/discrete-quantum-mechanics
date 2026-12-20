@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
     - **Теорема:** `shared_edge_charge_conservation`
 
-Формальная верификация точного сохранения суммарного заряда $\Delta n_{f_+} + \Delta n_{f_-} = 0$ при перебросе общего ребра $e = f_+ \cap f_-$.
+

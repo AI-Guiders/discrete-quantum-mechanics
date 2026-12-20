@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Теорема:** `mHat_d3_gaussian_factorization`
 
-Формальная верификация тождества $\hat M(3) = 1 + 12 \times 8 = 97 = 4^2 + 9^2$ по закону `CatalanLaw`.
+

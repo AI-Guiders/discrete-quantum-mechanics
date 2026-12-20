@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T03:30:00Z"
 ---
-
-Формальная верификация дискретного закона Фарадея $\Delta_t B_f + (d_1 E)_f \equiv 0$ в целых числах.

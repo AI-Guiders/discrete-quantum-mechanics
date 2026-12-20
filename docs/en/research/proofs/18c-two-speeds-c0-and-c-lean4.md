@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/UnifiedOperators.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/UnifiedOperators.lean)
     - **Теорема:** `quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound`
 
-Формальная верификация операторного тождества `c0OverCSqOp(d) = d - 1` (`c_0^2 / c^2 = 2` при $d = 3$) и запрета сверхсветовой сигнализации (*no-signaling*) по `CatalanLaw`.
+

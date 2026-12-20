@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:30:00Z"
 ---
-
-Формальная верификация операторного тождества `c0OverCSqOp(d) = d - 1` (`c_0^2 / c^2 = 2` при $d = 3$) и запрета сверхсветовой сигнализации (*no-signaling*) по `CatalanLaw`.

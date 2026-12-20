@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean)
     - **Теорема:** `l1_face_identity_int`
 
-Формальная верификация тождества `|projC d a| + |projS d a| = qSquare d` для всех `a : Int` по `CatalanLaw`.
+

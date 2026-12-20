@@ -18,7 +18,7 @@
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_all_512, pythagorean_rotator_identity_all_512`
 
-Исчерпывающая формальная проверка $\ell_1$-тождества и пифагорова ротатора на всех $512$ позициях кольца $\mathbb{Z}_{512}$.
+
 
 ## Доказательство (`Text`): [Вывод тождеств квадратной грани C(A), S(A) и пифагорова ротатора](../proofs/12c-a9-discrete-cauchy-riemann-text.md)
 

@@ -17,8 +17,7 @@
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `a14_u1_global_phase_shift_invariance`
 
-- `a14_u1_global_phase_shift_invariance` (`lean/MtCarrier/WorldTrajectory.lean`) — строгая инвариантность разностей фаз при глобальном сдвиге $\varphi \mapsto \varphi + c$.
-- `projC_even_projS_odd_interior` (`lean/MtCarrier/FaceAlgebra.lean`) — чётность $C(-a) = C(a)$ и нечётность $S(-a) = -S(a)$ на квадратной грани.
+
 
 ## Доказательство (`Text`): [Текстовое доказательство U(1)-инвариантности и C/P/T-симметрии A14](../proofs/11d-a14-u1-cpt-symmetry-text.md)
 

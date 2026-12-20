@@ -16,7 +16,7 @@
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `cuboctahedron_second_moment_isotropy_tensor`
 
-Формальная верификация изотропии тензора второго момента кубооктаэдра $O_2(d)$ по `CatalanLaw`.
+
 
 ## Доказательство (`Text`): [Текстовое доказательство макроизотропии дискретного лапласиана A12](../proofs/12d-a12-macro-isotropy-text.md)
 

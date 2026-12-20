@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T02:00:00Z"
 ---
-
-В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a5_vacuum_floor_from_ring_visibility_and_iv263` формально доказывает эквивалентность невырожденности кольца на квадратной грани и условия $\mu \ge 1$ по закону `CatalanLaw`.

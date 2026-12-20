@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Теорема:** `gravity_denominator_strictly_positive_floor_8192`
 
-Формальная верификация строгой положительности знаменателя $D(y, t) \ge 8\,192 > 0$ для всех узлов и тактов эволюции.
+

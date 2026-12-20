@@ -22,7 +22,7 @@ $$
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `pmns_and_koide_ratios`
 
-Формальная проверка рациональных дробей `pmnsSinSq12RatOp` (`4/13`), `pmnsSinSq23RatOp` (`7/13`), `pmnsSinSq13RatOp` (`1/46`) и `koideInvariantRatOp` (`2/3`).
+
 
 ## Доказательство (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
 

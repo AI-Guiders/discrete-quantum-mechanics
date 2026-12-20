@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T06:50:00Z"
 ---
-
-Формальная верификация тождества `|projC d a| + |projS d a| = qSquare d` для всех `a : Int` по `CatalanLaw`.

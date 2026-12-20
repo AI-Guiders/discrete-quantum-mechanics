@@ -25,7 +25,7 @@ $$
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `alpha_fs_exact_z_sqrt2_canonical_form_and_floor_137`
 
-Формальная верификация рационализации $\alpha_{\mathrm{fs}}^{-1} \in \mathbb{Q}(\sqrt{2})$ и строгих неравенств $137 < \alpha_{\mathrm{fs}}^{-1} < 138$ для произвольного $d$ по `CatalanLaw`.
+
 
 ## Доказательство (`Text`): [Вывод аргументов, сведение к задаче в Q(sqrt(2)) и статус анзаца alpha_fs](../proofs/15b-fine-structure-alpha-q-sqrt2-text.md)
 

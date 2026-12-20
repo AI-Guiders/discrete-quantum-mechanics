@@ -8,5 +8,4 @@
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Теорема:** `cuboctahedron_unique_isotropic_shell_d3`
 
-- `cuboctahedron_unique_isotropic_shell_d3` (`lean/MtCarrier/Spec.lean`) — исчерпывающая проверка всех $7$ непустых объединений орбит $(b_1, b_2, b_3)$ окрестности Мура, доказывающая единственность оболочки `O_2(3)` ($z = 12$) при условии изотропии и делимости бюджета фазы.
-- `cuboctahedron_second_moment_isotropy_tensor` (`lean/MtCarrier/ContinuumPhysics.lean`) — формальное доказательство скалярной изотропии тензора второго момента на `O_2(d)` по `CatalanLaw`.
+

@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
     - **Теорема:** `pmns_and_koide_ratios`
 
-Формальная проверка рациональных дробей `pmnsSinSq12RatOp` (`4/13`), `pmnsSinSq23RatOp` (`7/13`), `pmnsSinSq13RatOp` (`1/46`) и `koideInvariantRatOp` (`2/3`).
+

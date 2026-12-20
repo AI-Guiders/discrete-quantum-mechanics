@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean)
     - **Теорема:** `weak_decay_open_channels_and_gA`
 
-Формальная проверка целых и рациональных знаменателей `muonOpenDecayChannelsOp` (`5988`) и `neutronAxialCouplingRatOp` (`199/156`).
+

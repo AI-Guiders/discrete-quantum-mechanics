@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T01:30:00Z"
 ---
-
-В `lean/MtCarrier/Spec.lean` теорема `a15_iv263_unique_9bit_catalan_seed_decomposition` исчерпывающим перебором всех $9$-битных слов доказывает единственность разложения `IV(3) = 263 = 256 + 7`, согласованного с `N_phi(3) = 13` и `muVac = 1`.

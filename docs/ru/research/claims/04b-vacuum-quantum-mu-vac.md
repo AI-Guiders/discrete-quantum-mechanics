@@ -16,7 +16,7 @@
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants, star_boolean_density_lock_iff_d3`
 
-В `lean/MtCarrier/Spec.lean` теоремы `canonical_d3_constants` и `star_boolean_density_lock_iff_d3` фиксируют минимальный вакуумный квант `muVac d = 1` в ядре регистра при $d = 3$.
+
 
 ## Доказательство (`Text`): [Текстовое доказательство вакуумного кванта mu_vac = 1](../proofs/04b-vacuum-quantum-mu-vac-text.md)
 

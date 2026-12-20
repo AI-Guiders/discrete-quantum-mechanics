@@ -21,13 +21,13 @@ $$
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `gravity_denominator_strictly_positive_floor_8192`
 
-Формальная верификация строгой положительности знаменателя $D(y, t) \ge 8\,192 > 0$ для всех узлов и тактов эволюции.
+
 
 ## Доказательство (`Machine`): [Машинное доказательство коммутативности B_N (HolonomyMaxwell.lean)](../proofs/14-measurement-commutativity-bn-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact`
 
-Формальная верификация точной перестановочности конечной свёртки $\mathcal{B}_N$ с законами Гаусса, Фарадея и квантованием потока.
+
 
 ## Доказательство (`Text`): [Текстовое доказательство коммутативности макроизмерения B_N](../proofs/14-measurement-commutativity-bn-text.md)
 

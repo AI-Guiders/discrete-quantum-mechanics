@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:20:00Z"
 ---
-
-Формальная проверка тождества `muVac d + electronRotorSelfLayerOp d + electronRotorSameLayerOp d + electronRotorOutLayerOp d = nPhi d` (`1 + 1 + 4 + 7 = 13`).

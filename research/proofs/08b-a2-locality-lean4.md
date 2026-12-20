@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T01:30:00Z"
 ---
-
-В `lean/MtCarrier/Spec.lean` теорема `fcc_cuboctahedron_centrosymmetric_and_planar_incidence` формально доказывает центральную инвариантность `-O_2(3) = O_2(3)` (разбиение на $6$ коллинеарных пар $\pm e$) и инцидентность рёбер граням кубооктаэдра.

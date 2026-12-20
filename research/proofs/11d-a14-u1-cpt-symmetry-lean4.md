@@ -17,6 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T02:40:00Z"
 ---
-
-- `a14_u1_global_phase_shift_invariance` (`lean/MtCarrier/WorldTrajectory.lean`) — строгая инвариантность разностей фаз при глобальном сдвиге $\varphi \mapsto \varphi + c$.
-- `projC_even_projS_odd_interior` (`lean/MtCarrier/FaceAlgebra.lean`) — чётность $C(-a) = C(a)$ и нечётность $S(-a) = -S(a)$ на квадратной грани.

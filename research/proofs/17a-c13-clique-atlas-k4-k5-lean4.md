@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:15:00Z"
 ---
-
-Генеративная проверка кликового комплекса $\mathcal{C}_{13}$ по `CatalanLaw`: `countOrderedSurface4CliquesOp = 0`, $(K_1, K_2, K_3, K_4) = (13, 36, 32, 8)$ и $\chi = 1$.

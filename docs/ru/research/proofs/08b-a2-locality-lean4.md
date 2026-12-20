@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
     - **Теорема:** `fcc_cuboctahedron_centrosymmetric_and_planar_incidence`
 
-В `lean/MtCarrier/Spec.lean` теорема `fcc_cuboctahedron_centrosymmetric_and_planar_incidence` формально доказывает центральную инвариантность `-O_2(3) = O_2(3)` (разбиение на $6$ коллинеарных пар $\pm e$) и инцидентность рёбер граням кубооктаэдра.
+

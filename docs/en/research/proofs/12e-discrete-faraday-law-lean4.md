@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)
     - **Теорема:** `instrument_convolution_faraday_law_exact`
 
-Формальная верификация дискретного закона Фарадея $\Delta_t B_f + (d_1 E)_f \equiv 0$ в целых числах.
+

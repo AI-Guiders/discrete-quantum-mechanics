@@ -8,4 +8,4 @@
     - **Файл:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Теорема:** `a7_quarter_disk_step_invariant`
 
-В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a7_quarter_disk_step_invariant` формально доказывает инвариантность ограничения четверть-диска $\mu_0^2 + \mu_1^2 \le K_P^2 = 4096$ на каждом шаге эволюции.
+

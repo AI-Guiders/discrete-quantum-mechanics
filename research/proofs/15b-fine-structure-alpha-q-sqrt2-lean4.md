@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:00:00Z"
 ---
-
-Формальная верификация рационализации $\alpha_{\mathrm{fs}}^{-1} \in \mathbb{Q}(\sqrt{2})$ и строгих неравенств $137 < \alpha_{\mathrm{fs}}^{-1} < 138$ для произвольного $d$ по `CatalanLaw`.

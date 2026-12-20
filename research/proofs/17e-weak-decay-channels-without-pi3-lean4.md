@@ -17,5 +17,3 @@ generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T04:20:00Z"
 ---
-
-Формальная проверка целых и рациональных знаменателей `muonOpenDecayChannelsOp` (`5988`) и `neutronAxialCouplingRatOp` (`199/156`).

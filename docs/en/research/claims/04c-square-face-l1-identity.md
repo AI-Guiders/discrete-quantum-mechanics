@@ -25,7 +25,7 @@ $$
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_int`
 
-Формальная верификация тождества `|projC d a| + |projS d a| = qSquare d` для всех `a : Int` по `CatalanLaw`.
+
 
 ## Доказательство (`Text`): [Поквадрантный вывод |C(A)| + |S(A)| = 128 на Z_512](../proofs/04c-square-face-l1-identity-text.md)
 
