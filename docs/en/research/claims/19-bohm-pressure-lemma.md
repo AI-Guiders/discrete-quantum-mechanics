@@ -48,6 +48,7 @@ $$
 ## Следствия (где используется)
 
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
+- [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

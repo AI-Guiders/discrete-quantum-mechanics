@@ -86,6 +86,8 @@
 - [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
 - [24c. Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга](../claims/24c-chromatin-nucleosome-147-and-capsids.md)
 - [24d. Аллометрическая лестница (k - 1)/k для режимов метаболизма](../claims/24d-allometry-scaling-ladder.md)
+- [25a. Границы применимости непрерывной квантовой механики (CQM)](../claims/25a-cqm-applicability-hoare-triple.md)
+- [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](../claims/25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [Окно ветвления сплайсинга интронов 12..42](../claims/splicing-branch-window-12-42.md)
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 

@@ -45,6 +45,7 @@
 ## Следствия (где используется)
 
 - [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)
+- [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

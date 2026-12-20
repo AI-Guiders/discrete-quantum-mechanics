@@ -88,6 +88,8 @@ depends_on:
   - claims/24b-tetrapyrrole-biometal-selection.md
   - claims/24c-chromatin-nucleosome-147-and-capsids.md
   - claims/24d-allometry-scaling-ladder.md
+  - claims/25a-cqm-applicability-hoare-triple.md
+  - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU
