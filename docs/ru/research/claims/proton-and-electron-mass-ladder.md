@@ -1,7 +1,7 @@
 # Ступени масс протона и электрона и инфракрасная кулоновская лестница
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `138/161` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `139/163` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -36,6 +36,7 @@ $$
 ## Следствия
 
 - [Безразмерная иерархия гравитации alpha_G через alpha_fs^20](gravitational-coupling-hierarchy-alpha-g.md)
+- [Лестница масс шести ароматов кварков (u, d, s, c, b, t)](quark-mass-ladder-six-flavors.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

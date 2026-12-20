@@ -1,7 +1,7 @@
 # Бездиссипативный коридор Гука ниже порога 41
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/161` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `108/163` · **Language:** `ru-RU`
 
 ## Prerequisites
 

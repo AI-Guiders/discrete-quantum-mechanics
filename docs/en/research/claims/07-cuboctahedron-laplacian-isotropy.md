@@ -1,7 +1,7 @@
 # Изотропия второго момента и сцепление четвёртого момента на O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/161` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/163` · **Language:** `ru-RU`
     - **Wikidata / References:** [дискретный оператор Лапласа (`Q451881`)](https://www.wikidata.org/wiki/Q451881)
 
 ## Prerequisites

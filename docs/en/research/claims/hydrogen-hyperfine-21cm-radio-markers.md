@@ -1,7 +1,7 @@
 # Сверхтонкая линия водорода 21 см, реликтовый квант и лунные радиореперы
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Prediction`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `110/161` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `111/163` · **Language:** `ru-RU`
 
 ## Prerequisites
 

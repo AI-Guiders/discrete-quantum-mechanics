@@ -1,7 +1,7 @@
 # Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `65/161` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `65/163` · **Language:** `ru-RU`
 
 ## Prerequisites
 

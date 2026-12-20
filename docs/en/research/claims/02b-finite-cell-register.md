@@ -1,7 +1,7 @@
 # Неделимость ячейки и конечность локального регистра Z_{2^m}
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `3/161` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `3/163` · **Language:** `ru-RU`
 
 ## Prerequisites
 
