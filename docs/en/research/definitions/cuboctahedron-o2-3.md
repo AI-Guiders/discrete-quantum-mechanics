@@ -48,6 +48,7 @@ $$
 - [Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](../claims/22a-periodic-shells-and-noble-gases.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](../claims/node-screening-zeff-and-ionization.md)
+- [Гранецентрированная кубическая решётка Lambda_FCC](fcc-lattice.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Световой конус (сорт M)](light-cone-m.md)

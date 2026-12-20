@@ -9,6 +9,7 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - definitions/cuboctahedron-o2-3.md
+  - definitions/fcc-lattice.md
   - claims/15b-fine-structure-alpha-q-sqrt2.md
 language: ru-RU
 generated:

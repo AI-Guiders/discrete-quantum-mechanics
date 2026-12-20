@@ -6,6 +6,7 @@
 ## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
+- [Гранецентрированная кубическая решётка Lambda_FCC](../definitions/fcc-lattice.md)
 - [Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
 
 На координационных сферах $S_k$ ГЦК-решётки ($N_{\mathrm{shell}}(0) = 1$, $N_{\mathrm{shell}}(k) = 10k^2 + 2$ при $k \ge 1$) с числом межсферных рёбер $E(k-1 \leftrightarrow k) = 12(3k^2 - 3k + 1)$:

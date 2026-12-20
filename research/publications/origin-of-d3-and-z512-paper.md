@@ -32,6 +32,7 @@ sections:
       - claims/04b-vacuum-quantum-mu-vac.md
       - claims/04c-square-face-l1-identity.md
       - definitions/cuboctahedron-o2-3.md
+      - definitions/fcc-lattice.md
       - claims/05-nearest-edge-step.md
       - claims/06-cuboctahedron-so3-dimension.md
       - claims/07-cuboctahedron-laplacian-isotropy.md

@@ -367,6 +367,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 
 - `quantum-dynamics` — [Бинарная занятость ячейки b(x) ∈ {0, 1}](definitions/binary-occupancy.md)
 - `lattice-geometry` — [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](definitions/cuboctahedron-o2-3.md)
+- `lattice-geometry` — [Гранецентрированная кубическая решётка Lambda_FCC](definitions/fcc-lattice.md)
 - `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт M)](definitions/fine-structure-constant-m.md)
 - `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт T)](definitions/fine-structure-constant-t.md)
 - `electrodynamics` — [Калибровочная связность (сорт M)](definitions/gauge-connection-m.md)

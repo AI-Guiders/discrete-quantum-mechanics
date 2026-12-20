@@ -18,6 +18,7 @@ sections:
     intro: "Инварианты кубооктаэдра O_2(3) и конечность дискретной функции Грина G_FCC(0) задают подоболочки (s, p, d, f), длины периодов таблицы Менделеева, благородные газы и самосопряжённый оператор Дирака."
     include_proofs: true
     nodes:
+      - definitions/fcc-lattice.md
       - claims/22a-periodic-shells-and-noble-gases.md
       - claims/fcc-dirac-green-function.md
       - claims/madelung-periods-and-eighth-period-thresholds.md
