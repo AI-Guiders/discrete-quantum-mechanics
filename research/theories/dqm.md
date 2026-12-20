@@ -91,9 +91,11 @@ depends_on:
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
   - claims/26a-constant-wronskian-and-newton-leibniz.md
   - claims/26b-weierstrass-circle-and-division-free-fields.md
-  - claims/26c-quotient-derivative-tower-and-simpson-derham.md
+  - claims/26c-quotient-derivative-tower.md
   - claims/26d-integer-polar-bijection-and-hyperbolic-inversion.md
   - claims/26e-discrete-fresnel-gauss-sums-and-parseval.md
+  - claims/26f-simpson-cubature-on-o2d.md
+  - claims/26g-de-rham-cohomology-and-nilpotent-inversion.md
   - claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md
   - claims/27b-pade-tower-monoid-and-hadamard-diagonalization.md
   - claims/27c-root-free-cubic-pade-and-adjacent-escape.md

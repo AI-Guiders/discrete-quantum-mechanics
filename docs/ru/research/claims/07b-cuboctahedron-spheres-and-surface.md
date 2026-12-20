@@ -1,7 +1,7 @@
 # 07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/96` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -50,7 +50,8 @@
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
 - [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
 - [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
-- [26c. Башня производных частного C^infty, кубатура Симпсона на O_2(d) и комплекс де Рама](26c-quotient-derivative-tower-and-simpson-derham.md)
+- [26f. Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](26f-simpson-cubature-on-o2d.md)
+- [26g. Матричный комплекс когомологий де Рама и обращение нильпотентных матриц](26g-de-rham-cohomology-and-nilpotent-inversion.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

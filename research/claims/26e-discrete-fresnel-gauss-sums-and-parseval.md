@@ -9,7 +9,8 @@ sort: M
 osn_kind: Theorem
 depends_on:
   - claims/26a-constant-wronskian-and-newton-leibniz.md
-  - claims/26c-quotient-derivative-tower-and-simpson-derham.md
+  - claims/26c-quotient-derivative-tower.md
+  - claims/26f-simpson-cubature-on-o2d.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

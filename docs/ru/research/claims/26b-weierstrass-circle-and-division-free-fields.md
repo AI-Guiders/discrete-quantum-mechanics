@@ -1,7 +1,7 @@
 # 26b. Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `82/96` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `82/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -44,7 +44,7 @@ $$
 
 ## Следствия (где используется)
 
-- [26c. Башня производных частного C^infty, кубатура Симпсона на O_2(d) и комплекс де Рама](26c-quotient-derivative-tower-and-simpson-derham.md)
+- [26c. Рекуррентная башня производных частного C^infty без полюсов](26c-quotient-derivative-tower.md)
 - [26d. Целочисленная биекция полярных координат и обращение гиперболических функций](26d-integer-polar-bijection-and-hyperbolic-inversion.md)
 - [29c. Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](29c-constructive-reals-stern-brocot-and-malcev.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
