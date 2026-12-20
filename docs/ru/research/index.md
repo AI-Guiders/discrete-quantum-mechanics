@@ -91,7 +91,7 @@
 - `Machine` — [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md)
 - `Machine` — [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md)
 - `Text` — [Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3](proofs/03-catalan-equation-text.md)
-- `Machine` — [Формальное доказательство канонических констант Z_512 в Lean 4 (Spec.lean)](proofs/04a-z512-phase-ring-lean4.md)
+- `Machine` — [Формальное доказательство канонических констант Z_512 в Lean 4](proofs/04a-z512-phase-ring-lean4.md)
 - `Text` — [Текстовое доказательство разрядности Z_512 и трёх разложений](proofs/04a-z512-phase-ring-text.md)
 - `Machine` — [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](proofs/04b-vacuum-quantum-mu-vac-lean4.md)
 - `Text` — [Текстовое доказательство вакуумного кванта mu_vac = 1](proofs/04b-vacuum-quantum-mu-vac-text.md)

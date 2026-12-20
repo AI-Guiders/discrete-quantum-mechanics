@@ -12,19 +12,11 @@
 
 При $d = 3$ однооборотный локальный регистр ячейки имеет разрядность $m = d^2 = 9$ бит, то есть образует кольцо вычетов $\mathbb{Z}_{512}$, в котором все $9$ бит задействованы в динамике (без неиспользуемых разрядов).
 
-## Доказательство (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4 (Spec.lean)](../proofs/04a-z512-phase-ring-lean4.md)
+## Доказательство (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4](../proofs/04a-z512-phase-ring-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants`
 
-В `Spec.lean` (строки 237–250) теорема `canonical_d3_constants (d : Nat)` доказывает для произвольного `d : Nat` эквивалентность `CatalanLaw` с системой операторных тождеств:
 
-- `modBits d = d * d`
-- `nRing d = dInSquare * qSquare d`
-- `nRing d = 2 * phiPauli d`
-- `2 ^ (nNeighbors d) = (kP d) ^ 2`
-- `epsDenom d = kP d * qSquare d`
-
-В сочетании с `eq_three_of_catalan_lock : CatalanLock d → d = 3` (строка 253) при `d = 3` это даёт `modBits 3 = 9`, `nRing 3 = 512`, `phiPauli 3 = 256`, `qSquare 3 = 128`, `kP 3 = 64` (конструктивно, без `Classical.choice` и `sorryAx`).
 
 ## Доказательство (`Text`): [Текстовое доказательство разрядности Z_512 и трёх разложений](../proofs/04a-z512-phase-ring-text.md)
 
