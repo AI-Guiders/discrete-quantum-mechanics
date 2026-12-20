@@ -1,7 +1,7 @@
 # Теорема A4: спинорная когерентность U(1) x SU(2)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `19/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `19/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -27,6 +27,16 @@
        $$
 2.  Обратно, в $\mathbb{Z}^4$ при $\mu_c, \mu_c' \ge 1$ система из [09b](../claims/09b-a3-unitarity.md "") и этих двух равенств однозначно фиксирует полярный шаг без амплитудного дрейфа ($\mu_0'=\mu_0,\ \mu_1'=\mu_1,\ \Delta\varphi_0 \equiv \Delta\varphi_1 \equiv \Phi \pmod{512}$).
 
+## Proof (`Computational`): [CE-M-05: проверка опыта Штерна–Герлаха и двойного накрытия SU(2)](../proofs/stern-gerlach-su2-experimental.md)
+
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+
+*Experiment Plan:* [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
+
+*Parameters:* seed `VACUUM_BOIL` · parameters `python verify_principles.py --suite qm`
+
+В сьюте `qm` (`python verify_principles.py --suite qm`) подтверждены двухканальное расщепление $\pm p_{\mathrm{floor}}(K)$ ($p_{\mathrm{floor}}(K)\,h_L(K) = s_0$) и спинорное двойное накрытие: $|\psi(2\pi) + \psi| < 10^{-7}$, $|\psi(4\pi) - \psi| < 2 \times 10^{-7}$ (`PASS`).
+
 ## Dependents
 
 - [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
@@ -36,6 +46,7 @@
 - [Алгебра Клиффорда–Паули на полярной ячейке](pauli-clifford-algebra-polar-cell.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
+*[CQM]: Continuous Quantum Mechanics
 *[DAG]: Directed Acyclic Graph
 *[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format

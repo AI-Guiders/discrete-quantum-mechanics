@@ -1,7 +1,7 @@
 # Пороговое происхождение правила Борна на 13 фазовых классах вакуума
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `153/165` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `153/166` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -20,6 +20,7 @@
 ## Следствия
 
 - [Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
+- [Двухщелевая интерференция в пороговом и дифракционном режимах](double-slit-interference-threshold.md)
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

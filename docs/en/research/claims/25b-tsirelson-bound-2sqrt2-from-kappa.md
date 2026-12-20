@@ -1,7 +1,7 @@
 # Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `67/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `67/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -18,6 +18,16 @@ S_{\mathrm{prod}} = \frac{1}{\kappa} = \sqrt{2}, \qquad
 S_{\mathrm{LHV}} = d - 1 = 2, \qquad
 S_{\mathrm{QM}} = \frac{d - 1}{\kappa} = \frac{c_0}{c}\,S_{\mathrm{LHV}} = 2\sqrt{2}.
 $$
+
+## Proof (`Computational`): [CE-M-05: проверка лестницы Белла–Цирельсона на сиде VACUUM_BOIL](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-experimental.md)
+
+*Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
+
+*Experiment Plan:* [План CE-M-05: проверка расхождений DQM и CQM на границах регистра](../plans/ce-m-05-cqm-boundaries-plan.md)
+
+*Parameters:* seed `VACUUM_BOIL` · parameters `python verify_principles.py --suite qm`
+
+В сьюте `qm` (`python verify_principles.py --suite qm`) на осях граней $\square_6$ и вершин $V_{12}$ кубооктаэдра $O_2(3)$ подтверждена трёхступенчатая лестница: $S_{\mathrm{prod}} = \sqrt{2} \to S_{\mathrm{LHV}} = 2 \to S_{\mathrm{QM}} = 4\kappa = 2\sqrt{2}$ (`PASS`).
 
 ## Proof (`Machine`): [Формальная верификация предела Цирельсона S_QM^2 = 2 * S_LHV^2 в Lean 4](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-lean4.md)
 

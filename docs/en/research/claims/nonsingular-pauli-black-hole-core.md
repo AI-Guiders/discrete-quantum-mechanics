@@ -1,7 +1,7 @@
 # Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `127/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `127/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 

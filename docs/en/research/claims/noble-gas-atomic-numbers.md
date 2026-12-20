@@ -1,7 +1,7 @@
 # Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `121/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `121/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 

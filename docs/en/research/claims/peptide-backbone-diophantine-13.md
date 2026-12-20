@@ -1,7 +1,7 @@
 # Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `130/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `130/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 

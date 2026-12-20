@@ -1,7 +1,7 @@
 # Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `37/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `37/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 

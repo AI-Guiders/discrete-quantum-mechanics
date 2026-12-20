@@ -1,7 +1,7 @@
 # Теорема A15: единственность начального 9-битного вектора IV(3) = 263
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `16/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `16/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 

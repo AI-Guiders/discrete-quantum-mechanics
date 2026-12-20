@@ -1,7 +1,7 @@
 # Корпускулярно-волновой дуализм из сдвинутого деления на 512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `161/165` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `161/166` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -41,6 +41,10 @@ $$
 
 
 Сумма по контуру $\sum_{e \in \partial f} r(\delta_e) = -512 \sum_{e \in \partial f} q(\delta_e) = 512\,n_f$ ([12a](../claims/12a-a10-flux-quantization.md "")) связывает волновую циркуляцию с целым корпускулярным квантом потока.
+
+## Dependents
+
+- [Двухщелевая интерференция в пороговом и дифракционном режимах](double-slit-interference-threshold.md)
 
 *[DAG]: Directed Acyclic Graph
 *[FCC]: Face-Centered Cubic lattice
