@@ -1,0 +1,36 @@
+# 04d. Следствие: разрядность локального регистра ячейки m = 9 бит
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+
+## Предпосылки (сгенерировано из `depends_on`)
+
+- [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
+- [03. Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
+
+## Утверждение
+
+Однооборотный локальный регистр ячейки без внешней памяти имеет разрядность
+
+$$
+m = d^2 = 9\text{ бит}.
+$$
+
+## Доказательство (`Text`): [Текстовое доказательство разрядности регистра m = 9](../proofs/04d-cell-register-bitwidth-text.md)
+
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+
+По [02b](../claims/02b-finite-cell-register.md) регистр ячейки конечен, а по [03](../claims/03-catalan-equation.md) единственное решение уравнения Каталана $1 + 2^d = d^2$ фиксирует $d = 3$, откуда:
+
+$$
+m = d^2 = 3^2 = 9.
+$$
+
+## Следствия (где используется)
+
+- [04a. Следствие: мощность фазового кольца N_ring = 512 (Z_512)](04a-z512-phase-ring.md)
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+
+---
+
+← [03. Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md) | [04a. Следствие: мощность фазового кольца N_ring = 512 (Z_512)](04a-z512-phase-ring.md) →

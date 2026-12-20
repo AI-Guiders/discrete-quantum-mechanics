@@ -15,6 +15,7 @@ depends_on:
   - claims/02b-finite-cell-register.md
   - claims/02c-reversible-two-step-evolution.md
   - claims/03-catalan-equation.md
+  - claims/04d-cell-register-bitwidth.md
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
   - claims/04c-square-face-l1-identity.md
