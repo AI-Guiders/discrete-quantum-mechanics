@@ -1,7 +1,7 @@
 # Билинейные операторы многочастичного окружения и инвариантность масштаба
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/140` · **Language:** `ru-RU`
 
 ## Prerequisites
 

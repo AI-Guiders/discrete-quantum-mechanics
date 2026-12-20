@@ -1,7 +1,7 @@
 # Естественная система единиц от одной ступени действия A_0
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `46/139` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `46/140` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -43,6 +43,7 @@ $$
 - [Закон сохранения энергии](21a-conservation-of-energy.md)
 - [Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
+- [Атомный эталон времени через период Ридберга водорода без G и цезия-133](rydberg-clock-ticks-without-g.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

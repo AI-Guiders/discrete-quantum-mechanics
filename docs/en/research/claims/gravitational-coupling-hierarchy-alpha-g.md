@@ -1,7 +1,7 @@
 # Безразмерная иерархия гравитации alpha_G через alpha_fs^20
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Prediction`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `100/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `100/140` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -48,6 +48,10 @@ $$
 
 
 Возведение в квадрат даёт $\alpha_G = (m_e/m_P)^2 = \frac{64}{169 \cdot 41}\,\alpha_{\mathrm{fs}}^{20} = \frac{64}{6929}\,\alpha_{\mathrm{fs}}^{20}$.
+
+## Dependents
+
+- [Атомный эталон времени через период Ридберга водорода без G и цезия-133](rydberg-clock-ticks-without-g.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

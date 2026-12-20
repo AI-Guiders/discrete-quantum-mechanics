@@ -1,7 +1,7 @@
 # Эталон секунды дискретной модели без атома цезия-133 и G
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `49/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `49/140` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -20,6 +20,9 @@ $$
 
 
 что согласуется с $1/\Delta t = \sqrt{2}/t_P$ с точностью лучше $0{,}017\%$.
+
+
+*Примечание:* данная формула даёт численную аппроксимацию цезиевой секунды в базе $512$, тогда как физический вывод эталона времени без $G$ и $^{133}\mathrm{Cs}$ через период Ридберга водорода приведён в [водородном эталоне времени](rydberg-clock-ticks-without-g.md "").
 
 ## Proof (`Text`): [Текстовый расчёт эталона секунды без цезия-133 и G](../proofs/18d-second-without-cesium-text.md)
 

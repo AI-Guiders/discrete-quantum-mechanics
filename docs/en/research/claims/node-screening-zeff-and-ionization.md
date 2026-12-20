@@ -1,7 +1,7 @@
 # Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `113/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `113/140` · **Language:** `ru-RU`
 
 ## Prerequisites
 

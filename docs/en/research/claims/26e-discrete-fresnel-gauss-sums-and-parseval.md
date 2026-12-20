@@ -1,7 +1,7 @@
 # Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/140` · **Language:** `ru-RU`
 
 ## Prerequisites
 
