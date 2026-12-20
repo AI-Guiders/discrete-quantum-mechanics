@@ -1,7 +1,7 @@
 # Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `66/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `66/142` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -49,6 +49,7 @@ $$
 
 ## Dependents
 
+- [Сверхтонкая линия водорода 21 см, реликтовый квант и лунные радиореперы](hydrogen-hyperfine-21cm-radio-markers.md)
 - [Квант водородной связи и фазовая диаграмма воды](water-hydrogen-bond-phase-diagram.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

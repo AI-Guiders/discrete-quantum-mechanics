@@ -1,7 +1,7 @@
 # Эвтектики планетных ядер и глубинных карбонатов на второй сфере
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `120/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `123/142` · **Language:** `ru-RU`
 
 ## Prerequisites
 

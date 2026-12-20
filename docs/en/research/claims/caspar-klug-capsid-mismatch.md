@@ -1,7 +1,7 @@
 # Несовпадение нуклеосомного шара 147 с капсидами Каспара–Клуга
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/139` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `90/142` · **Language:** `ru-RU`
 
 ## Prerequisites
 
