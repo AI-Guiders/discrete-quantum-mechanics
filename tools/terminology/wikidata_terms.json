@@ -7171,5 +7171,29 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "гранецентрированная кубическая решётка": {
+    "query": "гранецентрированная кубическая решётка",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q3006714",
+    "label_ru": "гранецентрированная кубическая решётка",
+    "label_en": "face-centered cubic",
+    "aliases_ru": [
+      "ГЦК"
+    ],
+    "aliases_en": [
+      "fcc",
+      "face-centered cubic lattice",
+      "faces centered cubic",
+      "cubic close packed"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }
