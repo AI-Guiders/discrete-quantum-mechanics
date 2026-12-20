@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [20. Лемма: запрет объёмного сжатия на безмассовом волновом фронте (Tr h = 0)](../claims/20-incompressible-traceless-wave-lemma.md)
+    - **Доказывает:** [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](../claims/20-incompressible-traceless-wave-lemma.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 

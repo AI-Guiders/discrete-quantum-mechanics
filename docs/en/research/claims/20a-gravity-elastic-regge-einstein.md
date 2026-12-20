@@ -30,7 +30,7 @@ $$
 
 ## Следствия (где используется)
 
-- [20. Лемма: запрет объёмного сжатия на безмассовом волновом фронте (Tr h = 0)](20-incompressible-traceless-wave-lemma.md)
+- [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](20-incompressible-traceless-wave-lemma.md)
 - [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](20b-gravity-ppn-gamma-1-light-deflection.md)
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
@@ -38,4 +38,4 @@ $$
 
 ---
 
-← [19c. Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md) | [20. Лемма: запрет объёмного сжатия на безмассовом волновом фронте (Tr h = 0)](20-incompressible-traceless-wave-lemma.md) →
+← [19c. Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md) | [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](20-incompressible-traceless-wave-lemma.md) →

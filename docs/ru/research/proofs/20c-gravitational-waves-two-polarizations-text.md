@@ -13,7 +13,7 @@
     A_{13} = A_{31} = 0, \qquad A_{23} = A_{32} = 0, \qquad A_{33} = 0.
     $$
 
-3. **Исключение следа $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$ (лемма 20):** по лемме [20](../claims/20-incompressible-traceless-wave-lemma.md) свободное распространение однородного объёмного сжатия на безмассовом волновом фронте запрещено, что даёт условие нулевого следа:
+3. **Исключение следа $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$:** по лемме [20](../claims/20-incompressible-traceless-wave-lemma.md) при унитарном сохранении нормы ($A_3$) и потолке жёсткости $K_P$ ($A_7$) след безмассовой волны равен нулю:
 
     $$
     \operatorname{Tr}(A) = A_{11} + A_{22} + A_{33} = 0 \quad\stackrel{A_{33}=0}{\Longrightarrow}\quad A_{22} = -A_{11}.

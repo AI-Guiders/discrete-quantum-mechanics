@@ -34,7 +34,7 @@
 - [11e. Теорема A16: стационарность фермионного запрета Паули](11e-a16-pauli-exclusion.md)
 - [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](16-zigzag-mass-mechanism.md)
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
-- [20. Лемма: запрет объёмного сжатия на безмассовом волновом фронте (Tr h = 0)](20-incompressible-traceless-wave-lemma.md)
+- [20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](20-incompressible-traceless-wave-lemma.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
