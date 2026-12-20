@@ -11,9 +11,8 @@
 
 В сьюте `qm` (`python verify_principles.py --suite qm`) подтверждены кривые Ааронова–Бома:
 
-
--  одиночный заряд $1e$: $I(0) = I(512) = 52$, $I(256) = 0$;
--  куперовская пара $2e$: $I(128) = 0$, $I(256) = 52$ (`PASS`).
+- одиночный заряд $1e$: $I(0) = I(512) = 52$, $I(256) = 0$;
+- куперовская пара $2e$: $I(128) = 0$, $I(256) = 52$ (`PASS`).
 
 *[CQM]: Continuous Quantum Mechanics
 *[DQM]: Discrete Quantum Mechanics

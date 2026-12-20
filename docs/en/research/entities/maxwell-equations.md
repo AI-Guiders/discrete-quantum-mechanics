@@ -10,7 +10,7 @@
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 
-**Уравнения Максвелла** — фундаментальные уравнения электромагнитного поля, которые в сорте $\mathcal{M}$ реализуются как точные тождества коцепного комплекса де Рама ($d_1 d_0 = 0$, $d_2 d_1 = 0$) на $\Lambda_{\mathrm{FCC}}$ со сдвинутым делением на $512$ ([закон Фарадея](../claims/12e-discrete-faraday-law.md ""), [вторая пара](../claims/12f-discrete-ampere-gauss-electric.md "")), а в сорте $\mathcal{T}$ проецируются в непрерывные уравнения $\nabla\cdot\mathbf{B}=0$, $\nabla\times\mathbf{E}=-\partial_t\mathbf{B}$ и уравнения Ампера–Гаусса.
+**Уравнения Максвелла** — фундаментальные уравнения электромагнитного поля, которые в сорте $\mathcal{M}$ реализуются как точные тождества коцепного комплекса де Рама ($d_1 d_0 = 0$, $d_2 d_1 = 0$) на $\Lambda_{\mathrm{FCC}}$ со сдвинутым делением на $512$ ([закон Фарадея](../claims/12e-discrete-faraday-law.md), [вторая пара](../claims/12f-discrete-ampere-gauss-electric.md)), а в сорте $\mathcal{T}$ проецируются в непрерывные уравнения $\nabla\cdot\mathbf{B}=0$, $\nabla\times\mathbf{E}=-\partial_t\mathbf{B}$ и уравнения Ампера–Гаусса.
 
 *[FCC]: Face-Centered Cubic lattice
 *[OKF]: Open Knowledge Format

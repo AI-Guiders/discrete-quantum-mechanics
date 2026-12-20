@@ -9,11 +9,9 @@
 
 Внутри классически запрещённой области ($V > E$) решёточное соотношение дисперсии при мнимом волновом числе $k = i\kappa_{\mathrm{tun}}$ имеет вид:
 
-
 $$
 \cosh\bigl(\kappa_{\mathrm{tun}}\,h_L\bigr) - 1 = u := \frac{m\,(V - E)\,h_L^2}{\hbar^2},
 $$
-
 
 что при $u \ll 1$ переходит в интеграл ВКБ $\tau^N \simeq \exp\!\bigl(-\frac{1}{\hbar}\int\sqrt{2m(V-E)}\,\mathrm{d}x\bigr)$, а при $u \gg 1$ ограничивает декремент на шаг значением $\kappa_{\mathrm{tun}} h_L \simeq \ln(2u)$ со степенным подавлением $(2u)^{-2N}$.
 
@@ -21,7 +19,7 @@ $$
 
 *Source:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
 
-Из решёточного уравнения дисперсии $\cosh(\kappa_{\mathrm{tun}} h_L) - 1 = u$ имеем $\kappa_{\mathrm{tun}} h_L = \operatorname{arccosh}(1 + u)$ (см. [решение задачи об асимптотиках туннелирования](../solutions/lattice-tunneling-asymptotics-text.md "")): при $u \ll 1$ разложение даёт $\kappa_{\mathrm{tun}} h_L \simeq \sqrt{2u}$ (ВКБ), а при $u \gg 1$ — $\kappa_{\mathrm{tun}} h_L \simeq \ln(2u)$ и $\tau^N \simeq (2u)^{-2N}$.
+Из решёточного уравнения дисперсии $\cosh(\kappa_{\mathrm{tun}} h_L) - 1 = u$ имеем $\kappa_{\mathrm{tun}} h_L = \operatorname{arccosh}(1 + u)$ (см. [решение задачи об асимптотиках туннелирования](../solutions/lattice-tunneling-asymptotics-text.md)): при $u \ll 1$ разложение даёт $\kappa_{\mathrm{tun}} h_L \simeq \sqrt{2u}$ (ВКБ), а при $u \gg 1$ — $\kappa_{\mathrm{tun}} h_L \simeq \ln(2u)$ и $\tau^N \simeq (2u)^{-2N}$.
 
 ## Dependents
 

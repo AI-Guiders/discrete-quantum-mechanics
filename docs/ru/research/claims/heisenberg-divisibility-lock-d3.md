@@ -10,11 +10,9 @@
 
 Для $d \in \{2,\dots,7\}$ с $N_{\mathrm{ring}}(d) = 2^{d^2}$, $N_\varphi(d) = 1 + 2d(d-1)$ и $|\triangle(d)| = 2^d$:
 
-
 $$
 N_\varphi(d) \mid \bigl(N_{\mathrm{ring}}(d) + N_\varphi(d) + |\triangle(d)|\bigr) \quad\Longleftrightarrow\quad d = 3,
 $$
-
 
 причём при $d = 3$ частное равно порогу дискретности $\Delta\varphi_{\mathrm{disc}}(3) = 41$.
 

@@ -10,9 +10,7 @@
 
 Для декартова вектора $\mathbf{x} = (X, Y)^{\mathsf{T}} = M\,\mathbf{u}_Q(\varphi)$ в первом квадранте $L^1$-окружности $S_{L^1}(Q)$ ($\|\mathbf{x}\|_1 = |X| + |Y| = M Q$):
 
-
 1.  Полярный радиус и угол восстанавливаются точно без корней и рядов:
-
 
 $$
 M = \frac{\|\mathbf{x}\|_1}{Q}, \qquad
@@ -20,9 +18,7 @@ M = \frac{\|\mathbf{x}\|_1}{Q}, \qquad
 \operatorname{acot}_{L^1}(X, Y) := \frac{Q X}{\|\mathbf{x}\|_1} \equiv Q - \varphi.
 $$
 
-
 2.  Проективная гиперболическая тройка $(\mathcal{Ch}_Q, \mathcal{Sh}_Q, D_{\mathrm{hyp}}) := (\mathcal{C}_Q^2 + \mathcal{S}_Q^2,\; 2\mathcal{C}_Q\mathcal{S}_Q,\; \mathcal{C}_Q^2 - \mathcal{S}_Q^2)$ лежит на гиперболе Минковского $\mathcal{Ch}_Q^2 - \mathcal{Sh}_Q^2 \equiv D_{\mathrm{hyp}}^2$, сохраняет сумму светового конуса $\mathcal{Ch}_Q + |\mathcal{Sh}_Q| \equiv Q^2$ и точно обращается без логарифмов:
-
 
 $$
 \operatorname{invHyp}_Q(\mathcal{Ch}_Q, \mathcal{Sh}_Q, D_{\mathrm{hyp}}) := \frac{\mathcal{Ch}_Q + \mathcal{Sh}_Q - D_{\mathrm{hyp}}}{2 Q} \equiv \varphi.
@@ -38,11 +34,9 @@ $$
 
 В первом квадранте $X = M(Q - \varphi)$ и $Y = M\varphi$, откуда $QY / (|X| + |Y|) = QM\varphi / (MQ) = \varphi$. Для гиперболической тройки раскрытие квадратов даёт $(\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 - (2\mathcal{C}_Q\mathcal{S}_Q)^2 = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 = D_{\mathrm{hyp}}^2$, а числитель обратного оператора факторизуется:
 
-
 $$
 \mathcal{Ch}_Q(\varphi) + \mathcal{Sh}_Q(\varphi) - D_{\mathrm{hyp}}(\varphi) \equiv 2\,\mathcal{S}_Q(\varphi)\,\bigl(\mathcal{C}_Q(\varphi) + \mathcal{S}_Q(\varphi)\bigr) = 2\varphi Q,
 $$
-
 
 что после деления на $2Q$ даёт точное значение фазового угла $\varphi$.
 

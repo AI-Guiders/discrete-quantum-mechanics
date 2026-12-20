@@ -10,15 +10,13 @@
 - [Матричный комплекс когомологий де Рама и обращение нильпотентных матриц](26g-de-rham-cohomology-and-nilpotent-inversion.md)
 - [Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)](no-sterile-dark-matter-particles.md)
 
-1.  **Томографическое разложение импеданса без тёмного остатка:** для любого узла $\mathbf{x}$ с чётным рёберным дефицитом Бома $\delta K_{\mathbf{x}\mathbf{y}} = 128\,\mu_{\mathbf{x}}\mu_{\mathbf{y}} - \mu_{\mathbf{x}}\mu_{\mathbf{y}}\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) = \mu_{\mathbf{x}}\mu_{\mathbf{y}}|A_{\mathbf{x}\mathbf{y}}| \ge 0$ знаменатель импеданса раскладывается на барионную массу и фазовый дефицит при тождественно нулевом тёмном остатке ([отсутствие стерильных тёмных частиц](no-sterile-dark-matter-particles.md "")):
-
+1.  **Томографическое разложение импеданса без тёмного остатка:** для любого узла $\mathbf{x}$ с чётным рёберным дефицитом Бома $\delta K_{\mathbf{x}\mathbf{y}} = 128\,\mu_{\mathbf{x}}\mu_{\mathbf{y}} - \mu_{\mathbf{x}}\mu_{\mathbf{y}}\mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) = \mu_{\mathbf{x}}\mu_{\mathbf{y}}|A_{\mathbf{x}\mathbf{y}}| \ge 0$ знаменатель импеданса раскладывается на барионную массу и фазовый дефицит при тождественно нулевом тёмном остатке ([отсутствие стерильных тёмных частиц](no-sterile-dark-matter-particles.md)):
 
 $$
 D(\mathbf{x}) = D_{\mathrm{baryon}}(\mu) - \sum_{\mathbf{y} \in \mathbf{x} + O_2(3)} \mu_{\mathbf{x}}\mu_{\mathbf{y}}|A_{\mathbf{x}\mathbf{y}}|, \qquad D_{\mathrm{dark}}(\mathbf{x}) \equiv 0.
 $$
 
-
-2.  **Точное обращение $4$-канального нильпотентного томографа:** на четырёх каналах сфер кубооктаэдра $(V, E, \square, \triangle)$ ([четыре канала](fcc-four-channels-and-selection-rules.md "")) верхнетреугольное смешивание $N_{\mathrm{nil}}$ удовлетворяет $N_{\mathrm{nil}}^3 = 0$, поэтому обратный оператор реконструкции $(I_4 + N_{\mathrm{nil}})^{-1} = I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2$ ([26g](26g-de-rham-cohomology-and-nilpotent-inversion.md "")) восстанавливает все четыре канала точно за конечное число целочисленных сложений и сдвигов (`nilpotentTomographInverse24xOp ∘ nilpotentTomographForward2xOp = id`).
+2.  **Точное обращение $4$-канального нильпотентного томографа:** на четырёх каналах сфер кубооктаэдра $(V, E, \square, \triangle)$ ([четыре канала](fcc-four-channels-and-selection-rules.md)) верхнетреугольное смешивание $N_{\mathrm{nil}}$ удовлетворяет $N_{\mathrm{nil}}^3 = 0$, поэтому обратный оператор реконструкции $(I_4 + N_{\mathrm{nil}})^{-1} = I_4 - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2$ ([26g](26g-de-rham-cohomology-and-nilpotent-inversion.md)) восстанавливает все четыре канала точно за конечное число целочисленных сложений и сдвигов (`nilpotentTomographInverse24xOp ∘ nilpotentTomographForward2xOp = id`).
 
 ## Proof (`Machine`): [Формальная верификация точного обращения 4D-нильпотентного томографа в Lean 4](../proofs/four-channel-nilpotent-holonomy-tomography-lean4.md)
 

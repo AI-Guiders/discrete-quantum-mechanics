@@ -9,14 +9,12 @@
 
 На фазовом кольце $\mathbb{Z}/512\mathbb{Z}$ для любой деформации в подпороговом коридоре $0 \le d\varphi < \Delta\varphi_{\mathrm{disc}} = 41$:
 
-
 $$
 F_{\mathrm{el}}(1, d\varphi) = d\varphi, \qquad
 U_{\mathrm{el}}(1, d\varphi) = d\varphi, \qquad
 \eta_{\mathrm{int}}(d\varphi) = 0, \qquad
 q_e(d\varphi) = 0,
 $$
-
 
 и накопленное циклическое усталостное повреждение при любом числе циклов $N_{\mathrm{cyc}}$ тождественно равно нулю.
 

@@ -10,7 +10,6 @@
 
 На $3$-вершинной барионной клике $K_3$ натяжение цветовой струны и масштаб конфайнмента $\Lambda_{\mathrm{QCD}}$ выражаются через массу протона $m_p$ и ранги каналов кубооктаэдра $d_{\mathrm{out}}(V) = 5$, $d_{\mathrm{in}}(\square) = 4$:
 
-
 $$
 \sqrt{\sigma_{\mathrm{string}}} = \frac{m_p}{\sqrt{d_{\mathrm{out}}(V)}} = \frac{m_p}{\sqrt{5}} \approx 419{,}61\text{ МэВ}, \qquad
 \Lambda_{\mathrm{QCD}} = \frac{\hbar c}{r_p} = \frac{m_p}{d_{\mathrm{in}}(\square)} = \frac{m_p}{4} \approx 234{,}6\text{ МэВ}.
@@ -20,7 +19,7 @@ $$
 
 *Source:* [`docs/ru/making-of/vol1-construction/ch10.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch10.md)
 
-В барионном треугольнике $K_3$ распределение энергии протона $m_p$ ([лестница масс](../claims/proton-and-electron-mass-ladder.md "")) по $d_{\mathrm{out}}(V) = 5$ внешним рёберным каналам даёт натяжение струны $\sqrt{\sigma_{\mathrm{string}}} = m_p / \sqrt{5} \approx 419{,}61\text{ МэВ}$ (решёточная КХД: $\approx 420\text{ МэВ}$), а по $d_{\mathrm{in}}(\square) = 4$ внутренним каналам квадратной грани — радиус протона $r_p = 4\hbar c / m_p$, откуда $\Lambda_{\mathrm{QCD}} = m_p / 4 \approx 234{,}6\text{ МэВ}$.
+В барионном треугольнике $K_3$ распределение энергии протона $m_p$ ([лестница масс](../claims/proton-and-electron-mass-ladder.md)) по $d_{\mathrm{out}}(V) = 5$ внешним рёберным каналам даёт натяжение струны $\sqrt{\sigma_{\mathrm{string}}} = m_p / \sqrt{5} \approx 419{,}61\text{ МэВ}$ (решёточная КХД: $\approx 420\text{ МэВ}$), а по $d_{\mathrm{in}}(\square) = 4$ внутренним каналам квадратной грани — радиус протона $r_p = 4\hbar c / m_p$, откуда $\Lambda_{\mathrm{QCD}} = m_p / 4 \approx 234{,}6\text{ МэВ}$.
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

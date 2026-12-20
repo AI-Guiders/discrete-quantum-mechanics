@@ -10,17 +10,13 @@
 
 На фазовом кольце $\mathbb{Z}/512\mathbb{Z}$ с полупериодом Паули $\Phi_{\mathrm{Pauli}} = 256$:
 
-
 1.  для произвольного общего ключа $\varphi_{\mathrm{key}}$ и углов анализаторов $\theta_A, \theta_B$ разность фаз сокращает ключ:
-
 
 $$
 (\varphi_{\mathrm{key}} + 256 - \theta_B) - (\varphi_{\mathrm{key}} - \theta_A) = 256 + (\theta_A - \theta_B);
 $$
 
-
 2.  сдвиг на полуоборот Паули меняет знак продольной проекции во всех точках кольца:
-
 
 $$
 \forall \delta \in \mathbb{Z}/512\mathbb{Z}: \quad C(256 + \delta) = -C(\delta).

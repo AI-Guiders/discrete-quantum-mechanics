@@ -11,15 +11,13 @@
 
 ## Утверждение
 
-По чисто геометрическим инвариантам однотактового кубооктаэдра $O_2(3)$ — отношению вписанной и описанной сфер $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}}$, числу вершин $z = |O_2(3)|$, показателю мягкой грани $d_{\mathrm{soft}} = (1 - \kappa^6)/\kappa^6$ и числу каналов силы $\hat M = 1 + z/\kappa^6$ ([15a](15a-coulomb-force-channels-m97.md "")) — постоянная тонкой структуры задаётся в поле $\mathbb{Q}(\kappa)$ без единой эмпирической константы или подгоночного числа:
-
+По чисто геометрическим инвариантам однотактового кубооктаэдра $O_2(3)$ — отношению вписанной и описанной сфер $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}}$, числу вершин $z = |O_2(3)|$, показателю мягкой грани $d_{\mathrm{soft}} = (1 - \kappa^6)/\kappa^6$ и числу каналов силы $\hat M = 1 + z/\kappa^6$ ([15a](15a-coulomb-force-channels-m97.md)) — постоянная тонкой структуры задаётся в поле $\mathbb{Q}(\kappa)$ без единой эмпирической константы или подгоночного числа:
 
 $$
 \alpha_{\mathrm{fs}}
 = \frac{d_{\mathrm{soft}}\,\hat M^{2}\,\kappa\,\bigl(d_{\mathrm{soft}}\,\hat M + \kappa\bigr)}
-       {d_{\mathrm{soft}}^{2}\,\hat M^{4} - d_{\mathrm{soft}}\,\hat M\,\kappa^{3} - (d_{\mathrm{soft}} + 1)}.
+{d_{\mathrm{soft}}^{2}\,\hat M^{4} - d_{\mathrm{soft}}\,\hat M\,\kappa^{3} - (d_{\mathrm{soft}} + 1)}.
 $$
-
 
 В $d = 3$ ($\kappa = 1/\sqrt{2}$, $z = 12 \implies d_{\mathrm{soft}} = 7$, $\hat M = 97$) это алгебраическое число поля $\mathbb{Q}(\sqrt{2})$ даёт $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599918685\ldots$ (отклонение $+7{,}2\times 10^{-11}$ от CODATA-2022) и точную целую часть $\lfloor\alpha_{\mathrm{fs}}^{-1}\rfloor = 137$.
 
@@ -41,21 +39,17 @@ $$
 
 *Источник:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
-По лемме [07b](../claims/07b-cuboctahedron-spheres-and-surface.md "") отношение вписанной и описанной сфер кубооктаэдра $O_2(3)$ равно $\kappa = 1/\sqrt{2}$, откуда $\kappa^2 = 1/2$ и $\kappa^6 = 1/8$. По теореме [15a](../claims/15a-coulomb-force-channels-m97.md "") при $z = |O_2(3)| = 12$ эти геометрические инварианты однозначно фиксируют число каналов силы и показатель мягкой грани:
-
+По лемме [07b](../claims/07b-cuboctahedron-spheres-and-surface.md) отношение вписанной и описанной сфер кубооктаэдра $O_2(3)$ равно $\kappa = 1/\sqrt{2}$, откуда $\kappa^2 = 1/2$ и $\kappa^6 = 1/8$. По теореме [15a](../claims/15a-coulomb-force-channels-m97.md) при $z = |O_2(3)| = 12$ эти геометрические инварианты однозначно фиксируют число каналов силы и показатель мягкой грани:
 
 $$
 \hat M = 1 + \frac{z}{\kappa^6} = 97, \qquad d_{\mathrm{soft}} = \frac{1 - \kappa^6}{\kappa^6} = 7.
 $$
 
-
-Подстановка $(\hat M, d_{\mathrm{soft}}, \kappa) = (97, 7, 1/\sqrt{2})$ в формулу утверждения и доказательство оценки $137 < \alpha_{\mathrm{fs}}^{-1} < 138$ выполнены в задаче [приведения $\alpha_{\mathrm{fs}}^{-1}$ к $\mathbb{Q}(\sqrt{2})$](../problems/alpha-fs-q-sqrt2-reduction.md ""):
-
+Подстановка $(\hat M, d_{\mathrm{soft}}, \kappa) = (97, 7, 1/\sqrt{2})$ в формулу утверждения и доказательство оценки $137 < \alpha_{\mathrm{fs}}^{-1} < 138$ выполнены в задаче [приведения $\alpha_{\mathrm{fs}}^{-1}$ к $\mathbb{Q}(\sqrt{2})$](../problems/alpha-fs-q-sqrt2-reduction.md):
 
 $$
 \alpha_{\mathrm{fs}}^{-1} = \frac{17\,351\,739\,044 - 679\sqrt{2}}{131\,726 + 89\,441\,954\sqrt{2}} = 137{,}03599918685\ldots \in (137, 138).
 $$
-
 
 Как явно отмечено в `book/sources/chapters/07-alpha.tex`, сама дробно-рациональная комбинация от $(\hat M, \kappa, d_{\mathrm{soft}})$ является мотивированным анзацем разложения, а не единственно возможным выводом из локальной динамики; проверяется он совпадением с CODATA-2022 до $+7{,}2 \times 10^{-11}$ без подгоночных параметров.
 

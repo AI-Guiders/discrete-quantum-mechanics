@@ -11,14 +11,11 @@
 
 1.  На двухвитковом спинорном периоде $2 N_{\mathrm{ring}}(3) = 1024$ в области инфракрасного удержания решёточная константа сильной связи выходит на порог:
 
-
 $$
 \alpha_s^{(\mathrm{IR})} = \frac{d\,\Delta\varphi_{\mathrm{disc}}(3)}{2 N_{\mathrm{ring}}(3)} = \frac{3 \cdot 41}{1024} = \frac{123}{1024} \approx 0{,}12012.
 $$
 
-
 2.  В континуальном пределе огрубления $N \to \infty$ ($dh \to 0$) конечная физическая щель массы выживает только за счёт размерной трансмутации бегущей эффективной связи $g_{\mathrm{eff}}(N)$:
-
 
 $$
 \Lambda_{\mathrm{phys}} = \frac{1}{N\,dh}\,\exp\!\left(-\int^{g_{\mathrm{eff}}(N)} \frac{\mathrm{d}g}{\beta(g)}\right) > 0.
@@ -32,7 +29,7 @@ $$
 
 *Source:* [`docs/ru/making-of/vol1-construction/ch11.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch11.md)
 
-1.  На двухвитковом спинорном периоде $2 N_{\mathrm{ring}}(3) = 1024$ три пространственные оси переноса с порогом дискретности $\Delta\varphi_{\mathrm{disc}} = 41$ ([11c](../claims/11c-a8-heisenberg-deadband-41.md "")) задают инфракрасную константу $\alpha_s^{(\mathrm{IR})} = \frac{3 \cdot 41}{1024} = \frac{123}{1024}$.
+1.  На двухвитковом спинорном периоде $2 N_{\mathrm{ring}}(3) = 1024$ три пространственные оси переноса с порогом дискретности $\Delta\varphi_{\mathrm{disc}} = 41$ ([11c](../claims/11c-a8-heisenberg-deadband-41.md)) задают инфракрасную константу $\alpha_s^{(\mathrm{IR})} = \frac{3 \cdot 41}{1024} = \frac{123}{1024}$.
 2.  Так как обрезание решётки $\Delta E_{\mathrm{cut}} = \Delta\varphi_{\mathrm{disc}}/\Delta t$ при $dh \to 0$ расходится без бегущей связи $g_{\mathrm{eff}}(N)$, конечный макроскопический масштаб $\Lambda_{\mathrm{phys}} > 0$ при огрублении $\mathcal{B}_N$ возникает только через логарифмический бег $\beta(g)$ по размеру окна $N$.
 
 ## Dependents

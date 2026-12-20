@@ -13,7 +13,6 @@
 
 На носителе $O_2(3) \times \mathbb{Z}/512\mathbb{Z}$ в сорте $\mathcal{M}$ все наблюдаемые квантованы по конечному или дискретному целочисленному спектру:
 
-
 1.  однотактовый спинорный бюджет ячейки равен $B_1 = |\square|^2 = 36$ бит, двухтактовый бюджет фазового пространства равен $B_2 = |\triangle|\cdot m = 72$ бита;
 2.  $9$-битный фазовый регистр допускает точную биекцию Вейля–Швингера $\mathbb{Z}/512\mathbb{Z} \leftrightarrow \mathbb{Z}_{|\triangle|} \times \mathbb{Z}_{K_P}$ ($512 = 8 \times 64$);
 3.  рёберные скачки ветви ограничены $k_e \in \{-1, 0, +1\}$, энергетические кванты — $n_E \in \{0, \dots, 6\}$, поток плакета — $B_f \in 512\mathbb{Z}$, а знаменатель импеданса отделён от нуля полом $D \ge \varepsilon(3) = 8192 > 0$.
@@ -28,7 +27,7 @@
 
 1.  Спинорное состояние ячейки состоит из $d_{\mathrm{in}}(\square) = 4$ регистров по $m = 9$ бит, что даёт $B_1 = 4 \cdot 9 = 36 = |\square|^2$ бит, а двухтактовое состояние $(\Psi_t, \Psi_{t-1})$ занимает $B_2 = 2 B_1 = 72 = |\triangle|\cdot m$ бит.
 2.  Деление с остатком $\varphi = 64\,q + r$ ($q \in [0, 8)$, $r \in [0, 64)$) задаёт биекцию $\mathbb{Z}/512\mathbb{Z} \leftrightarrow \mathbb{Z}_8 \times \mathbb{Z}_{64}$.
-3.  Ограниченность $n_E \in \{0,\dots,6\}$ следует из [спектра энергии](../claims/energy-operator-spectrum-0-to-6-squares.md ""), $B_f \in 512\mathbb{Z}$ — из [A10](../claims/12a-a10-flux-quantization.md ""), $D \ge 8192$ — из [теоремы о поле знаменателя](../claims/nonsingular-pauli-black-hole-core.md ""), а $k_e \in \{-1, 0, +1\}$ — из сдвинутого деления на $512$.
+3.  Ограниченность $n_E \in \{0,\dots,6\}$ следует из [спектра энергии](../claims/energy-operator-spectrum-0-to-6-squares.md), $B_f \in 512\mathbb{Z}$ — из [A10](../claims/12a-a10-flux-quantization.md), $D \ge 8192$ — из [теоремы о поле знаменателя](../claims/nonsingular-pauli-black-hole-core.md), а $k_e \in \{-1, 0, +1\}$ — из сдвинутого деления на $512$.
 
 ## Следствия
 

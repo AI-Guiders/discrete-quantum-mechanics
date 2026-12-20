@@ -10,11 +10,9 @@
 
 Для ковалентной связи кратности $b \in \mathbb{N}$ между узлами с амплитудами $\mu_x, \mu_y$, энергией связывания $\mathcal{E}_{\mathrm{bond}}(A) := b\,\mu_x\mu_y\,C(A)$ и реакционным током $\mathcal{J}_{\mathrm{rxn}}(A) := b\,\mu_x\mu_y\,S(A)$ на кольце $\mathbb{Z}/512\mathbb{Z}$ выполняется точный $\ell_1$-закон сохранения:
 
-
 $$
 \bigl|\mathcal{E}_{\mathrm{bond}}(A)\bigr| + \bigl|\mathcal{J}_{\mathrm{rxn}}(A)\bigr| = 128\,b\,\mu_x\mu_y,
 $$
-
 
 где $|A| < 128$ отвечает связыванию ($C(A) > 0$), $|A^\ddagger| = Q_\square = 128$ — седловой точке переходного состояния ($C(128) = 0, S(128) = 128$), а $|A| > 128$ — разрыву связи ($C(A) < 0$).
 
@@ -26,7 +24,7 @@ $$
 
 *Lean 4:* [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
 
-По лемме [04c](../claims/04c-square-face-l1-identity.md "") $|C(A)| + |S(A)| = 128$ для любого $A \in \mathbb{Z}$. Умножение на $b\,\mu_x\mu_y > 0$ даёт $|\mathcal{E}_{\mathrm{bond}}(A)| + |\mathcal{J}_{\mathrm{rxn}}(A)| = 128\,b\,\mu_x\mu_y$, причём $C(A) > 0$ при $|A| < 128$, $C(128) = 0$ ($S(128) = 128$) в седле и $C(A) < 0$ при $|A| \in (128, 256]$.
+По лемме [04c](../claims/04c-square-face-l1-identity.md) $|C(A)| + |S(A)| = 128$ для любого $A \in \mathbb{Z}$. Умножение на $b\,\mu_x\mu_y > 0$ даёт $|\mathcal{E}_{\mathrm{bond}}(A)| + |\mathcal{J}_{\mathrm{rxn}}(A)| = 128\,b\,\mu_x\mu_y$, причём $C(A) > 0$ при $|A| < 128$, $C(128) = 0$ ($S(128) = 128$) в седле и $C(A) < 0$ при $|A| \in (128, 256]$.
 
 ## Следствия
 

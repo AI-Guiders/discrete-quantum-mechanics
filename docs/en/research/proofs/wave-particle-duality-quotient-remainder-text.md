@@ -8,13 +8,11 @@
 
 Для сдвинутого евклидова деления $q(\delta) = \lfloor (\delta + 255) / 512 \rfloor$ и $r(\delta) = \delta - 512\,q(\delta)$:
 
-
 1.  при $\delta \in (-256, 256]$ имеем $q(\delta) = 0$ и $r(\delta) = \delta$ (чисто волновой режим без переброса ветви);
 2.  при $\delta > 256$ имеем $q(\delta) = +1$ и $r(\delta) = \delta - 512 \in (-256, 0]$;
 3.  при $\delta \le -256$ имеем $q(\delta) = -1$ и $r(\delta) = \delta + 512 \in (0, 256]$.
 
-
-Сумма по контуру $\sum_{e \in \partial f} r(\delta_e) = -512 \sum_{e \in \partial f} q(\delta_e) = 512\,n_f$ ([12a](../claims/12a-a10-flux-quantization.md "")) связывает волновую циркуляцию с целым корпускулярным квантом потока.
+Сумма по контуру $\sum_{e \in \partial f} r(\delta_e) = -512 \sum_{e \in \partial f} q(\delta_e) = 512\,n_f$ ([12a](../claims/12a-a10-flux-quantization.md)) связывает волновую циркуляцию с целым корпускулярным квантом потока.
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

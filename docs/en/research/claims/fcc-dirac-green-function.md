@@ -12,11 +12,9 @@
 
 На координационных сферах $S_k$ ГЦК-решётки ($N_{\mathrm{shell}}(0) = 1$, $N_{\mathrm{shell}}(k) = 10k^2 + 2$ при $k \ge 1$) с числом межсферных рёбер $E(k-1 \leftrightarrow k) = 12(3k^2 - 3k + 1)$:
 
-
 $$
 G_{\mathrm{FCC}}(k) = \sum_{m=k+1}^{\infty} \frac{3}{3m^2 - 3m + 1}, \qquad G_{\mathrm{FCC}}(0) = 3 + G_{\mathrm{FCC}}(1) < \infty,
 $$
-
 
 и двухкомпонентный графовый оператор Дирака $\mathcal{H}_{\mathrm{Dirac}}^{\mathrm{FCC}}(Z)$ самосопряжён со строго вещественным спектром при всех $Z \in \mathbb{N}$.
 

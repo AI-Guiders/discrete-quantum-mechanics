@@ -10,11 +10,9 @@
 
 В каждой точке $x \in \Lambda_{\mathrm{FCC}}$ и на каждом такте эволюции $t$ сумма пространственного градиентного потенциала $\mathcal{U}_{\mathrm{grad}}(x, t)$ и сырого знаменателя ворот $D_{\mathrm{raw}}(x, t)$ определяется только амплитудами $M(x)$ и $\Sigma_\mu(x)$:
 
-
 $$
 \mathcal{U}_{\mathrm{grad}}(x, t) + D_{\mathrm{raw}}(x, t) \equiv Q_\square\, M(x)\,\bigl(\Sigma_\mu(x) + M(x)\bigr) + \varepsilon(3),
 $$
-
 
 и сохраняется инвариантной при фазовой эволюции поля ($t = 0 \to 1 \to 2$).
 

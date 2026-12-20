@@ -10,14 +10,12 @@
 - [Следствие: разрядность локального регистра ячейки m = 9 бит](../claims/04d-cell-register-bitwidth.md)
 - [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)
 
-**Оператор расслоения фазового регистра** $\Pi_{\mathrm{WS}} : \mathbb{Z}/512\mathbb{Z} \xrightarrow{\sim} \mathbb{Z}_8 \times \mathbb{Z}_{64}$ (`internalPhaseFibration`) раскладывает $9$-битное слово локального фазового кольца ячейки ([04d](../claims/04d-cell-register-bitwidth.md ""), [04a](../claims/04a-z512-phase-ring.md "")) на старший $3$-битный индекс уровня и младшую $6$-битную субквантовую мантиссу:
-
+**Оператор расслоения фазового регистра** $\Pi_{\mathrm{WS}} : \mathbb{Z}/512\mathbb{Z} \xrightarrow{\sim} \mathbb{Z}_8 \times \mathbb{Z}_{64}$ (`internalPhaseFibration`) раскладывает $9$-битное слово локального фазового кольца ячейки ([04d](../claims/04d-cell-register-bitwidth.md), [04a](../claims/04a-z512-phase-ring.md)) на старший $3$-битный индекс уровня и младшую $6$-битную субквантовую мантиссу:
 
 $$
 \Pi_{\mathrm{WS}}(\varphi) := \bigl(\lfloor \varphi / 64 \rfloor,\; \varphi \bmod 64\bigr) = (R, r) \in \mathbb{Z}_8 \times \mathbb{Z}_{64}, \qquad
 \Pi_{\mathrm{WS}}^{-1}(R, r) = 64\,R + r.
 $$
-
 
 ## Алгебраическая структура регистров
 

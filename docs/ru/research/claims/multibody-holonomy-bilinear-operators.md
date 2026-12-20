@@ -10,20 +10,17 @@
 
 Для центрального узла с амплитудой $\mu_x$ в произвольном многочастичном окружении $\mathrm{env} = [(\mu_e, d\varphi_e)]_{e=1}^m$ на кольце $\mathbb{Z}/512\mathbb{Z}$ с масштабом этажа $K$ и полом $\varepsilon(3) = K_P Q_\square = 8192$ билинейные операторы:
 
-
 $$
 \zeta_{\mathrm{real}}(\mu_x, \mathrm{env}) = \mu_x \sum_{e \in \mathrm{env}} \mu_e\,C(d\varphi_e), \qquad
 \zeta_{\mathrm{imag}}(\mu_x, \mathrm{env}) = \mu_x \sum_{e \in \mathrm{env}} \mu_e\,S(d\varphi_e),
 $$
-
 
 $$
 z_{\mathrm{drive}} = \zeta_{\mathrm{imag}} + s\bigl(Q_\square \mu_x \Sigma\mu - \zeta_{\mathrm{real}}\bigr), \qquad
 D^{(K)} = \max\bigl(\zeta_{\mathrm{real}} + Q_\square \mu_x^2 + K^2 \varepsilon(3),\; K^2 \varepsilon(3)\bigr)
 $$
 
-
-строго линейны по суперпозиции окружений $\alpha\,\mathrm{env}_1 \mathbin{++} \beta\,\mathrm{env}_2$ (а сокращение масштаба $K^2$ следует из [общей теоремы о сокращении масштаба](scale-invariance-action-and-cuboctahedron.md "")).
+строго линейны по суперпозиции окружений $\alpha\,\mathrm{env}_1 \mathbin{++} \beta\,\mathrm{env}_2$ (а сокращение масштаба $K^2$ следует из [общей теоремы о сокращении масштаба](scale-invariance-action-and-cuboctahedron.md)).
 
 ## Доказательство (`Machine`): [Формальная верификация билинейных операторов окружения и масштабной инвариантности в Lean 4](../proofs/multibody-holonomy-bilinear-operators-lean4.md)
 

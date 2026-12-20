@@ -10,15 +10,12 @@
 
 На седьмой и восьмой ступенях лестницы масштабов с квантом упаковки $\delta_{\mathrm{pack}} = 1/24$ и $13$-узловым ядром $N_\varphi = 13$:
 
-
 $$
 m_p = \alpha_{\mathrm{fs}}\,m_H^{(\mathrm{bare})}\,(1 + \delta_{\mathrm{pack}}) = \frac{25}{48}\,\alpha_{\mathrm{fs}}\,v \approx 935{,}30\text{ МэВ}, \qquad
 m_e = \frac{\alpha_{\mathrm{fs}}^2\,m_H}{N_\varphi} = \frac{\alpha_{\mathrm{fs}}^2\,m_H}{13} \approx 0{,}5133\text{ МэВ},
 $$
 
-
 а на инфракрасной кулоновской лестнице от комптоновского якоря электрона $\lambda_C$ каждый шаг растягивается на $\alpha_{\mathrm{fs}}^{-1}$:
-
 
 $$
 \lambda_{m+1} = \frac{\lambda_m}{\alpha_{\mathrm{fs}}}, \qquad

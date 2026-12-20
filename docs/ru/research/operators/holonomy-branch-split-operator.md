@@ -11,15 +11,13 @@
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](coboundary-operators.md)
 
-**Оператор евклидова расщепления голономии** $\mathcal{Q}_{512} : \mathbb{Z} \to \mathbb{Z} \times (-256, +256]$ сопоставляет целочисленной когранице фазы $\delta_e = (d_0 \varphi)_e = \varphi(y) - \varphi(x)$ ([оператор $d_0$](coboundary-operators.md "")) на ориентированном ребре $e = (x \to y)$ единственную пару $(k_e, A_e)$ сдвинутого деления на период кольца $N_{\mathrm{ring}} = 512$ ([04a](../claims/04a-z512-phase-ring.md "")):
-
+**Оператор евклидова расщепления голономии** $\mathcal{Q}_{512} : \mathbb{Z} \to \mathbb{Z} \times (-256, +256]$ сопоставляет целочисленной когранице фазы $\delta_e = (d_0 \varphi)_e = \varphi(y) - \varphi(x)$ ([оператор $d_0$](coboundary-operators.md)) на ориентированном ребре $e = (x \to y)$ единственную пару $(k_e, A_e)$ сдвинутого деления на период кольца $N_{\mathrm{ring}} = 512$ ([04a](../claims/04a-z512-phase-ring.md)):
 
 $$
 \delta_e = 512\,k_e + A_e, \qquad
 k_e = \left\lfloor \frac{\delta_e + 255}{512} \right\rfloor \in \mathbb{Z}, \qquad
 A_e = \delta_e - 512\,k_e \in (-256, +256].
 $$
-
 
 ## Два сопряжённых физических канала
 

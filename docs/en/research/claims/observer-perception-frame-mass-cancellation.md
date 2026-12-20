@@ -10,14 +10,12 @@
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
 - [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](morphogenesis-topologies-and-cortical-column-41.md)
 
-Для когерентного макроскопического узла массы $M$ и причинного радиуса $R_{\mathrm{eff}}$ системный шаг $\Delta x_{\mathrm{sys}} = \frac{\hbar}{Mc}$ и системный такт $\Delta t_{\mathrm{sys}} = \frac{\Delta x_{\mathrm{sys}}}{c_0}$ ([две скорости](18c-two-speeds-c0-and-c.md "")) обратно пропорциональны $M$, тогда как информационная ёмкость $I_{\max} = B_V \frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}$ прямо пропорциональна $M$. В их произведении масса $M$ тождественно сокращается:
-
+Для когерентного макроскопического узла массы $M$ и причинного радиуса $R_{\mathrm{eff}}$ системный шаг $\Delta x_{\mathrm{sys}} = \frac{\hbar}{Mc}$ и системный такт $\Delta t_{\mathrm{sys}} = \frac{\Delta x_{\mathrm{sys}}}{c_0}$ ([две скорости](18c-two-speeds-c0-and-c.md)) обратно пропорциональны $M$, тогда как информационная ёмкость $I_{\max} = B_V \frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}$ прямо пропорциональна $M$. В их произведении масса $M$ тождественно сокращается:
 
 $$
 \tau_{\mathrm{frame}} := I_{\max}\,\Delta t_{\mathrm{sys}} = B_V\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{c_0} = B_V\,\kappa\,\frac{R_{\mathrm{eff}}}{c}, \qquad
 \frac{f_{\mathrm{CFF}}^{(1)}}{f_{\mathrm{CFF}}^{(2)}} = \frac{\tau_{\mathrm{frame}}^{(2)}}{\tau_{\mathrm{frame}}^{(1)}} \approx \frac{R_{\mathrm{eff}}^{(2)}}{R_{\mathrm{eff}}^{(1)}}.
 $$
-
 
 ## Открытый шаг (причина статуса `draft`)
 
@@ -31,16 +29,15 @@ $$
 
 Сверка отношения причинных радиусов нервных доменов с электроретинографическими и психофизическими порогами слияния мельканий (`vol4-observer/ch02.md`, табл. `observer-system-quanta`):
 
-
--  домен синхронизации зрительной коры человека ($R_{\mathrm{eff}} \approx 2{,}3\text{ мм}$): кадр $\tau_{\mathrm{frame}} \approx 13\text{–}15\text{ мс}$, $f_{\mathrm{CFF}} \approx 60\text{–}75\text{ Гц}$;
--  оптическая доля плодовой мушки *Drosophila melanogaster* ($R_{\mathrm{eff}} \approx 0{,}63\text{ мм}$): кадр $\tau_{\mathrm{frame}} \approx 4{,}0\text{ мс}$, $f_{\mathrm{CFF}} \approx 250\text{ Гц}$;
--  безразмерное отношение радиусов $2{,}3 / 0{,}63 \approx 3{,}65$ согласуется с обратным отношением частот $250 / 68 \approx 3{,}68$ при различии масс тел на $8$ порядков ($70\text{ кг}$ против $1\text{ мг}$).
+- домен синхронизации зрительной коры человека ($R_{\mathrm{eff}} \approx 2{,}3\text{ мм}$): кадр $\tau_{\mathrm{frame}} \approx 13\text{–}15\text{ мс}$, $f_{\mathrm{CFF}} \approx 60\text{–}75\text{ Гц}$;
+- оптическая доля плодовой мушки *Drosophila melanogaster* ($R_{\mathrm{eff}} \approx 0{,}63\text{ мм}$): кадр $\tau_{\mathrm{frame}} \approx 4{,}0\text{ мс}$, $f_{\mathrm{CFF}} \approx 250\text{ Гц}$;
+- безразмерное отношение радиусов $2{,}3 / 0{,}63 \approx 3{,}65$ согласуется с обратным отношением частот $250 / 68 \approx 3{,}68$ при различии масс тел на $8$ порядков ($70\text{ кг}$ против $1\text{ мг}$).
 
 ## Proof (`Text`): [Алгебраический вывод сокращения массы в длительности кадра восприятия tau_frame](../proofs/observer-perception-frame-mass-cancellation-text.md)
 
 *Source:* [`docs/ru/making-of/vol4-observer/ch01.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol4-observer/ch01.md)
 
-1.  Подставляя $\Delta x_{\mathrm{sys}} = \frac{\hbar}{Mc}$ и $\Delta t_{\mathrm{sys}} = \frac{\Delta x_{\mathrm{sys}}}{c_0}$ в $I_{\max} = B_V \frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}$ при $c = \kappa c_0$ ([18c](../claims/18c-two-speeds-c0-and-c.md "")), получаем $\tau_{\mathrm{frame}} = I_{\max}\Delta t_{\mathrm{sys}} = B_V \frac{R_{\mathrm{eff}}}{c_0} = B_V \kappa \frac{R_{\mathrm{eff}}}{c}$, где $M$ и $\hbar$ сократились тождественно.
+1.  Подставляя $\Delta x_{\mathrm{sys}} = \frac{\hbar}{Mc}$ и $\Delta t_{\mathrm{sys}} = \frac{\Delta x_{\mathrm{sys}}}{c_0}$ в $I_{\max} = B_V \frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}$ при $c = \kappa c_0$ ([18c](../claims/18c-two-speeds-c0-and-c.md)), получаем $\tau_{\mathrm{frame}} = I_{\max}\Delta t_{\mathrm{sys}} = B_V \frac{R_{\mathrm{eff}}}{c_0} = B_V \kappa \frac{R_{\mathrm{eff}}}{c}$, где $M$ и $\hbar$ сократились тождественно.
 2.  В ионно-мембранной сети нервной ткани при общей водной среде эффективная скорость волны синаптической синхронизации сокращается в межвидовом отношении двух нервных доменов, оставляя $\tau_{\mathrm{frame}}^{(1)} / \tau_{\mathrm{frame}}^{(2)} \approx R_{\mathrm{eff}}^{(1)} / R_{\mathrm{eff}}^{(2)}$ и $f_{\mathrm{CFF}} \propto R_{\mathrm{eff}}^{-1}$ (`Теорема 7.4(4)` в `book1-monograph/ch07.md` и `vol4-observer/ch01.md`–`ch02.md`).
 
 *[DAG]: Directed Acyclic Graph

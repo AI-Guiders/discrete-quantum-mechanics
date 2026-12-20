@@ -9,12 +9,10 @@
 
 Для весов $w_x = \widetilde{A}X$, $w_y = \widetilde{B}Y$, $w_z = \widetilde{C}Z$, полного радикал-скелета $R_{\mathrm{full}} = (\widetilde{A}\widetilde{B}\widetilde{C})(X Y Z)$, формы Безу $d_{\mathrm{Bez}} = w_x v_0 - w_y u_0$ и калибровочно-сдвинутого семейства $\alpha(t) = u_0 Z^2 + t w_x$, $\beta(t) = v_0 Z^2 + t w_y$, $A^*(t) = \alpha(t) X^2$, $B^*(t) = \beta(t) Y^2$:
 
-
 $$
 w_x\,\beta(t) - w_y\,\alpha(t) \equiv d_{\mathrm{Bez}}\,Z^2, \qquad
 W^*(t) := A\,B^*(t) - B\,A^*(t) \equiv d_{\mathrm{Bez}}\,(X^2 Y^2 Z^2),
 $$
-
 
 $$
 d_{\mathrm{Bez}}\,(A B C) \equiv R_{\mathrm{full}}\,W^*(t), \qquad

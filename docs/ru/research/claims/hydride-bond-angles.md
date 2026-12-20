@@ -9,7 +9,6 @@
 
 Для гидридов с числом неподелённых электронных пар $m_{\mathrm{LP}} \in \{0, 1, 2\}$ ($\mathrm{CH}_4, \mathrm{NH}_3, \mathrm{H}_2\mathrm{O}$) и квантом упаковки $\delta_{\mathrm{pack}} = \kappa^2 / N_{12} = 1/24$ валентный угол равен:
 
-
 $$
 \cos\theta(m_{\mathrm{LP}}) = -\frac{1}{d} + m_{\mathrm{LP}}\,\delta_{\mathrm{pack}} = -\frac{8 - m_{\mathrm{LP}}}{24}.
 $$

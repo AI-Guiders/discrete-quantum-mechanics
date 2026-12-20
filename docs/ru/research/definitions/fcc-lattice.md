@@ -11,22 +11,17 @@
 
 Гранецентрированная кубическая решётка (ГЦК) $\Lambda_{\mathrm{FCC}} \subset \mathbb{Z}^3$ определяется как аддитивная подрешётка, порождённая множеством шагов кубооктаэдра $O_2(3)$:
 
-
 $$
 \Lambda_{\mathrm{FCC}} := \bigl\{\, (x_1, x_2, x_3) \in \mathbb{Z}^3 \;\big|\; x_1 + x_2 + x_3 \equiv 0 \pmod 2 \,\bigr\} = \mathrm{span}_{\mathbb{Z}}\bigl(O_2(3)\bigr).
 $$
 
-
 1.  **Рёбра и метрика Кэли:** ориентированный граф $\Gamma_{\mathrm{FCC}} = (\Lambda_{\mathrm{FCC}}, E_{\mathrm{FCC}})$ имеет рёбра $(x, y) \in E_{\mathrm{FCC}} \iff y - x \in O_2(3)$ и расстояние Кэли
-
 
 $$
 d_{\mathrm{FCC}}(x, y) = \max\!\left(\|x - y\|_\infty,\; \frac{1}{2}\|x - y\|_1\right).
 $$
 
-
 2.  **Координационные сферы $S_k := \{x \in \Lambda_{\mathrm{FCC}} \mid d_{\mathrm{FCC}}(0, x) = k\}$:** число узлов на сфере $S_k$ и число межсферных рёбер между $S_{k-1}$ и $S_k$ равны
-
 
 $$
 N_{\mathrm{shell}}(0) = 1, \qquad

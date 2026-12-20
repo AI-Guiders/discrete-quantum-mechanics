@@ -1,11 +1,20 @@
 ---
 type: Claim
-title: "Закон сохранения момента импульса"
+title: Закон сохранения момента импульса
 description: "Изотропия второго момента O_2(3) и спинорный регистр SU(2) сохраняют квантованный момент L_z в L_0 * Z на микроуровне и полный момент J в макропределе T."
+tags:
+  - claim
+  - theorem
+  - conservation-law
+  - angular-momentum
+  - isotropy
+  - dqm
+generated:
+  by: opencode/gemini-4-hydrogen
+  at: "2026-12-20T11:00:00Z"
 status: stable
-tags: [claim, theorem, conservation-law, angular-momentum, isotropy, dqm]
 domain: quantum-dynamics
-sort: M->T
+sort: "M->T"
 osn_kind: Theorem
 depends_on:
   - claims/07-cuboctahedron-laplacian-isotropy.md
@@ -13,9 +22,6 @@ depends_on:
   - claims/16a-floor0-energy-ladder-ne.md
   - claims/21b-conservation-of-momentum.md
 language: ru-RU
-generated:
-  by: opencode/gemini-4-hydrogen
-  at: "2026-12-20T11:00:00Z"
 ---
 
 # Закон сохранения момента импульса
@@ -33,5 +39,5 @@ generated:
 2. в макропределе сорта $\mathcal{T}$ для замкнутой системы симметрия тензора напряжений ($\sigma_{ij} = \sigma_{ji}$) обеспечивает точное сохранение полного момента импульса:
 
     $$
-    \frac{\mathrm{d}}{\mathrm{d}t}\int_V \bigl(\mathbf{r} \times \boldsymbol{\pi} + \mathbf{s}\bigr)\,\mathrm{d}^3 x = \mathbf{0}.
+    \frac{\mathrm{d}}{\mathrm{d}t}\int_V \bigl(\mathbf{r} \times \mathbf{\pi} + \mathbf{s}\bigr)\,\mathrm{d}^3 x = \mathbf{0}.
     $$

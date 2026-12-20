@@ -16,16 +16,13 @@
 
 **Голономия в сорте $\mathcal{T}$** — элемент калибровочной группы (или фазовый набег), возникающий при параллельном переносе состояния вдоль замкнутого контура $\gamma = \partial\Sigma$:
 
-
 $$
 \Phi_B(\Sigma) = \oint_{\partial\Sigma} \mathbf{A}\cdot d\mathbf{l} = \iint_\Sigma \mathbf{B}\cdot d\mathbf{S},
 $$
 
-
 а соответствующий фазовый фактор $e^{i\Phi_B/\Phi_0}$ воспроизводит калибровочно-инвариантный эффект Ааронова — Бома.
 
-
-Прообраз в дискретном сорте $\mathcal{M}$: [Голономия (сорт $\mathcal{M}$)](holonomy-m.md "") при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
+Прообраз в дискретном сорте $\mathcal{M}$: [Голономия (сорт $\mathcal{M}$)](holonomy-m.md) при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
