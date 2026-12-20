@@ -2,15 +2,15 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Entity` (`Constant`) · **Domain:** `foundations` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Representation in sort M:** [Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
-    - **Representation in sort T:** [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
+    - **Representation in sort M:** [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md)
+    - **Representation in sort T:** [Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
     - **Wikidata / References:** [постоянная Планка (`Q122894`)](https://www.wikidata.org/wiki/Q122894) · [ProofWiki](https://proofwiki.org/wiki/Definition:Planck's_Constant) · [nLab](<https://ncatlab.org/nlab/show/Planck's constant>) · [БРЭ](https://old.bigenc.ru/text/postoiannaia-planka-6680d7)
 
 ## Prerequisites
 
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 
-**Постоянная Планка $\hbar$** — единый масштаб действия, связывающий элементарный квант действия ячейки $\mathcal{A}_0 = \hbar/2$ в сорте $\mathcal{M}$ с планковской лестницей единиц ($\Delta t, c_0, p_0, E_0, F_0, m_{\arg}$) в сорте $\mathcal{T}$.
+**Постоянная Планка $\hbar$** — масштаб действия, который в сорте $\mathcal{M}$ задаётся целым тиком фазового кольца $s_0 = 1$, полным оборотом $h = 512\,s_0$ и порогом $\Delta\varphi_{\mathrm{disc}} = 41\,s_0$, а в сорте $\mathcal{T}$ возникает при переводе оборотов $512$-угольника в радианную меру $2\pi$: $\hbar := h / (2\pi) \approx 81{,}487\,s_0$ ($\hbar/2 \approx 40{,}744\,s_0$), независимо от $c$ и $G$.
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

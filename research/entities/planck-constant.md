@@ -1,15 +1,15 @@
 ---
 type: Entity
 title: "Постоянная Планка ħ"
-description: "Фундаментальный квант действия: минимальный фазовый сдвиг Δφ_min = 1/2 рад (A_0 = ħ/2) в сорте M и редуцированная постоянная Планка ħ в сорте T."
+description: "Фундаментальный квант действия: на сорте M элементарный тик кольца s_0 = 1 и полный оборот h = 512 s_0 (порог 41 s_0), а в сорте T при переводе в радианную меру 2pi возникает hbar = h/(2pi) ~ 81.487 s_0."
 status: stable
 tags: [entity, constant, planck-constant, action, dqm]
 domain: foundations
 osn_kind: Entity
 kind: Constant
 wikidata: "Q122894"
-sort_m: "claims/18a-natural-units-ladder.md"
-sort_t: "claims/18b-planck-si-bridge.md"
+sort_m: "claims/11c-a8-heisenberg-deadband-41.md"
+sort_t: "claims/18a-natural-units-ladder.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md
 language: ru-RU
@@ -18,4 +18,4 @@ generated:
   at: "2026-12-21T01:10:00Z"
 ---
 
-**Постоянная Планка $\hbar$** — единый масштаб действия, связывающий элементарный квант действия ячейки $\mathcal{A}_0 = \hbar/2$ в сорте $\mathcal{M}$ с планковской лестницей единиц ($\Delta t, c_0, p_0, E_0, F_0, m_{\arg}$) в сорте $\mathcal{T}$.
+**Постоянная Планка $\hbar$** — масштаб действия, который в сорте $\mathcal{M}$ задаётся целым тиком фазового кольца $s_0 = 1$, полным оборотом $h = 512\,s_0$ и порогом $\Delta\varphi_{\mathrm{disc}} = 41\,s_0$, а в сорте $\mathcal{T}$ возникает при переводе оборотов $512$-угольника в радианную меру $2\pi$: $\hbar := h / (2\pi) \approx 81{,}487\,s_0$ ($\hbar/2 \approx 40{,}744\,s_0$), независимо от $c$ и $G$.
