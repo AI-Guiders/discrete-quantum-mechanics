@@ -7,19 +7,23 @@ using System.Text;
 using System.Text.Json;
 using OpenKnowledgeFormat;
 
-var repoRoot = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory()));
-if (!Directory.Exists(Path.Combine(repoRoot, "research")))
+var repoRoot = Path.GetFullPath(Directory.GetCurrentDirectory());
+var profilePath = Args.Count > 0
+    ? Path.GetFullPath(Args[0])
+    : Path.Combine(repoRoot, "research", "profile.json");
+if (!File.Exists(profilePath))
 {
-    repoRoot = @"D:\Experiments\Personal Cursor Folder\open\mt-lattice-fluid";
+    Console.Error.WriteLine($"Profile config not found: {profilePath}");
+    Environment.Exit(1);
 }
 
-var researchRoot = Path.Combine(repoRoot, "research");
-var docsRuResearch = Path.Combine(repoRoot, "docs", "ru", "research");
-var docsEnResearch = Path.Combine(repoRoot, "docs", "en", "research");
-var wikidataCachePath = Path.Combine(repoRoot, "tools", "terminology", "wikidata_terms.json");
+var sourceProfile = LoadSourceProfile(profilePath);
+var researchRoot = Path.GetFullPath(Path.Combine(repoRoot, sourceProfile.ResearchDir));
+var wikidataCachePath = string.IsNullOrWhiteSpace(sourceProfile.WikidataCache)
+    ? ""
+    : Path.GetFullPath(Path.Combine(repoRoot, sourceProfile.WikidataCache));
 
 var wikidataByQid = LoadWikidataCache(wikidataCachePath);
-var sourceProfile = LoadSourceProfile(Path.Combine(researchRoot, "profile.json"));
 
 // 1. Profile specialization: open-science-network/v1
 var osnProfile = new KnowledgeProfile(
@@ -94,17 +98,19 @@ foreach (var c in scan.Concepts)
 var graph = ConceptGraph.Build(docs, dependencyKey: "depends_on");
 foreach (var (path, doc) in docs)
 {
-    if (string.Equals(GetExt(doc, "sort"), "M", StringComparison.Ordinal))
+    var docSort = GetExt(doc, "sort");
+    if (string.IsNullOrWhiteSpace(docSort)) continue;
+    foreach (var guard in sourceProfile.SortPurityGuards)
     {
+        if (!string.Equals(docSort, guard.SourceSort, StringComparison.Ordinal)) continue;
         foreach (var dep in graph.GetDependencies(path))
         {
             if (docs.TryGetValue(dep, out var depDoc))
             {
                 var depSort = GetExt(depDoc, "sort");
-                if (string.Equals(depSort, "T", StringComparison.Ordinal)
-                    || string.Equals(depSort, "M->T", StringComparison.Ordinal))
+                if (depSort is not null && guard.ForbiddenDependencySorts.Contains(depSort))
                 {
-                    Console.Error.WriteLine($"Sort purity error: '{path}' (sort: M) cannot depend on '{dep}' (sort: {depSort}).");
+                    Console.Error.WriteLine($"Sort purity error: '{path}' (sort: {docSort}) cannot depend on '{dep}' (sort: {depSort}).");
                     Environment.Exit(1);
                 }
             }
@@ -113,9 +119,11 @@ foreach (var (path, doc) in docs)
 }
 var topoClaims = graph.TopologicalOrder((path, _) => path.StartsWith("claims/", StringComparison.Ordinal));
 
-// 5. Render portal pages into docs/ru/research and docs/en/research
-foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResearch, "en") })
+// 5. Render portal pages into configured output directories
+foreach (var outputTarget in sourceProfile.Outputs)
 {
+    var outRoot = Path.GetFullPath(Path.Combine(repoRoot, outputTarget.Dir));
+    var langCode = outputTarget.Lang;
     if (Directory.Exists(outRoot))
     {
         foreach (var existing in Directory.GetFiles(outRoot, "*.md", SearchOption.AllDirectories))
@@ -141,7 +149,7 @@ foreach (var (outRoot, langCode) in new[] { (docsRuResearch, "ru"), (docsEnResea
     WritePortalIndex(outRoot, langCode, docs, graph, topoClaims);
 }
 
-Console.WriteLine($"Generated {docs.Count} concept pages + index into docs/ru/research/ and docs/en/research/ (DAG: {topoClaims.Count} claims).");
+Console.WriteLine($"Generated {docs.Count} concept pages + index into configured outputs ({string.Join(", ", sourceProfile.Outputs.Select(o => o.Dir))}; DAG: {topoClaims.Count} claims).");
 
 static string NormalizeRel(string p) => p.Replace('\\', '/').TrimStart('/');
 
@@ -215,14 +223,50 @@ static string ResolveSourceLabel(string fileRef, SourceProfile profile)
 
 static SourceProfile LoadSourceProfile(string path)
 {
-    if (!File.Exists(path))
-    {
-        return new SourceProfile("", "Источник", Array.Empty<PrefixMapping>());
-    }
     using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
     var root = doc.RootElement;
+    var resDir = root.TryGetProperty("research_dir", out var rd) ? (rd.GetString() ?? "research") : "research";
+    var wdCache = root.TryGetProperty("wikidata_cache", out var wc) ? (wc.GetString() ?? "") : "";
     var defBase = root.TryGetProperty("default_file_base", out var db) ? (db.GetString() ?? "") : "";
     var defLabel = root.TryGetProperty("default_label", out var dl) ? (dl.GetString() ?? "Источник") : "Источник";
+    var passportTitle = root.TryGetProperty("passport_title", out var pt) ? (pt.GetString() ?? "Паспорт OKF / OSN") : "Паспорт OKF / OSN";
+
+    var outputs = new List<OutputTarget>();
+    if (root.TryGetProperty("outputs", out var outArr) && outArr.ValueKind == JsonValueKind.Array)
+    {
+        foreach (var item in outArr.EnumerateArray())
+        {
+            var dir = item.TryGetProperty("dir", out var dv) ? (dv.GetString() ?? "") : "";
+            var lang = item.TryGetProperty("lang", out var lv) ? (lv.GetString() ?? "en") : "en";
+            if (!string.IsNullOrWhiteSpace(dir))
+            {
+                outputs.Add(new OutputTarget(dir, lang));
+            }
+        }
+    }
+
+    var guards = new List<SortPurityGuard>();
+    if (root.TryGetProperty("sort_purity_guards", out var guardArr) && guardArr.ValueKind == JsonValueKind.Array)
+    {
+        foreach (var item in guardArr.EnumerateArray())
+        {
+            var src = item.TryGetProperty("source_sort", out var sv) ? (sv.GetString() ?? "") : "";
+            var forbidden = new HashSet<string>(StringComparer.Ordinal);
+            if (item.TryGetProperty("forbidden_dependency_sorts", out var fv) && fv.ValueKind == JsonValueKind.Array)
+            {
+                foreach (var f in fv.EnumerateArray())
+                {
+                    var fs = f.GetString();
+                    if (!string.IsNullOrWhiteSpace(fs)) forbidden.Add(fs);
+                }
+            }
+            if (!string.IsNullOrWhiteSpace(src) && forbidden.Count > 0)
+            {
+                guards.Add(new SortPurityGuard(src, forbidden));
+            }
+        }
+    }
+
     var list = new List<PrefixMapping>();
     if (root.TryGetProperty("file_prefix_mappings", out var arr) && arr.ValueKind == JsonValueKind.Array)
     {
@@ -238,11 +282,21 @@ static SourceProfile LoadSourceProfile(string path)
             }
         }
     }
-    return new SourceProfile(defBase, defLabel, list);
+    return new SourceProfile(resDir, wdCache, defBase, defLabel, passportTitle, outputs, guards, list);
 }
 
 record PrefixMapping(string Prefix, bool StripPrefix, string BaseUrl, string Label);
-record SourceProfile(string DefaultFileBase, string DefaultLabel, IReadOnlyList<PrefixMapping> Mappings);
+record OutputTarget(string Dir, string Lang);
+record SortPurityGuard(string SourceSort, HashSet<string> ForbiddenDependencySorts);
+record SourceProfile(
+    string ResearchDir,
+    string WikidataCache,
+    string DefaultFileBase,
+    string DefaultLabel,
+    string PassportTitle,
+    IReadOnlyList<OutputTarget> Outputs,
+    IReadOnlyList<SortPurityGuard> SortPurityGuards,
+    IReadOnlyList<PrefixMapping> Mappings);
 
 static string StripLeadingH1(string body)
 {
@@ -316,7 +370,7 @@ static void RenderConceptPage(
     {
         $"# {title}",
         "",
-        "!!! info \"Паспорт OKF / OSN\"",
+        $"!!! info \"{sourceProfile.PassportTitle}\"",
         $"    - **Тип:** `{fm.Type}` (`{kind}`){domStr}{sortStr} · **Статус:** `{status}` · **Язык:** `{lang}`"
     };
 
