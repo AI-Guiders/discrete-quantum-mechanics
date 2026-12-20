@@ -1,7 +1,7 @@
 # Теорема A1: каузальность одношаговой эволюции на O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `14/158` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `14/161` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -50,6 +50,7 @@
 - [Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](16-zigzag-mass-mechanism.md)
 - [Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
+- [Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора](fcc-four-channels-and-selection-rules.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](vortex-singularity-regularization.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

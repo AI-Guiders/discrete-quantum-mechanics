@@ -1,7 +1,7 @@
 # Обратимость и двухтактовость локальной эволюции
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `4/158` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `4/161` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `151/158` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `154/161` · **Language:** `ru-RU`
 
 ## Prerequisites
 

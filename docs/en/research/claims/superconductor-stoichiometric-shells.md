@@ -1,7 +1,7 @@
 # Оболочечные зарядовые замыкания сверхпроводников и сплавов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `145/158` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `148/161` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Ядерные магические оболочки на кубооктаэдрическом носителе
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `118/158` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `121/161` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Электрослабая полка Этажа 2 и лестница масс v, m_H, m_t
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `95/158` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `95/161` · **Language:** `ru-RU`
 
 ## Prerequisites
 
