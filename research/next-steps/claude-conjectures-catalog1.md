@@ -2,8 +2,16 @@
 type: Claim
 title: "Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)"
 description: "Полный срез по 44 гипотезам Chapter I и Chapter III (conjectures.claude.com): 5/5 расщеплений 3-й позиции в Октете II Румера, окна сплайсинга [12, 42] и пограничные случаи для проверки."
+tags:
+  - next-steps
+  - hypothesis
+  - claude-conjectures
+  - genetics
+  - splicing
+generated:
+  by: opencode/gemini-4-hydrogen
+  at: "2026-12-19T14:45:00Z"
 status: draft
-tags: [next-steps, hypothesis, claude-conjectures, genetics, splicing]
 domain: biology
 sort: M
 osn_kind: Hypothesis
@@ -12,29 +20,24 @@ depends_on:
   - claims/splicing-branch-window-12-42.md
 source_url: "https://conjectures.claude.com/genome-gazing"
 language: ru-RU
-generated:
-  by: opencode/gemini-4-hydrogen
-  at: "2026-12-19T14:45:00Z"
 ---
-
-# Сверка с Catalog I (Claude Conjectures)
 
 Рабочая гипотеза и полный срез по внешнему каталогу `conjectures.claude.com` (Catalog I: *Genome Gazing*, декабрь 2026) — до лабораторной проверки этих кандидатов.
 
 ## 1. Chapter I (`genetic-codes`, все 44 гипотезы)
 
 - **Расщепление синонимичной пары 3-й позиции ($b_3 \oplus 1$) — 5 из 5 в Октете II Румера:**
-  1. **I** (`GAA / GAG` → 23rd AA / Glu, `GA*`, $s=11 \leftrightarrow 4$ `CU*`)
-  2. **XI** (`AGU / AGC` → Ser / Arg, `AG*`, $s=14 \leftrightarrow 1$ `UC*`)
-  3. **XVI** (`UGU / UGC` → Cys / Trp, `UG*`, $s=2 \leftrightarrow 13$ `AC*`; авторы отмечают потолок до $+8$ слотов)
-  4. **XXV** (`AAA / AAG` → разные формы Lys, `AA*`, $s=15 \leftrightarrow 0$ `UU*`)
-  5. **XXXII** (`CAG / CAA` → Glu / Gln, `CA*`, $s=7 \leftrightarrow 8$ `GU*`)
+  1. **I** (`GAA / GAG` → 23rd AA / Glu, `GA*`, $s=14 \leftrightarrow 1$ `UC*`)
+  2. **XI** (`AGU / AGC` → Ser / Arg, `AG*`, $s=11 \leftrightarrow 4$ `CU*`)
+  3. **XVI** (`UGU / UGC` → Cys / Trp, `UG*`, $s=3 \leftrightarrow 12$ `GU*`; авторы отмечают потолок до $+8$ слотов)
+  4. **XXV** (`AAA / AAG` → разные формы Lys, `AA*`, $s=10 \leftrightarrow 5$ `CC*`)
+  5. **XXXII** (`CAG / CAA` → Glu / Gln, `CA*`, $s=6 \leftrightarrow 9$ `AC*`)
   Среди всех 44 гипотез зафиксировано **0** расщеплений пары $b_3 \leftrightarrow b_3 \oplus 1$ в Октете I.
 - **Прямые маркеры Октета I и витка B-ДНК:**
   - **XXIII** (`CU` как 2-буквенный кодон Thr): стебель `CU*` ($s=4$) лежит в 4-кратно вырожденном Октете I, где 3-я буква не несёт смысла.
   - **XXII** (шаг метилирования CpG 9–10 оснований): совпадает с одним витком $n_{\mathrm{turn}} = |O_2(3)| - 2 = 10$ / $h_{\mathrm{stack}} = 9$.
 - **Пограничный случай для отслеживания:**
-  - **XXVIII** (`ACA` → цистеат): `AC*` ($s=13$) относится к Октету I (в описании указано переназначение кодона `ACA`, не описано как расщепление пары `U/C`).
+  - **XXVIII** (`ACA` → цистеат): `AC*` ($s=9$) относится к Октету I (в описании указано переназначение кодона `ACA`, не описано как расщепление пары `U/C`).
 
 ## 2. Chapter III (`splicing`, #1–35)
 

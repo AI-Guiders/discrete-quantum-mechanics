@@ -1,7 +1,7 @@
 # Синонимичность 14/16 стеблей и сохранение октетов Румера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `187/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `187/190` · **Language:** `ru-RU`
     - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Prerequisites

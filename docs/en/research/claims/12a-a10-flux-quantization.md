@@ -1,7 +1,7 @@
 # Теорема A10: целочисленное квантование потока и заряда
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `26/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `26/190` · **Language:** `ru-RU`
 
 ## Prerequisites
 

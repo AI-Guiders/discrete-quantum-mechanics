@@ -1,7 +1,7 @@
 # Сбалансированный троичный 4-тритный кодек в коридоре Гейзенберга [-40, +40], бабочка Грея и запорный экран 833
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `120/189` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `120/190` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [сбалансированная троичная система счисления (`Q2346165`)](https://www.wikidata.org/wiki/Q2346165) · [ProofWiki](https://proofwiki.org/wiki/Definition:Balanced_Ternary_Representation)
 
 ## Предпосылки

@@ -1,7 +1,7 @@
 # Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `17/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `17/190` · **Language:** `ru-RU`
 
 ## Prerequisites
 

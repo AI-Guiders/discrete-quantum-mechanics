@@ -1,7 +1,7 @@
 # Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `153/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `153/190` · **Language:** `ru-RU`
     - **Wikidata / References:** [67P/Чурюмова — Герасименко (`Q844672`)](https://www.wikidata.org/wiki/Q844672) · [БРЭ](https://old.bigenc.ru/text/kometa-churiumova-gerasimenko-f6c7a4)
 
 ## Prerequisites

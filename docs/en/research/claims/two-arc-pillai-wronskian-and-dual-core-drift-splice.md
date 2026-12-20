@@ -1,7 +1,7 @@
 # Двухдуговой хордовый вронскиан Пиллаи, встречная склейка Безу и сохранение двойственного дрейфа нечётного ядра
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `175/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `175/190` · **Language:** `ru-RU`
     - **Wikidata / References:** [Крейг Вашингтон (`Q1138504`)](https://www.wikidata.org/wiki/Q1138504)
 
 ## Prerequisites

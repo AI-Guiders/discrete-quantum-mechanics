@@ -1,7 +1,7 @@
 # L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/190` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -31,6 +31,7 @@ $$
 ## Dependents
 
 - [Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
+- [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](codon-stem-hbond-stability-and-rumer-threshold.md)
 - [Дискретный закон Гесса на замкнутом цикле Z/512Z](discrete-hess-law-cycle.md)
 - [Билинейные операторы многочастичного окружения](multibody-holonomy-bilinear-operators.md)
 - [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](singlet-fission-silicon-photovoltaics-128-lock.md)

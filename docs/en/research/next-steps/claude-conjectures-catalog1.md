@@ -15,11 +15,11 @@
 
 -  **Расщепление синонимичной пары 3-й позиции ($b_3 \oplus 1$) — 5 из 5 в Октете II Румера:**
   
-  1.  **I** (`GAA / GAG` → 23rd AA / Glu, `GA*`, $s=11 \leftrightarrow 4$ `CU*`)
-  2.  **XI** (`AGU / AGC` → Ser / Arg, `AG*`, $s=14 \leftrightarrow 1$ `UC*`)
-  3.  **XVI** (`UGU / UGC` → Cys / Trp, `UG*`, $s=2 \leftrightarrow 13$ `AC*`; авторы отмечают потолок до $+8$ слотов)
-  4.  **XXV** (`AAA / AAG` → разные формы Lys, `AA*`, $s=15 \leftrightarrow 0$ `UU*`)
-  5.  **XXXII** (`CAG / CAA` → Glu / Gln, `CA*`, $s=7 \leftrightarrow 8$ `GU*`)
+  1.  **I** (`GAA / GAG` → 23rd AA / Glu, `GA*`, $s=14 \leftrightarrow 1$ `UC*`)
+  2.  **XI** (`AGU / AGC` → Ser / Arg, `AG*`, $s=11 \leftrightarrow 4$ `CU*`)
+  3.  **XVI** (`UGU / UGC` → Cys / Trp, `UG*`, $s=3 \leftrightarrow 12$ `GU*`; авторы отмечают потолок до $+8$ слотов)
+  4.  **XXV** (`AAA / AAG` → разные формы Lys, `AA*`, $s=10 \leftrightarrow 5$ `CC*`)
+  5.  **XXXII** (`CAG / CAA` → Glu / Gln, `CA*`, $s=6 \leftrightarrow 9$ `AC*`)
        Среди всех 44 гипотез зафиксировано **0** расщеплений пары $b_3 \leftrightarrow b_3 \oplus 1$ в Октете I.
 -  **Прямые маркеры Октета I и витка B-ДНК:**
   
@@ -27,7 +27,7 @@
   -  **XXII** (шаг метилирования CpG 9–10 оснований): совпадает с одним витком $n_{\mathrm{turn}} = |O_2(3)| - 2 = 10$ / $h_{\mathrm{stack}} = 9$.
 -  **Пограничный случай для отслеживания:**
   
-  -  **XXVIII** (`ACA` → цистеат): `AC*` ($s=13$) относится к Октету I (в описании указано переназначение кодона `ACA`, не описано как расщепление пары `U/C`).
+  -  **XXVIII** (`ACA` → цистеат): `AC*` ($s=9$) относится к Октету I (в описании указано переназначение кодона `ACA`, не описано как расщепление пары `U/C`).
 
 
 ## 2. Chapter III (`splicing`, #1–35)

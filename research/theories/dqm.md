@@ -2,17 +2,24 @@
 type: Theory
 title: "Discrete Quantum Mechanics (DQM): Единое естествознание"
 description: "Единая дискретная модель <M, T> на решётке O_2(3) x Z_512 с тройкой Хоара {P} T {Q}; все домены естествознания выводятся из одного Claim Graph."
+tags:
+  - theory
+  - osn
+  - dqm
+  - unified-natural-science
+generated:
+  by: opencode/gemini-4-hydrogen
+  at: "2026-12-19T14:15:00Z"
 status: stable
-tags: [theory, osn, dqm, unified-natural-science]
 osn_kind: Theory
-sort: M|T
+sort: "M|T"
 abbr:
-  DQM: "Discrete Quantum Mechanics (дискретная квантовая механика)"
-  ДКМ: "Дискретная квантовая механика"
-  OKF: "Open Knowledge Format"
-  OSN: "Open Science Network"
-  DAG: "Ориентированный ациклический граф (Directed Acyclic Graph)"
-hoare_pre: "U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим"
+  DQM: Discrete Quantum Mechanics (дискретная квантовая механика)
+  ДКМ: Дискретная квантовая механика
+  OKF: Open Knowledge Format
+  OSN: Open Science Network
+  DAG: Ориентированный ациклический граф (Directed Acyclic Graph)
+hoare_pre: U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим
 hoare_post: "d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция"
 depends_on:
   - claims/01-no-external-observer.md
@@ -127,11 +134,9 @@ depends_on:
   - claims/29c-constructive-reals-stern-brocot-and-malcev.md
   - claims/z4-rumer-synonymy-14-of-16.md
   - claims/kraft-mcmillan-variable-step-codon-surgery.md
-file: "lean/MtCarrier/Spec.lean"
+  - claims/codon-stem-hbond-stability-and-rumer-threshold.md
+file: lean/MtCarrier/Spec.lean
 language: ru-RU
-generated:
-  by: opencode/gemini-4-hydrogen
-  at: "2026-12-19T14:15:00Z"
 ---
 
 # Discrete Quantum Mechanics (DQM): Единое естествознание

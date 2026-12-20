@@ -1633,5 +1633,35 @@
     "bre_id": "kometa-churiumova-gerasimenko-f6c7a4",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "психостимулятор": {
+    "query": "психостимулятор",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q211036",
+    "label_ru": "психостимулятор",
+    "label_en": "stimulant",
+    "aliases_ru": [
+      "стимуляторы",
+      "стимулятор",
+      "психостимуляторы",
+      "психотоники",
+      "психотонические средства",
+      "психостимулирующие средства",
+      "психомоторные стимуляторы",
+      "психоактивные вещества"
+    ],
+    "aliases_en": [
+      "psychostimulants",
+      "central nervous system stimulants",
+      "central stimulants"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

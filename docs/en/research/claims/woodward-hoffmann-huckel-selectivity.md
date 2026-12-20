@@ -1,7 +1,7 @@
 # Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `184/189` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `184/190` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -27,6 +27,10 @@
    
    -  при $N_\pi = 4n + 2$ ($6$-вершинный гексагональный срез $\{111\}$ кубооктаэдра, $[4+2]$): $\Phi_{\mathrm{ring}} \equiv 512n + 512 \equiv 0 \pmod{512}$, $C(0) = +128$;
    -  при $N_\pi = 4n$ ($4$-вершинная квадратная грань $\square$, $[2+2]$): $\Phi_{\mathrm{ring}} \equiv 512n + 256 \equiv 256 \pmod{512}$, $C(256) = -128$ (требуется фотохимическое возбуждение на $6$ квантов).
+
+## Dependents
+
+- [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](codon-stem-hbond-stability-and-rumer-threshold.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

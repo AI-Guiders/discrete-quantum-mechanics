@@ -16,7 +16,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](theories/quantum-field-theory.md)
 - [Специальная теория относительности (СТО)](theories/special-relativity.md)
 
-## Claim Graph (topological order, 189 claims)
+## Claim Graph (topological order, 190 claims)
 
 1. `Axiom` (`foundations`, `M`) — [Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](claims/01-no-external-observer.md)
 2. `Theorem` (`foundations`, `M`) — [Отсутствие внешней памяти у физической природы](claims/02a-no-external-memory.md)
@@ -206,7 +206,8 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 186. `Theorem` (`quantum-dynamics`, `M`) — [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](claims/world-field-lagrangian-hamiltonian.md)
 187. `Theorem` (`genetics`, `M`) — [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md)
 188. `Theorem` (`genetics`, `M`) — [Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера](claims/kraft-mcmillan-variable-step-codon-surgery.md)
-189. `Hypothesis` (`biology`, `M->T`) — [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](claims/saturation-mutagenesis-and-counterphase-bio-cad.md)
+189. `Theorem` (`genetics`, `M`) — [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](claims/codon-stem-hbond-stability-and-rumer-threshold.md)
+190. `Hypothesis` (`biology`, `M->T`) — [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](claims/saturation-mutagenesis-and-counterphase-bio-cad.md)
 
 ## Publications (Publication)
 
@@ -408,6 +409,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Вывод тождества храповика floor(+u/D) + floor(-u/D) = -1 и отношений импеданса 25, 587, 833](proofs/chiral-floor-phase-ratchet-and-plaquette-accumulator-text.md)
 - [Формальная верификация шара B_3 = 147 в Lean 4](proofs/chromatin-nucleosome-ball-147-lean4.md)
 - [Вывод мощности трёхсферного шара B_3(3) = 147](proofs/chromatin-nucleosome-ball-147-text.md)
+- [Вывод инвариантов H_stem(s) + H_stem(R(s)) = 10, J(s) + J(R(s)) = 3 и линейного порога J(s) >= 2 для Октета I](proofs/codon-stem-hbond-stability-and-rumer-threshold-text.md)
 - [Формальная верификация полного квантования наблюдаемых в Lean 4](proofs/complete-quantization-phase-space-and-observables-lean4.md)
 - [Вывод полного квантования фазового пространства и наблюдаемых](proofs/complete-quantization-phase-space-and-observables-text.md)
 - [Формальная верификация куперовского 2e-ротатора в Lean 4](proofs/cooper-pair-2e-rotator-lean4.md)
