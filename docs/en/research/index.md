@@ -76,6 +76,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `Text` — [Текстовое доказательство конечности локального регистра Z_{2^m}](proofs/02b-finite-cell-register-text.md)
 - `Machine` — [Формальное доказательство обратимости без тепловыделения Ландауэра в Lean 4](proofs/02c-reversible-two-step-evolution-lean4.md)
 - `Text` — [Текстовое доказательство обратимости и двухтактовости эволюции](proofs/02c-reversible-two-step-evolution-text.md)
+- `External` — [Теорема Михайлеску (бывшая гипотеза Каталана)](proofs/03-catalan-equation-external.md)
 - `Machine` — [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md)
 - `Machine` — [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md)
 - `Text` — [Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3](proofs/03-catalan-equation-text.md)

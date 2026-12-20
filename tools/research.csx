@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind", "verifier", "prover", "file", "theorem"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -274,6 +274,18 @@ static void RenderConceptPage(
         lines.Add($"    - **Теорема:** `{theoremRef}`");
     }
 
+    var citation = GetExt(doc, "citation");
+    if (!string.IsNullOrWhiteSpace(citation))
+    {
+        lines.Add($"    - **Публикация:** {citation}");
+    }
+
+    var extUrl = GetExt(doc, "url");
+    if (!string.IsNullOrWhiteSpace(extUrl))
+    {
+        lines.Add($"    - **Внешняя ссылка:** [{extUrl}]({extUrl})");
+    }
+
     var entityRef = GetExt(doc, "entity");
     if (!string.IsNullOrWhiteSpace(entityRef) && docs.TryGetValue(entityRef, out var entityDoc))
     {
@@ -383,6 +395,8 @@ static void RenderConceptPage(
             var pLean = GetExt(pDoc, "lean_ref");
             var pFile = GetExt(pDoc, "file");
             var pBook = GetExt(pDoc, "book_ref");
+            var pCitation = GetExt(pDoc, "citation");
+            var pUrl = GetExt(pDoc, "url");
             var pVerifier = GetExt(pDoc, "prover") ?? GetExt(pDoc, "verifier");
             var pTheorem = GetExt(pDoc, "theorem");
             var targetFile = !string.IsNullOrWhiteSpace(pFile) ? pFile : pLean;
@@ -407,6 +421,17 @@ static void RenderConceptPage(
             if (!string.IsNullOrWhiteSpace(pBook))
             {
                 lines.Add($"*Источник:* [`{pBook}`]({BookGithubBase}{pBook})");
+                lines.Add("");
+            }
+            if (!string.IsNullOrWhiteSpace(pCitation))
+            {
+                var urlSuffix = string.IsNullOrWhiteSpace(pUrl) ? "" : $" ([источник]({pUrl}))";
+                lines.Add($"*Публикация:* {pCitation}{urlSuffix}");
+                lines.Add("");
+            }
+            else if (!string.IsNullOrWhiteSpace(pUrl))
+            {
+                lines.Add($"*Ссылка:* [{pUrl}]({pUrl})");
                 lines.Add("");
             }
             lines.Add(StripLeadingH1(bodies[pRel]));
