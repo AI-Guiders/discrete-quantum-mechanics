@@ -69,6 +69,11 @@ depends_on:
   - claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md
   - claims/20e-transverse-wave-momentum-lemma.md
   - claims/20f-symmetric-strain-tensor-dof-lemma.md
+  - claims/21a-conservation-of-energy.md
+  - claims/21b-conservation-of-momentum.md
+  - claims/21c-conservation-of-angular-momentum.md
+  - claims/21d-discrete-noether-theorem.md
+  - claims/21e-second-and-third-laws-of-thermodynamics.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU

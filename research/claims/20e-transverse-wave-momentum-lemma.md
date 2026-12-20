@@ -9,7 +9,7 @@ sort: M->T
 osn_kind: Lemma
 depends_on:
   - claims/20a-gravity-elastic-regge-einstein.md
-  - claims/19a-navier-stokes-and-vortex-regularization.md
+  - claims/21b-conservation-of-momentum.md
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

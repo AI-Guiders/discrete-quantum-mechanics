@@ -79,4 +79,4 @@ $$
 
 ---
 
-← [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](20f-symmetric-strain-tensor-dof-lemma.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →
+← [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md) | [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md) →

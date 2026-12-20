@@ -65,6 +65,9 @@ $$
 ## Следствия (где используется)
 
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
+- [21a. Закон сохранения энергии](21a-conservation-of-energy.md)
+- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

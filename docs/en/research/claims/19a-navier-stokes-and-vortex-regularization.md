@@ -9,6 +9,7 @@
 - [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
 - [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
 - [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](19-bohm-pressure-lemma.md)
+- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
 
@@ -37,9 +38,8 @@
 
 ## Следствия (где используется)
 
-- [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
 
-← [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](19-bohm-pressure-lemma.md) | [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md) →
+← [21b. Закон сохранения импульса](21b-conservation-of-momentum.md) | [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md) →

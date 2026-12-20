@@ -29,6 +29,8 @@ $$
 
 - [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
 - [19c. Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md)
+- [21a. Закон сохранения энергии](21a-conservation-of-energy.md)
+- [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

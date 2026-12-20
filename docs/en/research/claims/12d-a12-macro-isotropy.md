@@ -40,6 +40,7 @@
 
 ## Следствия (где используется)
 
+- [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
