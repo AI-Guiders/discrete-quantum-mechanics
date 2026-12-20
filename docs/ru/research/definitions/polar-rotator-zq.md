@@ -3,27 +3,25 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
 
-Для произвольного положительного целого четверть-периода $Q \in \mathbb{N}_+$ на циклическом фазовом кольце $\mathbb{Z}_{4Q}$ **окружностью радиуса $Q$ в норме $L^1$** ($L^1$-ромбом, топологически — квадратом) называется множество целочисленных точек
+Пусть $Q \in \mathbb{N}_+$. **Окружность радиуса $Q$ в норме $L^1$** ($L^1$-ромб):
 
 $$
 S_{L^1}(Q) := \bigl\{(x, y) \in \mathbb{Z}^2 : |x| + |y| = Q\bigr\}.
 $$
 
-Вектор состояния дискретного ротатора $\mathbf{u}_Q(\varphi)$ определяется кусочно-линейным обходом четырёх квадрантов $S_{L^1}(Q)$:
+**Дискретный ротатор** $\mathbf{u}_Q : \mathbb{Z}/4Q\mathbb{Z} \to S_{L^1}(Q)$:
 
 $$
-\mathbf{u}_Q(\varphi) = \begin{pmatrix} \mathcal{C}_Q(\varphi) \\ \mathcal{S}_Q(\varphi) \end{pmatrix} \in [-Q, +Q]^2, \qquad
-\|\mathbf{u}_Q(\varphi)\|_1 = |\mathcal{C}_Q(\varphi)| + |\mathcal{S}_Q(\varphi)| \equiv Q.
+\mathbf{u}_Q(\varphi) = \begin{pmatrix} \mathcal{C}_Q(\varphi) \\ \mathcal{S}_Q(\varphi) \end{pmatrix}, \qquad
+\mathbf{u}_Q(\varphi) = \begin{pmatrix} Q - \varphi \\ \varphi \end{pmatrix} \quad (0 \le \varphi \le Q),
 $$
 
-В первом квадранте ($0 \le \varphi \le Q$) компоненты линейны: $\mathcal{C}_Q(\varphi) = Q - \varphi$, $\mathcal{S}_Q(\varphi) = \varphi$, а продолжение на все квадранты задаётся действием симплектической матрицы поворота $J \in \mathrm{SL}_2(\mathbb{Z})$ на четверть периода $Q$:
-
 $$
-\mathbf{u}_Q(\varphi + Q) = J\,\mathbf{u}_Q(\varphi) = \begin{pmatrix} -\mathcal{S}_Q(\varphi) \\ +\mathcal{C}_Q(\varphi) \end{pmatrix}, \qquad
-J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 = -I_2.
+\mathbf{u}_Q(\varphi + Q) = J\,\mathbf{u}_Q(\varphi), \qquad
+J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z}), \qquad J^2 = -I_2.
 $$
 
-Целочисленный полярный радиус $M$ и фазовый угол $\varphi$ для декартова вектора $\mathbf{x} = (X, Y)^{\mathsf{T}} = M\,\mathbf{u}_Q(\varphi)$ определяются через $L^1$-норму $\|\mathbf{x}\|_1 = |X| + |Y|$.
+**Полярные координаты** $(M, \varphi)$ вектора $\mathbf{x} = (X, Y)^{\mathsf{T}} = M\,\mathbf{u}_Q(\varphi)$ определяются через $\|\mathbf{x}\|_1 = |X| + |Y| = M Q$.
 
 ## Следствия (где используется)
 
