@@ -21,6 +21,7 @@ depends_on:
   - claims/05-nearest-edge-step.md
   - claims/06-cuboctahedron-so3-dimension.md
   - claims/07-cuboctahedron-laplacian-isotropy.md
+  - claims/07b-cuboctahedron-spheres-and-surface.md
   - claims/08a-a1-causality.md
   - claims/08b-a2-locality.md
   - claims/08c-a15-iv263-seed.md

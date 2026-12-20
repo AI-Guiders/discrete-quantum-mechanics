@@ -8,6 +8,7 @@ domain: gravity
 sort: M->T
 osn_kind: Theorem
 depends_on:
+  - claims/07b-cuboctahedron-spheres-and-surface.md
   - claims/20a-gravity-elastic-regge-einstein.md
   - claims/09a-a5-vacuum-floor.md
 language: ru-RU

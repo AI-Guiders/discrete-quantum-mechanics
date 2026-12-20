@@ -8,6 +8,7 @@ domain: electrodynamics
 sort: M
 osn_kind: Theorem
 depends_on:
+  - claims/07b-cuboctahedron-spheres-and-surface.md
   - claims/15a-coulomb-force-channels-m97.md
   - definitions/fine-structure-constant-m.md
 language: ru-RU

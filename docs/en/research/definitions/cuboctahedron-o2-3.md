@@ -32,6 +32,7 @@ $$
 
 - [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
 - [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](../claims/07-cuboctahedron-laplacian-isotropy.md)
+- [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](../claims/07b-cuboctahedron-spheres-and-surface.md)
 - [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](../claims/08a-a1-causality.md)
 - [08b. Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md)
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](../claims/09a-a5-vacuum-floor.md)

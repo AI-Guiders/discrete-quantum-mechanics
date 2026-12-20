@@ -8,6 +8,7 @@ domain: quantum-dynamics
 sort: M->T
 osn_kind: Theorem
 depends_on:
+  - claims/07b-cuboctahedron-spheres-and-surface.md
   - definitions/speed-of-light-m.md
   - definitions/speed-of-light-t.md
   - claims/08a-a1-causality.md
