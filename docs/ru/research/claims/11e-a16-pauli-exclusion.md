@@ -30,4 +30,5 @@
 
 ## Следствия
 
+- [Вывод энергии Ферми и предела вырождения из запрета Паули A16 и потолка A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

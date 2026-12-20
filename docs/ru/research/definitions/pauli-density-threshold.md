@@ -22,3 +22,4 @@ $$
 ## Следствия
 
 - [Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули](../claims/planetary-phase-geodynamo-pauli-flip.md)
+- [Вывод энергии Ферми и предела вырождения из запрета Паули A16 и потолка A7](../next-steps/fermi-energy-and-degeneracy-limit.md)

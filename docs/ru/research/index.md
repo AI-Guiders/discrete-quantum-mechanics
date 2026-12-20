@@ -493,4 +493,5 @@
 
 - [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](next-steps/claude-conjectures-catalog1.md)
 - [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](next-steps/dynamic-codon-step-length.md)
+- [Вывод энергии Ферми и предела вырождения из запрета Паули A16 и потолка A7](next-steps/fermi-energy-and-degeneracy-limit.md)
 - [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](next-steps/qcd-instanton-branch-flip.md)

@@ -48,4 +48,5 @@ $$
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](superconductor-stoichiometric-shells.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](vortex-singularity-regularization.md)
 - [Полупорог плотности Паули P_Pauli(3) = 2048](../definitions/pauli-density-threshold.md)
+- [Вывод энергии Ферми и предела вырождения из запрета Паули A16 и потолка A7](../next-steps/fermi-energy-and-degeneracy-limit.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
