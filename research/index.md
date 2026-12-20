@@ -141,7 +141,9 @@ generated:
 * [Задача: ядро матрицы связей гравитационной волны Ma = 0](problems/gw-kernel-matrix-m.md) - Найти ранг матрицы M, размерность пространства решений и параметризацию общего решения однородной системы Ma = 0 в свободных координатах (A_11, A_12).
 * [Задача: множитель затухания на решётке и асимптотики туннелирования](problems/lattice-tunneling-asymptotics.md) - Решить уравнение (tau + tau^-1)/2 - 1 = u для убывающей ветви tau in (0, 1) и найти асимптотики при u << 1 (ВКБ) и u >> 1 (логарифмическая).
 * [Задача: отбор объединений орбит Мура по делимости (1 + z) | 520](problems/moore-orbits-isotropy-divisibility.md) - Найти все непустые объединения трёх O_h-орбит окрестности Мура O_1(3), O_2(3), O_3(3), для которых (1 + z) делит 520.
+* [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](problems/planck-si-units-ladder.md) - По заданным A_0 = hbar / 2, dh = l_P и отношению скоростей c = kappa * c_0 (kappa = 1/sqrt(2)) вычислить dt, c_0, p_0, E_0, F_0 и m_arg в планковских единицах.
 * [Задача: линейная поправка к углу треугольника Редже K_3](problems/regge-triangle-angle-perturbation.md) - Найти линейное по деформациям eps_a, eps_b, eps_c изменение угла theta_f^(c) напротив ребра c в почти равностороннем треугольнике с длинами l_i = l_P (1 + eps_i).
+* [Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг](problems/verlet-uniqueness-system.md) - Из сдвиговой инвариантности и сохранения ориентированного фазового объёма det J = 1 для линейной двухтактовой рекурсии на Z_512^2 найти (alpha, beta) и явное обращение.
 
 # Proofs
 
@@ -178,7 +180,7 @@ generated:
 * [Машинное доказательство спинорной когерентности A4 в Lean 4 (PolarVerletParabola.lean)](proofs/09c-a4-spinor-coherence-lean4.md) - Теорема a3_a4_from_single_9bit_catalan_word_action в lean/MtCarrier/PolarVerletParabola.lean.
 * [Текстовое доказательство спинорной когерентности A4](proofs/09c-a4-spinor-coherence-text.md) - Сохранение пропорции амплитуд и разности фаз двух компонент спинора при сдвиге одним 9-битным словом Phi.
 * [Машинное доказательство единственности шага Верле A13 в Lean 4](proofs/10-symplectic-verlet-a13-lean4.md) - Теоремы verlet_coefficients_uniqueness_from_a13 и a13_verlet_from_clock_shift_and_unit_symplectic_det в PolarVerletParabola.lean.
-* [Доказательство единственности симплектического шага Верле A13](proofs/10-symplectic-verlet-a13-text.md) - Вывод alpha + beta = 1 из сдвиговой инвариантности, -beta = 1 из якобиана перехода и явная формула инволютивного обращения времени.
+* [Доказательство единственности симплектического шага Верле A13](proofs/10-symplectic-verlet-a13-text.md) - Сведение двухтактовой обратимой динамики на Z_512^2 к задаче единственности коэффициентов (alpha, beta) = (2, -1) и обратимости шага.
 * [Машинное доказательство A7 в Lean 4 (PolarVerletParabola.lean)](proofs/11a-a7-density-ceiling-lean4.md) - Теорема a7_quarter_disk_step_invariant в lean/MtCarrier/PolarVerletParabola.lean.
 * [Текстовое доказательство потолка плотности четверть-диска A7](proofs/11a-a7-density-ceiling-text.md) - Ограничение 6-битной мантиссы K_P = 64 и сохранение амплитуд mu_c фиксируют rho_q <= 4096.
 * [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](proofs/11b-a6-pauli-ceiling-mixing-lean4.md) - Теорема a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41 в lean/MtCarrier/WorldTrajectory.lean.
@@ -223,8 +225,8 @@ generated:
 * [Текстовый вывод целочисленных знаменателей слабых распадов](proofs/17e-weak-decay-channels-without-pi3-text.md) - Прямой подсчёт открытых каналов N_open(mu) = 5988, N_open(pi^0) = 1984, аксиального заряда g_A = 199/156 и слотов нейтрона 57.75.
 * [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](proofs/17f-pmns-and-koide-from-c13-lean4.md) - Формальная верификация pmnsSinSq12RatOp, pmnsSinSq23RatOp, pmnsSinSq13RatOp и koideInvariantRatOp.
 * [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](proofs/17f-pmns-and-koide-from-c13-text.md) - Отношения слоёв (1, 4, 7) в 13-узловом кластере, ссылка на задачу подсчёта N_shell(3) = 92 и вывод Q_Koide = (d - 1)/d = 2/3 на 3 осях ротора.
-* [Текстовое доказательство механической лестницы от ступени действия A_0](proofs/18a-natural-units-ladder-text.md) - Получение первичных квантов импульса, энергии, силы и инерции из A_0 = hbar / 2 на паре (dh, dt).
-* [Текстовое доказательство планковской сшивки с системой СИ](proofs/18b-planck-si-bridge-text.md) - Вывод dt = kappa t_P и E_0 = kappa E_P из геометрии вписанной сферы кубооктаэдра.
+* [Текстовое доказательство механической лестницы от ступени действия A_0](proofs/18a-natural-units-ladder-text.md) - Происхождение A_0 = hbar / 2 из минимального фазового сдвига 1/2 рад и ссылка на задачу расчёта лестницы (p_0, E_0, F_0, m_arg).
+* [Текстовое доказательство планковской сшивки с системой СИ](proofs/18b-planck-si-bridge-text.md) - Связь c = kappa c_0 из леммы 07b, сведение вычисления dt, E_0, m_arg к задаче планковской сшивки и безразмерность alpha_fs.
 * [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](proofs/18c-two-speeds-c0-and-c-lean4.md) - Теорема quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound в UnifiedOperators.lean.
 * [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](proofs/18c-two-speeds-c0-and-c-text.md) - Вывод c_0 / c = 1 / kappa = sqrt(2) из леммы 07b и невозможность адресации одиночного звена в сорте T после осреднения B_N.
 * [Текстовый расчёт эталона секунды без цезия-133 и G](proofs/18d-second-without-cesium-text.md) - Комбинаторика 16 каскадных циклов 512^16 = 2^144, геометрический фактор 20/17 из O_2(3) и численное сравнение с 1 / dt = sqrt(2) / t_P (точность 0.017%).
@@ -265,7 +267,9 @@ generated:
 * [Блочное решение системы Ma = 0 и параметризация ядра](solutions/gw-kernel-matrix-m-text.md) - Разбиение M = (T K) с треугольным блоком T (det T = 1), нахождение rank M = 4, dim ker M = 2 и выражение a_dep = -T^-1 K a_free.
 * [Решение уравнения затухания и асимптотики туннелирования](solutions/lattice-tunneling-asymptotics-text.md) - Отбор корня tau < 1 квадратного уравнения tau^2 - 2(1+u)tau + 1 = 0, предел ВКБ (u << 1) и логарифмический предел (u >> 1).
 * [Перебор 7 объединений орбит Мура по делимости 520](solutions/moore-orbits-isotropy-divisibility-text.md) - Факторизация 520 = 2^3 * 5 * 13 и проверка всех 7 непустых комбинаций орбит O_1, O_2, O_3.
+* [Вычисление механической лестницы и планковских множителей kappa](solutions/planck-si-units-ladder-text.md) - Последовательный расчёт dt = kappa t_P, c_0 = sqrt(2) c, E_0 = kappa E_P, p_0 = m_P c / 2, F_0 = E_P / (2 l_P) и m_arg = kappa m_P.
 * [Вывод угловой поправки Редже из теоремы косинусов](solutions/regge-triangle-angle-perturbation-text.md) - Дифференцирование cos(theta_f^(c)) = (l_a^2 + l_b^2 - l_c^2) / (2 l_a l_b) в точке равностороннего треугольника l_i = l_P.
+* [Вывод (alpha, beta) = (2, -1) и инволютивной обратимости шага Верле](solutions/verlet-uniqueness-system-text.md) - Решение системы alpha + beta = 1, -beta = 1 и явная проверка обратного перехода q = p', p = 2p' - q' + Phi (mod 512).
 
 # Theories
 

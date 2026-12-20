@@ -236,7 +236,9 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `gravity` — [Задача: ядро матрицы связей гравитационной волны Ma = 0](problems/gw-kernel-matrix-m.md)
 - `quantum-dynamics` — [Задача: множитель затухания на решётке и асимптотики туннелирования](problems/lattice-tunneling-asymptotics.md)
 - `lattice-geometry` — [Задача: отбор объединений орбит Мура по делимости (1 + z) | 520](problems/moore-orbits-isotropy-divisibility.md)
+- `foundations` — [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](problems/planck-si-units-ladder.md)
 - `gravity` — [Задача: линейная поправка к углу треугольника Редже K_3](problems/regge-triangle-angle-perturbation.md)
+- `quantum-dynamics` — [Задача: единственность коэффициентов Верле (alpha, beta) и обратный шаг](problems/verlet-uniqueness-system.md)
 
 ## Research Diary
 

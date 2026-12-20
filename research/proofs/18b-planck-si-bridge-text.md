@@ -1,7 +1,7 @@
 ---
 type: Proof
 title: "Текстовое доказательство планковской сшивки с системой СИ"
-description: "Вывод dt = kappa t_P и E_0 = kappa E_P из геометрии вписанной сферы кубооктаэдра."
+description: "Связь c = kappa c_0 из леммы 07b, сведение вычисления dt, E_0, m_arg к задаче планковской сшивки и безразмерность alpha_fs."
 status: stable
 tags: [proof, text-proof, si-bridge, planck-units, kappa, dqm]
 domain: electrodynamics
@@ -13,9 +13,15 @@ file: "book/sources/chapters/06-si-sm.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen
-  at: "2026-12-20T04:30:00Z"
+  at: "2026-12-20T13:20:00Z"
 ---
 
-1. На ГЦК-решётке $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md)) изотропный сферический фронт вписан в однотактовый кубооктаэдр с отношением радиусов $\kappa = 1/\sqrt{2}$. Поэтому макроскопическая скорость света $c$ меньше тактовой скорости переноса по ребру $c_0 = \ell_P/dt$ в $\sqrt{2}$ раз: $c = \kappa\,c_0$.
-2. Отсюда истинный такт автомата равен $dt = \ell_P / c_0 = \kappa\,(\ell_P/c) = \kappa\,t_P$, а первичный квант энергии равен $E_0 = \frac{\mathcal{A}_0}{dt} = \frac{\hbar/2}{t_P/\sqrt{2}} = \frac{1}{\sqrt{2}}\,\frac{\hbar}{t_P} = \kappa\,E_P$, что воспроизводит все размерности СИ $(\mathrm{L}, \mathrm{T}, \mathrm{M})$ через $(\ell_P, dt, \mathcal{A}_0)$ ([18a](../claims/18a-natural-units-ladder.md)).
-3. Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md)) играет роль переводного множителя от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
+На ГЦК-решётке $O_2(3)$ изотропный сферический фронт вписан в однотактовый кубооктаэдр с отношением радиусов $\kappa = 1/\sqrt{2}$ ([07b](../claims/07b-cuboctahedron-spheres-and-surface.md)), поэтому макроскопическая скорость света $c$ связана с тактовой скоростью переноса по ребру $c_0 = \ell_P / dt$ соотношением $c = \kappa\,c_0$.
+
+При отождествлении $dh = \ell_P$ расчёт в задаче [размерной лестницы и планковской сшивки](../problems/planck-si-units-ladder.md) даёт точные переходные коэффициенты к единицам СИ:
+
+$$
+dt = \kappa\,t_P, \qquad E_0 = \kappa\,E_P, \qquad m_{\arg} = \kappa\,m_P.
+$$
+
+Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md)) служит переводным множителем от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
