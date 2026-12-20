@@ -25,12 +25,11 @@ sections:
     nodes:
       - claims/26a-constant-wronskian-and-newton-leibniz.md
       - claims/26b-weierstrass-circle-and-division-free-fields.md
-  - heading: "3. Анализ без делений и замкнутые квадратуры"
-    intro: "Построим высшие разностные производные частного, целочисленную полярную биекцию и выведем интегралы Френеля из квадратичных сумм Гаусса."
+  - heading: "3. Высшие разностные производные и суммы Гаусса–Френеля"
+    intro: "Построим высшие разностные производные частного и выведем интегралы Френеля из квадратичных сумм Гаусса."
     include_proofs: true
     nodes:
       - claims/26c-quotient-derivative-tower.md
-      - claims/26d-integer-polar-bijection-and-hyperbolic-inversion.md
       - claims/26e-discrete-fresnel-gauss-sums-and-parseval.md
     outro: "Таким образом, весь цикл квадратур и дифференциального исчисления замкнут в целых числах поверх ротатора Z_4Q."
 ---
