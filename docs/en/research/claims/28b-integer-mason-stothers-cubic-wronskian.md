@@ -1,7 +1,7 @@
 # Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 

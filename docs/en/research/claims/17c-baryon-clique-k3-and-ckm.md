@@ -1,7 +1,7 @@
 # Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `42/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `42/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -69,6 +69,7 @@
 ## Dependents
 
 - [Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](23c-baryon-asymmetry-eta-b.md)
+- [Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3](hydrogen-21cm-hyperfine-splitting-from-mass-ladder.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

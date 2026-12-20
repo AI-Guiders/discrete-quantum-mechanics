@@ -1,7 +1,7 @@
 # Энергия Ридберга водорода и переход Лайман-альфа
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `115/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `115/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -36,7 +36,7 @@ $$
 
 ## Dependents
 
-- [Сверхтонкая линия водорода 21 см, реликтовый квант и лунные радиореперы](hydrogen-hyperfine-21cm-radio-markers.md)
+- [Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3](hydrogen-21cm-hyperfine-splitting-from-mass-ladder.md)
 - [Энергия диссоциации молекулы водорода H_2](hydrogen-molecule-dissociation-h2.md)
 - [Атомный эталон времени через период Ридберга водорода без G и цезия-133](rydberg-clock-ticks-without-g.md)
 

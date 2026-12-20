@@ -1,7 +1,7 @@
 # Двухэпоховое прохождение затравки IV(3) = 263 через полупериодное горлышко Паули t = 256 (CE-C-04)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `119/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `118/188` · **Language:** `ru-RU`
     - **Wikidata / References:** [точность (`Q272035`)](https://www.wikidata.org/wiki/Q272035)
 
 ## Prerequisites

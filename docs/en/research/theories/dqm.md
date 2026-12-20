@@ -93,6 +93,7 @@
 - [Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](../claims/25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [Двухщелевая интерференция в пороговом и дифракционном режимах](../claims/double-slit-interference-threshold.md)
 - [Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)](../claims/para-positronium-two-photon-lifetime-and-dipole-bridge.md)
+- [Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3](../claims/hydrogen-21cm-hyperfine-splitting-from-mass-ladder.md)
 - [Сбалансированный троичный 4-тритный кодек в коридоре Гейзенберга [-40, +40], бабочка Грея и запорный экран 833](../claims/balanced-ternary-4trit-subthreshold-codec-and-shield-833.md)
 - [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](../claims/four-causal-cone-inversion-barriers-laplace-demon.md)
 - [Нагрузочная прямая, реактивная ортогональность, выпрямитель Гретца и диагонализация 12 катушек на Z/512Z](../claims/rotator-electrical-load-line-and-graetz-rectifier.md)

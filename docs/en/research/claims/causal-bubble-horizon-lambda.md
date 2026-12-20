@@ -1,7 +1,7 @@
 # Горизонтная кривизна каузального пузыря Lambda_bubble
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `176/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `177/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 

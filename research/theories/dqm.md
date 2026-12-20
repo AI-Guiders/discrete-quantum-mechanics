@@ -100,6 +100,7 @@ depends_on:
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
   - claims/double-slit-interference-threshold.md
   - claims/para-positronium-two-photon-lifetime-and-dipole-bridge.md
+  - claims/hydrogen-21cm-hyperfine-splitting-from-mass-ladder.md
   - claims/balanced-ternary-4trit-subthreshold-codec-and-shield-833.md
   - claims/four-causal-cone-inversion-barriers-laplace-demon.md
   - claims/rotator-electrical-load-line-and-graetz-rectifier.md

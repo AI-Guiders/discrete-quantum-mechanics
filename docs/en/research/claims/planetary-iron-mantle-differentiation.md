@@ -1,7 +1,7 @@
 # Дифференциация железного ядра и силикатной мантии планет
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `144/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `143/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 

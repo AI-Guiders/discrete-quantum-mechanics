@@ -1,7 +1,7 @@
 # Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `184/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `185/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `66/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `66/188` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -25,7 +25,7 @@
 
 ## Открытый шаг (причина статуса `draft`)
 
-Требуется вывести энергию водородной связи $E_{\mathrm{HB}} = \mathrm{BE}_{\mathrm{H}} / 63$ напрямую из двухцентрового димерного потенциала $\mathrm{O\text{--}H\cdots O}$ на решётке $O_2(3)$ (без постулирования делителя $K_P - \mu_{\mathrm{vac}} = 63$) и получить полосы поглощения хлорофилла из спектра $\pi$-сопряжённого тетрапиррольного кольца.
+В [поузловом экранировании](node-screening-zeff-and-ionization.md ""), [ковалентных радиусах](covalent-radii-periods-1-to-3.md "") и [углах гидридов](hydride-bond-angles.md "") строго выведены предпосылки водородной связи воды: изоэнергетический резонанс ионизации кислорода и водорода $\mathrm{IE}_1(\mathrm{O}) = \mathrm{IE}_1(\mathrm{H}) = \mathrm{BE}_{\mathrm{H}}$ (расхождение с NIST $0{,}14\%$), длина ковалентной связи $R_{\mathrm{OH}} = \frac{36}{13}\kappa a_0 \approx 1{,}036\text{ \AA}$ и угол $\cos\theta(\mathrm{H_2O}) = -1/4$ ($104{,}48^\circ$). Однако деление $D_0(\mathrm{H_2}) = \mathrm{BE}_{\mathrm{H}}/3$ на $21 = S_2(3)/2$ спиновую пару второй сферы ($E_{\mathrm{HB}} = \mathrm{BE}_{\mathrm{H}}/63$) остаётся анзацем: требуется вывести двухцентровый матричный элемент димера $\mathrm{O\text{--}H\cdots O}$ из вариационного минимума графового оператора Дирака на $O_2(3)$ и спектр поглощения хлорофилла из $\pi$-сопряжённого кольца.
 
 ## Proof (`Machine`): [Формальная верификация делителя N_HB = 63 и окон жизни (7:2:1) в Lean 4](../proofs/24a-hydrogen-bond-and-life-windows-lean4.md)
 
@@ -59,5 +59,6 @@ $$
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 
 *[DAG]: Directed Acyclic Graph
+*[NIST]: National Institute of Standards and Technology
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

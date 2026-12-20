@@ -1602,5 +1602,36 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "67P/Чурюмова — Герасименко": {
+    "query": "67P/Чурюмова — Герасименко",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q844672",
+    "label_ru": "67P/Чурюмова — Герасименко",
+    "label_en": "67P/Churyumov–Gerasimenko",
+    "aliases_ru": [
+      "Комета Чурюмова — Герасименко",
+      "67P/Чурюмова - Герасименко"
+    ],
+    "aliases_en": [
+      "67P/Churyumov-Gerasimenko",
+      "Churyumov–Gerasimenko",
+      "Churyumov-Gerasimenko",
+      "67P",
+      "Comet Churyumov–Gerasimenko",
+      "Comet Churyumov-Gerasimenko",
+      "Comet 67P",
+      "67P Churyumov–Gerasimenko",
+      "67P/C-G",
+      "67P/C–G"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "kometa-churiumova-gerasimenko-f6c7a4",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }
