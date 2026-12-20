@@ -22,7 +22,7 @@
 
 ## Доказательство (`Text`): [Вывод решёточного туннелирования и порогового правила Борна](../proofs/19c-lattice-tunneling-and-born-rule-text.md)
 
-*Lean 4:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
+*Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 
 1. **Точный коэффициент затухания на одном шаге решётки:** внутри барьера $V > E$ подстановка $k = i\kappa_{\mathrm{tun}}$ в решёточное уравнение дисперсии $\cosh(\kappa_{\mathrm{tun}} h_L) - 1 = u$ в терминах $\tau := e^{-\kappa_{\mathrm{tun}} h_L} \in (0, 1)$ даёт квадратное уравнение:
 

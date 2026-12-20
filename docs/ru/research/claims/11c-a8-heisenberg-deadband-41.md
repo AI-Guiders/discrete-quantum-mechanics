@@ -21,7 +21,7 @@
 
 ## Доказательство (`Text`): [Доказательство порога дискретности 41 и мёртвой зоны Гейзенберга A8](../proofs/11c-a8-heisenberg-deadband-41-text.md)
 
-*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. **Происхождение числа $533$ и порога $41$:** в $d = 3$ полный однотактовый бюджет складывается из мощности фазового кольца $N_{\mathrm{ring}} = 512$ ([04a](../claims/04a-z512-phase-ring.md)), числа узлов локального ядра $N_\varphi(3) = 1 + 12 = 13$ ([определение $O_2(3)$](../definitions/cuboctahedron-o2-3.md)) и числа октантов плотного заполнения $2^3 = 8$:
 

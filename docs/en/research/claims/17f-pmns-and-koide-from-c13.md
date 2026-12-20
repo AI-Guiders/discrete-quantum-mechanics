@@ -26,7 +26,7 @@ $$
 
 ## Доказательство (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
 
-*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1. Отношения мощностей слоёв $d_{\mathrm{same}}(V) = 4$ и $d_{\mathrm{out}}(V) = 7$ из [17b](../claims/17b-electron-rotor-1-1-4-7.md) к полной ёмкости $N_\varphi = 13$ напрямую дают $\sin^2\theta_{12} = 4/13$ (PDG: $0{,}307 \pm 0{,}013$) и $\sin^2\theta_{23} = 7/13$ (PDG: $0{,}546 \pm 0{,}021$).
 2. Реакторный угол смешивания $\sin^2\theta_{13}$ равен отношению центральной пары $(1_{\mathrm{core}} + d_{\mathrm{in}}(V) = 2)$ к полной ёмкости третьей координационной сферы $N_{\mathrm{shell}}(3) = 92$, что даёт $2/92 = 1/46 \approx 0{,}02174$ (PDG: $0{,}0220 \pm 0{,}0007$).

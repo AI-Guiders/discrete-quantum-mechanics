@@ -22,7 +22,7 @@
 
 ## Доказательство (`Text`): [Вывод изотропии моментов и единственности O_2(3) среди орбит Мура](../proofs/07-cuboctahedron-laplacian-isotropy-text.md)
 
-*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. **Моменты орбит окрестности Мура:** $26$ ненулевых векторов $\{-1, 0, +1\}^3 \setminus \{\mathbf{0}\}$ распадаются на три $O_h$-орбиты: $O_1(3)$ ($6$ осевых векторов, $\|e\|_1 = 1$), $O_2(3)$ ($12$ двухосевых векторов, $\|e\|_1 = 2$) и $O_3(3)$ ($8$ диагональных векторов, $\|e\|_1 = 3$).
     - В силу нечётности по каждой координате $\sum e_\alpha e_\beta = 0$ при $\alpha \ne \beta$ для всех трёх орбит, а диагональные суммы равны $\sum_{O_1} e_\alpha^2 = 2$, $\sum_{O_2} e_\alpha^2 = 8$, $\sum_{O_3} e_\alpha^2 = 8$, то есть второй момент $\propto I_3$.

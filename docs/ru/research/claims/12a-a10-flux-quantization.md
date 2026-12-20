@@ -22,7 +22,7 @@
 
 ## Доказательство (`Text`): [Доказательство квантования потока и дискретного закона Гаусса A10](../proofs/12a-a10-flux-quantization-text.md)
 
-*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. **Расщепление кограницы $(d_0\varphi)_e$:** для каждого ориентированного ребра $e = (x \to y)$ сдвинутое евклидово деление $(d_0\varphi)_e = \varphi(y) - \varphi(x)$ на $512$ даёт:
 

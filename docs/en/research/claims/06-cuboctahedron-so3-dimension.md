@@ -14,7 +14,7 @@
 
 ## Доказательство (`Text`): [Единственность совпадения числа плоскостей вращения O_2(d) с d = 3](../proofs/06-cuboctahedron-so3-dimension-text.md)
 
-*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. В $d$-мерном пространстве ([определение кубооктаэдра](../definitions/cuboctahedron-o2-3.md)) двухосевые вершины $\pm\mathbf{e}_i \pm \mathbf{e}_j$ ($1 \le i < j \le d$) лежат по четвёркам в координатных плоскостях $(e_i, e_j)$. Число таких независимых плоскостей вращения совпадает с размерностью алгебры Ли $\mathfrak{so}(d)$ и равно биномиальному коэффициенту $\binom{d}{2} = \frac{d(d - 1)}{2}$.
 2. Условие представимости бивектора вращения (ротора) обычным вектором того же $d$-мерного пространства требует равенства числа плоскостей числу осей:

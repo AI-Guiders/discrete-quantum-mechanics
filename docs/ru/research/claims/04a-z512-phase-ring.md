@@ -20,7 +20,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство разрядности Z_512 и трёх разложений](../proofs/04a-z512-phase-ring-text.md)
 
-*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. Из [02b](../claims/02b-finite-cell-register.md) локальный регистр ячейки конечен ($2^m$ состояний).
 2. Из [03](../claims/03-catalan-equation.md) число независимых бит в базисе осевых переходов при $d = 3$ равно $m = d^2 = 1 + 2^3 = 9$, откуда мощность кольца вычетов:

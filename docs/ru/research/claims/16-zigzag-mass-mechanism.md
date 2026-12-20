@@ -16,7 +16,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство механизма массы через зигзаг Arg-натяжения](../proofs/16-zigzag-mass-mechanism-text.md)
 
-*Lean 4:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
+*Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 1. Любой элементарный перенос по $12$ связям $O_2(3)$ идёт с одной и той же тактовой скоростью $c_0 = \Delta x/\Delta t = \sqrt{2}\,c$ ([08a](../claims/08a-a1-causality.md)). Когда дефект заперт в ячейке, перенос натыкается на модуль упругости среды $K_P = u_P$ ([11a](../claims/11a-a7-density-ceiling.md)) и испытывает внутренние отражения; осреднение этого зигзага макроприбором $\mathcal{T}$ считывается как замедление и масса покоя.
 2. Из минимального фазового шага $\Delta\phi_{\min} = 1/2$ рад за такт $\Delta t = t_P/\sqrt{2}$ следуют первичные кванты действия, энергии и массы одного $\mathrm{Arg}$-события:

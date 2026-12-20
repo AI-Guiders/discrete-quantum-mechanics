@@ -13,7 +13,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство шага по ближайшему двухосевому ребру](../proofs/05-nearest-edge-step-text.md)
 
-*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 
 1. В силу неделимости элементарного объёма ([02b](../claims/02b-finite-cell-register.md)) промежуточных дробных положений между ячейками не существует.
 2. В силу локальности причинного взаимодействия за $1$ такт состояние передаётся только непосредственному соседу без перескока через узел.

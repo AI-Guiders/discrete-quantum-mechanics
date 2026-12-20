@@ -16,7 +16,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство каузальности A1 на O_2(3)](../proofs/08a-a1-causality-text.md)
 
-*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. **Область локальной зависимости:** по [02c](../claims/02c-reversible-two-step-evolution.md) у системы нет внешней памяти, а по [05](../claims/05-nearest-edge-step.md) за один такт $\Delta t = 1$ переход возможен лишь вдоль рёбер $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md)). Поэтому состояние узла $x$ на шаге $t + 1$ является функцией исключительно значений на $13$-узловом ядре $B_1(x) = \{x\} \cup (x + O_2(3))$:
 

@@ -19,7 +19,7 @@ $$
 
 ## Доказательство (`Text`): [Текстовое доказательство двух поляризаций гравитационных волн](../proofs/20c-gravitational-waves-two-polarizations-text.md)
 
-*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1. Пространственный симметричный тензор деформации $h_{ij}$ в размерности $d = 3$ имеет $|\square| = d(d + 1)/2 = 6$ независимых компонент (по числу квадратных граней кубооктаэдра $O_2(3)$).
 2. Закон сохранения импульса $\operatorname{div}\boldsymbol{\pi} = 0$ накладывает $d = 3$ связей поперечности, исключая продольные моды.

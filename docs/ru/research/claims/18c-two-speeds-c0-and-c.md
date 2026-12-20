@@ -31,7 +31,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](../proofs/18c-two-speeds-c0-and-c-text.md)
 
-*Lean 4:* [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
+*Источник:* [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
 
 1. За один такт $\Delta t$ возмущение в $\mathcal{M}$ переносится по ребровым связям $O_2(3)$ длиной $\sqrt{2}$ (в единицах полуцелочисленной ГЦК-сетки) при радиусе вписанной изотропной сферы $1$, что задаёт отношение радиусов $\kappa = R_{\mathrm{in}}/R_{\mathrm{out}} = 1/\sqrt{2}$. При сшивке с макроскопическим конусом ([18b](../claims/18b-planck-si-bridge.md)) $c = \kappa\,c_0$, откуда $c_0 / c = \sqrt{2}$.
 2. Изотропный электромагнитный фронт, извлекаемый макроприбором после усреднения $\mathcal{B}_N$ на масштабах $\gg \Delta x$, ограничен вписанной сферой и движется со скоростью $c$. Замена $c \mapsto c_0$ при уменьшении масштаба не входит в допустимые проекции $\pi_{\mathcal{M}\to\mathcal{T}}$, поэтому макроскопический наблюдатель остаётся строго внутри светового конуса $c$.

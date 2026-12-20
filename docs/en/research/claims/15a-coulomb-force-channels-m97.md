@@ -27,7 +27,7 @@ $$
 
 ## Доказательство (`Text`): [Текстовое доказательство числа каналов силы M_hat = 97](../proofs/15a-coulomb-force-channels-m97-text.md)
 
-*Lean 4:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
+*Источник:* [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
 1. В $9$-битном фазовом регистре $\mathbb{Z}_{512}$ ([04a](../claims/04a-z512-phase-ring.md)) один старший бит занят индикатором топологического ядра ($b = 1$), что даёт $1$ центральное место удержания импульса.
 2. На каждом из оставшихся $\mathrm{mod\_bits} - 1 = 8$ иерархических битов передача потока в пространство осуществляется по $z = 12$ рёбрам кубооктаэдра $O_2(3)$ ([определение](../definitions/cuboctahedron-o2-3.md)), что даёт $12 \times 8 = 96$ периферийных каналов.

@@ -22,7 +22,7 @@ $$
 
 ## Доказательство (`Text`): [Текстовый вывод упругой деформации океана и шаблона Редже](../proofs/20a-gravity-elastic-regge-einstein-text.md)
 
-*Lean 4:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
+*Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 1. В $d = 3$ невозмущённая равносторонняя грань $K_3$ кубооктаэдра $O_2(3)$ имеет внутренний угол $\pi/3 = \pi/d$.
 2. Линейное варьирование длин рёбер $\ell_a = \ell_P(1 + \varepsilon_a)$ по закону косинусов даёт угловую поправку $\frac{\kappa^2}{\kappa_{\mathrm{hex}}}(2\varepsilon_c - \varepsilon_a - \varepsilon_b)$, где $\kappa^2/\kappa_{\mathrm{hex}} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}}$.

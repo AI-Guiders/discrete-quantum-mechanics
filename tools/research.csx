@@ -405,7 +405,9 @@ static void RenderConceptPage(
                 var fileUrl = targetFile.StartsWith("lean/", StringComparison.Ordinal)
                     ? $"{LeanGithubBase}{targetFile[5..]}"
                     : $"{BookGithubBase}{targetFile}";
-                var verPrefix = string.IsNullOrWhiteSpace(pVerifier) ? "Lean 4" : pVerifier;
+                var verPrefix = !string.IsNullOrWhiteSpace(pVerifier)
+                    ? pVerifier
+                    : (targetFile.StartsWith("lean/", StringComparison.Ordinal) ? "Lean 4" : "Источник");
                 var thmSuffix = string.IsNullOrWhiteSpace(pTheorem) ? "" : $" · `{pTheorem}`";
                 lines.Add($"*{verPrefix}:* [`{targetFile}`]({fileUrl}){thmSuffix}");
                 lines.Add("");

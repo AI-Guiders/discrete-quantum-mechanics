@@ -20,7 +20,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство дискретной унитарности A3](../proofs/09b-a3-unitarity-text.md)
 
-*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. По замку Каталана $1 + 2^3 = 3^2 = 9$ динамический канал ячейки за один такт переносит одно групповое слово $\Phi \in \mathbb{Z}_{512}$.
 2. Групповой сдвиг на $\mathbb{Z}_{512}$ при вакуумном поле [09a](../claims/09a-a5-vacuum-floor.md) оставляет амплитуды $\mu_0, \mu_1$ инвариантными ($\mu_0' = \mu_0,\ \mu_1' = \mu_1$), откуда:

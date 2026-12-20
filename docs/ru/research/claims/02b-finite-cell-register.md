@@ -15,7 +15,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство конечности локального регистра Z_{2^m}](../proofs/02b-finite-cell-register-text.md)
 
-*Lean 4:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
+*Источник:* [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 
 1. Запись произвольного $x \in \mathbb{R}$ требует актуально бесконечной последовательности независимых двоичных разрядов $\{b_k\}_{k=1}^\infty$.
 2. Хранение и обновление этого бесконечного хвоста разрядов требовало бы либо (а) бесконечной матрёшки физически независимых подъячеек внутри $\mathcal{S}_{\mathrm{cell}}$, либо (б) выноса разрядов во внешнее хранилище за пределами $\mathfrak{U}$.

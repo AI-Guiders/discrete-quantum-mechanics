@@ -20,7 +20,7 @@
 
 ## Доказательство (`Text`): [Текстовое доказательство спинорной когерентности A4](../proofs/09c-a4-spinor-coherence-text.md)
 
-*Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+*Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 1. В [09b](../claims/09b-a3-unitarity.md) обе компоненты полярного регистра сдвигаются одним и тем же элементом $\Phi \in \mathbb{Z}_{512}$, что даёт:
 
