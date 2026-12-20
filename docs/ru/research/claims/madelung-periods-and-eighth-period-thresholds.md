@@ -1,4 +1,4 @@
-# Длины периодов Маделунга и пороги восьмого периода
+# Длины периодов таблицы Менделеева и пороги восьмого периода
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `101/110` · **Язык:** `ru-RU`
@@ -8,7 +8,7 @@
 - [Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](fcc-dirac-green-function.md)
 
-Из ёмкостей подоболочек $(s, p, d, f) = (2, 6, 10, 14)$ длины периодов Маделунга и упорядоченные пороги $8$-го периода имеют вид:
+Из ёмкостей подоболочек $(s, p, d, f) = (2, 6, 10, 14)$ и правила заполнения $n + \ell$ (Клечковского–Маделунга) длины периодов таблицы Менделеева и упорядоченные пороги $8$-го периода имеют вид:
 
 
 $$
@@ -24,9 +24,9 @@ $$
 
 *Lean 4:* [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean) · `generative_periodic_table_feynman_core_limits_and_end_to_end_dna_genesis`
 
-## Доказательство (`Text`): [Вывод длин периодов Маделунга и порогов восьмого периода](../proofs/madelung-periods-and-eighth-period-thresholds-text.md)
+## Доказательство (`Text`): [Вывод длин периодов таблицы Менделеева и порогов восьмого периода](../proofs/madelung-periods-and-eighth-period-thresholds-text.md)
 
 *Lean 4:* [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean)
 
-1.  Из [теоремы о подоболочках](../claims/22a-periodic-shells-and-noble-gases.md "") ёмкости подоболочек $(s,p,d,f) = (2,6,10,14) = 2(2\ell+1)$ при правиле заполнения $n+\ell$ удваивают каждое квадратное число $2k^2$ дважды (кроме $k=1$), что даёт $L_p = 2\lfloor(p+2)/2\rfloor^2 \in \{2, 8, 8, 18, 18, 32, 32\}$.
+1.  Из [теоремы о подоболочках](../claims/22a-periodic-shells-and-noble-gases.md "") ёмкости подоболочек $(s,p,d,f) = (2,6,10,14) = 2(2\ell+1)$ при правиле заполнения $n+\ell$ (Клечковского–Маделунга) удваивают каждое квадратное число $2k^2$ дважды (кроме $k=1$), что даёт длины периодов таблицы Менделеева $L_p = 2\lfloor(p+2)/2\rfloor^2 \in \{2, 8, 8, 18, 18, 32, 32\}$.
 2.  В 8-м периоде пробой центральной моды графового оператора Дирака ([предыдущая теорема](../claims/fcc-dirac-green-function.md "")) происходит при $Z = 82$ ($^{208}_{82}\mathrm{Pb}_{126}$) и $Z_{\mathrm{Dirac}}^{(0)} = 3\Delta\varphi_{\mathrm{disc}} = 123$, что вместе с порогами оболочек и острова стабильности $N = 184$ образует строгий ряд $82 < 92 < 114 < 118 < 120 < 123 < 126 < 137 < 172 < 184$.

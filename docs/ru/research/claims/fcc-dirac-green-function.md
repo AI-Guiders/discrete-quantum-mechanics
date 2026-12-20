@@ -28,4 +28,4 @@ $$
 
 ## Следствия
 
-- [Длины периодов Маделунга и пороги восьмого периода](madelung-periods-and-eighth-period-thresholds.md)
+- [Длины периодов таблицы Менделеева и пороги восьмого периода](madelung-periods-and-eighth-period-thresholds.md)

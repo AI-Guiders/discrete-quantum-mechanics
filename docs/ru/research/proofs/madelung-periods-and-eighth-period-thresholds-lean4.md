@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Длины периодов Маделунга и пороги восьмого периода](../claims/madelung-periods-and-eighth-period-thresholds.md)
+    - **Доказывает:** [Длины периодов таблицы Менделеева и пороги восьмого периода](../claims/madelung-periods-and-eighth-period-thresholds.md)
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean)
