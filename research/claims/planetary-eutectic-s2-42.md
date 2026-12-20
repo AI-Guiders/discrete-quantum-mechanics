@@ -2,7 +2,7 @@
 type: Claim
 title: "Эвтектики планетных ядер и глубинных карбонатов на второй сфере"
 description: "Суммарные заряды эвтектик FeS, NiSi и глубинного карбоната MgCO_3 тождественно равны ёмкости второй координационной сферы кубооктаэдра N_shell(2) = 42."
-status: stable
+status: draft
 tags: [claim, theorem, cosmology, planetogenesis, eutectic, cuboctahedron, dqm]
 domain: cosmology
 sort: M
@@ -20,3 +20,5 @@ generated:
 $$
 Z(\mathrm{FeS}) = Z(\mathrm{NiSi}) = Z(\mathrm{MgCO}_3) = N_{\mathrm{shell}}(2) = 42.
 $$
+
+*Открытый шаг:* проверена только зарядовая арифметика; динамический вывод устойчивости этих фаз из $g$ и $D(x)$ отсутствует.

@@ -2,7 +2,7 @@
 type: Claim
 title: "Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3"
 description: "Отношение канальной ёмкости 16-модового ореола голономии к 3D-ядру при A_coh = 139 равно 2|triangle|/d = 16/3."
-status: stable
+status: draft
 tags: [claim, theorem, cosmology, halo, vacuum-holonomy, dqm]
 domain: cosmology
 sort: M->T
@@ -22,3 +22,5 @@ generated:
 $$
 \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2|\triangle|}{d} = \frac{16}{3} \approx 5{,}333.
 $$
+
+*Открытый шаг:* ускорение вакуумной ячейки при $A_{\mathrm{coh}} = 139$ и геометрическое отношение объёмов / канальных ёмкостей $16/3$ доказаны, но космологическое отождествление $\Omega_{\mathrm{halo}}/\Omega_b = W_{\mathrm{halo}}/W_{\mathrm{core}}$ ещё не выведено из стационарного решения 3D-автомата $g$.

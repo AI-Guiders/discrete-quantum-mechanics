@@ -1,7 +1,7 @@
 # Эвтектики планетных ядер и глубинных карбонатов на второй сфере
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `118/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `118/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -13,6 +13,9 @@
 $$
 Z(\mathrm{FeS}) = Z(\mathrm{NiSi}) = Z(\mathrm{MgCO}_3) = N_{\mathrm{shell}}(2) = 42.
 $$
+
+
+*Открытый шаг:* проверена только зарядовая арифметика; динамический вывод устойчивости этих фаз из $g$ и $D(x)$ отсутствует.
 
 ## Proof (`Machine`): [Формальная верификация эвтектик на второй сфере в Lean 4](../proofs/planetary-eutectic-s2-42-lean4.md)
 

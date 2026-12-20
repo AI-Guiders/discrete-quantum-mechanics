@@ -1,7 +1,7 @@
 # Дифференциация железного ядра и силикатной мантии планет
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `120/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `120/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -14,6 +14,9 @@ $$
 Z(\mathrm{Fe}) = 2\,N_\varphi = 26 = Z(\mathrm{Mg}) + Z(\mathrm{Si}) = 2\,Z(\mathrm{Al}), \qquad
 Z(\mathrm{Ni}) = 4 \cdot 7 = 28.
 $$
+
+
+*Открытый шаг:* проверена только зарядовая арифметика `clusterChargeSumOp`; термодинамический и кинетический вывод расслоения ядра и мантии из $g$ отсутствует.
 
 ## Proof (`Machine`): [Формальная верификация дифференциации ядра и мантии планет в Lean 4](../proofs/planetary-iron-mantle-differentiation-lean4.md)
 

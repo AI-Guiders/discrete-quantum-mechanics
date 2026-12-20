@@ -1,7 +1,7 @@
 # Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `108/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `108/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -15,6 +15,9 @@
 $$
 \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2|\triangle|}{d} = \frac{16}{3} \approx 5{,}333.
 $$
+
+
+*Открытый шаг:* ускорение вакуумной ячейки при $A_{\mathrm{coh}} = 139$ и геометрическое отношение объёмов / канальных ёмкостей $16/3$ доказаны, но космологическое отождествление $\Omega_{\mathrm{halo}}/\Omega_b = W_{\mathrm{halo}}/W_{\mathrm{core}}$ ещё не выведено из стационарного решения 3D-автомата $g$.
 
 ## Proof (`Benchmark`): [CE-C-03: сверка отношения гало 16/3 с данными Planck 2018](../proofs/holonomic-halo-ratio-16-3-experimental.md)
 

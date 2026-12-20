@@ -1,7 +1,7 @@
 # Зарядовые инварианты планетарных льдов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `119/134` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `119/134` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -14,6 +14,9 @@ $$
 Z(\mathrm{CH}_4) = Z(\mathrm{NH}_3) = Z(\mathrm{H}_2\mathrm{O}) = Z(\mathrm{Ne}) = 10, \qquad
 Z(\mathrm{N}_2) = Z(\mathrm{CO}) = Z(\mathrm{Si}) = 14.
 $$
+
+
+*Открытый шаг:* проверена только зарядовая арифметика `clusterChargeSumOp`; динамический вывод устойчивости этих фаз из $g$ и $D(x)$ отсутствует.
 
 ## Proof (`Machine`): [Формальная верификация зарядовых инвариантов планетарных льдов в Lean 4](../proofs/planetary-ices-shell-invariants-lean4.md)
 
