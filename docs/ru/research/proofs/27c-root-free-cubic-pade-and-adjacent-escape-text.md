@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [27c. Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](../claims/27c-root-free-cubic-pade-and-adjacent-escape.md)
+    - **Доказывает:** [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](../claims/27c-root-free-cubic-pade-and-adjacent-escape.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
 

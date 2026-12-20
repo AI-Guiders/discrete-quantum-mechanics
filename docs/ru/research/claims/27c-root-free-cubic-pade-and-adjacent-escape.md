@@ -1,11 +1,11 @@
-# 27c. Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж
+# Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `90/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [27b. Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
+- [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
 
 Для двух пар кубов $(U, V) = (\widetilde{A}X^3, \widetilde{B}Y^3)$, $(U', V') = (\widetilde{A}X'^3, \widetilde{B}Y'^3)$, $a = Y'X$, $b = X'Y$, линейной формы $I_{\mathcal{R}} = a P_{\mathcal{R}} - b Q_{\mathcal{R}}$ и формы $\Phi_3(u, v) = u^2 + uv + v^2$:
 
@@ -35,5 +35,5 @@ $$
 
 ## Следствия (где используется)
 
-- [28a. Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](28a-planetary-frame-f3-and-hankel-vandermonde.md)
+- [Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](28a-planetary-frame-f3-and-hankel-vandermonde.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

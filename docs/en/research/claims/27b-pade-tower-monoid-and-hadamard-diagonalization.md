@@ -1,11 +1,11 @@
-# 27b. Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара
+# Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `89/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [27a. Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
+- [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
 
 Для симметричных матриц этажей башни аппроксимантов Паде $T_r = \begin{pmatrix} 1 & r - 1 \\ r - 1 & 1 \end{pmatrix} \in M_2(\mathbb{Z})$ и произведения $T_{\mathcal{R}} = T_{r_M}\cdots T_{r_1}$, действующего на вектор $(U, V)^{\mathsf{T}}$ с разностью $C = U - V$:
 
@@ -36,7 +36,7 @@ $$
 
 ## Следствия (где используется)
 
-- [27c. Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](27c-root-free-cubic-pade-and-adjacent-escape.md)
-- [29a. Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](29a-multiscrew-monoid-and-extremal-drift-envelope.md)
-- [29b. Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
+- [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](27c-root-free-cubic-pade-and-adjacent-escape.md)
+- [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](29a-multiscrew-monoid-and-extremal-drift-envelope.md)
+- [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

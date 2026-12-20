@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [29b. Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](../claims/29b-counterwave-dichotomy-and-model-independence.md)
+    - **Доказывает:** [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](../claims/29b-counterwave-dichotomy-and-model-independence.md)
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/MinkowskiCounterwaveCascade.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/MinkowskiCounterwaveCascade.lean)

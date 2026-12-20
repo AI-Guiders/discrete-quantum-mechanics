@@ -1,11 +1,11 @@
-# 28a. Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3
+# Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `91/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [27c. Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](27c-root-free-cubic-pade-and-adjacent-escape.md)
+- [Бескорневое кубическое сжатие Паде и закон ухода на соседний этаж](27c-root-free-cubic-pade-and-adjacent-escape.md)
 
 Для трёхшахтного аддитивного баланса $A = a_1 a_2 = \widetilde{A}X^3$, $B = b_1 b_2 = \widetilde{B}Y^3$, $C = c_1 c_2 = \widetilde{C}Z^3$ с дефектами этажей $S_k = \widetilde{A}X^k + \widetilde{B}Y^k - \widetilde{C}Z^k$ ($k \in \{1, 2, 3\}$), вектором радиусов $\mathbf{r} = (a_1, b_1, c_1)^{\mathsf{T}}$ и вектором угловых скоростей $\boldsymbol{\omega} = (a_2, b_2, -c_2)^{\mathsf{T}}$:
 
@@ -38,6 +38,6 @@ $$
 
 ## Следствия (где используется)
 
-- [28b. Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан](28b-integer-mason-stothers-cubic-wronskian.md)
-- [28c. Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
+- [Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан](28b-integer-mason-stothers-cubic-wronskian.md)
+- [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

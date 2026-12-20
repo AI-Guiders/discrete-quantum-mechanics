@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [28a. Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](../claims/28a-planetary-frame-f3-and-hankel-vandermonde.md)
+    - **Доказывает:** [Ортогональный репер F_3 планетарного дифференциала и факторизация Ганкеля H_3](../claims/28a-planetary-frame-f3-and-hankel-vandermonde.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
 

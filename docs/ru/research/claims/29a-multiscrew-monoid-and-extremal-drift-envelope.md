@@ -1,11 +1,11 @@
-# 29a. Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа
+# Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `94/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [27b. Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
+- [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
 
 Для верхнетреугольных матриц переноса $M_{(P,Q,D)} = \begin{pmatrix} P & D \\ 0 & Q \end{pmatrix} \in M_2(\mathbb{Z})$ и бинарного слова шестерён из $M_{\mathrm{odd}} = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ и $M_{\mathrm{even}} = \begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$ ($P_w = 2^A, Q_w = 3^B, P_{\mathrm{odd}} = 2^B, P_{\mathrm{even}} = 2^{A-B}$):
 
@@ -41,5 +41,5 @@ $$
 
 ## Следствия (где используется)
 
-- [29b. Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
+- [Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей](29b-counterwave-dichotomy-and-model-independence.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [26f. Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](../claims/26f-simpson-cubature-on-o2d.md)
+    - **Доказывает:** [Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](../claims/26f-simpson-cubature-on-o2d.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 

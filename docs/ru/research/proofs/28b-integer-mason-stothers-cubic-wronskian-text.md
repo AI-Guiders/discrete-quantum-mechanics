@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [28b. Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан](../claims/28b-integer-mason-stothers-cubic-wronskian.md)
+    - **Доказывает:** [Целочисленная теорема Мейсона–Стотерса: калибровочно-инвариантный кубический вронскиан](../claims/28b-integer-mason-stothers-cubic-wronskian.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
 

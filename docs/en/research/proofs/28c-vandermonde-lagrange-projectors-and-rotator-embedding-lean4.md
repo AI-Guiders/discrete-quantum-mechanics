@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [28c. Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](../claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
+    - **Доказывает:** [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](../claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/AbcPlanetaryWronskian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean)

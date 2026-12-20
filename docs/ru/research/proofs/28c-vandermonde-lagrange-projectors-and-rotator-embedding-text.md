@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [28c. Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](../claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
+    - **Доказывает:** [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](../claims/28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
 

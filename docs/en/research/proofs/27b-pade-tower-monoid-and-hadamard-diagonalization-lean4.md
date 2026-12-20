@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [27b. Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](../claims/27b-pade-tower-monoid-and-hadamard-diagonalization.md)
+    - **Доказывает:** [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](../claims/27b-pade-tower-monoid-and-hadamard-diagonalization.md)
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/Constructive/PillaiDiophantine.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean)

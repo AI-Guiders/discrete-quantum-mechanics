@@ -1,11 +1,11 @@
-# 27a. Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)
+# Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `88/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [26a. Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
+- [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 
 Для унимодулярной матрицы межступенчатого перехода $\widetilde{P} \in \mathrm{SL}_2(\mathbb{Z})$ в полусуммах и полуразностях $X = \frac{\widetilde{P}_{11} - \widetilde{P}_{22}}{2}$, $Y = \frac{\widetilde{P}_{12} + \widetilde{P}_{21}}{2}$, $T = \frac{\widetilde{P}_{12} - \widetilde{P}_{21}}{2}$ условие $\det\widetilde{P} = 1$ тождественно эквивалентно уравнению изотропного конуса:
 
@@ -38,5 +38,5 @@ $$
 
 ## Следствия (где используется)
 
-- [27b. Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
+- [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

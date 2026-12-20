@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [26b. Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](../claims/26b-weierstrass-circle-and-division-free-fields.md)
+    - **Доказывает:** [Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](../claims/26b-weierstrass-circle-and-division-free-fields.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 

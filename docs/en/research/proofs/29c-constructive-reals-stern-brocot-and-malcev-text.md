@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [29c. Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](../claims/29c-constructive-reals-stern-brocot-and-malcev.md)
+    - **Доказывает:** [Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](../claims/29c-constructive-reals-stern-brocot-and-malcev.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch05.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch05.tex)
 

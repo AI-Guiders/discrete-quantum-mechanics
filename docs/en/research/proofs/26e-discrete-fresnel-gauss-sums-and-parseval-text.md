@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [26e. Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](../claims/26e-discrete-fresnel-gauss-sums-and-parseval.md)
+    - **Доказывает:** [Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](../claims/26e-discrete-fresnel-gauss-sums-and-parseval.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 

@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [27a. Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](../claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md)
+    - **Доказывает:** [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](../claims/27a-sl2z-isotropic-cone-and-jordan-triptych.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch03.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch03.tex)
 

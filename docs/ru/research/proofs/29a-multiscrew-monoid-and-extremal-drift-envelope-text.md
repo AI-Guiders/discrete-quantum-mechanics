@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [29a. Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](../claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md)
+    - **Доказывает:** [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](../claims/29a-multiscrew-monoid-and-extremal-drift-envelope.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`books/book5-mathematics/ru/ch05.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch05.tex)
 

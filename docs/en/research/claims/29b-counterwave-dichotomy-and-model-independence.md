@@ -1,12 +1,12 @@
-# 29b. Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей
+# Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `95/98` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
-- [27b. Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
-- [29a. Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](29a-multiscrew-monoid-and-extremal-drift-envelope.md)
+- [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](27b-pade-tower-monoid-and-hadamard-diagonalization.md)
+- [Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа](29a-multiscrew-monoid-and-extremal-drift-envelope.md)
 
 Для встречных волн $\mathbf{W}_\pm(\delta) = \mathbf{C}_\Sigma \pm \delta\,\mathbf{A}_\Sigma$ с квадратами норм $U_{\mathrm{vec}}(\delta) = \|\mathbf{W}_+(\delta)\|_2^2$, $V_{\mathrm{vec}}(\delta) = \|\mathbf{W}_-(\delta)\|_2^2$ после прохождения через башню Паде $T_R$:
 
@@ -31,5 +31,5 @@ $$
 
 ## Следствия (где используется)
 
-- [29c. Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](29c-constructive-reals-stern-brocot-and-malcev.md)
+- [Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](29c-constructive-reals-stern-brocot-and-malcev.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
