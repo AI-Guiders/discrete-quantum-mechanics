@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `model-theory` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

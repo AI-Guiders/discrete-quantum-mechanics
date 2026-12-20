@@ -11,8 +11,9 @@ sort_m: "definitions/fine-structure-constant-m.md"
 sort_t: "definitions/fine-structure-constant-t.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md
-lean_ref: "lean/MtCarrier/ContinuumPhysics.lean"
-book_ref: "book/sources/chapters/07-alpha.tex"
+file:
+  - "lean/MtCarrier/ContinuumPhysics.lean"
+  - "book/sources/chapters/07-alpha.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -14,8 +14,9 @@ depends_on:
   - claims/04a-z512-phase-ring.md
   - definitions/cuboctahedron-o2-3.md
   - claims/10-symplectic-verlet-a13.md
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file:
+  - "lean/MtCarrier/WorldTrajectory.lean"
+  - "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

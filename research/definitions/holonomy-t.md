@@ -14,8 +14,9 @@ depends_on:
   - definitions/gauge-connection-t.md
   - definitions/two-sorted-maltsev-model.md
   - operators/measurement-operator-bn.md
-lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file:
+  - "lean/MtCarrier/HolonomyMaxwell.lean"
+  - "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

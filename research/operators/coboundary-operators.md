@@ -13,8 +13,9 @@ depends_on:
   - claims/01-no-external-observer.md
   - definitions/two-sorted-maltsev-model.md
   - definitions/cuboctahedron-o2-3.md
-lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file:
+  - "lean/MtCarrier/HolonomyMaxwell.lean"
+  - "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

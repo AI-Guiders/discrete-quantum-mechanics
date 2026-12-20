@@ -2,9 +2,9 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Сущность:** [Световой конус](../entities/light-cone.md)
     - **Парный сорт (M):** [Световой конус (сорт M)](light-cone-m.md)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](https://ncatlab.org/nlab/show/light%20cone)
 
 ## Предпосылки (сгенерировано из `depends_on`)

@@ -2,9 +2,9 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Сущность:** [Спинор](../entities/spinor.md)
     - **Парный сорт (T):** [Спинор (сорт T)](spinor-t.md)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

@@ -6,7 +6,6 @@ status: stable
 tags: [theory, osn, dqm, unified-natural-science]
 osn_kind: Theory
 sort: M|T
-lean_ref: "lean/MtCarrier/Spec.lean"
 hoare_pre: "U замкнута по взаимодействиям (нет внешнего наблюдателя и внешней памяти); элементарный объём ячейки S_cell неделим"
 hoare_post: "d = 3 (1 + 2^d = d^2), конечный 9-битный регистр Z_512, решётка O_2(3) (12 соседей), обратимая двухтактовая локальная эволюция"
 depends_on:
@@ -92,6 +91,7 @@ depends_on:
   - claims/25b-tsirelson-bound-2sqrt2-from-kappa.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
+file: "lean/MtCarrier/Spec.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

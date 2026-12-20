@@ -10,7 +10,7 @@ osn_kind: Definition
 depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/11c-a8-heisenberg-deadband-41.md
-book_ref: "book/sources/chapters/00-descent/sec-coords-dh-dt.tex"
+file: "book/sources/chapters/00-descent/sec-coords-dh-dt.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

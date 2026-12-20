@@ -12,7 +12,7 @@ sort_m: "definitions/spinor-m.md"
 sort_t: "definitions/spinor-t.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md
-book_ref: "book/sources/chapters/08-invariant.tex"
+file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

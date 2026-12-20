@@ -11,7 +11,7 @@ sort_m: "definitions/speed-of-light-m.md"
 sort_t: "definitions/speed-of-light-t.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md
-book_ref: "book/sources/chapters/01-carrier/sec-two-c.tex"
+file: "book/sources/chapters/01-carrier/sec-two-c.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

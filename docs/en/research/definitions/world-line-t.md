@@ -2,10 +2,9 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Файлы:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Сущность:** [Мировая линия](../entities/world-line.md)
     - **Парный сорт (M):** [Мировая линия (сорт M)](world-line-m.md)
-    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
 
 ## Предпосылки (сгенерировано из `depends_on`)

@@ -10,7 +10,7 @@ osn_kind: Definition
 wikidata: "Q180618"
 depends_on:
   - claims/04a-z512-phase-ring.md
-book_ref: "book/sources/chapters/06-stage6-biology.tex"
+file: "book/sources/chapters/06-stage6-biology.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

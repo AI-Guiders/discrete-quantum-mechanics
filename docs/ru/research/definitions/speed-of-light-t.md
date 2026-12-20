@@ -2,9 +2,9 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Файл:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
     - **Сущность:** [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
     - **Парный сорт (M):** [Тактовая скорость звена c_0 (сорт M)](speed-of-light-m.md)
-    - **Источник в монографии:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

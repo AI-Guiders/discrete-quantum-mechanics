@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Note` (`Observation`) · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Источник в монографии:** [`book/sources/chapters/00-axiom-rationale.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-axiom-rationale.tex)
+    - **Файл:** [`book/sources/chapters/00-axiom-rationale.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-axiom-rationale.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

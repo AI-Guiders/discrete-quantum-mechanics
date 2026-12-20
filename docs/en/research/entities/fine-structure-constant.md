@@ -2,10 +2,9 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Entity` (`Entity`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Файлы:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
     - **Представление в сорте M:** [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
     - **Представление в сорте T:** [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)
-    - **Lean 4:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean)
-    - **Источник в монографии:** [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 

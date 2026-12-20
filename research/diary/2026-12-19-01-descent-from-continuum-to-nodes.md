@@ -10,7 +10,7 @@ depends_on:
   - claims/02a-no-external-memory.md
   - claims/02b-finite-cell-register.md
   - claims/02c-reversible-two-step-evolution.md
-book_ref: "book/sources/chapters/00-axiom-rationale.tex"
+file: "book/sources/chapters/00-axiom-rationale.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

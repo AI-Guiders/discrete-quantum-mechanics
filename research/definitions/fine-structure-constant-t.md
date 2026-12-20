@@ -12,7 +12,7 @@ depends_on:
   - definitions/fine-structure-constant-m.md
   - definitions/two-sorted-maltsev-model.md
   - operators/measurement-operator-bn.md
-book_ref: "book/sources/chapters/07-alpha.tex"
+file: "book/sources/chapters/07-alpha.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

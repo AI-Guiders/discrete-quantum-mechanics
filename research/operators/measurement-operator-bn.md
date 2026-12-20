@@ -11,8 +11,9 @@ signature: "F(Lambda_FCC) -> T"
 depends_on:
   - definitions/two-sorted-maltsev-model.md
   - definitions/cuboctahedron-o2-3.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file:
+  - "lean/MtCarrier/Spec.lean"
+  - "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

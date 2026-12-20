@@ -11,7 +11,7 @@ depends_on:
   - claims/19c-lattice-tunneling-and-born-rule.md
   - claims/21d-discrete-noether-theorem.md
   - claims/25a-cqm-applicability-hoare-triple.md
-book_ref: "book/sources/chapters/04-macro.tex"
+file: "book/sources/chapters/04-macro.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

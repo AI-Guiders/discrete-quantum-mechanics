@@ -10,7 +10,7 @@ osn_kind: Definition
 depends_on:
   - claims/01-no-external-observer.md
   - claims/02b-finite-cell-register.md
-book_ref: "book/sources/chapters/08-invariant.tex"
+file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

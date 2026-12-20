@@ -8,8 +8,9 @@ osn_kind: Observation
 depends_on:
   - claims/15a-coulomb-force-channels-m97.md
   - claims/15b-fine-structure-alpha-q-sqrt2.md
-book_ref: "book/sources/chapters/07-alpha.tex"
-lean_ref: "lean/MtCarrier/ContinuumPhysics.lean"
+file:
+  - "book/sources/chapters/07-alpha.tex"
+  - "lean/MtCarrier/ContinuumPhysics.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

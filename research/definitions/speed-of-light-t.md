@@ -12,7 +12,7 @@ depends_on:
   - definitions/speed-of-light-m.md
   - definitions/two-sorted-maltsev-model.md
   - operators/measurement-operator-bn.md
-book_ref: "book/sources/chapters/01-carrier/sec-two-c.tex"
+file: "book/sources/chapters/01-carrier/sec-two-c.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

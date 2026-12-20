@@ -12,8 +12,9 @@ depends_on:
   - definitions/cuboctahedron-o2-3.md
   - definitions/vortex-m.md
   - claims/04a-z512-phase-ring.md
-lean_ref: "lean/MtCarrier/ContinuumPhysics.lean"
-book_ref: "book/sources/chapters/07-alpha.tex"
+file:
+  - "lean/MtCarrier/ContinuumPhysics.lean"
+  - "book/sources/chapters/07-alpha.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

@@ -12,8 +12,9 @@ sort_m: "definitions/world-line-m.md"
 sort_t: "definitions/world-line-t.md"
 depends_on:
   - definitions/two-sorted-maltsev-model.md
-lean_ref: "lean/MtCarrier/WorldTrajectory.lean"
-book_ref: "book/sources/chapters/08-invariant.tex"
+file:
+  - "lean/MtCarrier/WorldTrajectory.lean"
+  - "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

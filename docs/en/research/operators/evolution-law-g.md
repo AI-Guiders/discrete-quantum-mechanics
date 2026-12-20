@@ -3,8 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Operator` (`Operator`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Сигнатура:** `C -> C`
-    - **Lean 4:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Файлы:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [клеточный автомат (`Q189156`)](https://www.wikidata.org/wiki/Q189156) · [MathWorld](https://mathworld.wolfram.com/CellularAutomaton.html)
 
 ## Предпосылки (сгенерировано из `depends_on`)

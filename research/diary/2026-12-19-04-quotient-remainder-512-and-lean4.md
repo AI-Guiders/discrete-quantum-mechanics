@@ -9,8 +9,9 @@ depends_on:
   - claims/08c-a15-iv263-seed.md
   - claims/12a-a10-flux-quantization.md
   - claims/12b-a11-vortex-stability.md
-book_ref: "book/sources/chapters/08-invariant.tex"
-lean_ref: "lean/MtCarrier/HolonomyMaxwell.lean"
+file:
+  - "book/sources/chapters/08-invariant.tex"
+  - "lean/MtCarrier/HolonomyMaxwell.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

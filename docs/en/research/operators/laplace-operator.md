@@ -3,8 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Operator` (`Operator`) · **Домен:** `lattice-geometry` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Сигнатура:** `F -> F`
-    - **Lean 4:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Источник в монографии:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
+    - **Файлы:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Wikidata / Справочники:** [оператор Лапласа (`Q203484`)](https://www.wikidata.org/wiki/Q203484) · [MathWorld](https://mathworld.wolfram.com/Laplacian.html) · [EoM](https://encyclopediaofmath.org/wiki/Laplace_operator) · [ProofWiki](https://proofwiki.org/wiki/Definition:Laplacian) · [nLab](https://ncatlab.org/nlab/show/Laplace%20operator) · [БРЭ](https://bigenc.ru/c/operator-laplasa-8b92b1)
 
 ## Предпосылки (сгенерировано из `depends_on`)

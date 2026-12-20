@@ -11,8 +11,9 @@ wikidata: "Q847941"
 depends_on:
   - claims/03-catalan-equation.md
   - claims/05-nearest-edge-step.md
-lean_ref: "lean/MtCarrier/Spec.lean"
-book_ref: "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
+file:
+  - "lean/MtCarrier/Spec.lean"
+  - "books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

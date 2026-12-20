@@ -11,8 +11,9 @@ depends_on:
   - claims/17a-c13-clique-atlas-k4-k5.md
   - claims/17c-baryon-clique-k3-and-ckm.md
   - claims/17e-weak-decay-channels-without-pi3.md
-book_ref: "book/sources/chapters/06-si-sm.tex"
-lean_ref: "lean/MtCarrier/ParticleSpectrum.lean"
+file:
+  - "book/sources/chapters/06-si-sm.tex"
+  - "lean/MtCarrier/ParticleSpectrum.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

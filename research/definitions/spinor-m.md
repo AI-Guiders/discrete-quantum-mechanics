@@ -10,7 +10,7 @@ osn_kind: Definition
 entity: "entities/spinor.md"
 depends_on:
   - claims/04a-z512-phase-ring.md
-book_ref: "book/sources/chapters/08-invariant.tex"
+file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

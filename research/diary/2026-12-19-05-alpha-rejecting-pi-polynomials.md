@@ -7,7 +7,7 @@ tags: [diary, research-diary, alpha, pi-tower, dqm]
 osn_kind: Observation
 depends_on:
   - definitions/fine-structure-constant-m.md
-book_ref: "book/sources/chapters/07-alpha.tex"
+file: "book/sources/chapters/07-alpha.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

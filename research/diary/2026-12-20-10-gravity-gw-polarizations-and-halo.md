@@ -11,8 +11,9 @@ depends_on:
   - claims/20c-gravitational-waves-two-polarizations.md
   - claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md
   - claims/23b-no-dark-matter-and-halo-16-3.md
-book_ref: "book/sources/chapters/06-si-sm.tex"
-lean_ref: "lean/MtCarrier/CosmologyHalo.lean"
+file:
+  - "book/sources/chapters/06-si-sm.tex"
+  - "lean/MtCarrier/CosmologyHalo.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

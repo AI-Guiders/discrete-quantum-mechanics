@@ -11,8 +11,9 @@ depends_on:
   - claims/18b-planck-si-bridge.md
   - claims/18c-two-speeds-c0-and-c.md
   - claims/18d-second-without-cesium.md
-book_ref: "book/sources/chapters/00-descent/sec-coords-dh-dt.tex"
-lean_ref: "lean/MtCarrier/ContinuumPhysics.lean"
+file:
+  - "book/sources/chapters/00-descent/sec-coords-dh-dt.tex"
+  - "lean/MtCarrier/ContinuumPhysics.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

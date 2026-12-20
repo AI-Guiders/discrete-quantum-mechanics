@@ -10,7 +10,7 @@ osn_kind: Definition
 depends_on:
   - claims/02b-finite-cell-register.md
   - claims/04a-z512-phase-ring.md
-book_ref: "book/sources/chapters/05-matter.tex"
+file: "book/sources/chapters/05-matter.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

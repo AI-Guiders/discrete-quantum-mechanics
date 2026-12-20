@@ -9,7 +9,7 @@ depends_on:
   - claims/03-catalan-equation.md
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
-book_ref: "book/sources/chapters/08-invariant.tex"
+file: "book/sources/chapters/08-invariant.tex"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

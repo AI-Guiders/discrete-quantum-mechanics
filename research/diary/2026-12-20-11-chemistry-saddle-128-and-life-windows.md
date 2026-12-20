@@ -12,8 +12,9 @@ depends_on:
   - claims/24a-hydrogen-bond-and-life-windows.md
   - claims/24b-tetrapyrrole-biometal-selection.md
   - claims/24c-chromatin-nucleosome-147-and-capsids.md
-book_ref: "book/sources/chapters/course/05-stage5-chemistry.tex"
-lean_ref: "lean/MtCarrier/ChemicalBonding.lean"
+file:
+  - "book/sources/chapters/course/05-stage5-chemistry.tex"
+  - "lean/MtCarrier/ChemicalBonding.lean"
 language: ru-RU
 generated:
   by: opencode/gemini-4-hydrogen

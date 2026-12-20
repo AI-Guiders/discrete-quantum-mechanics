@@ -28,7 +28,7 @@ var osnProfile = new KnowledgeProfile(
     "open-science-network/v1",
     extensionKeys: new[]
     {
-        "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
+        "okf_version", "osn_profile", "osn_kind", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
         "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "states", "solves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
@@ -163,6 +163,38 @@ static string? GetExt(ConceptDocument doc, string key) =>
         ? val?.ToString()
         : null;
 
+static IReadOnlyList<string> GetExtList(ConceptDocument doc, string key)
+{
+    if (doc.Frontmatter?.Extensions is null || !doc.Frontmatter.Extensions.TryGetValue(key, out var val) || val is null)
+    {
+        return Array.Empty<string>();
+    }
+    if (val is string s)
+    {
+        return string.IsNullOrWhiteSpace(s) ? Array.Empty<string>() : new[] { s };
+    }
+    if (val is System.Collections.IEnumerable seq)
+    {
+        var items = new List<string>();
+        foreach (var item in seq)
+        {
+            var str = item?.ToString();
+            if (!string.IsNullOrWhiteSpace(str))
+            {
+                items.Add(str);
+            }
+        }
+        return items;
+    }
+    var fallback = val.ToString();
+    return string.IsNullOrWhiteSpace(fallback) ? Array.Empty<string>() : new[] { fallback };
+}
+
+static string ResolveSourceUrl(string fileRef) =>
+    fileRef.StartsWith("lean/", StringComparison.Ordinal)
+        ? $"{LeanGithubBase}{fileRef[5..]}"
+        : $"{BookGithubBase}{fileRef}";
+
 static string StripLeadingH1(string body)
 {
     var lines = body.Replace("\r\n", "\n").Split('\n').ToList();
@@ -277,13 +309,16 @@ static void RenderConceptPage(
         lines.Add($"    - **Прувер / верификатор:** `{verifier}`");
     }
 
-    var fileRef = GetExt(doc, "file");
-    if (!string.IsNullOrWhiteSpace(fileRef))
+    var fileRefs = GetExtList(doc, "file");
+    if (fileRefs.Count == 1)
     {
-        var fileUrl = fileRef.StartsWith("lean/", StringComparison.Ordinal)
-            ? $"{LeanGithubBase}{fileRef[5..]}"
-            : $"{BookGithubBase}{fileRef}";
-        lines.Add($"    - **Файл:** [`{fileRef}`]({fileUrl})");
+        var fileRef = fileRefs[0];
+        lines.Add($"    - **Файл:** [`{fileRef}`]({ResolveSourceUrl(fileRef)})");
+    }
+    else if (fileRefs.Count > 1)
+    {
+        var links = string.Join(" · ", fileRefs.Select(f => $"[`{f}`]({ResolveSourceUrl(f)})"));
+        lines.Add($"    - **Файлы:** {links}");
     }
 
     var theoremRef = GetExt(doc, "theorem");
@@ -329,19 +364,6 @@ static void RenderConceptPage(
     if (!string.IsNullOrWhiteSpace(sortTRef) && docs.TryGetValue(sortTRef, out var sortTDoc))
     {
         lines.Add($"    - **Представление в сорте T:** [{sortTDoc.Frontmatter!.Title}]({RelLink(rel, sortTRef)})");
-    }
-
-    var leanRef = GetExt(doc, "lean_ref");
-    if (!string.IsNullOrWhiteSpace(leanRef))
-    {
-        var leanRel = leanRef.StartsWith("lean/", StringComparison.Ordinal) ? leanRef[5..] : leanRef;
-        lines.Add($"    - **Lean 4:** [`{leanRef}`]({LeanGithubBase}{leanRel})");
-    }
-
-    var bookRef = GetExt(doc, "book_ref");
-    if (!string.IsNullOrWhiteSpace(bookRef))
-    {
-        lines.Add($"    - **Источник в монографии:** [`{bookRef}`]({BookGithubBase}{bookRef})");
     }
 
     var wikidata = GetExt(doc, "wikidata");
@@ -416,24 +438,20 @@ static void RenderConceptPage(
             var pTitle = pDoc.Frontmatter?.Title ?? pRel;
             lines.Add($"## {headingVerb} (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
             lines.Add("");
-            var pLean = GetExt(pDoc, "lean_ref");
-            var pFile = GetExt(pDoc, "file");
-            var pBook = GetExt(pDoc, "book_ref");
+            var pFiles = GetExtList(pDoc, "file");
             var pCitation = GetExt(pDoc, "citation");
             var pUrl = GetExt(pDoc, "url");
             var pVerifier = GetExt(pDoc, "prover") ?? GetExt(pDoc, "verifier");
             var pTheorem = GetExt(pDoc, "theorem");
-            var targetFile = !string.IsNullOrWhiteSpace(pFile) ? pFile : pLean;
-            if (!string.IsNullOrWhiteSpace(targetFile))
+            if (pFiles.Count > 0)
             {
-                var fileUrl = targetFile.StartsWith("lean/", StringComparison.Ordinal)
-                    ? $"{LeanGithubBase}{targetFile[5..]}"
-                    : $"{BookGithubBase}{targetFile}";
+                var firstFile = pFiles[0];
                 var verPrefix = !string.IsNullOrWhiteSpace(pVerifier)
                     ? pVerifier
-                    : (targetFile.StartsWith("lean/", StringComparison.Ordinal) ? "Lean 4" : "Источник");
+                    : (firstFile.StartsWith("lean/", StringComparison.Ordinal) ? "Lean 4" : "Источник");
                 var thmSuffix = string.IsNullOrWhiteSpace(pTheorem) ? "" : $" · `{pTheorem}`";
-                lines.Add($"*{verPrefix}:* [`{targetFile}`]({fileUrl}){thmSuffix}");
+                var fileLinks = string.Join(" · ", pFiles.Select(f => $"[`{f}`]({ResolveSourceUrl(f)})"));
+                lines.Add($"*{verPrefix}:* {fileLinks}{thmSuffix}");
                 lines.Add("");
             }
             else if (!string.IsNullOrWhiteSpace(pVerifier) || !string.IsNullOrWhiteSpace(pTheorem))
@@ -442,11 +460,6 @@ static void RenderConceptPage(
                 if (!string.IsNullOrWhiteSpace(pVerifier)) metaParts.Add($"*{pVerifier}*");
                 if (!string.IsNullOrWhiteSpace(pTheorem)) metaParts.Add($"`{pTheorem}`");
                 lines.Add(string.Join(" · ", metaParts));
-                lines.Add("");
-            }
-            if (!string.IsNullOrWhiteSpace(pBook))
-            {
-                lines.Add($"*Источник:* [`{pBook}`]({BookGithubBase}{pBook})");
                 lines.Add("");
             }
             if (!string.IsNullOrWhiteSpace(pCitation))
