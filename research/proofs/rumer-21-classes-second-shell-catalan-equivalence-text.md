@@ -1,27 +1,27 @@
 ---
 type: Proof
-title: "Вывод разбиения 8 + 13 = 21 и эквивалентности Каталана для второй сферы S_2(d)"
-description: "Проверка равенства (d - 1)(2^d + 1 + 2d(d - 1)) = (2d(d - 1) - (d - 1))(d - 1)^2 + (d - 1) при 1 + 2^d = d^2."
+title: Вывод разбиения 8 + 13 = 21 и операторных тождеств второй сферы S_2(3) = 42
+description: "Вывод через единственное решение замка Каталана 1 + 2^d = d^2 (d = 3): 4^3 = 64 = K_P(3), 8 + 13 = 21, 2 * 21 = 42 = S_2(3) и 2 * 63 = 3 * 42."
+tags:
+  - proof
+  - text-proof
+  - genetics
+  - rumer
+  - catalan
+  - dqm
+generated:
+  by: opencode-go/gemini-4-argon
+  at: "2026-12-20T17:05:00Z"
 status: stable
-tags: [proof, text-proof, genetics, rumer, catalan, dqm]
 domain: genetics
 sort: M
 osn_kind: Proof
 kind: Text
-proves: "claims/rumer-21-classes-second-shell-catalan-equivalence.md"
-file: "docs/ru/books/book1-monograph/ch07.md"
+proves: claims/rumer-21-classes-second-shell-catalan-equivalence.md
+file: docs/ru/books/book1-monograph/ch07.md
 language: ru-RU
-generated:
-  by: opencode-go/gemini-4-argon
-  at: "2026-12-20T17:05:00Z"
 ---
 
-1. Для произвольного $d \ge 2$ имеем $|\triangle(d)| = 2^d$, $|O_2(d)| = 2d(d-1)$, $N_\varphi(d) = 1 + 2d(d-1)$ и целочисленный множитель $(c_0/c)^2 = d - 1$.
-2. Подстановка $k = d - 1$ в формулу координационной сферы `cuboctShellSizeOp` даёт $S_{d-1}(d) = \bigl(2d(d-1) - (d-1)\bigr)(d-1)^2 + (d-1) = (d-1)\bigl((2d-1)(d-1)^2 + 1\bigr)$.
-3. Сокращая общий положительный множитель $(d - 1)$ в равенстве $(d - 1)\bigl(2^d + 1 + 2d(d - 1)\bigr) = S_{d-1}(d)$, получаем:
-
-$$
-1 + 2^d = (2d - 1)(d - 1)^2 + 1 - 2d(d - 1) = (d - 1)(2d^2 - 5d + 1) + 1.
-$$
-
-При $d = 3$ обе части равны $9 = 3^2$ ($2 \cdot (8 + 13) = 42 = S_2(3)$), тогда как при $d = 2$ имеем $9 \ne 4$ и при $d = 4$ — $17 \cdot 3 \ne 192$ (`Теорема 7.2(3)` и `OntogenyMutagenesis.lean`).
+1. По теореме Каталана–Михэйлеску ([03](../claims/03-catalan-equation.md), `catalan_lock_iff_d3` в `Spec.lean`) уравнение $1 + 2^d = d^2$ на $\mathbb{N}$ имеет единственное решение $d = 3$.
+2. Подстановка $d = 3$ даёт $d_{\mathrm{in}}(\square)^3 = 4^3 = 64 = 2^{9-3} = K_P(3)$, $|\triangle(3)| = 2^3 = 8$, $|O_2(3)| = 2 \cdot 3 \cdot 2 = 12$, $N_\varphi(3) = 1 + 12 = 13$, $(c_0/c)^2 = d - 1 = 2$, $S_2(3) = 10 \cdot 2^2 + 2 = 42$ и $N_{\mathrm{HB}}(3) = 64 - 1 = 63$.
+3. В таблице канонического кода NCBI-1 $8$ стеблей Октета I не расщеплены по 3-й позиции ($8$ семейных классов), а $8$ стеблей Октета II расщеплены по 3-й позиции на $12$ аминокислотных классов и $1$ класс `Stop` (`UAA, UAG, UGA`), откуда $8 + 13 = 21$, $2 \cdot 21 = 42 = S_2(3)$ и $2 \cdot 63 = 126 = 3 \cdot 42$ (`Теорема 7.2(3)` Книги 1, `Теорема 4.3(ii)` Тома 6 и `OntogenyMutagenesis.lean`).

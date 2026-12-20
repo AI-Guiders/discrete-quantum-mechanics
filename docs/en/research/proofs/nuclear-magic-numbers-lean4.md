@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Ядерные магические оболочки на кубооктаэдрическом носителе](../claims/nuclear-magic-numbers.md)
+    - **Proves:** [Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре](../claims/nuclear-magic-numbers.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean)

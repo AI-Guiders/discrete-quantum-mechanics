@@ -46,6 +46,7 @@ $$
 - [Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)](chiral-floor-phase-ratchet-and-plaquette-accumulator.md)
 - [Открытие каталитических ворот в инкапсулированном 3D-автомате](encapsulated-3d-catalytic-gate.md)
 - [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](holonomic-halo-ratio-16-3.md)
+- [Предсказание синтеза сверхтяжёлых ядер острова стабильности N = 184 в двухсферном канале U-238 + U-238](island-of-stability-184.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

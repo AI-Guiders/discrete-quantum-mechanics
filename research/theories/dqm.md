@@ -136,6 +136,7 @@ depends_on:
   - claims/kraft-mcmillan-variable-step-codon-surgery.md
   - claims/codon-stem-hbond-stability-and-rumer-threshold.md
   - claims/cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md
+  - claims/rumer-21-classes-second-shell-catalan-equivalence.md
 file: lean/MtCarrier/Spec.lean
 language: ru-RU
 ---

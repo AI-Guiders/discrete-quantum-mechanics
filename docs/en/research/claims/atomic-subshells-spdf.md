@@ -30,7 +30,7 @@ $$
 
 - [Длины периодов таблицы Менделеева и пороги восьмого периода](madelung-periods-and-eighth-period-thresholds.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
-- [Ядерные магические оболочки на кубооктаэдрическом носителе](nuclear-magic-numbers.md)
+- [Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре](nuclear-magic-numbers.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

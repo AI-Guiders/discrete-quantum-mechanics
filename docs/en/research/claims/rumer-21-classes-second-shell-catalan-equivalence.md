@@ -1,7 +1,7 @@
-# Эквивалентность Каталана для замыкания 21 смыслового класса Румера на второй сфере S_2(3) = 42
+# Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `163/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `189/191` · **Language:** `ru-RU`
     - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Prerequisites
@@ -9,38 +9,45 @@
 - [Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
 - [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
 - [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](codon-stem-hbond-stability-and-rumer-threshold.md)
 
-1.  На двухбитном регистре оснований $\mathbb{Z}_4$ пространство кодонных триплетов длины $d = 3$ совпадает с мантиссой амплитуды ячейки: $\Omega_{\mathrm{codon}}(3) = d_{\mathrm{in}}(\square)^3 = 4^3 = 64 = K_P(3)$.
-2.  Разбиение Румера расщепляет код на $|\triangle(3)| = 8$ четырёхкратно вырожденных семейных аминокислот (Октет I) и $N_\varphi(3) = |O_2(3)| + 1 = 13$ классов одетого ядра (Октет II: $12$ специализированных аминокислот и $1$ класс обрыва цепи `Stop`), давая в сумме $21$ смысловой класс:
+При выполнении замка Каталана $1 + 2^d = d^2$, имеющего единственное решение $d = 3$ ([уравнение Каталана](03-catalan-equation.md)), операторы кодонного пространства, разбиения Румера, делителя водородной связи и второй координационной сферы кубооктаэдра ([07b](07b-cuboctahedron-spheres-and-surface.md)) связаны точными операторными тождествами:
 
-$$
-|\triangle(3)| + N_\varphi(3) = 8 + 13 = 21 = \frac{S_2(3)}{2} = \frac{N_{\mathrm{HB}}(3)}{d}.
-$$
+1.  На двухбитном регистре оснований $\mathbb{Z}_4$ ([регистр $\mathbb{Z}_4$ и октеты Румера](../definitions/z4-base-register-and-rumer-octets.md)) мощность пространства триплетов совпадает с мантиссой амплитуды ячейки:
+    
+    $$
+    \Omega_{\mathrm{codon}}(3) = d_{\mathrm{in}}(\square)^3 = 4^3 = 64 = K_P(3).
+    $$
 
-3.  Условие замыкания спиновых пар этих классов на второй координационной сфере $(c_0/c)^2\,(|\triangle(d)| + N_\varphi(d)) = S_2(d)$ выполняется тогда и только тогда, когда выполняется замок Каталана $1 + 2^d = d^2$ ($d = 3$).
+2.  В каноническом генетическом коде (NCBI-1) разбиение Румера ([порог устойчивости стебля](codon-stem-hbond-stability-and-rumer-threshold.md)) выделяет $|\triangle(3)| = 8$ нерасщеплённых четырёхкодонных семейных классов Октета I и $N_\varphi(3) = |O_2(3)| + 1 = 13$ расщеплённых классов Октета II ($12$ специализированных аминокислот и $1$ терминальный класс `Stop`), давая в сумме $21$ смысловой класс:
+    
+    $$
+    |\triangle(3)| + N_\varphi(3) = 8 + 13 = 21.
+    $$
 
-## Открытый шаг (причина статуса `draft`)
+3.  Удвоенное число смысловых классов $(c_0/c)^2\bigl(|\triangle(d)| + N_\varphi(d)\bigr)$ при $d = 3$ тождественно равно мощности второй координационной сферы кубооктаэдра $S_2(3) = 42$ и связано с делителем водородной связи $N_{\mathrm{HB}}(3) = K_P(3) - 1 = 63$:
+    
+    $$
+    2\bigl(|\triangle(3)| + N_\varphi(3)\bigr) = 2 \cdot 21 = 42 = S_2(3), \qquad 2\,N_{\mathrm{HB}}(3) = 3\,S_2(3) = 126.
+    $$
 
-Само арифметическое равенство $2(|\triangle(d)| + N_\varphi(d)) = S_{d-1}(d)$ при $d = 3$ верифицировано в Lean 4, но остаётся вывести физический механизм молекулярного распознавания тРНК/аминоацил-тРНК-синтетаз, который отображает $21$ смысловой класс кода именно в $21$ спиновую пару второй сферы $S_2(3) = 42$.
-
-## Proof (`Machine`): [Формальная верификация замыкания 21 класса Румера на S_2(3) = 42 в Lean 4](../proofs/rumer-21-classes-second-shell-catalan-equivalence-lean4.md)
+## Proof (`Machine`): [Формальная верификация операторного замыкания 21 класса Румера на S_2(3) = 42 в Lean 4](../proofs/rumer-21-classes-second-shell-catalan-equivalence-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean) · `closed_form_organism_genesis_in_environment_operator`
 
-## Proof (`Text`): [Вывод разбиения 8 + 13 = 21 и эквивалентности Каталана для второй сферы S_2(d)](../proofs/rumer-21-classes-second-shell-catalan-equivalence-text.md)
+## Proof (`Text`): [Вывод разбиения 8 + 13 = 21 и операторных тождеств второй сферы S_2(3) = 42](../proofs/rumer-21-classes-second-shell-catalan-equivalence-text.md)
 
 *Source:* [`docs/ru/books/book1-monograph/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/books/book1-monograph/ch07.md)
 
-1.  Для произвольного $d \ge 2$ имеем $|\triangle(d)| = 2^d$, $|O_2(d)| = 2d(d-1)$, $N_\varphi(d) = 1 + 2d(d-1)$ и целочисленный множитель $(c_0/c)^2 = d - 1$.
-2.  Подстановка $k = d - 1$ в формулу координационной сферы `cuboctShellSizeOp` даёт $S_{d-1}(d) = \bigl(2d(d-1) - (d-1)\bigr)(d-1)^2 + (d-1) = (d-1)\bigl((2d-1)(d-1)^2 + 1\bigr)$.
-3.  Сокращая общий положительный множитель $(d - 1)$ в равенстве $(d - 1)\bigl(2^d + 1 + 2d(d - 1)\bigr) = S_{d-1}(d)$, получаем:
+1.  По теореме Каталана–Михэйлеску ([03](../claims/03-catalan-equation.md), `catalan_lock_iff_d3` в `Spec.lean`) уравнение $1 + 2^d = d^2$ на $\mathbb{N}$ имеет единственное решение $d = 3$.
+2.  Подстановка $d = 3$ даёт $d_{\mathrm{in}}(\square)^3 = 4^3 = 64 = 2^{9-3} = K_P(3)$, $|\triangle(3)| = 2^3 = 8$, $|O_2(3)| = 2 \cdot 3 \cdot 2 = 12$, $N_\varphi(3) = 1 + 12 = 13$, $(c_0/c)^2 = d - 1 = 2$, $S_2(3) = 10 \cdot 2^2 + 2 = 42$ и $N_{\mathrm{HB}}(3) = 64 - 1 = 63$.
+3.  В таблице канонического кода NCBI-1 $8$ стеблей Октета I не расщеплены по 3-й позиции ($8$ семейных классов), а $8$ стеблей Октета II расщеплены по 3-й позиции на $12$ аминокислотных классов и $1$ класс `Stop` (`UAA, UAG, UGA`), откуда $8 + 13 = 21$, $2 \cdot 21 = 42 = S_2(3)$ и $2 \cdot 63 = 126 = 3 \cdot 42$ (`Теорема 7.2(3)` Книги 1, `Теорема 4.3(ii)` Тома 6 и `OntogenyMutagenesis.lean`).
 
-$$
-1 + 2^d = (2d - 1)(d - 1)^2 + 1 - 2d(d - 1) = (d - 1)(2d^2 - 5d + 1) + 1.
-$$
+## Dependents
 
-При $d = 3$ обе части равны $9 = 3^2$ ($2 \cdot (8 + 13) = 42 = S_2(3)$), тогда как при $d = 2$ имеем $9 \ne 4$ и при $d = 4$ — $17 \cdot 3 \ne 192$ (`Теорема 7.2(3)` и `OntogenyMutagenesis.lean`).
+- [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph
+*[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

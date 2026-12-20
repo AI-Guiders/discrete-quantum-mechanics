@@ -60,7 +60,7 @@
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Размерности адронных мультиплетов (8, 10, 9) из инвариантов O_2(3)](hadron-multiplet-dimensions.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
-- [Ядерные магические оболочки на кубооктаэдрическом носителе](nuclear-magic-numbers.md)
+- [Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре](nuclear-magic-numbers.md)
 - [Дифференциация железного ядра и силикатной мантии планет](planetary-iron-mantle-differentiation.md)
 - [Ступени масс протона и электрона и инфракрасная кулоновская лестница](proton-and-electron-mass-ladder.md)
 - [Натяжение цветовой струны и масштаб конфайнмента Lambda_QCD](qcd-string-tension-and-lambda-qcd.md)

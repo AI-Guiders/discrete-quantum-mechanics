@@ -78,7 +78,7 @@
 - [Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
 - [Ёмкости атомных подоболочек (s, p, d, f) из инвариантов O_2(3)](../claims/atomic-subshells-spdf.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](../claims/noble-gas-atomic-numbers.md)
-- [Ядерные магические оболочки на кубооктаэдрическом носителе](../claims/nuclear-magic-numbers.md)
+- [Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре](../claims/nuclear-magic-numbers.md)
 - [Ряд сферического сжатия Гаусса–Грина, межсферная ёмкость ГЦК и стенка отскока Паули](../claims/shell-compression-gauss-flux-and-pauli-rebound.md)
 - [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](../claims/chemical-bond-l1-and-saddle-128.md)
 - [Дискретный закон Гесса на замкнутом цикле Z/512Z](../claims/discrete-hess-law-cycle.md)
@@ -122,6 +122,7 @@
 - [Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера](../claims/kraft-mcmillan-variable-step-codon-surgery.md)
 - [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](../claims/codon-stem-hbond-stability-and-rumer-threshold.md)
 - [Двудольный перенос голономии между квадратными и треугольными гранями кубооктаэдра O_2(3) и точный потолок |Q_top| <= 6](../claims/cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md)
+- [Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42](../claims/rumer-21-classes-second-shell-catalan-equivalence.md)
 
 Одна теория с двусортной математической моделью $\langle\mathcal{M}, \mathcal{T}\rangle$ на решётке $O_2(3) \times \mathbb{Z}_{512}$: утверждения, зависимости (`depends_on`) и порядок вывода задаются единым графом в метаданных.
 

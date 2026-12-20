@@ -1,8 +1,8 @@
 # Вывод острова стабильности N_island = 184 из уранового переноса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Остров стабильности N_island = 184 из двухсферного уранового переноса](../claims/island-of-stability-184.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Предсказание синтеза сверхтяжёлых ядер острова стабильности N = 184 в двухсферном канале U-238 + U-238](../claims/island-of-stability-184.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean)
 

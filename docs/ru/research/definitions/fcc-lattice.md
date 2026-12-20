@@ -34,7 +34,6 @@ $$
 - [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](../claims/chromatin-nucleosome-ball-147.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
 - [Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора](../claims/fcc-four-channels-and-selection-rules.md)
-- [Остров стабильности N_island = 184 из двухсферного уранового переноса](../claims/island-of-stability-184.md)
 - [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../claims/planetary-eutectic-s2-42.md)
 - [Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3](../claims/voronoi-self-similarity-and-hausdorff-dimension.md)
 - [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](../claims/world-field-lagrangian-hamiltonian.md)

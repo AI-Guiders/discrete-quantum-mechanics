@@ -1,7 +1,7 @@
 # Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `condensed-matter` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `171/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `condensed-matter` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `170/191` · **Language:** `ru-RU`
     - **Wikidata / References:** [Singlet fission (`Q17100192`)](https://www.wikidata.org/wiki/Q17100192)
 
 ## Prerequisites
