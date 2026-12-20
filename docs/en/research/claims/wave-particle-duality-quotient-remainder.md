@@ -1,7 +1,7 @@
 # Корпускулярно-волновой дуализм из сдвинутого деления на 512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `146/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `149/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 

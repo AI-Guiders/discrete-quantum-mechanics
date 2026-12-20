@@ -1,7 +1,7 @@
 # Энергия диссоциации молекулы водорода H_2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `104/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `107/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 

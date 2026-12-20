@@ -1,7 +1,7 @@
 # Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `47/150` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `47/153` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -42,6 +42,7 @@ $$
 
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
 - [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
+- [Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы](bose-einstein-and-stefan-boltzmann-no-uv.md)
 - [Электрослабая полка Этажа 2 и лестница масс v, m_H, m_t](electroweak-scale-and-higgs-mass-ladder.md)
 - [Безразмерная иерархия гравитации alpha_G через alpha_fs^20](gravitational-coupling-hierarchy-alpha-g.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)

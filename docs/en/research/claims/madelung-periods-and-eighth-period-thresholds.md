@@ -1,7 +1,7 @@
 # Длины периодов таблицы Менделеева и пороги восьмого периода
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `110/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 

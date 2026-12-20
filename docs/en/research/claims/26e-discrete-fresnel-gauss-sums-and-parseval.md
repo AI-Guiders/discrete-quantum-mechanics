@@ -1,7 +1,7 @@
 # Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `73/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `73/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -49,6 +49,7 @@ $$
 
 ## Dependents
 
+- [Конечность суммы по путям Фейнмана на решётке без УФ-расходимостей](feynman-path-sum-finiteness-2048.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

@@ -1,7 +1,7 @@
 # Ограниченный спектр оператора энергии в 6 квадратах
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `95/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `96/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -30,6 +30,7 @@ $$
 
 ## Dependents
 
+- [Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы](bose-einstein-and-stefan-boltzmann-no-uv.md)
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 
 *[DAG]: Directed Acyclic Graph

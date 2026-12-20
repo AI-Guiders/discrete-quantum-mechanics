@@ -1,7 +1,7 @@
 # Синглетная корреляция Белла–Вернама на кольце Z/512Z
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `85/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `85/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Теорема A3: дискретная унитарность (сохранение квадратичной нормы)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `18/150` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `18/153` · **Language:** `ru-RU`
 
 ## Prerequisites
 

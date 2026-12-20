@@ -46,6 +46,7 @@ $$
 - [Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
 - [Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](../claims/20f-symmetric-strain-tensor-dof-lemma.md)
 - [Ёмкости атомных подоболочек (s, p, d, f) из инвариантов O_2(3)](../claims/atomic-subshells-spdf.md)
+- [Структурный фактор O_2(3) и устойчивый закон дисперсии в зоне Бриллюэна](../claims/brillouin-dispersion-o2-3-stability.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](../claims/node-screening-zeff-and-ionization.md)
 - [Зарядовые инварианты планетарных льдов](../claims/planetary-ices-shell-invariants.md)
