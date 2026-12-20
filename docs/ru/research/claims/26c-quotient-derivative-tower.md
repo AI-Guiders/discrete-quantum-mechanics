@@ -1,4 +1,4 @@
-# 26c. Рекуррентная башня производных частного C^infty без полюсов
+# 26c. Высшие разностные производные частного без полюсов
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `83/98` · **Язык:** `ru-RU`
@@ -7,7 +7,7 @@
 
 - [26b. Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](26b-weierstrass-circle-and-division-free-fields.md)
 
-Для целочисленных функций $f, g : \mathbb{Z} \to \mathbb{Z}$ с разностным оператором $(Df)(x) = f(x+1) - f(x)$, однородной башней числителей и знаменателей:
+Для целочисленных функций $f, g : \mathbb{Z} \to \mathbb{Z}$ с разностным оператором $(Df)(x) = f(x+1) - f(x)$ и однородными числителями и знаменателями высших разностных производных частного:
 
 $$
 N_0(x) := f(x), \qquad
@@ -23,11 +23,11 @@ $$
 
 причём для однородного знаменателя Вейерштрасса $g(\varphi) = \|\mathbf{u}_Q(\varphi)\|_2^2 \ge Q^2/2 > 0$ знаменатель $G_n$ остаётся строго положительным во всех порядках.
 
-## Доказательство (`Machine`): [Формальное доказательство башни производных частного C^infty в Lean 4](../proofs/26c-quotient-derivative-tower-lean4.md)
+## Доказательство (`Machine`): [Формальное доказательство высших разностных производных частного в Lean 4](../proofs/26c-quotient-derivative-tower-lean4.md)
 
 *Lean 4:* [`lean/Constructive/ProjectiveFieldCalculus.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean) · `thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients`
 
-## Доказательство (`Text`): [Доказательство башни производных частного C^infty](../proofs/26c-quotient-derivative-tower-text.md)
+## Доказательство (`Text`): [Доказательство формулы высших разностных производных частного](../proofs/26c-quotient-derivative-tower-text.md)
 
 *Источник:* [`books/book5-mathematics/ru/ch02.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch02.tex)
 

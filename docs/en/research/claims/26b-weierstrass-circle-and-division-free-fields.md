@@ -44,7 +44,7 @@ $$
 
 ## Следствия (где используется)
 
-- [26c. Рекуррентная башня производных частного C^infty без полюсов](26c-quotient-derivative-tower.md)
+- [26c. Высшие разностные производные частного без полюсов](26c-quotient-derivative-tower.md)
 - [26d. Целочисленная биекция полярных координат и обращение гиперболических функций](26d-integer-polar-bijection-and-hyperbolic-inversion.md)
 - [29c. Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](29c-constructive-reals-stern-brocot-and-malcev.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

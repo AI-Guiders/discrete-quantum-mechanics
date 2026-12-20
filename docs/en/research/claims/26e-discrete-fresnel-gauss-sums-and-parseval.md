@@ -6,7 +6,7 @@
 ## Предпосылки (сгенерировано из `depends_on`)
 
 - [26a. Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
-- [26c. Рекуррентная башня производных частного C^infty без полюсов](26c-quotient-derivative-tower.md)
+- [26c. Высшие разностные производные частного без полюсов](26c-quotient-derivative-tower.md)
 - [26f. Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](26f-simpson-cubature-on-o2d.md)
 
 Для фазового кольца масштаба $b \in \mathbb{N}_+$ с параметрами $N_{\mathrm{ring}}(b) = 8b^2$, $Q(b) = 2b^2$, $\Phi_{\mathrm{half}}(b) = 4b^2$ и биссектрисой $K_P(b) = b^2$:

@@ -1,6 +1,6 @@
 ---
 type: Proof
-title: "Формальное доказательство башни производных частного C^infty в Lean 4"
+title: "Формальное доказательство высших разностных производных частного в Lean 4"
 description: "Машинная верификация в ProjectiveFieldCalculus.lean (thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients)."
 status: stable
 tags: [proof, lean4, derivative-tower, c-infinity, book5]

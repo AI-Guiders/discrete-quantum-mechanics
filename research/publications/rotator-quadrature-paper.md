@@ -26,7 +26,7 @@ sections:
       - claims/26a-constant-wronskian-and-newton-leibniz.md
       - claims/26b-weierstrass-circle-and-division-free-fields.md
   - heading: "3. Анализ без делений и замкнутые квадратуры"
-    intro: "Построим башню производных частного, целочисленную полярную биекцию и выведем интегралы Френеля из квадратичных сумм Гаусса."
+    intro: "Построим высшие разностные производные частного, целочисленную полярную биекцию и выведем интегралы Френеля из квадратичных сумм Гаусса."
     include_proofs: true
     nodes:
       - claims/26c-quotient-derivative-tower.md

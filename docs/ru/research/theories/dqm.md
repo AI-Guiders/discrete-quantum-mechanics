@@ -90,7 +90,7 @@
 - [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](../claims/25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [26a. Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
 - [26b. Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](../claims/26b-weierstrass-circle-and-division-free-fields.md)
-- [26c. Рекуррентная башня производных частного C^infty без полюсов](../claims/26c-quotient-derivative-tower.md)
+- [26c. Высшие разностные производные частного без полюсов](../claims/26c-quotient-derivative-tower.md)
 - [26d. Целочисленная биекция полярных координат и обращение гиперболических функций](../claims/26d-integer-polar-bijection-and-hyperbolic-inversion.md)
 - [26e. Квадратичные суммы Гаусса на Z_4Q, равенство Парсеваля и интегралы Френеля](../claims/26e-discrete-fresnel-gauss-sums-and-parseval.md)
 - [26f. Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](../claims/26f-simpson-cubature-on-o2d.md)
