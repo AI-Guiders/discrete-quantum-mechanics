@@ -70,7 +70,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 | 56 | `gravity` | `M->T` | `Theorem` | [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md) | [07b](claims/07b-cuboctahedron-spheres-and-surface.md), [20a](claims/20a-gravity-elastic-regge-einstein.md), [09a](claims/09a-a5-vacuum-floor.md) | — |
 | 57 | `gravity` | `M->T` | `Lemma` | [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](claims/20e-transverse-wave-momentum-lemma.md) | [20a](claims/20a-gravity-elastic-regge-einstein.md), [19a](claims/19a-navier-stokes-and-vortex-regularization.md) | [20c](claims/20c-gravitational-waves-two-polarizations.md) |
 | 58 | `gravity` | `M->T` | `Lemma` | [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](claims/20f-symmetric-strain-tensor-dof-lemma.md) | [20a](claims/20a-gravity-elastic-regge-einstein.md), [cuboctahedron](definitions/cuboctahedron-o2-3.md) | [20c](claims/20c-gravitational-waves-two-polarizations.md) |
-| 59 | `gravity` | `M->T` | `Theorem` | [20c. Две поперечные поляризации гравитационных волн (+, x)](claims/20c-gravitational-waves-two-polarizations.md) | [20f](claims/20f-symmetric-strain-tensor-dof-lemma.md), [20e](claims/20e-transverse-wave-momentum-lemma.md), [20](claims/20-incompressible-traceless-wave-lemma.md) | — |
+| 59 | `gravity` | `M->T` | `Theorem` | [20c. Две поперечные поляризации гравитационных волн (+, x)](claims/20c-gravitational-waves-two-polarizations.md) | [gw](definitions/gw-polarizations-plus-cross.md), [20f](claims/20f-symmetric-strain-tensor-dof-lemma.md), [20e](claims/20e-transverse-wave-momentum-lemma.md), [20](claims/20-incompressible-traceless-wave-lemma.md) | — |
 | 60 | `genetics` | `M` | `Prediction` | [Окно ветвления сплайсинга интронов 12..42](claims/splicing-branch-window-12-42.md) | — | — |
 | 61 | `genetics` | `M` | `Theorem` | [Синонимичность 14/16 стеблей и сохранение октетов Румера](claims/z4-rumer-synonymy-14-of-16.md) | [z4](definitions/z4-base-register-and-rumer-octets.md) | — |
 
@@ -192,6 +192,7 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - `electrodynamics` — [Постоянная тонкой структуры α_fs (сорт T)](definitions/fine-structure-constant-t.md)
 - `electrodynamics` — [Калибровочная связность (сорт M)](definitions/gauge-connection-m.md)
 - `electrodynamics` — [Калибровочная связность (сорт T)](definitions/gauge-connection-t.md)
+- `gravity` — [Поляризационный базис гравитационной волны (e^+, e^×)](definitions/gw-polarizations-plus-cross.md)
 - `electrodynamics` — [Голономия (сорт M)](definitions/holonomy-m.md)
 - `electrodynamics` — [Голономия (сорт T)](definitions/holonomy-t.md) · Wikidata [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 - `quantum-dynamics` — [Световой конус (сорт M)](definitions/light-cone-m.md)

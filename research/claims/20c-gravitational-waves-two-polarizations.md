@@ -8,6 +8,7 @@ domain: gravity
 sort: M->T
 osn_kind: Theorem
 depends_on:
+  - definitions/gw-polarizations-plus-cross.md
   - claims/20f-symmetric-strain-tensor-dof-lemma.md
   - claims/20e-transverse-wave-momentum-lemma.md
   - claims/20-incompressible-traceless-wave-lemma.md
