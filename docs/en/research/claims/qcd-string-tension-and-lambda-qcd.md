@@ -1,7 +1,7 @@
 # Натяжение цветовой струны и масштаб конфайнмента Lambda_QCD
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `157/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `140/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 

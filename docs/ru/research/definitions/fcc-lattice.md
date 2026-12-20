@@ -31,12 +31,12 @@ $$
 
 ## Следствия
 
-- [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](../claims/chromatin-nucleosome-ball-147.md)
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](../claims/fcc-dirac-green-function.md)
 - [Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора](../claims/fcc-four-channels-and-selection-rules.md)
-- [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../claims/planetary-eutectic-s2-42.md)
 - [Самоподобие ячеек Вороного на ГЦК и целая размерность Хаусдорфа D_H = 3](../claims/voronoi-self-similarity-and-hausdorff-dimension.md)
 - [Полевые плотности Лагранжиана и Гамильтониана на решётке FCC](../claims/world-field-lagrangian-hamiltonian.md)
+- [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](../next-steps/chromatin-nucleosome-ball-147.md)
+- [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../next-steps/planetary-eutectic-s2-42.md)
 - [Графовый оператор Дирака H_Dirac^FCC(Z) на координационных сферах ГЦК](../operators/fcc-graph-dirac-operator.md)
 - [Четырёхканальный нильпотентный каскадный оператор M_chan = I_4 + N_nil](../operators/four-channel-nilpotent-cascade-operator.md)
 - [Симплектический шаг Верле и полевые операторы Лагранжа и Гамильтона (L_world, H_world)](../operators/verlet-lagrangian-hamiltonian-operators.md)

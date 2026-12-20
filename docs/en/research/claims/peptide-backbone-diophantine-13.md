@@ -1,7 +1,7 @@
 # Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `140/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `128/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -29,7 +29,7 @@ $$
 
 ## Dependents
 
-- [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](atp-metabolic-quantum-and-metabolite-shells.md)
+- [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](../next-steps/atp-metabolic-quantum-and-metabolite-shells.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

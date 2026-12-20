@@ -51,6 +51,7 @@ plugins:
             "Definitions": "Определения"
             "Operators": "Операторы"
             "Claims": "Утверждения"
+            "Predictions": "Предсказания"
             "Experiment Plans": "Планы экспериментов"
             "Proofs": "Доказательства"
             "Problems": "Задачи"

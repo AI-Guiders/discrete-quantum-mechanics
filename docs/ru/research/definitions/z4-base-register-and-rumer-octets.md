@@ -25,13 +25,14 @@ $$
 
 ## Следствия
 
-- [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../claims/b-dna-helix-geometry-and-major-groove-barcode.md)
 - [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](../claims/codon-stem-hbond-stability-and-rumer-threshold.md)
 - [Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера](../claims/kraft-mcmillan-variable-step-codon-surgery.md)
 - [Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42](../claims/rumer-21-classes-second-shell-catalan-equivalence.md)
-- [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](../claims/splicing-branch-window-12-42.md)
+- [Биективность четырёхслотового оператора чтения-синтеза на Z_4 и защита стыков кодонов от внефазового старта](../claims/z4-groove-barcode-bijection-and-frame-protection.md)
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
+- [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../next-steps/b-dna-helix-geometry-and-major-groove-barcode.md)
 - [Биомолекулярные операторы инволюции Румера на Z_4 / Z_16 и укладки в пазы K_4](../operators/rumer-z4-k4-folding-operators.md)
+- [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](../predictions/splicing-branch-window-12-42.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

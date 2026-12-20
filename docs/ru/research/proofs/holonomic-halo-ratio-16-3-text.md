@@ -1,8 +1,8 @@
 # Вывод отношения голономного гало Omega_halo / Omega_b = 16/3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](../claims/holonomic-halo-ratio-16-3.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](../next-steps/holonomic-halo-ratio-16-3.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean)
 

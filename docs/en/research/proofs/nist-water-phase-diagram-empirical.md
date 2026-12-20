@@ -1,8 +1,8 @@
 # Эмпирическая сверка фазовых точек воды с NIST / IAPWS
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Квант водородной связи и фазовая диаграмма воды](../claims/water-hydrogen-bond-phase-diagram.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Proves:** [Квант водородной связи и фазовая диаграмма воды](../next-steps/water-hydrogen-bond-phase-diagram.md)
     - **Experiment Plan:** [План NIST-QC-01: сверка безпараметрических формул квантовой химии со справочником NIST / CRC](../plans/nist-quantum-chemistry-benchmark-plan.md)
     - **Proof kind:** `Empirical`
     - **Uncertainty / agreement:** T_melt +1.96%, T_boil -0.50%, T_crit -0.06%

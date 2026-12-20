@@ -17,7 +17,7 @@ domain: chemistry
 sort: "M->T"
 osn_kind: Proof
 kind: Text
-proves: claims/island-of-stability-184.md
+proves: predictions/island-of-stability-184.md
 file: lean/MtCarrier/NuclearShells.lean
 language: ru-RU
 ---

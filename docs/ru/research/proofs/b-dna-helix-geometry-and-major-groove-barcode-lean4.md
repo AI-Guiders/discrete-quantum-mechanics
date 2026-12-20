@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../claims/b-dna-helix-geometry-and-major-groove-barcode.md)
+    - **Доказывает:** [Биективность четырёхслотового оператора чтения-синтеза на Z_4 и защита стыков кодонов от внефазового старта](../claims/z4-groove-barcode-bijection-and-frame-protection.md)
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean)

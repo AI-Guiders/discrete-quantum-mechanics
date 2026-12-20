@@ -17,7 +17,7 @@ sort: "M->T"
 osn_kind: Hypothesis
 depends_on:
   - claims/z4-rumer-synonymy-14-of-16.md
-  - claims/splicing-branch-window-12-42.md
+  - predictions/splicing-branch-window-12-42.md
 source_url: "https://conjectures.claude.com/genome-gazing"
 language: ru-RU
 ---

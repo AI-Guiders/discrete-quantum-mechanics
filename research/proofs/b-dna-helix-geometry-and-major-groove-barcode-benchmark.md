@@ -1,21 +1,27 @@
 ---
 type: Proof
-title: "Сверка геометрических параметров B-ДНК с рентгеноструктурными данными"
+title: Сверка геометрических параметров B-ДНК с рентгеноструктурными данными
 description: "Численная проверка h_stack = 3.368 A, n_turn = 10, R(C1'-C1') = 10.851 A и D_DNA = 20.21 A против кристаллографических эталонов B-ДНК."
-status: stable
-tags: [proof, benchmark, genetics, b-dna, crystallography, dqm]
-domain: genetics
-sort: M->T
-osn_kind: Proof
-kind: Benchmark
-proves: "claims/b-dna-helix-geometry-and-major-groove-barcode.md"
-dataset: "Fiber & single-crystal X-ray diffraction of B-DNA (Wing et al. / Dickerson dodecamer / Olson et al.)"
-uncertainty: "0.01% (C1'-C1'), 0.4%-0.9% (h_stack), 1.0% (D_DNA)"
-file: "docs/ru/books/book1-monograph/ch07.md"
-language: ru-RU
+tags:
+  - proof
+  - benchmark
+  - genetics
+  - b-dna
+  - crystallography
+  - dqm
 generated:
   by: opencode-go/gemini-4-argon
   at: "2026-12-20T17:03:00Z"
+status: draft
+domain: genetics
+sort: "M->T"
+osn_kind: Proof
+kind: Benchmark
+proves: next-steps/b-dna-helix-geometry-and-major-groove-barcode.md
+dataset: "Fiber & single-crystal X-ray diffraction of B-DNA (Wing et al. / Dickerson dodecamer / Olson et al.)"
+uncertainty: "0.01% (C1'-C1'), 0.4%-0.9% (h_stack), 1.0% (D_DNA)"
+file: docs/ru/books/book1-monograph/ch07.md
+language: ru-RU
 ---
 
 Сверка безпараметрических размеров B-ДНК ($r_{\mathrm{cov}}(\mathrm{H}) = 0{,}37418\text{ \AA}$) с кристаллографическими эталонами:

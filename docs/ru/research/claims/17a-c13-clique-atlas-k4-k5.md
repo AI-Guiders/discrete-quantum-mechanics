@@ -1,7 +1,7 @@
 # Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `40/191` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `40/171` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -49,23 +49,23 @@
 - [Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](17d-electroweak-and-strong-couplings.md)
 - [Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
 - [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
-- [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](22c-gold-197-bezout-lock.md)
 - [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md)
-- [Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](23d-bbn-helium-and-recombination.md)
-- [Аллометрическая лестница (k - 1)/k для режимов метаболизма](24d-allometry-scaling-ladder.md)
-- [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](chromatin-nucleosome-ball-147.md)
-- [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](cotranslational-linear-protein-folding-and-pauling-corey.md)
 - [Ковалентные радиусы первых трёх периодов и кратных связей](covalent-radii-periods-1-to-3.md)
 - [Двудольный перенос голономии между квадратными и треугольными гранями кубооктаэдра O_2(3) и точный потолок |Q_top| <= 6](cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md)
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Размерности адронных мультиплетов (8, 10, 9) из инвариантов O_2(3)](hadron-multiplet-dimensions.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
 - [Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре](nuclear-magic-numbers.md)
-- [Дифференциация железного ядра и силикатной мантии планет](planetary-iron-mantle-differentiation.md)
 - [Ступени масс протона и электрона и инфракрасная кулоновская лестница](proton-and-electron-mass-ladder.md)
 - [Натяжение цветовой струны и масштаб конфайнмента Lambda_QCD](qcd-string-tension-and-lambda-qcd.md)
 - [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
+- [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../next-steps/22c-gold-197-bezout-lock.md)
+- [Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](../next-steps/23d-bbn-helium-and-recombination.md)
+- [Аллометрическая лестница (k - 1)/k для режимов метаболизма](../next-steps/24d-allometry-scaling-ladder.md)
+- [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](../next-steps/chromatin-nucleosome-ball-147.md)
+- [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](../next-steps/cotranslational-linear-protein-folding-and-pauling-corey.md)
+- [Дифференциация железного ядра и силикатной мантии планет](../next-steps/planetary-iron-mantle-differentiation.md)
 - [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 - [Оператор упругой деформации и дискретной кривизны Редже–Эйнштейна](../operators/regge-einstein-strain-operator.md)
 - [Биомолекулярные операторы инволюции Румера на Z_4 / Z_16 и укладки в пазы K_4](../operators/rumer-z4-k4-folding-operators.md)

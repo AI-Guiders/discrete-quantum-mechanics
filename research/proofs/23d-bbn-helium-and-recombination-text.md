@@ -1,19 +1,26 @@
 ---
 type: Proof
-title: "Вывод первичного гелия Y_p = 51/208 и рекомбинации 3/160"
+title: Вывод первичного гелия Y_p = 51/208 и рекомбинации 3/160
 description: "Подстановка инвариантов d_in(square) = 4, N_phi = 13, d_out(E) = 5, |triangle| = 8 в замкнутые рациональные операторы BBN и рекомбинации."
-status: stable
-tags: [proof, text-proof, cosmology, bbn, helium, recombination, dqm]
-domain: cosmology
-sort: M->T
-osn_kind: Proof
-kind: Text
-proves: "claims/23d-bbn-helium-and-recombination.md"
-file: "lean/MtCarrier/ContinuumPhysics.lean"
-language: ru-RU
+tags:
+  - proof
+  - text-proof
+  - cosmology
+  - bbn
+  - helium
+  - recombination
+  - dqm
 generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T17:05:00Z"
+status: draft
+domain: cosmology
+sort: "M->T"
+osn_kind: Proof
+kind: Text
+proves: next-steps/23d-bbn-helium-and-recombination.md
+file: lean/MtCarrier/ContinuumPhysics.lean
+language: ru-RU
 ---
 
 На однотактовом кластере $\mathcal{C}_{13}$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md)) с $d = 3$, $d_{\mathrm{in}}(\square) = 4$, $d_{\mathrm{out}}(E) = 5$, $|\triangle| = 8$ и $N_\varphi = 13$ нулевое приближение массовой доли гелия-4 ($2n / (2n + 14p)$ при отношении $n/p \to 1/7$) равно $Y_p^{(0)} = 1 / d_{\mathrm{in}}(\square) = 1/4 = 52/208$.

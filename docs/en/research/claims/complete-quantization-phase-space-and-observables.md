@@ -1,7 +1,7 @@
 # Полное квантование фазового пространства и всех наблюдаемых в сорте M
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `132/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `124/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 

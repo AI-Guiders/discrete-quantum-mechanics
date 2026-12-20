@@ -1,7 +1,7 @@
 # Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/191` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/171` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -43,10 +43,10 @@
 - [Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)
 - [Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md)
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
-- [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](24b-tetrapyrrole-biometal-selection.md)
 - [Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
 - [Инфракрасный порог сильной связи alpha_s^(IR) = 123/1024 и размерная трансмутация](alpha-s-ir-threshold-and-dimensional-transmutation.md)
 - [Сбалансированный троичный 4-тритный кодек в коридоре Гейзенберга [-40, +40], бабочка Грея и запорный экран 833](balanced-ternary-4trit-subthreshold-codec-and-shield-833.md)
+- [Эйлеровы инварианты трёх клеточных комплексов {2, 0, 41} и аналитический правый обратный компилятор](cellular-complex-euler-invariants-and-inverse-compiler.md)
 - [Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)](chiral-floor-phase-ratchet-and-plaquette-accumulator.md)
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Канальный потолок времени удержания возбуждений на Этаже 1](floor1-excitation-channel-lifetime-ceiling.md)
@@ -55,14 +55,16 @@
 - [Бездиссипативный коридор Гука ниже порога 41](hooke-lossless-corridor-41.md)
 - [Преодоление предела Ландауэра и 12-лучевой демон Максвелла без памяти](landauer-bypass-and-maxwell-demon-o2-3.md)
 - [Аддитивный гомоморфизм многокомпонентной внешней среды и достаточность одеяла Маркова](markov-blanket-environment-homomorphism.md)
-- [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](morphogenesis-topologies-and-cortical-column-41.md)
-- [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](saturation-mutagenesis-and-counterphase-bio-cad.md)
 - [Ряд сферического сжатия Гаусса–Грина, межсферная ёмкость ГЦК и стенка отскока Паули](shell-compression-gauss-flux-and-pauli-rebound.md)
-- [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](singlet-fission-silicon-photovoltaics-128-lock.md)
 - [Пороговое происхождение правила Борна на 13 фазовых классах вакуума](threshold-born-rule.md)
 - [Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512](woodward-hoffmann-huckel-selectivity.md)
+- [Трёхрежимный пороговый оператор инволюций на Z_4, синонимический буфер 15/16 и противофазное гашение нечётного тока](z4-threshold-mutation-regimes-and-counterphase-current-cancellation.md)
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
+- [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../next-steps/24b-tetrapyrrole-biometal-selection.md)
+- [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](../next-steps/morphogenesis-topologies-and-cortical-column-41.md)
 - [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
+- [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](../next-steps/saturation-mutagenesis-and-counterphase-bio-cad.md)
+- [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](../next-steps/singlet-fission-silicon-photovoltaics-128-lock.md)
 - [Пороговый затвор Гейзенберга–Паули Phi_gate и оператор энергии n_E](../operators/heisenberg-pauli-gate-and-energy-operator.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)

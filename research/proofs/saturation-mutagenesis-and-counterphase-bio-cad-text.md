@@ -1,19 +1,25 @@
 ---
 type: Proof
-title: "Вывод трёх режимов мутагенеза в Z_4, буфера 60/64 и противофазного сброса Bio-CAD"
+title: "Вывод трёх режимов пороговой инволюции на Z_4, буфера 60/64 и противофазного обнуления тока"
 description: "Пороговые индикаторы 41 и 128 на двухбитном основании, нечётность проекции S(-dphi) = -S(dphi) и инволютивность XOR."
-status: stable
-tags: [proof, text-proof, biology, mutagenesis, bio-cad, dqm]
-domain: biology
-sort: M
-osn_kind: Proof
-kind: Text
-proves: "claims/saturation-mutagenesis-and-counterphase-bio-cad.md"
-file: "docs/ru/books/book1-monograph/ch07.md"
-language: ru-RU
+tags:
+  - proof
+  - text-proof
+  - biology
+  - mutagenesis
+  - bio-cad
+  - dqm
 generated:
   by: opencode-go/gemini-4-argon
   at: "2026-12-20T17:12:00Z"
+status: stable
+domain: genetics
+sort: M
+osn_kind: Proof
+kind: Text
+proves: claims/z4-threshold-mutation-regimes-and-counterphase-current-cancellation.md
+file: docs/ru/books/book1-monograph/ch07.md
+language: ru-RU
 ---
 
 1. Индикаторы $\gamma_{\mathrm{Ti}} = [|\Phi_{\mathrm{env}}| \ge 41]$ и $\gamma_{\mathrm{Tv}} = [|\Phi_{\mathrm{env}}| \ge 128]$ задают побитовую маску $\gamma_{\mathrm{Ti}}(1 - \gamma_{\mathrm{Tv}}) + 2\gamma_{\mathrm{Tv}} \in \{0, 1, 2\}$, поэтому $b \mapsto b \oplus \mathrm{mask}$ является точной инволюцией в каждом из трёх интервалов насыщения. Для стебля `CpG` ($s = 8 - 1 = 7$) дезаминирование первого основания $s \mapsto s \oplus 4$ переводит $7 \leftrightarrow 3$ (`TpG`), а число буферизованных к транзициям третьей позиции кодонов равно $5 \cdot 12 = 60$ из $64$ ($15/16$).

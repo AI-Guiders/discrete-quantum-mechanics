@@ -1,8 +1,8 @@
 # Вывод эвтектик планетных ядер на второй сфере S_2(3) = 42
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../claims/planetary-eutectic-s2-42.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Proves:** [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](../next-steps/planetary-eutectic-s2-42.md)
     - **Proof kind:** `Text`
     - **File:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 

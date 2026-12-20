@@ -1,7 +1,7 @@
 # Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `189/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `169/171` · **Language:** `ru-RU`
     - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
 
 ## Prerequisites
@@ -45,6 +45,7 @@
 
 ## Dependents
 
+- [Биективность четырёхслотового оператора чтения-синтеза на Z_4 и защита стыков кодонов от внефазового старта](z4-groove-barcode-bijection-and-frame-protection.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

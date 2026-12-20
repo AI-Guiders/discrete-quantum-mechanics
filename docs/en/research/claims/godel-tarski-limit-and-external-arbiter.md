@@ -1,7 +1,7 @@
 # Теоремы Гёделя и Тарского внутри ФМТ и необходимость внешнего арбитража
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `149/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `133/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 

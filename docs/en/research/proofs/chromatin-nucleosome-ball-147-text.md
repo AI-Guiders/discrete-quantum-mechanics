@@ -1,8 +1,8 @@
 # Вывод мощности трёхсферного шара B_3(3) = 147
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](../claims/chromatin-nucleosome-ball-147.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Трёхсферный шар кубооктаэдра B_3(3) = 147 и диофантово несовпадение с оболочками 10k^2 + 2](../claims/cuboctahedron-ball-147-and-shell-parity-mismatch.md)
     - **Proof kind:** `Text`
     - **File:** [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean)
 

@@ -1,7 +1,7 @@
 # Гравитация как упругая деформация океана и дискретный тензор Эйнштейна
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `51/191` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `51/171` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -42,9 +42,9 @@ $$
 - [Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)
 - [Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](20f-symmetric-strain-tensor-dof-lemma.md)
 - [Горизонтная кривизна каузального пузыря Lambda_bubble](causal-bubble-horizon-lambda.md)
-- [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](holonomic-halo-ratio-16-3.md)
 - [Поляризационный базис гравитационной волны (e^+, e^×)](../definitions/gw-polarizations-plus-cross.md)
 - [2026-12-20: Гравитация Редже, две поляризации (+, x) и гало 16/3 без тёмной материи](../diary/2026-12-20-10-gravity-gw-polarizations-and-halo.md)
+- [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](../next-steps/holonomic-halo-ratio-16-3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Общая теория относительности (уравнения Эйнштейна)](../theories/general-relativity.md)
 

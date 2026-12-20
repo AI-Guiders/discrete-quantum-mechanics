@@ -137,6 +137,10 @@ depends_on:
   - claims/codon-stem-hbond-stability-and-rumer-threshold.md
   - claims/cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md
   - claims/rumer-21-classes-second-shell-catalan-equivalence.md
+  - claims/cuboctahedron-ball-147-and-shell-parity-mismatch.md
+  - claims/z4-groove-barcode-bijection-and-frame-protection.md
+  - claims/cellular-complex-euler-invariants-and-inverse-compiler.md
+  - claims/z4-threshold-mutation-regimes-and-counterphase-current-cancellation.md
 file: lean/MtCarrier/Spec.lean
 language: ru-RU
 ---

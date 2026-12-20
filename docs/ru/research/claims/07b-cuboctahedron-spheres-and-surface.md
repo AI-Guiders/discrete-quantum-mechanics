@@ -1,7 +1,7 @@
 # Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/191` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/171` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -54,18 +54,20 @@
 - [Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](26f-simpson-cubature-on-o2d.md)
 - [Матричный комплекс когомологий де Рама и обращение нильпотентных матриц](26g-de-rham-cohomology-and-nilpotent-inversion.md)
-- [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](atp-metabolic-quantum-and-metabolite-shells.md)
-- [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](b-dna-helix-geometry-and-major-groove-barcode.md)
 - [Горизонтная кривизна каузального пузыря Lambda_bubble](causal-bubble-horizon-lambda.md)
+- [Эйлеровы инварианты трёх клеточных комплексов {2, 0, 41} и аналитический правый обратный компилятор](cellular-complex-euler-invariants-and-inverse-compiler.md)
 - [Ковалентные радиусы первых трёх периодов и кратных связей](covalent-radii-periods-1-to-3.md)
+- [Трёхсферный шар кубооктаэдра B_3(3) = 147 и диофантово несовпадение с оболочками 10k^2 + 2](cuboctahedron-ball-147-and-shell-parity-mismatch.md)
 - [Валентные углы гидридов из кванта упаковки кубооктаэдра](hydride-bond-angles.md)
-- [Предсказание синтеза сверхтяжёлых ядер острова стабильности N = 184 в двухсферном канале U-238 + U-238](island-of-stability-184.md)
-- [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](morphogenesis-topologies-and-cortical-column-41.md)
 - [Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре](nuclear-magic-numbers.md)
 - [Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42](rumer-21-classes-second-shell-catalan-equivalence.md)
 - [Тождественное сокращение масштаба этажа K в геометрии O_2(3), кванте действия и операторе ворот](scale-invariance-action-and-cuboctahedron.md)
-- [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](splicing-branch-window-12-42.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
+- [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](../next-steps/atp-metabolic-quantum-and-metabolite-shells.md)
+- [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../next-steps/b-dna-helix-geometry-and-major-groove-barcode.md)
+- [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](../next-steps/morphogenesis-topologies-and-cortical-column-41.md)
+- [Предсказание синтеза сверхтяжёлых ядер острова стабильности N = 184 в двухсферном канале U-238 + U-238](../predictions/island-of-stability-184.md)
+- [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](../predictions/splicing-branch-window-12-42.md)
 - [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

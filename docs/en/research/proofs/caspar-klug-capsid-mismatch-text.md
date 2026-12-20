@@ -1,8 +1,8 @@
-# Вывод несовпадения B_3(3) = 147 с капсидами Каспара–Клуга
+# Вывод диофантова несовпадения B_3(3) = 147 с оболочками 10k^2 + 2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Несовпадение нуклеосомного шара 147 с капсидами Каспара–Клуга](../claims/caspar-klug-capsid-mismatch.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Proves:** [Трёхсферный шар кубооктаэдра B_3(3) = 147 и диофантово несовпадение с оболочками 10k^2 + 2](../claims/cuboctahedron-ball-147-and-shell-parity-mismatch.md)
     - **Proof kind:** `Text`
     - **File:** [`docs/ru/making-of/vol6-biology/ch05.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol6-biology/ch05.md)
 

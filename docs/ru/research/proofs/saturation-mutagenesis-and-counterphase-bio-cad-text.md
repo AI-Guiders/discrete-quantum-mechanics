@@ -1,8 +1,8 @@
-# Вывод трёх режимов мутагенеза в Z_4, буфера 60/64 и противофазного сброса Bio-CAD
+# Вывод трёх режимов пороговой инволюции на Z_4, буфера 60/64 и противофазного обнуления тока
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](../claims/saturation-mutagenesis-and-counterphase-bio-cad.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Доказывает:** [Трёхрежимный пороговый оператор инволюций на Z_4, синонимический буфер 15/16 и противофазное гашение нечётного тока](../claims/z4-threshold-mutation-regimes-and-counterphase-current-cancellation.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`docs/ru/books/book1-monograph/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/books/book1-monograph/ch07.md)
 

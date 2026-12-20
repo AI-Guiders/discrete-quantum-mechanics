@@ -1,8 +1,8 @@
 # Вывод размеров B-ДНК и обратимости чтеца большой бороздки
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `genetics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../claims/b-dna-helix-geometry-and-major-groove-barcode.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `genetics` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../next-steps/b-dna-helix-geometry-and-major-groove-barcode.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`docs/ru/books/book1-monograph/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/books/book1-monograph/ch07.md)
 

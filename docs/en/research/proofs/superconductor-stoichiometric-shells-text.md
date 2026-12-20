@@ -1,8 +1,8 @@
 # Вывод оболочечных зарядовых замыканий сверхпроводников и сплавов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Оболочечные зарядовые замыкания сверхпроводников и сплавов](../claims/superconductor-stoichiometric-shells.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Proves:** [Оболочечные зарядовые замыкания сверхпроводников и сплавов](../next-steps/superconductor-stoichiometric-shells.md)
     - **Proof kind:** `Text`
     - **File:** [`lean/MtCarrier/SuperconductorBioCad.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/SuperconductorBioCad.lean)
 

@@ -1,8 +1,8 @@
 # Сверка параметров alpha-спирали и beta-листа с кристаллографическими эталонами Полинга–Кори
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](../claims/cotranslational-linear-protein-folding-and-pauling-corey.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](../next-steps/cotranslational-linear-protein-folding-and-pauling-corey.md)
     - **Вид доказательства:** `Benchmark`
     - **Файл:** [`docs/ru/books/book1-monograph/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/books/book1-monograph/ch07.md)
     - **Погрешность / мера согласия:** <= 0.36% across all secondary-structure steps

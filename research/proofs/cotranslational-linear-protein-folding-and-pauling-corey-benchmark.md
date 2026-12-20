@@ -1,21 +1,28 @@
 ---
 type: Proof
-title: "Сверка параметров alpha-спирали и beta-листа с кристаллографическими эталонами Полинга–Кори"
+title: Сверка параметров alpha-спирали и beta-листа с кристаллографическими эталонами Полинга–Кори
 description: "Численная проверка n_alpha = 3.6, h_alpha = 1.497 A (-0.22%), P_alpha = 5.388 A (-0.22%), h_beta = 3.492 A (+0.36%) и L_TM = 26.94 A."
-status: stable
-tags: [proof, benchmark, biology, pauling-corey, alpha-helix, beta-sheet, dqm]
-domain: biology
-sort: M->T
-osn_kind: Proof
-kind: Benchmark
-proves: "claims/cotranslational-linear-protein-folding-and-pauling-corey.md"
-dataset: "Pauling, Corey & Branson (1951) PNAS X-ray parameters of alpha-helix, antiparallel beta-sheet & lipid bilayer hydrophobic thickness"
-uncertainty: "<= 0.36% across all secondary-structure steps"
-file: "docs/ru/books/book1-monograph/ch07.md"
-language: ru-RU
+tags:
+  - proof
+  - benchmark
+  - biology
+  - pauling-corey
+  - alpha-helix
+  - beta-sheet
+  - dqm
 generated:
   by: opencode-go/gemini-4-argon
   at: "2026-12-20T17:07:00Z"
+status: draft
+domain: biology
+sort: "M->T"
+osn_kind: Proof
+kind: Benchmark
+proves: next-steps/cotranslational-linear-protein-folding-and-pauling-corey.md
+dataset: "Pauling, Corey & Branson (1951) PNAS X-ray parameters of alpha-helix, antiparallel beta-sheet & lipid bilayer hydrophobic thickness"
+uncertainty: "<= 0.36% across all secondary-structure steps"
+file: docs/ru/books/book1-monograph/ch07.md
+language: ru-RU
 ---
 
 Сверка безпараметрических значений ($r_{\mathrm{cov}}(\mathrm{H}) = 0{,}37418\text{ \AA}$) с рентгеноструктурными эталонами Л. Полинга и Р. Кори:

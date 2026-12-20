@@ -1,8 +1,8 @@
 # Вывод аллометрической лестницы (k - 1)/k для k = 3, 4, 5
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Аллометрическая лестница (k - 1)/k для режимов метаболизма](../claims/24d-allometry-scaling-ladder.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Аллометрическая лестница (k - 1)/k для режимов метаболизма](../next-steps/24d-allometry-scaling-ladder.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 

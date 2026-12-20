@@ -1,8 +1,8 @@
 # Вывод баланса дифференциации ядра и мантии планет
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Дифференциация железного ядра и силикатной мантии планет](../claims/planetary-iron-mantle-differentiation.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Proves:** [Дифференциация железного ядра и силикатной мантии планет](../next-steps/planetary-iron-mantle-differentiation.md)
     - **Proof kind:** `Text`
     - **File:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 

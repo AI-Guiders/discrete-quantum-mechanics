@@ -1,8 +1,8 @@
 # Алгебраический вывод сокращения массы в длительности кадра восприятия tau_frame
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий](../claims/observer-perception-frame-mass-cancellation.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Proves:** [Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий](../next-steps/observer-perception-frame-mass-cancellation.md)
     - **Proof kind:** `Text`
     - **File:** [`docs/ru/making-of/vol4-observer/ch01.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol4-observer/ch01.md)
 

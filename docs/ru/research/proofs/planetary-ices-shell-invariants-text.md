@@ -1,8 +1,8 @@
 # Вывод зарядовых инвариантов планетарных льдов
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Зарядовые инварианты планетарных льдов](../claims/planetary-ices-shell-invariants.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Зарядовые инварианты планетарных льдов](../next-steps/planetary-ices-shell-invariants.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
 

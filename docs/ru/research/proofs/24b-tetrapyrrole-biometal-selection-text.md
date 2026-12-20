@@ -1,8 +1,8 @@
 # Вывод однозначного отбора шести биометаллов в клетках N_4 и Cys_2His_2
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../next-steps/24b-tetrapyrrole-biometal-selection.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 

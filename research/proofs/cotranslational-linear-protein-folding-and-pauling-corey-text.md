@@ -1,19 +1,25 @@
 ---
 type: Proof
-title: "Вывод оценки T_fold(L) <= 3L и параметров alpha-спирали и beta-листа Полинга–Кори"
-description: "Пошаговый выбор из 3 ориентационных слотов K_4 и подстановка r_cov(H) в инварианты кубооктаэдра."
-status: stable
-tags: [proof, text-proof, biology, protein-folding, pauling-corey, dqm]
-domain: biology
-sort: M->T
-osn_kind: Proof
-kind: Text
-proves: "claims/cotranslational-linear-protein-folding-and-pauling-corey.md"
-file: "docs/ru/books/book1-monograph/ch07.md"
-language: ru-RU
+title: Вывод оценки T_fold(L) <= 3L и параметров alpha-спирали и beta-листа Полинга–Кори
+description: Пошаговый выбор из 3 ориентационных слотов K_4 и подстановка r_cov(H) в инварианты кубооктаэдра.
+tags:
+  - proof
+  - text-proof
+  - biology
+  - protein-folding
+  - pauling-corey
+  - dqm
 generated:
   by: opencode-go/gemini-4-argon
   at: "2026-12-20T17:06:00Z"
+status: draft
+domain: biology
+sort: "M->T"
+osn_kind: Proof
+kind: Text
+proves: next-steps/cotranslational-linear-protein-folding-and-pauling-corey.md
+file: docs/ru/books/book1-monograph/ch07.md
+language: ru-RU
 ---
 
 1. Пептидная плоскость жёстко лежит в гексагональном сечении $O_2(3)$, а у каждого тетраэдрического $\mathrm{C}_\alpha$-узла остаются ровно $3$ дискретных слота $K_4$ ($\alpha$-поворот с водородным мостом $i \to i+4$, плоский $\beta$-зигзаг и $\gamma$-разворот петли). Поскольку оценка локальной голономии на $12$ соседях занимает $O(1)$ операций на остаток, последовательная укладка цепи длины $L$ требует не более $3L$ пробных шагов.

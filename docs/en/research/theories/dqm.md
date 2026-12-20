@@ -123,6 +123,10 @@
 - [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](../claims/codon-stem-hbond-stability-and-rumer-threshold.md)
 - [Двудольный перенос голономии между квадратными и треугольными гранями кубооктаэдра O_2(3) и точный потолок |Q_top| <= 6](../claims/cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md)
 - [Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42](../claims/rumer-21-classes-second-shell-catalan-equivalence.md)
+- [Трёхсферный шар кубооктаэдра B_3(3) = 147 и диофантово несовпадение с оболочками 10k^2 + 2](../claims/cuboctahedron-ball-147-and-shell-parity-mismatch.md)
+- [Биективность четырёхслотового оператора чтения-синтеза на Z_4 и защита стыков кодонов от внефазового старта](../claims/z4-groove-barcode-bijection-and-frame-protection.md)
+- [Эйлеровы инварианты трёх клеточных комплексов {2, 0, 41} и аналитический правый обратный компилятор](../claims/cellular-complex-euler-invariants-and-inverse-compiler.md)
+- [Трёхрежимный пороговый оператор инволюций на Z_4, синонимический буфер 15/16 и противофазное гашение нечётного тока](../claims/z4-threshold-mutation-regimes-and-counterphase-current-cancellation.md)
 
 Одна теория с двусортной математической моделью $\langle\mathcal{M}, \mathcal{T}\rangle$ на решётке $O_2(3) \times \mathbb{Z}_{512}$: утверждения, зависимости (`depends_on`) и порядок вывода задаются единым графом в метаданных.
 

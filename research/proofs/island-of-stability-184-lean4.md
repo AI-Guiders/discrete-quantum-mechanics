@@ -20,6 +20,6 @@ kind: Machine
 prover: Lean 4
 file: lean/MtCarrier/NuclearShells.lean
 theorem: superheavy_synthesis_recipes_and_uranium_shell_transfer_to_island_184
-proves: claims/island-of-stability-184.md
+proves: predictions/island-of-stability-184.md
 language: ru-RU
 ---

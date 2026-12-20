@@ -1,0 +1,30 @@
+# Дифференциация железного ядра и силикатной мантии планет
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+
+## Предпосылки
+
+- [Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](../claims/17a-c13-clique-atlas-k4-k5.md)
+
+Зарядовые инварианты металлического ядра и силикатно-алюминиевой мантии планет земной группы связаны точным балансом:
+
+$$
+Z(\mathrm{Fe}) = 2\,N_\varphi = 26 = Z(\mathrm{Mg}) + Z(\mathrm{Si}) = 2\,Z(\mathrm{Al}), \qquad
+Z(\mathrm{Ni}) = 4 \cdot 7 = 28.
+$$
+
+*Открытый шаг:* проверена только зарядовая арифметика `clusterChargeSumOp`; термодинамический и кинетический вывод расслоения ядра и мантии из $g$ отсутствует.
+
+## Доказательство (`Machine`): [Формальная верификация дифференциации ядра и мантии планет в Lean 4](../proofs/planetary-iron-mantle-differentiation-lean4.md)
+
+*Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean) · `planetogenesis_all_planetary_cores_and_mantle_invariants_operator`
+
+## Доказательство (`Text`): [Вывод баланса дифференциации ядра и мантии планет](../proofs/planetary-iron-mantle-differentiation-text.md)
+
+*Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)
+
+Прямая подстановка атомных номеров даёт $Z(\mathrm{Mg}) + Z(\mathrm{Si}) = 12 + 14 = 26 = 2 \cdot 13 = Z(\mathrm{Fe}) = 2\,Z(\mathrm{Al})$ и $Z(\mathrm{Ni}) = 28 = 4 \cdot 7$.
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

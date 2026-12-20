@@ -1,7 +1,7 @@
 # Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `148/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `132/171` · **Language:** `ru-RU`
     - **Wikidata / References:** [Демон Лапласа (`Q44666`)](https://www.wikidata.org/wiki/Q44666)
 
 ## Prerequisites

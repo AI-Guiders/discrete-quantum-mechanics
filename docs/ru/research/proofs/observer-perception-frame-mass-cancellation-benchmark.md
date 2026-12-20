@@ -1,8 +1,8 @@
 # CE-O-01: межвидовая сверка частоты слияния мельканий человека и Drosophila melanogaster
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий](../claims/observer-perception-frame-mass-cancellation.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий](../next-steps/observer-perception-frame-mass-cancellation.md)
     - **Вид доказательства:** `Benchmark`
     - **Файл:** [`docs/ru/making-of/vol4-observer/ch02.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol4-observer/ch02.md)
     - **Погрешность / мера согласия:** R_eff ratio 2.3 / 0.63 = 3.65 vs CFF ratio 250 / (65..70) = 3.57..3.85

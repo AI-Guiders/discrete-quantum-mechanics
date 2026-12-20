@@ -1,8 +1,8 @@
 # Сверка геометрических параметров B-ДНК с рентгеноструктурными данными
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `genetics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../claims/b-dna-helix-geometry-and-major-groove-barcode.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `genetics` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../next-steps/b-dna-helix-geometry-and-major-groove-barcode.md)
     - **Вид доказательства:** `Benchmark`
     - **Файл:** [`docs/ru/books/book1-monograph/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/books/book1-monograph/ch07.md)
     - **Погрешность / мера согласия:** 0.01% (C1'-C1'), 0.4%-0.9% (h_stack), 1.0% (D_DNA)

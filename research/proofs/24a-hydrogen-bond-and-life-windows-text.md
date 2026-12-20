@@ -1,19 +1,25 @@
 ---
 type: Proof
-title: "Вывод делителя N_HB = 63 и трёх фотонных окон жизни"
+title: Вывод делителя N_HB = 63 и трёх фотонных окон жизни
 description: "Расчёт N_HB = 64 - 1 = 63, кратных окон (441, 126, 63) и пиков фотосинтеза 441.61 нм и 717.62 нм."
-status: stable
-tags: [proof, text-proof, biology, hydrogen-bond, life-windows, dqm]
-domain: biology
-sort: M->T
-osn_kind: Proof
-kind: Text
-proves: "claims/24a-hydrogen-bond-and-life-windows.md"
-file: "book/sources/chapters/course/06-stage6-biology.tex"
-language: ru-RU
+tags:
+  - proof
+  - text-proof
+  - biology
+  - hydrogen-bond
+  - life-windows
+  - dqm
 generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T17:50:00Z"
+status: draft
+domain: biology
+sort: "M->T"
+osn_kind: Proof
+kind: Text
+proves: next-steps/24a-hydrogen-bond-and-life-windows.md
+file: book/sources/chapters/course/06-stage6-biology.tex
+language: ru-RU
 ---
 
 По [11a](../claims/11a-a7-density-ceiling.md) и [04b](../claims/04b-vacuum-quantum-mu-vac.md) предельная амплитуда равна $K_P = 64$, а вакуумный пол равен $\mu_{\mathrm{vac}} = 1$, откуда делитель водородной связи составляет $N_{\mathrm{HB}} = 64 - 1 = 63 = 7 \cdot 9$.

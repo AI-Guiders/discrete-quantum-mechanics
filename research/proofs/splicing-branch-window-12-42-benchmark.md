@@ -15,7 +15,7 @@ domain: genetics
 sort: "M->T"
 osn_kind: Proof
 kind: Benchmark
-proves: claims/splicing-branch-window-12-42.md
+proves: predictions/splicing-branch-window-12-42.md
 dataset: "Mercer et al. 2015 (PMC4315302, N=59,359); Pineda & Bradley 2018 (PMC5959240, N=136,998); Zhang et al. PNAS 2022/2023 BPHunter & AGAIN (PMC9636908, PMC10655562, N=386,209 BP / 200,059 introns)"
 uncertainty: "88% in [15, 40] nt and 90% in [19, 37] nt (strictly inside [12, 42]); ~10% distal >42 nt tail via RNA stem-loops; U12 minor introns 27% in [3, 15] nt"
 falsification: "Смещение основного однонитевого пика конститутивных U2-интронов без вторичных шпилек за пределы [12, 42] нт либо отсутствие стерического порога конкуренции AG при j - i_branch < 12 нт."

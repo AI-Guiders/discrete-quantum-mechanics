@@ -1,7 +1,7 @@
 # Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `104/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `99/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -36,9 +36,9 @@ $$
 
 ## Dependents
 
-- [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](cotranslational-linear-protein-folding-and-pauling-corey.md)
 - [Канальный потолок времени удержания возбуждений на Этаже 1](floor1-excitation-channel-lifetime-ceiling.md)
 - [Четырёхканальная голономная томография сред и обращение 4D-нильпотентного томографа без деления](four-channel-nilpotent-holonomy-tomography.md)
+- [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](../next-steps/cotranslational-linear-protein-folding-and-pauling-corey.md)
 
 *[DAG]: Directed Acyclic Graph
 *[FCC]: Face-Centered Cubic lattice

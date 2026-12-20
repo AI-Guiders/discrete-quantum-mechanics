@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `genetics` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Proves:** [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](../claims/splicing-branch-window-12-42.md)
+    - **Proves:** [Коридор точки ветвления лариатного сплайсинга между сферами S_1(3) = 12 и S_2(3) = 42](../predictions/splicing-branch-window-12-42.md)
     - **Proof kind:** `Benchmark`
     - **Falsification:** Смещение основного однонитевого пика конститутивных U2-интронов без вторичных шпилек за пределы [12, 42] нт либо отсутствие стерического порога конкуренции AG при j - i_branch < 12 нт.
     - **Uncertainty / agreement:** 88% in [15, 40] nt and 90% in [19, 37] nt (strictly inside [12, 42]); ~10% distal >42 nt tail via RNA stem-loops; U12 minor introns 27% in [3, 15] nt

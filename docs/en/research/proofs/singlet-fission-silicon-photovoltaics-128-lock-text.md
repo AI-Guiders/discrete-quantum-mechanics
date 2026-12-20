@@ -1,8 +1,8 @@
 # Вывод условий бесфононного согласования тетрацен–оксид–кремний и окна Френеля 288/289
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Proof` (`Proof`) · **Domain:** `condensed-matter` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](../claims/singlet-fission-silicon-photovoltaics-128-lock.md)
+    - **Type:** `Proof` (`Proof`) · **Domain:** `condensed-matter` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
+    - **Proves:** [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](../next-steps/singlet-fission-silicon-photovoltaics-128-lock.md)
     - **Proof kind:** `Text`
     - **File:** [`docs/ru/books/book2-laboratory/ch02.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/books/book2-laboratory/ch02.md)
 

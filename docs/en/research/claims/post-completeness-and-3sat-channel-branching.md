@@ -1,7 +1,7 @@
 # Функциональная полнота Поста на Z/512Z, редукция 3-SAT и ветвление 7^T
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `146/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `130/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `63/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `62/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -65,8 +65,8 @@ $$
 
 ## Dependents
 
-- [Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](23c-baryon-asymmetry-eta-b.md)
 - [Двухэпоховое прохождение затравки IV(3) = 263 через полупериодное горлышко Паули t = 256 (CE-C-04)](iv263-two-epoch-pauli-bottleneck.md)
+- [Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../next-steps/23c-baryon-asymmetry-eta-b.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

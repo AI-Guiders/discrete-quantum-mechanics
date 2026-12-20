@@ -1,7 +1,7 @@
 # Двухщелевая интерференция в пороговом и дифракционном режимах
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `182/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `162/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 

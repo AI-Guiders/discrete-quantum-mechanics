@@ -1,21 +1,27 @@
 ---
 type: Proof
-title: "Эмпирическая сверка фазовых точек воды с NIST / IAPWS"
+title: Эмпирическая сверка фазовых точек воды с NIST / IAPWS
 description: "Сравнение энтальпий испарения/плавления и температур плавления, кипения и критической точки воды из E_HB = BE_H / 63 с экспериментом."
-status: stable
-tags: [proof, empirical, nist, water, phase-diagram, dqm]
-domain: chemistry
-sort: M->T
-osn_kind: Proof
-kind: Empirical
-proves: "claims/water-hydrogen-bond-phase-diagram.md"
-plan: "plans/nist-quantum-chemistry-benchmark-plan.md"
-dataset: "NIST Chemistry WebBook / IAPWS-95 (H2O phase points)"
-uncertainty: "T_melt +1.96%, T_boil -0.50%, T_crit -0.06%"
-language: ru-RU
+tags:
+  - proof
+  - empirical
+  - nist
+  - water
+  - phase-diagram
+  - dqm
 generated:
   by: opencode/gemini-4-hydrogen
   at: "2026-12-20T21:52:00Z"
+status: draft
+domain: chemistry
+sort: "M->T"
+osn_kind: Proof
+kind: Empirical
+proves: next-steps/water-hydrogen-bond-phase-diagram.md
+plan: plans/nist-quantum-chemistry-benchmark-plan.md
+dataset: NIST Chemistry WebBook / IAPWS-95 (H2O phase points)
+uncertainty: "T_melt +1.96%, T_boil -0.50%, T_crit -0.06%"
+language: ru-RU
 ---
 
 | Величина | Формула | Модель | Эксперимент (NIST) | Ошибка |

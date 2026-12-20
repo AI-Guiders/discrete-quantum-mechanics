@@ -1,8 +1,8 @@
 # CE-C-03: сверка отношения гало 16/3 с данными Planck 2018
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](../claims/holonomic-halo-ratio-16-3.md)
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
+    - **Доказывает:** [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](../next-steps/holonomic-halo-ratio-16-3.md)
     - **Вид доказательства:** `Benchmark`
     - **Файл:** [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
     - **Критерий фальсификации:** Выход космологических данных за пределы Omega_halo / Omega_b = 16/3.

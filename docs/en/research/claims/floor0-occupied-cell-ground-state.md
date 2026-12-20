@@ -1,7 +1,7 @@
 # Основное состояние занятой ячейки (n_E = 0 при b = 1 и |n| = 1)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `109/191` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `103/171` · **Language:** `ru-RU`
 
 ## Prerequisites
 

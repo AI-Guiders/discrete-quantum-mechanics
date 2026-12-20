@@ -34,6 +34,8 @@ nav:
           - "@(en|ru)/research/operators/*.md"
       - "Claims":
           - "@(en|ru)/research/claims/*.md"
+      - "Predictions":
+          - "@(en|ru)/research/predictions/*.md"
       - "Experiment Plans":
           - "@(en|ru)/research/plans/*.md"
       - "Proofs":
