@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [08b. Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md)
+    - **Proves:** [Теорема A2: локальность и центральная симметрия O_2(3)](../claims/08b-a2-locality.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

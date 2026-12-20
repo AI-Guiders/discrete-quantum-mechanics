@@ -1,4 +1,4 @@
-# 07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)
+# Изотропия второго момента и сцепление четвёртого момента на O_2(3)
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/98` · **Language:** `ru-RU`
@@ -7,7 +7,7 @@
 ## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
-- [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](06-cuboctahedron-so3-dimension.md)
+- [Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](06-cuboctahedron-so3-dimension.md)
 
 ## Утверждение
 
@@ -41,9 +41,9 @@ $$
 
 ## Dependents
 
-- [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
-- [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](20b-gravity-ppn-gamma-1-light-deflection.md)
-- [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
+- [Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](20b-gravity-ppn-gamma-1-light-deflection.md)
+- [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [2026-12-19: Развилка ГЦК (кубооктаэдр) против ГПУ (антикубооктаэдр)](../diary/2026-12-19-03-fcc-vs-hcp-anticuboctahedron.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](../operators/laplace-operator.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [02a. Отсутствие внешней памяти у физической природы](../claims/02a-no-external-memory.md)
+    - **Proves:** [Отсутствие внешней памяти у физической природы](../claims/02a-no-external-memory.md)
     - **Proof kind:** `Text`
     - **File:** [`books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s02_no_external_memory_theorem.tex)
 

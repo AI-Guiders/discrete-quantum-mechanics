@@ -1,12 +1,12 @@
-# 17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s
+# Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `43/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
-- [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
+- [Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
+- [Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
 
 ## Утверждение
 

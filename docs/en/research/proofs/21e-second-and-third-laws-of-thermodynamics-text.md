@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [21e. Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
+    - **Proves:** [Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/02-axioms/sec-thermo-micro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-thermo-micro.tex)
 

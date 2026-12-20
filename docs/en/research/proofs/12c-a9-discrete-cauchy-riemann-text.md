@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](../claims/12c-a9-discrete-cauchy-riemann.md)
+    - **Proves:** [Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](../claims/12c-a9-discrete-cauchy-riemann.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

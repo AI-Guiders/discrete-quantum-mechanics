@@ -1,15 +1,15 @@
-# 19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности
+# Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `60/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
-- [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
-- [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
-- [19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](19-bohm-pressure-lemma.md)
-- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
+- [Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
+- [Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
+- [Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](19-bohm-pressure-lemma.md)
+- [Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
 

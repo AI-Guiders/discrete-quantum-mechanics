@@ -1,4 +1,4 @@
-# 18a. Естественная система единиц от одной ступени действия A_0
+# Естественная система единиц от одной ступени действия A_0
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `46/98` · **Language:** `ru-RU`
@@ -6,7 +6,7 @@
 ## Prerequisites
 
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
-- [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
+- [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 
 ## Утверждение
 
@@ -39,8 +39,8 @@ $$
 
 ## Dependents
 
-- [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
-- [21a. Закон сохранения энергии](21a-conservation-of-energy.md)
-- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
+- [Закон сохранения энергии](21a-conservation-of-energy.md)
+- [Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

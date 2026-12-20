@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
+    - **Доказывает:** [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
     - **План эксперимента:** [План CE-C-01 / CE-C-04: 3D-прогон сида IV(3) = 263 и контроль хиральности](../plans/ce-c-01-iv263-3d-plan.md)
     - **Вид доказательства:** `Computational`
     - **Файл:** [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)

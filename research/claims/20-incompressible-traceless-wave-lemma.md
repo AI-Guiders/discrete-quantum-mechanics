@@ -1,6 +1,6 @@
 ---
 type: Claim
-title: "20. Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0"
+title: "Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0"
 description: "При локальной унитарной несжимаемости A_3 и конечной объёмной жёсткости K_P (A_7) след тензора деформации безмассовой волны равен нулю: Tr(h^wave) = 0."
 status: stable
 tags: [claim, lemma, gravity, incompressibility, traceless, gravitational-waves, dqm]
@@ -18,7 +18,7 @@ generated:
   at: "2026-12-20T08:05:00Z"
 ---
 
-# 20. Лемма: нулевой след безмассовой упругой волны $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$
+# Лемма: нулевой след безмассовой упругой волны $\operatorname{Tr}(h^{\mathrm{wave}}) = 0$
 
 ## Утверждение
 

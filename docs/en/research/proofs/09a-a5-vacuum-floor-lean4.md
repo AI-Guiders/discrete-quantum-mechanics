@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](../claims/09a-a5-vacuum-floor.md)
+    - **Proves:** [Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](../claims/09a-a5-vacuum-floor.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)

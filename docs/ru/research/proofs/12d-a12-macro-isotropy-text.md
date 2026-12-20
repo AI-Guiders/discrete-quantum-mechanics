@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [12d. Теорема A12: макроизотропия дискретного лапласиана](../claims/12d-a12-macro-isotropy.md)
+    - **Доказывает:** [Теорема A12: макроизотропия дискретного лапласиана](../claims/12d-a12-macro-isotropy.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

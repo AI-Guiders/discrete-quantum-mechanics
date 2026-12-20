@@ -1,13 +1,13 @@
-# 20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря
+# Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `56/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
-- [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
-- [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
+- [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
+- [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
+- [Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
 
 ## Утверждение
 

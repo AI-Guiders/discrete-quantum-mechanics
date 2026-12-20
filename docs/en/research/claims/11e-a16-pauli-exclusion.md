@@ -1,4 +1,4 @@
-# 11e. Теорема A16: стационарность фермионного запрета Паули
+# Теорема A16: стационарность фермионного запрета Паули
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `25/98` · **Language:** `ru-RU`
@@ -6,8 +6,8 @@
 
 ## Prerequisites
 
-- [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
-- [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
+- [Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
+- [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 
 ## Утверждение
 

@@ -1,13 +1,13 @@
-# 24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
+# Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `75/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
-- [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
-- [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
+- [Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
+- [Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
+- [Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
 
 ## Утверждение
 

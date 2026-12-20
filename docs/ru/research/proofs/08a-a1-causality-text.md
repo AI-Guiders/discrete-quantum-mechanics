@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](../claims/08a-a1-causality.md)
+    - **Доказывает:** [Теорема A1: каузальность одношаговой эволюции на O_2(3)](../claims/08a-a1-causality.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

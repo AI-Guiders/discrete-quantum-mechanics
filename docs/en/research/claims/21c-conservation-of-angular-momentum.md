@@ -1,14 +1,14 @@
-# 21c. Закон сохранения момента импульса
+# Закон сохранения момента импульса
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `63/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
-- [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
-- [16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)
-- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
+- [Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
+- [Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](16a-floor0-energy-ladder-ne.md)
+- [Закон сохранения импульса](21b-conservation-of-momentum.md)
 
 ## Утверждение
 
@@ -58,5 +58,5 @@ $$
 
 ## Dependents
 
-- [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
+- [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

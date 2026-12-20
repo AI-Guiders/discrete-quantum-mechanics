@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](../claims/17c-baryon-clique-k3-and-ckm.md)
+    - **Proves:** [Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](../claims/17c-baryon-clique-k3-and-ckm.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 

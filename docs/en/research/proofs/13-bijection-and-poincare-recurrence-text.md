@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [13. Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
+    - **Proves:** [Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

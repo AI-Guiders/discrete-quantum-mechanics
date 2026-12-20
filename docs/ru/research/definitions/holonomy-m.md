@@ -33,6 +33,6 @@
 
 ## Следствия
 
-- [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
+- [Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
 - [Голономия (сорт T)](holonomy-t.md)
 - [Вихрь (сорт M)](vortex-m.md)

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](../claims/04c-square-face-l1-identity.md)
+    - **Proves:** [Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](../claims/04c-square-face-l1-identity.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

@@ -1,12 +1,12 @@
-# 04d. Следствие: разрядность локального регистра ячейки m = 9 бит
+# Следствие: разрядность локального регистра ячейки m = 9 бит
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
-- [03. Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
+- [Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
+- [Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
 
 ## Утверждение
 
@@ -30,6 +30,6 @@ $$
 
 ## Dependents
 
-- [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
-- [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md)
+- [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
+- [Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

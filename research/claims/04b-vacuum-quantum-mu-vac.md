@@ -1,6 +1,6 @@
 ---
 type: Claim
-title: "04b. Вакуумный квант сдвига mu_vac = 1"
+title: "Вакуумный квант сдвига mu_vac = 1"
 description: "Разность Каталана d^2 - 2^d = 9 - 8 = 1 задаёт минимальную ненулевую единицу дискретного кольца Z_512."
 status: stable
 tags: [claim, theorem, vacuum-quantum, catalan, dqm]
@@ -16,7 +16,7 @@ generated:
   at: "2026-12-19T16:40:00Z"
 ---
 
-# 04b. Вакуумный квант сдвига $\mu_{\mathrm{vac}} = 1$
+# Вакуумный квант сдвига $\mu_{\mathrm{vac}} = 1$
 
 ## Утверждение
 

@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
+    - **Доказывает:** [Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 

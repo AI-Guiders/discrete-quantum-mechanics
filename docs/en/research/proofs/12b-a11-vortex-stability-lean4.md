@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [12b. Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)
+    - **Proves:** [Теорема A11: топологическая устойчивость вихрей](../claims/12b-a11-vortex-stability.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean)

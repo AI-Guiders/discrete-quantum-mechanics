@@ -1,4 +1,4 @@
-# 16a. Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
+# Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/98` · **Language:** `ru-RU`
@@ -7,7 +7,7 @@
 
 - [Бинарная занятость ячейки b(x) ∈ {0, 1}](../definitions/binary-occupancy.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
-- [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
+- [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 
 ## Утверждение
 
@@ -38,8 +38,8 @@ $$
 
 ## Dependents
 
-- [16b. Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
-- [19c. Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md)
-- [21a. Закон сохранения энергии](21a-conservation-of-energy.md)
-- [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
+- [Туннелирование на решётке и пороговое происхождение правила Борна](19c-lattice-tunneling-and-born-rule.md)
+- [Закон сохранения энергии](21a-conservation-of-energy.md)
+- [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

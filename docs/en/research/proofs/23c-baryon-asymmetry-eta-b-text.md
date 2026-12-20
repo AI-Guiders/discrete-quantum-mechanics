@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
+    - **Proves:** [Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](../claims/23c-baryon-asymmetry-eta-b.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 

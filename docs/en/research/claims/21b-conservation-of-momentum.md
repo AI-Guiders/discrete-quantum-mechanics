@@ -1,14 +1,14 @@
-# 21b. Закон сохранения импульса
+# Закон сохранения импульса
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `59/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [08b. Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
-- [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
-- [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md)
-- [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md)
+- [Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
+- [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
+- [Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md)
+- [Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md)
 
 ## Утверждение
 
@@ -50,8 +50,8 @@ $$
 
 ## Dependents
 
-- [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
-- [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)
-- [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
-- [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
+- [Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
+- [Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](20e-transverse-wave-momentum-lemma.md)
+- [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

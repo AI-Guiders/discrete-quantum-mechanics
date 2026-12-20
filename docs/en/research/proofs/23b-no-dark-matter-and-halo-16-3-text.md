@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
+    - **Proves:** [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 

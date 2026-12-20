@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
+    - **Proves:** [Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](../claims/24a-hydrogen-bond-and-life-windows.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean)

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
+    - **Proves:** [Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
     - **Proof kind:** `Text`
     - **File:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
 

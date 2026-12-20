@@ -1,11 +1,11 @@
-# 12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f
+# Вторая пара Максвелла как тождество скачков ветви k_e и n_f
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `31/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 
@@ -48,5 +48,5 @@ $$
 
 ## Dependents
 
-- [12g. Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
+- [Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

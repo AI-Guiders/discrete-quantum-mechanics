@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
+    - **Proves:** [Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](../claims/06-cuboctahedron-so3-dimension.md)
     - **Proof kind:** `Text`
     - **File:** [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
 

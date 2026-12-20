@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../claims/22c-gold-197-bezout-lock.md)
+    - **Доказывает:** [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../claims/22c-gold-197-bezout-lock.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/course/05-stage5-chemistry.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/05-stage5-chemistry.tex)
 

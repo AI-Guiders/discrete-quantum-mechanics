@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](../claims/19a-navier-stokes-and-vortex-regularization.md)
+    - **Доказывает:** [Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](../claims/19a-navier-stokes-and-vortex-regularization.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
 

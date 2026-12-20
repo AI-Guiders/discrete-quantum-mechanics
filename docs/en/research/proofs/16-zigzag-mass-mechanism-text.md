@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [16. Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](../claims/16-zigzag-mass-mechanism.md)
+    - **Proves:** [Механизм массы покоя: внутренний зигзаг Arg-натяжения без фундаментального поля Хиггса](../claims/16-zigzag-mass-mechanism.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 

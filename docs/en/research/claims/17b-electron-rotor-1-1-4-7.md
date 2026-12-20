@@ -1,11 +1,11 @@
-# 17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)
+# Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `41/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [17a. Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
+- [Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](17a-c13-clique-atlas-k4-k5.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
 
@@ -35,6 +35,6 @@ $$
 
 ## Dependents
 
-- [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
-- [17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](17f-pmns-and-koide-from-c13.md)
+- [Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
+- [Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](17f-pmns-and-koide-from-c13.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

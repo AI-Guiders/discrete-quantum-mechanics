@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](../claims/21d-discrete-noether-theorem.md)
+    - **Доказывает:** [Дискретная теорема Нётер на решётке O_2(3) x Z_512](../claims/21d-discrete-noether-theorem.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 

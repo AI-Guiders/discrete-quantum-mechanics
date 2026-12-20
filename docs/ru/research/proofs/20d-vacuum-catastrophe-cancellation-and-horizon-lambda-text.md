@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](../claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
+    - **Доказывает:** [Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](../claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 

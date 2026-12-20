@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [24c. Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга](../claims/24c-chromatin-nucleosome-147-and-capsids.md)
+    - **Proves:** [Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга](../claims/24c-chromatin-nucleosome-147-and-capsids.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 

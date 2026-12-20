@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [04b. Вакуумный квант сдвига mu_vac = 1](../claims/04b-vacuum-quantum-mu-vac.md)
+    - **Proves:** [Вакуумный квант сдвига mu_vac = 1](../claims/04b-vacuum-quantum-mu-vac.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)

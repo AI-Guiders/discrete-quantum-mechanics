@@ -1,4 +1,4 @@
-# 19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах
+# Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Lemma`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `50/98` · **Язык:** `ru-RU`
@@ -46,7 +46,7 @@ $$
 
 ## Следствия
 
-- [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
-- [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
+- [Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
+- [Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

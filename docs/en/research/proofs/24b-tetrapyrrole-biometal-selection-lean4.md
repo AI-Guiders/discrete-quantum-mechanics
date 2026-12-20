@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
+    - **Proves:** [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
     - **Proof kind:** `Machine`
     - **Prover / verifier:** `Lean 4`
     - **File:** [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean)

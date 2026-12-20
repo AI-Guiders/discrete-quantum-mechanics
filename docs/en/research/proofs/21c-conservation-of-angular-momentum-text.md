@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [21c. Закон сохранения момента импульса](../claims/21c-conservation-of-angular-momentum.md)
+    - **Proves:** [Закон сохранения момента импульса](../claims/21c-conservation-of-angular-momentum.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 

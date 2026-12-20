@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](../claims/20e-transverse-wave-momentum-lemma.md)
+    - **Proves:** [Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса](../claims/20e-transverse-wave-momentum-lemma.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 

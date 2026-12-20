@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](../claims/09b-a3-unitarity.md)
+    - **Proves:** [Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](../claims/09b-a3-unitarity.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

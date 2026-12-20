@@ -26,5 +26,5 @@
 
 ## Следствия
 
-- [13. Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
+- [Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
 - [Мировая линия (сорт T)](world-line-t.md)

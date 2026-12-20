@@ -8,7 +8,7 @@
 
 ## Prerequisites
 
-- [01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](../claims/01-no-external-observer.md)
+- [Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](../claims/01-no-external-observer.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
@@ -38,10 +38,10 @@
 
 ## Dependents
 
-- [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
-- [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
-- [12g. Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
-- [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
+- [Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
+- [Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
+- [Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
+- [Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Голономия (сорт M)](../definitions/holonomy-m.md)
 - [Число намотки (сорт M)](../definitions/winding-number-m.md)

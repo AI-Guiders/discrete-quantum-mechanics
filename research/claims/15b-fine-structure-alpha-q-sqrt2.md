@@ -1,6 +1,6 @@
 ---
 type: Claim
-title: "15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137"
+title: "Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137"
 description: "По инвариантам M_hat = 97, kappa = 1/sqrt(2) и d_soft = 7 дробно-рациональный анзац даёт alpha_fs^-1 = 137.035999187... ∈ Q(sqrt(2)) с машинно доказанной в Lean 4 целой частью 137."
 status: stable
 tags: [claim, theorem, alpha, fine-structure-constant, q-sqrt2, dqm]
@@ -17,7 +17,7 @@ generated:
   at: "2026-12-19T20:00:00Z"
 ---
 
-# 15b. Алгебраическая формула $\alpha_{\mathrm{fs}} \in \mathbb{Q}(\sqrt{2})$ и целая часть $\lfloor\alpha_{\mathrm{fs}}^{-1}\rfloor = 137$
+# Алгебраическая формула $\alpha_{\mathrm{fs}} \in \mathbb{Q}(\sqrt{2})$ и целая часть $\lfloor\alpha_{\mathrm{fs}}^{-1}\rfloor = 137$
 
 ## Утверждение
 

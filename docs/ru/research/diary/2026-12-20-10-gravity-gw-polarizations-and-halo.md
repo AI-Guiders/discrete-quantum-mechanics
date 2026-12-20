@@ -6,11 +6,11 @@
 
 ## Предпосылки
 
-- [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](../claims/20a-gravity-elastic-regge-einstein.md)
-- [20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
-- [20c. Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
-- [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](../claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
-- [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
+- [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](../claims/20a-gravity-elastic-regge-einstein.md)
+- [Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](../claims/20b-gravity-ppn-gamma-1-light-deflection.md)
+- [Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)
+- [Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](../claims/20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md)
+- [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
 
 В гравитационном секторе удалось избежать введения пятого квантового поля: гравитация оказалась упругой деформацией $\varepsilon_e = (\rho_e - \rho_{\mathrm{vac}})/\rho_{\mathrm{vac}}$ плотности океана с угловым шаблоном Редже на треугольниках $K_3$ ([20a](../claims/20a-gravity-elastic-regge-einstein.md "")), из тензорного тождества кубооктаэдра сразу получилось $\gamma_{\mathrm{PPN}} = 1$ и эйнштейновский угол отклонения света $4GM/(c^2 b)$ ([20b](../claims/20b-gravity-ppn-gamma-1-light-deflection.md "")), а из $6$ компонент симметричного тензора $h_{ij}$ ([20f](../claims/20f-symmetric-strain-tensor-dof-lemma.md "")) сохранение импульса ([20e](../claims/20e-transverse-wave-momentum-lemma.md "")) и несжимаемость океана ([20](../claims/20-incompressible-traceless-wave-lemma.md "")) вырезали ровно две поперечные моды $(+, \times)$ ([20c](../claims/20c-gravitational-waves-two-polarizations.md "")).
 

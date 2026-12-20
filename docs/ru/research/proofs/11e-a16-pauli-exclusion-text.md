@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [11e. Теорема A16: стационарность фермионного запрета Паули](../claims/11e-a16-pauli-exclusion.md)
+    - **Доказывает:** [Теорема A16: стационарность фермионного запрета Паули](../claims/11e-a16-pauli-exclusion.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

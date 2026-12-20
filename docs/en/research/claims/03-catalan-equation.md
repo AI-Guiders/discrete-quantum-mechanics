@@ -1,4 +1,4 @@
-# 03. Физическое происхождение уравнения Каталана и единственность d = 3
+# Физическое происхождение уравнения Каталана и единственность d = 3
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/98` · **Language:** `ru-RU`
@@ -6,7 +6,7 @@
 
 ## Prerequisites
 
-- [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
+- [Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
 
 ## Утверждение
 
@@ -77,8 +77,8 @@ $$
 
 ## Dependents
 
-- [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
-- [04d. Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md)
+- [Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
+- [Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

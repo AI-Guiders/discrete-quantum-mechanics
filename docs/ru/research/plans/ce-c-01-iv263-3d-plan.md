@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `ExperimentPlan` (`ExperimentPlan`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Проверяет:** [23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
+    - **Проверяет:** [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
     - **Файл:** [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
     - **Критерий фальсификации:** Рождение ненулевого топологического заряда из однородного сдвига без стыка K_3, необращение знака sum n при инверсии 263 -> 7 или разрушение горлышка tau_neck = 256.
     - **Дизайн (DoE):** `controlled_bitexact_ablation`

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](../claims/17d-electroweak-and-strong-couplings.md)
+    - **Proves:** [Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](../claims/17d-electroweak-and-strong-couplings.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263](../claims/08c-a15-iv263-seed.md)
+    - **Proves:** [Теорема A15: единственность начального 9-битного вектора IV(3) = 263](../claims/08c-a15-iv263-seed.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

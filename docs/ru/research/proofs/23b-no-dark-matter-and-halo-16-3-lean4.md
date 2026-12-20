@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
+    - **Доказывает:** [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](../claims/23b-no-dark-matter-and-halo-16-3.md)
     - **Вид доказательства:** `Machine`
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean)

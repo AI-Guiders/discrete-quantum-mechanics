@@ -1,11 +1,11 @@
-# 02a. Отсутствие внешней памяти у физической природы
+# Отсутствие внешней памяти у физической природы
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `2/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](01-no-external-observer.md)
+- [Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)](01-no-external-observer.md)
 
 ## Утверждение
 
@@ -21,7 +21,7 @@
 
 ## Dependents
 
-- [02b. Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
-- [02c. Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md)
+- [Неделимость ячейки и конечность локального регистра Z_{2^m}](02b-finite-cell-register.md)
+- [Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md)
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

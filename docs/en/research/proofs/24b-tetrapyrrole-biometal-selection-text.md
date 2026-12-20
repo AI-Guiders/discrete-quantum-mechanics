@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
+    - **Proves:** [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../claims/24b-tetrapyrrole-biometal-selection.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/course/06-stage6-biology.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/06-stage6-biology.tex)
 

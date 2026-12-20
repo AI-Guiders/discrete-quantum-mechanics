@@ -1,11 +1,11 @@
-# 17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
+# Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](17b-electron-rotor-1-1-4-7.md)
+- [Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](17b-electron-rotor-1-1-4-7.md)
 
 ## Утверждение
 

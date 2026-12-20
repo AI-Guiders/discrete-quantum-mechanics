@@ -1,6 +1,6 @@
 ---
 type: Claim
-title: "23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4"
+title: "Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4"
 description: "Асимметрия барионов и фотонов определяется произведением мнимой части вершины CKM (9/26), фактора ветвления (5/8) и четвёртой степени alpha_fs."
 status: stable
 tags: [claim, theorem, cosmology, baryon-asymmetry, eta-b, dqm]
@@ -17,7 +17,7 @@ generated:
   at: "2026-12-20T17:00:00Z"
 ---
 
-# 23c. Барион-фотонное отношение $\eta_B = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4$
+# Барион-фотонное отношение $\eta_B = \frac{45}{208}\,\alpha_{\mathrm{fs}}^4$
 
 ## Утверждение
 

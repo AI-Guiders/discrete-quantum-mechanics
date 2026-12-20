@@ -1,11 +1,11 @@
-# 20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы
+# Лемма: симметрия тензора деформации h_ij и 6 степеней свободы
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `57/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
+- [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
 ## Утверждение
@@ -38,5 +38,5 @@ $$
 
 ## Dependents
 
-- [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
+- [Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -1,12 +1,12 @@
-# 20e. Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса
+# Лемма: поперечность упругой волны k_j A_ij = 0 из сохранения импульса
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `61/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
-- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
+- [Закон сохранения импульса](21b-conservation-of-momentum.md)
 
 ## Утверждение
 
@@ -36,5 +36,5 @@ $$
 
 ## Dependents
 
-- [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
+- [Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

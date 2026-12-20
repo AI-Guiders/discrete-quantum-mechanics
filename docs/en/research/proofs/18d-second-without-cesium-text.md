@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Proves:** [18d. Эталон секунды дискретной модели без атома цезия-133 и G](../claims/18d-second-without-cesium.md)
+    - **Proves:** [Эталон секунды дискретной модели без атома цезия-133 и G](../claims/18d-second-without-cesium.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
 

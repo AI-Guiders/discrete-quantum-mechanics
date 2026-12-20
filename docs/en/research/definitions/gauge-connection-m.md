@@ -8,7 +8,7 @@
 
 ## Prerequisites
 
-- [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)
+- [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](../claims/04a-z512-phase-ring.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 
 **Калибровочная связность в сорте $\mathcal{M}$** — целочисленная $1$-коцепь $A_e \in (-256, +256] \subset \mathbb{Z}$ (`edgeConnection`) на ориентированных рёбрах $e = (x \to y)$ решётки $\Lambda_{\mathrm{FCC}}$, определяемая сдвинутым евклидовым делением кограницы $(d_0 \varphi)_e = \varphi(y) - \varphi(x)$ на $N_{\mathrm{ring}} = 512$:
@@ -26,9 +26,9 @@ $$
 
 ## Dependents
 
-- [12a. Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
-- [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
-- [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
+- [Теорема A10: целочисленное квантование потока и заряда](../claims/12a-a10-flux-quantization.md)
+- [Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)
+- [Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
 - [Калибровочная связность (сорт T)](gauge-connection-t.md)
 - [Голономия (сорт M)](holonomy-m.md)
 - [Число намотки (сорт M)](winding-number-m.md)

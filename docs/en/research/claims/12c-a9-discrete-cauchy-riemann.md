@@ -1,4 +1,4 @@
-# 12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор
+# Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **DAG order:** `28/98` · **Language:** `ru-RU`
@@ -7,8 +7,8 @@
 ## Prerequisites
 
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
-- [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
-- [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
+- [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 
 ## Утверждение
 
@@ -46,5 +46,5 @@
 
 ## Dependents
 
-- [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
+- [Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -1,11 +1,11 @@
-# 12e. Дискретный закон Фарадея на гранях решётки
+# Дискретный закон Фарадея на гранях решётки
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `30/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Голономия (сорт M)](../definitions/holonomy-m.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)

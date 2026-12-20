@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md)
+    - **Proves:** [Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](../claims/11d-a14-u1-cpt-symmetry.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

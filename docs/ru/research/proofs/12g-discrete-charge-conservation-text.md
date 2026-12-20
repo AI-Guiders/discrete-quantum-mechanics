@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [12g. Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
+    - **Доказывает:** [Тождественное сохранение вихревого заряда без внешних источников](../claims/12g-discrete-charge-conservation.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 

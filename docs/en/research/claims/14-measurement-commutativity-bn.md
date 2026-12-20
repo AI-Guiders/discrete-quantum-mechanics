@@ -1,4 +1,4 @@
-# 14. Точная коммутативность оператора измерения B_N при конечном N >= 1
+# Точная коммутативность оператора измерения B_N при конечном N >= 1
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `34/98` · **Language:** `ru-RU`
@@ -7,7 +7,7 @@
 
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
-- [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 
 ## Утверждение
 
@@ -59,8 +59,8 @@ $$
 
 ## Dependents
 
-- [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
-- [21a. Закон сохранения энергии](21a-conservation-of-energy.md)
-- [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
-- [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
+- [Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
+- [Закон сохранения энергии](21a-conservation-of-energy.md)
+- [Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

@@ -1,11 +1,11 @@
-# 04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
+# Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Lemma`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `9/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
+- [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
 
 ## Утверждение
 
@@ -45,10 +45,10 @@ $$
 
 ## Dependents
 
-- [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
-- [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
-- [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md)
-- [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
-- [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
+- [Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
+- [Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
+- [Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md)
+- [Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
+- [Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](26a-constant-wronskian-and-newton-leibniz.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

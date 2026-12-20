@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](../claims/17c-baryon-clique-k3-and-ckm.md)
+    - **Proves:** [Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](../claims/17c-baryon-clique-k3-and-ckm.md)
     - **Proof kind:** `Benchmark`
     - **File:** [`docs/ru/making-of/vol2-floors/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch07.md)
     - **Falsification:** Статистически значимое (выше 3 sigma) отклонение параметров CKM (bar_rho = 2/13, bar_eta = 9/26, lambda = 35/156, A = 5/6) или моментов нуклонов (67/24, -23/12) от данных PDG при отсутствии поправок на высшие этажи.

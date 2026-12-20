@@ -1,11 +1,11 @@
-# 09c. Теорема A4: спинорная когерентность U(1) x SU(2)
+# Теорема A4: спинорная когерентность U(1) x SU(2)
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `19/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
+- [Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
 
 ## Утверждение
@@ -29,6 +29,6 @@
 
 ## Dependents
 
-- [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
-- [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](11d-a14-u1-cpt-symmetry.md)
+- [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
+- [Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](11d-a14-u1-cpt-symmetry.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

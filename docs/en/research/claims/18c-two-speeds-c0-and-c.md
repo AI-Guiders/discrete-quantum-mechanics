@@ -1,15 +1,15 @@
-# 18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T
+# Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
+- [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
 - [Тактовая скорость звена c_0 (сорт M)](../definitions/speed-of-light-m.md)
 - [Макроскопическая скорость света c (сорт T)](../definitions/speed-of-light-t.md)
-- [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
-- [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
+- [Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md)
+- [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
 
 ## Утверждение
 
@@ -53,7 +53,7 @@
 
 ## Dependents
 
-- [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)
-- [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
+- [Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)
+- [Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

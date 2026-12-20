@@ -1,6 +1,6 @@
 ---
 type: Claim
-title: "17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s"
+title: "Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s"
 description: "Из размерности d = 3 в 13-узловом ядре N_phi = 13 и фазового вычета r = 1/(4pi) выводятся электрослабый угол смешивания sin^2(theta_W) = 3/13 + alpha_fs/16 и сильная связь alpha_s(v) = (3/2) r."
 status: stable
 tags: [claim, theorem, weinberg-angle, strong-coupling, standard-model, dqm]
@@ -16,7 +16,7 @@ generated:
   at: "2026-12-20T00:15:00Z"
 ---
 
-# 17d. Калибровочный сектор: $\sin^2\theta_W(M_Z)$ и $\alpha_s(v)$
+# Калибровочный сектор: $\sin^2\theta_W(M_Z)$ и $\alpha_s(v)$
 
 ## Утверждение
 

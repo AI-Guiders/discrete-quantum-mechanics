@@ -1,11 +1,11 @@
-# 12b. Теорема A11: топологическая устойчивость вихрей
+# Теорема A11: топологическая устойчивость вихрей
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `27/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
+- [Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 
 ## Утверждение

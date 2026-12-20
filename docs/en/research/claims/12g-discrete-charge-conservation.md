@@ -1,11 +1,11 @@
-# 12g. Тождественное сохранение вихревого заряда без внешних источников
+# Тождественное сохранение вихревого заряда без внешних источников
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `32/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](12f-discrete-ampere-gauss-electric.md)
+- [Вторая пара Максвелла как тождество скачков ветви k_e и n_f](12f-discrete-ampere-gauss-electric.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 
 ## Утверждение

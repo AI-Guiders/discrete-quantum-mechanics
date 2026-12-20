@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [03. Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
+    - **Proves:** [Физическое происхождение уравнения Каталана и единственность d = 3](../claims/03-catalan-equation.md)
     - **Proof kind:** `External`
     - **External link:** [https://mathworld.wolfram.com/CatalansConjecture.html](https://mathworld.wolfram.com/CatalansConjecture.html)
     - **Citation:** Mihăilescu, P. (2004). Primary Cyclotomic Units and a Proof of Catalan's Conjecture. J. Reine Angew. Math. (Crelle), 572, 167–195.

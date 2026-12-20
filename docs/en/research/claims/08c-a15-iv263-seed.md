@@ -1,13 +1,13 @@
-# 08c. Теорема A15: единственность начального 9-битного вектора IV(3) = 263
+# Теорема A15: единственность начального 9-битного вектора IV(3) = 263
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `16/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [04a. Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
-- [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
-- [08b. Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
+- [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
+- [Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
+- [Теорема A2: локальность и центральная симметрия O_2(3)](08b-a2-locality.md)
 
 ## Утверждение
 
@@ -33,6 +33,6 @@ $$
 
 ## Dependents
 
-- [23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md)
+- [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md)
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

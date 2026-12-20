@@ -1,4 +1,4 @@
-# 11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия
+# Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/98` · **Language:** `ru-RU`
@@ -6,8 +6,8 @@
 
 ## Prerequisites
 
-- [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](09c-a4-spinor-coherence.md)
-- [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
+- [Теорема A4: спинорная когерентность U(1) x SU(2)](09c-a4-spinor-coherence.md)
+- [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
 
 ## Утверждение
 
@@ -45,6 +45,6 @@ $$
 
 ## Dependents
 
-- [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
-- [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
+- [Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
+- [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

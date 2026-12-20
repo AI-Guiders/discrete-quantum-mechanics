@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Proof` (`Proof`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Доказывает:** [18a. Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
+    - **Доказывает:** [Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/00-descent/sec-coords-dh-dt.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-descent/sec-coords-dh-dt.tex)
 

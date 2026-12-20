@@ -6,7 +6,7 @@
 ## Prerequisites
 
 - [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
-- [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
+- [Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
 
 $$
 \forall Q \in \mathbb{N}_+,\ \forall \varphi \in \mathbb{Z}_{4Q}: \quad

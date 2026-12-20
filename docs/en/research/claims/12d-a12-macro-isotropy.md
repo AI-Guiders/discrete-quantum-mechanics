@@ -1,12 +1,12 @@
-# 12d. Теорема A12: макроизотропия дискретного лапласиана
+# Теорема A12: макроизотропия дискретного лапласиана
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **DAG order:** `29/98` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
-- [12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
+- [Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
+- [Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор](12c-a9-discrete-cauchy-riemann.md)
 
 ## Утверждение
 
@@ -37,5 +37,5 @@
 
 ## Dependents
 
-- [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

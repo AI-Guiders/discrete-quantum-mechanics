@@ -1,4 +1,4 @@
-# 06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3
+# Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `11/98` · **Language:** `ru-RU`
@@ -26,5 +26,5 @@
 
 ## Dependents
 
-- [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
+- [Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

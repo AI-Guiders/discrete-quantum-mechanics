@@ -1,6 +1,6 @@
 ---
 type: Claim
-title: "20b. Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)"
+title: "Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)"
 description: "Тензорное тождество кубооктаэдра sum_{e in O_2(3)} e_i e_j = 4 delta_ij уравнивает пространственную деформацию h_ij и временную задержку такта h_00, фиксируя gamma_PPN = 1 и угол отклонения света 4GM / (c^2 b)."
 status: stable
 tags: [claim, theorem, gravity, ppn, light-deflection, cuboctahedron, dqm]
@@ -17,7 +17,7 @@ generated:
   at: "2026-12-20T00:35:00Z"
 ---
 
-# 20b. Равенство $\gamma_{\mathrm{PPN}} = 1$ и отклонение света
+# Равенство $\gamma_{\mathrm{PPN}} = 1$ и отклонение света
 
 ## Утверждение
 

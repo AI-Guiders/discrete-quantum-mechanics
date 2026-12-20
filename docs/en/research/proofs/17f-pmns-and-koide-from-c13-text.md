@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Proof` (`Proof`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Proves:** [17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](../claims/17f-pmns-and-koide-from-c13.md)
+    - **Proves:** [Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](../claims/17f-pmns-and-koide-from-c13.md)
     - **Proof kind:** `Text`
     - **File:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
