@@ -18,6 +18,4 @@ generated:
   at: "2026-12-20T01:05:00Z"
 ---
 
-# Формальное доказательство констант $\mathbb{Z}_{512}$ в Lean 4 (`Spec.lean`)
-
 В `lean/MtCarrier/Spec.lean` теорема `canonical_d3_constants (d : Nat)` по цепному закону `CatalanLaw` фиксирует точные значения параметров $9$-битного регистра: `modBits = 9`, `nRing = 512`, `phiPauli = 256`, `qSquare = 128` и `kP = 64`.

@@ -18,6 +18,4 @@ generated:
   at: "2026-12-20T01:05:00Z"
 ---
 
-# Формальное доказательство обратимости в Lean 4 (`ReversibleComputing.lean`)
-
 В `lean/MtCarrier/ReversibleComputing.lean` теорема `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator` формализует обратимость дискретной динамики без стирания информации и без диссипации Ландауэра для произвольного $d$ по `CatalanLaw`.

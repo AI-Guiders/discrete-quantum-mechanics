@@ -18,8 +18,6 @@ generated:
   at: "2026-12-20T00:50:00Z"
 ---
 
-# Конструктивное доказательство в Lean 4 (`MtCarrier/Spec.lean`)
-
 В первом контуре (`lean/MtCarrier/Spec.lean`, без `Classical.choice` и без `sorry`, под аудитом `AxiomGuard.lean`) уравнение Каталана формализовано через мощности бинарных состояний ветвления и переходов осей:
 
 - `catalan_lock_eq_branching_axis_cardinalities (d : Nat)` — равенство мощностей множеств ветвления и осевых переходов эквивалентно `CatalanLock d` (`1 + 2^d = d * d`);

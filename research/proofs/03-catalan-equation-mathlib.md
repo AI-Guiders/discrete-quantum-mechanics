@@ -18,8 +18,6 @@ generated:
   at: "2026-12-20T00:50:00Z"
 ---
 
-# Доказательство через Mathlib (`CatalanBridge.lean`)
-
 Во втором контуре (`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`) выполнена независимая проверка стандартной библиотекой `Mathlib`:
 
 - `catalan_pow_eq_iff (d : Nat) : 1 + 2 ^ d = d * d ↔ d = 3` — перебор случаев $d < 6$ (`interval_cases d`) и индуктивная оценка `(k + 6)^2 < 1 + 2^(k + 6)` (`nlinarith`) для $d \ge 6$;

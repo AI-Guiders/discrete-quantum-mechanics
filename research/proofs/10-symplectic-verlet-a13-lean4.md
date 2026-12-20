@@ -18,8 +18,6 @@ generated:
   at: "2026-12-20T02:00:00Z"
 ---
 
-# Машинное доказательство шага Верле $A_{13}$ в Lean 4 (`PolarVerletParabola.lean`)
-
 В `lean/MtCarrier/PolarVerletParabola.lean` доказаны:
 - `verlet_coefficients_uniqueness_from_a13` — единственность $(\alpha, \beta) = (2, -1)$ из $\alpha + \beta = 1$ и $-\beta = 1$;
 - `a13_verlet_from_clock_shift_and_unit_symplectic_det` — точная обратимость шага Верле в целых числах без вещественных вычислений.

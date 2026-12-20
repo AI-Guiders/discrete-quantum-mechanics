@@ -18,6 +18,4 @@ generated:
   at: "2026-12-20T02:40:00Z"
 ---
 
-# Машинное доказательство $A_6$ в Lean 4 (`WorldTrajectory.lean`)
-
 В `lean/MtCarrier/WorldTrajectory.lean` теорема `a6_a8_gate_pauli_ceiling_256_and_heisenberg_deadband_41` формально устанавливает потолок Паули $\Phi_{\mathrm{Pauli}}(3) = 256$ на затворе фазового кольца.

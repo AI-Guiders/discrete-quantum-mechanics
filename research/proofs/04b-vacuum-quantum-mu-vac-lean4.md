@@ -18,6 +18,4 @@ generated:
   at: "2026-12-20T01:05:00Z"
 ---
 
-# Формальное доказательство $\mu_{\mathrm{vac}} = 1$ в Lean 4 (`Spec.lean`)
-
 В `lean/MtCarrier/Spec.lean` теоремы `canonical_d3_constants` и `star_boolean_density_lock_iff_d3` фиксируют минимальный вакуумный квант `muVac d = 1` в ядре регистра при $d = 3$.
