@@ -1,7 +1,7 @@
 # Преодоление предела Ландауэра и 12-лучевой демон Максвелла без памяти
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `117/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `118/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -33,6 +33,7 @@ $$
 
 ## Dependents
 
+- [Сбалансированный троичный 4-тритный кодек в коридоре Гейзенберга [-40, +40], бабочка Грея и запорный экран 833](balanced-ternary-4trit-subthreshold-codec-and-shield-833.md)
 - [Классическая термодинамика и статистическая физика](../theories/classical-thermodynamics.md)
 
 *[DAG]: Directed Acyclic Graph

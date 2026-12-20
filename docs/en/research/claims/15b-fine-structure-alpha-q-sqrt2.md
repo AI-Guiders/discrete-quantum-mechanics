@@ -1,7 +1,7 @@
 # Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `36/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `36/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -69,6 +69,7 @@ $$
 - [Дискретная функция Грина и самосопряжённость графового оператора Дирака на ГЦК](fcc-dirac-green-function.md)
 - [Энергия Ридберга водорода и переход Лайман-альфа](hydrogen-rydberg-and-lyman-alpha.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](node-screening-zeff-and-ionization.md)
+- [Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)](para-positronium-two-photon-lifetime-and-dipole-bridge.md)
 - [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](../diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [Графовый оператор Дирака H_Dirac^FCC(Z) на координационных сферах ГЦК](../operators/fcc-graph-dirac-operator.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

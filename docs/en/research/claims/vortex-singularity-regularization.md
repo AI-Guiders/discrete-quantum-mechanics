@@ -1,7 +1,7 @@
 # Снятие вихревой сингулярности на решётке O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `166/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `175/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 

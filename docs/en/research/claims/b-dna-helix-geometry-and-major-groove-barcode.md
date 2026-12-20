@@ -1,7 +1,7 @@
 # Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `94/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `95/183` · **Language:** `ru-RU`
     - **Wikidata / References:** [B-DNA (`Q10859466`)](https://www.wikidata.org/wiki/Q10859466)
 
 ## Prerequisites

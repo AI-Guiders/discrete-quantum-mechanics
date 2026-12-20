@@ -1,7 +1,7 @@
 # Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `120/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `122/183` · **Language:** `ru-RU`
     - **Wikidata / References:** [Колонка кортекса (`Q2495836`)](https://www.wikidata.org/wiki/Q2495836)
 
 ## Prerequisites

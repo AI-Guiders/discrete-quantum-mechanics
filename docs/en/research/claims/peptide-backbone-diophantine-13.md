@@ -1,7 +1,7 @@
 # Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `134/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `138/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -30,6 +30,10 @@ $$
 
 
 Так как $\gcd(2, 13) = 1$ и $10 \le Z_1 + Z_2 \le 16$, дробь $\frac{2(Z_1+Z_2)}{13}$ целая тогда и только тогда, когда $Z_1 + Z_2 = 13$, что выделяет пары $\mathrm{C\text{--}N}$ ($6+7=13$) и $\mathrm{B\text{--}O}$ ($5+8=13$).
+
+## Dependents
+
+- [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](atp-metabolic-quantum-and-metabolite-shells.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

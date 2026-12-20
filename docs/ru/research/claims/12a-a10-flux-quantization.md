@@ -1,7 +1,7 @@
 # Теорема A10: целочисленное квантование потока и заряда
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `26/175` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `26/183` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -54,6 +54,7 @@
 - [Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md)
 - [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md)
+- [Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)](chiral-floor-phase-ratchet-and-plaquette-accumulator.md)
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 - [Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули](planetary-phase-geodynamo-pauli-flip.md)
 - [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)

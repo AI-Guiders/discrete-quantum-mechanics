@@ -1,7 +1,7 @@
 # Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `66/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `66/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -49,9 +49,10 @@ $$
 
 ## Dependents
 
+- [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](atp-metabolic-quantum-and-metabolite-shells.md)
 - [Сверхтонкая линия водорода 21 см, реликтовый квант и лунные радиореперы](hydrogen-hyperfine-21cm-radio-markers.md)
+- [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](singlet-fission-silicon-photovoltaics-128-lock.md)
 - [Квант водородной связи и фазовая диаграмма воды](water-hydrogen-bond-phase-diagram.md)
-- [Квант водородной связи, гидролиз АТФ и фазовые переходы воды](water-phase-transitions-and-atp-quantum.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

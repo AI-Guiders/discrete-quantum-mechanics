@@ -1,7 +1,7 @@
 # Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `175/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `183/183` · **Language:** `ru-RU`
     - **Wikidata / References:** [мутагенез (`Q149299`)](https://www.wikidata.org/wiki/Q149299)
 
 ## Prerequisites

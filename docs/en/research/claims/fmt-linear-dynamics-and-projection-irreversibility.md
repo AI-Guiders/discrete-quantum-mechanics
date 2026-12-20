@@ -1,7 +1,7 @@
 # Линейная динамика ФМТ в классе P и необратимость макропроекции
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `140/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `145/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -36,6 +36,10 @@ $$
 
 1.  На каждом такте в каждом узле $x$ выполняется фиксированное число локальных операций по $12$ соседям $O_2(3)$, не зависящее от объёма $V$ и числа тактов $N$, что даёт $T_{\mathrm{sim}}(V, N) = O(V \cdot N)$.
 2.  При нулевом отклике ворот на слое $\mathcal{T}$ прибор не различает $K_P = 64$ значений младших бит и $2\Delta\varphi_{\mathrm{disc}} - 1 = 81$ подпороговых сдвигов фазы от $-40$ до $+40$, что даёт $64 \cdot 81 = 5184$ неразличимых микросостояний на ячейку и $\ge 5184^{N^3}$ прообразов в кубе усреднения $N^3$.
+
+## Dependents
+
+- [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](four-causal-cone-inversion-barriers-laplace-demon.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

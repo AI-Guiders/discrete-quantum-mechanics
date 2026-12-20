@@ -1361,5 +1361,164 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "Квантовая телепортация": {
+    "query": "Квантовая телепортация",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1135332",
+    "label_ru": "Квантовая телепортация",
+    "label_en": "quantum teleportation",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "диодный мост": {
+    "query": "диодный мост",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1146554",
+    "label_ru": "диодный мост",
+    "label_en": "diode bridge",
+    "aliases_ru": [
+      "Мост выпрямительный",
+      "Выпрямительный мост"
+    ],
+    "aliases_en": [
+      "bridge rectifier"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Singlet fission": {
+    "query": "Singlet fission",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q17100192",
+    "label_ru": "",
+    "label_en": "Singlet fission",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Броуновский храповик": {
+    "query": "Броуновский храповик",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1777915",
+    "label_ru": "Броуновский храповик",
+    "label_en": "Brownian ratchet",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Feynman-Smoluchowski ratchet",
+      "Feynman's ratchet"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "сбалансированная троичная система счисления": {
+    "query": "сбалансированная троичная система счисления",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q2346165",
+    "label_ru": "сбалансированная троичная система счисления",
+    "label_en": "balanced ternary",
+    "aliases_ru": [
+      "уравновешенная троичная система счисления",
+      "симметричная троичная система счисления"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Balanced_Ternary_Representation",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "Демон Лапласа": {
+    "query": "Демон Лапласа",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q44666",
+    "label_ru": "Демон Лапласа",
+    "label_en": "Laplace's demon",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Laplace's genius"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "позитроний": {
+    "query": "позитроний",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q624990",
+    "label_ru": "позитроний",
+    "label_en": "positronium",
+    "aliases_ru": [
+      "парапозитроний",
+      "ортопозитроний",
+      "Ps"
+    ],
+    "aliases_en": [
+      "Ps"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "pozitronii-24dbec",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "томография": {
+    "query": "томография",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q841267",
+    "label_ru": "томография",
+    "label_en": "tomography",
+    "aliases_ru": [
+      "ОПТГ",
+      "томограмма",
+      "ортопантомограмма"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

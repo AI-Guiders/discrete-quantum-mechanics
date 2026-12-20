@@ -42,6 +42,7 @@ $$
 - [Линейная динамика ФМТ в классе P и необратимость макропроекции](../claims/fmt-linear-dynamics-and-projection-irreversibility.md)
 - [Регулярное решёточное туннелирование cosh(kappa_tun * h_L) - 1 = u](../claims/lattice-tunneling-arccosh.md)
 - [Гидродинамический предел Навье–Стокса в сорте T](../claims/navier-stokes-hydrodynamic-limit.md)
+- [Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)](../claims/para-positronium-two-photon-lifetime-and-dipole-bridge.md)
 - [Пороговое происхождение правила Борна на 13 фазовых классах вакуума](../claims/threshold-born-rule.md)
 - [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)
 - [Калибровочная связность (сорт T)](../definitions/gauge-connection-t.md)

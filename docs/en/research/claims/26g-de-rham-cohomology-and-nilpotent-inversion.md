@@ -1,7 +1,7 @@
 # Матричный комплекс когомологий де Рама и обращение нильпотентных матриц
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `74/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -35,6 +35,7 @@ $$
 
 ## Dependents
 
+- [Четырёхканальная голономная томография сред и обращение 4D-нильпотентного томографа без деления](four-channel-nilpotent-holonomy-tomography.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)
 

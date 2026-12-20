@@ -1,7 +1,7 @@
 # Когерентное схлопывание барьера реакции на угле A_coh = 139
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `89/175` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `89/183` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -49,6 +49,7 @@ $$
 
 ## Следствия
 
+- [Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)](chiral-floor-phase-ratchet-and-plaquette-accumulator.md)
 - [Открытие каталитических ворот в инкапсулированном 3D-автомате](encapsulated-3d-catalytic-gate.md)
 - [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](holonomic-halo-ratio-16-3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

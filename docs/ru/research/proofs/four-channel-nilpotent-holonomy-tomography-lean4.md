@@ -1,0 +1,12 @@
+# Формальная верификация точного обращения 4D-нильпотентного томографа в Lean 4
+
+!!! info "Паспорт OKF / OSN"
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Доказывает:** [Четырёхканальная голономная томография сред и обращение 4D-нильпотентного томографа без деления](../claims/four-channel-nilpotent-holonomy-tomography.md)
+    - **Вид доказательства:** `Machine`
+    - **Прувер / верификатор:** `Lean 4`
+    - **Файл:** [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean)
+    - **Теорема:** `laplace_demon_impossibility_and_geometric_maxwell_demon_operator`
+
+*[OKF]: Open Knowledge Format
+*[OSN]: Open Science Network

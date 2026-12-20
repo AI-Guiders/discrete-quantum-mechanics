@@ -51,6 +51,7 @@ $$
 - [Преодоление предела Ландауэра и 12-лучевой демон Максвелла без памяти](../claims/landauer-bypass-and-maxwell-demon-o2-3.md)
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](../claims/node-screening-zeff-and-ionization.md)
 - [Зарядовые инварианты планетарных льдов](../claims/planetary-ices-shell-invariants.md)
+- [Нагрузочная прямая, реактивная ортогональность, выпрямитель Гретца и диагонализация 12 катушек на Z/512Z](../claims/rotator-electrical-load-line-and-graetz-rectifier.md)
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](../claims/superconductor-stoichiometric-shells.md)
 - [Гранецентрированная кубическая решётка Lambda_FCC](fcc-lattice.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)

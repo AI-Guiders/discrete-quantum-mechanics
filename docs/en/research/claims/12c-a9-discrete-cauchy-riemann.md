@@ -1,7 +1,7 @@
 # Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **DAG order:** `28/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **DAG order:** `28/183` · **Language:** `ru-RU`
     - **Wikidata / References:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
 
 ## Prerequisites

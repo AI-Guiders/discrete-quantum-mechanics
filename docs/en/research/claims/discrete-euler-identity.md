@@ -1,7 +1,7 @@
 # Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `95/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `96/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Безразмерная иерархия гравитации alpha_G через alpha_fs^20
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `145/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `151/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 

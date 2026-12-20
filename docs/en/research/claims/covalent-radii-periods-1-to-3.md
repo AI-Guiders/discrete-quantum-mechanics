@@ -1,7 +1,7 @@
 # Ковалентные радиусы первых трёх периодов и кратных связей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `93/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `94/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -53,7 +53,6 @@ $$
 - [Энергия диссоциации молекулы водорода H_2](hydrogen-molecule-dissociation-h2.md)
 - [Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13](peptide-backbone-diophantine-13.md)
 - [Подавление бокового pi-перекрывания в третьем периоде](silicon-pi-bond-suppression.md)
-- [Квант водородной связи, гидролиз АТФ и фазовые переходы воды](water-phase-transitions-and-atp-quantum.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](../theories/kohn-sham-dft.md)
 
 *[DAG]: Directed Acyclic Graph

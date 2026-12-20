@@ -1,7 +1,7 @@
 # Функциональная полнота Поста на Z/512Z, редукция 3-SAT и ветвление 7^T
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `139/175` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `144/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -29,6 +29,7 @@
 ## Dependents
 
 - [Линейная динамика ФМТ в классе P и необратимость макропроекции](fmt-linear-dynamics-and-projection-irreversibility.md)
+- [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](four-causal-cone-inversion-barriers-laplace-demon.md)
 - [Теоремы Гёделя и Тарского внутри ФМТ и необходимость внешнего арбитража](godel-tarski-limit-and-external-arbiter.md)
 - [Физическая машина Тьюринга ФМТ (сорт M)](../definitions/turing-machine-m.md)
 

@@ -7,6 +7,7 @@ tags: [claim, theorem, chemistry, water, hydrogen-bond, phase-diagram, dqm]
 domain: chemistry
 sort: M->T
 osn_kind: Theorem
+formula_id: "g06-003"
 depends_on:
   - claims/24a-hydrogen-bond-and-life-windows.md
 language: ru-RU
