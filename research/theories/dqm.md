@@ -17,6 +17,7 @@ depends_on:
   - claims/03-catalan-equation.md
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
+  - claims/04c-square-face-l1-identity.md
   - claims/05-nearest-edge-step.md
   - claims/06-cuboctahedron-so3-dimension.md
   - claims/07-cuboctahedron-laplacian-isotropy.md

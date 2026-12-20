@@ -27,4 +27,4 @@
 
 ---
 
-← [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md) | [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](06-cuboctahedron-so3-dimension.md) →
+← [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md) | [06. Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3](06-cuboctahedron-so3-dimension.md) →

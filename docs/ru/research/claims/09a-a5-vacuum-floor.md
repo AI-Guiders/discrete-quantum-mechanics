@@ -7,6 +7,7 @@
 
 - [04a. Девятибитный регистр Z_512 и три его разложения](04a-z512-phase-ring.md)
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
+- [04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 
 ## Утверждение
@@ -19,16 +20,18 @@
 
 В `lean/MtCarrier/PolarVerletParabola.lean` теорема `a5_vacuum_floor_from_ring_visibility_and_iv263` формально доказывает эквивалентность невырожденности кольца на квадратной грани и условия $\mu \ge 1$ по закону `CatalanLaw`.
 
-## Доказательство (`Text`): [Текстовое доказательство вакуумного пола A5 (mu >= 1)](../proofs/09a-a5-vacuum-floor-text.md)
+## Доказательство (`Text`): [Доказательство вакуумного пола A5 (mu >= 1)](../proofs/09a-a5-vacuum-floor-text.md)
 
 *Lean 4:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
-1. На квадратной грани выполняется точное $\ell_1$-тождество $|C(\varphi)| + |S(\varphi)| = 128$.
-2. Следовательно, $\ell_1$-норма вектора грани равна $\mu\bigl(|C(\varphi)| + |S(\varphi)|\bigr) = 128\mu$, что строго положительно в $\mathbb{Z}_{\ge 0}$ тогда и только тогда, когда:
+1. Для произвольной фазы $\varphi \in \mathbb{Z}_{512}$ и целочисленной амплитуды $\mu \in \mathbb{Z}_{\ge 0}$ вектор проекций состояния на квадратной грани $O_2(3)$ равен $\bigl(\mu\,C(\varphi),\; \mu\,S(\varphi)\bigr)$.
+2. По лемме [04c](../claims/04c-square-face-l1-identity.md) выполняется точное $\ell_1$-тождество $|C(\varphi)| + |S(\varphi)| = 128$, поэтому $\ell_1$-норма вектора грани не зависит от фазы $\varphi$ и равна:
 
     $$
-    \mu \ge 1.
+    \bigl\|\bigl(\mu\,C(\varphi),\; \mu\,S(\varphi)\bigr)\bigr\|_1 = \mu\,\bigl(|C(\varphi)| + |S(\varphi)|\bigr) = 128\,\mu.
     $$
+
+3. При $\mu \in \mathbb{Z}_{\ge 0}$ величина $128\,\mu$ отлична от нуля тогда и только тогда, когда $\mu \ge 1$. Тем самым ни одна из $512$ фаз кольца не схлопывается в ноль именно при условии вакуумного пола $\mu \ge 1$.
 
 ## Следствия (где используется)
 

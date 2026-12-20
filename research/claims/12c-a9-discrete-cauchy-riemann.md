@@ -10,6 +10,7 @@ osn_kind: Theorem
 wikidata: "Q622741"
 depends_on:
   - definitions/cuboctahedron-o2-3.md
+  - claims/04c-square-face-l1-identity.md
   - claims/12a-a10-flux-quantization.md
 language: ru-RU
 generated:

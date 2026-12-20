@@ -10,6 +10,7 @@ osn_kind: Theorem
 depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/04b-vacuum-quantum-mu-vac.md
+  - claims/04c-square-face-l1-identity.md
   - definitions/cuboctahedron-o2-3.md
 language: ru-RU
 generated:
