@@ -443,6 +443,12 @@ static void RenderConceptPage(
         lines.Add($"    - **Внешняя ссылка:** [{extUrl}]({extUrl})");
     }
 
+    var falsification = GetExt(doc, "falsification");
+    if (!string.IsNullOrWhiteSpace(falsification))
+    {
+        lines.Add($"    - **Критерий фальсификации:** {falsification}");
+    }
+
     var entityRef = GetExt(doc, "entity");
     if (!string.IsNullOrWhiteSpace(entityRef) && docs.TryGetValue(entityRef, out var entityDoc))
     {
@@ -575,6 +581,12 @@ static void RenderConceptPage(
             else if (!string.IsNullOrWhiteSpace(pUrl))
             {
                 lines.Add($"*Ссылка:* [{pUrl}]({pUrl})");
+                lines.Add("");
+            }
+            var pFals = GetExt(pDoc, "falsification");
+            if (!string.IsNullOrWhiteSpace(pFals))
+            {
+                lines.Add($"*Критерий фальсификации:* {pFals}");
                 lines.Add("");
             }
             lines.Add(StripLeadingH1(bodies[pRel]));

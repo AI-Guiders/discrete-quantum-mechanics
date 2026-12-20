@@ -21,6 +21,14 @@
     \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2|\triangle|}{d} = \frac{16}{3} \approx 5{,}333.
     $$
 
+## Доказательство (`Experimental`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
+
+*Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
+
+*Критерий фальсификации:* Прямое экспериментальное обнаружение калибровочно-стерильной частицы тёмной материи (mu > 1, delta K_xy = 0), либо выход космологических данных за пределы Omega_halo / Omega_b = 16/3 и eta_B = (45/208) alpha_fs^4.
+
+Модель предсказывает строгое отсутствие калибровочно-стерильных частиц тёмной материи ($N_{\mathrm{DM\text{-}particles}} \equiv 0$) во всех прямых детекторах и воспроизводит по данным Planck 2018 отношение гало к барионам $\Omega_{\mathrm{halo}}/\Omega_b = 16/3 \approx 5{,}333$ (набл.: $5{,}364 \pm 0{,}06$).
+
 ## Доказательство (`Machine`): [Формальная верификация запрета тёмной материи и гало 16/3 в Lean 4](../proofs/23b-no-dark-matter-and-halo-16-3-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean) · `catalan_equivalence_halo_16_3_and_automaton_vacuum_acceleration, no_dark_matter_and_vacuum_holonomy_halo`
