@@ -37,6 +37,7 @@ $$
 ## Следствия (где используется)
 
 - [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
+- [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

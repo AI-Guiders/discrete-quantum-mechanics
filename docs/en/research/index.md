@@ -296,6 +296,11 @@ Generated automatically from the single-source OKF bundle in `research/` (`tools
 - [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [2026-12-19: Встреча с Catalog I (Claude Conjectures) и запуск OKF-бандла](diary/2026-12-19-catalog1-genetic-codes-and-splicing.md)
 - [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](diary/2026-12-19-entity-and-two-sorted-definitions.md)
+- [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
+- [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
+- [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
+- [2026-12-20: Гравитация Редже, две поляризации (+, x) и гало 16/3 без тёмной материи](diary/2026-12-20-10-gravity-gw-polarizations-and-halo.md)
+- [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 
 ## Open Hypotheses & Next Steps (`next-steps/`)
 

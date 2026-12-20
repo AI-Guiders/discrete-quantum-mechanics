@@ -38,6 +38,7 @@ $$
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
 - [21a. Закон сохранения энергии](21a-conservation-of-energy.md)
 - [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
+- [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---
