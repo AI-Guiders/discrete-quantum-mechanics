@@ -29,6 +29,7 @@ $$
 ## Следствия
 
 - [Мировая линия (сорт T)](world-line-t.md)
+- [Специальная теория относительности (СТО)](../theories/special-relativity.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

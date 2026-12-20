@@ -33,6 +33,7 @@ $$
 ## Следствия
 
 - [Неупругое внутреннее трение и предел прочности Q_□ = 128](inelastic-friction-and-uts-peak-128.md)
+- [Классическая (ньютоновская) механика](../theories/classical-mechanics-newton.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

@@ -5,6 +5,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 ## Theories (Theory)
 
 - [Классическая электродинамика (уравнения Максвелла)](theories/classical-electrodynamics.md)
+- [Классическая (ньютоновская) механика](theories/classical-mechanics-newton.md)
 - [Классическая термодинамика и статистическая физика](theories/classical-thermodynamics.md)
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](theories/dqm.md)
@@ -12,6 +13,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Гидродинамика (уравнения Навье–Стокса и Эйлера)](theories/hydrodynamics-navier-stokes.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](theories/kohn-sham-dft.md)
 - [Теория возмущений (квантовая механика)](theories/perturbation-theory.md)
+- [Специальная теория относительности (СТО)](theories/special-relativity.md)
 
 ## Claim Graph (topological order, 166 claims)
 

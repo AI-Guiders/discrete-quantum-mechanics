@@ -37,6 +37,10 @@ $$
 1.  Для центрального узла с нулевой разностью фаз $S(0) = 0$ и $C(0) = Q_\square = 128$, откуда $M^2 S(0) = 0$ и $\mathcal{Z}_{\mathrm{imag}}^{\mathcal{C}_{13}} = \mathcal{Z}_{\mathrm{imag}}^{O_2}$, а $\mathcal{Z}_{\mathrm{real}}^{\mathcal{C}_{13}} = 128 M^2 + \mathcal{Z}_{\mathrm{real}}^{O_2}$.
 2.  При старте из покоя ($\mathcal{T}_{\mathrm{time}}^{(0)} = 0$) определения $\mathcal{L}_{\mathrm{world}} = \mathcal{T}_{\mathrm{time}} - \mathcal{U}_{\mathrm{grad}}$ и $\mathcal{H}_{\mathrm{world}} = \mathcal{T}_{\mathrm{time}} + \mathcal{U}_{\mathrm{grad}}$ дают $\mathcal{H}_{\mathrm{world}}^{(0)} = -\mathcal{L}_{\mathrm{world}}^{(0)} = \mathcal{U}_{\mathrm{grad}}^{(0)}$.
 
+## Dependents
+
+- [Классическая (ньютоновская) механика](../theories/classical-mechanics-newton.md)
+
 *[DAG]: Directed Acyclic Graph
 *[FCC]: Face-Centered Cubic lattice
 *[OKF]: Open Knowledge Format

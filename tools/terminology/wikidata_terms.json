@@ -7690,5 +7690,52 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "классическая механика": {
+    "query": "классическая механика",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q11397",
+    "label_ru": "классическая механика",
+    "label_en": "classical mechanics",
+    "aliases_ru": [
+      "ньютоновская механика",
+      "ньютонова механика"
+    ],
+    "aliases_en": [
+      "CM",
+      "Newtonian mechanics"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Classical_Mechanics",
+    "nlab_id": "classical mechanics",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "специальная теория относительности": {
+    "query": "специальная теория относительности",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q11455",
+    "label_ru": "специальная теория относительности",
+    "label_en": "special relativity",
+    "aliases_ru": [
+      "СТО",
+      "частная теория относительности"
+    ],
+    "aliases_en": [
+      "SR",
+      "special theory of relativity",
+      "STR"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "Definition:Relativity_Theory/Special",
+    "nlab_id": "special relativity",
+    "bre_id": "spetsial-naia-teoriia-otnositel-nosti-41c9ce",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

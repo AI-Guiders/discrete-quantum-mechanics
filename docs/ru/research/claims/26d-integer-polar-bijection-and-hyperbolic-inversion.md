@@ -48,6 +48,7 @@ $$
 ## Следствия
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Специальная теория относительности (СТО)](../theories/special-relativity.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)

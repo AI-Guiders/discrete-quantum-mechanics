@@ -37,6 +37,7 @@ $$
 ## Следствия
 
 - [Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы](bose-einstein-and-stefan-boltzmann-no-uv.md)
+- [Специальная теория относительности (СТО)](../theories/special-relativity.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

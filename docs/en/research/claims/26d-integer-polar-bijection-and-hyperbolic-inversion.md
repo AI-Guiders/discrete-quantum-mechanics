@@ -48,6 +48,7 @@ $$
 ## Dependents
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Специальная теория относительности (СТО)](../theories/special-relativity.md)
 
 *[DAG]: Directed Acyclic Graph
 *[DQM]: Discrete Quantum Mechanics

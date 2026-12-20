@@ -53,6 +53,7 @@
 - [Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора](fcc-four-channels-and-selection-rules.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](vortex-singularity-regularization.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Специальная теория относительности (СТО)](../theories/special-relativity.md)
 
 *[DAG]: Directed Acyclic Graph
 *[DQM]: Discrete Quantum Mechanics
