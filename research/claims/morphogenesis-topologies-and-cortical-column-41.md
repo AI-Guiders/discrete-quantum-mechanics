@@ -2,11 +2,11 @@
 type: Claim
 title: "Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа"
 description: "В совместимой активной среде кавитация замкнутого узла и замки (sigma_axis, sigma_Ig) порождают альвеолярный пузырёк (chi_2D = 2), сосудистую трубку (chi_2D = 0) и 6-слойную кортикальную колонку с V = S_2(3) = 42 нейронами, E = B_3(3) = 147 синапсами и chi_2D = 41, а компилятор фенотипа точно восстанавливает геном во всех трёх окнах среды."
-status: stable
-tags: [claim, theorem, biology, morphogenesis, cortical-column, euler-characteristic, inverse-compiler, dqm]
+status: draft
+tags: [claim, hypothesis, biology, morphogenesis, cortical-column, euler-characteristic, inverse-compiler, dqm]
 domain: biology
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 wikidata: "Q2495836"
 formula_id: "g06-019"
 depends_on:
@@ -30,3 +30,7 @@ $$
 $$
 
 2. **Аналитический правый обратный компилятор фенотипа:** оператор `compilePhenotypeInEnvOp` по целевому инварианту $\chi_{\mathrm{target}} \in \{2, 0, 41\}$ и окну среды $m_{\mathrm{env}} \in \{-1, 0, +1\}$ аналитически восстанавливает замки $(\sigma_{\mathrm{axis}}, \sigma_{\mathrm{Ig}})$ так, что выращенный комплекс точно воспроизводит $\chi_{2\mathrm{D}} = \chi_{\mathrm{target}}$ (и $(V, E) = (42, 147)$ при $\chi_{\mathrm{target}} = 41$).
+
+## Открытый шаг (причина статуса `draft`)
+
+Топологические инварианты клеточных комплексов ($\chi_{2\mathrm{D}} \in \{2, 0, 41\}$) и правая обратимость `compilePhenotypeInEnvOp` доказаны в Lean 4, однако отождествление $42$-узлового графа с реальной кортикальной миниколонкой неокортекса и сведение межклеточной сигнализации морфогенеза к двум булевым флагам $(\sigma_{\mathrm{axis}}, \sigma_{\mathrm{Ig}})$ остаются модельной биофизической гипотезой, требующей вывода из механики клеточной адгезии и сопоставления с гистологической переписью контактов.

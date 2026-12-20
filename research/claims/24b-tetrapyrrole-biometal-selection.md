@@ -3,10 +3,10 @@ type: Claim
 title: "Автономный отбор шести биометаллов в тетрапиррольной клетке N_4"
 description: "Тетрапиррол N_4 (Z = 28) и гексагистидин N_6 (Z = 42 = S_2) однозначно выделяют из [0, 64) биометаллы Mg (хлорофилл), Co (B12), Ni (F430), Fe (гем и FeS) и Zn (цинковые пальцы)."
 status: draft
-tags: [claim, theorem, biology, biometals, tetrapyrrole, chlorophyll, hemoglobin, dqm]
+tags: [claim, hypothesis, biology, biometals, tetrapyrrole, chlorophyll, hemoglobin, dqm]
 domain: biology
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - claims/11c-a8-heisenberg-deadband-41.md
   - claims/nuclear-magic-numbers.md

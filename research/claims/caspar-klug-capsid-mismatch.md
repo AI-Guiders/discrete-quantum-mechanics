@@ -2,11 +2,11 @@
 type: Claim
 title: "Несовпадение нуклеосомного шара 147 с капсидами Каспара–Клуга"
 description: "Ёмкость икосаэдрических вирусных капсидов Каспара–Клуга 10 k^2 + 2 никогда не равна 147 ни при каком натуральном k."
-status: stable
-tags: [claim, theorem, biology, caspar-klug, viral-capsid, dqm]
+status: draft
+tags: [claim, hypothesis, biology, caspar-klug, viral-capsid, dqm]
 domain: biology
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - claims/chromatin-nucleosome-ball-147.md
 language: ru-RU
@@ -20,3 +20,7 @@ generated:
 $$
 10k^2 + 2 \ne 147 \qquad \forall\,k \in \mathbb{N}.
 $$
+
+## Открытый шаг (причина статуса `draft`)
+
+Диофантово неравенство $10k^2 + 2 \ne 147$ строго по модулю $10$, однако его биологическая интерпретация (топологическая несовместимость нуклеосомной упаковки хроматина с икосаэдрической оболочкой капсида Каспара–Клуга) опирается на гипотезу отождествления $B_3(3) = 147$ с числом пар оснований нуклеосомы.

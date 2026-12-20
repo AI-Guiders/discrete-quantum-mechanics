@@ -3,10 +3,10 @@ type: Claim
 title: "Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)"
 description: "Замкнутые рациональные операторы первичного нуклеосинтеза гелия-4 (Y_p^(0) = 1/4, Y_p = 51/208) и эпохи рекомбинации (Theta_rec / E_Ry = 3/160)."
 status: draft
-tags: [claim, theorem, cosmology, bbn, helium, recombination, dqm]
+tags: [claim, hypothesis, cosmology, bbn, helium, recombination, dqm]
 domain: cosmology
 sort: M->T
-osn_kind: Theorem
+osn_kind: Hypothesis
 depends_on:
   - claims/17a-c13-clique-atlas-k4-k5.md
   - claims/17e-weak-decay-channels-without-pi3.md

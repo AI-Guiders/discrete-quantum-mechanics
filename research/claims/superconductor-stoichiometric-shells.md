@@ -3,10 +3,10 @@ type: Claim
 title: "Оболочечные зарядовые замыкания сверхпроводников и сплавов"
 description: "Совпадение суммарных атомных зарядов сверхпроводников и сплавов с инвариантами O_2(3): TiNi = 50, MgB_2 = 22, CuO_2 = 45, CaCuO_2 = 65, FeS = 42 (требует вывода устойчивости из динамики g)."
 status: draft
-tags: [claim, theorem, condensed-matter, superconductivity, alloys, dqm]
+tags: [claim, hypothesis, condensed-matter, superconductivity, alloys, dqm]
 domain: condensed-matter
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - definitions/cuboctahedron-o2-3.md
   - claims/04d-cell-register-bitwidth.md

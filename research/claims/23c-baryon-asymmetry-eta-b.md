@@ -3,10 +3,10 @@ type: Claim
 title: "Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4"
 description: "Асимметрия барионов и фотонов определяется произведением мнимой части вершины CKM (9/26), фактора ветвления (5/8) и четвёртой степени alpha_fs."
 status: draft
-tags: [claim, theorem, cosmology, baryon-asymmetry, eta-b, dqm]
+tags: [claim, hypothesis, cosmology, baryon-asymmetry, eta-b, dqm]
 domain: cosmology
 sort: M->T
-osn_kind: Theorem
+osn_kind: Hypothesis
 depends_on:
   - claims/15b-fine-structure-alpha-q-sqrt2.md
   - claims/17c-baryon-clique-k3-and-ckm.md

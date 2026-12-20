@@ -1,13 +1,12 @@
 # Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `133/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `129/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
 - [Теорема A6: полупериод насыщения 256 и фазовое перемешивание](11b-a6-pauli-ceiling-mixing.md)
-- [Остров стабильности N_island = 184 из двухсферного уранового переноса](island-of-stability-184.md)
 
 В предельном режиме плотности $\mu = K_P = 64$ на полуобороте Паули $\Delta\varphi = \Phi_{\mathrm{Pauli}} = 256$ на решётке $O_2(3) \times \mathbb{Z}/512\mathbb{Z}$:
 

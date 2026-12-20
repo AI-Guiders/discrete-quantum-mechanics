@@ -3,10 +3,10 @@ type: Claim
 title: "Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3"
 description: "Отношение канальной ёмкости 16-модового ореола голономии к 3D-ядру при A_coh = 139 равно 2|triangle|/d = 16/3."
 status: draft
-tags: [claim, theorem, cosmology, halo, vacuum-holonomy, dqm]
+tags: [claim, hypothesis, cosmology, halo, vacuum-holonomy, dqm]
 domain: cosmology
 sort: M->T
-osn_kind: Theorem
+osn_kind: Hypothesis
 depends_on:
   - claims/no-sterile-dark-matter-particles.md
   - claims/20a-gravity-elastic-regge-einstein.md

@@ -3,10 +3,10 @@ type: Claim
 title: "Эвтектики планетных ядер и глубинных карбонатов на второй сфере"
 description: "Суммарные заряды эвтектик FeS, NiSi и глубинного карбоната MgCO_3 тождественно равны ёмкости второй координационной сферы кубооктаэдра N_shell(2) = 42."
 status: draft
-tags: [claim, theorem, cosmology, planetogenesis, eutectic, cuboctahedron, dqm]
+tags: [claim, hypothesis, cosmology, planetogenesis, eutectic, cuboctahedron, dqm]
 domain: cosmology
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - definitions/fcc-lattice.md
 language: ru-RU

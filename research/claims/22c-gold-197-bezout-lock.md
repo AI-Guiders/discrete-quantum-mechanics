@@ -3,10 +3,10 @@ type: Claim
 title: "Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512"
 description: "Массовое число 197 и заряд 79 единственного стабильного изотопа золота являются коэффициентами тождеств Безу для N_phi = 13 и M_hat = 97 по модулю 512."
 status: draft
-tags: [claim, corollary, chemistry, nuclear-physics, gold-197, bezout, z512, dqm]
+tags: [claim, hypothesis, chemistry, nuclear-physics, gold-197, bezout, z512, dqm]
 domain: chemistry
-sort: M
-osn_kind: Corollary
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - claims/04a-z512-phase-ring.md
   - claims/15a-coulomb-force-channels-m97.md

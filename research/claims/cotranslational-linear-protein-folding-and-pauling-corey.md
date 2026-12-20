@@ -2,11 +2,11 @@
 type: Claim
 title: "Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори"
 description: "На решётке O_2(3) выбор одного из 3 тетраэдрических пазов K_4 на каждом шаге трансляции укладывает полипептид длины L за T_fold(L) <= 3L = O(L) без парадокса Левинталя, а параметры alpha-спирали (3.6 ост./виток, шаг 1.497 A, виток 5.388 A, мембранный стержень 26.94 A) и beta-листа (3.492 A) выражаются через r_cov(H)."
-status: stable
-tags: [claim, theorem, biology, protein-folding, levinthal, pauling-corey, alpha-helix, beta-sheet, dqm]
+status: draft
+tags: [claim, hypothesis, biology, protein-folding, levinthal, pauling-corey, alpha-helix, beta-sheet, dqm]
 domain: biology
 sort: M->T
-osn_kind: Theorem
+osn_kind: Hypothesis
 wikidata: "Q847556"
 formula_id: "g06-015"
 depends_on:
@@ -37,3 +37,7 @@ P_\alpha = n_\alpha\,h_\alpha = \frac{72}{5}\,\kappa a_0 \approx 5{,}388\text{ \
 L_{\mathrm{TM}} = 18\,h_\alpha = 72\,\kappa a_0 \approx 26{,}94\text{ \AA}, \qquad
 h_\beta = \left(\mathrm{mod\_bits}(3) + \frac{1}{d}\right)\kappa a_0 = \frac{28}{3}\,\kappa a_0 \approx 3{,}492\text{ \AA}.
 $$
+
+## Открытый шаг (причина статуса `draft`)
+
+Линейная оценка $O(L)$ по $3$ дискретным слотам $K_4$ строга на решёточном графе, однако рациональные множители $18/5$, $4$ и $28/3$ перед $r_{\mathrm{cov}}(\mathrm{H})$ для $\alpha$-спирали и $\beta$-листа требуют прямого вывода из минимизации билинейной энергии связи по углам Рамачандрана пептидного звена $\mathrm{C_\alpha\text{--}C\text{--}N}$.

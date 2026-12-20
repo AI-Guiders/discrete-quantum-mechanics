@@ -1,7 +1,7 @@
 # Квант водородной связи и фазовая диаграмма воды
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `176/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `176/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -27,6 +27,11 @@ T_{\mathrm{melt}} = \frac{T_{\mathrm{HB}}}{9}, \qquad
 T_{\mathrm{boil}} = \frac{4}{27}\,T_{\mathrm{HB}}, \qquad
 T_{\mathrm{crit}} = \frac{8}{31}\,T_{\mathrm{HB}}.
 $$
+
+
+## Открытый шаг (причина статуса `draft`)
+
+Точка кипения воды ($373{,}15\text{ К}$) зависит от внешнего давления ($P = 1\text{ атм}$ не является фундаментальной константой носителя), а рациональные множители $1/9$, $4/27$ и $8/31$ перед $T_{\mathrm{HB}} = E_{\mathrm{HB}}/k_{\mathrm{B}}$ пока не выведены из статсуммы тетраэдрической сетки водородных связей $\mathrm{H_2O}$ и уравнения сосуществования фаз Клапейрона–Клаузиуса.
 
 ## Proof (`Empirical`): [Эмпирическая сверка фазовых точек воды с NIST / IAPWS](../proofs/nist-water-phase-diagram-empirical.md)
 

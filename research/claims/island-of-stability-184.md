@@ -2,11 +2,11 @@
 type: Claim
 title: "Остров стабильности N_island = 184 из двухсферного уранового переноса"
 description: "В ядре U-238 число протонов равно S_3(3) = 92, а число нейтронов равно сумме первых трёх сфер 146; сброс внутренних сфер при слиянии оставляет N_island = 2 * S_3(3) = 184."
-status: stable
-tags: [claim, theorem, chemistry, nuclear-physics, island-of-stability, dqm]
+status: draft
+tags: [claim, prediction, chemistry, nuclear-physics, island-of-stability, dqm]
 domain: chemistry
 sort: M
-osn_kind: Theorem
+osn_kind: Prediction
 depends_on:
   - claims/nuclear-magic-numbers.md
   - definitions/fcc-lattice.md
@@ -21,3 +21,7 @@ generated:
 $$
 N_{\mathrm{island}} = 2\,N(^{238}\mathrm{U}) - 2\,(S_1 + S_2) = 2\,S_3(3) = 184.
 $$
+
+## Открытый шаг (причина статуса `draft`)
+
+Само магическое число $N = 184 = \mathrm{nuclearMagicHighOp}(3, 8)$ выведено в операторе ядерных оболочек, однако двухсферный канал передачи нуклонов в реакции $^{238}\mathrm{U} + {}^{238}\mathrm{U}$ и экспериментальный синтез изотопов с $N = 184$ остаются проверяемым ядерно-физическим предсказанием (требуется расчёт кулоновского барьера и ширины квазиделения).

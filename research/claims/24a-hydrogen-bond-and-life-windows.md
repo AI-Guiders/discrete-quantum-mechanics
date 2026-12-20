@@ -2,11 +2,11 @@
 type: Claim
 title: "Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)"
 description: "Делитель водородной связи N_HB = K_P - mu_vac = 63 задаёт три планетарных фотонных окна в отношении 7 : 2 : 1 (441, 126, 63) и оптическое окно фотосинтеза [126/13, 63/4]."
-status: stable
-tags: [claim, theorem, biology, hydrogen-bond, life-windows, photosynthesis, dqm]
+status: draft
+tags: [claim, hypothesis, biology, hydrogen-bond, life-windows, photosynthesis, dqm]
 domain: biology
 sort: M->T
-osn_kind: Theorem
+osn_kind: Hypothesis
 depends_on:
   - claims/04b-vacuum-quantum-mu-vac.md
   - claims/11a-a7-density-ceiling.md
@@ -17,11 +17,7 @@ generated:
   at: "2026-12-20T17:45:00Z"
 ---
 
-# Делитель водородной связи $N_{\mathrm{HB}} = 63$ и три окна жизни ($7 : 2 : 1$)
-
-## Утверждение
-
-1. Делитель водородной связи равен разности потолка амплитуды $K_P = 64$ ([11a](11a-a7-density-ceiling.md)) и вакуумного пола $\mu_{\mathrm{vac}} = 1$ ([04b](04b-vacuum-quantum-mu-vac.md)):
+1. Делитель водородной связи задаётся разностью потолка амплитуды $K_P = 64$ ([11a](11a-a7-density-ceiling.md)) и вакуумного пола $\mu_{\mathrm{vac}} = 1$ ([04b](04b-vacuum-quantum-mu-vac.md)):
 
     $$
     N_{\mathrm{HB}} = K_P - \mu_{\mathrm{vac}} = 63 = (2^3 - 1)\cdot d^2 = 7 \cdot 9.
@@ -34,3 +30,7 @@ generated:
     $$
 
     а оптическое окно земного фотосинтеза ($m_{\mathrm{env}} = 0$, от $|\triangle| = 8$ до $N_\varphi = 13$ квантов) лежит в диапазоне $\bigl[\frac{126}{13},\, \frac{63}{4}\bigr]$ (пики $\approx 441{,}61\text{ нм}$ и $717{,}62\text{ нм}$ при ридберговском масштабе $2\pi a_0 \alpha_{\mathrm{fs}}^{-1} \approx 45{,}563\text{ нм}$).
+
+## Открытый шаг (причина статуса `draft`)
+
+Требуется вывести энергию водородной связи $E_{\mathrm{HB}} = \mathrm{BE}_{\mathrm{H}} / 63$ напрямую из двухцентрового димерного потенциала $\mathrm{O\text{--}H\cdots O}$ на решётке $O_2(3)$ (без постулирования делителя $K_P - \mu_{\mathrm{vac}} = 63$) и получить полосы поглощения хлорофилла из спектра $\pi$-сопряжённого тетрапиррольного кольца.

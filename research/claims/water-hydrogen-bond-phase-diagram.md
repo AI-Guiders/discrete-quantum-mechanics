@@ -2,11 +2,11 @@
 type: Claim
 title: "Квант водородной связи и фазовая диаграмма воды"
 description: "Из кванта водородной связи E_HB = BE_H / 63 выводятся энтальпии испарения и плавления воды и её три критические температуры (плавление, кипение, критическая точка)."
-status: stable
-tags: [claim, theorem, chemistry, water, hydrogen-bond, phase-diagram, dqm]
+status: draft
+tags: [claim, hypothesis, chemistry, water, hydrogen-bond, phase-diagram, dqm]
 domain: chemistry
 sort: M->T
-osn_kind: Theorem
+osn_kind: Hypothesis
 formula_id: "g06-003"
 depends_on:
   - claims/24a-hydrogen-bond-and-life-windows.md
@@ -32,3 +32,7 @@ T_{\mathrm{melt}} = \frac{T_{\mathrm{HB}}}{9}, \qquad
 T_{\mathrm{boil}} = \frac{4}{27}\,T_{\mathrm{HB}}, \qquad
 T_{\mathrm{crit}} = \frac{8}{31}\,T_{\mathrm{HB}}.
 $$
+
+## Открытый шаг (причина статуса `draft`)
+
+Точка кипения воды ($373{,}15\text{ К}$) зависит от внешнего давления ($P = 1\text{ атм}$ не является фундаментальной константой носителя), а рациональные множители $1/9$, $4/27$ и $8/31$ перед $T_{\mathrm{HB}} = E_{\mathrm{HB}}/k_{\mathrm{B}}$ пока не выведены из статсуммы тетраэдрической сетки водородных связей $\mathrm{H_2O}$ и уравнения сосуществования фаз Клапейрона–Клаузиуса.

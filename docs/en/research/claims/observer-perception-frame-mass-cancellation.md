@@ -1,7 +1,7 @@
 # Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `135/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **DAG order:** `135/183` · **Language:** `ru-RU`
     - **Wikidata / References:** [flicker fusion threshold (`Q186129`)](https://www.wikidata.org/wiki/Q186129)
 
 ## Prerequisites
@@ -17,6 +17,11 @@ $$
 \tau_{\mathrm{frame}} := I_{\max}\,\Delta t_{\mathrm{sys}} = B_V\,\frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}\,\frac{\Delta x_{\mathrm{sys}}}{c_0} = B_V\,\kappa\,\frac{R_{\mathrm{eff}}}{c}, \qquad
 \frac{f_{\mathrm{CFF}}^{(1)}}{f_{\mathrm{CFF}}^{(2)}} = \frac{\tau_{\mathrm{frame}}^{(2)}}{\tau_{\mathrm{frame}}^{(1)}} \approx \frac{R_{\mathrm{eff}}^{(2)}}{R_{\mathrm{eff}}^{(1)}}.
 $$
+
+
+## Открытый шаг (причина статуса `draft`)
+
+Тождественное сокращение массы $M$ в $\tau_{\mathrm{frame}} = B_V \kappa R_{\mathrm{eff}} / c$ даёт световое время пробега масштаба пикосекунд, тогда как физиологическая длительность кадра ($4\text{–}15\text{ мс}$) определяется скоростью ионно-синаптической волны синхронизации $v_{\mathrm{syn}} \ll c$ в нервной ткани: требуется вывести коэффициент замедления $c / v_{\mathrm{syn}}$ из импеданса мембранно-синаптической сети и проверить инвариантность $v_{\mathrm{syn}}$ между таксонами.
 
 ## Proof (`Benchmark`): [CE-O-01: межвидовая сверка частоты слияния мельканий человека и Drosophila melanogaster](../proofs/observer-perception-frame-mass-cancellation-benchmark.md)
 

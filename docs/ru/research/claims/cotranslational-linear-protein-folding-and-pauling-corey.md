@@ -1,7 +1,7 @@
 # Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `103/183` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Порядок в DAG:** `103/183` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [фолдинг белка (`Q847556`)](https://www.wikidata.org/wiki/Q847556)
 
 ## Предпосылки
@@ -32,6 +32,11 @@ P_\alpha = n_\alpha\,h_\alpha = \frac{72}{5}\,\kappa a_0 \approx 5{,}388\text{ \
 L_{\mathrm{TM}} = 18\,h_\alpha = 72\,\kappa a_0 \approx 26{,}94\text{ \AA}, \qquad
 h_\beta = \left(\mathrm{mod\_bits}(3) + \frac{1}{d}\right)\kappa a_0 = \frac{28}{3}\,\kappa a_0 \approx 3{,}492\text{ \AA}.
 $$
+
+
+## Открытый шаг (причина статуса `draft`)
+
+Линейная оценка $O(L)$ по $3$ дискретным слотам $K_4$ строга на решёточном графе, однако рациональные множители $18/5$, $4$ и $28/3$ перед $r_{\mathrm{cov}}(\mathrm{H})$ для $\alpha$-спирали и $\beta$-листа требуют прямого вывода из минимизации билинейной энергии связи по углам Рамачандрана пептидного звена $\mathrm{C_\alpha\text{--}C\text{--}N}$.
 
 ## Доказательство (`Benchmark`): [Сверка параметров alpha-спирали и beta-листа с кристаллографическими эталонами Полинга–Кори](../proofs/cotranslational-linear-protein-folding-and-pauling-corey-benchmark.md)
 

@@ -1,7 +1,7 @@
 # Остров стабильности N_island = 184 из двухсферного уранового переноса
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `132/183` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Prediction`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `134/183` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -15,6 +15,11 @@ $$
 N_{\mathrm{island}} = 2\,N(^{238}\mathrm{U}) - 2\,(S_1 + S_2) = 2\,S_3(3) = 184.
 $$
 
+
+## Открытый шаг (причина статуса `draft`)
+
+Само магическое число $N = 184 = \mathrm{nuclearMagicHighOp}(3, 8)$ выведено в операторе ядерных оболочек, однако двухсферный канал передачи нуклонов в реакции $^{238}\mathrm{U} + {}^{238}\mathrm{U}$ и экспериментальный синтез изотопов с $N = 184$ остаются проверяемым ядерно-физическим предсказанием (требуется расчёт кулоновского барьера и ширины квазиделения).
+
 ## Proof (`Machine`): [Формальная верификация острова стабильности N_island = 184 в Lean 4](../proofs/island-of-stability-184-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean) · `superheavy_synthesis_recipes_and_uranium_shell_transfer_to_island_184`
@@ -27,7 +32,6 @@ $$
 
 ## Dependents
 
-- [Несингулярное паулиевское ядро чёрной дыры и фактор сжатия 833](nonsingular-pauli-black-hole-core.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

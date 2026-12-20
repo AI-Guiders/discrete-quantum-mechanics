@@ -3,10 +3,10 @@ type: Claim
 title: "Дифференциация железного ядра и силикатной мантии планет"
 description: "Заряды ядра (Fe = 2 N_phi = 26, Ni = 28) и силикатно-алюминиевой мантии удовлетворяют точному тождеству Z(Mg) + Z(Si) = 2 Z(Al) = Z(Fe) = 26."
 status: draft
-tags: [claim, theorem, cosmology, planetogenesis, mantle, iron-core, dqm]
+tags: [claim, hypothesis, cosmology, planetogenesis, mantle, iron-core, dqm]
 domain: cosmology
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - claims/17a-c13-clique-atlas-k4-k5.md
 language: ru-RU

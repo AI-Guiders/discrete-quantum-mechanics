@@ -3,10 +3,10 @@ type: Claim
 title: "Зарядовые инварианты планетарных льдов"
 description: "Суммарные атомные заряды сверхкритических льдов ледяных гигантов (CH_4, NH_3, H_2O) равны Ne = 10, а криогенных льдов (N_2, CO) равны Si = 14."
 status: draft
-tags: [claim, theorem, cosmology, planetogenesis, ices, dqm]
+tags: [claim, hypothesis, cosmology, planetogenesis, ices, dqm]
 domain: cosmology
-sort: M
-osn_kind: Theorem
+sort: M->T
+osn_kind: Hypothesis
 depends_on:
   - definitions/cuboctahedron-o2-3.md
 language: ru-RU
