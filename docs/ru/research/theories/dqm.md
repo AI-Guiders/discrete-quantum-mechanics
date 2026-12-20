@@ -73,6 +73,11 @@
 - [21c. Закон сохранения момента импульса](../claims/21c-conservation-of-angular-momentum.md)
 - [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](../claims/21d-discrete-noether-theorem.md)
 - [21e. Второе и третье начала термодинамики при обратимой микродинамике](../claims/21e-second-and-third-laws-of-thermodynamics.md)
+- [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](../claims/22a-periodic-shells-and-noble-gases.md)
+- [22b. Ядерные магические оболочки и остров стабильности N = 184](../claims/22b-nuclear-magic-shells-and-island-184.md)
+- [22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../claims/22c-gold-197-bezout-lock.md)
+- [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](../claims/22d-chemical-bond-saddle-128-and-hess-law.md)
+- [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](../claims/22e-coherent-barrier-collapse-139.md)
 - [Окно ветвления сплайсинга интронов 12..42](../claims/splicing-branch-window-12-42.md)
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](../claims/z4-rumer-synonymy-14-of-16.md)
 

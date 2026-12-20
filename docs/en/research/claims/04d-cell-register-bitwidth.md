@@ -29,6 +29,7 @@ $$
 ## Следствия (где используется)
 
 - [04a. Следствие: мощность фазового кольца N_ring = 512 (Z_512)](04a-z512-phase-ring.md)
+- [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 ---

@@ -40,4 +40,4 @@
 
 ---
 
-← [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →
+← [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md) | [22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)](22a-periodic-shells-and-noble-gases.md) →

@@ -75,6 +75,11 @@ depends_on:
   - claims/21c-conservation-of-angular-momentum.md
   - claims/21d-discrete-noether-theorem.md
   - claims/21e-second-and-third-laws-of-thermodynamics.md
+  - claims/22a-periodic-shells-and-noble-gases.md
+  - claims/22b-nuclear-magic-shells-and-island-184.md
+  - claims/22c-gold-197-bezout-lock.md
+  - claims/22d-chemical-bond-saddle-128-and-hess-law.md
+  - claims/22e-coherent-barrier-collapse-139.md
   - claims/splicing-branch-window-12-42.md
   - claims/z4-rumer-synonymy-14-of-16.md
 language: ru-RU
