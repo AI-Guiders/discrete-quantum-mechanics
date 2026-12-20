@@ -34,4 +34,4 @@ generated:
     \alpha_s(v) = \frac{d \cdot d_{\mathrm{in}}(\square)}{|\triangle|}\,r = \frac{3}{2}\,r = \frac{3}{8\pi} \approx 0{,}119366,
     $$
 
-    что с поправкой на шов кластера $(|\triangle|\,N_\varphi)^{-1} = 1/104$ на полюсе $M_Z$ даёт $\alpha_s(M_Z) \approx 0{,}11788$.
+    что с поправкой на шов кластера $(|\triangle|\,N_\varphi)^{-1} = 1/104$ на полюсе $M_Z$ даёт $\alpha_s(M_Z) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218$.

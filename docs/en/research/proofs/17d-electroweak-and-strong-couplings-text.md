@@ -6,5 +6,20 @@
     - **Вид доказательства:** `Text`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
-1. В кластере $\mathcal{C}_{13}$ из $N_\varphi = 13$ узлов ровно $d = 3$ задают независимые пространственные оси (древесное отношение $3/13$), а однотактовая спинорная поправка $\kappa^2\alpha_{\mathrm{fs}}/|\triangle| = \alpha_{\mathrm{fs}}/16$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md)) выводит значение на $\sin^2\theta_W(M_Z) \approx 0{,}231225$ (PDG: $0{,}23122(4)$).
-2. Между $d = 3$ плоскостями барионной клики $K_3$ отношение вершин квадратной грани к треугольным граням равно $d_{\mathrm{in}}(\square)/|\triangle| = 4/8 = 1/2$, а умножение на фазовый вычет такта $r = 1/(4\pi)$ даёт $\alpha_s(v) = \frac{3}{8\pi}$ и $\alpha_s(M_Z) \approx 0{,}11788$ (PDG: $0{,}1179(9)$).
+1. **Электрослабый угол Вайнберга $\sin^2\theta_W(M_Z)$:** в $13$-узловом ядре $\mathcal{C}_{13}$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md)) ровно $d = 3$ из $N_\varphi = 13$ узлов задают независимые пространственные оси, что фиксирует древесное отношение $\sin^2\theta_W^{(0)} = 3/13 \approx 0{,}230769$. Учёт однотактовой спинорной поправки через $\kappa^2 = 1/2$, $|\triangle| = 8$ и $\alpha_{\mathrm{fs}} \approx 1/137{,}035999$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md)) даёт:
+
+    $$
+    \sin^2\theta_W(M_Z) = \frac{3}{13} + \frac{\kappa^2\,\alpha_{\mathrm{fs}}}{|\triangle|} = \frac{3}{13} + \frac{\alpha_{\mathrm{fs}}}{16} \approx 0{,}230769 + 0{,}000456 = 0{,}231225 \quad (\text{PDG: } 0{,}23122(4)).
+    $$
+
+2. **Константа сильной связи $\alpha_s(v)$ и $\alpha_s(M_Z)$:** в барионной клике $K_3$ отношение вершин квадратной грани к числу треугольных граней равно $d_{\mathrm{in}}(\square) / |\triangle| = 4/8 = 1/2$, а умножение на $d = 3$ и фазовый вычет такта $r = 1/(4\pi)$ даёт на шкале $v$:
+
+    $$
+    \alpha_s(v) = \frac{d \cdot d_{\mathrm{in}}(\square)}{|\triangle|}\,r = \frac{3}{2}\cdot\frac{1}{4\pi} = \frac{3}{8\pi} \approx 0{,}119366.
+    $$
+
+    Учёт поправки на шов кластера $(|\triangle|\,N_\varphi)^{-1} = 1/104$ на полюсе $M_Z$ даёт:
+
+    $$
+    \alpha_s(M_Z) = \frac{3}{8\pi}\left(1 - \frac{1}{|\triangle|\,N_\varphi}\right) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218 \quad (\text{PDG: } 0{,}1179(9)).
+    $$
