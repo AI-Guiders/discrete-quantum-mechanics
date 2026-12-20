@@ -29,6 +29,10 @@ $$
 
 В единицах $e/d = e/3$ верхний кварк несёт заряд $+(c_0/c)^2 = +2$, а нижний $-\mu_{\mathrm{vac}} = -1$. Суммирование по трём вершинам клики $K_3$ даёт $2+2-1 = 3$ ($+1e$ для протона $uud$), $2-1-1 = 0$ (нейтрон $udd$), $2+2+2 = 6$ ($+2e$ для $\Delta^{++}$) и $-1-1-1 = -3$ ($-1e$ для $\Delta^-$).
 
+## Dependents
+
+- [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
+
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

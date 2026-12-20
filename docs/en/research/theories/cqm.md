@@ -21,6 +21,7 @@
 
 - [Метод функционала плотности (DFT Кон–Шэма)](kohn-sham-dft.md)
 - [Теория возмущений (квантовая механика)](perturbation-theory.md)
+- [Квантовая теория поля и Стандартная модель (КТП / QFT)](quantum-field-theory.md)
 
 *[CQM]: Continuous Quantum Mechanics
 *[DFT]: Density Functional Theory

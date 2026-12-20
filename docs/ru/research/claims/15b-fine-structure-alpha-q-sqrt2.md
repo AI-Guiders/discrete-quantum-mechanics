@@ -71,6 +71,7 @@ $$
 - [Поузловое экранирование Z_eff и первые потенциалы ионизации первых двух периодов](node-screening-zeff-and-ionization.md)
 - [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](../diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)

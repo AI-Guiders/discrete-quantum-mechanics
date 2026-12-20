@@ -64,6 +64,7 @@
 - [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
 
 *[DAG]: Directed Acyclic Graph
 *[DQM]: Discrete Quantum Mechanics

@@ -7737,5 +7737,27 @@
     "bre_id": "spetsial-naia-teoriia-otnositel-nosti-41c9ce",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "квантовая теория поля": {
+    "query": "квантовая теория поля",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q54505",
+    "label_ru": "квантовая теория поля",
+    "label_en": "quantum field theory",
+    "aliases_ru": [
+      "Учим/Квантовая Теория Поля"
+    ],
+    "aliases_en": [
+      "QFT",
+      "Quantum field theoretical"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "quantum field theory",
+    "bre_id": "kvantovaia-teoriia-polia-b74143",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

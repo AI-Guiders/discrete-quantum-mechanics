@@ -13,6 +13,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Гидродинамика (уравнения Навье–Стокса и Эйлера)](theories/hydrodynamics-navier-stokes.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](theories/kohn-sham-dft.md)
 - [Теория возмущений (квантовая механика)](theories/perturbation-theory.md)
+- [Квантовая теория поля и Стандартная модель (КТП / QFT)](theories/quantum-field-theory.md)
 - [Специальная теория относительности (СТО)](theories/special-relativity.md)
 
 ## Claim Graph (topological order, 166 claims)

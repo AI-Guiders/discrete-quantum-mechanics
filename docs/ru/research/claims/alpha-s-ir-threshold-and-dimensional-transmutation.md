@@ -35,6 +35,10 @@ $$
 1.  На двухвитковом спинорном периоде $2 N_{\mathrm{ring}}(3) = 1024$ три пространственные оси переноса с порогом дискретности $\Delta\varphi_{\mathrm{disc}} = 41$ ([11c](../claims/11c-a8-heisenberg-deadband-41.md "")) задают инфракрасную константу $\alpha_s^{(\mathrm{IR})} = \frac{3 \cdot 41}{1024} = \frac{123}{1024}$.
 2.  Так как обрезание решётки $\Delta E_{\mathrm{cut}} = \Delta\varphi_{\mathrm{disc}}/\Delta t$ при $dh \to 0$ расходится без бегущей связи $g_{\mathrm{eff}}(N)$, конечный макроскопический масштаб $\Lambda_{\mathrm{phys}} > 0$ при огрублении $\mathcal{B}_N$ возникает только через логарифмический бег $\beta(g)$ по размеру окна $N$.
 
+## Следствия
+
+- [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
+
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
