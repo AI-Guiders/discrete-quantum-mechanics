@@ -5,7 +5,6 @@ description: "Единая сущность устойчивого тополо�
 status: stable
 tags: [entity, vortex, topological-defect, dqm]
 domain: electrodynamics
-sort: M|T
 osn_kind: Entity
 kind: Object
 wikidata: "Q732722"

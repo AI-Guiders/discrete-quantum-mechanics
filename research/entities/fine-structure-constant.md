@@ -5,7 +5,6 @@ description: "Единая безразмерная константа элек�
 status: stable
 tags: [entity, fine-structure-constant, alpha, electromagnetism, dqm]
 domain: electrodynamics
-sort: M|T
 osn_kind: Entity
 kind: Constant
 wikidata: "Q5997"

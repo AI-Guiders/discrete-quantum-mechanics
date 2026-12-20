@@ -5,7 +5,6 @@ description: "Единая сущность истории положения и
 status: stable
 tags: [entity, world-line, trajectory, dqm]
 domain: quantum-dynamics
-sort: M|T
 osn_kind: Entity
 kind: Object
 wikidata: "Q856292"

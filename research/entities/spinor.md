@@ -5,7 +5,6 @@ description: "Единая сущность элемента двузначно�
 status: stable
 tags: [entity, spinor, su2, dqm]
 domain: quantum-dynamics
-sort: M|T
 osn_kind: Entity
 kind: Field
 wikidata: "Q604907"

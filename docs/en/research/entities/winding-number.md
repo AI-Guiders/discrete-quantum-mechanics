@@ -1,7 +1,7 @@
 # Число намотки
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Entity` (`Invariant`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Type:** `Entity` (`Invariant`) · **Domain:** `electrodynamics` · **Status:** `stable` · **Language:** `ru-RU`
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Representation in sort M:** [Число намотки (сорт M)](../definitions/winding-number-m.md)
     - **Representation in sort T:** [Число намотки (сорт T)](../definitions/winding-number-t.md)

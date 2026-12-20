@@ -5,7 +5,6 @@ description: "Единая сущность предельной скорост�
 status: stable
 tags: [entity, speed-of-light, causality, two-speeds, dqm]
 domain: quantum-dynamics
-sort: M|T
 osn_kind: Entity
 kind: Constant
 wikidata: "Q2111"

@@ -1,7 +1,7 @@
 # Постоянная тонкой структуры α_fs
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Entity` (`Constant`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
+    - **Type:** `Entity` (`Constant`) · **Domain:** `electrodynamics` · **Status:** `stable` · **Language:** `ru-RU`
     - **Files:** [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · [`book/sources/chapters/07-alpha.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/07-alpha.tex)
     - **Representation in sort M:** [Постоянная тонкой структуры α_fs (сорт M)](../definitions/fine-structure-constant-m.md)
     - **Representation in sort T:** [Постоянная тонкой структуры α_fs (сорт T)](../definitions/fine-structure-constant-t.md)

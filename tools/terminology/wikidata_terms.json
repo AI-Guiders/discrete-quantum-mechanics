@@ -7329,5 +7329,124 @@
     "bre_id": "",
     "qudt_dimension": "",
     "did_you_mean": []
+  },
+  "константа взаимодействия": {
+    "query": "константа взаимодействия",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q1193095",
+    "label_ru": "константа взаимодействия",
+    "label_en": "coupling constant",
+    "aliases_ru": [],
+    "aliases_en": [],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "coupling constant",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "уравнение Дирака": {
+    "query": "уравнение Дирака",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q272621",
+    "label_ru": "уравнение Дирака",
+    "label_en": "Dirac equation",
+    "aliases_ru": [
+      "Дирака уравнение"
+    ],
+    "aliases_en": [],
+    "mathworld_id": "DiracEquation",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "Dirac equation",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "угол Вайнберга": {
+    "query": "угол Вайнберга",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q452412",
+    "label_ru": "угол Вайнберга",
+    "label_en": "Weinberg angle",
+    "aliases_ru": [],
+    "aliases_en": [
+      "weak mixing angle"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "уравнения Максвелла": {
+    "query": "уравнения Максвелла",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q51501",
+    "label_ru": "уравнения Максвелла",
+    "label_en": "Maxwell's equations",
+    "aliases_ru": [],
+    "aliases_en": [
+      "Maxwell equations",
+      "Maxwell's laws"
+    ],
+    "mathworld_id": "MaxwellsEquations",
+    "eom_id": "Maxwell_equations",
+    "proofwiki_id": "Maxwell's_Equations",
+    "nlab_id": "Maxwell's equations",
+    "bre_id": "uravneniia-maksvella-b11784",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "космологическая постоянная": {
+    "query": "космологическая постоянная",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q59151",
+    "label_ru": "космологическая постоянная",
+    "label_en": "cosmological constant",
+    "aliases_ru": [
+      "космологический член",
+      "лямбда-член",
+      "космологическая константа"
+    ],
+    "aliases_en": [
+      "Einstein's cosmological constant"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "kosmologicheskaia-postoiannaia-2322e9",
+    "qudt_dimension": "",
+    "did_you_mean": []
+  },
+  "барионная асимметрия Вселенной": {
+    "query": "барионная асимметрия Вселенной",
+    "ok": true,
+    "source": "wikidata",
+    "qid": "Q809677",
+    "label_ru": "барионная асимметрия Вселенной",
+    "label_en": "baryon asymmetry",
+    "aliases_ru": [
+      "барионная асимметрия"
+    ],
+    "aliases_en": [
+      "matter-antimatter asymmetry (baryonic)"
+    ],
+    "mathworld_id": "",
+    "eom_id": "",
+    "proofwiki_id": "",
+    "nlab_id": "",
+    "bre_id": "barionnaia-asimmetriia-vselennoi-a3fd19",
+    "qudt_dimension": "",
+    "did_you_mean": []
   }
 }

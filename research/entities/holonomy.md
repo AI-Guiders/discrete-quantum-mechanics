@@ -5,7 +5,6 @@ description: "Единая сущность калибровочно-инвар�
 status: stable
 tags: [entity, holonomy, flux, dqm]
 domain: electrodynamics
-sort: M|T
 osn_kind: Entity
 kind: Field
 wikidata: "Q907926"

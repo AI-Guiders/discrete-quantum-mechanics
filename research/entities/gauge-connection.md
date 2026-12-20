@@ -5,7 +5,6 @@ description: "Единая сущность объекта параллельн�
 status: stable
 tags: [entity, gauge-connection, vector-potential, dqm]
 domain: electrodynamics
-sort: M|T
 osn_kind: Entity
 kind: Field
 wikidata: "Q521126"

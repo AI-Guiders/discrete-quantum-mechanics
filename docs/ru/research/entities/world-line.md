@@ -1,7 +1,7 @@
 # Мировая линия
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Entity` (`Object`) · **Домен:** `quantum-dynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Entity` (`Object`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файлы:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Представление в сорте M:** [Мировая линия (сорт M)](../definitions/world-line-m.md)
     - **Представление в сорте T:** [Мировая линия (сорт T)](../definitions/world-line-t.md)

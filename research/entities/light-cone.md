@@ -5,7 +5,6 @@ description: "Единая физико-геометрическая сущно�
 status: stable
 tags: [entity, light-cone, causality, dqm]
 domain: quantum-dynamics
-sort: M|T
 osn_kind: Entity
 kind: Object
 wikidata: "Q1137903"

@@ -1,7 +1,7 @@
 # Спинор
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Entity` (`Field`) · **Домен:** `quantum-dynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Entity` (`Field`) · **Домен:** `quantum-dynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Представление в сорте M:** [Спинор (сорт M)](../definitions/spinor-m.md)
     - **Представление в сорте T:** [Спинор (сорт T)](../definitions/spinor-t.md)

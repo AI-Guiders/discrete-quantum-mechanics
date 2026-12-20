@@ -5,7 +5,6 @@ description: "Фундаментальное уравнение эволюции
 status: stable
 tags: [entity, equation, schrodinger, quantum-dynamics, dqm]
 domain: quantum-dynamics
-sort: M|T
 osn_kind: Entity
 kind: Equation
 wikidata: "Q165498"
