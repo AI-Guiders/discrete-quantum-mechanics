@@ -21,7 +21,6 @@ $$
 |C(A)| + |S(A)| = 128.
 $$
 
-
 ## Доказательство (`Machine`): [Верификация l_1-тождества грани в Lean 4 (FaceAlgebra.lean)](../proofs/04c-square-face-l1-identity-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_int`
@@ -38,7 +37,6 @@ $$
 4. **$a \in (-256, -128]$:** $C(a) = 128 + a \le 0$ ($|C| = -a - 128$). При $a = -128$ имеем $\mathrm{wrap}_{512}(-256) = 256 \implies S(-128) = -128$ ($0 + 128 = 128$). При $a < -128$ имеем $a - 128 \in (-384, -256) \implies \mathrm{wrap}_{512}(a - 128) = a + 384 \in (128, 256) \implies S(a) = 128 - (a + 384) = -256 - a < 0$ ($|S| = 256 + a$), откуда $|C(a)| + |S(a)| = (-a - 128) + (256 + a) = 128$.
 
 Во всех случаях $|C(A)| + |S(A)| = 128$.
-
 
 ## Следствия (где используется)
 

@@ -16,7 +16,6 @@
 
 Двухтактовая рекурсия $(q, p) \mapsto (\alpha q + \beta p + \Phi, q)$ на $\mathbb{Z}_{512}^2$ обратима и сохраняет фазовый объём тогда и только тогда, когда $(\alpha, \beta) = (2, -1)$ ($A_{13}$).
 
-
 ## Доказательство (`Machine`): [Машинное доказательство единственности шага Верле A13 в Lean 4](../proofs/10-symplectic-verlet-a13-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `verlet_coefficients_uniqueness_from_a13, a13_verlet_from_clock_shift_and_unit_symplectic_det`
@@ -38,7 +37,6 @@ $$
 $$
 q' \equiv 2q - p + \Phi \pmod{512}, \qquad p \equiv 2p' - q' + \Phi \pmod{512}.
 $$
-
 
 ## Следствия (где используется)
 

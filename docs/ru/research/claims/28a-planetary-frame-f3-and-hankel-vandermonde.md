@@ -22,7 +22,6 @@ $$
 -\det\mathcal{H}_3 \equiv \widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство репера F_3 и матрицы Ганкеля в Lean 4](../proofs/28a-planetary-frame-f3-and-hankel-vandermonde-lean4.md)
 
 *Lean 4:* [`lean/Constructive/AbcPlanetaryWronskian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean) · `thm8_unified_3x3_pillai_abc_skeletal_matrix_and_radical_floor_embedding`
@@ -36,7 +35,6 @@ $$
 $$
 \det\mathcal{H}_3 = \det(V^{\mathsf{T}} D V) = (\det D)(\det V)^2 = -\widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2.
 $$
-
 
 ## Следствия (где используется)
 

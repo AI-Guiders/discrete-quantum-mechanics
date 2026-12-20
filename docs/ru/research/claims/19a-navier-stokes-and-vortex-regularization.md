@@ -24,7 +24,6 @@
     поэтому при $\chi \to 0$ ведущим описанием в сорте $\mathcal{T}$ становятся классические уравнения гидродинамики Эйлера / Навье–Стокса.
 2. **Снятие вихревой сингулярности:** при сжатии трёхмерного вихревого шнура к шагу решётки ($\lambda_\perp \to \Delta x$, $\chi \to 1$) асимптотика $\chi \ll 1$ нарушается, и вихрь стабилизируется на радиусе $R_{\min} \ge \Delta x$ в виде квантованной вихревой нити с целым числом намотки $n \in \mathbb{Z}$ без ухода скорости в бесконечность.
 
-
 ## Доказательство (`Text`): [Вывод предела Навье–Стокса и снятия вихревой сингулярности](../proofs/19a-navier-stokes-and-vortex-regularization-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
@@ -36,7 +35,6 @@
     - каузальный предел скорости $|v| \le c_0 = \Delta x / \Delta t$ ([08a](../claims/08a-a1-causality.md));
     - потолок плотности $\rho_q \le 4096$ ([11a](../claims/11a-a7-density-ceiling.md)).
     В результате вихревой шнур стабилизируется на радиусе $R_{\min} \ge \Delta x$ с целым числом намотки $n \in \mathbb{Z}$.
-
 
 ## Следствия (где используется)
 

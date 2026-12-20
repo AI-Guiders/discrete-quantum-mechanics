@@ -26,7 +26,6 @@
     \frac{\mathrm{d}}{\mathrm{d}t}\int_V \bigl(\mathbf{r} \times \boldsymbol{\pi} + \mathbf{s}\bigr)\,\mathrm{d}^3 x = \mathbf{0}.
     $$
 
-
 ## Доказательство (`Text`): [Вывод закона сохранения момента импульса из изотропии O_2(3)](../proofs/21c-conservation-of-angular-momentum-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
@@ -50,7 +49,6 @@ $$
 $$
 
 поскольку свёртка антисимметричного $\varepsilon_{ijk}$ с симметричным $\sigma_{jk}$ тождественно равна нулю. С учётом спиновой плотности $\mathbf{s}$ полный момент $\mathbf{J}$ сохраняется.
-
 
 ## Следствия (где используется)
 

@@ -12,7 +12,6 @@
 
 Полярная плотность состояния в ячейке ограничена сверху потолком четверть-диска $\rho_q \le K_P^2 = 4096$ ($A_7$).
 
-
 ## Доказательство (`Machine`): [Машинное доказательство A7 в Lean 4 (PolarVerletParabola.lean)](../proofs/11a-a7-density-ceiling-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a7_quarter_disk_step_invariant`
@@ -32,7 +31,6 @@ $$
 $$
 \rho_q = \mu_0^2 + \mu_1^2 \le K_P^2 = 64^2 = 4096.
 $$
-
 
 ## Следствия (где используется)
 

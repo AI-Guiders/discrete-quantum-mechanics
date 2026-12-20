@@ -22,7 +22,6 @@
     10k^2 + 2 \ne 147 \qquad \forall\,k \in \mathbb{N}.
     $$
 
-
 ## Доказательство (`Machine`): [Формальная верификация шара B_3 = 147 и морфогенеза в Lean 4](../proofs/24c-chromatin-nucleosome-147-and-capsids-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean) · `closed_form_organism_genesis_in_environment_operator`
@@ -44,7 +43,6 @@ $$
 $$
 
 Следовательно, ни при каком $k \in \mathbb{N}$ оболочка вирусного капсида Каспара–Клуга не совпадает с $147$.
-
 
 ## Следствия (где используется)
 

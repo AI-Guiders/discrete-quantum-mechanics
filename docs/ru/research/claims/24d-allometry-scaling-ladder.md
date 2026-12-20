@@ -18,7 +18,6 @@ $$
 \beta_{\mathrm{met}}(5) = \frac{4}{5}\ (\text{высоконагруженный}).
 $$
 
-
 ## Доказательство (`Machine`): [Формальная верификация аллометрической лестницы (k-1)/k в Lean 4](../proofs/24d-allometry-scaling-ladder-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean) · `generative_biometal_discovery_and_multi_regime_allometry_operator`
@@ -36,7 +35,6 @@ $$
 \frac{4 - 1}{4} = \frac{3}{4}, \qquad
 \frac{5 - 1}{5} = \frac{4}{5}.
 $$
-
 
 ## Следствия (где используется)
 

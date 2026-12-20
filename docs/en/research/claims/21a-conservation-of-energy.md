@@ -26,7 +26,6 @@
     \partial_t \mathcal{E} + \nabla \cdot \mathbf{S} = 0.
     $$
 
-
 ## Доказательство (`Text`): [Вывод закона сохранения энергии из шага Верле и квантовой лестницы](../proofs/21a-conservation-of-energy-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
@@ -50,7 +49,6 @@ $$
 $$
 \partial_t \mathcal{E} + \nabla \cdot \mathbf{S} = 0.
 $$
-
 
 ## Следствия (где используется)
 

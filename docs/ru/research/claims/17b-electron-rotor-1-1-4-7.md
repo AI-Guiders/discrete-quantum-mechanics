@@ -17,7 +17,6 @@ $$
 N_\varphi = 1_{\mathrm{core}} + d_{\mathrm{in}}(V) + d_{\mathrm{same}}(V) + d_{\mathrm{out}}(V) = 1 + 1 + 4 + 7 = 13.
 $$
 
-
 ## Доказательство (`Machine`): [Машинное доказательство разбиения 1 + 1 + 4 + 7 = 13 (ParticleSpectrum.lean)](../proofs/17b-electron-rotor-1-1-4-7-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `c13_electron_rotor_partition_1_1_4_7`
@@ -31,7 +30,6 @@ $$
     - $d_{\mathrm{same}}(V) = 4$ ($\langle u, v_0 \rangle = 1$, $\|u - v_0\|_2^2 = 2$): четыре соседа $(1, 1, 0), (-1, 1, 0), (1, 0, 1), (-1, 0, 1)$;
     - $d_{\mathrm{out}}(V) = 7$ ($\langle u, v_0 \rangle \le 0$, $\|u - v_0\|_2^2 \ge 4$): оставшиеся $12 - 1 - 4 = 7$ несмежных внешних вершин.
 2. С добавлением центрального узла $1_{\mathrm{core}}$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md)) полная мощность кластера равна $N_\varphi = 1 + 1 + 4 + 7 = 13$.
-
 
 ## Следствия (где используется)
 

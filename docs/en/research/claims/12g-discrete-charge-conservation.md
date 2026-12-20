@@ -16,7 +16,6 @@ $$
 d_0^\dagger(d_1^\dagger B) = 512\,(d_0^\dagger d_1^\dagger n) \equiv 0.
 $$
 
-
 ## Доказательство (`Text`): [Текстовое доказательство сохранения вихревого заряда](../proofs/12g-discrete-charge-conservation-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
@@ -39,7 +38,6 @@ $$
     $$
     \bigl(d_0^\dagger(d_1^\dagger B)\bigr)_x = 512\,\bigl(d_0^\dagger d_1^\dagger n\bigr)_x \equiv 0.
     $$
-
 
 ## Следствия (где используется)
 

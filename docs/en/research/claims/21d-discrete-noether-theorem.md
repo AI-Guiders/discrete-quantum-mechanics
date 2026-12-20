@@ -22,7 +22,6 @@
 4. $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ $\implies$ сохранение момента импульса $\mathbf{J}$ ([21c](21c-conservation-of-angular-momentum.md));
 5. целочисленность скачка ветви $k_e \in \mathbb{Z}$ на фазовом кольце $\mathbb{Z}_{512}$ $\implies$ сохранение топологического заряда $n_f \in \mathbb{Z}$ ([12a](12a-a10-flux-quantization.md)).
 
-
 ## Доказательство (`Text`): [Доказательство дискретной теоремы Нётер на O_2(3) x Z_512](../proofs/21d-discrete-noether-theorem-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
@@ -34,7 +33,6 @@
 3. Инвариантность $g$ относительно решёточных трансляций $\Lambda_{\mathrm{FCC}}$ фиксирует сохранение квазиимпульса по модулю векторов обратной решётки ([21b](../claims/21b-conservation-of-momentum.md)).
 4. $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ в макропределе обеспечивает симметрию тензора напряжений и сохранение полного момента импульса $\mathbf{J}$ ([21c](../claims/21c-conservation-of-angular-momentum.md)).
 5. Целочисленность скачка ветви $k_e \in \mathbb{Z}$ при расщеплении $(d_0\varphi)_e = 512\,k_e + A_e$ ([12a](../claims/12a-a10-flux-quantization.md)) фиксирует сохранение топологического заряда $n_f \in \mathbb{Z}$.
-
 
 ## Следствия (где используется)
 

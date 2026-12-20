@@ -26,7 +26,6 @@
     \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
     $$
 
-
 ## Доказательство (`Text`): [Вывод закона сохранения импульса из трансляционной инвариантности FCC](../proofs/21b-conservation-of-momentum-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
@@ -44,7 +43,6 @@ $$
 $$
 \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
 $$
-
 
 ## Следствия (где используется)
 

@@ -29,4 +29,3 @@
     $$
 
     а дифференцирование по $x$ (выносящее множитель $k = 2\pi/\lambda$) даёт $\sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O(\chi/\lambda)$.
-

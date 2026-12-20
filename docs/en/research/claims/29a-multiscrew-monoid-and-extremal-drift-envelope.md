@@ -23,7 +23,6 @@ $$
 
 3. Прямой дрейф $D_L$ и двойственный верхний дефект $E_L$ удовлетворяют закону сохранения $D_L + E_L \equiv (U_L - Q_L)q_0$ и $(U_L - P_L)D_L = (P_L - Q_L)E_L$.
 
-
 ## Доказательство (`Machine`): [Формальное доказательство вилки дрейфа многовинтового каскада в Lean 4](../proofs/29a-multiscrew-monoid-and-extremal-drift-envelope-lean4.md)
 
 *Lean 4:* [`lean/Constructive/CollatzGearMonoid.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/CollatzGearMonoid.lean) · `thm31_collatz_binary_gear_word_extremal_drift_envelope_and_cycle_squeeze`
@@ -39,7 +38,6 @@ $$
 $$
 
 Подстановка коммутатора $M_{\mathrm{odd}}M_{\mathrm{even}} - M_{\mathrm{even}}M_{\mathrm{odd}} = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ между матрицами левого и правого подслов $w_1, w_2$ даёт в правом верхнем углу произведение $P_{\mathrm{tot}}(L(w_1)) \cdot 1 \cdot Q_{\mathrm{tot}}(L(w_2)) \ge 1$, откуда экстремальные значения вилки достигаются при сортировке всех чётных и нечётных ступеней к концам слова.
-
 
 ## Следствия (где используется)
 

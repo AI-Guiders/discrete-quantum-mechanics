@@ -23,7 +23,6 @@ $$
 \operatorname{invHyp}_Q(\mathcal{Ch}_Q, \mathcal{Sh}_Q, D_{\mathrm{hyp}}) := \frac{\mathcal{Ch}_Q + \mathcal{Sh}_Q - D_{\mathrm{hyp}}}{2 Q} \equiv \varphi.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство биекции и обращения гиперболических функций в Lean 4](../proofs/26d-integer-polar-bijection-and-hyperbolic-inversion-lean4.md)
 
 *Lean 4:* [`lean/Constructive/InverseTrigHyperbolic.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/InverseTrigHyperbolic.lean) · `exact_inverse_trig_and_rootfree_hyperbolic_calculus`
@@ -39,7 +38,6 @@ $$
 $$
 
 что после деления на $2Q$ даёт точное значение фазового угла $\varphi$.
-
 
 ## Следствия (где используется)
 

@@ -34,7 +34,6 @@
     \mathrm{Og} = 118.
     $$
 
-
 ## Доказательство (`Machine`): [Формальная верификация периодической таблицы в Lean 4 (MendeleevPeriodicTable.lean)](../proofs/22a-periodic-shells-and-noble-gases-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean) · `generative_periodic_table_feynman_core_limits_and_end_to_end_dna_genesis`
@@ -62,7 +61,6 @@ $$
 \mathrm{Rn} = 6 \cdot 13 + 8 = 86, \quad
 \mathrm{Og} = 86 + 32 = 118.
 $$
-
 
 ## Следствия (где используется)
 

@@ -29,4 +29,3 @@
     $$
     (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
     $$
-

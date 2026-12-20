@@ -17,7 +17,6 @@ $$
 \sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O\!\left(\frac{\chi}{\lambda}\right).
 $$
 
-
 ## Доказательство (`Text`): [Вывод оценки квантового давления Бома на гладкой модуляции](../proofs/19-bohm-pressure-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
@@ -45,7 +44,6 @@ $$
     $$
 
     а дифференцирование по $x$ (выносящее множитель $k = 2\pi/\lambda$) даёт $\sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O(\chi/\lambda)$.
-
 
 ## Следствия (где используется)
 

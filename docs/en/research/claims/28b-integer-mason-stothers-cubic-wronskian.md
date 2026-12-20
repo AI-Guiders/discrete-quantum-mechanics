@@ -19,7 +19,6 @@ d_{\mathrm{Bez}}\,(A B C) \equiv R_{\mathrm{full}}\,W^*(t), \qquad
 -\det\mathcal{W}_{\mathrm{MS}} \equiv d_{\mathrm{Bez}}\,(X^4 + Y^4 + Z^4) + (Y^2 u_0 - X^2 v_0)\,S_3.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство теоремы Мейсона–Стотерса в Lean 4](../proofs/28b-integer-mason-stothers-cubic-wronskian-lean4.md)
 
 *Lean 4:* [`lean/Constructive/AbcPlanetaryWronskian.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AbcPlanetaryWronskian.lean) · `thm13_integer_mason_stothers_cubic_wronskian_and_fourth_power_det`
@@ -29,7 +28,6 @@ $$
 *Источник:* [`books/book5-mathematics/ru/ch04.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book5-mathematics/ru/ch04.tex)
 
 При подстановке $\alpha(t)$ и $\beta(t)$ слагаемые с параметром $t$ взаимно сокращаются: $w_x(t w_y) - w_y(t w_x) = 0$, оставляя $d_{\mathrm{Bez}} Z^2$. Умножение на $(X Y)^2$ и подстановка $A = \widetilde{A}X^3$, $B = \widetilde{B}Y^3$ дают $W^*(t) = d_{\mathrm{Bez}}(X^2 Y^2 Z^2)$ и $d_{\mathrm{Bez}}(A B C) = R_{\mathrm{full}} W^*(t)$. Тождество для $-\det\mathcal{W}_{\mathrm{MS}}$ проверяется прямым раскрытием в $\mathbb{Z}$.
-
 
 ## Следствия (где используется)
 

@@ -15,4 +15,3 @@ dt = \kappa\,t_P, \qquad E_0 = \kappa\,E_P, \qquad m_{\arg} = \kappa\,m_P.
 $$
 
 Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md)) служит переводным множителем от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
-

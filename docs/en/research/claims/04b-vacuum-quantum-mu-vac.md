@@ -12,7 +12,6 @@
 
 Арифметическая единица $9$-битного фазового кольца $\mathbb{Z}_{512}$ — минимальный ненулевой квант сдвига — равна $\mu_{\mathrm{vac}} = 1$.
 
-
 ## Доказательство (`Machine`): [Формальное доказательство mu_vac = 1 в Lean 4 (Spec.lean)](../proofs/04b-vacuum-quantum-mu-vac-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants, star_boolean_density_lock_iff_d3`
@@ -27,7 +26,6 @@
     $$
     \mu_{\mathrm{vac}} = d^2 - 2^d = 9 - 8 = 1.
     $$
-
 
 ## Следствия (где используется)
 

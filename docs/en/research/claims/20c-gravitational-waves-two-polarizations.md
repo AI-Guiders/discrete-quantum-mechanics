@@ -18,7 +18,6 @@ $$
 N_{\mathrm{GW}} = |\square| - d - 1 = 6 - 3 - 1 = 2.
 $$
 
-
 ## Доказательство (`Text`): [Текстовое доказательство двух поляризаций гравитационных волн](../proofs/20c-gravitational-waves-two-polarizations-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -54,7 +53,6 @@ $$
 $$
 A = A_{11}\,e^+ + A_{12}\,e^\times.
 $$
-
 
 ## Следствия (где используется)
 

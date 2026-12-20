@@ -22,7 +22,6 @@ $$
 A = A_{11}\,e^+ + A_{12}\,e^\times = \begin{pmatrix} A_{11} & A_{12} & 0 \\ A_{12} & -A_{11} & 0 \\ 0 & 0 & 0 \end{pmatrix}.
 $$
 
-
 ## Следствия (где используется)
 
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](../claims/20c-gravitational-waves-two-polarizations.md)

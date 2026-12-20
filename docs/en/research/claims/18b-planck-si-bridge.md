@@ -20,7 +20,6 @@ E_0 = \kappa\,E_P = \frac{E_P}{\sqrt{2}}, \qquad
 c = \kappa\,c_0 \implies c_0 = \sqrt{2}\,c.
 $$
 
-
 ## Доказательство (`Text`): [Текстовое доказательство планковской сшивки с системой СИ](../proofs/18b-planck-si-bridge-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -34,7 +33,6 @@ dt = \kappa\,t_P, \qquad E_0 = \kappa\,E_P, \qquad m_{\arg} = \kappa\,m_P.
 $$
 
 Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md)) служит переводным множителем от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
-
 
 ## Следствия (где используется)
 

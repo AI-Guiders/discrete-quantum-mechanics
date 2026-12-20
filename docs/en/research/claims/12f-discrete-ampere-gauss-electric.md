@@ -18,7 +18,6 @@ $$
 (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
 $$
 
-
 ## Доказательство (`Text`): [Текстовое доказательство второй пары Максвелла как тождества ветвей](../proofs/12f-discrete-ampere-gauss-electric-text.md)
 
 *Источник:* [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
@@ -46,7 +45,6 @@ $$
     $$
     (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
     $$
-
 
 ## Следствия (где используется)
 

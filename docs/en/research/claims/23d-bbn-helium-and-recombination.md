@@ -18,7 +18,6 @@ Y_p = \frac{d_{\mathrm{in}}(\square)\,N_\varphi - 1}{d_{\mathrm{in}}(\square)^2\
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{d}{d_{\mathrm{in}}(\square)\,d_{\mathrm{out}}(E)\,|\triangle|} = \frac{3}{160} = 0{,}01875.
 $$
 
-
 ## Доказательство (`Machine`): [Формальная верификация BBN-гелия и рекомбинации в Lean 4](../proofs/23d-bbn-helium-and-recombination-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `sm_and_cosmology_closed_rational_operators`
@@ -40,7 +39,6 @@ $$
 $$
 \frac{\Theta_{\mathrm{rec}}}{E_{\mathrm{Ry}}} = \frac{3}{160} = 0{,}01875.
 $$
-
 
 ## Следствия (где используется)
 

@@ -13,7 +13,6 @@
 
 Фермионный предикат запрета Паули стационарен вдоль траекторий эволюции и вносит постоянный сдвиг полуоборота $\Phi_{\mathrm{Pauli}} = 256$ тиков ($A_{16}$).
 
-
 ## Доказательство (`Machine`): [Машинное доказательство A16 (PolarVerletParabola.lean)](../proofs/11e-a16-pauli-exclusion-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `pauli_predicate_time_invariant`
@@ -27,7 +26,6 @@
     - при $a > 0$ имеем $\mathrm{wrap}_{512}(a + 256) = a - 256 \in (-256, 0]$, откуда $C(a + 256) = 128 - (256 - a) = -(128 - a) = -C(a)$;
     - при $a \le 0$ имеем $\mathrm{wrap}_{512}(a + 256) = a + 256 \in (0, 256]$, откуда $C(a + 256) = 128 - (a + 256) = -(128 + a) = -C(a)$.
     Поскольку $S(\varphi) = C(\varphi - 128)$, аналогично выполняется $S(\varphi + 256) = -S(\varphi)$, что воспроизводит фермионную смену знака $e^{i\pi} = -1$, а повторный сдвиг возвращает исходное состояние ($256 + 256 \equiv 0 \pmod{512}$).
-
 
 ## Следствия (где используется)
 

@@ -28,4 +28,3 @@ $$
 $$
 |\theta_{\mathrm{def}}| = (1 + \gamma_{\mathrm{PPN}})\,\frac{2GM}{c^2 b}.
 $$
-

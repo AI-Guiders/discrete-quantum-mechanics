@@ -18,7 +18,6 @@
     \Lambda_{\mathrm{bubble}}\,\ell_P^2 = \eta_{\mathrm{surf}}\,\frac{|\square|}{N_{\mathrm{today}}^2} = \frac{3 - \sqrt{3}}{2}\,\frac{2\pi}{N_{\mathrm{today}}^2} \approx 3{,}06 \times 10^{-122}.
     $$
 
-
 ## Доказательство (`Text`): [Текстовое доказательство обнуления Lambda_M и оценки кривизны пузыря](../proofs/20d-vacuum-catastrophe-cancellation-and-horizon-lambda-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -31,7 +30,6 @@
     $$
 
     что по порядку и коэффициенту согласуется с наблюдаемым значением Planck 2018 ($\Lambda_{\mathrm{obs}}\,\ell_P^2 \approx 2{,}89 \times 10^{-122}$).
-
 
 ## Следствия (где используется)
 

@@ -25,4 +25,3 @@ $$
 \mathrm{Rn} = 6 \cdot 13 + 8 = 86, \quad
 \mathrm{Og} = 86 + 32 = 118.
 $$
-

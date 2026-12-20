@@ -18,7 +18,6 @@ $$
 Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
 $$
 
-
 ## Доказательство (`Machine`): [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](../proofs/17f-pmns-and-koide-from-c13-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `pmns_and_koide_ratios`
@@ -45,7 +44,6 @@ $$
     $$
     Q_{\mathrm{Koide}} = \frac{\sum_{g=0}^2 m_g}{\left(\sum_{g=0}^2 \sqrt{m_g}\right)^2} = \frac{3\mu_0^2\bigl(1 + 2\cdot \frac{1}{2}\bigr)}{9\mu_0^2} = \frac{2}{3} = \frac{d - 1}{d}.
     $$
-
 
 ## Следствия (где используется)
 

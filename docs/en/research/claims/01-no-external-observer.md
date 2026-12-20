@@ -7,7 +7,6 @@
 
 Внешнего наблюдателя за пределами физической природы $\mathfrak{U}$ не существует: любой наблюдатель, прибор и носитель сигнала сам состоит из элементов $\mathfrak{U}$ и взаимодействует внутри неё.
 
-
 ## Доказательство (`Machine`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator`
@@ -27,7 +26,6 @@
     любая степень свободы из $\ker\Pi$ даёт тождественно нулевой вклад во все наблюдаемые физические потоки.
 
 Следовательно, описание системы обязано строиться строго изнутри $\mathfrak{U}$, без обращения к внешнему наблюдателю или внешнему оракулу.
-
 
 ## Следствия (где используется)
 

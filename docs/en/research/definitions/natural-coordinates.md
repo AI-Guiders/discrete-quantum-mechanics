@@ -21,7 +21,6 @@
 
 2. **Внутренние координаты регистра ячейки:** тройка целых чисел $(\mu, k_\varphi, \varphi_{\mathrm{f}})$ — эквивалентно пара $(\mu, \varphi_{\mathrm{disc}}) \in \mathbb{Z}_{64} \times \mathbb{Z}_{512}$ — для каждой спинорной компоненты ([04a](../claims/04a-z512-phase-ring.md)). Невозбуждённому фону вакуума отвечает нулевой подпороговый остаток $\varphi_{\mathrm{f}} = 0$ и сетка секторов $\varphi_{\mathrm{disc}} = 41\,k_\varphi$ ([11c](../claims/11c-a8-heisenberg-deadband-41.md)).
 
-
 ## Следствия (где используется)
 
 - [18a. Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)

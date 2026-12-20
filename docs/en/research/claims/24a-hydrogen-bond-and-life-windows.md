@@ -25,7 +25,6 @@
 
     а оптическое окно земного фотосинтеза ($m_{\mathrm{env}} = 0$, от $|\triangle| = 8$ до $N_\varphi = 13$ квантов) лежит в диапазоне $\bigl[\frac{126}{13},\, \frac{63}{4}\bigr]$ (пики $\approx 441{,}61\text{ нм}$ и $717{,}62\text{ нм}$ при ридберговском масштабе $2\pi a_0 \alpha_{\mathrm{fs}}^{-1} \approx 45{,}563\text{ нм}$).
 
-
 ## Доказательство (`Machine`): [Формальная верификация делителя N_HB = 63 и окон жизни (7:2:1) в Lean 4](../proofs/24a-hydrogen-bond-and-life-windows-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean) · `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator`
@@ -45,7 +44,6 @@ $$
 $$
 
 Для земного режима $m_{\mathrm{env}} = 0$ ($\widehat{\Lambda}_{\mathrm{soft}}^{(0)} = 126$) когерентное деление на число квантов от $N_\varphi = 13$ до $|\triangle| = 8$ даёт границы оптического окна $\widehat{\Lambda}_{13}^{(0)} = 126/13$ и $\widehat{\Lambda}_8^{(0)} = 126/8 = 63/4$. При ридберговском масштабе $\lambda_{\mathrm{Ry}} = 2\pi a_0 \alpha_{\mathrm{fs}}^{-1} \approx 45{,}56335\text{ нм}$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md)) они отвечают длинам волн $\frac{126}{13}\,\lambda_{\mathrm{Ry}} \approx 441{,}61\text{ нм}$ и $\frac{63}{4}\,\lambda_{\mathrm{Ry}} \approx 717{,}62\text{ нм}$.
-
 
 ## Следствия (где используется)
 

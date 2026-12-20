@@ -13,4 +13,3 @@
     - каузальный предел скорости $|v| \le c_0 = \Delta x / \Delta t$ ([08a](../claims/08a-a1-causality.md));
     - потолок плотности $\rho_q \le 4096$ ([11a](../claims/11a-a7-density-ceiling.md)).
     В результате вихревой шнур стабилизируется на радиусе $R_{\min} \ge \Delta x$ с целым числом намотки $n \in \mathbb{Z}$.
-

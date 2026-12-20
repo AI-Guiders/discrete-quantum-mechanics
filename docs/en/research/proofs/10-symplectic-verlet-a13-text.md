@@ -19,4 +19,3 @@ $$
 $$
 q' \equiv 2q - p + \Phi \pmod{512}, \qquad p \equiv 2p' - q' + \Phi \pmod{512}.
 $$
-

@@ -26,7 +26,6 @@
 
     что с поправкой на шов кластера $(|\triangle|\,N_\varphi)^{-1} = 1/104$ на полюсе $M_Z$ даёт $\alpha_s(M_Z) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218$.
 
-
 ## Доказательство (`Text`): [Текстовый вывод угла Вайнберга и сильной связи alpha_s](../proofs/17d-electroweak-and-strong-couplings-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -48,7 +47,6 @@
     $$
     \alpha_s(M_Z) = \frac{3}{8\pi}\left(1 - \frac{1}{|\triangle|\,N_\varphi}\right) = \frac{3}{8\pi}\cdot\frac{103}{104} \approx 0{,}118218 \quad (\text{PDG: } 0{,}1179(9)).
     $$
-
 
 ## Следствия (где используется)
 

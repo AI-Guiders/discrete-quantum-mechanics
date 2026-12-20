@@ -13,7 +13,6 @@
 
 В $9$-битном пространстве Каталана $\mathbb{Z}_{512}$ существует единственный начальный вектор, согласованный с локальным ядром $N_\phi(3) = 13$ и вакуумным квантом $\mu_{\mathrm{vac}} = 1$, а именно $\mathrm{IV}(3) = 263$ ($A_{15}$).
 
-
 ## Доказательство (`Machine`): [Машинное доказательство единственности IV(3) = 263 в Lean 4 (Spec.lean)](../proofs/08c-a15-iv263-seed-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `a15_iv263_unique_9bit_catalan_seed_decomposition`
@@ -29,7 +28,6 @@
 $$
 \mathrm{IV}(3) = 263 = 256 + 7, \qquad 263 \bmod 2 = 1.
 $$
-
 
 ## Следствия (где используется)
 

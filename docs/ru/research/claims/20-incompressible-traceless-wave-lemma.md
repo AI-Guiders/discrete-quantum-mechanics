@@ -18,7 +18,6 @@ $$
 \operatorname{Tr}\bigl(h^{\mathrm{wave}}\bigr) = 6\,\frac{\delta\rho}{\rho_{\mathrm{vac}}} = 0.
 $$
 
-
 ## Доказательство (`Text`): [Доказательство запрета объёмного сжатия и условия Tr(h^wave) = 0](../proofs/20-incompressible-traceless-wave-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -34,7 +33,6 @@ $$
     - В сорте $\mathcal{M}$ дискретная унитарность $A_3$ ([09b](../claims/09b-a3-unitarity.md)) сохраняет локальную квадратичную норму $\mu_0^2 + \mu_1^2$ в каждой ячейке при сдвиге фазы; океан локально несжимаем.
     - Одновременно предельная мантисса $K_P = 64$ ($A_7$, [11a](../claims/11a-a7-density-ceiling.md)) задаёт конечную жёсткость среды: любое ненулевое объёмное сжатие $\bar{\varepsilon} \ne 0$ порождает локальную плотность энергии упругого сжатия $\propto K_P^2\,\bar{\varepsilon}^2$ и восстанавливающую продольную силу давления (т.е. либо продольную моду, либо массивную щель, не лежащую на безмассовом световом конусе $\omega = c k$).
     - Для свободного безмассового волнового фронта в пустом океане плотность обязана оставаться на равновесном фоне ($\bar{\varepsilon} = \delta\rho/\rho_{\mathrm{vac}} = 0$), откуда немедленно следует $\operatorname{Tr}(h^{\mathrm{wave}}) = 6\bar{\varepsilon} = 0$.
-
 
 ## Следствия (где используется)
 

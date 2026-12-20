@@ -11,4 +11,3 @@
 $$
 \det\mathcal{H}_3 = \det(V^{\mathsf{T}} D V) = (\det D)(\det V)^2 = -\widetilde{A}\widetilde{B}\widetilde{C}\,(X - Y)^2(Y - Z)^2(Z - X)^2.
 $$
-

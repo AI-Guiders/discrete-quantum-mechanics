@@ -23,7 +23,6 @@
     \eta_{\mathrm{surf}} := \frac{4\pi R_{\mathrm{in}}^2}{A_{\mathrm{cuboct}}} = \frac{\pi}{d + \sqrt{d}} = \frac{\pi}{3 + \sqrt{3}} = \frac{(3 - \sqrt{3})\pi}{6}.
     $$
 
-
 ## Доказательство (`Text`): [Вычисление R_in, R_out, kappa = 1/sqrt(2) и eta_surf для O_2(3)](../proofs/07b-cuboctahedron-spheres-and-surface-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -44,7 +43,6 @@
     $$
     \eta_{\mathrm{surf}} = \frac{4\pi}{4\,(3 + \sqrt{3})} = \frac{\pi}{3 + \sqrt{3}} = \frac{(3 - \sqrt{3})\,\pi}{6}.
     $$
-
 
 ## Следствия (где используется)
 

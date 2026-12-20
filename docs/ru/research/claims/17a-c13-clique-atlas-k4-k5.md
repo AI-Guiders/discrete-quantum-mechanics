@@ -17,7 +17,6 @@
 2. всякая тетраэдрическая $4$-клика $K_4$ в $\mathcal{C}_{13}$ обязана содержать центральный узел $\{0\}$, поэтому клики размерности $\ge 5$ не существуют ($K_{\ge 5}(\mathcal{C}_{13}) = 0$);
 3. полная перепись клик равна $(K_1, K_2, K_3, K_4) = (13, 36, 32, 8)$ с симплициальной характеристикой Эйлера $\chi(\mathcal{C}_{13}) = K_1 - K_2 + K_3 - K_4 = 1$.
 
-
 ## Доказательство (`Machine`): [Машинное доказательство кликового атласа C_13 (ParticleSpectrum.lean)](../proofs/17a-c13-clique-atlas-k4-k5-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `c13_clique_atlas_and_no_surface_4cliques`
@@ -40,7 +39,6 @@
     (K_1, K_2, K_3, K_4) = (1 + 12,\; 12 + 24,\; 24 + 8,\; 8) = (13, 36, 32, 8), \qquad
     \chi(\mathcal{C}_{13}) = 13 - 36 + 32 - 8 = 1.
     $$
-
 
 ## Следствия (где используется)
 

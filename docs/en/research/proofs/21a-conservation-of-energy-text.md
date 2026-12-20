@@ -25,4 +25,3 @@ $$
 $$
 \partial_t \mathcal{E} + \nabla \cdot \mathbf{S} = 0.
 $$
-

@@ -17,7 +17,6 @@ P_{\mathcal{R}}(U, V) + Q_{\mathcal{R}}(U, V) \equiv \Pi_+(\mathcal{R})\,(U + V)
 P_{\mathcal{R}}(U, V) - Q_{\mathcal{R}}(U, V) \equiv \Pi_-(\mathcal{R})\,C.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство моноида и башни Паде в Lean 4](../proofs/27b-pade-tower-monoid-and-hadamard-diagonalization-lean4.md)
 
 *Lean 4:* [`lean/Constructive/PillaiDiophantine.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean) · `thm7_pillai_recursive_descent_hankel_wronskian_farey_bezout_and_pade_thue_tower`
@@ -34,7 +33,6 @@ T_r \begin{pmatrix} 1 \\ -1 \end{pmatrix} = \begin{pmatrix} 2 - r \\ r - 2 \end{
 $$
 
 Поскольку все $T_r$ симметричны и диагонализуются в одном и том же ортогональном базисе $\{\mathbf{e}_+, \mathbf{e}_-\}$, они попарно коммутируют, а проекции $\mathbf{e}_\pm^{\mathsf{T}} T_{\mathcal{R}} (U, V)^{\mathsf{T}}$ умножают $(U \pm V)$ на произведения собственных чисел $\Pi_\pm(\mathcal{R})$.
-
 
 ## Следствия (где используется)
 

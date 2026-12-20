@@ -17,7 +17,6 @@ $$
 \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) \equiv 0, \qquad \Delta_t B_f^{(N)}(x,t) + \bigl(d_1 E^{(N)}\bigr)_f(x,t) \equiv 0.
 $$
 
-
 ## Доказательство (`Machine`): [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](../proofs/14-measurement-commutativity-bn-denom-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `gravity_denominator_strictly_positive_floor_8192`
@@ -58,7 +57,6 @@ $$
     $$
     D^{(N)}(x, t) = \sum_{z \in \Omega_N} W_N(z)\,D(x - z, t) \ge \left(\sum_{z \in \Omega_N} W_N(z)\right) \cdot 8192 = 8192 > 0.
     $$
-
 
 ## Следствия (где используется)
 

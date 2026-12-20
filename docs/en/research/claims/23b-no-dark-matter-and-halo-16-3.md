@@ -21,7 +21,6 @@
     \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2|\triangle|}{d} = \frac{16}{3} \approx 5{,}333.
     $$
 
-
 ## Доказательство (`Benchmark`): [CE-C-02 / CE-C-03: нулевой прогноз частиц тёмной материи и гало 16/3](../proofs/23b-no-dark-matter-and-halo-16-3-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
@@ -31,7 +30,6 @@
 *Погрешность / мера согласия:* 0.52 sigma (halo), null excess in direct detectors
 
 Модель предсказывает строгое отсутствие калибровочно-стерильных частиц тёмной материи ($N_{\mathrm{DM\text{-}particles}} \equiv 0$) во всех прямых детекторах и воспроизводит по данным Planck 2018 отношение гало к барионам $\Omega_{\mathrm{halo}}/\Omega_b = 16/3 \approx 5{,}333$ (набл.: $5{,}364 \pm 0{,}06$).
-
 
 ## Доказательство (`Machine`): [Формальная верификация запрета тёмной материи и гало 16/3 в Lean 4](../proofs/23b-no-dark-matter-and-halo-16-3-lean4.md)
 
@@ -50,7 +48,6 @@
 $$
 \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2048}{384} = \frac{16}{3} \approx 5{,}333 \quad (\text{Planck 2018: } 5{,}364 \pm 0{,}06).
 $$
-
 
 ## Следствия (где используется)
 

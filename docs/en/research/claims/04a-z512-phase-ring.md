@@ -15,7 +15,6 @@ $$
 N_{\mathrm{ring}} = 512.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4](../proofs/04a-z512-phase-ring-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants`
@@ -31,7 +30,6 @@ N_{\mathrm{ring}} = 2^m = 2^9 = 512.
 $$
 
 Локальная эволюция использует только аддитивные сдвиги по модулю $512$ (структуру циклической группы $\mathbb{Z}/512\mathbb{Z}$), без введения кольцевого умножения на самом регистре.
-
 
 ## Следствия (где используется)
 

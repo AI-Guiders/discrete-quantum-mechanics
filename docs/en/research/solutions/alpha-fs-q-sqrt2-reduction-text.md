@@ -34,4 +34,3 @@ $$
 $$
 
 откуда $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599918685\ldots$ и $\lfloor \alpha_{\mathrm{fs}}^{-1} \rfloor = 137$.
-

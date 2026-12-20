@@ -12,7 +12,6 @@
 
 Дискретный лапласиан $\Delta_{O_2}$ на координационной оболочке $O_2(3)$ изотропен в макропределе и свободен от кубической анизотропии ($A_{12}$).
 
-
 ## Доказательство (`Machine`): [Машинное доказательство A12 (ContinuumPhysics.lean)](../proofs/12d-a12-macro-isotropy-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `cuboctahedron_second_moment_isotropy_tensor`
@@ -36,7 +35,6 @@
 
     воспроизводит $\mathrm{SO}(3)$-инвариантный лапласиан $\nabla^2 f$ с точностью до $O(h_L^2)$. На любой квадратичной форме $f(x) = \frac{1}{2} x^T Q x$ старшие производные порядка $\ge 3$ равны нулю, и $\Delta_{O_2} f \equiv \operatorname{Tr}(Q)$ не зависит от ориентации осей.
 4. **Сцепление ортогональных осей в четвёртом моменте:** в порядке $O(h_L^2)$ сумма $\sum_{e \in O_2(3)} \hat e_i \hat e_j \hat e_k \hat e_l$ по [07](../claims/07-cuboctahedron-laplacian-isotropy.md) имеет ненулевые смешанные компоненты $\sum \hat e_i^2 \hat e_j^2 = 1$ ($i \ne j$) при $\sum \hat e_i^4 = 2$, что даёт перекрёстное сцепление $\partial_x^2 \partial_y^2 + \partial_y^2 \partial_z^2 + \partial_z^2 \partial_x^2$ и исключает расщепление динамики вдоль выделенных кубических осей.
-
 
 ## Следствия (где используется)
 

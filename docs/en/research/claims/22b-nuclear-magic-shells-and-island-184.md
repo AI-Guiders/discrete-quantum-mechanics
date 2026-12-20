@@ -24,7 +24,6 @@
     N_{\mathrm{island}} = 2\,N(^{238}\mathrm{U}) - 2\,(S_1 + S_2) = 2\,S_3(3) = 184.
     $$
 
-
 ## Доказательство (`Machine`): [Формальная верификация ядерных оболочек и острова стабильности N = 184 в Lean 4](../proofs/22b-nuclear-magic-shells-and-island-184-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/NuclearShells.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/NuclearShells.lean) · `superheavy_synthesis_recipes_and_uranium_shell_transfer_to_island_184`
@@ -47,7 +46,6 @@ $$
 $$
 N_{\mathrm{island}} = 2 \cdot 146 - 108 = 292 - 108 = 184 = 2\,S_3(3).
 $$
-
 
 ## Следствия (где используется)
 

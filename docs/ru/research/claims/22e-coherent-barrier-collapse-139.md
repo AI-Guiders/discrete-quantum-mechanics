@@ -19,7 +19,6 @@ $$
 
 При таком $12$-лучевом когерентном сдвиге знаменатель импеданса ворот сбрасывается с фонового уровня до квантового пола $\varepsilon = K_P Q_\square = 8192$.
 
-
 ## Доказательство (`Machine`): [Формальная верификация когерентного схлопывания барьера 139 в Lean 4](../proofs/22e-coherent-barrier-collapse-139-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `coherent_cuboctahedron_barrier_collapse_587x`
@@ -41,7 +40,6 @@ $$
 $$
 
 При когерентном выравнивании всех $12$ лучей на $A_{\mathrm{coh}} = 139$ отрицательный вклад $12\,C(139) = -132$ перевешивает положительный барьер $Q_\square = 128$ в числителе голономного импеданса (а при больших $\mu \le K_P = 64$, [11a](../claims/11a-a7-density-ceiling.md)), сбрасывая знаменатель до защитного квантового пола $\varepsilon = K_P Q_\square = 64 \cdot 128 = 8192$.
-
 
 ## Следствия (где используется)
 

@@ -16,7 +16,6 @@ $$
 \dim_{\mathrm{sym}}(h) = \frac{d(d + 1)}{2} = 6 = |\square|.
 $$
 
-
 ## Доказательство (`Text`): [Вывод симметрии h_ij = h_ji и подсчёт d(d+1)/2 = 6 компонент](../proofs/20f-symmetric-strain-tensor-dof-lemma-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -35,7 +34,6 @@ $$
     $$
 
     При $d = 3$ это даёт $\frac{3 \cdot 4}{2} = 6$, что совпадает с числом квадратных граней $|\square| = 6$ кубооктаэдра $O_2(3)$.
-
 
 ## Следствия (где используется)
 

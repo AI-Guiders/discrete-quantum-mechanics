@@ -20,7 +20,6 @@ $$
 N_0 = \begin{pmatrix} -1 & -1 \\ 1 & 1 \end{pmatrix}, \qquad N_0^2 = 0.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство изотропного конуса в SL_2(Z) в Lean 4](../proofs/27a-sl2z-isotropic-cone-and-jordan-triptych-lean4.md)
 
 *Lean 4:* [`lean/Constructive/PillaiDiophantine.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/PillaiDiophantine.lean) · `thm6_pillai_skeletal_matrix_decomposition_and_parabolic_sl2_jordan_triptych`
@@ -36,7 +35,6 @@ $$
 $$
 
 что равносильно $\tau^2 - 1 = X^2 + Y^2 - T^2$. Для образующей $N_0$ прямое умножение даёт $N_0^2 = 0$ и $\operatorname{Tr}(N_0) = 0$, откуда $\det(\mp I_2 + k N_0) = (\mp 1)^2 = 1$.
-
 
 ## Следствия (где используется)
 

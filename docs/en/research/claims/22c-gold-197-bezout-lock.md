@@ -19,7 +19,6 @@ $$
 N = A - Z = 197 - 79 = 118 = Q_\square - Z(\mathrm{Ne}).
 $$
 
-
 ## Доказательство (`Machine`): [Формальная верификация тождеств Безу для 197_79 Au_118 в Lean 4](../proofs/22c-gold-197-bezout-lock-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `laplace_demon_impossibility_and_geometric_maxwell_demon_operator`
@@ -38,7 +37,6 @@ $$
 $$
 
 Разность массового числа $A = 197$ и заряда $Z = 79$ даёт число нейтронов $N = 197 - 79 = 118 = 128 - 10 = Q_\square - Z(\mathrm{Ne})$.
-
 
 ## Следствия (где используется)
 

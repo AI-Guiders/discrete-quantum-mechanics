@@ -21,7 +21,6 @@ $$
 \zeta_8 = \frac{1 + i}{\sqrt{2}} \in \mathbb{Q}(i,\sqrt{2}), \qquad \zeta_8^2 = i, \quad \zeta_8^8 = 1.
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство обращения в полях Q(i, sqrt(2)) в Lean 4](../proofs/26b-weierstrass-circle-and-division-free-fields-lean4.md)
 
 *Lean 4:* [`lean/Constructive/RotatorQuadrature.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean) · `thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields`
@@ -42,7 +41,6 @@ $$
 \operatorname{gaussFieldInv}(X, Y, R) = (R X,\, -R Y,\, X^2 + Y^2), \qquad
 \operatorname{quadFieldInv}_m(a, b, D) = (D a,\, -D b,\, a^2 - m b^2).
 $$
-
 
 ## Следствия (где используется)
 

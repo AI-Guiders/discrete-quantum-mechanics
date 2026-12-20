@@ -20,7 +20,6 @@ $$
 
 где дефицит угла $\delta_c = 2\pi - \sum_{f \ni c} \theta_f^{(c)}$ в сорте $\mathcal{T}$ порождает дискретный тензор Эйнштейна $G_{\mu\nu} = 8\pi\ell_P^2 T_{\mu\nu}$.
 
-
 ## Доказательство (`Text`): [Текстовый вывод упругой деформации океана и шаблона Редже](../proofs/20a-gravity-elastic-regge-einstein-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -33,7 +32,6 @@ $$
     $$
 
 3. Суммирование угловых дефицитов $\delta_c = 2\pi - \sum_{f \ni c} \theta_f^{(c)}$ по всем треугольным граням $K_3$ вокруг ребра $c$ ([17a](../claims/17a-c13-clique-atlas-k4-k5.md)) задаёт дискретное действие Редже. При макроскопическом осреднении $\mathcal{B}_N$ в сшивке [18b](../claims/18b-planck-si-bridge.md) с $G = \ell_P c^2 / m_P = \kappa\,dh\,c^2 / m_{\arg}$ вариация действия по длинам рёбер воспроизводит уравнения Эйнштейна $G_{\mu\nu} = 8\pi\ell_P^2 T_{\mu\nu}$ без введения пятого квантового поля в сорте $\mathcal{M}$.
-
 
 ## Следствия (где используется)
 

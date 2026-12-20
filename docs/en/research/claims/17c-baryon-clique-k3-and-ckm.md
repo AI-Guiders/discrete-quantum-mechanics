@@ -22,7 +22,6 @@
 
 2. квант упаковки $\delta_{\mathrm{pack}} = \kappa^2 / z = 1/24$ фиксирует магнитные моменты протона и нейтрона $\mu_p/\mu_N = 67/24$, $\mu_n/\mu_N = -23/12$ ($\mu_p + \mu_n = 7/8\,\mu_N$).
 
-
 ## Доказательство (`Benchmark`): [CE-F-04: сверка вихревого атласа C_13, матриц CKM/PMNS и времён жизни с PDG](../proofs/17c-baryon-clique-k3-and-ckm-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol2-floors/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch07.md)
@@ -32,7 +31,6 @@
 *Погрешность / мера согласия:* < 1 sigma across CKM (rho_bar, eta_bar, lambda, A, gamma)
 
 Сверка комбинаторных предсказаний $\mathcal{C}_{13}$ и $\hat M = 4^2 + 9^2 = 97$ с данными PDG подтверждает согласие без свободных параметров: $\bar\rho = 0{,}1538$ (PDG $0{,}159 \pm 0{,}010$), $\bar\eta = 0{,}3462$ (PDG $0{,}348 \pm 0{,}010$), $\lambda = 0{,}22436$ (PDG $0{,}22500 \pm 0{,}00067$), $\gamma = 66{,}04^\circ$ (PDG $65{,}4^\circ \pm 2{,}5^\circ$).
-
 
 ## Доказательство (`Machine`): [Машинная проверка CKM и моментов нуклонов (ParticleSpectrum.lean)](../proofs/17c-baryon-clique-k3-and-ckm-lean4.md)
 
@@ -69,7 +67,6 @@
     $$
     \frac{\mu_n}{\mu_N} = \frac{7}{8} - \frac{67}{24} = \frac{21 - 67}{24} = -\frac{46}{24} = -\frac{23}{12} \approx -1{,}9167.
     $$
-
 
 ## Следствия (где используется)
 

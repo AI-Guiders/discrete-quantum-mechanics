@@ -21,7 +21,6 @@
 
 2. необратимость крупномасштабного осреднения $\mathcal{B}_N$ добавляет в макроскопическое уравнение диссипативный член $\nu_{\mathrm{CA}}\nabla^2\Phi$ без введения диссипации в обратимый закон $g$ сорта $\mathcal{M}$.
 
-
 ## Доказательство (`Text`): [Вывод функционала Гинзбурга–Ландау и НУШ с диссипацией осреднения](../proofs/19b-ginzburg-landau-and-nlse-text.md)
 
 *Источник:* [`book/sources/chapters/04-macro.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/04-macro.tex)
@@ -40,7 +39,6 @@
 
     Подстановка в динамическое уравнение $i\hbar\,\partial_t\Phi = \delta\mathcal{F}_{\mathrm{GL}}/\delta\Phi^*$ даёт консервативное нелинейное уравнение Шрёдингера.
 3. **Диссипация осреднения $\nu_{\mathrm{CA}}\nabla^2\Phi$:** поскольку оператор макроизмерения $\mathcal{B}_N$ ([14](../claims/14-measurement-commutativity-bn.md)) отбрасывает мелкомасштабные моды (не инъективен на $\mathcal{T}$), учёт крупномасштабного огрубления добавляет к проекции в $\mathcal{T}$ эффективную кинематическую вязкость $\nu_{\mathrm{CA}}\nabla^2\Phi$ при сохранении строгой биективности закона $g$ в $\mathcal{M}$.
-
 
 ## Следствия (где используется)
 

@@ -16,7 +16,6 @@ $$
 m = d^2 = 9\text{ бит}.
 $$
 
-
 ## Доказательство (`Text`): [Текстовое доказательство разрядности регистра m = 9](../proofs/04d-cell-register-bitwidth-text.md)
 
 *Источник:* [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
@@ -26,7 +25,6 @@ $$
 $$
 m = d^2 = 3^2 = 9.
 $$
-
 
 ## Следствия (где используется)
 

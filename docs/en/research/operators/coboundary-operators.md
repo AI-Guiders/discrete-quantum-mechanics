@@ -36,7 +36,6 @@
 
 В сорте макроприбора $\mathcal{T}$ при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$ ([определение](../definitions/two-sorted-maltsev-model.md)) тройка $(d_0, d_1, d_2)$ переходит в $(\nabla, \nabla\times, \nabla\cdot)$.
 
-
 ## Следствия (где используется)
 
 - [12e. Дискретный закон Фарадея на гранях решётки](../claims/12e-discrete-faraday-law.md)

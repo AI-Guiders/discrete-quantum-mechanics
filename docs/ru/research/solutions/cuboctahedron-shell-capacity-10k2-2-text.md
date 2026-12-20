@@ -23,4 +23,3 @@ $$
 $$
 N_{\mathrm{shell}}(1) = 12, \qquad N_{\mathrm{shell}}(2) = 42, \qquad N_{\mathrm{shell}}(3) = 10\cdot 9 + 2 = 92.
 $$
-

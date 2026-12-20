@@ -24,7 +24,6 @@ D_1 D_0 = 0, \qquad D_2 D_1 = 0, \qquad
 (I_n + N_{\mathrm{nil}})^{-1} = I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2 \quad (N_{\mathrm{nil}}^3 = 0).
 $$
 
-
 ## Доказательство (`Machine`): [Формальное доказательство башни производных частного C^infty в Lean 4](../proofs/26c-quotient-derivative-tower-and-simpson-derham-lean4.md)
 
 *Lean 4:* [`lean/Constructive/ProjectiveFieldCalculus.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean) · `thm38_c_infinity_higher_derivatives_taylor_newton_expansion_and_pole_free_quotients`
@@ -40,7 +39,6 @@ G_n(x + 1)\,g(x) = g(x + n + 1)\,G_n(x) = G_{n+1}(x),
 $$
 
 откуда вынесение общего множителя в $(N_n(x+1)G_n(x) - N_n(x)G_n(x+1))g(x)$ доказывает рекуррентный шаг для $N_{n+1}(x)$. Поскольку знаменатель Вейерштрасса строго положителен ($2R_T \ge Q^2 \ge 1$), $G_n(x) \ne 0$ для всех $n \ge 0$. Тождество весов Симпсона $2(d-1)(1,4,1)$ и обращение $(I_n + N_{\mathrm{nil}})(I_n - N_{\mathrm{nil}} + N_{\mathrm{nil}}^2) = I_n + N_{\mathrm{nil}}^3 = I_n$ проверяются прямым раскрытием скобок.
-
 
 ## Следствия (где используется)
 

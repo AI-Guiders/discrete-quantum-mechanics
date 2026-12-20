@@ -21,7 +21,6 @@
     причём $|A| < 128$ отвечает области связывания ($C(A) > 0$), $|A^\ddagger| = Q_\square = 128$ — седловой точке переходного состояния ($C(128) = 0$, $S(128) = 128$), а $|A| > 128$ — разрыву связи ($C(A) < 0$);
 2. суммарная энтальпия $\sum_{\varphi = 0}^{511} \bigl(\mathcal{E}_{\mathrm{bond}}(\varphi + 1) - \mathcal{E}_{\mathrm{bond}}(\varphi)\bigr)$ вдоль любого замкнутого каталитического цикла тождественно равна нулю (дискретный закон Гесса).
 
-
 ## Доказательство (`Machine`): [Формальная верификация закона связи, седла 128 и закона Гесса в Lean 4](../proofs/22d-chemical-bond-saddle-128-and-hess-law-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean) · `chemical_bond_holonomy_conservation_and_saddle_128, hess_law_and_catalytic_cycle_zero_enthalpy`
@@ -43,7 +42,6 @@ $$
 $$
 \sum_{\varphi = 0}^{511} \bigl(\mathcal{E}_{\mathrm{bond}}(\varphi + 1) - \mathcal{E}_{\mathrm{bond}}(\varphi)\bigr) = \mathcal{E}_{\mathrm{bond}}(512) - \mathcal{E}_{\mathrm{bond}}(0) = 0.
 $$
-
 
 ## Следствия (где используется)
 

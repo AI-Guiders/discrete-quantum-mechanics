@@ -19,4 +19,3 @@ $$
 $$
 \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
 $$
-

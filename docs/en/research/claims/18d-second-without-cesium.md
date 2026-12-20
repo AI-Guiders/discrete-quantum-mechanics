@@ -19,7 +19,6 @@ $$
 
 что согласуется с $1/\Delta t = \sqrt{2}/t_P$ с точностью лучше $0{,}017\%$.
 
-
 ## Доказательство (`Text`): [Текстовый расчёт эталона секунды без цезия-133 и G](../proofs/18d-second-without-cesium-text.md)
 
 *Источник:* [`book/sources/chapters/course/04-stage4-particles-cosmos.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/course/04-stage4-particles-cosmos.tex)
@@ -38,7 +37,6 @@ $$
 
     Сравнивая с тактовой частотой из сшивки $\Delta t = t_P / \sqrt{2}$ ([18b](../claims/18b-planck-si-bridge.md), [18c](../claims/18c-two-speeds-c0-and-c.md)), $1/\Delta t = \sqrt{2}/t_P \approx 2{,}62317 \times 10^{43}\text{ с}^{-1}$, относительное расхождение составляет $\approx 1{,}7 \times 10^{-4}$ ($0{,}017\%$).
 3. **Эпистемическая граница:** данная формула является комбинаторным эталоном масштаба из `course/04-stage4-particles-cosmos.tex` (статус `draft`), в `lean/` не формализована.
-
 
 ## Следствия (где используется)
 
