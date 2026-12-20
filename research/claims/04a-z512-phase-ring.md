@@ -6,7 +6,7 @@ status: stable
 tags: [claim, theorem, z512, phase-ring, dqm]
 domain: foundations
 sort: M
-osn_kind: Theorem
+osn_kind: Corollary
 depends_on:
   - claims/02b-finite-cell-register.md
   - claims/03-catalan-equation.md
