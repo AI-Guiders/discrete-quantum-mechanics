@@ -1,7 +1,7 @@
 # Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/163` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/165` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -44,6 +44,7 @@
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](24b-tetrapyrrole-biometal-selection.md)
 - [Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
+- [Инфракрасный порог сильной связи alpha_s^(IR) = 123/1024 и размерная трансмутация](alpha-s-ir-threshold-and-dimensional-transmutation.md)
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Канальный потолок времени удержания возбуждений на Этаже 1](floor1-excitation-channel-lifetime-ceiling.md)
 - [Замок делимости Гейзенберга на d = 3](heisenberg-divisibility-lock-d3.md)

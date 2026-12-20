@@ -1,7 +1,7 @@
 # Три слоя плотности и минимальный радиус одевания ореола R_dress = dx
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `39/163` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `39/165` · **Language:** `ru-RU`
 
 ## Prerequisites
 

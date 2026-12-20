@@ -1,7 +1,7 @@
 # Зарядовые инварианты планетарных льдов
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `131/163` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M` · **Status:** `draft` · **DAG order:** `132/165` · **Language:** `ru-RU`
 
 ## Prerequisites
 

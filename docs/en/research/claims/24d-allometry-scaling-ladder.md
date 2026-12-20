@@ -1,7 +1,7 @@
 # Аллометрическая лестница (k - 1)/k для режимов метаболизма
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `124/163` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `125/165` · **Language:** `ru-RU`
 
 ## Prerequisites
 

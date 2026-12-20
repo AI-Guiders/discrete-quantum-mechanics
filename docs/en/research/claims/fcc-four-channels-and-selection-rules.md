@@ -1,7 +1,7 @@
 # Четыре канала кубооктаэдра на сферах S_k ГЦК и правила отбора
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `99/163` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `100/165` · **Language:** `ru-RU`
 
 ## Prerequisites
 

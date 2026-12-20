@@ -1,7 +1,7 @@
 # Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `97/163` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `98/165` · **Language:** `ru-RU`
 
 ## Prerequisites
 

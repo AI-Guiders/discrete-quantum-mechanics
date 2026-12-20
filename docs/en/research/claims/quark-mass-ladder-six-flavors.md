@@ -1,7 +1,7 @@
 # Лестница масс шести ароматов кварков (u, d, s, c, b, t)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `142/163` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `144/165` · **Language:** `ru-RU`
 
 ## Prerequisites
 
