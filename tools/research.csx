@@ -31,7 +31,7 @@ var osnProfile = new KnowledgeProfile(
         "okf_version", "osn_profile", "osn_kind", "lean_ref", "book_ref", "code_ref",
         "formula_id", "hoare_pre", "hoare_post", "depends_on", "verified_by",
         "falsification", "source_url", "experiment_ref", "completeness", "open_questions",
-        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "solves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
+        "language", "domain", "wikidata", "signature", "sort", "entity", "sort_m", "sort_t", "proves", "states", "solves", "kind", "verifier", "prover", "file", "theorem", "citation", "url"
     });
 
 var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -43,6 +43,7 @@ var sectionNames = new Dictionary<string, string>(StringComparer.Ordinal)
     ["claims"] = "Claims",
     ["proofs"] = "Proofs",
     ["problems"] = "Problems",
+    ["statements"] = "Statements",
     ["solutions"] = "Solutions",
     ["next-steps"] = "Next Steps (Hypotheses)",
     ["diary"] = "Research Diary",
@@ -249,6 +250,12 @@ static void RenderConceptPage(
         lines.Add($"    - **Доказывает:** [{provesDoc.Frontmatter!.Title}]({RelLink(rel, provesRef)})");
     }
 
+    var statesRef = GetExt(doc, "states");
+    if (!string.IsNullOrWhiteSpace(statesRef) && docs.TryGetValue(statesRef, out var statesDoc))
+    {
+        lines.Add($"    - **Формулирует:** [{statesDoc.Frontmatter!.Title}]({RelLink(rel, statesRef)})");
+    }
+
     var solvesRef = GetExt(doc, "solves");
     if (!string.IsNullOrWhiteSpace(solvesRef) && docs.TryGetValue(solvesRef, out var solvesDoc))
     {
@@ -258,7 +265,9 @@ static void RenderConceptPage(
     var proofKind = GetExt(doc, "kind");
     if (!string.IsNullOrWhiteSpace(proofKind))
     {
-        var kindLabel = !string.IsNullOrWhiteSpace(solvesRef) ? "Вид решения" : "Вид доказательства";
+        var kindLabel = !string.IsNullOrWhiteSpace(solvesRef)
+            ? "Вид решения"
+            : (!string.IsNullOrWhiteSpace(statesRef) ? "Вид постановки" : "Вид доказательства");
         lines.Add($"    - **{kindLabel}:** `{proofKind}`");
     }
 
@@ -391,16 +400,19 @@ static void RenderConceptPage(
 
     var attachedItems = docs
         .Where(kv => string.Equals(GetExt(kv.Value, "proves"), rel, StringComparison.Ordinal)
+                  || string.Equals(GetExt(kv.Value, "states"), rel, StringComparison.Ordinal)
                   || string.Equals(GetExt(kv.Value, "solves"), rel, StringComparison.Ordinal))
-        .OrderBy(kv => kv.Key, StringComparer.Ordinal)
+        .OrderBy(kv => !string.IsNullOrWhiteSpace(GetExt(kv.Value, "states")) ? 0 : 1)
+        .ThenBy(kv => kv.Key, StringComparer.Ordinal)
         .ToArray();
     if (attachedItems.Length > 0)
     {
         foreach (var (pRel, pDoc) in attachedItems)
         {
+            var isState = !string.IsNullOrWhiteSpace(GetExt(pDoc, "states"));
             var isSol = !string.IsNullOrWhiteSpace(GetExt(pDoc, "solves"));
-            var pk = GetExt(pDoc, "kind") ?? (isSol ? "Solution" : "Proof");
-            var headingVerb = isSol ? "Решение" : "Доказательство";
+            var pk = GetExt(pDoc, "kind") ?? (isState ? "Statement" : (isSol ? "Solution" : "Proof"));
+            var headingVerb = isState ? "Постановка" : (isSol ? "Решение" : "Доказательство");
             var pTitle = pDoc.Frontmatter?.Title ?? pRel;
             lines.Add($"## {headingVerb} (`{pk}`): [{pTitle}]({RelLink(rel, pRel)})");
             lines.Add("");
