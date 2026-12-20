@@ -47,4 +47,5 @@ $$
 - [Алгебра Клиффорда–Паули на полярной ячейке](pauli-clifford-algebra-polar-cell.md)
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](superconductor-stoichiometric-shells.md)
 - [Снятие вихревой сингулярности на решётке O_2(3)](vortex-singularity-regularization.md)
+- [Полупорог плотности состояний Паули P_Pauli(3) = 2048](../definitions/pauli-density-threshold.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
