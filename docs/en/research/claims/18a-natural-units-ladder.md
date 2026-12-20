@@ -1,7 +1,7 @@
 # 18a. Естественная система единиц от одной ступени действия A_0
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `46/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,6 +19,7 @@ F_0 = \frac{\mathcal{A}_0}{dh \cdot dt}, \qquad
 m_{\arg} = \frac{2\,\mathcal{A}_0\,dt}{dh^2}.
 $$
 
+
 ## Доказательство (`Text`): [Текстовое доказательство механической лестницы от ступени действия A_0](../proofs/18a-natural-units-ladder-text.md)
 
 *Источник:* [`book/sources/chapters/00-descent/sec-coords-dh-dt.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/00-descent/sec-coords-dh-dt.tex)
@@ -33,6 +34,7 @@ $$
 
 В естественных безразмерных единицах автомата ($dh = dt = \mathcal{A}_0 = 1$) все механические кванты переноса сводятся к единице, а три базовые размерности $(\mathrm{L}, \mathrm{T}, \mathrm{M})$ классической механики возникают лишь как внешние проекции пары $(dh, dt)$ и масштаба $\mathcal{A}_0$.
 
+
 ## Следствия (где используется)
 
 - [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md)
@@ -40,7 +42,3 @@ $$
 - [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](17f-pmns-and-koide-from-c13.md) | [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md) →

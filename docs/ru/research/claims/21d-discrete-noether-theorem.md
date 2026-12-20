@@ -1,7 +1,7 @@
 # 21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `64/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -22,6 +22,7 @@
 4. $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ $\implies$ сохранение момента импульса $\mathbf{J}$ ([21c](21c-conservation-of-angular-momentum.md));
 5. целочисленность скачка ветви $k_e \in \mathbb{Z}$ на фазовом кольце $\mathbb{Z}_{512}$ $\implies$ сохранение топологического заряда $n_f \in \mathbb{Z}$ ([12a](12a-a10-flux-quantization.md)).
 
+
 ## Доказательство (`Text`): [Доказательство дискретной теоремы Нётер на O_2(3) x Z_512](../proofs/21d-discrete-noether-theorem-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
@@ -34,11 +35,8 @@
 4. $\mathrm{SO}(3)$-изотропия второго момента оболочки $O_2(3)$ в макропределе обеспечивает симметрию тензора напряжений и сохранение полного момента импульса $\mathbf{J}$ ([21c](../claims/21c-conservation-of-angular-momentum.md)).
 5. Целочисленность скачка ветви $k_e \in \mathbb{Z}$ при расщеплении $(d_0\varphi)_e = 512\,k_e + A_e$ ([12a](../claims/12a-a10-flux-quantization.md)) фиксирует сохранение топологического заряда $n_f \in \mathbb{Z}$.
 
+
 ## Следствия (где используется)
 
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md) | [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md) →

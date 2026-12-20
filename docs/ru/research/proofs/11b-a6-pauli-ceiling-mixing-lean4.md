@@ -7,5 +7,3 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean)
     - **Теорема:** `a6_gate_pauli_ceiling_256`
-
-

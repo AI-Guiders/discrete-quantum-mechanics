@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-04, quantization, deadband-41, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: ComputationalProof
+osn_kind: Proof
 kind: Computational
 proves: "claims/16a-floor0-energy-ladder-ne.md"
 file: "docs/ru/making-of/vol1-construction/ch14.md"

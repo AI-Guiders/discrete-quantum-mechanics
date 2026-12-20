@@ -1,7 +1,7 @@
 # 03. Физическое происхождение уравнения Каталана и единственность d = 3
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `5/82` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Гипотеза Каталана (`Q174955`)](https://www.wikidata.org/wiki/Q174955) · [MathWorld](https://mathworld.wolfram.com/CatalansConjecture.html)
 
 ## Предпосылки (сгенерировано из `depends_on`)
@@ -18,6 +18,7 @@ $$
 
 единственным натуральным решением которого является $d = 3$.
 
+
 ## Доказательство (`External`): [Теорема Михайлеску (бывшая гипотеза Каталана)](../proofs/03-catalan-equation-external.md)
 
 *Публикация:* Mihăilescu, P. (2004). Primary Cyclotomic Units and a Proof of Catalan's Conjecture. J. Reine Angew. Math. (Crelle), 572, 167–195. ([источник](https://mathworld.wolfram.com/CatalansConjecture.html))
@@ -32,17 +33,14 @@ $$
 
 В частности, для $1 + 2^d = d^2$ это гарантирует, что $d = 3$ остаётся единственным решением даже при отказе от фиксации показателей $(p, q) = (2, d)$ в классе всех совершенных степеней.
 
+
 ## Доказательство (`Machine`): [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](../proofs/03-catalan-equation-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `catalan_lock_iff_d3, eq_three_of_catalan_lock`
 
-
-
 ## Доказательство (`Machine`): [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](../proofs/03-catalan-equation-mathlib.md)
 
 *Lean 4 (Mathlib):* [`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MathlibBridge/MathlibBridge/CatalanBridge.lean) · `catalan_pow_eq_iff, catalanLock_iff_three`
-
-
 
 ## Доказательство (`Text`): [Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3](../proofs/03-catalan-equation-text.md)
 
@@ -71,6 +69,7 @@ $$
 
 Таким образом, $d = 3$ — единственное натуральное решение уравнения $1 + 2^d = d^2$.
 
+
 ## Следствия (где используется)
 
 - [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md)
@@ -78,7 +77,3 @@ $$
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [02c. Обратимость и двухтактовость локальной эволюции](02c-reversible-two-step-evolution.md) | [04d. Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md) →

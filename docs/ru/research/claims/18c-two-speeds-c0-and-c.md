@@ -1,7 +1,7 @@
 # 18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `48/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -24,6 +24,7 @@
     причём $\kappa$ определяется геометрией $O_2(3)$, а не является свободным параметром;
 2. неравенство $c_0 > c$ **не** порождает в $\mathcal{T}$ состояний со сверхсветовой групповой скоростью $v > c$, так как наблюдатель в $\mathcal{T}$ не имеет прямого кинематического доступа к отдельному тактовому звену в $\mathcal{M}$.
 
+
 ## Доказательство (`Computational`): [CE-M-00 / CE-M-01: две скорости (c_0 = sqrt(2) c) и макросветовой конус](../proofs/18c-two-speeds-c0-and-c-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol1-construction/ch14.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol1-construction/ch14.md)
@@ -35,11 +36,10 @@
 1. **CE-M-00 (`Kappa_bottom_up`):** независимая сшивка такта $dt = t_P / \sqrt{2}$ и шага $dh = \ell_P$ воспроизводит скорость света $c = \kappa\,c_0 = c_0 / \sqrt{2}$ без кругового ввода констант СИ.
 2. **CE-M-01 (suite `t_macro`):** прогон волновых пакетов в 3D-автомате после пространственного осреднения $\mathcal{B}_N$ ($N \ge 1$) подтверждает изотропный фронт со скоростью $c$ без превышения светового конуса.
 
+
 ## Доказательство (`Machine`): [Машинное доказательство операторного отношения c_0/c (UnifiedOperators.lean)](../proofs/18c-two-speeds-c0-and-c-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/UnifiedOperators.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/UnifiedOperators.lean) · `quantum_entanglement_c0_causal_holonomy_and_tsirelson_bound`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство отношения c_0 / c = sqrt(2) и запрета доступа к c_0](../proofs/18c-two-speeds-c0-and-c-text.md)
 
@@ -53,13 +53,10 @@
 
 2. **Запрет сверхсветового доступа к $c_0$ из $\mathcal{T}$:** любой макроскопический прибор в сорте $\mathcal{T}$ извлекает наблюдаемые через линейный оператор осреднения $\mathcal{B}_N$ ([14](../claims/14-measurement-commutativity-bn.md)) на пространственных масштабах $N \gg 1$. Поскольку $\mathcal{B}_N$ усредняет по всем $12$ направлениям на каждом шаге и в силу каузальности $A_1$ ([08a](../claims/08a-a1-causality.md)) ни одно изотропное возмущение не может выходить за вписанную сферу радиуса $c\,\Delta t$, групповая скорость переноса сигнала в $\mathcal{T}$ ограничена сверху величиной $c$: замена $c \mapsto c_0$ не входит в допустимые проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
 
+
 ## Следствия (где используется)
 
 - [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md)
 - [25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa](25b-tsirelson-bound-2sqrt2-from-kappa.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](18b-planck-si-bridge.md) | [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md) →

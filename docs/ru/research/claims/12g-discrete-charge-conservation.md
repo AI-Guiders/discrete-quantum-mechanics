@@ -1,7 +1,7 @@
 # 12g. Тождественное сохранение вихревого заряда без внешних источников
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `32/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -15,6 +15,7 @@
 $$
 d_0^\dagger(d_1^\dagger B) = 512\,(d_0^\dagger d_1^\dagger n) \equiv 0.
 $$
+
 
 ## Доказательство (`Text`): [Текстовое доказательство сохранения вихревого заряда](../proofs/12g-discrete-charge-conservation-text.md)
 
@@ -39,10 +40,7 @@ $$
     \bigl(d_0^\dagger(d_1^\dagger B)\bigr)_x = 512\,\bigl(d_0^\dagger d_1^\dagger n\bigr)_x \equiv 0.
     $$
 
+
 ## Следствия (где используется)
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](12f-discrete-ampere-gauss-electric.md) | [13. Сохранение информации, периодичность и возврат Пуанкаре](13-bijection-and-poincare-recurrence.md) →

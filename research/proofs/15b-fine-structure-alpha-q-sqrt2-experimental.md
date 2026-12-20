@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-02, alpha, codata, dqm]
 domain: electrodynamics
 sort: M
-osn_kind: BenchmarkProof
+osn_kind: Proof
 kind: Benchmark
 proves: "claims/15b-fine-structure-alpha-q-sqrt2.md"
 dataset: "CODATA-2022 (alpha_fs^-1 = 137.035999177(21))"

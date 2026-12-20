@@ -7,5 +7,3 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean)
     - **Теорема:** `closed_form_organism_genesis_in_environment_operator`
-
-

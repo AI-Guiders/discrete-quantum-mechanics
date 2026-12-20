@@ -7,5 +7,3 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/CosmologyHalo.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/CosmologyHalo.lean)
     - **Теорема:** `catalan_equivalence_halo_16_3_and_automaton_vacuum_acceleration, no_dark_matter_and_vacuum_holonomy_halo`
-
-

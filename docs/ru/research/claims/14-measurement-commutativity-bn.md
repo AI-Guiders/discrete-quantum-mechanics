@@ -1,7 +1,7 @@
 # 14. Точная коммутативность оператора измерения B_N при конечном N >= 1
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `34/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -17,17 +17,14 @@ $$
 \operatorname{div}_{\mathrm{cube}} B^{(N)}(x,t) \equiv 0, \qquad \Delta_t B_f^{(N)}(x,t) + \bigl(d_1 E^{(N)}\bigr)_f(x,t) \equiv 0.
 $$
 
+
 ## Доказательство (`Machine`): [Машинное доказательство положительности знаменателя D >= 8192 (WorldTrajectory.lean)](../proofs/14-measurement-commutativity-bn-denom-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `gravity_denominator_strictly_positive_floor_8192`
 
-
-
 ## Доказательство (`Machine`): [Машинное доказательство коммутативности B_N (HolonomyMaxwell.lean)](../proofs/14-measurement-commutativity-bn-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `instrument_convolution_plaquette_flux_exact, instrument_convolution_gauss_monopole_free_exact, instrument_convolution_faraday_law_exact`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство коммутативности макроизмерения B_N](../proofs/14-measurement-commutativity-bn-text.md)
 
@@ -62,6 +59,7 @@ $$
     D^{(N)}(x, t) = \sum_{z \in \Omega_N} W_N(z)\,D(x - z, t) \ge \left(\sum_{z \in \Omega_N} W_N(z)\right) \cdot 8192 = 8192 > 0.
     $$
 
+
 ## Следствия (где используется)
 
 - [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
@@ -69,7 +67,3 @@ $$
 - [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [13. Сохранение информации, периодичность и возврат Пуанкаре](13-bijection-and-poincare-recurrence.md) | [15a. Теорема M_hat = 97: полное число каналов кулоновской силы](15a-coulomb-force-channels-m97.md) →

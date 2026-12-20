@@ -1,7 +1,7 @@
 # 15a. Теорема M_hat = 97: полное число каналов кулоновской силы
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `35/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,11 +19,10 @@ $$
 
 В $d = 3$ ($z = 12$, $\kappa = 1/\sqrt{2}$, $|\triangle| = 8$) это даёт $\hat M = 1 + 12 \times 8 = 97$.
 
+
 ## Доказательство (`Machine`): [Машинное доказательство M_hat = 97 (Spec.lean)](../proofs/15a-coulomb-force-channels-m97-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `mHat_d3_gaussian_factorization`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство числа каналов силы M_hat = 97](../proofs/15a-coulomb-force-channels-m97-text.md)
 
@@ -38,6 +37,7 @@ $$
 2. **Битовая интерпретация ($1 + 96 = 97$):** в $9$-битном регистре фазы $\mathbb{Z}_{512}$ ([04a](../claims/04a-z512-phase-ring.md)) один старший бит занят индикатором топологического ядра ($b = 1$, [определение занятости](../definitions/binary-occupancy.md)), что даёт $1$ центральное место удержания импульса, а оставшиеся $\mathrm{mod\_bits} - 1 = 8$ иерархических битов передают поток по $z = 12$ рёбрам $O_2(3)$, давая $12 \times 8 = 96$ периферийных каналов.
 3. **Закон $1/N^2$ и нулевое приближение $\alpha_0$:** при изотропном сферическом разведении потока от точечного заряда на шаге $N \in \mathbb{N}$ полная сила распределяется по $\hat M$ каналам пропорционально площади сферы, давая $F = F_{\mathrm{prim}} / (\hat M\,N^2)$, а отношение вписанной и описанной сфер $\kappa = 1/\sqrt{2}$ фиксирует сферическое приближение $\alpha_0 = \kappa / \hat M = 1 / (97\sqrt{2})$, откуда $\alpha_0^{-1} = 97\sqrt{2} \approx 137{,}179$.
 
+
 ## Следствия (где используется)
 
 - [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
@@ -46,7 +46,3 @@ $$
 - [2026-12-19: Счёт каналов M_hat = 97, мягкая грань d_soft = 7 и ловушка знаков](../diary/2026-12-19-06-alpha-m97-dsoft7-and-digit-trap.md)
 - [Задача: приведение alpha_fs^-1 к Q(sqrt(2)) и оценка целой части](../problems/alpha-fs-q-sqrt2-reduction.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [14. Точная коммутативность оператора измерения B_N при конечном N >= 1](14-measurement-commutativity-bn.md) | [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md) →

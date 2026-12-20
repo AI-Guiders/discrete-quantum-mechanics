@@ -1,7 +1,7 @@
 # 18b. Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `47/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -20,6 +20,7 @@ E_0 = \kappa\,E_P = \frac{E_P}{\sqrt{2}}, \qquad
 c = \kappa\,c_0 \implies c_0 = \sqrt{2}\,c.
 $$
 
+
 ## Доказательство (`Text`): [Текстовое доказательство планковской сшивки с системой СИ](../proofs/18b-planck-si-bridge-text.md)
 
 *Источник:* [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
@@ -34,6 +35,7 @@ $$
 
 Постоянная тонкой структуры $\alpha_{\mathrm{fs}}$ при этом остаётся безразмерной ($[\alpha_{\mathrm{fs}}] = 1$), а элементарный заряд $e_0$ ([определение](../definitions/fine-structure-constant-t.md)) служит переводным множителем от целого числа намотки $n \in \mathbb{Z}$ к кулонам.
 
+
 ## Следствия (где используется)
 
 - [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
@@ -41,7 +43,3 @@ $$
 - [20a. Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md) | [18c. Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md) →

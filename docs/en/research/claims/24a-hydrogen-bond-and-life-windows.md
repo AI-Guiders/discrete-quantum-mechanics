@@ -1,7 +1,7 @@
 # 24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `75/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -25,11 +25,10 @@
 
     а оптическое окно земного фотосинтеза ($m_{\mathrm{env}} = 0$, от $|\triangle| = 8$ до $N_\varphi = 13$ квантов) лежит в диапазоне $\bigl[\frac{126}{13},\, \frac{63}{4}\bigr]$ (пики $\approx 441{,}61\text{ нм}$ и $717{,}62\text{ нм}$ при ридберговском масштабе $2\pi a_0 \alpha_{\mathrm{fs}}^{-1} \approx 45{,}563\text{ нм}$).
 
+
 ## Доказательство (`Machine`): [Формальная верификация делителя N_HB = 63 и окон жизни (7:2:1) в Lean 4](../proofs/24a-hydrogen-bond-and-life-windows-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean) · `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator`
-
-
 
 ## Доказательство (`Text`): [Вывод делителя N_HB = 63 и трёх фотонных окон жизни](../proofs/24a-hydrogen-bond-and-life-windows-text.md)
 
@@ -47,11 +46,8 @@ $$
 
 Для земного режима $m_{\mathrm{env}} = 0$ ($\widehat{\Lambda}_{\mathrm{soft}}^{(0)} = 126$) когерентное деление на число квантов от $N_\varphi = 13$ до $|\triangle| = 8$ даёт границы оптического окна $\widehat{\Lambda}_{13}^{(0)} = 126/13$ и $\widehat{\Lambda}_8^{(0)} = 126/8 = 63/4$. При ридберговском масштабе $\lambda_{\mathrm{Ry}} = 2\pi a_0 \alpha_{\mathrm{fs}}^{-1} \approx 45{,}56335\text{ нм}$ ([15b](../claims/15b-fine-structure-alpha-q-sqrt2.md)) они отвечают длинам волн $\frac{126}{13}\,\lambda_{\mathrm{Ry}} \approx 441{,}61\text{ нм}$ и $\frac{63}{4}\,\lambda_{\mathrm{Ry}} \approx 717{,}62\text{ нм}$.
 
+
 ## Следствия (где используется)
 
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [23d. Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](23d-bbn-helium-and-recombination.md) | [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](24b-tetrapyrrole-biometal-selection.md) →

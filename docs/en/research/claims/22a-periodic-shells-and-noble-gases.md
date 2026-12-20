@@ -1,7 +1,7 @@
 # 22a. Подоболочки (s, p, d, f) и благородные газы из инвариантов O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `66/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -34,11 +34,10 @@
     \mathrm{Og} = 118.
     $$
 
+
 ## Доказательство (`Machine`): [Формальная верификация периодической таблицы в Lean 4 (MendeleevPeriodicTable.lean)](../proofs/22a-periodic-shells-and-noble-gases-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/MendeleevPeriodicTable.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/MendeleevPeriodicTable.lean) · `generative_periodic_table_feynman_core_limits_and_end_to_end_dna_genesis`
-
-
 
 ## Доказательство (`Text`): [Вывод ёмкостей подоболочек и атомных номеров благородных газов](../proofs/22a-periodic-shells-and-noble-gases-text.md)
 
@@ -64,12 +63,9 @@ $$
 \mathrm{Og} = 86 + 32 = 118.
 $$
 
+
 ## Следствия (где используется)
 
 - [22b. Ядерные магические оболочки и остров стабильности N = 184](22b-nuclear-magic-shells-and-island-184.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md) | [22b. Ядерные магические оболочки и остров стабильности N = 184](22b-nuclear-magic-shells-and-island-184.md) →

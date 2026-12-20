@@ -1,7 +1,7 @@
 # 17f. Углы смешивания PMNS и инвариант Коидэ из слоёв C_13
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `45/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -18,11 +18,10 @@ $$
 Q_{\mathrm{Koide}} = \frac{d - 1}{d} = \frac{2}{3}.
 $$
 
+
 ## Доказательство (`Machine`): [Машинная проверка углов PMNS и инварианта Коидэ (ParticleSpectrum.lean)](../proofs/17f-pmns-and-koide-from-c13-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `pmns_and_koide_ratios`
-
-
 
 ## Доказательство (`Text`): [Текстовый вывод углов PMNS и инварианта Коидэ из C_13](../proofs/17f-pmns-and-koide-from-c13-text.md)
 
@@ -47,10 +46,7 @@ $$
     Q_{\mathrm{Koide}} = \frac{\sum_{g=0}^2 m_g}{\left(\sum_{g=0}^2 \sqrt{m_g}\right)^2} = \frac{3\mu_0^2\bigl(1 + 2\cdot \frac{1}{2}\bigr)}{9\mu_0^2} = \frac{2}{3} = \frac{d - 1}{d}.
     $$
 
+
 ## Следствия (где используется)
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [17e. Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md) | [18a. Естественная система единиц от одной ступени действия A_0](18a-natural-units-ladder.md) →

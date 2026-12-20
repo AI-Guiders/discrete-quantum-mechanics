@@ -1,7 +1,7 @@
 # 21a. Закон сохранения энергии
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `58/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -25,6 +25,7 @@
     $$
     \partial_t \mathcal{E} + \nabla \cdot \mathbf{S} = 0.
     $$
+
 
 ## Доказательство (`Text`): [Вывод закона сохранения энергии из шага Верле и квантовой лестницы](../proofs/21a-conservation-of-energy-text.md)
 
@@ -50,11 +51,8 @@ $$
 \partial_t \mathcal{E} + \nabla \cdot \mathbf{S} = 0.
 $$
 
+
 ## Следствия (где используется)
 
 - [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы](20f-symmetric-strain-tensor-dof-lemma.md) | [21b. Закон сохранения импульса](21b-conservation-of-momentum.md) →

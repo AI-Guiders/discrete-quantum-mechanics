@@ -27,6 +27,7 @@ $$
 
 Найти $\operatorname{rank} M$, размерность ядра $\dim\ker M$ и параметризацию общего решения в свободных координатах $(A_{11}, A_{12})$.
 
+
 ## Решение (`Text`): [Блочное решение системы Ma = 0 и параметризация ядра](../solutions/gw-kernel-matrix-m-text.md)
 
 Разобьём матрицу $M = \begin{pmatrix} T & K \end{pmatrix}$ и вектор $a = \begin{pmatrix} a_{\mathrm{dep}} \\ a_{\mathrm{free}} \end{pmatrix}$ на блоки для зависимых координат $a_{\mathrm{dep}} = (A_{13}, A_{23}, A_{33}, A_{22})^T$ и свободных координат $a_{\mathrm{free}} = (A_{11}, A_{12})^T$:
@@ -66,3 +67,4 @@ A_{13} = 0, \qquad A_{23} = 0, \qquad A_{33} = 0, \qquad A_{22} = -A_{11},
 $$
 
 что в [поляризационном базисе ($e^+, e^\times$)](../definitions/gw-polarizations-plus-cross.md) даёт параметризацию $A = A_{11}\,e^+ + A_{12}\,e^\times$.
+

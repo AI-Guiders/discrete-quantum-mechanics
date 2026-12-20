@@ -1,7 +1,7 @@
 # 20f. Лемма: симметрия тензора деформации h_ij и 6 степеней свободы
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `gravity` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `57/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -15,6 +15,7 @@
 $$
 \dim_{\mathrm{sym}}(h) = \frac{d(d + 1)}{2} = 6 = |\square|.
 $$
+
 
 ## Доказательство (`Text`): [Вывод симметрии h_ij = h_ji и подсчёт d(d+1)/2 = 6 компонент](../proofs/20f-symmetric-strain-tensor-dof-lemma-text.md)
 
@@ -35,11 +36,8 @@ $$
 
     При $d = 3$ это даёт $\frac{3 \cdot 4}{2} = 6$, что совпадает с числом квадратных граней $|\square| = 6$ кубооктаэдра $O_2(3)$.
 
+
 ## Следствия (где используется)
 
 - [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [20d. Отсутствие вакуумной катастрофы (Lambda_M = 0) и горизонтная кривизна пузыря](20d-vacuum-catastrophe-cancellation-and-horizon-lambda.md) | [21a. Закон сохранения энергии](21a-conservation-of-energy.md) →

@@ -1,7 +1,7 @@
 # 10. Теорема A13: единственность двухшагового симплектического закона Верле
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `20/82` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [Интегрирование Верле (`Q2984997`)](https://www.wikidata.org/wiki/Q2984997)
 
 ## Предпосылки (сгенерировано из `depends_on`)
@@ -16,11 +16,10 @@
 
 Двухтактовая рекурсия $(q, p) \mapsto (\alpha q + \beta p + \Phi, q)$ на $\mathbb{Z}_{512}^2$ обратима и сохраняет фазовый объём тогда и только тогда, когда $(\alpha, \beta) = (2, -1)$ ($A_{13}$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство единственности шага Верле A13 в Lean 4](../proofs/10-symplectic-verlet-a13-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `verlet_coefficients_uniqueness_from_a13, a13_verlet_from_clock_shift_and_unit_symplectic_det`
-
-
 
 ## Доказательство (`Text`): [Доказательство единственности симплектического шага Верле A13](../proofs/10-symplectic-verlet-a13-text.md)
 
@@ -40,6 +39,7 @@ $$
 q' \equiv 2q - p + \Phi \pmod{512}, \qquad p \equiv 2p' - q' + \Phi \pmod{512}.
 $$
 
+
 ## Следствия (где используется)
 
 - [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](11b-a6-pauli-ceiling-mixing.md)
@@ -49,7 +49,3 @@ $$
 - [21b. Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [09c. Теорема A4: спинорная когерентность U(1) x SU(2)](09c-a4-spinor-coherence.md) | [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md) →

@@ -1,7 +1,7 @@
 # 24c. Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `77/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -22,11 +22,10 @@
     10k^2 + 2 \ne 147 \qquad \forall\,k \in \mathbb{N}.
     $$
 
+
 ## Доказательство (`Machine`): [Формальная верификация шара B_3 = 147 и морфогенеза в Lean 4](../proofs/24c-chromatin-nucleosome-147-and-capsids-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/OntogenyMutagenesis.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/OntogenyMutagenesis.lean) · `closed_form_organism_genesis_in_environment_operator`
-
-
 
 ## Доказательство (`Text`): [Доказательство мощности нуклеосомы B_3 = 147 и несовпадения с 10k^2 + 2](../proofs/24c-chromatin-nucleosome-147-and-capsids-text.md)
 
@@ -46,11 +45,8 @@ $$
 
 Следовательно, ни при каком $k \in \mathbb{N}$ оболочка вирусного капсида Каспара–Клуга не совпадает с $147$.
 
+
 ## Следствия (где используется)
 
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [24b. Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](24b-tetrapyrrole-biometal-selection.md) | [24d. Аллометрическая лестница (k - 1)/k для режимов метаболизма](24d-allometry-scaling-ladder.md) →

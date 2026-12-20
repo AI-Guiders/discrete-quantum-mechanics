@@ -1,7 +1,7 @@
 # 22e. Когерентное схлопывание барьера реакции на угле A_coh = 139
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `70/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,11 +19,10 @@ $$
 
 При таком $12$-лучевом когерентном сдвиге знаменатель импеданса ворот сбрасывается с фонового уровня до квантового пола $\varepsilon = K_P Q_\square = 8192$.
 
+
 ## Доказательство (`Machine`): [Формальная верификация когерентного схлопывания барьера 139 в Lean 4](../proofs/22e-coherent-barrier-collapse-139-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ContinuumPhysics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ContinuumPhysics.lean) · `coherent_cuboctahedron_barrier_collapse_587x`
-
-
 
 ## Доказательство (`Text`): [Вывод когерентного схлопывания барьера при A_coh = 139](../proofs/22e-coherent-barrier-collapse-139-text.md)
 
@@ -43,11 +42,8 @@ $$
 
 При когерентном выравнивании всех $12$ лучей на $A_{\mathrm{coh}} = 139$ отрицательный вклад $12\,C(139) = -132$ перевешивает положительный барьер $Q_\square = 128$ в числителе голономного импеданса (а при больших $\mu \le K_P = 64$, [11a](../claims/11a-a7-density-ceiling.md)), сбрасывая знаменатель до защитного квантового пола $\varepsilon = K_P Q_\square = 64 \cdot 128 = 8192$.
 
+
 ## Следствия (где используется)
 
 - [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md) | [23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md) →

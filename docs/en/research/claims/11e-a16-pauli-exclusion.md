@@ -1,8 +1,8 @@
 # 11e. Теорема A16: стационарность фермионного запрета Паули
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Принцип Паули (`Q131594`)](https://www.wikidata.org/wiki/Q131594) · [nLab](https://ncatlab.org/nlab/show/Pauli%20exclusion%20principle) · [БРЭ](https://bigenc.ru/c/printsip-pauli-c24b81)
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `25/82` · **Язык:** `ru-RU`
+    - **Wikidata / Справочники:** [Принцип Паули (`Q131594`)](https://www.wikidata.org/wiki/Q131594) · [nLab](https://ncatlab.org/nlab/show/Pauli exclusion principle) · [БРЭ](https://old.bigenc.ru/text/printsip-pauli-c24b81)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -13,11 +13,10 @@
 
 Фермионный предикат запрета Паули стационарен вдоль траекторий эволюции и вносит постоянный сдвиг полуоборота $\Phi_{\mathrm{Pauli}} = 256$ тиков ($A_{16}$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство A16 (PolarVerletParabola.lean)](../proofs/11e-a16-pauli-exclusion-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `pauli_predicate_time_invariant`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство стационарности запрета Паули A16](../proofs/11e-a16-pauli-exclusion-text.md)
 
@@ -29,10 +28,7 @@
     - при $a \le 0$ имеем $\mathrm{wrap}_{512}(a + 256) = a + 256 \in (0, 256]$, откуда $C(a + 256) = 128 - (a + 256) = -(128 + a) = -C(a)$.
     Поскольку $S(\varphi) = C(\varphi - 128)$, аналогично выполняется $S(\varphi + 256) = -S(\varphi)$, что воспроизводит фермионную смену знака $e^{i\pi} = -1$, а повторный сдвиг возвращает исходное состояние ($256 + 256 \equiv 0 \pmod{512}$).
 
+
 ## Следствия (где используется)
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](11d-a14-u1-cpt-symmetry.md) | [12a. Теорема A10: целочисленное квантование потока и заряда](12a-a10-flux-quantization.md) →

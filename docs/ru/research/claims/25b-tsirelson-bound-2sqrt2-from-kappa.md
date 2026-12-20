@@ -1,7 +1,7 @@
 # 25b. Геометрическая лестница Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `80/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -18,11 +18,10 @@ S_{\mathrm{LHV}} = d - 1 = 2, \qquad
 S_{\mathrm{QM}} = \frac{d - 1}{\kappa} = \frac{c_0}{c}\,S_{\mathrm{LHV}} = 2\sqrt{2}.
 $$
 
+
 ## Доказательство (`Machine`): [Формальная верификация предела Цирельсона S_QM^2 = 2 * S_LHV^2 в Lean 4](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ReversibleComputing.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ReversibleComputing.lean) · `reversible_computing_zero_landauer_heat_and_paradox_resolutions_operator`
-
-
 
 ## Доказательство (`Text`): [Вывод лестницы Белла–Цирельсона (sqrt(2), 2, 2 sqrt(2)) из kappa = 1/sqrt(2)](../proofs/25b-tsirelson-bound-2sqrt2-from-kappa-text.md)
 
@@ -38,11 +37,8 @@ $$
 S_{\mathrm{QM}} = \frac{S_{\mathrm{LHV}}}{\kappa} = 2\sqrt{2}, \qquad S_{\mathrm{QM}}^2 = \left(\frac{c_0}{c}\right)^2 S_{\mathrm{LHV}}^2 = 8.
 $$
 
+
 ## Следствия (где используется)
 
 - [Continuous Quantum Mechanics (CQM): эффективная предельная теория](../theories/cqm.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md) | [Окно ветвления сплайсинга интронов 12..42](splicing-branch-window-12-42.md) →

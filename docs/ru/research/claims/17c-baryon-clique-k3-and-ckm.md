@@ -1,7 +1,7 @@
 # 17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `42/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -22,6 +22,7 @@
 
 2. квант упаковки $\delta_{\mathrm{pack}} = \kappa^2 / z = 1/24$ фиксирует магнитные моменты протона и нейтрона $\mu_p/\mu_N = 67/24$, $\mu_n/\mu_N = -23/12$ ($\mu_p + \mu_n = 7/8\,\mu_N$).
 
+
 ## Доказательство (`Benchmark`): [CE-F-04: сверка вихревого атласа C_13, матриц CKM/PMNS и времён жизни с PDG](../proofs/17c-baryon-clique-k3-and-ckm-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol2-floors/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch07.md)
@@ -32,11 +33,10 @@
 
 Сверка комбинаторных предсказаний $\mathcal{C}_{13}$ и $\hat M = 4^2 + 9^2 = 97$ с данными PDG подтверждает согласие без свободных параметров: $\bar\rho = 0{,}1538$ (PDG $0{,}159 \pm 0{,}010$), $\bar\eta = 0{,}3462$ (PDG $0{,}348 \pm 0{,}010$), $\lambda = 0{,}22436$ (PDG $0{,}22500 \pm 0{,}00067$), $\gamma = 66{,}04^\circ$ (PDG $65{,}4^\circ \pm 2{,}5^\circ$).
 
+
 ## Доказательство (`Machine`): [Машинная проверка CKM и моментов нуклонов (ParticleSpectrum.lean)](../proofs/17c-baryon-clique-k3-and-ckm-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ParticleSpectrum.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ParticleSpectrum.lean) · `ckm_and_nucleon_moments`
-
-
 
 ## Доказательство (`Text`): [Текстовый вывод CKM и моментов нуклонов из M_hat = 4^2 + 9^2](../proofs/17c-baryon-clique-k3-and-ckm-text.md)
 
@@ -70,12 +70,9 @@
     \frac{\mu_n}{\mu_N} = \frac{7}{8} - \frac{67}{24} = \frac{21 - 67}{24} = -\frac{46}{24} = -\frac{23}{12} \approx -1{,}9167.
     $$
 
+
 ## Следствия (где используется)
 
 - [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](23c-baryon-asymmetry-eta-b.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [17b. Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](17b-electron-rotor-1-1-4-7.md) | [17d. Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](17d-electroweak-and-strong-couplings.md) →

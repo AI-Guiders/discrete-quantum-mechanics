@@ -1,7 +1,7 @@
 # 12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `31/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -17,6 +17,7 @@ $$
 (d_0^\dagger E)_x = -(d_0^\dagger d_0\,\Delta_t\varphi)_x + 512\,\Delta_t(d_0^\dagger k)_x, \qquad
 (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
 $$
+
 
 ## Доказательство (`Text`): [Текстовое доказательство второй пары Максвелла как тождества ветвей](../proofs/12f-discrete-ampere-gauss-electric-text.md)
 
@@ -46,11 +47,8 @@ $$
     (d_1^\dagger B - \Delta_t E)_e = 512\,(d_1^\dagger n)_e + (\Delta_t^2 A)_e.
     $$
 
+
 ## Следствия (где используется)
 
 - [12g. Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [12e. Дискретный закон Фарадея на гранях решётки](12e-discrete-faraday-law.md) | [12g. Тождественное сохранение вихревого заряда без внешних источников](12g-discrete-charge-conservation.md) →

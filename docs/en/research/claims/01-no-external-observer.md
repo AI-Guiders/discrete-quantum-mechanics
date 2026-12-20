@@ -1,17 +1,16 @@
 # 01. Отсутствие внешнего наблюдателя (замкнутость природы по взаимодействиям)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Axiom`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Axiom`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `1/82` · **Язык:** `ru-RU`
 
 ## Утверждение
 
 Внешнего наблюдателя за пределами физической природы $\mathfrak{U}$ не существует: любой наблюдатель, прибор и носитель сигнала сам состоит из элементов $\mathfrak{U}$ и взаимодействует внутри неё.
 
+
 ## Доказательство (`Machine`): [Формальное доказательство в Lean 4 (Spec.lean / HardwarePhotovoltaics.lean)](../proofs/01-no-external-observer-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `internal_observer_no_outside_lattice_and_sat_semantic_isomorphism_operator`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство отсутствия внешнего наблюдателя](../proofs/01-no-external-observer-text.md)
 
@@ -29,6 +28,7 @@
 
 Следовательно, описание системы обязано строиться строго изнутри $\mathfrak{U}$, без обращения к внешнему наблюдателю или внешнему оракулу.
 
+
 ## Следствия (где используется)
 
 - [02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md)
@@ -37,7 +37,3 @@
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
 - [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-[02a. Отсутствие внешней памяти у физической природы](02a-no-external-memory.md) →

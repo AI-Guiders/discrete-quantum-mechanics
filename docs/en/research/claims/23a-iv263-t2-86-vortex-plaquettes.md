@@ -1,7 +1,7 @@
 # 23a. Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Corollary`) · **Домен:** `cosmology` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `71/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -16,6 +16,7 @@
 $$
 N_{\mathrm{vortex}}(t = 2) = 2N_\varphi + 2N_\varphi + (2N_\varphi + |\triangle|) = 26 + 26 + 34 = |\square|\,N_\varphi + |\triangle| = 86.
 $$
+
 
 ## План эксперимента (`ExperimentPlan`): [План CE-C-01 / CE-C-04: 3D-прогон сида IV(3) = 263 и контроль хиральности](../plans/ce-c-01-iv263-3d-plan.md)
 
@@ -32,6 +33,7 @@ $$
 1. **Контроль хиральности:** парный запуск от $\mathrm{IV} = 263$ и инвертированного по старшему биту $\mathrm{IV} = 7$ с подсчётом числа вихревых плакетов на $t = 2$ и знака суммарного заряда $\sum n$.
 2. **Масштабная независимость:** сопоставление траекторий до $\tau = 512$ на решётках $36^3, 48^3, 54^3, 60^3$ при фиксированном фазовом классе центра `11`.
 
+
 ## Доказательство (`Computational`): [CE-C-01 / CE-C-04: 3D-прогон сида IV(3) = 263 против IV = 7 и горлышко 256](../proofs/23a-iv263-t2-86-vortex-plaquettes-experimental.md)
 
 *Источник:* [`docs/ru/making-of/vol3-cosmology/ch06.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol3-cosmology/ch06.md)
@@ -45,11 +47,10 @@ $$
 1. **CE-C-01 (контроль хиральности $\mathrm{IV} = 263$ vs $\mathrm{IV} = 7$):** инверсия старшего бита $b_{\mathrm{chir}}: 1 \mapsto 0$ обращает знак суммарного топологического заряда $\sum n$, а на $t = 2$ рождается ровно $86$ вихревых плакетов.
 2. **CE-C-04 (инвариантность объёма $36^3, 48^3, 54^3, 60^3$):** при фиксированном фазовом классе центра `11` траектория до $\tau = 512$ побитово идентична и проходит через полупериодное горлышко $\tau_{\mathrm{neck}} = 256$.
 
+
 ## Доказательство (`Machine`): [Формальная верификация рождения 86 вихревых плакетов в Lean 4](../proofs/23a-iv263-t2-86-vortex-plaquettes-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `iv263_full_3d_lattice_t0_t1_t2_census, t2_vortex_loop_census_and_eta_b_rational`
-
-
 
 ## Доказательство (`Text`): [Подсчёт 86 вихревых плакетов из IV(3) = 263 на такте t = 2](../proofs/23a-iv263-t2-86-vortex-plaquettes-text.md)
 
@@ -65,11 +66,8 @@ $$
 
 В силу точной нильпотентности $d_2 d_1 = 0$ ([12a](../claims/12a-a10-flux-quantization.md)) дивергенция $n_f$ на каждом элементарном кубе равна нулю.
 
+
 ## Следствия (где используется)
 
 - [23c. Барион-фотонное отношение Вселенной eta_B = (45/208) alpha_fs^4](23c-baryon-asymmetry-eta-b.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md) | [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md) →

@@ -1,7 +1,7 @@
 # 12c. Теорема A9: дискретные условия Коши–Римана и пифагоров ротатор
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M|T` · **Статус:** `stable` · **Порядок в DAG:** `28/82` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [условия Коши — Римана (`Q622741`)](https://www.wikidata.org/wiki/Q622741) · [MathWorld](https://mathworld.wolfram.com/Cauchy-RiemannEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Cauchy-Riemann_equations) · [ProofWiki](https://proofwiki.org/wiki/Cauchy-Riemann_Equations)
 
 ## Предпосылки (сгенерировано из `depends_on`)
@@ -14,11 +14,10 @@
 
 На квадратной грани оболочки $O_2(3)$ со стороной квадранта $Q_\square = 128$ выполняются дискретные соотношения Коши–Римана в виде точного целочисленного ротатора ($A_9$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство A9 (FaceAlgebra.lean)](../proofs/12c-a9-discrete-cauchy-riemann-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_all_512, pythagorean_rotator_identity_all_512`
-
-
 
 ## Доказательство (`Text`): [Вывод тождеств квадратной грани C(A), S(A) и пифагорова ротатора](../proofs/12c-a9-discrete-cauchy-riemann-text.md)
 
@@ -46,11 +45,8 @@
 
     а при $C(A) = 0$ (то есть $|a| = 128 \implies |S(A)| = 128$) получаем $P_x = 0$, $P_y = \pm 2\cdot 128^2$, $P_r = 2\cdot 128^2$, так что $P_x^2 + P_y^2 = P_r^2$ выполняется для всех $A \in \mathbb{Z}$.
 
+
 ## Следствия (где используется)
 
 - [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [12b. Теорема A11: топологическая устойчивость вихрей](12b-a11-vortex-stability.md) | [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md) →

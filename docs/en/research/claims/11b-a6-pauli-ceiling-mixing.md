@@ -1,7 +1,7 @@
 # 11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `22/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -12,11 +12,10 @@
 
 На кольце $\mathbb{Z}_{512}$ направленный фазовый сдвиг ограничен полупериодом $\Phi_{\mathrm{Pauli}}(3) = 256$, выше которого наступает фазовое перемешивание при сохранении обратимости ($A_6$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство A6 в Lean 4 (WorldTrajectory.lean)](../proofs/11b-a6-pauli-ceiling-mixing-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · `a6_gate_pauli_ceiling_256`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство полупериода Паули A6 (256 тиков)](../proofs/11b-a6-pauli-ceiling-mixing-text.md)
 
@@ -30,12 +29,9 @@
 
 2. В связке с обратимым шагом Верле [10](../claims/10-symplectic-verlet-a13.md) сверхпороговые сдвиги закручивают фазу по всему кольцу $\mathbb{Z}_{512}$, порождая обратимое фазовое перемешивание без потери информации.
 
+
 ## Следствия (где используется)
 
 - [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md)
 - [21e. Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md) | [11c. Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](11c-a8-heisenberg-deadband-41.md) →

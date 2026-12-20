@@ -1,7 +1,7 @@
 # 22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `69/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -21,11 +21,10 @@
     причём $|A| < 128$ отвечает области связывания ($C(A) > 0$), $|A^\ddagger| = Q_\square = 128$ — седловой точке переходного состояния ($C(128) = 0$, $S(128) = 128$), а $|A| > 128$ — разрыву связи ($C(A) < 0$);
 2. суммарная энтальпия $\sum_{\varphi = 0}^{511} \bigl(\mathcal{E}_{\mathrm{bond}}(\varphi + 1) - \mathcal{E}_{\mathrm{bond}}(\varphi)\bigr)$ вдоль любого замкнутого каталитического цикла тождественно равна нулю (дискретный закон Гесса).
 
+
 ## Доказательство (`Machine`): [Формальная верификация закона связи, седла 128 и закона Гесса в Lean 4](../proofs/22d-chemical-bond-saddle-128-and-hess-law-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean) · `chemical_bond_holonomy_conservation_and_saddle_128, hess_law_and_catalytic_cycle_zero_enthalpy`
-
-
 
 ## Доказательство (`Text`): [Вывод закона сохранения связи |E_bond| + |J_rxn| = 128 b mu_x mu_y и закона Гесса](../proofs/22d-chemical-bond-saddle-128-and-hess-law-text.md)
 
@@ -45,12 +44,9 @@ $$
 \sum_{\varphi = 0}^{511} \bigl(\mathcal{E}_{\mathrm{bond}}(\varphi + 1) - \mathcal{E}_{\mathrm{bond}}(\varphi)\bigr) = \mathcal{E}_{\mathrm{bond}}(512) - \mathcal{E}_{\mathrm{bond}}(0) = 0.
 $$
 
+
 ## Следствия (где используется)
 
 - [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
 - [2026-12-20: Химия оболочек 10k^2 + 2, седло 128, биометаллы и окна жизни](../diary/2026-12-20-11-chemistry-saddle-128-and-life-windows.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](22c-gold-197-bezout-lock.md) | [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md) →

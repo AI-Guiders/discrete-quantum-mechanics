@@ -1,7 +1,7 @@
 # 11a. Теорема A7: потолок плотности четверть-диска rho_q <= 4096
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `21/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -12,11 +12,10 @@
 
 Полярная плотность состояния в ячейке ограничена сверху потолком четверть-диска $\rho_q \le K_P^2 = 4096$ ($A_7$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство A7 в Lean 4 (PolarVerletParabola.lean)](../proofs/11a-a7-density-ceiling-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a7_quarter_disk_step_invariant`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство потолка плотности четверть-диска A7](../proofs/11a-a7-density-ceiling-text.md)
 
@@ -34,6 +33,7 @@ $$
 \rho_q = \mu_0^2 + \mu_1^2 \le K_P^2 = 64^2 = 4096.
 $$
 
+
 ## Следствия (где используется)
 
 - [11e. Теорема A16: стационарность фермионного запрета Паули](11e-a16-pauli-exclusion.md)
@@ -44,7 +44,3 @@ $$
 - [24a. Делитель водородной связи N_HB = 63 и три планетарных окна жизни (7 : 2 : 1)](24a-hydrogen-bond-and-life-windows.md)
 - [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md) | [11b. Теорема A6: полупериод насыщения 256 и фазовое перемешивание](11b-a6-pauli-ceiling-mixing.md) →

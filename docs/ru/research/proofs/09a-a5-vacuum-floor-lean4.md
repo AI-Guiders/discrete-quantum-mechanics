@@ -7,5 +7,3 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean)
     - **Теорема:** `a5_vacuum_floor_from_ring_visibility_and_iv263`
-
-

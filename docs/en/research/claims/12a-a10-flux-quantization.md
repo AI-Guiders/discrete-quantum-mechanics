@@ -1,7 +1,7 @@
 # 12a. Теорема A10: целочисленное квантование потока и заряда
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `26/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -14,11 +14,10 @@
 
 Деление с остатком на $N_{\mathrm{ring}} = 512$ квантует поток через грань и задаёт дискретный закон Гаусса сохранения целочисленного заряда ($A_{10}$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство A10 (HolonomyMaxwell.lean)](../proofs/12a-a10-flux-quantization-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `plaquette_flux_eq_512_mul_winding, discrete_gauss_cube_divergence_zero`
-
-
 
 ## Доказательство (`Text`): [Доказательство квантования потока и дискретного закона Гаусса A10](../proofs/12a-a10-flux-quantization-text.md)
 
@@ -48,6 +47,7 @@
 
 3. **Дискретный закон Гаусса $d_2 B \equiv 0$:** на границе любого элементарного $3$-клеточного объёма (куба или $14$-гранной оболочки кубооктаэдра $8\triangle \cup 6\square$) каждое ребро $e$ инцидентно ровно двум смежным граням $f_+, f_-$ с противоположными ориентациями обхода ($+e$ и $-e$). В сумме $(d_2 B)_{\mathrm{cube}} = \sum_{f \in \partial\mathrm{cube}} (d_1 A)_f$ вклады каждого ребра $A_e + A_{-e} = A_e - A_e = 0$ попарно сокращаются, откуда $(d_2 B)_{\mathrm{cube}} = 512\operatorname{div}_{\mathrm{cube}} n_f \equiv 0$.
 
+
 ## Следствия (где используется)
 
 - [12b. Теорема A11: топологическая устойчивость вихрей](12b-a11-vortex-stability.md)
@@ -61,7 +61,3 @@
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
 - [Сверка переброса фазовой ветви k_xy с КХД-инстантонами (ATLAS 3.5 sigma)](../next-steps/qcd-instanton-branch-flip.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [11e. Теорема A16: стационарность фермионного запрета Паули](11e-a16-pauli-exclusion.md) | [12b. Теорема A11: топологическая устойчивость вихрей](12b-a11-vortex-stability.md) →

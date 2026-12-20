@@ -1,7 +1,7 @@
 # 12e. Дискретный закон Фарадея на гранях решётки
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `30/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -18,11 +18,10 @@ $$
 \Delta_t B_f + (d_1 E)_f \equiv 0.
 $$
 
+
 ## Доказательство (`Machine`): [Машинное доказательство закона Фарадея (HolonomyMaxwell.lean)](../proofs/12e-discrete-faraday-law-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · `instrument_convolution_faraday_law_exact`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство дискретного закона Фарадея](../proofs/12e-discrete-faraday-law-text.md)
 
@@ -46,10 +45,7 @@ $$
     \Delta_t B_f(t) = -\sum_{e \in \partial f} \sigma_{f,e}\,E_e(t) = -(d_1 E)_f(t) \quad\Longrightarrow\quad \Delta_t B_f(t) + (d_1 E)_f(t) \equiv 0.
     $$
 
+
 ## Следствия (где используется)
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [12d. Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md) | [12f. Вторая пара Максвелла как тождество скачков ветви k_e и n_f](12f-discrete-ampere-gauss-electric.md) →

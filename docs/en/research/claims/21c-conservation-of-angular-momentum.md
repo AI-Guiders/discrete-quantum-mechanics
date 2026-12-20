@@ -1,7 +1,7 @@
 # 21c. Закон сохранения момента импульса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `63/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -25,6 +25,7 @@
     $$
     \frac{\mathrm{d}}{\mathrm{d}t}\int_V \bigl(\mathbf{r} \times \boldsymbol{\pi} + \mathbf{s}\bigr)\,\mathrm{d}^3 x = \mathbf{0}.
     $$
+
 
 ## Доказательство (`Text`): [Вывод закона сохранения момента импульса из изотропии O_2(3)](../proofs/21c-conservation-of-angular-momentum-text.md)
 
@@ -50,11 +51,8 @@ $$
 
 поскольку свёртка антисимметричного $\varepsilon_{ijk}$ с симметричным $\sigma_{jk}$ тождественно равна нулю. С учётом спиновой плотности $\mathbf{s}$ полный момент $\mathbf{J}$ сохраняется.
 
+
 ## Следствия (где используется)
 
 - [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [20c. Две поперечные поляризации гравитационных волн (+, x)](20c-gravitational-waves-two-polarizations.md) | [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md) →

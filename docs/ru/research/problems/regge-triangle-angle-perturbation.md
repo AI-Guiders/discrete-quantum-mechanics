@@ -7,6 +7,7 @@
 
 Найти линейную часть разложения угла $\theta_f^{(c)}$ напротив ребра $c$ по степеням $(\varepsilon_a, \varepsilon_b, \varepsilon_c)$.
 
+
 ## Решение (`Text`): [Вывод угловой поправки Редже из теоремы косинусов](../solutions/regge-triangle-angle-perturbation-text.md)
 
 По теореме косинусов для угла $\theta_f^{(c)}$ напротив ребра $c$:
@@ -32,3 +33,4 @@ $$
 $$
 \theta_f^{(c)} = \frac{\pi}{3} + \frac{1}{\sqrt{3}}\bigl(2\varepsilon_c - \varepsilon_a - \varepsilon_b\bigr) + O(\varepsilon^2) = \frac{\pi}{d} + \frac{\kappa^2}{\kappa_{\mathrm{hex}}}\bigl(2\varepsilon_c - \varepsilon_a - \varepsilon_b\bigr) + O(\varepsilon^2).
 $$
+

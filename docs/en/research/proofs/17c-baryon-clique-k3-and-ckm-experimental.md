@@ -1,7 +1,7 @@
 # CE-F-04: сверка вихревого атласа C_13, матриц CKM/PMNS и времён жизни с PDG
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Proof` (`BenchmarkProof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Proof` (`Proof`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Доказывает:** [17c. Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2](../claims/17c-baryon-clique-k3-and-ckm.md)
     - **Вид доказательства:** `Benchmark`
     - **Файл:** [`docs/ru/making-of/vol2-floors/ch07.md`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/docs/ru/making-of/vol2-floors/ch07.md)
@@ -10,3 +10,4 @@
     - **Набор данных:** `PDG-2024 (CKM Wolfenstein, nucleon magnetic moments)`
 
 Сверка комбинаторных предсказаний $\mathcal{C}_{13}$ и $\hat M = 4^2 + 9^2 = 97$ с данными PDG подтверждает согласие без свободных параметров: $\bar\rho = 0{,}1538$ (PDG $0{,}159 \pm 0{,}010$), $\bar\eta = 0{,}3462$ (PDG $0{,}348 \pm 0{,}010$), $\lambda = 0{,}22436$ (PDG $0{,}22500 \pm 0{,}00067$), $\gamma = 66{,}04^\circ$ (PDG $65{,}4^\circ \pm 2{,}5^\circ$).
+

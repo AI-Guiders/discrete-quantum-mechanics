@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-f-04, ckm, pmns, pdg, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: BenchmarkProof
+osn_kind: Proof
 kind: Benchmark
 proves: "claims/17c-baryon-clique-k3-and-ckm.md"
 dataset: "PDG-2024 (CKM Wolfenstein, nucleon magnetic moments)"

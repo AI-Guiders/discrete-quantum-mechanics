@@ -1,7 +1,7 @@
 # 19. Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `50/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -16,6 +16,7 @@ $$
 \sup_x |Q_{\mathrm{Bohm}}(x)| \le \frac{\hbar^2}{m_{\mathrm{eff}}}\,\eta\,\chi\,\pi^2\,\bigl(1 + O(\eta + \chi)\bigr), \qquad
 \sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O\!\left(\frac{\chi}{\lambda}\right).
 $$
+
 
 ## Доказательство (`Text`): [Вывод оценки квантового давления Бома на гладкой модуляции](../proofs/19-bohm-pressure-lemma-text.md)
 
@@ -45,13 +46,10 @@ $$
 
     а дифференцирование по $x$ (выносящее множитель $k = 2\pi/\lambda$) даёт $\sup_x |\partial_x Q_{\mathrm{Bohm}}(x)| = O(\chi/\lambda)$.
 
+
 ## Следствия (где используется)
 
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
 - [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md)
 - [2026-12-20: Макропредел, законы сохранения и границы применимости CQM](../diary/2026-12-20-09-macro-limit-bohm-and-cqm-boundaries.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [18d. Эталон секунды дискретной модели без атома цезия-133 и G](18d-second-without-cesium.md) | [19b. Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md) →

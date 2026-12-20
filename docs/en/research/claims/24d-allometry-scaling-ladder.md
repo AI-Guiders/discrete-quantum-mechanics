@@ -1,7 +1,7 @@
 # 24d. Аллометрическая лестница (k - 1)/k для режимов метаболизма
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `78/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -18,11 +18,10 @@ $$
 \beta_{\mathrm{met}}(5) = \frac{4}{5}\ (\text{высоконагруженный}).
 $$
 
+
 ## Доказательство (`Machine`): [Формальная верификация аллометрической лестницы (k-1)/k в Lean 4](../proofs/24d-allometry-scaling-ladder-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PlanetogenesisAllometry.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PlanetogenesisAllometry.lean) · `generative_biometal_discovery_and_multi_regime_allometry_operator`
-
-
 
 ## Доказательство (`Text`): [Вывод аллометрической лестницы (k - 1)/k для k = 3, 4, 5](../proofs/24d-allometry-scaling-ladder-text.md)
 
@@ -38,10 +37,7 @@ $$
 \frac{5 - 1}{5} = \frac{4}{5}.
 $$
 
+
 ## Следствия (где используется)
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [24c. Нуклеосома хроматина B_3 = 147 и несовпадение с капсидами Каспара–Клуга](24c-chromatin-nucleosome-147-and-capsids.md) | [25a. Границы применимости непрерывной квантовой механики (CQM)](25a-cqm-applicability-hoare-triple.md) →

@@ -5,7 +5,7 @@
     - **Файлы:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Представление в сорте M:** [Голономия (сорт M)](../definitions/holonomy-m.md)
     - **Представление в сорте T:** [Голономия (сорт T)](../definitions/holonomy-t.md)
-    - **Wikidata:** [`Q907926`](https://www.wikidata.org/wiki/Q907926)
+    - **Wikidata / Справочники:** [`Q907926`](https://www.wikidata.org/wiki/Q907926)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -13,7 +13,3 @@
 
 **Голономия** — элемент калибровочной группы (или фазовый набег), измеряющий нетривиальность параллельного переноса состояния вдоль замкнутого контура или по локальной звезде соседей.
 
-## Представления по сортам (сгенерировано из `sort_m` / `sort_t`)
-
-- **Сорт $\mathcal{M}$:** [Голономия (сорт M)](../definitions/holonomy-m.md) — Голономия координационной звезды ζ(x) на оболочке O_2(3) и плакетный поток B_f = (d_1 A)_f = 512 n_f.
-- **Сорт $\mathcal{T}$:** [Голономия (сорт T)](../definitions/holonomy-t.md) — Мера нетривиальности параллельного переноса по замкнутому контуру — циркуляция калибровочного потенциала ∮ A · dl и фазовый фактор эффекта Ааронова — Бома.

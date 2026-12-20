@@ -7,5 +7,3 @@
     - **Прувер / верификатор:** `Lean 4`
     - **Файл:** [`lean/MtCarrier/ChemicalBonding.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/ChemicalBonding.lean)
     - **Теорема:** `chemical_bond_holonomy_conservation_and_saddle_128, hess_law_and_catalytic_cycle_zero_enthalpy`
-
-

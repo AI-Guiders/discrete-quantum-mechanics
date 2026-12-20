@@ -1,7 +1,7 @@
 # 04c. Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `9/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -21,11 +21,10 @@ $$
 |C(A)| + |S(A)| = 128.
 $$
 
+
 ## Доказательство (`Machine`): [Верификация l_1-тождества грани в Lean 4 (FaceAlgebra.lean)](../proofs/04c-square-face-l1-identity-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/FaceAlgebra.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/FaceAlgebra.lean) · `l1_face_identity_int`
-
-
 
 ## Доказательство (`Text`): [Поквадрантный вывод |C(A)| + |S(A)| = 128 на Z_512](../proofs/04c-square-face-l1-identity-text.md)
 
@@ -40,6 +39,7 @@ $$
 
 Во всех случаях $|C(A)| + |S(A)| = 128$.
 
+
 ## Следствия (где используется)
 
 - [09a. Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
@@ -48,7 +48,3 @@ $$
 - [22e. Когерентное схлопывание барьера реакции на угле A_coh = 139](22e-coherent-barrier-collapse-139.md)
 - [23b. Запрет частиц тёмной материи (D_dark = 0) и голономное гало 16/3](23b-no-dark-matter-and-halo-16-3.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md) | [05. Шаг эволюции строго по ближайшему двухосевому ребру](05-nearest-edge-step.md) →

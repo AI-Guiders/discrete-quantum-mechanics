@@ -42,3 +42,4 @@ A_{13} = 0, \qquad A_{23} = 0, \qquad A_{33} = 0, \qquad A_{22} = -A_{11},
 $$
 
 что в [поляризационном базисе ($e^+, e^\times$)](../definitions/gw-polarizations-plus-cross.md) даёт параметризацию $A = A_{11}\,e^+ + A_{12}\,e^\times$.
+

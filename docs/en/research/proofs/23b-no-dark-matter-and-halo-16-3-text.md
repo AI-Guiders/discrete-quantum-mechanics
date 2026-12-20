@@ -15,3 +15,4 @@
 $$
 \frac{\Omega_{\mathrm{halo}}}{\Omega_b} = \frac{W_{\mathrm{halo}}}{W_{\mathrm{core}}} = \frac{2048}{384} = \frac{16}{3} \approx 5{,}333 \quad (\text{Planck 2018: } 5{,}364 \pm 0{,}06).
 $$
+

@@ -1,7 +1,7 @@
 # 04a. Следствие: мощность фазового кольца N_ring = 512 (Z_512)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Corollary`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `7/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -17,11 +17,10 @@ $$
 
 в котором все $512$ состояний задействованы в динамике (без неиспользуемых состояний).
 
+
 ## Доказательство (`Machine`): [Формальное доказательство канонических констант Z_512 в Lean 4](../proofs/04a-z512-phase-ring-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · `canonical_d3_constants`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство мощности фазового кольца N_ring = 512](../proofs/04a-z512-phase-ring-text.md)
 
@@ -32,6 +31,7 @@ $$
 $$
 N_{\mathrm{ring}} = 2^m = 2^9 = 512.
 $$
+
 
 ## Следствия (где используется)
 
@@ -58,7 +58,3 @@ $$
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [04d. Следствие: разрядность локального регистра ячейки m = 9 бит](04d-cell-register-bitwidth.md) | [04b. Вакуумный квант сдвига mu_vac = 1](04b-vacuum-quantum-mu-vac.md) →

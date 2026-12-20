@@ -1,7 +1,7 @@
 # 22c. Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Corollary`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Corollary`) · **Домен:** `chemistry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `68/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -19,11 +19,10 @@ $$
 N = A - Z = 197 - 79 = 118 = Q_\square - Z(\mathrm{Ne}).
 $$
 
+
 ## Доказательство (`Machine`): [Формальная верификация тождеств Безу для 197_79 Au_118 в Lean 4](../proofs/22c-gold-197-bezout-lock-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/HardwarePhotovoltaics.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HardwarePhotovoltaics.lean) · `laplace_demon_impossibility_and_geometric_maxwell_demon_operator`
-
-
 
 ## Доказательство (`Text`): [Проверка тождеств Безу для золота 197_79 Au_118 на Z_512](../proofs/22c-gold-197-bezout-lock-text.md)
 
@@ -40,10 +39,7 @@ $$
 
 Разность массового числа $A = 197$ и заряда $Z = 79$ даёт число нейтронов $N = 197 - 79 = 118 = 128 - 10 = Q_\square - Z(\mathrm{Ne})$.
 
+
 ## Следствия (где используется)
 
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [22b. Ядерные магические оболочки и остров стабильности N = 184](22b-nuclear-magic-shells-and-island-184.md) | [22d. Химическая связь, седло переходного состояния |A^‡| = 128 и закон Гесса](22d-chemical-bond-saddle-128-and-hess-law.md) →

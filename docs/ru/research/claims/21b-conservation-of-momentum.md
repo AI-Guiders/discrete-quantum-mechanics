@@ -1,7 +1,7 @@
 # 21b. Закон сохранения импульса
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `59/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -26,6 +26,7 @@
     \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
     $$
 
+
 ## Доказательство (`Text`): [Вывод закона сохранения импульса из трансляционной инвариантности FCC](../proofs/21b-conservation-of-momentum-text.md)
 
 *Источник:* [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
@@ -44,6 +45,7 @@ $$
 \partial_t \pi_i + \partial_j \sigma_{ij} = 0.
 $$
 
+
 ## Следствия (где используется)
 
 - [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md)
@@ -51,7 +53,3 @@ $$
 - [21c. Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
 - [21d. Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [21a. Закон сохранения энергии](21a-conservation-of-energy.md) | [19a. Гидродинамический предел Навье–Стокса и снятие вихревой сингулярности](19a-navier-stokes-and-vortex-regularization.md) →

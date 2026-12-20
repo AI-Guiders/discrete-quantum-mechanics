@@ -15,6 +15,7 @@ $$
 
 к отношению целых линейных форм в $\mathbb{Z}[\sqrt{2}]$ и доказать, что $\lfloor \alpha_{\mathrm{fs}}^{-1} \rfloor = 137$.
 
+
 ## Решение (`Text`): [Приведение alpha_fs^-1 к виду в Z[sqrt(2)] и проверка 137](../solutions/alpha-fs-q-sqrt2-reduction-text.md)
 
 Вычислим промежуточные произведения:
@@ -46,3 +47,4 @@ $$
 $$
 
 откуда $\alpha_{\mathrm{fs}}^{-1} = 137{,}03599918685\ldots$ и $\lfloor \alpha_{\mathrm{fs}}^{-1} \rfloor = 137$.
+

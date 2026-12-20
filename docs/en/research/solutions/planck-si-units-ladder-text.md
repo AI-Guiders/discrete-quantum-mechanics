@@ -27,3 +27,4 @@ $$
 $$
 m_{\arg} = \frac{\kappa\,E_P}{c^2} = \kappa\,m_P = \frac{m_P}{\sqrt{2}}.
 $$
+

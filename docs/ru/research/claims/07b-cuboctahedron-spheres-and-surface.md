@@ -1,7 +1,7 @@
 # 07b. Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Lemma`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `13/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -22,6 +22,7 @@
     $$
     \eta_{\mathrm{surf}} := \frac{4\pi R_{\mathrm{in}}^2}{A_{\mathrm{cuboct}}} = \frac{\pi}{d + \sqrt{d}} = \frac{\pi}{3 + \sqrt{3}} = \frac{(3 - \sqrt{3})\pi}{6}.
     $$
+
 
 ## Доказательство (`Text`): [Вычисление R_in, R_out, kappa = 1/sqrt(2) и eta_surf для O_2(3)](../proofs/07b-cuboctahedron-spheres-and-surface-text.md)
 
@@ -44,6 +45,7 @@
     \eta_{\mathrm{surf}} = \frac{4\pi}{4\,(3 + \sqrt{3})} = \frac{\pi}{3 + \sqrt{3}} = \frac{(3 - \sqrt{3})\,\pi}{6}.
     $$
 
+
 ## Следствия (где используется)
 
 - [15b. Алгебраическая формула α_fs ∈ Q(√2) и целая часть ⌊α_fs⁻¹⌋ = 137](15b-fine-structure-alpha-q-sqrt2.md)
@@ -53,7 +55,3 @@
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
 - [Задача: размерная лестница квантов от действия A_0 и планковская сшивка](../problems/planck-si-units-ladder.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [07. Изотропия второго момента и сцепление четвёртого момента на O_2(3)](07-cuboctahedron-laplacian-isotropy.md) | [08a. Теорема A1: каузальность одношаговой эволюции на O_2(3)](08a-a1-causality.md) →

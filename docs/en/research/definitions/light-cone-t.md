@@ -5,7 +5,7 @@
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Сущность:** [Световой конус](../entities/light-cone.md)
     - **Парный сорт (M):** [Световой конус (сорт M)](light-cone-m.md)
-    - **Wikidata / Справочники:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](https://ncatlab.org/nlab/show/light%20cone)
+    - **Wikidata / Справочники:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](https://ncatlab.org/nlab/show/light cone)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -22,6 +22,7 @@ $$
 с квадратом интервала $\mathrm{d}s^2 = c_0^2\,\mathrm{d}t^2 - \|\mathrm{d}\mathbf{x}\|^2$: светоподобная граница ($\mathrm{d}s^2 = 0$), внутренность конуса ($\mathrm{d}s^2 > 0$) и внешняя область ($\mathrm{d}s^2 < 0$).
 
 Прообраз в дискретном сорте $\mathcal{M}$: [Световой конус (сорт $\mathcal{M}$)](light-cone-m.md) при проекции $\pi_{\mathcal{M}\to\mathcal{T}}$.
+
 
 ## Следствия (где используется)
 

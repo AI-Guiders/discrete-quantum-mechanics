@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-05, cqm, born-rule, tunneling, dqm]
 domain: model-theory
 sort: M->T
-osn_kind: ComputationalProof
+osn_kind: Proof
 kind: Computational
 proves: "claims/25a-cqm-applicability-hoare-triple.md"
 plan: "plans/ce-m-05-cqm-boundaries-plan.md"

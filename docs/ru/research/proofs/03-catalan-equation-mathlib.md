@@ -7,5 +7,3 @@
     - **Прувер / верификатор:** `Lean 4 (Mathlib)`
     - **Файл:** [`lean/MathlibBridge/MathlibBridge/CatalanBridge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MathlibBridge/MathlibBridge/CatalanBridge.lean)
     - **Теорема:** `catalan_pow_eq_iff, catalanLock_iff_three`
-
-

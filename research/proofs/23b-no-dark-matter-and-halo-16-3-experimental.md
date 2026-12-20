@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-c-02, ce-c-03, dark-matter, planck, dqm]
 domain: cosmology
 sort: M->T
-osn_kind: BenchmarkProof
+osn_kind: Proof
 kind: Benchmark
 proves: "claims/23b-no-dark-matter-and-halo-16-3.md"
 dataset: "Planck-2018 (Omega_c h^2 / Omega_b h^2 = 5.364 +/- 0.06), WIMP direct searches"

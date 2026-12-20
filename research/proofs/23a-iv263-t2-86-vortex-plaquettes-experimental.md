@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-c-01, ce-c-04, iv263, cosmology, dqm]
 domain: cosmology
 sort: M
-osn_kind: ComputationalProof
+osn_kind: Proof
 kind: Computational
 proves: "claims/23a-iv263-t2-86-vortex-plaquettes.md"
 plan: "plans/ce-c-01-iv263-3d-plan.md"

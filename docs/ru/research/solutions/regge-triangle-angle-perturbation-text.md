@@ -28,3 +28,4 @@ $$
 $$
 \theta_f^{(c)} = \frac{\pi}{3} + \frac{1}{\sqrt{3}}\bigl(2\varepsilon_c - \varepsilon_a - \varepsilon_b\bigr) + O(\varepsilon^2) = \frac{\pi}{d} + \frac{\kappa^2}{\kappa_{\mathrm{hex}}}\bigl(2\varepsilon_c - \varepsilon_a - \varepsilon_b\bigr) + O(\varepsilon^2).
 $$
+

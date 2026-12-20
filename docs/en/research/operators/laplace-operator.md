@@ -4,7 +4,7 @@
     - **Тип:** `Operator` (`Operator`) · **Домен:** `lattice-geometry` · **Сорт:** `M|T` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Сигнатура:** `F -> F`
     - **Файлы:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata / Справочники:** [оператор Лапласа (`Q203484`)](https://www.wikidata.org/wiki/Q203484) · [MathWorld](https://mathworld.wolfram.com/Laplacian.html) · [EoM](https://encyclopediaofmath.org/wiki/Laplace_operator) · [ProofWiki](https://proofwiki.org/wiki/Definition:Laplacian) · [nLab](https://ncatlab.org/nlab/show/Laplace%20operator) · [БРЭ](https://bigenc.ru/c/operator-laplasa-8b92b1)
+    - **Wikidata / Справочники:** [оператор Лапласа (`Q203484`)](https://www.wikidata.org/wiki/Q203484) · [MathWorld](https://mathworld.wolfram.com/Laplacian.html) · [EoM](https://encyclopediaofmath.org/wiki/Laplace_operator) · [ProofWiki](https://proofwiki.org/wiki/Definition:Laplacian) · [nLab](https://ncatlab.org/nlab/show/Laplace operator) · [БРЭ](https://old.bigenc.ru/text/operator-laplasa-8b92b1)
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -32,3 +32,4 @@ $$
 $$
 \nabla^2 f(\mathbf{x}) = \Delta f(\mathbf{x}) = \frac{\partial^2 f}{\partial x_1^2} + \frac{\partial^2 f}{\partial x_2^2} + \frac{\partial^2 f}{\partial x_3^2}.
 $$
+

@@ -6,7 +6,7 @@ status: stable
 tags: [proof, experimental, critical-experiment, ce-m-00, ce-m-01, two-speeds, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: ComputationalProof
+osn_kind: Proof
 kind: Computational
 proves: "claims/18c-two-speeds-c0-and-c.md"
 file: "docs/ru/making-of/vol1-construction/ch14.md"

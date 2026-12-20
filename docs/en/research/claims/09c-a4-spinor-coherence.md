@@ -1,7 +1,7 @@
 # 09c. Теорема A4: спинорная когерентность U(1) x SU(2)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `19/82` · **Язык:** `ru-RU`
 
 ## Предпосылки (сгенерировано из `depends_on`)
 
@@ -12,11 +12,10 @@
 
 Эволюция одним $9$-битным словом $\Phi \in \mathbb{Z}_{512}$ сохраняет пропорцию амплитуд и разность фаз между компонентами [спинора](../definitions/spinor-m.md) ($A_4$).
 
+
 ## Доказательство (`Machine`): [Машинное доказательство спинорной когерентности A4 в Lean 4 (PolarVerletParabola.lean)](../proofs/09c-a4-spinor-coherence-lean4.md)
 
 *Lean 4:* [`lean/MtCarrier/PolarVerletParabola.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/PolarVerletParabola.lean) · `a4_spinor_coherence_from_single_9bit_word`
-
-
 
 ## Доказательство (`Text`): [Текстовое доказательство спинорной когерентности A4](../proofs/09c-a4-spinor-coherence-text.md)
 
@@ -30,12 +29,9 @@
 
 2. Обратно, в $\mathbb{Z}^4$ при $\mu_c, \mu_c' \ge 1$ система из [09b](../claims/09b-a3-unitarity.md) и этих двух равенств однозначно фиксирует полярный шаг без амплитудного дрейфа ($\mu_0'=\mu_0,\ \mu_1'=\mu_1,\ \Delta\varphi_0 \equiv \Delta\varphi_1 \equiv \Phi \pmod{512}$).
 
+
 ## Следствия (где используется)
 
 - [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
 - [11d. Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия](11d-a14-u1-cpt-symmetry.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
-
----
-
-← [09b. Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md) | [10. Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md) →
