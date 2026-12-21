@@ -1,7 +1,7 @@
 # Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `47/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `47/172` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -36,6 +36,7 @@ $$
 
 ## Dependents
 
+- [Сверка разрядности регистра ячейки с пределом Бекенштейна: девять бит укладываются, ⌊B_V⌋ = 9](04e-cell-register-bekenstein-check.md)
 - [Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T](18c-two-speeds-c0-and-c.md)
 - [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
 - [Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы](bose-einstein-and-stefan-boltzmann-no-uv.md)
@@ -43,6 +44,7 @@ $$
 - [Безразмерная иерархия гравитации alpha_G через alpha_fs^20](gravitational-coupling-hierarchy-alpha-g.md)
 - [Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)](para-positronium-two-photon-lifetime-and-dipole-bridge.md)
 - [2026-12-20: Естественные единицы, две скорости c_0/c = sqrt(2) и секунда без цезия](../diary/2026-12-20-08-natural-units-two-speeds-and-second.md)
+- [Согласование сверки с пределом Бекенштейна и условия гравитационного не-схлопывания](../next-steps/bekenstein-cell-energy-non-collapse-consistency.md)
 - [Сокращение массы в длительности кадра восприятия наблюдателя и межвидовой закон слияния мельканий](../next-steps/observer-perception-frame-mass-cancellation.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

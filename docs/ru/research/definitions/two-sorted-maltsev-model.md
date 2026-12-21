@@ -45,6 +45,7 @@ $$
 - [Мировая линия (сорт T)](world-line-t.md)
 - [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](../diary/2026-12-19-entity-and-two-sorted-definitions.md)
 - [Барион-фотонное отношение η_B](../entities/baryon-asymmetry.md)
+- [Предел Бекенштейна](../entities/bekenstein-bound.md)
 - [Гипотеза Каталана (теорема Михэйлеску)](../entities/catalan-conjecture.md)
 - [Космологическая постоянная Λ](../entities/cosmological-constant.md)
 - [Уравнение Дирака](../entities/dirac-equation.md)

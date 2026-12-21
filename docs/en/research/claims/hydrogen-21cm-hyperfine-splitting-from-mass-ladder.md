@@ -1,7 +1,7 @@
 # Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `138/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `139/172` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q844672`](https://www.wikidata.org/wiki/Q844672)
 
 ## Prerequisites

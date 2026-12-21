@@ -1,7 +1,7 @@
 # Квадратура с треугольным ядром Грина, парабола Верле с периодом 1024 и тетраэдральное действие
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `158/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `159/172` · **Language:** `ru-RU`
 
 ## Prerequisites
 

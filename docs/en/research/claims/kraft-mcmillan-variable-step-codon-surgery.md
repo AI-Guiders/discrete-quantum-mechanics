@@ -1,7 +1,7 @@
 # Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `167/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `168/172` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q1193052`](https://www.wikidata.org/wiki/Q1193052)
 
 ## Prerequisites

@@ -1,7 +1,7 @@
 # Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `87/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `88/172` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q1777915`](https://www.wikidata.org/wiki/Q1777915)
 
 ## Prerequisites

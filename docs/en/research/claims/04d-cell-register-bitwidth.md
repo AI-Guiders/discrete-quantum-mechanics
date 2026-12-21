@@ -1,7 +1,7 @@
 # Следствие: разрядность локального регистра ячейки m = 9 бит
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/172` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -29,6 +29,7 @@ $$
 ## Dependents
 
 - [Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)](04a-z512-phase-ring.md)
+- [Сверка разрядности регистра ячейки с пределом Бекенштейна: девять бит укладываются, ⌊B_V⌋ = 9](04e-cell-register-bekenstein-check.md)
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 - [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](four-causal-cone-inversion-barriers-laplace-demon.md)
 - [Размерности адронных мультиплетов (8, 10, 9) из инвариантов O_2(3)](hadron-multiplet-dimensions.md)

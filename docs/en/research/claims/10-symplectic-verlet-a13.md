@@ -1,7 +1,7 @@
 # Теорема A13: единственность двухшагового симплектического закона Верле
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `20/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `20/172` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q2984997`](https://www.wikidata.org/wiki/Q2984997)
 
 ## Prerequisites

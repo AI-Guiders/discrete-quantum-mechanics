@@ -1,7 +1,7 @@
 # Физическое происхождение уравнения Каталана и единственность d = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/171` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/172` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q174955`](https://www.wikidata.org/wiki/Q174955)
 
 ## Prerequisites
