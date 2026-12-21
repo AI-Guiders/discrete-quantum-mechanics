@@ -25,7 +25,7 @@ jobs:
       - name: Install CPU PyTorch, NumPy, Pytest & MkDocs
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install pymorphy3 numpy pytest pyyaml "mkdocs<2.0" "mkdocs-material>=9.5,<10.0" "mkdocs-static-i18n>=1.2,<2.0"
+          pip install pymorphy3 numpy pytest pyyaml "mkdocs<2.0" "mkdocs-material>=9.5,<10.0" "mkdocs-static-i18n>=1.2,<2.0" "mkdocs-awesome-nav>=3.0,<4.0"
 
       - name: Run Python Physics Submodule Gate & Pytest
         working-directory: python-physics
