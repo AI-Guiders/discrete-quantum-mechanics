@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `155/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Крейг Вашингтон (`Q1138504`)](https://www.wikidata.org/wiki/Q1138504)
+    - **Wikidata / Справочники:** [`Q1138504`](https://www.wikidata.org/wiki/Q1138504)
 
 ## Предпосылки
 

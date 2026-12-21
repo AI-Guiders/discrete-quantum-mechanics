@@ -3,7 +3,7 @@
 !!! info "OKF / OSN Passport"
     - **Type:** `Entity` (`Constant`) · **Domain:** `cosmology` · **Status:** `draft` · **Language:** `ru-RU`
     - **Representation in sort M:** [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
-    - **Wikidata / References:** [барионная асимметрия Вселенной (`Q809677`)](https://www.wikidata.org/wiki/Q809677) · [БРЭ](https://old.bigenc.ru/text/barionnaia-asimmetriia-vselennoi-a3fd19)
+    - **Wikidata / References:** [`Q809677`](https://www.wikidata.org/wiki/Q809677)
 
 ## Prerequisites
 

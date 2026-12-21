@@ -24,6 +24,14 @@ USER_AGENT = "GuidersOpenScience/1.0 (https://github.com/AI-Guiders/discrete-qua
 _MORPH = pymorphy3.MorphAnalyzer()
 
 
+class AuthoritySourceUnavailable(RuntimeError):
+    """Wikidata/Wikipedia could not be reached after retries.
+
+    An infrastructure failure is never a terminology verdict: the gate must report it as an
+    error (exit code 2) instead of recording "construct not found" for terms it could not check.
+    """
+
+
 def normalize_phonetic_ru(text: str) -> str:
     """Normalize standard Russian transliteration variants (ё->е, э->е, фф->ф, лл->л, тт->т, сс->с)."""
     return (
@@ -50,19 +58,60 @@ def normalize_headword(head: str) -> str:
 class WikidataAuthorityResolver:
     """Multi-source scientific concept resolver backed by Wikidata and Wikipedia APIs."""
 
-    def __init__(self, cache_path: Path) -> None:
+    def __init__(self, cache_path: Path, registry_path: Path | None = None) -> None:
         self.cache_path = cache_path
+        # Persistent cache holds CONFIRMED matches only (written to disk).
         self.cache: dict[str, AuthorityMatch] = {}
+        # Rejections live in memory for the duration of one run and are never persisted:
+        # a persisted rejection would freeze a transient miss (offline run, non-canonical spelling
+        # fixed later) into the tracked cache forever.
+        self.rejected: dict[str, AuthorityMatch] = {}
+        # Explicit allowlist (tools/terminology/registered_constructs.json): named constructs the
+        # search cannot confirm on its own, each with a kind and an evidence pointer. Registry hits
+        # are answered from the registry and never written to the lookup cache.
+        self.registry_path = (
+            registry_path
+            if registry_path is not None
+            else Path(__file__).resolve().parent / "registered_constructs.json"
+        )
+        self.registered: dict[str, AuthorityMatch] = {}
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT})
         self._load_cache()
+        self._load_registry()
+
+    def _load_registry(self) -> None:
+        if not self.registry_path.exists():
+            return
+        raw = json.loads(self.registry_path.read_text(encoding="utf-8"))
+        for key, entry in raw.items():
+            if key.startswith("_"):
+                continue
+            if not isinstance(entry, dict) or not entry.get("evidence"):
+                raise ValueError(
+                    f"Registered construct '{key}' in {self.registry_path} needs an object with an 'evidence' pointer."
+                )
+            kind = entry.get("kind", "external")
+            if kind not in ("external", "dqm"):
+                raise ValueError(
+                    f"Registered construct '{key}' has unknown kind '{kind}' (expected 'external' or 'dqm')."
+                )
+            self.registered[key] = AuthorityMatch(
+                query=key,
+                ok=True,
+                source=f"registered_{kind}",
+                qid=str(entry.get("qid", "")),
+                label_ru=str(entry.get("name", "")),
+            )
 
     def _load_cache(self) -> None:
         if self.cache_path.exists():
             try:
                 raw = json.loads(self.cache_path.read_text(encoding="utf-8"))
                 for k, v in raw.items():
-                    if isinstance(v, dict) and "query" in v:
+                    # Legacy files may still carry rejections (ok=false); drop them so they are
+                    # re-checked against the live sources instead of being trusted forever.
+                    if isinstance(v, dict) and "query" in v and v.get("ok", True):
                         self.cache[k] = AuthorityMatch.from_dict(v)
             except Exception:
                 self.cache = {}
@@ -76,17 +125,22 @@ class WikidataAuthorityResolver:
         )
 
     def _get_json(self, url: str, params: dict) -> dict | list:
+        last_error: Exception | None = None
         for attempt in range(3):
             try:
                 resp = self.session.get(url, params=params, timeout=8)
                 if resp.status_code == 429:
+                    last_error = RuntimeError("rate-limited (HTTP 429)")
                     time.sleep(1.5 * (attempt + 1))
                     continue
                 resp.raise_for_status()
                 return resp.json()
-            except Exception:
+            except (requests.RequestException, ValueError) as exc:
+                last_error = exc
                 time.sleep(0.5 * (attempt + 1))
-        return {}
+        raise AuthoritySourceUnavailable(
+            f"authority source unreachable after 3 attempts: {url} ({last_error})"
+        )
 
     def _wikidata_search(self, query: str, lang: str = "ru") -> list[dict]:
         data = self._get_json(
@@ -185,6 +239,10 @@ class WikidataAuthorityResolver:
 
         if key in self.cache:
             return self.cache[key]
+        if key in self.registered:
+            return self.registered[key]
+        if key in self.rejected:
+            return self.rejected[key]
 
         lang = "en" if re.match(r"^[A-Za-z]", key) else "ru"
 
@@ -291,5 +349,6 @@ class WikidataAuthorityResolver:
             source="none",
             did_you_mean=did_you_mean[:5],
         )
-        self.cache[key] = match
+        # In-memory only: see `self.rejected` in __init__.
+        self.rejected[key] = match
         return match

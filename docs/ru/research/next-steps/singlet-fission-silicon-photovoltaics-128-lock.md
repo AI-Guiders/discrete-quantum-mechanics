@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `condensed-matter` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Singlet fission (`Q17100192`)](https://www.wikidata.org/wiki/Q17100192)
+    - **Wikidata / Справочники:** [`Q17100192`](https://www.wikidata.org/wiki/Q17100192)
 
 ## Предпосылки
 

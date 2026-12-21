@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Стационарная теория возмущений в квантовой механике (`Q911364`)](https://www.wikidata.org/wiki/Q911364) · [MathWorld](https://mathworld.wolfram.com/PerturbationTheory.html)
+    - **Wikidata / References:** [`Q911364`](https://www.wikidata.org/wiki/Q911364)
     - **Precondition `{P}`:** Малые возмущения выше порога 41, однородный режим без смены топологической ветви (q_e = 0)
     - **Postcondition `{Q}`:** Разложение по степеням малого параметра; на дискретном носителе M ряд обрывается на 2-м порядке (N_pert^3 = 0) при n_max <= 6
 

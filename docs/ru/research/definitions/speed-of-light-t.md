@@ -5,7 +5,7 @@
     - **Файл:** [`book/sources/chapters/01-carrier/sec-two-c.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/01-carrier/sec-two-c.tex)
     - **Сущность:** [Предельная скорость распространения сигнала (c_0 и c)](../entities/speed-of-light.md)
     - **Парный сорт (M):** [Тактовая скорость звена c_0 (сорт M)](speed-of-light-m.md)
-    - **Wikidata / Справочники:** [скорость света (`Q2111`)](https://www.wikidata.org/wiki/Q2111) · [ProofWiki](https://proofwiki.org/wiki/Definition:Speed_of_Light) · [nLab](<https://ncatlab.org/nlab/show/speed of light>) · [БРЭ](https://old.bigenc.ru/text/skorost-sveta-a676e2)
+    - **Wikidata / Справочники:** [`Q2111`](https://www.wikidata.org/wiki/Q2111)
 
 ## Предпосылки
 

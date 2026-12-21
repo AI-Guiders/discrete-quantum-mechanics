@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `nuclear-physics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `151/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Логический синтез (`Q173198`)](https://www.wikidata.org/wiki/Q173198)
+    - **Wikidata / References:** [`Q173198`](https://www.wikidata.org/wiki/Q173198)
 
 ## Prerequisites
 

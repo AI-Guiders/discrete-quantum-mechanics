@@ -4,7 +4,7 @@
     - **Type:** `Entity` (`Constant`) · **Domain:** `math` · **Status:** `stable` · **Language:** `ru-RU`
     - **Representation in sort M:** [Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](../claims/26b-weierstrass-circle-and-division-free-fields.md)
     - **Representation in sort T:** [Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](../claims/29c-constructive-reals-stern-brocot-and-malcev.md)
-    - **Wikidata / References:** [мнимая единица (`Q193796`)](https://www.wikidata.org/wiki/Q193796) · [MathWorld](https://mathworld.wolfram.com/ImaginaryUnit.html) · [ProofWiki](https://proofwiki.org/wiki/Definition:Complex_Number/Imaginary_Unit) · [nLab](<https://ncatlab.org/nlab/show/imaginary unit>)
+    - **Wikidata / References:** [`Q193796`](https://www.wikidata.org/wiki/Q193796)
 
 ## Prerequisites
 

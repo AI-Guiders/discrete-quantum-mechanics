@@ -4,7 +4,7 @@
     - **Тип:** `Entity` (`Object`) · **Домен:** `model-theory` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Представление в сорте M:** [Физическая машина Тьюринга ФМТ (сорт M)](../definitions/turing-machine-m.md)
     - **Представление в сорте T:** [Абстрактная машина Тьюринга АМТ (сорт T)](../definitions/turing-machine-t.md)
-    - **Wikidata / Справочники:** [машина Тьюринга (`Q163310`)](https://www.wikidata.org/wiki/Q163310) · [MathWorld](https://mathworld.wolfram.com/TuringMachine.html) · [ProofWiki](https://proofwiki.org/wiki/Definition:Turing_Machine) · [БРЭ](https://old.bigenc.ru/text/mashina-t-iuringa-0191da)
+    - **Wikidata / Справочники:** [`Q163310`](https://www.wikidata.org/wiki/Q163310)
 
 ## Предпосылки
 

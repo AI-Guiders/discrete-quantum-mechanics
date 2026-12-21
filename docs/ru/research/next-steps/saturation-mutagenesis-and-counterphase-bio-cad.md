@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [мутагенез (`Q149299`)](https://www.wikidata.org/wiki/Q149299)
+    - **Wikidata / Справочники:** [`Q149299`](https://www.wikidata.org/wiki/Q149299)
 
 ## Предпосылки
 

@@ -11,7 +11,7 @@ from pathlib import Path
 
 from .extractors import extract_candidates
 from .models import LintIssue
-from .resolvers import WikidataAuthorityResolver
+from .resolvers import AuthoritySourceUnavailable, WikidataAuthorityResolver
 from .rules import TerminologyRule, default_rules
 
 
@@ -39,7 +39,9 @@ class TerminologyOrchestrator:
         for p in paths:
             if p.is_dir():
                 for f in sorted(p.rglob("*.tex")):
-                    if "glossary" in f.parts or "preamble" in f.name or (f.name == "main.tex" and "books" in f.parts):
+                    # Skip glossary/preamble files, per-volume wrappers, and `work/` draft folders:
+                    # drafts are pre-review material and do not gate the published text.
+                    if "glossary" in f.parts or "preamble" in f.name or "work" in f.parts or (f.name == "main.tex" and "books" in f.parts):
                         continue
                     files.append(f)
             elif p.is_file():
@@ -74,7 +76,12 @@ def run_cli(argv: list[str] | None = None) -> int:
 
     resolver = WikidataAuthorityResolver(Path(args.cache))
     orchestrator = TerminologyOrchestrator(resolver=resolver)
-    files, issues = orchestrator.check_paths([Path(p) for p in args.paths])
+    try:
+        files, issues = orchestrator.check_paths([Path(p) for p in args.paths])
+    except AuthoritySourceUnavailable as exc:
+        # No verdict: an unreachable authority source must not pass for "term not found".
+        print(f"\n[TERMINOLOGY & PROSE GATE ERROR] {exc}. No verdict issued; check network access and rerun.")
+        return 2
 
     if issues:
         for issue in issues:

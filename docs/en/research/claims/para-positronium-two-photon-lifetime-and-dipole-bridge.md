@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `139/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [позитроний (`Q624990`)](https://www.wikidata.org/wiki/Q624990) · [БРЭ](https://old.bigenc.ru/text/pozitronii-24dbec)
+    - **Wikidata / References:** [`Q624990`](https://www.wikidata.org/wiki/Q624990)
 
 ## Prerequisites
 

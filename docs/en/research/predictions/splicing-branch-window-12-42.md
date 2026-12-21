@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Prediction`) · **Domain:** `genetics` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Сплайсинг (`Q237218`)](https://www.wikidata.org/wiki/Q237218)
+    - **Wikidata / References:** [`Q237218`](https://www.wikidata.org/wiki/Q237218)
 
 ## Prerequisites
 

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [CPT-инвариантность (`Q260060`)](https://www.wikidata.org/wiki/Q260060) · [nLab](<https://ncatlab.org/nlab/show/PCT theorem>) · [БРЭ](https://old.bigenc.ru/text/cpt-teorema-5d14fd)
+    - **Wikidata / References:** [`Q260060`](https://www.wikidata.org/wiki/Q260060)
 
 ## Prerequisites
 

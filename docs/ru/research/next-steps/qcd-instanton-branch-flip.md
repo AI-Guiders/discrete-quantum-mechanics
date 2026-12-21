@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [инстантон (`Q1192916`)](https://www.wikidata.org/wiki/Q1192916) · [nLab](https://ncatlab.org/nlab/show/instanton)
+    - **Wikidata / Справочники:** [`Q1192916`](https://www.wikidata.org/wiki/Q1192916)
 
 ## Предпосылки
 

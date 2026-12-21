@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `11/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [кубооктаэдр (`Q847941`)](https://www.wikidata.org/wiki/Q847941) · [MathWorld](https://mathworld.wolfram.com/Cuboctahedron.html)
+    - **Wikidata / Справочники:** [`Q847941`](https://www.wikidata.org/wiki/Q847941)
 
 ## Предпосылки
 

@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Файлы:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean) · [`books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/books/book1-monograph/ru/sections/ch02/s03_derivation_of_d3_z512_and_cuboctahedron.tex)
-    - **Wikidata / Справочники:** [кубооктаэдр (`Q847941`)](https://www.wikidata.org/wiki/Q847941) · [MathWorld](https://mathworld.wolfram.com/Cuboctahedron.html)
+    - **Wikidata / Справочники:** [`Q847941`](https://www.wikidata.org/wiki/Q847941)
 
 ## Предпосылки
 

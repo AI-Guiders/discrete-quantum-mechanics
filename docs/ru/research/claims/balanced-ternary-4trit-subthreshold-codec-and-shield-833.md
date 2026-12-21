@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `115/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [сбалансированная троичная система счисления (`Q2346165`)](https://www.wikidata.org/wiki/Q2346165) · [ProofWiki](https://proofwiki.org/wiki/Definition:Balanced_Ternary_Representation)
+    - **Wikidata / Справочники:** [`Q2346165`](https://www.wikidata.org/wiki/Q2346165)
 
 ## Предпосылки
 

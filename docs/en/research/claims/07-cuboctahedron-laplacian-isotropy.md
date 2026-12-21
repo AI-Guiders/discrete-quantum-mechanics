@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [дискретный оператор Лапласа (`Q451881`)](https://www.wikidata.org/wiki/Q451881)
+    - **Wikidata / References:** [`Q451881`](https://www.wikidata.org/wiki/Q451881)
 
 ## Prerequisites
 

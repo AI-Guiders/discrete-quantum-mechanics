@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `genetics` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [B-DNA (`Q10859466`)](https://www.wikidata.org/wiki/Q10859466)
+    - **Wikidata / References:** [`Q10859466`](https://www.wikidata.org/wiki/Q10859466)
 
 ## Prerequisites
 

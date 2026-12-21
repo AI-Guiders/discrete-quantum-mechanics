@@ -4,7 +4,7 @@
     - **Тип:** `Entity` (`Constant`) · **Домен:** `math` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Представление в сорте M:** [Рациональные двусторонние вилки для числа pi на ротаторе](../claims/rational-pi-brackets.md)
     - **Представление в сорте T:** [Конструктивное построение R и C через дерево Штерна–Броко и теорема Мальцева](../claims/29c-constructive-reals-stern-brocot-and-malcev.md)
-    - **Wikidata / Справочники:** [пи (`Q167`)](https://www.wikidata.org/wiki/Q167) · [MathWorld](https://mathworld.wolfram.com/Pi.html) · [EoM](https://encyclopediaofmath.org/wiki/Pi(number)) · [ProofWiki](https://proofwiki.org/wiki/Definition:Pi) · [nLab](https://ncatlab.org/nlab/show/pi) · [БРЭ](https://old.bigenc.ru/text/chislo-p-bf3bee)
+    - **Wikidata / Справочники:** [`Q167`](https://www.wikidata.org/wiki/Q167)
 
 ## Предпосылки
 

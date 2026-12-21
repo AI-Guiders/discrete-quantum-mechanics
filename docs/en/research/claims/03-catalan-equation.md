@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `5/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Гипотеза Каталана (`Q174955`)](https://www.wikidata.org/wiki/Q174955) · [MathWorld](https://mathworld.wolfram.com/CatalansConjecture.html)
+    - **Wikidata / References:** [`Q174955`](https://www.wikidata.org/wiki/Q174955)
 
 ## Prerequisites
 
@@ -18,19 +18,19 @@ $$
 
 единственным натуральным решением которого является $d = 3$.
 
-## Proof (`External`): [Теорема Михайлеску (бывшая гипотеза Каталана)](../proofs/03-catalan-equation-external.md)
+## Proof (`External`): [Гипотеза Каталана (теорема Михэйлеску): внешнее доказательство единственности (3^2, 2^3)](../proofs/03-catalan-equation-external.md)
 
 *Citation:* Mihăilescu, P. (2004). Primary Cyclotomic Units and a Proof of Catalan's Conjecture. J. Reine Angew. Math. (Crelle), 572, 167–195. ([source](https://mathworld.wolfram.com/CatalansConjecture.html))
 
-**Формулировка (теорема Михайлеску, 2002):** уравнение в натуральных числах
+**Формулировка (гипотеза Каталана, доказана Предой Михэйлеску в 2002 году):** уравнение в натуральных числах
 
 $$
-x^p - y^q = 1 \qquad (x, y > 0,\;\; p, q > 1)
+x^a - y^b = 1 \qquad (x, y > 0,\;\; a, b > 1)
 $$
 
-имеет единственное решение $x = 3,\ p = 2,\ y = 2,\ q = 3$ ($3^2 - 2^3 = 1$).
+имеет единственное решение $x = 3,\ a = 2,\ y = 2,\ b = 3$ ($3^2 - 2^3 = 1$).
 
-В частности, для $1 + 2^d = d^2$ это гарантирует, что $d = 3$ остаётся единственным решением даже при отказе от фиксации показателей $(p, q) = (2, d)$ в классе всех совершенных степеней.
+В частности, для $1 + 2^d = d^2$ это гарантирует, что $d = 3$ остаётся единственным решением даже при отказе от фиксации показателей $(a, b) = (2, d)$ в классе всех совершенных степеней. Объект и его имена описаны в [карточке Entity «Гипотеза Каталана»](../entities/catalan-conjecture.md).
 
 ## Proof (`Machine`): [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](../proofs/03-catalan-equation-lean4.md)
 

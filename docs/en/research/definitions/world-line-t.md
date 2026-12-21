@@ -5,7 +5,7 @@
     - **Files:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Мировая линия](../entities/world-line.md)
     - **Paired sort (M):** [Мировая линия (сорт M)](world-line-m.md)
-    - **Wikidata / References:** [Мировая линия (`Q856292`)](https://www.wikidata.org/wiki/Q856292)
+    - **Wikidata / References:** [`Q856292`](https://www.wikidata.org/wiki/Q856292)
 
 ## Prerequisites
 

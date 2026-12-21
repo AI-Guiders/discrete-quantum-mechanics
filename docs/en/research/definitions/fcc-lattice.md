@@ -3,7 +3,7 @@
 !!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`lean/MtCarrier/Spec.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/Spec.lean)
-    - **Wikidata / References:** [гранецентрированная кубическая решётка (`Q3006714`)](https://www.wikidata.org/wiki/Q3006714)
+    - **Wikidata / References:** [`Q3006714`](https://www.wikidata.org/wiki/Q3006714)
 
 ## Prerequisites
 

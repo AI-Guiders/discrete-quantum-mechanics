@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `155/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Крейг Вашингтон (`Q1138504`)](https://www.wikidata.org/wiki/Q1138504)
+    - **Wikidata / References:** [`Q1138504`](https://www.wikidata.org/wiki/Q1138504)
 
 ## Prerequisites
 

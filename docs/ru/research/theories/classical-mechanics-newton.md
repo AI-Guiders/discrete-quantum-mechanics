@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Theory` (`Theory`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [классическая механика (`Q11397`)](https://www.wikidata.org/wiki/Q11397) · [ProofWiki](https://proofwiki.org/wiki/Definition:Classical_Mechanics) · [nLab](<https://ncatlab.org/nlab/show/classical mechanics>)
+    - **Wikidata / Справочники:** [`Q11397`](https://www.wikidata.org/wiki/Q11397)
     - **Предусловие `{P}`:** Макроосреднение B_N (N >> 1), скорости v << c, амплитуды ниже потолка rho_q << 4096 и малые сдвиги в коридоре Гука (< 41)
     - **Постусловие `{Q}`:** Законы динамики Ньютона, сохранение энергии, импульса, углового момента (теорема Нётер) и линейная упругость Гука
 

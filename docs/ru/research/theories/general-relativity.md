@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Theory` (`Theory`) · **Домен:** `gravity` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [общая теория относительности (`Q11452`)](https://www.wikidata.org/wiki/Q11452) · [ProofWiki](https://proofwiki.org/wiki/Definition:Relativity_Theory/General) · [БРЭ](https://old.bigenc.ru/text/obshchaia-teoriia-otnositel-nosti-2e3eea)
+    - **Wikidata / Справочники:** [`Q11452`](https://www.wikidata.org/wiki/Q11452)
     - **Предусловие `{P}`:** Длинноволновое осреднение B_N упругой деформации |eps_e| << 1, плотность ниже потолка mu < K_P = 64
     - **Постусловие `{Q}`:** Уравнения Эйнштейна G_mu_nu = 8 pi l_P^2 T_mu_nu, gamma_PPN = 1, две поперечные поляризации (+, x) и горизонтная кривизна Lambda_bubble
 

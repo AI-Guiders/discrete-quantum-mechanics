@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `150/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Марковское ограждение (`Q3001792`)](https://www.wikidata.org/wiki/Q3001792)
+    - **Wikidata / References:** [`Q3001792`](https://www.wikidata.org/wiki/Q3001792)
 
 ## Prerequisites
 

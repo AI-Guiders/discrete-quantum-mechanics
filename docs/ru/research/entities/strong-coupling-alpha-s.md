@@ -4,7 +4,7 @@
     - **Тип:** `Entity` (`Constant`) · **Домен:** `electrodynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Представление в сорте M:** [Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)](../claims/17a-c13-clique-atlas-k4-k5.md)
     - **Представление в сорте T:** [Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s](../claims/17d-electroweak-and-strong-couplings.md)
-    - **Wikidata / Справочники:** [константа взаимодействия (`Q1193095`)](https://www.wikidata.org/wiki/Q1193095) · [nLab](<https://ncatlab.org/nlab/show/coupling constant>)
+    - **Wikidata / Справочники:** [`Q1193095`](https://www.wikidata.org/wiki/Q1193095)
 
 ## Предпосылки
 

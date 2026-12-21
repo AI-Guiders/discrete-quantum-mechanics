@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `169/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
+    - **Wikidata / References:** [`Q180618`](https://www.wikidata.org/wiki/Q180618)
 
 ## Prerequisites
 

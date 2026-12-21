@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `127/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Квантовая телепортация (`Q1135332`)](https://www.wikidata.org/wiki/Q1135332)
+    - **Wikidata / References:** [`Q1135332`](https://www.wikidata.org/wiki/Q1135332)
 
 ## Prerequisites
 

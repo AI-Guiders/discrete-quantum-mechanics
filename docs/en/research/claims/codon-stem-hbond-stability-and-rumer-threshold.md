@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `168/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [психостимулятор (`Q211036`)](https://www.wikidata.org/wiki/Q211036)
+    - **Wikidata / References:** [`Q211036`](https://www.wikidata.org/wiki/Q211036)
 
 ## Prerequisites
 

@@ -3,7 +3,7 @@
 !!! info "OKF / OSN Passport"
     - **Type:** `Definition` (`Definition`) · **Domain:** `model-theory` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata / References:** [алгебраическая система (`Q205464`)](https://www.wikidata.org/wiki/Q205464) · [MathWorld](https://mathworld.wolfram.com/Structure.html) · [EoM](https://encyclopediaofmath.org/wiki/Structure) · [nLab](<https://ncatlab.org/nlab/show/algebraic structure>)
+    - **Wikidata / References:** [`Q205464`](https://www.wikidata.org/wiki/Q205464)
 
 ## Prerequisites
 
@@ -45,6 +45,7 @@ $$
 - [Мировая линия (сорт T)](world-line-t.md)
 - [2026-12-19: Разделение определений по сортам через Entity -> (M, T)](../diary/2026-12-19-entity-and-two-sorted-definitions.md)
 - [Барион-фотонное отношение η_B](../entities/baryon-asymmetry.md)
+- [Гипотеза Каталана (теорема Михэйлеску)](../entities/catalan-conjecture.md)
 - [Космологическая постоянная Λ](../entities/cosmological-constant.md)
 - [Уравнение Дирака](../entities/dirac-equation.md)
 - [Уравнения Эйнштейна](../entities/einstein-field-equations.md)

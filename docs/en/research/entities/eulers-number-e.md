@@ -4,7 +4,7 @@
     - **Type:** `Entity` (`Constant`) · **Domain:** `math` · **Status:** `stable` · **Language:** `ru-RU`
     - **Representation in sort M:** [Целочисленная биекция полярных координат и обращение гиперболических функций](../claims/26d-integer-polar-bijection-and-hyperbolic-inversion.md)
     - **Representation in sort T:** [Моноид башни аппроксимантов Паде и диагонализация в базисе Адамара](../claims/27b-pade-tower-monoid-and-hadamard-diagonalization.md)
-    - **Wikidata / References:** [число Эйлера (`Q82435`)](https://www.wikidata.org/wiki/Q82435) · [MathWorld](https://mathworld.wolfram.com/e.html) · [ProofWiki](https://proofwiki.org/wiki/Definition:Euler's_Number) · [nLab](https://ncatlab.org/nlab/show/e) · [БРЭ](https://old.bigenc.ru/text/neperovo-chislo-1ba02c)
+    - **Wikidata / References:** [`Q82435`](https://www.wikidata.org/wiki/Q82435)
 
 ## Prerequisites
 

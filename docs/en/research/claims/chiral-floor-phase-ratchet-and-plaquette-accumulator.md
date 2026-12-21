@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `condensed-matter` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `87/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Броуновский храповик (`Q1777915`)](https://www.wikidata.org/wiki/Q1777915)
+    - **Wikidata / References:** [`Q1777915`](https://www.wikidata.org/wiki/Q1777915)
 
 ## Prerequisites
 

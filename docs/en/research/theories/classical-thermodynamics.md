@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Wikidata / References:** [термодинамика (`Q11473`)](https://www.wikidata.org/wiki/Q11473) · [EoM](https://encyclopediaofmath.org/wiki/Thermodynamics,_mathematical_problems_in) · [ProofWiki](https://proofwiki.org/wiki/Definition:Thermodynamics) · [БРЭ](https://old.bigenc.ru/text/termodinamika-afefb5)
+    - **Wikidata / References:** [`Q11473`](https://www.wikidata.org/wiki/Q11473)
     - **Precondition `{P}`:** Макроскопическое огрубление B_N (N >> 1) и низкие плотности в сорте T (n dx^3 << 1)
     - **Postcondition `{Q}`:** Неубывание макроэнтропии S_T, третье начало при T -> 0, распределение Бозе–Эйнштейна, закон Стефана–Больцмана (pi^2 / 15) и энергия Ферми E_F ~ n^(2/3)
 

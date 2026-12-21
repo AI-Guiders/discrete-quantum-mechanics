@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [инстантон (`Q1192916`)](https://www.wikidata.org/wiki/Q1192916) · [nLab](https://ncatlab.org/nlab/show/instanton)
+    - **Wikidata / References:** [`Q1192916`](https://www.wikidata.org/wiki/Q1192916)
 
 ## Prerequisites
 

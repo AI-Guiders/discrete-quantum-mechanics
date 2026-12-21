@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `168/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [психостимулятор (`Q211036`)](https://www.wikidata.org/wiki/Q211036)
+    - **Wikidata / Справочники:** [`Q211036`](https://www.wikidata.org/wiki/Q211036)
 
 ## Предпосылки
 

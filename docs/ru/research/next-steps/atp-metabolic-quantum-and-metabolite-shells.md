@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [аденозинтрифосфат (`Q80863`)](https://www.wikidata.org/wiki/Q80863)
+    - **Wikidata / Справочники:** [`Q80863`](https://www.wikidata.org/wiki/Q80863)
 
 ## Предпосылки
 

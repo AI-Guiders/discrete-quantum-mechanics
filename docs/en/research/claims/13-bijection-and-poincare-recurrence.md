@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `33/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [теорема Пуанкаре о возвращении (`Q226014`)](https://www.wikidata.org/wiki/Q226014)
+    - **Wikidata / References:** [`Q226014`](https://www.wikidata.org/wiki/Q226014)
 
 ## Prerequisites
 

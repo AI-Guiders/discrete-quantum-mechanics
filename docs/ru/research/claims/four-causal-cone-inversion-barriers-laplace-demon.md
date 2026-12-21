@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `132/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Демон Лапласа (`Q44666`)](https://www.wikidata.org/wiki/Q44666)
+    - **Wikidata / Справочники:** [`Q44666`](https://www.wikidata.org/wiki/Q44666)
 
 ## Предпосылки
 

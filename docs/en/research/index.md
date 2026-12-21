@@ -249,7 +249,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - [Текстовое доказательство конечности локального регистра Z_{2^m}](proofs/02b-finite-cell-register-text.md)
 - [Формальное доказательство обратимости без тепловыделения Ландауэра в Lean 4](proofs/02c-reversible-two-step-evolution-lean4.md)
 - [Текстовое доказательство обратимости и двухтактовости эволюции](proofs/02c-reversible-two-step-evolution-text.md)
-- [Теорема Михайлеску (бывшая гипотеза Каталана)](proofs/03-catalan-equation-external.md)
+- [Гипотеза Каталана (теорема Михэйлеску): внешнее доказательство единственности (3^2, 2^3)](proofs/03-catalan-equation-external.md)
 - [Конструктивное доказательство единственности d = 3 в Lean 4 (MtCarrier/Spec.lean)](proofs/03-catalan-equation-lean4.md)
 - [Доказательство через Mathlib в Lean 4 (CatalanBridge.lean)](proofs/03-catalan-equation-mathlib.md)
 - [Вывод уравнения Каталана 1 + 2^d = d^2 и единственности d = 3](proofs/03-catalan-equation-text.md)
@@ -612,6 +612,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 ## Entities (Entity)
 
 - `cosmology` — [Барион-фотонное отношение η_B](entities/baryon-asymmetry.md)
+- `foundations` — [Гипотеза Каталана (теорема Михэйлеску)](entities/catalan-conjecture.md)
 - `gravity` — [Космологическая постоянная Λ](entities/cosmological-constant.md)
 - `chemistry` — [Уравнение Дирака](entities/dirac-equation.md)
 - `gravity` — [Уравнения Эйнштейна](entities/einstein-field-equations.md)

@@ -4,7 +4,7 @@
     - **Type:** `Operator` (`Operator`) · **Domain:** `electrodynamics` · **Sort:** `M|T` · **Status:** `stable` · **Language:** `ru-RU`
     - **Signature:** `C^k -> C^{k+1} (k = 0, 1, 2)`
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata / References:** [кограничный оператор (`Q78322695`)](https://www.wikidata.org/wiki/Q78322695) · [MathWorld](https://mathworld.wolfram.com/CoboundaryOperator.html)
+    - **Wikidata / References:** [`Q78322695`](https://www.wikidata.org/wiki/Q78322695)
 
 ## Prerequisites
 

@@ -5,7 +5,7 @@
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Спинор](../entities/spinor.md)
     - **Paired sort (M):** [Спинор (сорт M)](spinor-m.md)
-    - **Wikidata / References:** [спинор (`Q604907`)](https://www.wikidata.org/wiki/Q604907) · [MathWorld](https://mathworld.wolfram.com/Spinor.html) · [EoM](https://encyclopediaofmath.org/wiki/Spinor)
+    - **Wikidata / References:** [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 
 ## Prerequisites
 

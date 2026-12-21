@@ -4,7 +4,7 @@
     - **Тип:** `Entity` (`Equation`) · **Домен:** `electrodynamics` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Представление в сорте M:** [Кограничные операторы d_0, d_1, d_2 (комплекс де Рама)](../operators/coboundary-operators.md)
     - **Представление в сорте T:** [Вторая пара Максвелла как тождество скачков ветви k_e и n_f](../claims/12f-discrete-ampere-gauss-electric.md)
-    - **Wikidata / Справочники:** [уравнения Максвелла (`Q51501`)](https://www.wikidata.org/wiki/Q51501) · [MathWorld](https://mathworld.wolfram.com/MaxwellsEquations.html) · [EoM](https://encyclopediaofmath.org/wiki/Maxwell_equations) · [ProofWiki](https://proofwiki.org/wiki/Maxwell's_Equations) · [nLab](<https://ncatlab.org/nlab/show/Maxwell's equations>) · [БРЭ](https://old.bigenc.ru/text/uravneniia-maksvella-b11784)
+    - **Wikidata / Справочники:** [`Q51501`](https://www.wikidata.org/wiki/Q51501)
 
 ## Предпосылки
 

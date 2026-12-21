@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `electrodynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Wikidata / References:** [электродинамика (`Q377930`)](https://www.wikidata.org/wiki/Q377930)
+    - **Wikidata / References:** [`Q377930`](https://www.wikidata.org/wiki/Q377930)
     - **Precondition `{P}`:** Макроосреднение B_N (N >> 1), отсутствие перебросов ветви (q_e = 0 на макромасштабе), амплитуды rho_q << 4096
     - **Postcondition `{Q}`:** Непрерывные уравнения Максвелла (div B = 0, curl E = -d_t B, уравнения Ампера–Гаусса) и закон сохранения заряда
 

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `84/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Gozo Football League First Division (`Q847239`)](https://www.wikidata.org/wiki/Q847239)
+    - **Wikidata / References:** [`Q847239`](https://www.wikidata.org/wiki/Q847239)
 
 ## Prerequisites
 

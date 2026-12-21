@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `120/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [томография (`Q841267`)](https://www.wikidata.org/wiki/Q841267)
+    - **Wikidata / Справочники:** [`Q841267`](https://www.wikidata.org/wiki/Q841267)
 
 ## Предпосылки
 

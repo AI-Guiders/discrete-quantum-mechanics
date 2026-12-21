@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Prediction`) · **Домен:** `genetics` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Сплайсинг (`Q237218`)](https://www.wikidata.org/wiki/Q237218)
+    - **Wikidata / Справочники:** [`Q237218`](https://www.wikidata.org/wiki/Q237218)
 
 ## Предпосылки
 

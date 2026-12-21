@@ -1,0 +1,53 @@
+{
+  "_readme": [
+    "Explicit allowlist of named constructs that the Wikidata/Wikipedia search cannot confirm on its own.",
+    "The gate still rejects any named construct that is absent here, so a fabricated eponym stays a failure.",
+    "Every entry needs a kind and an evidence pointer:",
+    "  external - classical object; give the Wikidata QID when one exists, otherwise name the classical attribution.",
+    "  dqm      - object defined by this project; point to the definition (book section, equation, research card).",
+    "Keys are the resolver's normalized phrases (headword lemma + name, ' — ' for hyphenated eponyms).",
+    "Delete an entry as soon as the resolver confirms the term without help."
+  ],
+  "неравенство Бекенштейна": {
+    "kind": "external",
+    "name": "Неравенства Бекенштейна (граница Бекенштейна / Bekenstein bound)",
+    "qid": "Q815018",
+    "evidence": "Классическая граница Бекенштейна. В проекте: Том 1 гл. 1 §3 (books/making-of/vol1-construction/*/sections/ch01/s03_macro_open.tex), определение «Предел Бекенштейна» и предложение «Неравенства Бекенштейна». Русская фраза с головным словом «неравенство» отсутствует в Wikidata/Википедии (там «Граница Бекенштейна»)."
+  },
+  "закон Верле": {
+    "kind": "external",
+    "name": "Закон Верле (двухшаговый симплектический закон движения; классическое интегрирование Верле)",
+    "qid": "Q2984997",
+    "evidence": "Классический метод Верле (L. Verlet, 1967), понимаемый в DQM как физический закон движения, а не численный метод: eq:mono-verlet-law, Книга 1 гл. 2 §4 «Единственность симплектического закона Верле». Русская фраза «закон Верле» отсутствует в Wikidata/Википедии (там «Интегрирование Верле»)."
+  },
+  "формула Эйкена": {
+    "kind": "external",
+    "name": "Формула Эйкена (число Прандтля газов; A. Eucken)",
+    "qid": "",
+    "evidence": "Классическая формула Эйкена для числа Прандтля многоатомных газов; сущности в Wikidata нет. В проекте: Книга 1 гл. 4 §6 (eq:mono-gas-gamma-prandtl), Том 7 гл. 5 §2."
+  },
+  "формула Виллиса": {
+    "kind": "external",
+    "name": "Формула Виллиса (кинематика планетарных передач)",
+    "qid": "",
+    "evidence": "Классическое соотношение кинематики планетарных (эпициклических) передач; русская Википедия, статья «Планетарная передача» (подтверждалась поиском по Википедии в кэше на коммите d6867d2). В проекте: papers/mathematics/collatz-natural-ring-wronskian/ru/main.tex."
+  },
+  "уравнение Пиллаи": {
+    "kind": "external",
+    "name": "Уравнение Пиллаи (показательное диофантово уравнение A x^m - B y^n = C)",
+    "qid": "",
+    "evidence": "Обобщение показательной диофантовой задачи Пиллаи (S. S. Pillai) в форме A x^m - B y^n = C; сущности в Wikidata нет. В проекте: papers/mathematics/pillai-exponential-diophantine/ru/main.tex, rotator-calculus-omnibus, abc-planetary-differential-wronskian."
+  },
+  "матрица Паде": {
+    "kind": "external",
+    "name": "Матрица Паде (трёхканальная матрица аппроксимаций Паде)",
+    "qid": "Q2452504",
+    "evidence": "Объект DQM, построенный из классических аппроксимаций Паде (H. Padé): papers/mathematics/abc-planetary-differential-wronskian/ru/main.tex (§ «Репер планетарного дифференциала… трёхканальная матрица Паде»), rotator-calculus-omnibus."
+  },
+  "формула Бома": {
+    "kind": "dqm",
+    "name": "Линейная формула Бома (delta K_xy)",
+    "qid": "",
+    "evidence": "Объект DQM из леммы о давлении Бома (research/claims/19-bohm-pressure-lemma.md): mu_x mu_y (128 - C) = mu_x mu_y |A|, Delta_Bohm = 0. Книга 3 гл. 15 и Том 8 гл. 12, таблица верификации CE-RD-03."
+  }
+}

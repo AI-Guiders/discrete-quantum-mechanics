@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `169/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [генетический код (`Q180618`)](https://www.wikidata.org/wiki/Q180618)
+    - **Wikidata / Справочники:** [`Q180618`](https://www.wikidata.org/wiki/Q180618)
 
 ## Предпосылки
 

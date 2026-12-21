@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `nuclear-physics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `151/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Логический синтез (`Q173198`)](https://www.wikidata.org/wiki/Q173198)
+    - **Wikidata / Справочники:** [`Q173198`](https://www.wikidata.org/wiki/Q173198)
 
 ## Предпосылки
 

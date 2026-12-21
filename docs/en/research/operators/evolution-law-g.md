@@ -4,7 +4,7 @@
     - **Type:** `Operator` (`Operator`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **Language:** `ru-RU`
     - **Signature:** `C -> C`
     - **Files:** [`lean/MtCarrier/WorldTrajectory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/WorldTrajectory.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
-    - **Wikidata / References:** [клеточный автомат (`Q189156`)](https://www.wikidata.org/wiki/Q189156) · [MathWorld](https://mathworld.wolfram.com/CellularAutomaton.html)
+    - **Wikidata / References:** [`Q189156`](https://www.wikidata.org/wiki/Q189156)
 
 ## Prerequisites
 

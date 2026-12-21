@@ -5,7 +5,7 @@
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Представление в сорте M:** [Спинор (сорт M)](../definitions/spinor-m.md)
     - **Представление в сорте T:** [Спинор (сорт T)](../definitions/spinor-t.md)
-    - **Wikidata / Справочники:** [спинор (`Q604907`)](https://www.wikidata.org/wiki/Q604907) · [MathWorld](https://mathworld.wolfram.com/Spinor.html) · [EoM](https://encyclopediaofmath.org/wiki/Spinor)
+    - **Wikidata / Справочники:** [`Q604907`](https://www.wikidata.org/wiki/Q604907)
 
 ## Предпосылки
 

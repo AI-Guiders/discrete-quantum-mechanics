@@ -5,7 +5,7 @@
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Световой конус](../entities/light-cone.md)
     - **Paired sort (M):** [Световой конус (сорт M)](light-cone-m.md)
-    - **Wikidata / References:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](<https://ncatlab.org/nlab/show/light cone>)
+    - **Wikidata / References:** [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
 
 ## Prerequisites
 

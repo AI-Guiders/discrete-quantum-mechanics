@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Wikidata / References:** [специальная теория относительности (`Q11455`)](https://www.wikidata.org/wiki/Q11455) · [ProofWiki](https://proofwiki.org/wiki/Definition:Relativity_Theory/Special) · [nLab](<https://ncatlab.org/nlab/show/special relativity>) · [БРЭ](https://old.bigenc.ru/text/spetsial-naia-teoriia-otnositel-nosti-41c9ce)
+    - **Wikidata / References:** [`Q11455`](https://www.wikidata.org/wiki/Q11455)
     - **Precondition `{P}`:** Плоский однородный фон без гравитационной деформации (|eps_e| << 1), макроосреднение B_N (N >> 1), запрет адресации одиночного ребра O_2(3)
     - **Postcondition `{Q}`:** Изотропный световой конус со скоростью света c = c_0 / sqrt(2), лоренц-инвариантность на длинных волнах и гиперболическая геометрия Минковского
 

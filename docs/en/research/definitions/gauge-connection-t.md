@@ -5,7 +5,7 @@
     - **Files:** [`lean/MtCarrier/HolonomyMaxwell.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/HolonomyMaxwell.lean) · [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Entity:** [Калибровочная связность](../entities/gauge-connection.md)
     - **Paired sort (M):** [Калибровочная связность (сорт M)](gauge-connection-m.md)
-    - **Wikidata / References:** [векторный потенциал (`Q521126`)](https://www.wikidata.org/wiki/Q521126) · [MathWorld](https://mathworld.wolfram.com/VectorPotential.html)
+    - **Wikidata / References:** [`Q521126`](https://www.wikidata.org/wiki/Q521126)
 
 ## Prerequisites
 

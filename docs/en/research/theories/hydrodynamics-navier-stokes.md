@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `quantum-dynamics` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Wikidata / References:** [гидроаэродинамика (`Q216320`)](https://www.wikidata.org/wiki/Q216320) · [ProofWiki](https://proofwiki.org/wiki/Definition:Fluid_Dynamics)
+    - **Wikidata / References:** [`Q216320`](https://www.wikidata.org/wiki/Q216320)
     - **Precondition `{P}`:** Длинноволновый режим chi = (dx / lambda)^2 << 1, макроскопическое осреднение B_N (N >> 1), отсутствие вихревого сжатия до шага решетки
     - **Postcondition `{Q}`:** Классические уравнения Эйлера и Навье–Стокса с эффективной вязкостью nu_CA и локальным балансом импульса
 

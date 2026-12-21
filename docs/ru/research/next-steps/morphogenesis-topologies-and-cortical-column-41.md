@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Колонка кортекса (`Q2495836`)](https://www.wikidata.org/wiki/Q2495836)
+    - **Wikidata / Справочники:** [`Q2495836`](https://www.wikidata.org/wiki/Q2495836)
 
 ## Предпосылки
 

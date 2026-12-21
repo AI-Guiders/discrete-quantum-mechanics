@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `cosmology` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `113/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [точность (`Q272035`)](https://www.wikidata.org/wiki/Q272035)
+    - **Wikidata / References:** [`Q272035`](https://www.wikidata.org/wiki/Q272035)
 
 ## Prerequisites
 

@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `cosmology` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `113/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [точность (`Q272035`)](https://www.wikidata.org/wiki/Q272035)
+    - **Wikidata / Справочники:** [`Q272035`](https://www.wikidata.org/wiki/Q272035)
 
 ## Предпосылки
 

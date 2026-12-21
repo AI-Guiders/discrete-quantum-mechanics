@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `138/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [67P/Чурюмова — Герасименко (`Q844672`)](https://www.wikidata.org/wiki/Q844672) · [БРЭ](https://old.bigenc.ru/text/kometa-churiumova-gerasimenko-f6c7a4)
+    - **Wikidata / References:** [`Q844672`](https://www.wikidata.org/wiki/Q844672)
 
 ## Prerequisites
 

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [flicker fusion threshold (`Q186129`)](https://www.wikidata.org/wiki/Q186129)
+    - **Wikidata / References:** [`Q186129`](https://www.wikidata.org/wiki/Q186129)
 
 ## Prerequisites
 

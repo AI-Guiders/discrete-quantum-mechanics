@@ -3,7 +3,7 @@
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Entity` (`Constant`) · **Домен:** `cosmology` · **Статус:** `draft` · **Язык:** `ru-RU`
     - **Представление в сорте M:** [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](../claims/23a-iv263-t2-86-vortex-plaquettes.md)
-    - **Wikidata / Справочники:** [барионная асимметрия Вселенной (`Q809677`)](https://www.wikidata.org/wiki/Q809677) · [БРЭ](https://old.bigenc.ru/text/barionnaia-asimmetriia-vselennoi-a3fd19)
+    - **Wikidata / Справочники:** [`Q809677`](https://www.wikidata.org/wiki/Q809677)
 
 ## Предпосылки
 

@@ -4,7 +4,7 @@
     - **Type:** `Entity` (`Constant`) · **Domain:** `foundations` · **Status:** `stable` · **Language:** `ru-RU`
     - **Representation in sort M:** [Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга](../claims/11c-a8-heisenberg-deadband-41.md)
     - **Representation in sort T:** [Естественная система единиц от одной ступени действия A_0](../claims/18a-natural-units-ladder.md)
-    - **Wikidata / References:** [постоянная Планка (`Q122894`)](https://www.wikidata.org/wiki/Q122894) · [ProofWiki](https://proofwiki.org/wiki/Definition:Planck's_Constant) · [nLab](<https://ncatlab.org/nlab/show/Planck's constant>) · [БРЭ](https://old.bigenc.ru/text/postoiannaia-planka-6680d7)
+    - **Wikidata / References:** [`Q122894`](https://www.wikidata.org/wiki/Q122894)
 
 ## Prerequisites
 

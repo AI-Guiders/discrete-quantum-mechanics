@@ -4,7 +4,7 @@
     - **Type:** `Entity` (`Constant`) · **Domain:** `gravity` · **Status:** `stable` · **Language:** `ru-RU`
     - **Representation in sort M:** [Тождественный нуль вакуумной кривизны в сорте M (Lambda_M = 0)](../claims/vacuum-curvature-cancellation-lambda-m.md)
     - **Representation in sort T:** [Горизонтная кривизна каузального пузыря Lambda_bubble](../claims/causal-bubble-horizon-lambda.md)
-    - **Wikidata / References:** [космологическая постоянная (`Q59151`)](https://www.wikidata.org/wiki/Q59151) · [БРЭ](https://old.bigenc.ru/text/kosmologicheskaia-postoiannaia-2322e9)
+    - **Wikidata / References:** [`Q59151`](https://www.wikidata.org/wiki/Q59151)
 
 ## Prerequisites
 

@@ -5,7 +5,7 @@
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
     - **Представление в сорте M:** [Световой конус (сорт M)](../definitions/light-cone-m.md)
     - **Представление в сорте T:** [Световой конус (сорт T)](../definitions/light-cone-t.md)
-    - **Wikidata / Справочники:** [световой конус (`Q1137903`)](https://www.wikidata.org/wiki/Q1137903) · [MathWorld](https://mathworld.wolfram.com/LightCone.html) · [nLab](<https://ncatlab.org/nlab/show/light cone>)
+    - **Wikidata / Справочники:** [`Q1137903`](https://www.wikidata.org/wiki/Q1137903)
 
 ## Предпосылки
 

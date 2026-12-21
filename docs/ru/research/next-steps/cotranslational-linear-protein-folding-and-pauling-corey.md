@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `biology` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [фолдинг белка (`Q847556`)](https://www.wikidata.org/wiki/Q847556)
+    - **Wikidata / Справочники:** [`Q847556`](https://www.wikidata.org/wiki/Q847556)
 
 ## Предпосылки
 

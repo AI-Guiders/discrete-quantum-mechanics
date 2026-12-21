@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `condensed-matter` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Singlet fission (`Q17100192`)](https://www.wikidata.org/wiki/Q17100192)
+    - **Wikidata / References:** [`Q17100192`](https://www.wikidata.org/wiki/Q17100192)
 
 ## Prerequisites
 

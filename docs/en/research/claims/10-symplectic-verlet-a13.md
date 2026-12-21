@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `20/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Интегрирование Верле (`Q2984997`)](https://www.wikidata.org/wiki/Q2984997)
+    - **Wikidata / References:** [`Q2984997`](https://www.wikidata.org/wiki/Q2984997)
 
 ## Prerequisites
 

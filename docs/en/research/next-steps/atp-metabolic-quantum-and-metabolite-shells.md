@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [аденозинтрифосфат (`Q80863`)](https://www.wikidata.org/wiki/Q80863)
+    - **Wikidata / References:** [`Q80863`](https://www.wikidata.org/wiki/Q80863)
 
 ## Prerequisites
 

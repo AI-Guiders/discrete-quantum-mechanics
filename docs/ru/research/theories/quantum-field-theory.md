@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Theory` (`Theory`) · **Домен:** `quantum-dynamics` · **Сорт:** `T` · **Статус:** `stable` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [квантовая теория поля (`Q54505`)](https://www.wikidata.org/wiki/Q54505) · [nLab](<https://ncatlab.org/nlab/show/quantum field theory>) · [БРЭ](https://old.bigenc.ru/text/kvantovaia-teoriia-polia-b74143)
+    - **Wikidata / Справочники:** [`Q54505`](https://www.wikidata.org/wiki/Q54505)
     - **Предусловие `{P}`:** Релятивистский предел макроосреднения B_N ниже планковской энергии E << E_P, без гравитационной кривизны и перебросов на планковском шаге
     - **Постусловие `{Q}`:** Лагранжиан SU(3) x SU(2) x U(1), CPT-симметрия, квантование заряда Q = n e и спектр частиц Стандартной модели
 

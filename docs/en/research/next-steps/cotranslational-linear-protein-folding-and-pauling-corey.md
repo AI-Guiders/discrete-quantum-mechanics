@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [фолдинг белка (`Q847556`)](https://www.wikidata.org/wiki/Q847556)
+    - **Wikidata / References:** [`Q847556`](https://www.wikidata.org/wiki/Q847556)
 
 ## Prerequisites
 

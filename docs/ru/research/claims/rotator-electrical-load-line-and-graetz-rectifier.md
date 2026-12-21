@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `electrodynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `145/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [диодный мост (`Q1146554`)](https://www.wikidata.org/wiki/Q1146554)
+    - **Wikidata / Справочники:** [`Q1146554`](https://www.wikidata.org/wiki/Q1146554)
 
 ## Предпосылки
 

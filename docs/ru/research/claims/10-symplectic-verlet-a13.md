@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `20/171` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [Интегрирование Верле (`Q2984997`)](https://www.wikidata.org/wiki/Q2984997)
+    - **Wikidata / Справочники:** [`Q2984997`](https://www.wikidata.org/wiki/Q2984997)
 
 ## Предпосылки
 

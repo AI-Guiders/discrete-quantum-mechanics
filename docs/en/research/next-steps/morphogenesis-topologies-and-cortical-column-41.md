@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Hypothesis`) · **Domain:** `biology` · **Sort:** `M->T` · **Status:** `draft` · **Language:** `ru-RU`
-    - **Wikidata / References:** [Колонка кортекса (`Q2495836`)](https://www.wikidata.org/wiki/Q2495836)
+    - **Wikidata / References:** [`Q2495836`](https://www.wikidata.org/wiki/Q2495836)
 
 ## Prerequisites
 

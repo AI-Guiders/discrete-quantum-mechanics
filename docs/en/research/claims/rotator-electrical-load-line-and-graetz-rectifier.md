@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `145/171` · **Language:** `ru-RU`
-    - **Wikidata / References:** [диодный мост (`Q1146554`)](https://www.wikidata.org/wiki/Q1146554)
+    - **Wikidata / References:** [`Q1146554`](https://www.wikidata.org/wiki/Q1146554)
 
 ## Prerequisites
 

@@ -2,7 +2,7 @@
 
 !!! info "OKF / OSN Passport"
     - **Type:** `Theory` (`Theory`) · **Domain:** `chemistry` · **Sort:** `T` · **Status:** `stable` · **Language:** `ru-RU`
-    - **Wikidata / References:** [теория функционала плотности (`Q1048589`)](https://www.wikidata.org/wiki/Q1048589) · [nLab](<https://ncatlab.org/nlab/show/density functional theory>)
+    - **Wikidata / References:** [`Q1048589`](https://www.wikidata.org/wiki/Q1048589)
     - **Precondition `{P}`:** Непрерывное R^3, базисы орбиталей и параметризованный обменно-корреляционный функционал E_xc[rho] вдали от сильных корреляций и перебросов ветви
     - **Postcondition `{Q}`:** Вариационные энергии и геометрии молекул в пределах калибровки функционала; в DQM заменяется безызъянной операторной химией на O_2(3) x Z/512Z
 

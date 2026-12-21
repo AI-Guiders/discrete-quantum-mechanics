@@ -2,7 +2,7 @@
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Claim` (`Hypothesis`) · **Домен:** `genetics` · **Сорт:** `M->T` · **Статус:** `draft` · **Язык:** `ru-RU`
-    - **Wikidata / Справочники:** [B-DNA (`Q10859466`)](https://www.wikidata.org/wiki/Q10859466)
+    - **Wikidata / Справочники:** [`Q10859466`](https://www.wikidata.org/wiki/Q10859466)
 
 ## Предпосылки
 

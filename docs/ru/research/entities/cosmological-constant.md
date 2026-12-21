@@ -4,7 +4,7 @@
     - **Тип:** `Entity` (`Constant`) · **Домен:** `gravity` · **Статус:** `stable` · **Язык:** `ru-RU`
     - **Представление в сорте M:** [Тождественный нуль вакуумной кривизны в сорте M (Lambda_M = 0)](../claims/vacuum-curvature-cancellation-lambda-m.md)
     - **Представление в сорте T:** [Горизонтная кривизна каузального пузыря Lambda_bubble](../claims/causal-bubble-horizon-lambda.md)
-    - **Wikidata / Справочники:** [космологическая постоянная (`Q59151`)](https://www.wikidata.org/wiki/Q59151) · [БРЭ](https://old.bigenc.ru/text/kosmologicheskaia-postoiannaia-2322e9)
+    - **Wikidata / Справочники:** [`Q59151`](https://www.wikidata.org/wiki/Q59151)
 
 ## Предпосылки
 
