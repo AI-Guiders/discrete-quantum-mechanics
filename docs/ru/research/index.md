@@ -219,7 +219,6 @@
 - `biology` — [Аллометрическая лестница (k - 1)/k для режимов метаболизма](next-steps/24d-allometry-scaling-ladder.md)
 - `biology` — [Метаболический квант гидролиза АТФ и оболочечные заряды клеточного метаболизма](next-steps/atp-metabolic-quantum-and-metabolite-shells.md)
 - `genetics` — [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](next-steps/b-dna-helix-geometry-and-major-groove-barcode.md)
-- `foundations` — [Согласование сверки с пределом Бекенштейна и условия гравитационного не-схлопывания](next-steps/bekenstein-cell-energy-non-collapse-consistency.md)
 - `biology` — [Несовпадение нуклеосомного шара 147 с капсидами Каспара–Клуга](next-steps/caspar-klug-capsid-mismatch.md)
 - `biology` — [Трёхсферный шар кубооктаэдра B_3(3) = 147 и нуклеосома хроматина](next-steps/chromatin-nucleosome-ball-147.md)
 - `biology` — [Сверка DQM с Catalog I (Claude Conjectures: генетические коды и сплайсинг)](next-steps/claude-conjectures-catalog1.md)
