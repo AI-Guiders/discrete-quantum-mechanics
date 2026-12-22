@@ -1,7 +1,7 @@
 # Инфракрасный порог сильной связи alpha_s^(IR) = 123/1024 и размерная трансмутация
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `81/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `81/181` · **Language:** `ru-RU`
 
 ## Prerequisites
 

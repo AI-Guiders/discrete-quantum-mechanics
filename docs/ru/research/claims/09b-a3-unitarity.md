@@ -1,7 +1,7 @@
 # Теорема A3: дискретная унитарность (сохранение квадратичной нормы)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `18/172` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `18/181` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -35,6 +35,8 @@ $$
 - [Теорема A7: потолок плотности четверть-диска rho_q <= 4096](11a-a7-density-ceiling.md)
 - [Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0](20-incompressible-traceless-wave-lemma.md)
 - [Дискретная теорема Нётер на решётке O_2(3) x Z_512](21d-discrete-noether-theorem.md)
+- [Несовместимость арифметики IEEE-754 с унитарностью A3 и обратимостью A13](float-arithmetic-axiom-violation.md)
+- [Тепловая смерть M-слоя невозможна](heat-death-impossible-m-layer.md)
 - [Алгебра Клиффорда–Паули на полярной ячейке](pauli-clifford-algebra-polar-cell.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

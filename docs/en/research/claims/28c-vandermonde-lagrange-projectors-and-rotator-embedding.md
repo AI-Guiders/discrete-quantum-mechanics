@@ -1,7 +1,7 @@
 # Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `77/181` · **Language:** `ru-RU`
 
 ## Prerequisites
 

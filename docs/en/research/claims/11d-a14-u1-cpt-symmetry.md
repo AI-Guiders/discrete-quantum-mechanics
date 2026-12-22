@@ -1,7 +1,7 @@
 # Теорема A14: калибровочная U(1)-инвариантность и C/P/T-симметрия
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `24/181` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q260060`](https://www.wikidata.org/wiki/Q260060)
 
 ## Prerequisites

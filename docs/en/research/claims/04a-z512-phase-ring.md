@@ -1,7 +1,7 @@
 # Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/181` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -45,7 +45,11 @@ $$
 - [Теорема M_hat = 97: полное число каналов кулоновской силы](15a-coulomb-force-channels-m97.md)
 - [Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
 - [Сбалансированный троичный 4-тритный кодек в коридоре Гейзенберга [-40, +40], бабочка Грея и запорный экран 833](balanced-ternary-4trit-subthreshold-codec-and-shield-833.md)
+- [Астрофизические биосигнатуры трёх окон и реперные частоты SETI](chem-biosignatures-seti.md)
 - [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
+- [Происхождение континуального анализа из биномиального окна прибора (11.13A)](continuum-emergence-from-z.md)
+- [Континуальный предел прибора: T-CR и T-CL](continuum-limit-t-cr-t-cl.md)
+- [11.13B: континуальные сингулярности и критерии при конечном шаге dh > 0](continuum-open-problems-as-artifacts.md)
 - [Двудольный перенос голономии между квадратными и треугольными гранями кубооктаэдра O_2(3) и точный потолок |Q_top| <= 6](cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md)
 - [Синдромная телепортация на синглете Паули, бескоординатная ФАПЧ и компенсация джиттера каскада](pauli-singlet-syndrome-teleportation-and-pll-jitter-cancellation.md)
 - [Нагрузочная прямая, реактивная ортогональность, выпрямитель Гретца и диагонализация 12 катушек на Z/512Z](rotator-electrical-load-line-and-graetz-rectifier.md)

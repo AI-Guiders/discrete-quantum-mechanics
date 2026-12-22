@@ -1,7 +1,7 @@
 # Теорема A13: единственность двухшагового симплектического закона Верле
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `20/172` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `20/181` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [`Q2984997`](https://www.wikidata.org/wiki/Q2984997)
 
 ## Предпосылки
@@ -46,6 +46,8 @@ $$
 - [Закон сохранения энергии](21a-conservation-of-energy.md)
 - [Закон сохранения импульса](21b-conservation-of-momentum.md)
 - [Структурный фактор O_2(3) и устойчивый закон дисперсии в зоне Бриллюэна](brillouin-dispersion-o2-3-stability.md)
+- [Несовместимость арифметики IEEE-754 с унитарностью A3 и обратимостью A13](float-arithmetic-axiom-violation.md)
+- [Тепловая смерть M-слоя невозможна](heat-death-impossible-m-layer.md)
 - [Преодоление предела Ландауэра и 12-лучевой демон Максвелла без памяти](landauer-bypass-and-maxwell-demon-o2-3.md)
 - [Квадратура с треугольным ядром Грина, парабола Верле с периодом 1024 и тетраэдральное действие](verlet-parabola-period-1024-and-action.md)
 - [Инвариантный баланс потенциала и знаменателя ворот вдоль эволюции поля](worldline-potential-denominator-balance.md)

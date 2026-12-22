@@ -1,7 +1,7 @@
 # Аддитивный гомоморфизм многокомпонентной внешней среды и достаточность одеяла Маркова
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `151/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `160/181` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q3001792`](https://www.wikidata.org/wiki/Q3001792)
 
 ## Prerequisites

@@ -26,6 +26,7 @@ $$
 - [Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)](../claims/16a-floor0-energy-ladder-ne.md)
 - [Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)
 - [Спинор (сорт T)](spinor-t.md)
+- [Спинорный оператор поворота U(θ)](../operators/spinor-rotation-operator.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

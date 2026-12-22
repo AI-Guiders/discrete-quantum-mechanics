@@ -78,6 +78,7 @@ $$
 - [Графовый оператор Дирака H_Dirac^FCC(Z) на координационных сферах ГЦК](../operators/fcc-graph-dirac-operator.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](../operators/laplace-operator.md)
 - [Оператор макроизмерения B_N (прибор разрешения N >= 1)](../operators/measurement-operator-bn.md)
+- [Проективные операторы логарифма и рациональной степени на Z_4Q](../operators/projective-log2-exp2mant-z4q.md)
 - [Оператор упругой деформации и дискретной кривизны Редже–Эйнштейна](../operators/regge-einstein-strain-operator.md)
 - [Симплектический шаг Верле и полевые операторы Лагранжа и Гамильтона (L_world, H_world)](../operators/verlet-lagrangian-hamiltonian-operators.md)
 

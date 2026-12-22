@@ -1,7 +1,7 @@
 # Теорема A16: стационарность фермионного запрета Паули
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `25/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `25/181` · **Language:** `ru-RU`
     - **Wikidata / References:** [Принцип Паули (`Q131594`)](https://www.wikidata.org/wiki/Q131594) · [nLab](<https://ncatlab.org/nlab/show/Pauli exclusion principle>) · [БРЭ](https://old.bigenc.ru/text/printsip-pauli-c24b81)
 
 ## Prerequisites
@@ -31,6 +31,7 @@
 
 ## Dependents
 
+- [Астрофизические биосигнатуры трёх окон и реперные частоты SETI](chem-biosignatures-seti.md)
 - [Энергия Ферми и давление вырождения в длинноволновом пределе сорта T](fermi-energy-and-degeneracy-pressure.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

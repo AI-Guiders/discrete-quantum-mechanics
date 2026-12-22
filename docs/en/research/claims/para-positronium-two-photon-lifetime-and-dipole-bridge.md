@@ -1,7 +1,7 @@
 # Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `140/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `149/181` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q624990`](https://www.wikidata.org/wiki/Q624990)
 
 ## Prerequisites

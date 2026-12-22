@@ -1,7 +1,7 @@
 # Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `17/172` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `17/181` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -38,6 +38,7 @@
 - [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)
 - [Гравитация как упругая деформация океана и дискретный тензор Эйнштейна](20a-gravity-elastic-regge-einstein.md)
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
+- [Тепловая смерть M-слоя невозможна](heat-death-impossible-m-layer.md)
 - [Запрет калибровочно-стерильных частиц тёмной материи (D_dark = 0)](no-sterile-dark-matter-particles.md)
 - [Тождественный нуль вакуумной кривизны в сорте M (Lambda_M = 0)](vacuum-curvature-cancellation-lambda-m.md)
 - [Оператор упругой деформации и дискретной кривизны Редже–Эйнштейна](../operators/regge-einstein-strain-operator.md)

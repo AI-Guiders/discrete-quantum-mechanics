@@ -1,7 +1,7 @@
 # Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `11/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `11/181` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q847941`](https://www.wikidata.org/wiki/Q847941)
 
 ## Prerequisites

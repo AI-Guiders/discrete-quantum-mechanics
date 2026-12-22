@@ -1,7 +1,7 @@
 # Целочисленная биекция полярных координат и обращение гиперболических функций
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `68/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `68/181` · **Language:** `ru-RU`
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 # Размерности адронных мультиплетов (8, 10, 9) из инвариантов O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `115/181` · **Language:** `ru-RU`
 
 ## Prerequisites
 

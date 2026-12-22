@@ -1,7 +1,7 @@
 # Дискретная теорема Нётер на решётке O_2(3) x Z_512
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `61/172` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `61/181` · **Language:** `ru-RU`
 
 ## Prerequisites
 
