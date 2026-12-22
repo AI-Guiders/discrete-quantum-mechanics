@@ -1,7 +1,7 @@
 # Происхождение континуального анализа из биномиального окна прибора (11.13A)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `91/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `94/187` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Prerequisites

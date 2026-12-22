@@ -3,10 +3,10 @@ type: Claim
 title: "Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)"
 description: "У одиночной занятой ячейки (b = 1) действуют два связанных регистра (фазовое кольцо Z_512 и спинор SU(2)), а энергия возбуждения квантуется лестницей n_E = floor(|Phi| / 41) * E_0."
 status: stable
-tags: [claim, theorem, binary-occupancy, energy-ladder, quantization, dqm]
+tags: [claim, proposition, binary-occupancy, energy-ladder, quantization, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - definitions/binary-occupancy.md
   - definitions/spinor-m.md

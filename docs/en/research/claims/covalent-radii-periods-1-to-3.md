@@ -1,7 +1,7 @@
 # Ковалентные радиусы первых трёх периодов и кратных связей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `95/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `98/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -47,6 +47,7 @@ $$
 
 - [Энергия диссоциации молекулы водорода H_2](hydrogen-molecule-dissociation-h2.md)
 - [Диофантов отбор полимерных хребтов Z_1 + Z_2 = 13](peptide-backbone-diophantine-13.md)
+- [Сводная шкала длин от планковской ячейки до макромира](scale-ladder-planck-to-macro.md)
 - [Подавление бокового pi-перекрывания в третьем периоде](silicon-pi-bond-suppression.md)
 - [Геометрия двойной спирали B-ДНК и обратимость штрихкода большой бороздки](../next-steps/b-dna-helix-geometry-and-major-groove-barcode.md)
 - [Ко-трансляционная укладка белка за линейное время O(L) и геометрия вторичных структур Полинга–Кори](../next-steps/cotranslational-linear-protein-folding-and-pauling-corey.md)

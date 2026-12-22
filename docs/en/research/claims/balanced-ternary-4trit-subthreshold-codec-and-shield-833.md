@@ -1,7 +1,7 @@
 # Сбалансированный троичный 4-тритный кодек в коридоре Гейзенберга [-40, +40], бабочка Грея и запорный экран 833
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `125/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `128/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q2346165`](https://www.wikidata.org/wiki/Q2346165)
 
 ## Prerequisites

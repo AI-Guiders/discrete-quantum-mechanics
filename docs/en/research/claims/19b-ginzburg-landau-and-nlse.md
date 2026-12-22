@@ -1,7 +1,7 @@
 # Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `51/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `51/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

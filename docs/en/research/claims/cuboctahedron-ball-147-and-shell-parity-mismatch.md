@@ -1,7 +1,7 @@
 # Трёхсферный шар кубооктаэдра B_3(3) = 147 и диофантово несовпадение с оболочками 10k^2 + 2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `96/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `99/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

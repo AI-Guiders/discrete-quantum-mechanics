@@ -1,7 +1,7 @@
 # Четырёхканальная голономная томография сред и обращение 4D-нильпотентного томографа без деления
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `130/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `133/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q841267`](https://www.wikidata.org/wiki/Q841267)
 
 ## Prerequisites

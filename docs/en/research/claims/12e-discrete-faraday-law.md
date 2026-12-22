@@ -1,7 +1,7 @@
 # Дискретный закон Фарадея на гранях решётки
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `30/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `30/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

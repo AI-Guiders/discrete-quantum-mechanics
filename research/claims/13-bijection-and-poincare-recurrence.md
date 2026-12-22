@@ -3,10 +3,10 @@ type: Claim
 title: "Сохранение информации, периодичность и возврат Пуанкаре"
 description: "Биективность оператора g на конечном пространстве конфигураций C гарантирует сохранение информации без метрики, строгую периодичность орбит (<= |C|) и возврат Пуанкаре."
 status: stable
-tags: [claim, theorem, bijection, poincare-recurrence, heat-death, dqm]
+tags: [claim, proposition, bijection, poincare-recurrence, heat-death, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 wikidata: "Q226014"
 depends_on:
   - operators/evolution-law-g.md

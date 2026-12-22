@@ -3,10 +3,10 @@ type: Claim
 title: "Углы смешивания PMNS и инвариант Коидэ из слоёв C_13"
 description: "Разбиение 13-узлового кластера (1 + 1 + 4 + 7) и третьей координационной сферы N_shell(3) = 92 фиксируют углы нейтринного смешивания PMNS (4/13, 7/13, 1/46), а 3 оси ротора дают Q_Koide = (d - 1)/d = 2/3."
 status: stable
-tags: [claim, theorem, pmns, neutrino, koide, standard-model, dqm]
+tags: [claim, proposition, pmns, neutrino, koide, standard-model, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/17b-electron-rotor-1-1-4-7.md
 language: ru-RU

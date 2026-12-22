@@ -3,10 +3,10 @@ type: Claim
 title: "Калибровочный сектор: угол Вайнберга sin^2(theta_W) и сильная связь alpha_s"
 description: "Из размерности d = 3 в 13-узловом ядре N_phi = 13 и фазового вычета r = 1/(4pi) выводятся электрослабый угол смешивания sin^2(theta_W) = 3/13 + alpha_fs/16 и сильная связь alpha_s(v) = (3/2) r."
 status: stable
-tags: [claim, theorem, weinberg-angle, strong-coupling, standard-model, dqm]
+tags: [claim, proposition, weinberg-angle, strong-coupling, standard-model, dqm]
 domain: electrodynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/17a-c13-clique-atlas-k4-k5.md
   - claims/15b-fine-structure-alpha-q-sqrt2.md

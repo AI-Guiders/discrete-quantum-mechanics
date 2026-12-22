@@ -3,10 +3,10 @@ type: Claim
 title: "Дискретная теорема Нётер на решётке O_2(3) x Z_512"
 description: "Каждой симметрии локального закона g на O_2(3) x Z_512 (U(1), временные сдвиги, трансляции FCC, SO(3)-изотропия, целые ветви) соответствует собственный закон сохранения."
 status: stable
-tags: [claim, theorem, noether, symmetry, conservation-laws, dqm]
+tags: [claim, proposition, noether, symmetry, conservation-laws, dqm]
 domain: foundations
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/09b-a3-unitarity.md
   - claims/11d-a14-u1-cpt-symmetry.md

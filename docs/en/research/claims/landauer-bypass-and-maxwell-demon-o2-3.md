@@ -1,7 +1,7 @@
 # Преодоление предела Ландауэра и 12-лучевой демон Максвелла без памяти
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `124/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `127/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

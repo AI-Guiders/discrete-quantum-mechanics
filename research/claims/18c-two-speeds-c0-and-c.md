@@ -3,10 +3,10 @@ type: Claim
 title: "Отношение скоростей c_0 / c = sqrt(2) и запрет кинематического доступа к c_0 из T"
 description: "Из вписанности изотропного фронта в однотактовый кубооктаэдр следует c_0 / c = 1 / kappa = sqrt(2), причём неравенство c_0 > c не допускает сверхсветовой сигнализации на макроуровне T."
 status: stable
-tags: [claim, theorem, two-speeds, c0-over-c, causality, dqm]
+tags: [claim, proposition, two-speeds, c0-over-c, causality, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/07b-cuboctahedron-spheres-and-surface.md
   - definitions/speed-of-light-m.md

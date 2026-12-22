@@ -3,10 +3,10 @@ type: Claim
 title: "Вторая пара Максвелла как тождество скачков ветви k_e и n_f"
 description: "Сопряжённые операторы d_0^dagger и d_1^dagger раскладывают электрическую дивергенцию и ротор магнитного поля на гладкую волновую часть и целочисленные скачки ветви k_e и n_f."
 status: stable
-tags: [claim, theorem, maxwell, ampere, gauss, electrodynamics, dqm]
+tags: [claim, proposition, maxwell, ampere, gauss, electrodynamics, dqm]
 domain: electrodynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/12a-a10-flux-quantization.md
   - definitions/gauge-connection-m.md

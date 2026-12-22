@@ -1,7 +1,7 @@
 # Астрофизические биосигнатуры трёх окон и реперные частоты SETI
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `87/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `89/187` · **Language:** `ru-RU`
     - **File:** [`book/sources/volumes/vol-chemistry-body.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/volumes/vol-chemistry-body.tex)
 
 ## Prerequisites

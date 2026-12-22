@@ -1,7 +1,7 @@
 # Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `38/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -40,6 +40,7 @@ $$
 - [Три слоя плотности и минимальный радиус одевания ореола R_dress = dx](16b-floor1-dressing-radius-and-cloud.md)
 - [Закон сохранения энергии](21a-conservation-of-energy.md)
 - [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Шаг кольца mod 512: факты CL-1 – CL-8](cl-ring-step-eight-facts.md)
 - [Ограниченный спектр оператора энергии в 6 квадратах](energy-operator-spectrum-0-to-6-squares.md)
 - [Основное состояние занятой ячейки (n_E = 0 при b = 1 и |n| = 1)](floor0-occupied-cell-ground-state.md)
 - [Пороговое происхождение правила Борна на 13 фазовых классах вакуума](threshold-born-rule.md)

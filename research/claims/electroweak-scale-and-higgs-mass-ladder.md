@@ -3,10 +3,10 @@ type: Claim
 title: "Электрослабая полка Этажа 2 и лестница масс v, m_H, m_t"
 description: "Восьмибитная башня ослабления alpha_fs^8 и переход к гауссовой огибающей на слое T фиксируют электрослабое среднее v/E_0 = sqrt(512/41) alpha_fs^8, физическую массу скалярной моды m_H = (v/2) sqrt(1 + 16 alpha_fs / pi) и потолок одиночного фермиона m_t^(bare) = v / sqrt(2)."
 status: stable
-tags: [claim, theorem, quantum-dynamics, electroweak, higgs, top-quark, scale-ladder, dqm]
+tags: [claim, proposition, quantum-dynamics, electroweak, higgs, top-quark, scale-ladder, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/15b-fine-structure-alpha-q-sqrt2.md
   - claims/18b-planck-si-bridge.md

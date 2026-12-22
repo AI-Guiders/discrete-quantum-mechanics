@@ -1,7 +1,7 @@
 # Мембранные потенциалы, окна фотосинтеза и капсиды 10T+2 трёх миров
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `84/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `84/187` · **Language:** `ru-RU`
     - **File:** [`book/sources/volumes/vol-biology-body.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/volumes/vol-biology-body.tex)
 
 ## Prerequisites

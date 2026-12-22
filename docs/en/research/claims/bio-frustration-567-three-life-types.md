@@ -1,7 +1,7 @@
 # Геометрическая фрустрация K₄ и масштабный закон 5:6:7 трёх типов жизни
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `107/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `biology` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `110/187` · **Language:** `ru-RU`
     - **File:** [`book/sources/volumes/vol-biology-body.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/volumes/vol-biology-body.tex)
 
 ## Prerequisites

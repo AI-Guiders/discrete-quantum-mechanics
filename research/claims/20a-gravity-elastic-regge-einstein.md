@@ -3,10 +3,10 @@ type: Claim
 title: "Гравитация как упругая деформация океана и дискретный тензор Эйнштейна"
 description: "Гравитация не является пятым полем в сорте M, а возникает как упругая деформация плотности кипящего океана eps_e = (rho_e - rho_vac)/rho_vac с угловым шаблоном Редже на гранях K_3."
 status: stable
-tags: [claim, theorem, gravity, regge-calculus, einstein-tensor, dqm]
+tags: [claim, proposition, gravity, regge-calculus, einstein-tensor, dqm]
 domain: gravity
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/09a-a5-vacuum-floor.md
   - claims/17a-c13-clique-atlas-k4-k5.md

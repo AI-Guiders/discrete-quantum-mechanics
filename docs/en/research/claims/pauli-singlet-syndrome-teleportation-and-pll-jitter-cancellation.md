@@ -1,7 +1,7 @@
 # Синдромная телепортация на синглете Паули, бескоординатная ФАПЧ и компенсация джиттера каскада
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `137/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `140/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q1135332`](https://www.wikidata.org/wiki/Q1135332)
 
 ## Prerequisites

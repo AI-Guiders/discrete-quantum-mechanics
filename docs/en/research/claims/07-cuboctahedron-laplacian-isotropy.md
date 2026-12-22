@@ -1,7 +1,7 @@
 # Изотропия второго момента и сцепление четвёртого момента на O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q451881`](https://www.wikidata.org/wiki/Q451881)
 
 ## Prerequisites
@@ -40,6 +40,7 @@ $$
 - [Теорема A12: макроизотропия дискретного лапласиана](12d-a12-macro-isotropy.md)
 - [Равенство gamma_PPN = 1 и отклонение света из тензорного тождества O_2(3)](20b-gravity-ppn-gamma-1-light-deflection.md)
 - [Закон сохранения момента импульса](21c-conservation-of-angular-momentum.md)
+- [Равномерное деление переноса по звезде: доля 1/12 на ребро](causal-star-link-share-1-12.md)
 - [2026-12-19: Развилка ГЦК (кубооктаэдр) против ГПУ (антикубооктаэдр)](../diary/2026-12-19-03-fcc-vs-hcp-anticuboctahedron.md)
 - [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](../operators/laplace-operator.md)

@@ -3,10 +3,10 @@ type: Claim
 title: "Дискретный закон Фарадея на гранях решётки"
 description: "Для дискретного электрического поля E_e = -Delta_t A_e и магнитного потока B_f = (d_1 A)_f тождественно выполняется закон Фарадея Delta_t B_f + (d_1 E)_f = 0."
 status: stable
-tags: [claim, theorem, maxwell, faraday, electrodynamics, dqm]
+tags: [claim, proposition, maxwell, faraday, electrodynamics, dqm]
 domain: electrodynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/12a-a10-flux-quantization.md
   - definitions/gauge-connection-m.md

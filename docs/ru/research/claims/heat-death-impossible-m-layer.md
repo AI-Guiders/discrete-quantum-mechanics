@@ -1,7 +1,7 @@
 # Тепловая смерть M-слоя невозможна
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `116/181` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `119/187` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/02-axioms/sec-theorem-23.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-theorem-23.tex)
 
 ## Предпосылки

@@ -3,10 +3,10 @@ type: Claim
 title: "Тождественное сохранение вихревого заряда без внешних источников"
 description: "Дивергенция дискретного вихревого тока d_0^dagger(d_1^dagger B) тождественно равна нулю на любой конфигурации как двойственное следствие нильпотентности d_1 d_0 = 0."
 status: stable
-tags: [claim, theorem, maxwell, charge-conservation, continuity, electrodynamics, dqm]
+tags: [claim, proposition, maxwell, charge-conservation, continuity, electrodynamics, dqm]
 domain: electrodynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/12f-discrete-ampere-gauss-electric.md
   - operators/coboundary-operators.md

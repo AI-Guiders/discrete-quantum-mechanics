@@ -3,10 +3,10 @@ type: Claim
 title: "Изотропия второго момента и сцепление четвёртого момента на O_2(3)"
 description: "Среди орбит окрестности Мура (6 фон Неймана, 12 O_2(3), 8 угловых) только 12-вершинный кубооктаэдр O_2(3) обеспечивает изотропный тензор 2-го момента и ненулевое межосевое сцепление 4-го момента для непрерывного лапласиана."
 status: stable
-tags: [claim, theorem, isotropy, laplacian, cuboctahedron, dqm]
+tags: [claim, proposition, isotropy, laplacian, cuboctahedron, dqm]
 domain: lattice-geometry
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 wikidata: "Q451881"
 depends_on:
   - definitions/cuboctahedron-o2-3.md

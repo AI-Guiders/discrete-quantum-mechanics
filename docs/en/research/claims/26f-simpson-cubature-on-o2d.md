@@ -1,7 +1,7 @@
 # Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `69/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

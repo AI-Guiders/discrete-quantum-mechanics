@@ -1,7 +1,7 @@
 # Сверка разрядности регистра ячейки с пределом Бекенштейна: девять бит укладываются, ⌊B_V⌋ = 9
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [Предел Бекенштейна (`Q815018`)](https://www.wikidata.org/wiki/Q815018)
 
 ## Prerequisites

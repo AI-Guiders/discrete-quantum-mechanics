@@ -1,7 +1,7 @@
 # Электрослабая полка Этажа 2 и лестница масс v, m_H, m_t
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `102/181` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `105/187` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -33,6 +33,7 @@ $$
 - [Безразмерная иерархия гравитации alpha_G через alpha_fs^20](gravitational-coupling-hierarchy-alpha-g.md)
 - [Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3](hydrogen-21cm-hyperfine-splitting-from-mass-ladder.md)
 - [Ступени масс протона и электрона и инфракрасная кулоновская лестница](proton-and-electron-mass-ladder.md)
+- [Сводная шкала длин от планковской ячейки до макромира](scale-ladder-planck-to-macro.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

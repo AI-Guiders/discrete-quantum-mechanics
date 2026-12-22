@@ -3,10 +3,10 @@ type: Claim
 title: "Две поперечные поляризации гравитационных волн (+, x)"
 description: "По лемме 20f симметричный h_ij имеет 6 компонент; лемма 20e исключает 3 продольные моды, а лемма 20 фиксирует Tr(h) = 0, оставляя N_GW = 2 поляризации."
 status: stable
-tags: [claim, theorem, gravity, gravitational-waves, polarizations, dqm]
+tags: [claim, proposition, gravity, gravitational-waves, polarizations, dqm]
 domain: gravity
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - definitions/gw-polarizations-plus-cross.md
   - claims/20f-symmetric-strain-tensor-dof-lemma.md

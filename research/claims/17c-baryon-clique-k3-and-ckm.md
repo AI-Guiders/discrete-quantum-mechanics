@@ -3,10 +3,10 @@ type: Claim
 title: "Барионная клика K_3, моменты нуклонов и матрица CKM из M_hat = 4^2 + 9^2"
 description: "В гауссовом кольце Z[i] кулоновское число каналов M_hat = 4^2 + 9^2 = 97 на 2 N_phi = 26 спинорных состояниях задаёт параметры матрицы CKM, а квант упаковки delta_pack = 1/24 фиксирует магнитные моменты нуклонов (67/24, -23/12)."
 status: stable
-tags: [claim, theorem, baryon, k3-clique, ckm, nucleon, standard-model, dqm]
+tags: [claim, proposition, baryon, k3-clique, ckm, nucleon, standard-model, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/17a-c13-clique-atlas-k4-k5.md
   - claims/15a-coulomb-force-channels-m97.md

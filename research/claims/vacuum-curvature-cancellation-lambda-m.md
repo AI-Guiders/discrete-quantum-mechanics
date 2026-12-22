@@ -3,10 +3,10 @@ type: Claim
 title: "Тождественный нуль вакуумной кривизны в сорте M (Lambda_M = 0)"
 description: "Однородная фоновая плотность кипящего океана (A_5) даёт нулевую относительную деформацию и нулевой дефицит угла Редже, откуда Lambda_M = 0."
 status: stable
-tags: [claim, theorem, gravity, cosmological-constant, vacuum-catastrophe, dqm]
+tags: [claim, proposition, gravity, cosmological-constant, vacuum-catastrophe, dqm]
 domain: gravity
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/09a-a5-vacuum-floor.md
 language: ru-RU

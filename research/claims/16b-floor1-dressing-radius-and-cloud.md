@@ -3,10 +3,10 @@ type: Claim
 title: "Три слоя плотности и минимальный радиус одевания ореола R_dress = dx"
 description: "Поскольку 2pi / 12 > 1/2, фазовый хвост заряда Q = ±1 не может сжаться в одну ячейку и неизбежно покрывает всю 12-вершинную звезду O_2(3) (R_dress = dx) в виде порогового облака rho_Theta."
 status: stable
-tags: [claim, theorem, floor1, dressing-radius, density-cloud, heisenberg, dqm]
+tags: [claim, proposition, floor1, dressing-radius, density-cloud, heisenberg, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/16a-floor0-energy-ladder-ne.md
   - definitions/cuboctahedron-o2-3.md

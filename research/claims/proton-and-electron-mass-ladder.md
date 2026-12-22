@@ -3,10 +3,10 @@ type: Claim
 title: "Ступени масс протона и электрона и инфракрасная кулоновская лестница"
 description: "Девятая и десятая ступени лестницы масс определяют m_p = (25/48) alpha_fs v и m_e = alpha_fs^2 m_H / 13, а последующие ступени растягивают масштаб на 1/alpha_fs от комптоновской длины электрона к a_0."
 status: stable
-tags: [claim, theorem, quantum-dynamics, proton-mass, electron-mass, scale-ladder, dqm]
+tags: [claim, proposition, quantum-dynamics, proton-mass, electron-mass, scale-ladder, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/electroweak-scale-and-higgs-mass-ladder.md
   - claims/17a-c13-clique-atlas-k4-k5.md

@@ -3,10 +3,10 @@ type: Claim
 title: "Совпадение числа плоскостей вращения O_2(3) с размерностью d = 3"
 description: "В d = 3 число независимых плоскостей вращения кубооктаэдра O_2(3) равно dim SO(3) = C(3,2) = 3, что позволяет представлять ротор вектором."
 status: stable
-tags: [claim, theorem, so3, rotor, cuboctahedron, dqm]
+tags: [claim, proposition, so3, rotor, cuboctahedron, dqm]
 domain: lattice-geometry
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 wikidata: "Q847941"
 depends_on:
   - definitions/cuboctahedron-o2-3.md

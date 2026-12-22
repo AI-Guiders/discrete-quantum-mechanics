@@ -1,7 +1,7 @@
 # Ядерные магические оболочки и восьмое замыкание 184 = 2 S_3(3) на кубооктаэдре
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `135/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `138/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

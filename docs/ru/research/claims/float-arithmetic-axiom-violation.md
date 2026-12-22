@@ -1,7 +1,7 @@
 # Несовместимость арифметики IEEE-754 с унитарностью A3 и обратимостью A13
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `111/181` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `114/187` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/volumes/vol-compute-body.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/volumes/vol-compute-body.tex)
 
 ## Предпосылки

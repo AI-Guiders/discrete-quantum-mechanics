@@ -3,10 +3,10 @@ type: Claim
 title: "Пороговое происхождение правила Борна на 13 фазовых классах вакуума"
 description: "Одиночный отсчёт детектора и квадратичная статистика |Psi|^2 возникают из детерминированного преодоления порога |Phi| >= 41 на фоне N_phi = 13 фазовых классов вакуума."
 status: stable
-tags: [claim, theorem, quantum-dynamics, born-rule, measurement, macro-limit, dqm]
+tags: [claim, proposition, quantum-dynamics, born-rule, measurement, macro-limit, dqm]
 domain: quantum-dynamics
 sort: M->T
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/11c-a8-heisenberg-deadband-41.md
   - claims/16a-floor0-energy-ladder-ne.md

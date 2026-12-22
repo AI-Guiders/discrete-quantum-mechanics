@@ -1,7 +1,7 @@
 # Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `178/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `184/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q211036`](https://www.wikidata.org/wiki/Q211036)
 
 ## Prerequisites

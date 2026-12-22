@@ -1,7 +1,7 @@
 # Подавление бокового pi-перекрывания в третьем периоде
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `162/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `168/187` · **Language:** `ru-RU`
 
 ## Prerequisites
 

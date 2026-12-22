@@ -3,10 +3,10 @@ type: Claim
 title: "Основное состояние занятой ячейки (n_E = 0 при b = 1 и |n| = 1)"
 description: "После релаксации элементарного вихря с n = +-1 на узле реализуется устойчивое основное состояние занятой ячейки: b = 1, |Delta_phi|_core < 41, n_E = 0 и устойчивый вектор Блоха SU(2)."
 status: stable
-tags: [claim, theorem, quantum-dynamics, floor0, occupied-cell, ground-state, dqm]
+tags: [claim, proposition, quantum-dynamics, floor0, occupied-cell, ground-state, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 depends_on:
   - claims/16a-floor0-energy-ladder-ne.md
   - claims/09c-a4-spinor-coherence.md

@@ -1,7 +1,7 @@
 # Сохранение информации, периодичность и возврат Пуанкаре
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `33/181` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `33/187` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q226014`](https://www.wikidata.org/wiki/Q226014)
 
 ## Prerequisites
