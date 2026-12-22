@@ -6,7 +6,7 @@ status: stable
 tags: [claim, determinism, foundation, dqm]
 domain: foundations
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 language: ru-RU
 depends_on:
   - claims/02c-reversible-two-step-evolution.md

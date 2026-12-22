@@ -6,7 +6,7 @@ status: stable
 tags: [claim, continuum, navier-stokes, mass-gap, gravity, dqm]
 domain: quantum-dynamics
 sort: M
-osn_kind: Theorem
+osn_kind: Proposition
 language: ru-RU
 depends_on:
   - claims/08a-a1-causality.md
