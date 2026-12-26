@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</title>
+<link rel="next" href="ch-math-pade-sl2-towers.html" title="Матричная группа SL2(Z), спектральное разложение башни аппроксимантов Паде и кубическое сжатие" />
+<link rel="prev" href="sect0004.html" title="Биекция полярных и декартовых координат и гиперболическая параметризация" />
+<link rel="up" href="ch-math-rotator-calculus.html" title="Дискретный ротатор на Z4Q, матричная алгебра над Q(i,d-1) и анализ без делений" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга V. Математика проективного многообразия (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\)</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-math-rotator-calculus.html"><span class="toc_ref">2</span> <span class="toc_entry">Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Биекция полярных и декартовых координат и гиперболическая параметризация</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-pade-sl2-towers.html"><span class="toc_ref">3</span> <span class="toc_entry">Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Матричное представление ступеней, изотропный конус и жордановы матрицы в \(\mathrm{SL}_2(\mathbb {Z})\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-planetary-differentials.html"><span class="toc_ref">4</span> <span class="toc_entry">Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0007.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Ортогональный репер дифференциала \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и теорема Мейсона–Стотерса</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-multiscrew-and-holonomy.html"><span class="toc_ref">5</span> <span class="toc_entry">Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0008.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000006">2.4 Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</h1>
+<p>Классическое значение интегралов Френеля выводится из дискретной квадратичной суммы Гаусса на кольце&#160;\(\mathbb {Z}_{4Q}\) чисто геометрически — через двоичное разложение кольца на оболочки, равенство Парсеваля и спрямление многоугольника на окружности, без использования бесконечных степенных рядов Тейлора и таблиц. </p>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:math-fresnel-cornu-continuum-bridge">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.4</span>
+    <span class="theorem_thmtitle">Квадратичные суммы Гаусса, равенство Парсеваля и вычисление интегралов Френеля</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0005.html#thm:math-fresnel-cornu-continuum-bridge">#</a>
+    
+    <a class="icon proof" href="sect0005.html#a0000000032"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0002.html#thm:math-wronskian-weierstrass-quadratures">Теорема 2.1</a></li>
+          
+          <li><a href="sect0003.html#thm:math-c-infinity-simpson-derham">Теорема 2.2</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveFieldCalculus.lean#L524" class="lean_decl">thm40_table_free_continuum_fresnel_cornu_brackets_and_gauss_sum_bridge</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для произвольного целочисленного масштаба и фазового кольца со следующими параметрами периода, четверть-периода&#160;\(Q_\square \), полупериода и точки биссектрисы первого квадранта&#160;\(K_P\): </p>
+<div class="displaymath" id="a0000000033">
+  \[  N_{\mathrm{ring}}(b) \; =\;  8b^2, \qquad Q(b) \; =\;  2b^2, \qquad \Phi _{\mathrm{half}}(b) \; =\;  4b^2, \qquad K_P(b) \; =\;  \frac{Q(b)}{2} \; =\;  b^2,  \]
+</div>
+<p> выполняются следующие безусловные символьные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Закон попадания выживающей двоичной оболочки в биссектрису первого квадранта&#160;\(K_P\):</b> на всех небиссекторных двоичных оболочках кольца квадратичные образы инвариантны относительно полупериодного сдвига и взаимно аннулируются, тогда как для любого элемента выживающей нечётной оболочки: </p>
+<div class="displaymath" id="a0000000034">
+  \[  \varphi (b, k) \; =\;  b(2k + 1) \qquad (k \in \mathbb {Z})  \]
+</div>
+<p> выполняется точное сравнение: </p>
+<div class="equation" id="eq:math-fresnel-four-shells-zero">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-four-shells-zero} \varphi (b, k)^2 - K_P(b) \; \equiv \;  \Phi _{\mathrm{half}}(b)\, k(k+1), \end{equation}
+  </div>
+  <span class="equation_label">2.17</span>
+</p>
+</div>
+<p> откуда при всех чётных и нечётных индексах квадрат тождественно попадает в точку биссектрисы&#160;\(K_P\) по модулю полного периода кольца: </p>
+<div class="equation" id="eq:math-discrete-fresnel-even">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-discrete-fresnel-even} \varphi (b, 2m)^2 \equiv K_P(b) + N_{\mathrm{ring}}(b)\, m(2m+1), \end{equation}
+  </div>
+  <span class="equation_label">2.18</span>
+</p>
+</div>
+<div class="equation" id="eq:math-discrete-fresnel-odd">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-discrete-fresnel-odd} \varphi (b, 2m+1)^2 \equiv K_P(b) + N_{\mathrm{ring}}(b)\, (m+1)(2m+1), \end{equation}
+  </div>
+  <span class="equation_label">2.19</span>
+</p>
+</div>
+<div class="equation" id="eq:math-discrete-fresnel-symmetry">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-discrete-fresnel-symmetry} \mathcal{C}_{\mathrm{Fresnel}}(b) = \mathcal{S}_{\mathrm{Fresnel}}(b) \; :=\;  (4b)\, K_P(b) \; =\;  4\, b^3 \qquad \bigl(\text{при } b = 8:\;  32 \times 64 = 2\, 048\bigr). \end{equation}
+  </div>
+  <span class="equation_label">2.20</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Символьное равенство Парсеваля для квадратичной суммы Гаусса:</b> квадраты компонент вектора суммы Френеля связаны с полупериодом, полным периодом кольца и квадратом четверть-периода&#160;\(Q_\square \) точными полиномиальными тождествами: </p>
+<div class="equation" id="eq:math-fresnel-halfperiod-norm">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-halfperiod-norm} \mathcal{C}_{\mathrm{Fresnel}}(b)^2 \; =\;  \mathcal{S}_{\mathrm{Fresnel}}(b)^2 \equiv \Phi _{\mathrm{half}}(b)\, Q(b)^2 \; =\;  \frac{N_{\mathrm{ring}}(b)}{2}\, Q(b)^2 \; =\;  16\, b^6, \end{equation}
+  </div>
+  <span class="equation_label">2.21</span>
+</p>
+</div>
+<div class="equation" id="eq:math-fresnel-plancherel-norm">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-plancherel-norm} \| \mathbf{I}_{\mathrm{Fresnel}}(b)\| _2^2 = \mathcal{C}_{\mathrm{Fresnel}}(b)^2 + \mathcal{S}_{\mathrm{Fresnel}}(b)^2 \equiv N_{\mathrm{ring}}(b)\, Q(b)^2 \; =\;  32\, b^6. \end{equation}
+  </div>
+  <span class="equation_label">2.22</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Переход к непрерывным интегралам Френеля через спрямление многоугольника без рядов Тейлора:</b> при нормировке на четверть-период и четыре квадранта кольца и спрямлении многоугольника с квадратичным шагом времени период кольца сокращается тождественно при любом масштабе: </p>
+<div class="equation" id="eq:math-fresnel-pi-over-8">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-fresnel-pi-over-8} \left(\frac{\mathcal{C}_{\mathrm{Fresnel}}(b)}{4\, Q(b)}\, \Delta t\right)^2 \; =\;  \frac{N_{\mathrm{ring}}(b)}{16}\cdot \frac{2\pi }{N_{\mathrm{ring}}(b)} \; \equiv \;  \frac{\pi }{8} \quad \Longrightarrow \quad \int _0^\infty \cos (x^2)\, \mathrm{d}x \; =\;  \int _0^\infty \sin (x^2)\, \mathrm{d}x \; =\;  \sqrt{\frac{\pi }{8}} \; =\;  \frac{1}{2}\sqrt{\frac{\pi }{2}}, \end{equation}
+  </div>
+  <span class="equation_label">2.23</span>
+</p>
+</div>
+<p> где число&#160;\(\pi \) зажимается рациональными периметрами вписанных и описанных многоугольников на окружности&#160;<a href="sect0002.html#eq:math-weierstrass-circle" class="eqref">2.4</a>, а квадратный корень извлекается матричной башней аппроксимантов Паде Главы&#160;<a href="ch-math-pade-sl2-towers.html">3</a> без рядов Тейлора. </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000032">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Раскрытие квадрата нечётного кратного даёт: </p>
+<div class="displaymath" id="a0000000035">
+  \[  \bigl(b(2k+1)\bigr)^2 - b^2 \; =\;  4b^2\, k(k+1) \; =\;  \Phi _{\mathrm{half}}(b)\, k(k+1),  \]
+</div>
+<p> а произведение двух последовательных целых чисел всегда чётно, откуда следуют сравнения&#160;<a href="sect0005.html#eq:math-discrete-fresnel-even" class="eqref">2.18</a>–<a href="sect0005.html#eq:math-discrete-fresnel-symmetry" class="eqref">2.20</a>. Возведение в квадрат даёт равенство Парсеваля&#160;<a href="sect0005.html#eq:math-fresnel-halfperiod-norm" class="eqref">2.21</a>–<a href="sect0005.html#eq:math-fresnel-plancherel-norm" class="eqref">2.22</a> и непрерывный предел&#160;<a href="sect0005.html#eq:math-fresnel-pi-over-8" class="eqref">2.23</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0004.html" title="Биекция полярных и декартовых координат и гиперболическая параметризация"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-math-rotator-calculus.html" title="Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-math-pade-sl2-towers.html" title="Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

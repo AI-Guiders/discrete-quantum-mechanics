@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</title>
+<link rel="next" href="sec-applied-self-similarity.html" title="Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора" />
+<link rel="prev" href="sect0002.html" title="Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии" />
+<link rel="up" href="sect0002.html" title="Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class=" active">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="ch:applied-scale-invariance-and-bounds">4 Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</h1>
+
+<p>Уравнение самозамкнутости регистра Каталана однозначно фиксирует трёхмерность пространства, а три диофантовых замка (делимость порога Гейзенберга&#160;\(\Delta \varphi _{\mathrm{disc}}\), гауссова кулоновская норма&#160;\(\widehat{M}(3)\) 97 и квадрат мантиссы&#160;\(K_P\) 4096) среди всех непустых изотропных орбит куба Мура под действием группы&#160;\(O_h\) однозначно выбирают <b class="bfseries">кубооктаэдр гранецентрированной кубической решётки</b>&#160;\(O_2(3)\): </p>
+<div class="equation" id="eq:applied-cuboctahedron-shell">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-cuboctahedron-shell} O_2(3) \; =\;  \bigl\{ \mathbf{e} = (e_z, e_y, e_x)\in \{ -1,0,+1\} ^3: |e_z| + |e_y| + |e_x| = 2\bigr\} , \qquad |O_2(3)| = 12,\quad -O_2(3) = O_2(3). \end{equation}
+  </div>
+  <span class="equation_label">4.1</span>
+</p>
+</div>
+<p>Всякое прикладное и инженерное применение замкнутой теории обязано начинаться с двух вопросов: </p>
+<ol class="enumerate">
+  <li><p><em>Почему геометрия кубооктаэдра&#160;\(O_2(3)\), выведенная на элементарном шаге решётки&#160;\(a\), воспроизводится на атомном, лабораторном и геофизическом масштабах&#160;\(L\)?</em> </p>
+</li>
+  <li><p><em>Где проходит точная математическая граница между запрещёнными процессами (нарушающими законы сохранения) и разрешёнными параметрическими режимами согласования импеданса, недоступными в классических тепловых установках?</em> </p>
+</li>
+</ol>
+
+</div> <!--main-text -->
+<nav class=local_toc>
+<ul>
+  <li>  
+  <a href="sec-applied-self-similarity.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора</span></a>
+  </li>
+  <li>  
+  <a href="sec-applied-permitted-vs-forbidden.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Жёсткая демаркация: что запрещено законами сохранения, а что разрешено</span></a>
+  </li>
+</ul>
+</nav>
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0002.html" title="Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="sect0002.html" title="Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sec-applied-self-similarity.html" title="Теорема масштабного самоподобия кубооктаэдра от элементарной ячейки до макрорезонатора"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

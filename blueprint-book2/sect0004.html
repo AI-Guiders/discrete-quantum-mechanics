@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Согласование оболочечного и фазового импеданса на границе «Тетрацен – Пассивирующий оксид – Кремний»</title>
+<link rel="next" href="sect0005.html" title="Пошаговый протокол изготовления в чистой комнате и контрольный двухканальный эксперимент" />
+<link rel="prev" href="sect0003.html" title="Бесфононное деление синего кванта (Singlet Fission)" />
+<link rel="up" href="ch-lab-solar-photovoltaics.html" title="Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга II. Лабораторный практикум (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Лабораторный арбитраж в едином Естествознании и связь томов серии</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-lab-solar-photovoltaics.html"><span class="toc_ref">2</span> <span class="toc_entry">Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Физическая причина стагнации однопороговой солнечной энергетики: несогласованная фононная термализация</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Бесфононное деление синего кванта (Singlet Fission)</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Согласование оболочечного и фазового импеданса на границе «Тетрацен – Пассивирующий оксид – Кремний»</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Пошаговый протокол изготовления в чистой комнате и контрольный двухканальный эксперимент</span></a>
+ </li>
+<li class="">
+  <a href="sect0006.html"><span class="toc_ref">2.5</span> <span class="toc_entry">Четыре сигнатуры фальсификации и упреждающая матрица коррекции</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">2.6</span> <span class="toc_entry">Интерактивная диагностика и верифицированные репозитории</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-lab-critical-experiments-registry.html"><span class="toc_ref">3</span> <span class="toc_entry">Сводный реестр критических экспериментов и лабораторно-вычислительных гейтов</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">4</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sec-metrology-layer.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Где живёт метрология в серии</span></a>
+ </li>
+<li class="">
+  <a href="sec-direct-measurement.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Прямые измерения</span></a>
+ </li>
+<li class="">
+  <a href="sec-indirect-gum.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Косвенные измерения и перенос неопределённости</span></a>
+ </li>
+<li class="">
+  <a href="sec-student.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Выборка, стандартная ошибка и распределение Стьюдента</span></a>
+ </li>
+<li class="">
+  <a href="sec-compare-reference.html"><span class="toc_ref">4.5</span> <span class="toc_entry">Сравнение с эталоном</span></a>
+ </li>
+<li class="">
+  <a href="sec-multiple-observables.html"><span class="toc_ref">4.6</span> <span class="toc_entry">Совместная проверка нескольких наблюдаемых</span></a>
+ </li>
+<li class="">
+  <a href="sec-metrology-critical.html"><span class="toc_ref">4.7</span> <span class="toc_entry">Связь с журналом критических экспериментов</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">5</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sec-lab-role.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Затянувшаяся лаборатория, а не только теоремы</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-burden-of-proof.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Бремя доказательства</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-protocol.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Единый протокол записи опыта</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-metrology-link.html"><span class="toc_ref">5.4</span> <span class="toc_entry">Связь с метрологией и критическими экспериментами</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-classes.html"><span class="toc_ref">5.5</span> <span class="toc_entry">Классы вычислительных опытов</span></a>
+ </li>
+<li class="">
+  <a href="sec-lab-lean4-operator-kernel.html"><span class="toc_ref">5.6</span> <span class="toc_entry">Формальное операторное ядро в Lean&#160;4</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000005">2.3 Согласование оболочечного и фазового импеданса на границе «Тетрацен – Пассивирующий оксид – Кремний»</h1>
+
+<p>Математический вывод условий резонансного согласования приведён в Книге&#160;I; здесь зафиксируем четыре рабочих инварианта для инженера чистой комнаты: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Оболочечный дефицит тетрацена на голом кремнии:</b> молекула тетрацена содержит 120 электронов (четверть-период&#160;\(Q_\square \) без восьми октантных единиц): </p>
+<div class="displaymath" id="a0000000013">
+  \[  Z(\mathrm{C_{18}H_{12}}) \; =\;  18\times 6 + 12\times 1 \; =\;  120 \; =\;  Q_\square (3) - |{\triangle }(3)| \; =\;  128 - 8.  \]
+</div>
+<p> На прямом контакте с голым кремнием оболочка не достаёт до седла&#160;\(Q_\square \) (128) на 8 единиц, а сдвиг синглет-триплетной щели равен квадрату числа вершин кубооктаэдра&#160;\(O_2(3)\) (144 мэВ). </p>
+</li>
+  <li><p><b class="bfseries">Кислородно-силанольный замок седла четверти оборота и противофазный барьер Паули&#160;\(P_{\mathrm{Pauli}}(3)\):</b> кислородный мост (8 электронов) в составе тетраэдра кремнезёма (46 электронов) или водородно-пассивированного алюмосиликатного тетраэдра (46 электронов) выводит тетрацен точно на седло ротатора&#160;\(Q_\square \) (128) и запирает неразделённый синглет противофазным порогом Паули&#160;\(P_{\mathrm{Pauli}}(3)\) (2048): </p>
+<div class="equation" id="eq:lab-pauli-passivation">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:lab-pauli-passivation} Z(\mathrm{AlO_4})^2 = 45^2 = 2\, 025 \; {\lt}\;  2\, 048 \; {\lt}\;  2\, 116 = 46^2 = Z(\mathrm{SiO_4})^2 = Z([\mathrm{AlO_4H}])^2. \end{equation}
+  </div>
+  <span class="equation_label">2.4</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Подавление Оже-рекомбинации и просветление Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\):</b> разлёт триплетов по ортогональным лучам кубооктаэдра&#160;\(O_2(3)\) в седловой точке (фаза 128, где чётная проекция&#160;\(\mathcal{C}_3\) равна нулю) блокирует биэкситонную Оже-аннигиляцию, шаг переноса&#160;\(\Delta \varphi _{\mathrm{seam}}\) (21) лежит внутри бесфононного коридора ниже порога&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), а оптическое согласование показателей преломления (девять восьмых) даёт коэффициент прохождения окна Френеля&#160;\(T_{\mathrm{Fresnel}}(3)\) (288/289, или 99,654%). </p>
+</li>
+  <li><p><b class="bfseries">Замыкание каскада через вронскиан теоремы Мейсона–Стотерса:</b> на целочисленной тройке (1, 5, 4) выполняются точные кубовые и биквадратные соотношения: </p>
+<div class="displaymath" id="a0000000014">
+  \[  3\cdot 1^3 + 1\cdot 5^3 \; =\;  2\cdot 4^3 \; =\;  128, \qquad 5^3 - 5 \; =\;  120, \qquad 1^4 + 5^4 + 4^4 \; =\;  882.  \]
+</div>
+</li>
+</ol>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0003.html" title="Бесфононное деление синего кванта (Singlet Fission)"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-lab-solar-photovoltaics.html" title="Бесфононная кремниевая фотовольтаика: протокол чистой комнаты и матрица диагностики"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0005.html" title="Пошаговый протокол изготовления в чистой комнате и контрольный двухканальный эксперимент"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

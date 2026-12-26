@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</title>
+<link rel="next" href="sect0010.html" title="Конструктивное построение полей R и C, биекция с окружностью S1(C) и теорема Мальцева" />
+<link rel="prev" href="sect0008.html" title="Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа" />
+<link rel="up" href="ch-math-multiscrew-and-holonomy.html" title="Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей R и C" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга V. Математика проективного многообразия (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-math-rotator-calculus.html"><span class="toc_ref">2</span> <span class="toc_entry">Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Биекция полярных и декартовых координат и гиперболическая параметризация</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-pade-sl2-towers.html"><span class="toc_ref">3</span> <span class="toc_entry">Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Матричное представление ступеней, изотропный конус и жордановы матрицы в \(\mathrm{SL}_2(\mathbb {Z})\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-planetary-differentials.html"><span class="toc_ref">4</span> <span class="toc_entry">Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0007.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Ортогональный репер дифференциала \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и теорема Мейсона–Стотерса</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-math-multiscrew-and-holonomy.html"><span class="toc_ref">5</span> <span class="toc_entry">Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0008.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0009.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000010">5.2 Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</h1>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:math-counterwave-dichotomy-and-independence">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">5.2</span>
+    <span class="theorem_thmtitle">Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0009.html#thm:math-counterwave-dichotomy-and-independence">#</a>
+    
+    <a class="icon proof" href="sect0009.html#a0000000065"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sect0006.html#thm:math-pade-tower-cubic-compression">Теорема 3.1</a></li>
+          
+          <li><a href="sect0008.html#thm:math-multiscrew-cascade-extremal-envelope">Теорема 5.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/MinkowskiCounterwaveCascade.lean#L614" class="lean_decl">ocean_true_vector_superposition_norm_imbalance_and_mainamount_cancellation</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/MinkowskiCounterwaveCascade.lean#L657" class="lean_decl">counterwave_cascade_orthogonality_dichotomy_and_independence_models</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для произвольного конечного ансамбля двумерных волновых мод с суммарным базовым вектором, суммарным вектором радиальной производной и векторами прямой и встречной волн при целочисленном сдвиге: </p>
+<div class="displaymath" id="a0000000066">
+  \[  \mathbf{C}_\Sigma \; =\;  \sum _{k=1}^N \mathbf{c}_k \; =\;  (C_\Sigma , S_\Sigma )^{\mathsf{T}}, \qquad \mathbf{A}_\Sigma \; =\;  \sum _{k=1}^N \mathbf{a}_k \; =\;  (A_\Sigma , B_\Sigma )^{\mathsf{T}}, \qquad \mathbf{W}_\pm (\delta ) \; =\;  \mathbf{C}_\Sigma \pm \delta \, \mathbf{A}_\Sigma ,  \]
+</div>
+<p> выполняются следующие свойства: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Сокращение чётной части матрицы Грама и выделение евклидова скалярного произведения:</b> квадраты евклидовых норм прямой и встречной волн удовлетворяют тождеству параллелограмма и поляризационному тождеству: </p>
+<div class="equation" id="eq:math-vec-ocean-sum">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vec-ocean-sum} U_{\mathrm{vec}}(\delta ) + V_{\mathrm{vec}}(\delta ) \equiv 2\, \mathrm{MainAmount}_{\mathrm{vec}}(\delta ) \; =\;  2\, \Bigl(\| \mathbf{C}_\Sigma \| _2^2 + \delta ^2\| \mathbf{A}_\Sigma \| _2^2\Bigr), \end{equation}
+  </div>
+  <span class="equation_label">5.8</span>
+</p>
+</div>
+<div class="equation" id="eq:math-vec-ocean-diff">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-vec-ocean-diff} U_{\mathrm{vec}}(\delta ) - V_{\mathrm{vec}}(\delta ) \equiv 4\, \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \, \delta \; =\;  4\, \bigl(C_\Sigma A_\Sigma + S_\Sigma B_\Sigma \bigr)\, \delta . \end{equation}
+  </div>
+  <span class="equation_label">5.9</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Тройная дихотомия многоэтажного матричного каскада:</b> после прохождения вектора квадратов норм прямой и встречной волн через матричную башню Паде Главы&#160;<a href="ch-math-pade-sl2-towers.html">3</a> разность выходных компонент по формуле&#160;<a href="sect0006.html#eq:math-pade-diff-factor" class="eqref">3.6</a> равна: </p>
+<div class="equation" id="eq:math-cascade-diff-trichotomy">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-cascade-diff-trichotomy} P_R - Q_R \; =\;  \mathbf{e}_-^{\mathsf{T}} T_R \begin{pmatrix}  U_{\mathrm{vec}}(\delta ) 
+
+\\ V_{\mathrm{vec}}(\delta ) 
+
+\end{pmatrix} \; \equiv \;  4\, \Pi _-(R)\, \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \, \delta , \end{equation}
+  </div>
+  <span class="equation_label">5.10</span>
+</p>
+</div>
+<p> а при положительных выходных компонентах обращение в нуль квадратичной формы деструктивной интерференции эквивалентно тройной дихотомии: </p>
+<div class="equation" id="eq:math-counterwave-zero-iff-trichotomy">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-counterwave-zero-iff-trichotomy} I_q\bigl(P_R,\,  Q_R,\,  \mathcal{C}_q(\Delta \varphi )\bigr) = 0 \; \Longleftrightarrow \;  \Bigl(\Pi _-(R) = 0 \; \lor \;  \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle = 0 \; \lor \;  \delta = 0\Bigr) \; \land \;  \operatorname {pauliPhaseDistNat}(q, \Delta \varphi ) = 0. \end{equation}
+  </div>
+  <span class="equation_label">5.11</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Две конструктивные модели и модельно-теоретическая независимость условия нулевого сдвига:</b> </p>
+<ul class="itemize">
+  <li><p><b class="bfseries">Модель&#160;1 (коллинеарная модель):</b> базовый вектор и вектор производной коллинеарны, их скалярное произведение равно единице, поэтому при невырожденном множителе каскада равенство выходных компонент эквивалентно нулевому сдвигу: </p>
+<div class="displaymath" id="a0000000067">
+  \[  \mathbf{C}_\Sigma \; =\;  (1, 0)^{\mathsf{T}}, \qquad \mathbf{A}_\Sigma \; =\;  (1, 0)^{\mathsf{T}}, \qquad \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \; =\;  1 \; \ne \;  0 \quad \Longrightarrow \quad (P_R = Q_R \iff \delta = 0);  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Модель&#160;2 (ортогональная модель):</b> базовый вектор и вектор производной взаимно ортогональны, их скалярное произведение равно нулю, поэтому при ненулевом единичном сдвиге квадраты норм прямой и встречной волн совпадают и обращают квадратичную форму интерференции в нуль: </p>
+<div class="displaymath" id="a0000000068">
+  \[  \mathbf{C}_\Sigma \; =\;  (1, 1)^{\mathsf{T}}, \qquad \mathbf{A}_\Sigma \; =\;  (-1, 1)^{\mathsf{T}}, \qquad \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle \; =\;  0, \qquad \delta \; =\;  1 \; \ne \;  0 \quad \Longrightarrow \quad P_R \; =\;  Q_R.  \]
+</div>
+</li>
+</ul>
+<p> Следовательно, обращение сдвига в нуль модельно-теоретически независимо от аксиом встречно-волновой симметрии и матричного каскада без дополнительного аналитического условия неортогональности суммарных векторов. </p>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000065">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Тождества&#160;<a href="sect0009.html#eq:math-vec-ocean-sum" class="eqref">5.8</a>–<a href="sect0009.html#eq:math-counterwave-zero-iff-trichotomy" class="eqref">5.11</a> и свойства двух моделей следуют из билинейного разложения квадрата евклидовой нормы: </p>
+<div class="displaymath" id="a0000000069">
+  \[  \| \mathbf{C}_\Sigma \pm \delta \mathbf{A}_\Sigma \| _2^2 \; =\;  \| \mathbf{C}_\Sigma \| _2^2 \pm 2\delta \langle \mathbf{C}_\Sigma , \mathbf{A}_\Sigma \rangle + \delta ^2\| \mathbf{A}_\Sigma \| _2^2  \]
+</div>
+<p> и спектрального разложения матрицы башни Паде&#160;<a href="sect0006.html#eq:math-pade-diff-factor" class="eqref">3.6</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0008.html" title="Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-math-multiscrew-and-holonomy.html" title="Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0010.html" title="Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

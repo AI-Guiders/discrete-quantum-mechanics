@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Тепловой (некогерентный) режим против когерентного противофазного режима второго квадранта</title>
+<link rel="next" href="sec-applied-12beam-protocol.html" title="Технический протокол двенадцатилучевого кубооктаэдрального фазового концентратора" />
+<link rel="prev" href="ch-applied-coherent-barrier-collapse.html" title="Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева" />
+<link rel="up" href="ch-applied-coherent-barrier-collapse.html" title="Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class=" active">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="sec:applied-thermal-vs-coherent">5.1 Тепловой (некогерентный) режим против когерентного противофазного режима второго квадранта</h1>
+
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:applied-barrier-collapse">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">5.1</span>
+    <span class="theorem_thmtitle">Когерентное схлопывание барьера кубооктаэдра в 25–587 раз</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sec-applied-thermal-vs-coherent.html#thm:applied-barrier-collapse">#</a>
+    
+    <a class="icon proof" href="sec-applied-thermal-vs-coherent.html#a0000000025"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sec-applied-self-similarity.html#thm:applied-scale-invariance">Теорема 4.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>   Для центрального узла и его 12 соседей по оболочке кубооктаэдра&#160;\(O_2(3)\) с одинаковой целочисленной амплитудой от 1 до мантиссы&#160;\(K_P\) (64) при вакуумном поле&#160;\(\varepsilon (3)\) (8192) выполняются следующие соотношения: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Некогерентный тепловой режим первого квадранта (сдвиги фазы до порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) 41):</b> когда относительные фазы соседей лежат в первом квадранте на границе порога дискретности (41 шаг фазы, где чётная проекция&#160;\(\mathcal{C}_3\) равна +87), продольная голономия положительна и складывается с собственным барьером узла: </p>
+<div class="equation" id="eq:applied-d-thermal">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-d-thermal} D_{\mathrm{thermal}}(\mu ) \; =\;  12\cdot 87\, \mu ^2 + 128\, \mu ^2 + 8\, 192 \; =\;  1\, 172\, \mu ^2 + 8\, 192. \end{equation}
+  </div>
+  <span class="equation_label">5.5</span>
+</p>
+</div>
+<p> При амплитуде нуклеации 13 импеданс барьера равен 206 260, на потолке плотности 64 достигает 4 808 704, а в полном синфазном пределе нулевой разности фаз равен потолку стазиса 6 823 936. Преодоление такого знаменателя требует гигантской тепловой накачки числителя. </p>
+</li>
+  <li><p><b class="bfseries">Когерентный противофазный режим второго квадранта (сдвиги фазы от 139 до 256 шагов):</b> если все 12 направлений кубооктаэдра&#160;\(O_2(3)\) вокруг центрального узла возбуждены когерентной стоячей волной во втором квадранте фазового кольца&#160;\(\mathbb {Z}_{512}\) при фазе не менее 139 шагов, то каждая из 12 граневых проекций&#160;\(\mathcal{C}_3\) становится отрицательной: </p>
+<div class="displaymath" id="a0000000026">
+  \[  \mathcal{C}_3(A_{\mathbf{x}\mathbf{y}}) \; =\;  128 - |A_{\mathbf{x}\mathbf{y}}| \; \le \;  128 - 139 \; =\;  -11 \; {\lt}\;  0.  \]
+</div>
+<p> Тогда отрицательная продольная голономия полностью компенсирует собственный барьер узла: </p>
+<div class="equation" id="eq:applied-d-coherent">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-d-coherent} D_{\mathrm{raw,coh}}(\mu ) \; \le \;  -132\, \mu ^2 + 128\, \mu ^2 + 8\, 192 \; =\;  8\, 192 - 4\, \mu ^2, \end{equation}
+  </div>
+  <span class="equation_label">5.6</span>
+</p>
+</div>
+<p> и при максимальной амплитуде&#160;\(K_P\) (64) знаменатель ворот&#160;<a href="ch-applied-coherent-barrier-collapse.html#eq:applied-denominator-impedance" class="eqref">5.2</a> снижается до минимального вакуумного пола&#160;\(\varepsilon (3)\): </p>
+<div class="displaymath" id="a0000000027">
+  \[  D_{\mathrm{coherent}}(64) \; =\;  \varepsilon (3) \; =\;  8\, 192.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Коэффициент параметрического просветления барьера:</b> отношение теплового импеданса барьера к когерентному импедансу в фокусе кубооктаэдра&#160;\(O_2(3)\) составляет: </p>
+<div class="equation" id="eq:applied-barrier-ratio">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:applied-barrier-ratio} \begin{aligned}  \left\lfloor \frac{D_{\mathrm{thermal}}(13)}{\varepsilon (3)}\right\rfloor & = \left\lfloor \frac{206\, 260}{8\, 192}\right\rfloor = 25, \\ \frac{D_{\mathrm{thermal}}(64)}{\varepsilon (3)} & = \frac{4\, 808\, 704}{8\, 192} = 587, \qquad \frac{D_{\max }(64)}{\varepsilon (3)} = \frac{6\, 823\, 936}{8\, 192} = 833. \end{aligned} \end{equation}
+  </div>
+  <span class="equation_label">5.7</span>
+</p>
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000025">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>Подставляя значения чётной проекции&#160;\(\mathcal{C}_3\) при фазах 41, 0 и 139 (равные 87, 128 и -11 соответственно) в&#160;<a href="ch-applied-coherent-barrier-collapse.html#eq:applied-denominator-impedance" class="eqref">5.2</a>, при одинаковой амплитуде по всем 12 соседям кубооктаэдра&#160;\(O_2(3)\) получаем: </p>
+<div class="displaymath" id="a0000000028">
+  \[  \zeta _{\mathrm{real}} + 128\, \mu _c^2 \; =\;  \mu _c^2\, \bigl(12\cdot (-11) + 128\bigr) \; =\;  -4\, \mu _c^2.  \]
+</div>
+<p> Следовательно, при амплитудах от 46 и выше сырой знаменатель становится неположительным, и защитный пол&#160;\(\varepsilon (3)\) фиксирует минимальный импеданс: </p>
+<div class="displaymath" id="a0000000029">
+  \[  D_{\mathrm{raw}} \; =\;  8\, 192 - 4\, \mu _c^2 \; \le \;  8\, 192 - 8\, 464 \; =\;  -272 \; \le \;  0 \quad \Longrightarrow \quad D \; =\;  \varepsilon (3) \; =\;  8\, 192,  \]
+</div>
+<p> откуда непосредственно следуют все отношения&#160;<a href="sec-applied-thermal-vs-coherent.html#eq:applied-d-thermal" class="eqref">5.5</a>–<a href="sec-applied-thermal-vs-coherent.html#eq:applied-barrier-ratio" class="eqref">5.7</a>. </p>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-applied-coherent-barrier-collapse.html" title="Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-applied-coherent-barrier-collapse.html" title="Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sec-applied-12beam-protocol.html" title="Технический протокол двенадцатилучевого кубооктаэдрального фазового концентратора"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

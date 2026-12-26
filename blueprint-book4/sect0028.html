@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Урок 26. Теория взаимодействия систем: потеря информации в каскаде и автокалибровка неидеального стенда</title>
+<link rel="next" href="sect0029.html" title="Урок 27. Дискретная теория возмущений, конечная калибровка и происхождение комбинаторных чисел 10, 11 и 26" />
+<link rel="prev" href="sect0027.html" title="Урок 25. Четырёхканальный голономный интерфейс и гомеостаз биосферы" />
+<link rel="up" href="ch-course-stage7-engineering.html" title="Ступень VII. Кремниевый чип и инженерные установки своими руками" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга IV. Курс единого естествознания (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Главный квест этой Вселенной и почему у решётки нет «балкона»</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0002.html"><span class="toc_ref"></span> <span class="toc_entry">«Физика курильщика» против «физики здорового человека»: три закона Ньютона в целых числах и пять следствий дискретности решётки</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage1-carrier.html"><span class="toc_ref">2</span> <span class="toc_entry">Ступень I. Устройство носителя и рождение трёхмерного пространства</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Урок 1. Задача о самозамкнутом автомате: почему пространство трёхмерно и откуда берётся единица</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Урок 2. Почему строительный блок Вселенной — это двенадцатилучевой кубооктаэдр \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Урок 3. Три родные системы счисления кольца \(\mathbb {Z}_{512}\): девятибитный провод, восьмеричный код и бабочка Грея</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage2-math.html"><span class="toc_ref">3</span> <span class="toc_entry">Ступень II. Математика и информатика внутри носителя</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Урок 4. Бабочка ротатора на проекциях \(\mathcal{C}_3\) и \(\mathcal{S}_3\), формула Эйлера и постоянный вронскиан \(\mathcal{W}_3\)</span></a>
+ </li>
+<li class="">
+  <a href="sect0007.html"><span class="toc_ref">3.2</span> <span class="toc_entry">Урок 5. Как отдать ротатору и шагу Верле всю арифметику (умножение без умножителей)</span></a>
+ </li>
+<li class="">
+  <a href="sect0008.html"><span class="toc_ref">3.3</span> <span class="toc_entry">Урок 6. Матанализ без континуума: точные интегралы Френеля, Якоби, Дирихле, Бесселя и пять лиц Единицы</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">3.4</span> <span class="toc_entry">Урок 7. Двухканальная логика Поста, семантический изоморфизм 3-SAT и встроенный шифр Вернама</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage3-quantum.html"><span class="toc_ref">4</span> <span class="toc_entry">Ступень III. Квантовая механика, электродинамика Максвелла и демоны Лапласа и Максвелла</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0010.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Урок 8. Мёртвая зона затвора \(\Delta \varphi _{\mathrm{disc}}\) и полное квантование всех наблюдаемых</span></a>
+ </li>
+<li class="">
+  <a href="sect0011.html"><span class="toc_ref">4.2</span> <span class="toc_entry">Урок 9. Корпускулярно-волновой дуализм и вывод правила Борна из пина переноса девятибитного сумматора</span></a>
+ </li>
+<li class="">
+  <a href="sect0012.html"><span class="toc_ref">4.3</span> <span class="toc_entry">Урок 10. Матричные когомологии де Рама, формула Стокса и дискретные уравнения Максвелла</span></a>
+ </li>
+<li class="">
+  <a href="sect0013.html"><span class="toc_ref">4.4</span> <span class="toc_entry">Урок 11. Почему невозможен Демон Лапласа, но работает двенадцатилучевой Геометрический Демон Максвелла</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage4-particles-cosmos.html"><span class="toc_ref">5</span> <span class="toc_entry">Ступень IV. Элементарные частицы, ядра, гравитация и космология</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0014.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Урок 12. Запуск Вселенной из слова \(\mathrm{IV}(3)\): тишина октанта, храповик и рождение вихрей на втором такте</span></a>
+ </li>
+<li class="">
+  <a href="sect0015.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Урок 13. Симплициальный атлас \(\mathcal{C}_{13}\), расшифровка «магических букв» групп симметрий, постоянная тонкой структуры \(\alpha _{\mathrm{fs}}\) и спектр частиц</span></a>
+ </li>
+<li class="">
+  <a href="sect0016.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Урок 14. Гравитация без сингулярности, ядерная паста и вакуумное гало без тёмной материи</span></a>
+ </li>
+<li class="">
+  <a href="sect0017.html"><span class="toc_ref">5.4</span> <span class="toc_entry">Урок 15. Секунда без атома цезия, полупериодное горлышко и двухэпоховая космология</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage5-chemistry.html"><span class="toc_ref">6</span> <span class="toc_entry">Ступень V. Химия, таблица Менделеева и дизайн материалов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0018.html"><span class="toc_ref">6.1</span> <span class="toc_entry">Урок 16. Вся таблица Менделеева из оболочек кубооктаэдра, остров стабильности и золото</span></a>
+ </li>
+<li class="">
+  <a href="sect0019.html"><span class="toc_ref">6.2</span> <span class="toc_entry">Урок 17. Химическая связь, седло реакции на четверть-периоде \(Q_\square \) и когерентное схлопывание барьера в 587 раз</span></a>
+ </li>
+<li class="">
+  <a href="sect0020.html"><span class="toc_ref">6.3</span> <span class="toc_entry">Урок 18. Куперовские пары, нитинол и высокотемпературные сверхпроводники</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-course-stage6-biology.html"><span class="toc_ref">7</span> <span class="toc_entry">Ступень VI. Биология, генетический код ДНК и морфогенез органов</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0021.html"><span class="toc_ref">7.1</span> <span class="toc_entry">Урок 19. Делитель водородной связи \(N_{\mathrm{HB}}(3)\) и три планетарных окна жизни</span></a>
+ </li>
+<li class="">
+  <a href="sect0022.html"><span class="toc_ref">7.2</span> <span class="toc_entry">Урок 20. Генетический код из 64 кодонов на 20 аминокислот, иммунитет к сдвигу рамки и фолдинг за линейное время</span></a>
+ </li>
+<li class="">
+  <a href="sect0023.html"><span class="toc_ref">7.3</span> <span class="toc_entry">Урок 21. Четыре стадии морфогенеза органов и кортикальная колонка коры головного мозга</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class=" active">
+  <a href="ch-course-stage7-engineering.html"><span class="toc_ref">8</span> <span class="toc_entry">Ступень VII. Кремниевый чип и инженерные установки своими руками</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="sect0024.html"><span class="toc_ref">8.1</span> <span class="toc_entry">Урок 22. Как устроен девятибитный безветвевой чип и аналоговая трёхмерная резонансная решётка</span></a>
+ </li>
+<li class="">
+  <a href="sect0025.html"><span class="toc_ref">8.2</span> <span class="toc_entry">Урок 23. Баллистическая энергетика, противофазная вихревая батарея, фазовый инвертор и гравитационно-импедансный привод</span></a>
+ </li>
+<li class="">
+  <a href="sect0026.html"><span class="toc_ref">8.3</span> <span class="toc_entry">Урок 24. Автономный синтез молекул жизнеобеспечения, стазис-телепортер и подпороговый фазовый модем</span></a>
+ </li>
+<li class="">
+  <a href="sect0027.html"><span class="toc_ref">8.4</span> <span class="toc_entry">Урок 25. Четырёхканальный голономный интерфейс и гомеостаз биосферы</span></a>
+ </li>
+<li class=" active current">
+  <a href="sect0028.html"><span class="toc_ref">8.5</span> <span class="toc_entry">Урок 26. Теория взаимодействия систем: потеря информации в каскаде и автокалибровка неидеального стенда</span></a>
+ </li>
+<li class="">
+  <a href="sect0029.html"><span class="toc_ref">8.6</span> <span class="toc_entry">Урок 27. Дискретная теория возмущений, конечная калибровка и происхождение комбинаторных чисел 10, 11 и 26</span></a>
+ </li>
+<li class="">
+  <a href="sect0030.html"><span class="toc_ref">8.7</span> <span class="toc_entry">Урок 28. Сводная архитектура шести отраслей инженерии, четырёхслойный кремниевый гетеропереход и автокалибровка двенадцатилучевого резонатора</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="sect0031.html"><span class="toc_ref">9</span> <span class="toc_entry">Эпилог. Дорожная карта замкнута: от уравнения самозамкнутости к единому Естествознанию</span></a>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000029">8.5 Урок 26. Теория взаимодействия систем: потеря информации в каскаде и автокалибровка неидеального стенда</h1>
+<p>Когда мы переходим от чистой формулы к реальному лабораторному стенду на столе, возникает главный инженерный вопрос: <b class="bfseries">почему реальная установка требует калибровки и что именно происходит между деталями прибора?</b> </p>
+<p>В реальном эксперименте сигнал проходит через <b class="bfseries">каскад взаимодействующих систем</b> (от вычислителя и платы ПЛИС через силовые ключи, катушки и стенку кюветы к реагенту). На каждом неидеальном стыке между соседними системами действуют три механизма потери информации: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Три фундаментальных механизма потери информации на стыке систем:</b> </p>
+<ul class="itemize">
+  <li><p><em>Уровень&#160;I (Потеря мантиссы на рассогласовании импеданса, 64 к 1):</em> при прохождении границы с коэффициентом рассогласования импеданса больше единицы целочисленное деление безвозвратно отбрасывает остаток, склеивая до 64 градаций мантиссы&#160;\(K_P\); </p>
+</li>
+  <li><p><em>Уровень&#160;II (Потеря в мёртвой зоне порогового приёмника, 81 к 1):</em> как только ослабленный на стыке сигнал падает ниже порога дискретности&#160;\(\Delta \varphi _{\mathrm{disc}}\) (41), мёртвая зона гасит его в <b class="bfseries">точный нуль</b>. Вместе Уровень&#160;I и Уровень&#160;II скрывают на каждом пороговом стыке 5184 микросостояния&#160;<a href="sect0013.html#eq:course-laplace-5184" class="eqref">4.6</a>; </p>
+</li>
+  <li><p><em>Уровень&#160;III (Экспоненциальное ветвление прообразов Канала&#160;2):</em> на каждом стыке, где теряется остаток при пороговом делении Канала&#160;2, 7 выполняющих октантов склеиваются в один выход, так что через&#160;\(N\) звеньев неопределённость прообраза растёт как степень семёрки. </p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Четыре режима каскада и замкнутая петля предкомпенсации джиттера:</b> </p>
+<ul class="itemize">
+  <li><p><em>Тип&#160;I (Разомкнутый каскад с рассогласованным импедансом):</em> если на каждом из трёх стыков сигнал теряет половину амплитуды, то даже максимальный противофазный импульс Паули&#160;\(\Phi _{\mathrm{Pauli}}\) (256) затухает ниже порога 41 и гасится в нуль: </p>
+<div class="displaymath" id="a0000000125">
+  \[  256 \; \longrightarrow \;  128 \; \longrightarrow \;  64 \; \longrightarrow \;  32 \; {\lt}\;  41 \; \longrightarrow \;  0;  \]
+</div>
+</li>
+  <li><p><em>Тип&#160;II (Каталитически согласованный резонансный каскад при фазе 139):</em> когда каждое звено согласовано в точке снижения барьера до вакуумного пола&#160;\(\varepsilon (3)\) (8192), сигнал проходит ступени с единичным отношением импедансов без потери мантиссы; </p>
+</li>
+  <li><p><em>Тип&#160;III (Подпороговый когерентный канал внутри мёртвой зоны от -40 до +40):</em> при передаче напрямую через нечётный ротатор&#160;\(\mathcal{S}_3\) Канала&#160;1 внутри мёртвой зоны затвора выделяется нуль квантов тепла Ландауэра, а тождественное действие&#160;\(\mathcal{S}_3\) на первом квадранте передаёт все 81 состояние без потери информации; </p>
+</li>
+  <li><p><em>Тип&#160;IV (Замкнутая петля обратной связи с предкомпенсацией аппаратного набега фазы):</em> измеряя суммарный аппаратный набег фазы всех деталей стенда (задержку приёмопередатчика, затворов транзисторов, индуктивности катушек и стенки кюветы) и подавая на вход предкомпенсированную фазу: </p>
+<div class="displaymath" id="a0000000126">
+  \[  \varphi _{\mathrm{drive}} \; =\;  \Bigl(\varphi _{\mathrm{target}} - \sum _{k=1}^{N-1}\delta \varphi _k\Bigr)\bmod 512,  \]
+</div>
+<p> мы получаем на мишени <b class="bfseries">точное телескопическое сокращение аппаратных задержек всех звеньев в нуль</b> на всех 512 состояниях кольца&#160;\(\mathbb {Z}_{512}\): </p>
+<div class="displaymath" id="a0000000127">
+  \[  \varphi _{\mathrm{arrived}} \; =\;  \Bigl(\varphi _{\mathrm{target}} - \sum _{k=1}^{N-1}\delta \varphi _k + \sum _{k=1}^{N-1}\delta \varphi _k\Bigr)\bmod 512 \; \equiv \;  \varphi _{\mathrm{target}}.  \]
+</div>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Анатомия кварцевого пьезоэлектрического резонатора с точки зрения оболочек кубооктаэдра&#160;\(O_2(3)\):</b> разберём устройство кварцевого резонатора, задающего тактовую частоту на плате ПЛИС: </p>
+<ul class="itemize">
+  <li><p>атом кремния несёт заряд 14, а пара атомов кислорода — 16, давая молекулу диоксида кремния с зарядом 30 и тригональную винтовую ячейку альфа-кварца из трёх формульных единиц с зарядом 90: </p>
+<div class="displaymath" id="a0000000128">
+  \[  Z(\mathrm{SiO_2}) \; =\;  14 + 16 \; =\;  30, \qquad Z\bigl((\mathrm{SiO_2})_3\bigr) \; =\;  3\times 30 \; =\;  90 \; =\;  \widehat{M}(3) - 7;  \]
+</div>
+</li>
+  <li><p>каждый кремнекислородный тетраэдр имеет полный заряд вершин 46, квадрат которого (2116) является <b class="bfseries">минимальным целым квадратом, превышающим полупорог плотности состояний Паули&#160;\(P_{\mathrm{Pauli}}(3)\) (2048)</b>: </p>
+<div class="displaymath" id="a0000000129">
+  \[  45^2 \; =\;  2\, 025 \; {\lt}\;  2\, 048 \; =\;  P_{\mathrm{Pauli}}(3) \; {\lt}\;  2\, 116 \; =\;  46^2;  \]
+</div>
+</li>
+  <li><p>главная примесь замещения в природном и синтетическом кварце — соседний с кремнием (14) атом алюминия (13, число узлов ядра&#160;\(N_\phi \)): в нескомпенсированном алюмосиликатном дефекте заряд тетраэдра падает с 46 до 45 (квадрат 2025 ниже 2048), а при водородной пассивации протоном (заряд 1) полный заряд тетраэдра <b class="bfseries">в точности возвращается на противофазный порог чистого кварца (46)</b>: </p>
+<div class="displaymath" id="a0000000130">
+  \[  Z(\mathrm{AlO_4}) \; =\;  13 + 32 \; =\;  45, \qquad Z(\mathrm{AlO_4H}) \; =\;  45 + 1 \; =\;  46 \; =\;  Z(\mathrm{SiO_4}).  \]
+</div>
+</li>
+</ul>
+</li>
+</ol>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="sect0027.html" title="Урок 25. Четырёхканальный голономный интерфейс и гомеостаз биосферы"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-course-stage7-engineering.html" title="Ступень VII. Кремниевый чип и инженерные установки своими руками"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0029.html" title="Урок 27. Дискретная теория возмущений, конечная калибровка и происхождение комбинаторных чисел 10, 11 и 26"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

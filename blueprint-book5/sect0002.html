@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</title>
+<link rel="next" href="sect0003.html" title="Башня производных частного, многомерная кубатура Симпсона и когомологии деРама" />
+<link rel="prev" href="ch-math-rotator-calculus.html" title="Дискретный ротатор на Z4Q, матричная алгебра над Q(i,d-1) и анализ без делений" />
+<link rel="up" href="ch-math-rotator-calculus.html" title="Дискретный ротатор на Z4Q, матричная алгебра над Q(i,d-1) и анализ без делений" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга V. Математика проективного многообразия (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Предисловие. Предмет математической монографии и матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\)</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-math-rotator-calculus.html"><span class="toc_ref">2</span> <span class="toc_entry">Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class=" active current">
+  <a href="sect0002.html"><span class="toc_ref">2.1</span> <span class="toc_entry">Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</span></a>
+ </li>
+<li class="">
+  <a href="sect0003.html"><span class="toc_ref">2.2</span> <span class="toc_entry">Башня производных частного, многомерная кубатура Симпсона и когомологии де&#160;Рама</span></a>
+ </li>
+<li class="">
+  <a href="sect0004.html"><span class="toc_ref">2.3</span> <span class="toc_entry">Биекция полярных и декартовых координат и гиперболическая параметризация</span></a>
+ </li>
+<li class="">
+  <a href="sect0005.html"><span class="toc_ref">2.4</span> <span class="toc_entry">Квадратичные суммы Гаусса на кольце \(\mathbb {Z}_{4Q}\) и интегралы Френеля на полях \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-pade-sl2-towers.html"><span class="toc_ref">3</span> <span class="toc_entry">Матричная группа \(\mathrm{SL}_2(\mathbb {Z})\), спектральное разложение башни аппроксимантов Паде и кубическое сжатие</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0006.html"><span class="toc_ref">3.1</span> <span class="toc_entry">Матричное представление ступеней, изотропный конус и жордановы матрицы в \(\mathrm{SL}_2(\mathbb {Z})\)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-planetary-differentials.html"><span class="toc_ref">4</span> <span class="toc_entry">Трёхшахтные планетарные дифференциалы, теорема Мейсона–Стотерса и интерполяция Лагранжа</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0007.html"><span class="toc_ref">4.1</span> <span class="toc_entry">Ортогональный репер дифференциала \(\mathcal{F}_3\), матрица Ганкеля \(\mathcal{H}_3\) и теорема Мейсона–Стотерса</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li class="">
+  <a href="ch-math-multiscrew-and-holonomy.html"><span class="toc_ref">5</span> <span class="toc_entry">Матричная алгебра многовинтовых каскадов, суперпозиция встречных волн и построение полей \(\mathbb {R}\) и \(\mathbb {C}\)</span></a>
+  <span class="expand-toc">▶</span>
+  <ul class="sub-toc-1">
+     <li class="">
+  <a href="sect0008.html"><span class="toc_ref">5.1</span> <span class="toc_entry">Верхнетреугольные матрицы многовинтовых каскадов и перестановочная вилка дрейфа</span></a>
+ </li>
+<li class="">
+  <a href="sect0009.html"><span class="toc_ref">5.2</span> <span class="toc_entry">Евклидово скалярное произведение встречных волн, тройная дихотомия каскада и независимость моделей</span></a>
+ </li>
+<li class="">
+  <a href="sect0010.html"><span class="toc_ref">5.3</span> <span class="toc_entry">Конструктивное построение полей \(\mathbb {R}\) и \(\mathbb {C}\), биекция с окружностью \(S^1(\mathbb {C})\) и теорема Мальцева</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="a0000000003">2.1 Характер Эйлера на алмазе \(L^1\), постоянный вронскиан и параметризация Вейерштрасса</h1>
+<p>Рассмотрим произвольный положительный целочисленный четверть-период&#160;\(Q_\square \) из&#160;\(\mathbb {N}\). На циклическом кольце&#160;\(\mathbb {Z}_{4Q}\) вектор состояния ротатора определяется кусочно-линейным обходом четырёх квадрантов алмаза нормы&#160;\(L^1\): </p>
+<div class="displaymath" id="a0000000014">
+  \[  \mathbf{u}_Q(\varphi ) \; =\;  \bigl(\mathcal{C}_Q(\varphi ),\;  \mathcal{S}_Q(\varphi )\bigr)^{\mathsf{T}} \in [-Q, +Q]^2, \qquad \| \mathbf{u}_Q(\varphi )\| _1 \; =\;  |\mathcal{C}_Q(\varphi )| + |\mathcal{S}_Q(\varphi )| \; \equiv \;  Q,  \]
+</div>
+<p> где в первом квадранте координаты линейны, а продолжение на остальные квадранты задаётся действием симплектической матрицы поворота из группы&#160;\(\mathrm{SL}_2(\mathbb {Z})\): </p>
+<div class="equation" id="eq:math-rotator-quarter-shift">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-rotator-quarter-shift} \mathbf{u}_Q(\varphi + Q) \; =\;  J\, \mathbf{u}_Q(\varphi ) \; =\;  \begin{pmatrix}  -\mathcal{S}_Q(\varphi ) 
+
+\\ +\mathcal{C}_Q(\varphi ) 
+
+\end{pmatrix}, \qquad J \; =\;  \begin{pmatrix}  0 
+
+&  -1 
+
+\\ 1 
+
+&  0 
+
+\end{pmatrix}, \qquad J^2 \; =\;  -I_2. \end{equation}
+  </div>
+  <span class="equation_label">2.1</span>
+</p>
+</div>
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:math-wronskian-weierstrass-quadratures">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">2.1</span>
+    <span class="theorem_thmtitle">Постоянный разностный вронскиан и матричное представление полей \(\mathbb {Q}(i,\sqrt{d-1})\)</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sect0002.html#thm:math-wronskian-weierstrass-quadratures">#</a>
+    
+    <a class="icon proof" href="sect0002.html#a0000000015"><svg  class="icon icon-cogs "><use xlink:href="symbol-defs.svg#icon-cogs"></use></svg>
+</a>
+    
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L173" class="lean_decl">thm1_constant_wronskian_weierstrass_lift_and_newton_leibniz</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L243" class="lean_decl">thm2_closed_form_fresnel_jacobi_dirichlet_parseval_bessel_integrals</a></li>
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/RotatorQuadrature.lean#L415" class="lean_decl">thm34_rotator_projective_field_invertibility_zero_divisor_freedom_and_q_i_sqrt2_fields</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>   Для любого положительного четверть-периода&#160;\(Q_\square \) на кольце&#160;\(\mathbb {Z}_{4Q}\) выполняются следующие безусловные конструктивные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Тождественное постоянство определителя вронскиана и формула Ньютона–Лейбница:</b> для единичного шага приращения вектора состояния вдоль кольца&#160;\(\mathbb {Z}_{4Q}\) дискретный вронскиан равен определителю матрицы двух соседних состояний и тождественно равен четверть-периоду&#160;\(Q_\square \) в каждой точке кольца (включая угловые вершины смены наклона), а конечный интеграл первой разности любой целочисленной функции телескопически точен: </p>
+<div class="equation" id="eq:math-const-wronskian">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-const-wronskian} \mathcal{W}_Q(\varphi ) := \det \bigl[\mathbf{u}_Q(\varphi ),\;  \mathbf{u}_Q(\varphi +1)\bigr] \; =\;  \mathbf{u}_Q(\varphi )^{\mathsf{T}} J^{\mathsf{T}} \Delta \mathbf{u}_Q(\varphi ) \; \equiv \;  Q, \end{equation}
+  </div>
+  <span class="equation_label">2.2</span>
+</p>
+</div>
+<div class="equation" id="eq:math-newton-leibniz">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-newton-leibniz} \sum _{k=0}^{N-1} \bigl(F(a + k + 1) - F(a + k)\bigr) \equiv F(a + N) - F(a). \end{equation}
+  </div>
+  <span class="equation_label">2.3</span>
+</p>
+</div>
+<p><b class="bfseries">Где:</b></p>
+<ul class="itemize">
+  <li><div class="displaymath" id="a0000000016">
+  \[ Q_\square  \]
+</div>
+<p> — четверть-период фазового кольца (1, шаг фазы); </p>
+</li>
+  <li><div class="displaymath" id="a0000000017">
+  \[ \mathbb {Z}_{4Q} \]
+</div>
+<p> — циклическое фазовое кольцо диаметра \(4Q\) (1, состояний); </p>
+</li>
+  <li><div class="displaymath" id="a0000000018">
+  \[ N \]
+</div>
+<p> — число шагов суммирования (1, шагов);</p>
+</li>
+</ul>
+</li>
+  <li><p><b class="bfseries">Рациональная параметризация окружности&#160;\(S^1(\mathbb {Q})\) по формулам Вейерштрасса и отсутствие делителей нуля:</b> однородный вектор Вейерштрасса: </p>
+<div class="displaymath" id="a0000000019">
+  \[  (X_T, Y_T, R_T)^{\mathsf{T}} \; =\;  \bigl(\mathcal{C}_Q^2 - \mathcal{S}_Q^2,\  2\mathcal{C}_Q\mathcal{S}_Q,\  \| \mathbf{u}_Q\| _2^2\bigr)^{\mathsf{T}}  \]
+</div>
+<p> по тождеству Брахмагупты тождественно лежит на евклидовой окружности&#160;\(S^1(\mathbb {Q})\), а квадрат евклидовой нормы строго положителен во всех точках алмаза нормы&#160;\(L^1\): </p>
+<div class="equation" id="eq:math-weierstrass-circle">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-weierstrass-circle} X_T^2 + Y_T^2 = (\mathcal{C}_Q^2 - \mathcal{S}_Q^2)^2 + (2\mathcal{C}_Q\mathcal{S}_Q)^2 \; \equiv \;  (\mathcal{C}_Q^2 + \mathcal{S}_Q^2)^2 \; =\;  R_T^2, \end{equation}
+  </div>
+  <span class="equation_label">2.4</span>
+</p>
+</div>
+<div class="equation" id="eq:math-no-zero-divisors">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-no-zero-divisors} 2\, R_T = 2\, \| \mathbf{u}_Q\| _2^2 \; \equiv \;  (\mathcal{C}_Q + \mathcal{S}_Q)^2 + (\mathcal{C}_Q - \mathcal{S}_Q)^2 \; \ge \;  Q^2 \; \ge \;  1. \end{equation}
+  </div>
+  <span class="equation_label">2.5</span>
+</p>
+</div>
+</li>
+  <li><p><b class="bfseries">Матричное представление и обращение без деления в полях&#160;\(\mathbb {Q}(i)\), \(\mathbb {Q}(\sqrt{m})\) и&#160;\(\mathbb {Q}(i,\sqrt{2})\):</b> каждый однородный элемент квадратичного поля&#160;\(\mathbb {Q}(\sqrt{m})\) изоморфно представляется регулярной матрицей умножения в кольце&#160;\(M_2(\mathbb {Z})\), а в круговом поле&#160;\(\mathbb {Q}(i,\sqrt{2})\) — блочной матрицей четвёртого порядка. Мультипликативное обращение без деления задаётся присоединённой матрицей и определителем: </p>
+<div class="equation" id="eq:math-gauss-inv">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-gauss-inv} [L_z: D]^{-1} \; =\;  \bigl[D\, \operatorname {adj}(L_z) \; :\;  \det (L_z)\bigr], \qquad \operatorname {adj}\begin{pmatrix}  a 
+
+&  m b 
+
+\\ b 
+
+&  a 
+
+\end{pmatrix} \; =\;  \begin{pmatrix}  a 
+
+&  -m b 
+
+\\ -b 
+
+&  a 
+
+\end{pmatrix}, \qquad \det (L_{a+b\sqrt{m}}) \; =\;  a^2 - m b^2, \end{equation}
+  </div>
+  <span class="equation_label">2.6</span>
+</p>
+</div>
+<p> что для гауссова поля&#160;\(\mathbb {Q}(i)\) и квадратичного поля&#160;\(\mathbb {Q}(\sqrt{m})\) даёт: </p>
+<div class="equation" id="eq:math-quad-inv">
+<p>
+  <div class="equation_content">
+    \begin{equation} \label{eq:math-quad-inv} \operatorname {gaussFieldInv}(X, Y, R) \; :=\;  \bigl(R X,\;  -R Y,\;  X^2 + Y^2\bigr), \qquad \operatorname {quadFieldInv}_m(a, b, D) \; :=\;  \bigl(D a,\;  -D b,\;  a^2 - m b^2\bigr), \end{equation}
+  </div>
+  <span class="equation_label">2.7</span>
+</p>
+</div>
+<p> причём первообразный корень восьмой степени из единицы&#160;\(\zeta _8\) из поля&#160;\(\mathbb {Q}(i,\sqrt{2})\) удовлетворяет точным круговым тождествам: </p>
+<div class="displaymath" id="a0000000020">
+  \[  \zeta _8 \; =\;  \frac{1+i}{\sqrt{2}} \in \mathbb {Q}(i,\sqrt{2}), \qquad \zeta _8^2 \; =\;  i, \qquad \zeta _8^4 \; =\;  -1, \qquad \zeta _8^8 \; =\;  +1, \qquad \zeta _8\bar{\zeta }_8 \; =\;  +1.  \]
+</div>
+</li>
+</ol>
+
+  </div>
+</div>
+<div class="proof_wrapper" id="a0000000015">
+  <div class="proof_heading">
+    <span class="proof_caption">
+    Proof
+    </span>
+    <span class="expand-proof">▶</span>
+  </div>
+  <div class="proof_content">
+  <p>В пункте&#160;(1) внутри первого квадранта прямое вычисление определителя даёт: </p>
+<div class="displaymath" id="a0000000021">
+  \[  \det \begin{pmatrix}  Q-m 
+
+&  Q-m-1 
+
+\\ m 
+
+&  m+1 
+
+\end{pmatrix} \; =\;  (Q - m)(m + 1) - m(Q - m - 1) \; =\;  Q,  \]
+</div>
+<p> а унимодулярный поворот&#160;<a href="sect0002.html#eq:math-rotator-quarter-shift" class="eqref">2.1</a> из группы&#160;\(\mathrm{SL}_2(\mathbb {Z})\) сохраняет определитель во всех четырёх квадрантах. В пункте&#160;(2) равенства&#160;<a href="sect0002.html#eq:math-weierstrass-circle" class="eqref">2.4</a>–<a href="sect0002.html#eq:math-no-zero-divisors" class="eqref">2.5</a> следуют из раскрытия скобок, а в пункте&#160;(3) — из матричного тождества для присоединённой матрицы в кольце&#160;\(M_n(\mathbb {Z})\): </p>
+<div class="displaymath" id="a0000000022">
+  \[  L_z\, \operatorname {adj}(L_z) \; =\;  \det (L_z)\, I_n.  \]
+</div>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-math-rotator-calculus.html" title="Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-math-rotator-calculus.html" title="Дискретный ротатор на \(\mathbb {Z}_{4Q}\), матричная алгебра над \(\mathbb {Q}(i,\sqrt{d-1})\) и анализ без делений"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="sect0003.html" title="Башня производных частного, многомерная кубатура Симпсона и когомологии де Рама"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>

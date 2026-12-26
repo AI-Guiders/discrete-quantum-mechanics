@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  MathJax = { 
+    tex: {
+		    inlineMath: [['$','$'], ['\\(','\\)']]
+	} }
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+<meta name="generator" content="plasTeX" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Квантование потока в эффекте Ааронова–Бома для пар Купера и генеративный синтез сплавов по замкнутым оболочкам кубооктаэдра \(O_2(3)\)</title>
+<link rel="next" href="ch-applied-bio-cad-therapy.html" title="Прикладная биоинженерия (Bio-CAD), сквозной компилятор ДНК и терапевтическое управление клеточной средой" />
+<link rel="prev" href="ch-applied-materials-cad-superconductivity.html" title="Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников" />
+<link rel="up" href="ch-applied-materials-cad-superconductivity.html" title="Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников" />
+<link rel="stylesheet" href="styles/theme-white.css" />
+<link rel="stylesheet" href="styles/amsthm.css" />
+<link rel="stylesheet" href="styles/showmore.css" />
+<link rel="stylesheet" href="styles/blueprint.css" />
+</head>
+
+<body>
+<header>
+<svg  id="toc-toggle" class="icon icon-list-numbered "><use xlink:href="symbol-defs.svg#icon-list-numbered"></use></svg>
+<h1 id="doc_title"><a href="index.html">Книга III. Инженерный справочник (Lean 4 Blueprint)</a></h1>
+</header>
+
+<div class="wrapper">
+<nav class="toc">
+<ul class="sub-toc-0">
+<li class="">
+  <a href="sect0001.html"><span class="toc_ref">1</span> <span class="toc_entry">Введение. Инженерная ветвь единого Естествознания: Трёхзаконная целочисленная механика Ньютона и пять порогов кольца \(\mathbb {Z}_{512}\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-electrical-engineering.html"><span class="toc_ref">2</span> <span class="toc_entry">Теоретическая электротехника фазовой эстафеты на кубооктаэдрах \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-eng-silicon-architecture.html"><span class="toc_ref">3</span> <span class="toc_entry">Физическая реализация вычислений без тепла Ландауэра и кремниевая архитектура</span></a>
+ </li>
+<li class=" active">
+  <a href="sect0002.html"><span class="toc_ref">1</span> <span class="toc_entry">Прикладная механика кубооктаэдра, фазовое согласование импеданса и голономные технологии</span></a>
+  <span class="expand-toc">▼</span>
+  <ul class="sub-toc-1 active">
+     <li class="">
+  <a href="ch-applied-scale-invariance-and-bounds.html"><span class="toc_ref">4</span> <span class="toc_entry">Масштабная инвариантность кубооктаэдра \(O_2(3)\): что физически разрешено и что запрещено законами сохранения</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-coherent-barrier-collapse.html"><span class="toc_ref">5</span> <span class="toc_entry">Когерентное схлопывание импеданса барьера в двенадцатилучевом кубооктаэдре: решёточный синтез против теплового нагрева</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-phase-ratchet-and-vortex-battery.html"><span class="toc_ref">6</span> <span class="toc_entry">Квантовый фазовый храповик на доменной стенке и топологический аккумулятор</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-tomography-and-planetary-cores.html"><span class="toc_ref">7</span> <span class="toc_entry">Четырёхканальная голономная томография сред и фазовое геодинамо ядер планет</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-chemical-reactions-catalysis.html"><span class="toc_ref">8</span> <span class="toc_entry">Аналитические операторы химических реакций, седловая точка переходного состояния, селективность по правилам Вудворда–Хоффмана и гетерогенный катализ на кубооктаэдре \(O_2(3)\)</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-c0-lossless-transmission.html"><span class="toc_ref">9</span> <span class="toc_entry">Практическое применение тактовой скорости звена \(c_0\), баллистическая передача энергии и информации без потерь и инкапсулированный автомат</span></a>
+ </li>
+<li class=" active">
+  <a href="ch-applied-materials-cad-superconductivity.html"><span class="toc_ref">10</span> <span class="toc_entry">Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-bio-cad-therapy.html"><span class="toc_ref">11</span> <span class="toc_entry">Прикладная биоинженерия (<em>Bio-CAD</em>), сквозной компилятор ДНК и терапевтическое управление клеточной средой</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-reversible-computing-and-paradoxes.html"><span class="toc_ref">12</span> <span class="toc_entry">Обратимая вычислительная техника без теплового предела Ландауэра и разрешение фундаментальных парадоксов</span></a>
+ </li>
+<li class="">
+  <a href="ch-computational-laboratory.html"><span class="toc_ref">13</span> <span class="toc_entry">Вычислительная лаборатория серии</span></a>
+ </li>
+<li class="">
+  <a href="ch-measurement-processing.html"><span class="toc_ref">14</span> <span class="toc_entry">Обработка результатов измерений</span></a>
+ </li>
+<li class="">
+  <a href="ch-applied-critical-experiments.html"><span class="toc_ref">15</span> <span class="toc_entry">Критические эксперименты и инженерные гейты верификации (серия CE-RD)</span></a>
+ </li>
+
+  </ul>
+ </li>
+<li ><a href="dep_graph_document.html">Dependency graph</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="content-wrapper">
+
+
+<div class="main-text">
+<h1 id="sec:applied-cooper-and-alloys">10.1 Квантование потока в эффекте Ааронова–Бома для пар Купера и генеративный синтез сплавов по замкнутым оболочкам кубооктаэдра \(O_2(3)\)</h1>
+
+<div class="theorem_thmwrapper theorem-style-plain" id="thm:applied-materials-and-superconductors">
+  <div class="theorem_thmheading">
+    <span class="theorem_thmcaption">
+    Теорема
+    </span>
+    <span class="theorem_thmlabel">10.1</span>
+    <span class="theorem_thmtitle">Куперовский возврат на полупериоде \(\Phi _{\mathrm{Pauli}}\) и синтез сплавов</span>
+    <div class="thm_header_extras">
+
+    
+    ✓
+        </div>
+    <div class="thm_header_hidden_extras">
+
+    <a class="icon proof" href="sec-applied-cooper-and-alloys.html#thm:applied-materials-and-superconductors">#</a>
+    
+    
+    <button class="modal"><svg  class="icon icon-mindmap "><use xlink:href="symbol-defs.svg#icon-mindmap"></use></svg>
+</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Uses</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="sec-applied-c0-overdrive-and-waveguide.html#thm:applied-c0-and-lossless-waveguide">Теорема 9.1</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+    
+    <button class="modal lean">L∃∀N</button>
+        <div class="modal-container">
+      <div class="modal-content">
+        <header>
+          <h1>Lean declarations</h1>
+          <button class="closebtn"><svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        </header>
+        
+        <ul class="uses">
+          
+          <li><a href="https://github.com/AI-Guiders/dqm-lean/blob/main/MtCarrier/SuperconductorBioCad.lean#L47" class="lean_decl">generative_materials_cooper_pairing_and_superconductor_shells_operator</a></li>
+          
+        </ul>
+    
+      </div>
+    </div>
+
+    
+        </div>
+  </div>
+  <div class="theorem_thmcontent">
+  <p>    Для трёхмерного носителя&#160;\(\mathcal{M}\) при выполнении уравнения самозамкнутости регистра Каталана выполняются следующие операторные тождества: </p>
+<ol class="enumerate">
+  <li><p><b class="bfseries">Удвоение фазового отклика куперовской пары:</b> операторы чётной&#160;\(\mathcal{C}_3\) и нечётной&#160;\(\mathcal{S}_3\) голономии спин-синглетной пары Купера с удвоенным зарядом достигают деструктивного минимума уже на четверть-периодном седле&#160;\(Q_\square \) (128) и полного конструктивного возврата фазы в эффекте Ааронова–Бома на полупериоде противофазы&#160;\(\Phi _{\mathrm{Pauli}}\) (256): </p>
+<div class="displaymath" id="a0000000046">
+  \[  \mathcal{C}_3\bigl(2\, Q_\square (3)\bigr) \; =\;  -Q_\square (3), \qquad \mathcal{S}_3\bigl(2\, Q_\square (3)\bigr) \; =\;  0,  \]
+</div>
+<div class="displaymath" id="a0000000047">
+  \[  \mathcal{C}_3\bigl(2\, \Phi _{\mathrm{Pauli}}(3)\bigr) \; =\;  +Q_\square (3) \; =\;  \mathcal{C}_3(0), \qquad \mathcal{S}_3\bigl(2\, \Phi _{\mathrm{Pauli}}(3)\bigr) \; =\;  0.  \]
+</div>
+</li>
+  <li><p><b class="bfseries">Генеративное замыкание оболочек функциональных сплавов и сверхпроводящих фаз:</b> условие оболочечной замкнутости формульных единиц выделяет без перебора: </p>
+<ul class="itemize">
+  <li><p>интерметаллид с памятью формы нитинол (титан–никель), замыкающий магическую оболочку 50 (перовскита и корунда): </p>
+<div class="displaymath" id="a0000000048">
+  \[  Z(\mathrm{TiNi}) \; =\;  Z(\mathrm{Ti}) + Z(\mathrm{Ni}) \; =\;  22 + 28 \; =\;  50;  \]
+</div>
+</li>
+  <li><p>сверхпроводящий диборид магния, сумма атомных номеров которого равна атомному номеру титана (22): </p>
+<div class="displaymath" id="a0000000049">
+  \[  Z(\mathrm{MgB_2}) \; =\;  12 + 2\times 5 \; =\;  22 \; =\;  Z(\mathrm{Ti});  \]
+</div>
+</li>
+  <li><p>купратную сверхпроводящую плоскость (45 электронов) и бесконечнослоевую родительскую фазу высокотемпературных сверхпроводников (65 электронов): </p>
+<div class="displaymath" id="a0000000050">
+  \[  Z(\mathrm{CuO_2}) \; =\;  \mathrm{mod\_ bits}(3)\cdot d_{\mathrm{out}}(E) \; =\;  9\times 5 \; =\;  45, \qquad Z(\mathrm{CaCuO_2}) \; =\;  K_P(3) + \mu _{\mathrm{vac}}(3) \; =\;  65;  \]
+</div>
+</li>
+  <li><p>халькогенидный сверхпроводящий слой сульфида железа, замыкающий вторую координационную сферу кубооктаэдра&#160;\(S_2(3)\) (42): </p>
+<div class="displaymath" id="a0000000051">
+  \[  Z(\mathrm{FeS}) \; =\;  26 + 16 \; =\;  42 \; =\;  S_2(3).  \]
+</div>
+</li>
+</ul>
+</li>
+</ol>
+
+  </div>
+</div>
+
+</div> <!--main-text -->
+</div> <!-- content-wrapper -->
+</div> <!-- content -->
+</div> <!-- wrapper -->
+
+<nav class="prev_up_next">
+  <svg  id="showmore-minus" class="icon icon-eye-minus showmore"><use xlink:href="symbol-defs.svg#icon-eye-minus"></use></svg>
+
+  <svg  id="showmore-plus" class="icon icon-eye-plus showmore"><use xlink:href="symbol-defs.svg#icon-eye-plus"></use></svg>
+
+  <a href="ch-applied-materials-cad-superconductivity.html" title="Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников"><svg  class="icon icon-arrow-left "><use xlink:href="symbol-defs.svg#icon-arrow-left"></use></svg>
+</a>
+  <a href="ch-applied-materials-cad-superconductivity.html" title="Генеративное материаловедение, куперовский возврат на полупериоде противофазы и конструирование функциональных сплавов и сверхпроводников"><svg  class="icon icon-arrow-up "><use xlink:href="symbol-defs.svg#icon-arrow-up"></use></svg>
+</a>
+  <a href="ch-applied-bio-cad-therapy.html" title="Прикладная биоинженерия (Bio-CAD), сквозной компилятор ДНК и терапевтическое управление клеточной средой"><svg  class="icon icon-arrow-right "><use xlink:href="symbol-defs.svg#icon-arrow-right"></use></svg>
+</a>
+</nav>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plastex.js"></script>
+<script type="text/javascript" src="js/svgxuse.js"></script>
+<script type="text/javascript" src="js/js.cookie.min.js"></script>
+<script type="text/javascript" src="js/showmore.js"></script>
+</body>
+</html>
