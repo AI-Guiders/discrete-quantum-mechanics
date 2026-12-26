@@ -63,6 +63,7 @@
 - [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
+- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](../next-steps/constructive-jordan-lebesgue-stokes-measure.md)
 - [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)

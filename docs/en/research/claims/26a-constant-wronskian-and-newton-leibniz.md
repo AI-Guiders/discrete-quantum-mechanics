@@ -43,6 +43,7 @@ $$
 - [Голономия встречных волн Кэли–Вейерштрасса на Z_4q, поток вронскиана Коши–Римана и минимум энергии Парсеваля](cayley-weierstrass-counterwave-holonomy-and-parseval-minimum.md)
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Двухдуговой хордовый вронскиан Пиллаи, встречная склейка Безу и сохранение двойственного дрейфа нечётного ядра](two-arc-pillai-wronskian-and-dual-core-drift-splice.md)
+- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](../next-steps/constructive-jordan-lebesgue-stokes-measure.md)
 - [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)
 - [Полярно-проективный оператор Вейерштрасса (M, phi) <-> [X : Y : R]](../operators/weierstrass-polar-projective-operator.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

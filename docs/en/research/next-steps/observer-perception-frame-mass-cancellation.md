@@ -40,5 +40,9 @@ $$
 1.  Подставляя $\Delta x_{\mathrm{sys}} = \frac{\hbar}{Mc}$ и $\Delta t_{\mathrm{sys}} = \frac{\Delta x_{\mathrm{sys}}}{c_0}$ в $I_{\max} = B_V \frac{R_{\mathrm{eff}}}{\Delta x_{\mathrm{sys}}}$ при $c = \kappa c_0$ ([18c](../claims/18c-two-speeds-c0-and-c.md)), получаем $\tau_{\mathrm{frame}} = I_{\max}\Delta t_{\mathrm{sys}} = B_V \frac{R_{\mathrm{eff}}}{c_0} = B_V \kappa \frac{R_{\mathrm{eff}}}{c}$, где $M$ и $\hbar$ сократились тождественно.
 2.  В ионно-мембранной сети нервной ткани при общей водной среде эффективная скорость волны синаптической синхронизации сокращается в межвидовом отношении двух нервных доменов, оставляя $\tau_{\mathrm{frame}}^{(1)} / \tau_{\mathrm{frame}}^{(2)} \approx R_{\mathrm{eff}}^{(1)} / R_{\mathrm{eff}}^{(2)}$ и $f_{\mathrm{CFF}} \propto R_{\mathrm{eff}}^{-1}$ (`Теорема 7.4(4)` в `book1-monograph/ch07.md` и `vol4-observer/ch01.md`–`ch02.md`).
 
+## Dependents
+
+- [Природная механотрансдукция на одеяле Маркова и сопряжение континуальной биомеханики тела (T) с дискретным коннектомом (M)](mechanotransduction-markov-blanket-and-body-connectome-bridge.md)
+
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

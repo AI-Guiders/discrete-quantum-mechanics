@@ -31,6 +31,8 @@ $$
 ## Dependents
 
 - [Неупругое внутреннее трение и предел прочности Q_□ = 128](inelastic-friction-and-uts-peak-128.md)
+- [Природная механотрансдукция на одеяле Маркова и сопряжение континуальной биомеханики тела (T) с дискретным коннектомом (M)](../next-steps/mechanotransduction-markov-blanket-and-body-connectome-bridge.md)
+- [Единый мультифизический C-автомат макроогрубления B_N (libdqm) и drop-in интерфейс совместимости с MuJoCo (libmujoco-dqm)](../next-steps/unified-bn-multiphysics-c-automaton-and-mujoco-abi.md)
 - [Классическая (ньютоновская) механика](../theories/classical-mechanics-newton.md)
 
 *[DAG]: Directed Acyclic Graph

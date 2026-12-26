@@ -46,6 +46,7 @@
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Голономия (сорт M)](../definitions/holonomy-m.md)
 - [Число намотки (сорт M)](../definitions/winding-number-m.md)
+- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](../next-steps/constructive-jordan-lebesgue-stokes-measure.md)
 - [Сопряжённые кограничные операторы d_0^dagger, d_1^dagger (кодифференциалы)](codifferential-operators.md)
 - [Оператор евклидова расщепления голономии (ветвь k_e и остаток A_e)](holonomy-branch-split-operator.md)
 - [Оператор Лапласа (Delta_{O_2} / nabla^2)](laplace-operator.md)
