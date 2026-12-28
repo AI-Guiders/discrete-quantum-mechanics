@@ -19,3 +19,6 @@
 [submodule "python-physics"]
 	path = python-physics
 	url = https://github.com/AI-Guiders/python-physics.git
+[submodule "c-physics"]
+	path = c-physics
+	url = https://github.com/AI-Guiders/c-physics.git
