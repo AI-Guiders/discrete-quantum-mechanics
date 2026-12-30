@@ -15,6 +15,7 @@
 - [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](theories/measurement-theory.md)
 - [Теория возмущений (квантовая механика)](theories/perturbation-theory.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](theories/quantum-field-theory.md)
+- [Квантовая механика](theories/quantum-mechanics.md)
 - [Специальная теория относительности (СТО)](theories/special-relativity.md)
 
 ## Граф утверждений (топологический порядок, 199 шт.)

@@ -130,6 +130,10 @@
 
 Одна теория с двусортной математической моделью $\langle\mathcal{M}, \mathcal{T}\rangle$ на решётке $O_2(3) \times \mathbb{Z}_{512}$: утверждения, зависимости (`depends_on`) и порядок вывода задаются единым графом в метаданных.
 
+## Dependents
+
+- [Квантовая механика](quantum-mechanics.md)
+
 *[CQM]: Continuous Quantum Mechanics
 *[DQM]: Discrete Quantum Mechanics
 *[OKF]: Open Knowledge Format
