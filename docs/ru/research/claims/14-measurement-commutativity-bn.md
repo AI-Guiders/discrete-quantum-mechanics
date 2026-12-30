@@ -68,6 +68,7 @@ $$
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Единый мультифизический C-автомат макроогрубления B_N (libdqm) и drop-in интерфейс совместимости с MuJoCo (libmujoco-dqm)](../next-steps/unified-bn-multiphysics-c-automaton-and-mujoco-abi.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](../theories/measurement-theory.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)

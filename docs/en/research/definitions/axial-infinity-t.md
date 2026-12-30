@@ -19,6 +19,7 @@
 - [Конструктивная эргодическая оценка Чезаро на конечном окне и запрет глобальной транзитивности](../claims/finite-ergodic-cesaro.md)
 - [Проективная теория обращения сжимающих операторов и вронскиан потери по апертуре](../claims/projective-measurement-inverse.md)
 - [Дискретные изопроцессы на M, полиномиальные идеалы и мост к Ходжу и Фробениусу](../next-steps/discrete-isoprocesses-ideals-and-hodge-bridge.md)
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](../theories/measurement-theory.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

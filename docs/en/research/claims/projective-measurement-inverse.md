@@ -39,6 +39,10 @@
     $$-W(L, D)(n) = L_{n+1} D_n - L_n D_{n+1} = \lambda_n d^{2n+2}(\lambda_d w^{2n} + \lambda_n d^{2n}) - \lambda_n d^{2n}(\lambda_d w^{2n+2} + \lambda_n d^{2n+2}).$$
     Слагаемые $\lambda_n^2 d^{4n+2}$ сокращаются тождественно, остаётся $\lambda_n \lambda_d d^{2n} w^{2n} (d^2 - w^2)$. При $0 \le w \le d$ имеем $d^2 - w^2 \ge 0$ (и $> 0$ при $0 < w < d$); при $w = d$ или при $w = 0, n \ge 1$ произведение равно $0$. Машинная проверка: `lean/Constructive/ProjectiveMeasurementInverse.lean` (`0 Mathlib`, `0 Classical.choice`, `0 sorryAx`).
 
+## Dependents
+
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](../theories/measurement-theory.md)
+
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

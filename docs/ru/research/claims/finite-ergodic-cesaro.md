@@ -34,6 +34,10 @@
 
 4.  Для любого инварианта $I(g(z)) = I(z)$ индукцией по $t$ получаем $I(g^t(x)) = I(x)$. Если бы нашлось $g^t(x) = y$, мы получили бы $I(x) = I(y)$ вопреки посылке. Машинная проверка: `lean/Constructive/FiniteErgodicCesaro.lean` (`0 Mathlib`, `0 Classical.choice`, `0 sorryAx`).
 
+## Следствия
+
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](../theories/measurement-theory.md)
+
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

@@ -12,6 +12,7 @@
 - [Общая теория относительности (уравнения Эйнштейна)](theories/general-relativity.md)
 - [Гидродинамика (уравнения Навье–Стокса и Эйлера)](theories/hydrodynamics-navier-stokes.md)
 - [Метод функционала плотности (DFT Кон–Шэма)](theories/kohn-sham-dft.md)
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](theories/measurement-theory.md)
 - [Теория возмущений (квантовая механика)](theories/perturbation-theory.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](theories/quantum-field-theory.md)
 - [Специальная теория относительности (СТО)](theories/special-relativity.md)

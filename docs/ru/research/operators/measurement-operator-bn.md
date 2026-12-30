@@ -51,6 +51,7 @@ $$
 - [Вихрь (сорт T)](../definitions/vortex-t.md)
 - [Число намотки (сорт T)](../definitions/winding-number-t.md)
 - [Мировая линия (сорт T)](../definitions/world-line-t.md)
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](../theories/measurement-theory.md)
 
 *[FCC]: Гранецентрированная кубическая решётка (Face-Centered Cubic)
 *[OKF]: Open Knowledge Format

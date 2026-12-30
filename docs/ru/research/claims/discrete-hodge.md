@@ -33,6 +33,10 @@
 
 5.  **Сохранение секторов под $B$:** по самосопряжённости и коммутативности $\langle \alpha, d_0^* B_1 \omega \rangle = \langle d_0 \alpha, B_1 \omega \rangle = \langle B_1 d_0 \alpha, \omega \rangle = \langle d_0 B_0 \alpha, \omega \rangle = \langle \alpha, B_0 d_0^* \omega \rangle$ (аналогично для $d_1^*$). Для гармонического $h$ получаем $\langle \beta, d_1 B_1 h \rangle = \langle B_2 \beta, d_1 h \rangle = 0$ и $\langle \alpha, d_0^* B_1 h \rangle = \langle B_0 \alpha, d_0^* h \rangle = 0$. Машинная проверка: `lean/Constructive/DiscreteHodge.lean` (`0 Mathlib`, `0 Classical.choice`, `0 sorryAx`).
 
+## Следствия
+
+- [Теория измерений (двусортная: прибор B_N в M и классический предел в T)](../theories/measurement-theory.md)
+
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network
