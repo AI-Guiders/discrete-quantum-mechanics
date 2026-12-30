@@ -7,7 +7,7 @@
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
 
 **Оператор однородной башни разностных производных частного** $\mathcal{D}_Q^n : (\mathbb{Z} \to \mathbb{Z})^2 \to (\mathbb{Z} \to \mathbb{Z})^2$ (`quotientDerivNumerN`, `quotientDerivDenomN`) вычисляет $n$-ю прямую разностную производную отношения $f(x)/g(x)$ чисто в кольце целых чисел $\mathbb{Z}$ в виде проективной пары $[N_n(x) : G_n(x)]$.

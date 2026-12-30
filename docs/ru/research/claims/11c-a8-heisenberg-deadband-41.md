@@ -1,7 +1,7 @@
 # Теорема A8: порог дискретности 41 и мёртвая зона Гейзенберга
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `23/199` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -63,6 +63,7 @@
 - [Трёхрежимный пороговый оператор инволюций на Z_4, синонимический буфер 15/16 и противофазное гашение нечётного тока](z4-threshold-mutation-regimes-and-counterphase-current-cancellation.md)
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
 - [Автономный отбор шести биометаллов в тетрапиррольной клетке N_4](../next-steps/24b-tetrapyrrole-biometal-selection.md)
+- [Дискретный аналог критерия Лоусона из одного такта g (счёт 81/512 в M и переход к T)](../next-steps/discrete-lawson-criterion-on-m-from-g.md)
 - [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](../next-steps/morphogenesis-topologies-and-cortical-column-41.md)
 - [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 - [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](../next-steps/saturation-mutagenesis-and-counterphase-bio-cad.md)

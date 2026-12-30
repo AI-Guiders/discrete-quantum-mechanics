@@ -1,7 +1,7 @@
 # Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `41/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `42/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -37,6 +37,7 @@ $$
 
 - [Целочисленные знаменатели слабых распадов без фактора pi^3](17e-weak-decay-channels-without-pi3.md)
 - [Углы смешивания PMNS и инвариант Коидэ из слоёв C_13](17f-pmns-and-koide-from-c13.md)
+- [Нейтрино](../entities/neutrino.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
 *[DAG]: Directed Acyclic Graph

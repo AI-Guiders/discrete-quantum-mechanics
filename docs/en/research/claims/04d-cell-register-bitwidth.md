@@ -1,7 +1,7 @@
 # Следствие: разрядность локального регистра ячейки m = 9 бит
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `6/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -33,6 +33,7 @@ $$
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
 - [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](four-causal-cone-inversion-barriers-laplace-demon.md)
 - [Размерности адронных мультиплетов (8, 10, 9) из инвариантов O_2(3)](hadron-multiplet-dimensions.md)
+- [Расщепление масс нуклонов: древесное m_n = m_p + 2 m_e и одетое (m_n - m_p)/m_e = 81/32](neutron-mass-splitting-81-32.md)
 - [Атомные номера благородных газов из инвариантов O_2(3) и 9-битного регистра](noble-gas-atomic-numbers.md)
 - [Оболочечные зарядовые замыкания сверхпроводников и сплавов](../next-steps/superconductor-stoichiometric-shells.md)
 - [Оператор расщепления фазового пространства Вейля–Швингера на Z_512 <-> Z_8 x Z_64](../operators/weyl-schwinger-phase-space-operator.md)

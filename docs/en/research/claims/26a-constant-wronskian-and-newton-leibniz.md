@@ -1,11 +1,11 @@
 # Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `65/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `66/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 - [Лемма: l_1-тождество квадратной грани |C(A)| + |S(A)| = 128](04c-square-face-l1-identity.md)
 
 $$
@@ -41,9 +41,9 @@ $$
 - [Изотропный дискриминантный конус и жордановы образующие в SL_2(Z)](27a-sl2z-isotropic-cone-and-jordan-triptych.md)
 - [Интерполяционные проекторы Лагранжа и вложение в ротатор Z_4Q](28c-vandermonde-lagrange-projectors-and-rotator-embedding.md)
 - [Голономия встречных волн Кэли–Вейерштрасса на Z_4q, поток вронскиана Коши–Римана и минимум энергии Парсеваля](cayley-weierstrass-counterwave-holonomy-and-parseval-minimum.md)
+- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](constructive-jordan-lebesgue-stokes-measure.md)
 - [Пять внутренних представлений фундаментальной единицы mu_vac = 1](five-identities-of-unit-mu-vac.md)
 - [Двухдуговой хордовый вронскиан Пиллаи, встречная склейка Безу и сохранение двойственного дрейфа нечётного ядра](two-arc-pillai-wronskian-and-dual-core-drift-splice.md)
-- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](../next-steps/constructive-jordan-lebesgue-stokes-measure.md)
 - [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)
 - [Полярно-проективный оператор Вейерштрасса (M, phi) <-> [X : Y : R]](../operators/weierstrass-polar-projective-operator.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

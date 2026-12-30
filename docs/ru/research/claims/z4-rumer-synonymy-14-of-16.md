@@ -1,12 +1,12 @@
 # Синонимичность 14/16 стеблей и сохранение октетов Румера
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `182/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `genetics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `194/199` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [`Q180618`](https://www.wikidata.org/wiki/Q180618)
 
 ## Предпосылки
 
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [Биомолекулярные операторы инволюции Румера на Z_4 / Z_16 и укладки в пазы K_4](../operators/rumer-z4-k4-folding-operators.md)
 
 ## Утверждение

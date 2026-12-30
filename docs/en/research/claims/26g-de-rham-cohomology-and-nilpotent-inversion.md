@@ -1,7 +1,7 @@
 # Матричный комплекс когомологий де Рама и обращение нильпотентных матриц
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `71/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `72/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -33,8 +33,8 @@ $$
 
 ## Dependents
 
+- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](constructive-jordan-lebesgue-stokes-measure.md)
 - [Четырёхканальная голономная томография сред и обращение 4D-нильпотентного томографа без деления](four-channel-nilpotent-holonomy-tomography.md)
-- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](../next-steps/constructive-jordan-lebesgue-stokes-measure.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Теория возмущений (квантовая механика)](../theories/perturbation-theory.md)
 

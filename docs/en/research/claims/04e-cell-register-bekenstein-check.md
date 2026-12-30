@@ -1,7 +1,7 @@
 # Сверка разрядности регистра ячейки с пределом Бекенштейна: девять бит укладываются, ⌊B_V⌋ = 9
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `48/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `49/199` · **Language:** `ru-RU`
     - **Wikidata / References:** [Предел Бекенштейна (`Q815018`)](https://www.wikidata.org/wiki/Q815018)
 
 ## Prerequisites
@@ -84,6 +84,10 @@ $$
 4.  **Четыре дорожки и число состояний.** $36 > 10 > B_V$, причём $36/B_V \approx 3{,}97$. Число различимых состояний $2^{B_V} \approx 535{,}5$.
 
 Способ проверки: символьный расчёт в SymPy для шагов 1–2 и рациональные границы для шага 3. Десятичные границы для $\pi$ и $\ln 2$ — стандартные, отдельно в графе не доказаны; Lean-формализации у этого утверждения нет.
+
+## Dependents
+
+- [Расщепление масс нуклонов: древесное m_n = m_p + 2 m_e и одетое (m_n - m_p)/m_e = 81/32](neutron-mass-splitting-81-32.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

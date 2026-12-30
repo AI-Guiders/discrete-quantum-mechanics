@@ -17,6 +17,9 @@
 
 ## Следствия
 
+- [Барьер алгебризации (Aaronson–Wigderson)](algebrization-barrier.md)
+- [Барьер естественных доказательств (Razborov–Rudich)](natural-proofs-barrier.md)
+- [Барьер релятивизации (Baker–Gill–Solovay)](relativization-barrier.md)
 - [Абстрактная машина Тьюринга АМТ (сорт T)](turing-machine-t.md)
 
 *[OKF]: Open Knowledge Format

@@ -1,4 +1,4 @@
-# Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты
+# Дискретный ротатор на кольце Z_4Q
 
 !!! info "Паспорт OKF / OSN"
     - **Тип:** `Definition` (`Definition`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Язык:** `ru-RU`
@@ -21,7 +21,7 @@ $$
 J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z}), \qquad J^2 = -I_2.
 $$
 
-**Полярные координаты** $(M, \varphi)$ вектора $\mathbf{x} = (X, Y)^{\mathsf{T}} = M\,\mathbf{u}_Q(\varphi)$ определяются через $\|\mathbf{x}\|_1 = |X| + |Y| = M Q$.
+Целочисленные полярные координаты $(M, \varphi)$ на ротаторе вынесены в отдельную карточку: [целочисленные полярные координаты](integer-polar-coordinates.md).
 
 ## Следствия
 
@@ -30,6 +30,8 @@ $$
 - [Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности](../claims/discrete-euler-identity.md)
 - [Рациональные двусторонние вилки для числа pi на ротаторе](../claims/rational-pi-brackets.md)
 - [Точная группа поворотов зависит от записи регистра](../claims/rotation-group-depends-on-record.md)
+- [Окружная (пространственная) бесконечность (Q -> inf)](circumferential-infinity-q.md)
+- [Целочисленные полярные координаты (M, phi) на L^1-ромбе](integer-polar-coordinates.md)
 - [Проективные операторы логарифма и рациональной степени на Z_4Q](../operators/projective-log2-exp2mant-z4q.md)
 - [Оператор башни разностных производных частного без полюсов D^n(f/g) = N_n / G_n](../operators/quotient-derivative-tower-operator.md)
 - [Полярно-проективный оператор Вейерштрасса (M, phi) <-> [X : Y : R]](../operators/weierstrass-polar-projective-operator.md)

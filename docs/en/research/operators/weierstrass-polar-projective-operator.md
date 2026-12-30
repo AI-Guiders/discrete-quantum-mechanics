@@ -7,7 +7,7 @@
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 - [Постоянный разностный вронскиан на Z_4Q и формула Ньютона–Лейбница](../claims/26a-constant-wronskian-and-newton-leibniz.md)
 
 **Полярно-проективный оператор Вейерштрасса** связывает целочисленные полярные координаты $(M, \varphi) \in \mathbb{Z}_{\ge 0} \times \mathbb{Z}/4Q\mathbb{Z}$ на $L^1$-окружности $S_{L^1}(Q)$ ([определение ротатора](../definitions/polar-rotator-zq.md)) с декартовым вектором $\mathbf{x} = (X, Y)^{\mathsf{T}}$ и однородными точками евклидовой окружности $S^1(\mathbb{Q}) \subset \mathbb{P}^2(\mathbb{Q})$ без радикалов и трансцендентных рядов.

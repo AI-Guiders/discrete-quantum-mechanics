@@ -1,12 +1,12 @@
 # Точная группа поворотов зависит от записи регистра
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `159/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `170/199` · **Language:** `ru-RU`
     - **File:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 
 ## Утверждение
 

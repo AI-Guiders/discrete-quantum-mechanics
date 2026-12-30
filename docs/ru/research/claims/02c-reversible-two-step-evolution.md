@@ -1,7 +1,7 @@
 # Обратимость и двухтактовость локальной эволюции
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `4/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `4/199` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -31,7 +31,7 @@
 - [Происхождение континуального анализа из биномиального окна прибора (11.13A)](continuum-emergence-from-z.md)
 - [Континуальный предел прибора: T-CR и T-CL](continuum-limit-t-cr-t-cl.md)
 - [Детерминизм M-слоя](determinism-m-layer.md)
-- [M-эволюция и сценарии останова и тепловой смерти (D1–D5)](../definitions/m-evolution-and-death-scenarios.md)
+- [M-эволюция](../definitions/m-evolution-and-death-scenarios.md)
 - [2026-12-19: Почему проваливается лобовая дискретизация и откуда берётся конечный регистр](../diary/2026-12-19-01-descent-from-continuum-to-nodes.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

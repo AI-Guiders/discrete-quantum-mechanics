@@ -1,7 +1,7 @@
 # Изотропия второго момента и сцепление четвёртого момента на O_2(3)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `12/199` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q451881`](https://www.wikidata.org/wiki/Q451881)
 
 ## Prerequisites

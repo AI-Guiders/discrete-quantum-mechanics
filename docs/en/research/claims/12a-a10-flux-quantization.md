@@ -1,7 +1,7 @@
 # Теорема A10: целочисленное квантование потока и заряда
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `26/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `26/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -58,12 +58,12 @@
 - [Следствие: рождение 86 вихревых плакетов из сида IV(3) = 263 на такте t = 2](23a-iv263-t2-86-vortex-plaquettes.md)
 - [Киральный фазовый храповик целочисленного округления и контраст просветления барьера (25, 587, 833)](chiral-floor-phase-ratchet-and-plaquette-accumulator.md)
 - [Полное квантование фазового пространства и всех наблюдаемых в сорте M](complete-quantization-phase-space-and-observables.md)
+- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](constructive-jordan-lebesgue-stokes-measure.md)
 - [Двудольный перенос голономии между квадратными и треугольными гранями кубооктаэдра O_2(3) и точный потолок |Q_top| <= 6](cuboctahedron-bipartite-holonomy-transfer-and-ceiling-6.md)
 - [Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули](planetary-phase-geodynamo-pauli-flip.md)
 - [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)
 - [Вихрь (сорт M)](../definitions/vortex-m.md)
 - [2026-12-19: Деление на 512, рождение 86 плакетов из IV(3)=263 и Lean 4](../diary/2026-12-19-04-quotient-remainder-512-and-lean4.md)
-- [Конструктивная теория меры Жордана — Лебега как 2D-потенциал Стокса на произведении деревьев Штерна — Броко](../next-steps/constructive-jordan-lebesgue-stokes-measure.md)
 - [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](../next-steps/qcd-instanton-branch-flip.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)

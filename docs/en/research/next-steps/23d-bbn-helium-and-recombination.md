@@ -45,6 +45,7 @@ $$
 
 ## Dependents
 
+- [Аудит CE-C-04: перепись намоток Эпохи II {61, 11, 1} — конфигурационно-зависимая выборка, а не инвариант 86](ce-c-04-epoch2-census-audit.md)
 - [Сверхтонкая линия водорода 21 см, реликтовый квант и лунные радиореперы](../predictions/hydrogen-hyperfine-21cm-radio-markers.md)
 
 *[OKF]: Open Knowledge Format

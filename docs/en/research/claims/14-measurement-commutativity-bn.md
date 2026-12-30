@@ -1,7 +1,7 @@
 # Точная коммутативность оператора измерения B_N при конечном N >= 1
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `34/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `34/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -61,6 +61,7 @@ $$
 
 ## Dependents
 
+- [Спектральная необратимость B_N и пятичастная классификация обратного оператора](14b-measurement-bn-inverse-decomposition.md)
 - [Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](19b-ginzburg-landau-and-nlse.md)
 - [Закон сохранения энергии](21a-conservation-of-energy.md)
 - [Закон сохранения импульса](21b-conservation-of-momentum.md)

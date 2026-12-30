@@ -36,6 +36,7 @@
 
 - [Открытие каталитических ворот в инкапсулированном 3D-автомате](../claims/encapsulated-3d-catalytic-gate.md)
 - [Ограниченный спектр оператора энергии в 6 квадратах](../claims/energy-operator-spectrum-0-to-6-squares.md)
+- [Дискретный аналог критерия Лоусона из одного такта g (счёт 81/512 в M и переход к T)](../next-steps/discrete-lawson-criterion-on-m-from-g.md)
 
 *[OKF]: Open Knowledge Format
 *[OSN]: Open Science Network

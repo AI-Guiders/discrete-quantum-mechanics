@@ -30,6 +30,7 @@ $$
 ## Следствия
 
 - [Точная коммутативность оператора измерения B_N при конечном N >= 1](../claims/14-measurement-commutativity-bn.md)
+- [Спектральная необратимость B_N и пятичастная классификация обратного оператора](../claims/14b-measurement-bn-inverse-decomposition.md)
 - [Планковская сшивка естественных единиц с системой СИ через kappa = 1/sqrt(2)](../claims/18b-planck-si-bridge.md)
 - [Лемма: подавление квантового давления Бома O(eta * chi) при длинных волнах](../claims/19-bohm-pressure-lemma.md)
 - [Макропредел Гинзбурга–Ландау и нелинейное уравнение Шрёдингера](../claims/19b-ginzburg-landau-and-nlse.md)

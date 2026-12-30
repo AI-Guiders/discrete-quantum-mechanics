@@ -26,6 +26,7 @@
 ## Dependents
 
 - [Сохранение информации, периодичность и возврат Пуанкаре](../claims/13-bijection-and-poincare-recurrence.md)
+- [Осевая (временная) бесконечность (T -> inf)](axial-infinity-t.md)
 - [Мировая линия (сорт T)](world-line-t.md)
 
 *[FCC]: Face-Centered Cubic lattice

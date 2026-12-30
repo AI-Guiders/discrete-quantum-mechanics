@@ -7,7 +7,7 @@
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 - [Двусортная алгебраическая система по А. И. Мальцеву (M -> T)](../definitions/two-sorted-maltsev-model.md)
 - [Кубооктаэдр O_2(3) как координационная оболочка 12 соседей](../definitions/cuboctahedron-o2-3.md)
 

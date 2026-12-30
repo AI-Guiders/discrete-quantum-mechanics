@@ -8,7 +8,7 @@
 
 - [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](../claims/07b-cuboctahedron-spheres-and-surface.md)
 - [Ковалентные радиусы первых трёх периодов и кратных связей](../claims/covalent-radii-periods-1-to-3.md)
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [Биективность четырёхслотового оператора чтения-синтеза на Z_4 и защита стыков кодонов от внефазового старта](../claims/z4-groove-barcode-bijection-and-frame-protection.md)
 
 1.  **Геометрия двойной спирали B-ДНК:** через ковалентный радиус водорода $r_{\mathrm{cov}}(\mathrm{H}) = \kappa\,a_0 \approx 0{,}37418\text{ \AA}$ ([ковалентные радиусы](../claims/covalent-radii-periods-1-to-3.md)) и сферы $O_2(3)$ ([07b](../claims/07b-cuboctahedron-spheres-and-surface.md)) вертикальный шаг стекинга, число пар на виток, гликозидный поперечник и диаметр спирали равны:

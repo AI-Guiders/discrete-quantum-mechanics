@@ -1,7 +1,7 @@
 # Квантование электрического заряда кварков и барионов на клике K_3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `155/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `166/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -29,6 +29,9 @@ $$
 
 ## Dependents
 
+- [Нейтрон](../entities/neutron.md)
+- [Протон](../entities/proton.md)
+- [Кварк](../entities/quark.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](../theories/quantum-field-theory.md)
 
 *[DAG]: Directed Acyclic Graph

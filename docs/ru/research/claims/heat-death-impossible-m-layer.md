@@ -1,12 +1,12 @@
 # Тепловая смерть M-слоя невозможна
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `119/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `125/199` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/02-axioms/sec-theorem-23.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-theorem-23.tex)
 
 ## Предпосылки
 
-- [M-эволюция и сценарии останова и тепловой смерти (D1–D5)](../definitions/m-evolution-and-death-scenarios.md)
+- [M-эволюция](../definitions/m-evolution-and-death-scenarios.md)
 - [Теорема A5: вакуумный пол mu >= 1 и невырожденность кольца](09a-a5-vacuum-floor.md)
 - [Теорема A3: дискретная унитарность (сохранение квадратичной нормы)](09b-a3-unitarity.md)
 - [Теорема A13: единственность двухшагового симплектического закона Верле](10-symplectic-verlet-a13.md)

@@ -1,7 +1,7 @@
 # Сохранение информации, периодичность и возврат Пуанкаре
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `33/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `33/199` · **Язык:** `ru-RU`
     - **Wikidata / Справочники:** [`Q226014`](https://www.wikidata.org/wiki/Q226014)
 
 ## Предпосылки
@@ -36,6 +36,7 @@
 
 ## Следствия
 
+- [Спектральная необратимость B_N и пятичастная классификация обратного оператора](14b-measurement-bn-inverse-decomposition.md)
 - [Второе и третье начала термодинамики при обратимой микродинамике](21e-second-and-third-laws-of-thermodynamics.md)
 - [Двухэпоховое прохождение затравки IV(3) = 263 через полупериодное горлышко Паули t = 256 (CE-C-04)](iv263-two-epoch-pauli-bottleneck.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

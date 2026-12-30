@@ -1,7 +1,7 @@
 # Сводная шкала длин от планковской ячейки до макромира
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `166/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `177/199` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/06-si-sm.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/06-si-sm.tex)
 
 ## Предпосылки

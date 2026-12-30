@@ -1,7 +1,7 @@
 # Кликовый атлас 13-узлового ядра C_13 и отсутствие 5-клик (K_{>=5} = 0)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `40/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `lattice-geometry` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `41/199` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -60,6 +60,9 @@
 - [Натяжение цветовой струны и масштаб конфайнмента Lambda_QCD](qcd-string-tension-and-lambda-qcd.md)
 - [Квантование электрического заряда кварков и барионов на клике K_3](quark-and-baryon-charge-quantization.md)
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
+- [Электрон](../entities/electron.md)
+- [Протон](../entities/proton.md)
+- [Кварк](../entities/quark.md)
 - [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../next-steps/22c-gold-197-bezout-lock.md)
 - [Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](../next-steps/23d-bbn-helium-and-recombination.md)
 - [Аллометрическая лестница (k - 1)/k для режимов метаболизма](../next-steps/24d-allometry-scaling-ladder.md)

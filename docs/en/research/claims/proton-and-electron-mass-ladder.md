@@ -1,7 +1,7 @@
 # Ступени масс протона и электрона и инфракрасная кулоновская лестница
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `149/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `159/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -34,6 +34,7 @@ $$
 
 - [Безразмерная иерархия гравитации alpha_G через alpha_fs^20](gravitational-coupling-hierarchy-alpha-g.md)
 - [Сверхтонкое расщепление водорода 21 см из лестницы масс и магнитного момента клики K_3](hydrogen-21cm-hyperfine-splitting-from-mass-ladder.md)
+- [Расщепление масс нуклонов: древесное m_n = m_p + 2 m_e и одетое (m_n - m_p)/m_e = 81/32](neutron-mass-splitting-81-32.md)
 - [Двухфотонное время жизни пара-позитрония и масштабный мост аннигиляции M -> T (серия CE-A)](para-positronium-two-photon-lifetime-and-dipole-bridge.md)
 - [Натяжение цветовой струны и масштаб конфайнмента Lambda_QCD](qcd-string-tension-and-lambda-qcd.md)
 - [Лестница масс шести ароматов кварков (u, d, s, c, b, t)](quark-mass-ladder-six-flavors.md)

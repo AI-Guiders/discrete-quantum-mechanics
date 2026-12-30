@@ -1,7 +1,7 @@
 # Линейная динамика ФМТ в классе P и необратимость макропроекции
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `144/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `153/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -35,6 +35,7 @@ $$
 ## Dependents
 
 - [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](four-causal-cone-inversion-barriers-laplace-demon.md)
+- [Барьер естественных доказательств (Razborov–Rudich)](../definitions/natural-proofs-barrier.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

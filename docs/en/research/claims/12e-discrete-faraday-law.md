@@ -1,7 +1,7 @@
 # Дискретный закон Фарадея на гранях решётки
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `30/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `30/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -46,6 +46,7 @@ $$
 
 ## Dependents
 
+- [Фотон](../entities/photon.md)
 - [Единый мультифизический C-автомат макроогрубления B_N (libdqm) и drop-in интерфейс совместимости с MuJoCo (libmujoco-dqm)](../next-steps/unified-bn-multiphysics-c-automaton-and-mujoco-abi.md)
 - [Классическая электродинамика (уравнения Максвелла)](../theories/classical-electrodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)

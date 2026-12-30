@@ -1,7 +1,7 @@
 # Функциональная полнота Поста на Z/512Z, редукция 3-SAT и ветвление 7^T
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `143/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `151/199` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -27,9 +27,12 @@
 
 ## Следствия
 
+- [Точная степень, мировая линия и старший коэффициент Жегалкина переноса Канала 2](channel2-carry-degree-and-zhegalkin-worldline.md)
 - [Линейная динамика ФМТ в классе P и необратимость макропроекции](fmt-linear-dynamics-and-projection-irreversibility.md)
 - [Четыре физических барьера обращения причинного конуса внутренним вычислителем (невозможность демона Лапласа)](four-causal-cone-inversion-barriers-laplace-demon.md)
 - [Теоремы Гёделя и Тарского внутри ФМТ и необходимость внешнего арбитража](godel-tarski-limit-and-external-arbiter.md)
+- [Барьер алгебризации (Aaronson–Wigderson)](../definitions/algebrization-barrier.md)
+- [Барьер естественных доказательств (Razborov–Rudich)](../definitions/natural-proofs-barrier.md)
 - [Физическая машина Тьюринга ФМТ (сорт M)](../definitions/turing-machine-m.md)
 
 *[DAG]: Ориентированный ациклический граф

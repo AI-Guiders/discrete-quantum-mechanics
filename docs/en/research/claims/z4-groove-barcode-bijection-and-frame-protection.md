@@ -1,12 +1,12 @@
 # Биективность четырёхслотового оператора чтения-синтеза на Z_4 и защита стыков кодонов от внефазового старта
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `186/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `198/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
 - [Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42](rumer-21-classes-second-shell-catalan-equivalence.md)
 
 На двухбитном регистре оснований $\mathbb{Z}_4$ (`0 = U/T`, `1 = C`, `2 = A`, `3 = G`, [регистр $\mathbb{Z}_4$](../definitions/z4-base-register-and-rumer-octets.md)) и пространстве $21$ смыслового класса кода ([замыкание 21 класса Румера](rumer-21-classes-second-shell-catalan-equivalence.md)) при $d = 3$ ([03](03-catalan-equation.md)) выполняются точные операторные тождества:

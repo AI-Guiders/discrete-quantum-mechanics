@@ -27,6 +27,7 @@ $$
 - [Структура электрона: 13-узловой лептонный ротор (1 + 1 + 4 + 7)](../claims/17b-electron-rotor-1-1-4-7.md)
 - [Кольцевой квадрат q: функция класса и границы инвариантности](../claims/q-ring-square-class-function.md)
 - [Спинор (сорт T)](spinor-t.md)
+- [Электрон](../entities/electron.md)
 - [Спинорный оператор поворота U(θ)](../operators/spinor-rotation-operator.md)
 
 *[OKF]: Open Knowledge Format

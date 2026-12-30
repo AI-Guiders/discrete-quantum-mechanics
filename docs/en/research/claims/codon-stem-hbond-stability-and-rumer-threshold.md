@@ -1,12 +1,12 @@
 # Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `184/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `196/199` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q211036`](https://www.wikidata.org/wiki/Q211036)
 
 ## Prerequisites
 
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [L1-закон сохранения химической связи и седло переходного состояния |A^‡| = 128](chemical-bond-l1-and-saddle-128.md)
 - [Селективность Хюккеля и Вудворда–Хоффмана на кольце Z_512](woodward-hoffmann-huckel-selectivity.md)
 - [Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера](kraft-mcmillan-variable-step-codon-surgery.md)

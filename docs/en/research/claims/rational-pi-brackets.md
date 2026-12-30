@@ -1,11 +1,11 @@
 # Рациональные двусторонние вилки для числа pi на ротаторе
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `157/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `168/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 - [Матрица инцидентности и кубатура Симпсона на оболочке O_2(d)](26f-simpson-cubature-on-o2d.md)
 
 Последовательность периметров вписанных $\pi_{\mathrm{in}}(n)$ и описанных $\pi_{\mathrm{out}}(n)$ $n$-угольников на окружности с удвоением числа сторон ($n = 8, 16, 32$) образует строгую монотонную цепь рациональных оценок:

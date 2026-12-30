@@ -25,6 +25,7 @@
 - [Снятие вихревой сингулярности на решётке O_2(3)](../claims/vortex-singularity-regularization.md)
 - [Постоянная тонкой структуры α_fs (сорт M)](fine-structure-constant-m.md)
 - [Вихрь (сорт T)](vortex-t.md)
+- [Электрон](../entities/electron.md)
 
 *[FCC]: Face-Centered Cubic lattice
 *[OKF]: Open Knowledge Format

@@ -1,7 +1,7 @@
 # Второе и третье начала термодинамики при обратимой микродинамике
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `62/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `quantum-dynamics` · **Сорт:** `M->T` · **Статус:** `stable` · **Порядок в DAG:** `63/199` · **Язык:** `ru-RU`
 
 ## Предпосылки
 
@@ -36,6 +36,7 @@
 
 ## Следствия
 
+- [Дискретные изопроцессы на M, полиномиальные идеалы и мост к Ходжу и Фробениусу](../next-steps/discrete-isoprocesses-ideals-and-hodge-bridge.md)
 - [Классическая термодинамика и статистическая физика](../theories/classical-thermodynamics.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 

@@ -7,7 +7,7 @@
 ## Prerequisites
 
 - [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](../claims/07b-cuboctahedron-spheres-and-surface.md)
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](../claims/codon-stem-hbond-stability-and-rumer-threshold.md)
 
 ## Механизм на $\mathcal{M}$ и гипотеза моста $\mathcal{M} \to \mathcal{T}$

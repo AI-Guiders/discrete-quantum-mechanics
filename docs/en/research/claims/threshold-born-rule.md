@@ -1,7 +1,7 @@
 # Пороговое происхождение правила Борна на 13 фазовых классах вакуума
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `169/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `181/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 

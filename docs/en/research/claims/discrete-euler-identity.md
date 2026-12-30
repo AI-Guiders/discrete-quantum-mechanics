@@ -1,11 +1,11 @@
 # Дискретная экспонента Эйлера и тождество e^{i pi} + 1 = 0 на L^1-окружности
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `103/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `math` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `106/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
-- [Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты](../definitions/polar-rotator-zq.md)
+- [Дискретный ротатор на кольце Z_4Q](../definitions/polar-rotator-zq.md)
 - [Параметризация окружности Вейерштрасса и матричное обращение без деления в Q(i, sqrt(d-1))](26b-weierstrass-circle-and-division-free-fields.md)
 
 Для дискретной экспоненты Эйлера $e_Q(\varphi) := \bigl(C_Q(\varphi),\, S_Q(\varphi)\bigr) \in S_{L^1}(Q)$ на циклическом носителе $\mathbb{Z}/4Q\mathbb{Z}$:

@@ -1,7 +1,7 @@
 # Теоремы Гёделя и Тарского внутри ФМТ и необходимость внешнего арбитража
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `146/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `155/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -26,6 +26,10 @@ $$
 *Lean 4:* [`lean/Constructive/ModelTheoreticLimit.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ModelTheoreticLimit.lean)
 
 Если бы существовал внутренний код $p$, реализующий внешний оракул $\mathrm{oracle}(x) = \sigma(\mathrm{eval}(x, x))$, то диагональная подстановка $x = p$ давала бы $\mathrm{eval}(p, p) = \mathrm{oracle}(p) = \sigma(\mathrm{eval}(p, p))$, что невозможно, так как $\forall b,\; \sigma(b) \ne b$.
+
+## Dependents
+
+- [Барьер релятивизации (Baker–Gill–Solovay)](../definitions/relativization-barrier.md)
 
 *[DAG]: Directed Acyclic Graph
 *[OKF]: Open Knowledge Format

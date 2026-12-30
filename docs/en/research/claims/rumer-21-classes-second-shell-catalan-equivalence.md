@@ -1,14 +1,14 @@
 # Операторное замыкание 21 смыслового класса кода Румера на второй сфере S_2(3) = 42
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `185/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `197/199` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q180618`](https://www.wikidata.org/wiki/Q180618)
 
 ## Prerequisites
 
 - [Физическое происхождение уравнения Каталана и единственность d = 3](03-catalan-equation.md)
 - [Лемма: вписанная сфера, отношение kappa = 1/sqrt(2) и фактор поверхности O_2(3)](07b-cuboctahedron-spheres-and-surface.md)
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [Водородно-стекинговый порог устойчивости динуклеотидного стебля и линейное разделение октетов Румера](codon-stem-hbond-stability-and-rumer-threshold.md)
 
 При выполнении замка Каталана $1 + 2^d = d^2$, имеющего единственное решение $d = 3$ ([уравнение Каталана](03-catalan-equation.md)), операторы кодонного пространства, разбиения Румера, делителя водородной связи и второй координационной сферы кубооктаэдра ([07b](07b-cuboctahedron-spheres-and-surface.md)) связаны точными операторными тождествами:

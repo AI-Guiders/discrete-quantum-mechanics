@@ -1,12 +1,12 @@
 # Префиксные перестройки Крафта–Макмиллана для переменного шага чтения кодона (2, 3, 4, 5) на Z_4^* и критерий Октета I Румера
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `183/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `genetics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `195/199` · **Language:** `ru-RU`
     - **Wikidata / References:** [`Q1193052`](https://www.wikidata.org/wiki/Q1193052)
 
 ## Prerequisites
 
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [Синонимичность 14/16 стеблей и сохранение октетов Румера](z4-rumer-synonymy-14-of-16.md)
 
 Для беспрефиксного словаря кодонов переменной длины $\mathcal{C} \subset \bigcup_{\Delta L \in \{2, 3, 4, 5\}} \mathbb{Z}_4^{\Delta L}$ на четверичном регистре оснований $\mathbb{Z}_4$ ([четверичный регистр и октеты Румера](../definitions/z4-base-register-and-rumer-octets.md)) выполняются три точных закона переключения шага чтения:

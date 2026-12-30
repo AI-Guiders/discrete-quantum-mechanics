@@ -21,6 +21,8 @@ $$
 
 - [Фазовое геодинамо и инверсии магнитного поля на полупороге плотности Паули](../claims/planetary-phase-geodynamo-pauli-flip.md)
 - [Релятивистский предел вырождения, масштаб Чандрасекара и остановка коллапса на потолке A7](../claims/relativistic-degeneracy-and-chandrasekhar-limit.md)
+- [Инвариант относительной спинорной фазы Δφ = φ₁ − φ₀ и заморозка срабатываний Паули](../claims/spinor-relative-phase-invariant.md)
+- [Дискретный аналог критерия Лоусона из одного такта g (счёт 81/512 в M и переход к T)](../next-steps/discrete-lawson-criterion-on-m-from-g.md)
 - [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](../next-steps/singlet-fission-silicon-photovoltaics-128-lock.md)
 
 *[OKF]: Open Knowledge Format

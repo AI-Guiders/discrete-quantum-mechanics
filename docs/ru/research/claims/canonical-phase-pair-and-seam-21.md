@@ -1,7 +1,7 @@
 # Каноническая пара фазы и шов замыкания окружности
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `86/187` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `88/199` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/sec-descent-phase-disc.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/sec-descent-phase-disc.tex)
 
 ## Предпосылки
@@ -17,6 +17,10 @@
 $$
 512 = 13 \cdot 41 - 21 = 533 - 21 .
 $$
+
+## Следствия
+
+- [Пространственная фазовая модуляция фона для |w| = 3 ядер и изотропный фон iso_mod2_20](../next-steps/vacuum-boil-seam-21-necessary-for-w3-baryons.md)
 
 *[DAG]: Ориентированный ациклический граф
 *[OKF]: Open Knowledge Format

@@ -1,7 +1,7 @@
 # Суперпозиция встречных волн, тройная дихотомия каскада и независимость моделей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `80/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 

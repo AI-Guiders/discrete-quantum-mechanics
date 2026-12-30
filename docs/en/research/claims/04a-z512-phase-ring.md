@@ -1,7 +1,7 @@
 # Следствие: мощность фазовой группы N_ring = 512 (Z/512Z)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Corollary`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `7/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -60,7 +60,7 @@ $$
 - [Калибровочная связность (сорт M)](../definitions/gauge-connection-m.md)
 - [Естественные координаты дискретного сорта M (dh, dt и регистр ячейки)](../definitions/natural-coordinates.md)
 - [Спинор (сорт M)](../definitions/spinor-m.md)
-- [Двухбитный регистр основания и октеты Румера на Z_4 / Z_16](../definitions/z4-base-register-and-rumer-octets.md)
+- [Двухбитный регистр основания на Z_4](../definitions/z4-base-register-and-rumer-octets.md)
 - [2026-12-19: Уравнение Каталана 1 + 2^d = d^2 и рождение Z_512](../diary/2026-12-19-02-catalan-equation-d3.md)
 - [Следствие: фиксация изотопа золота 197_79 Au_118 тождествами Безу на Z_512](../next-steps/22c-gold-197-bezout-lock.md)
 - [Оператор шага эволюции g : C -> C](../operators/evolution-law-g.md)

@@ -1,7 +1,7 @@
 # Целочисленные знаменатели слабых распадов без фактора pi^3
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `44/187` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `45/199` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -52,6 +52,7 @@
 ## Dependents
 
 - [2026-12-20: Масса без Хиггса, клики C_13 и Стандартная модель без пи^3](../diary/2026-12-20-07-zigzag-mass-and-c13-layers.md)
+- [Нейтрон](../entities/neutron.md)
 - [Первичный гелий BBN (Y_p = 51/208) и температура рекомбинации (3/160)](../next-steps/23d-bbn-helium-and-recombination.md)
 - [Discrete Quantum Mechanics (DQM): Единое естествознание](../theories/dqm.md)
 
