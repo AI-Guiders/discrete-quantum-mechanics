@@ -1,6 +1,6 @@
 ---
 type: Definition
-title: "Дискретный ротатор на кольце Z_4Q и целочисленные полярные координаты"
+title: "Дискретный ротатор на кольце Z_4Q"
 description: "Кусочно-линейный вектор состояния ротатора u_Q(phi) = (C_Q(phi), S_Q(phi))^T на окружности S_{L^1}(Q) в норме L^1 (L^1-ромбе) и симплектический поворот J на четверть периода."
 status: stable
 tags: [definition, rotator, z4q, l1-diamond, dqm]
@@ -31,4 +31,4 @@ $$
 J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z}), \qquad J^2 = -I_2.
 $$
 
-**Полярные координаты** $(M, \varphi)$ вектора $\mathbf{x} = (X, Y)^{\mathsf{T}} = M\,\mathbf{u}_Q(\varphi)$ определяются через $\|\mathbf{x}\|_1 = |X| + |Y| = M Q$.
+Целочисленные полярные координаты $(M, \varphi)$ на ротаторе вынесены в отдельную карточку: [целочисленные полярные координаты](integer-polar-coordinates.md).

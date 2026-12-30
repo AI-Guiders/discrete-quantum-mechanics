@@ -8,7 +8,8 @@ domain: quantum-dynamics
 sort: M->T
 osn_kind: Note
 depends_on:
-  - definitions/two-classes-of-infinity.md
+  - definitions/circumferential-infinity-q.md
+  - definitions/axial-infinity-t.md
   - claims/14b-measurement-bn-inverse-decomposition.md
   - claims/21e-second-and-third-laws-of-thermodynamics.md
 language: ru-RU
