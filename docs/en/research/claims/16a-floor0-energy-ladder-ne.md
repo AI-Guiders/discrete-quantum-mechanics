@@ -1,7 +1,7 @@
 # Два внутренних регистра занятой ячейки (b = 1) и лестница энергии n_E = floor(|Phi| / 41)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `39/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `39/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 

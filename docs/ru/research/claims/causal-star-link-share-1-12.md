@@ -1,7 +1,7 @@
 # Равномерное деление переноса по звезде: доля 1/12 на ребро
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `89/201` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `89/202` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/05-matter.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/05-matter.tex)
 
 ## Предпосылки

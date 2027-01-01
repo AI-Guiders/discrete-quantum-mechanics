@@ -1,7 +1,7 @@
 # Эйлеровы инварианты трёх клеточных комплексов {2, 0, 41} и аналитический правый обратный компилятор
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `103/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `lattice-geometry` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `103/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 

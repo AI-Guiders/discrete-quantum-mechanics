@@ -1,7 +1,7 @@
 # Конструктивная эргодическая оценка Чезаро на конечном окне и запрет глобальной транзитивности
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `118/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `119/202` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/FiniteErgodicCesaro.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/FiniteErgodicCesaro.lean)
 
 ## Prerequisites

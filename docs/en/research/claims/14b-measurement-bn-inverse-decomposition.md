@@ -1,7 +1,7 @@
 # Спектральная необратимость B_N и пятичастная классификация обратного оператора
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `35/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `35/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 

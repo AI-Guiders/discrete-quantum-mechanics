@@ -1,7 +1,7 @@
 # Точная степень, мировая линия и старший коэффициент Жегалкина переноса Канала 2
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `152/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `153/202` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/ZhegalkinWorldline.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ZhegalkinWorldline.lean)
 
 ## Prerequisites

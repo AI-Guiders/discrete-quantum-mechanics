@@ -16,7 +16,7 @@ generated:
   at: "2026-12-20T22:55:00Z"
 ---
 
-Для $d \in \{2,\dots,7\}$ с $N_{\mathrm{ring}}(d) = 2^{d^2}$, $N_\varphi(d) = 1 + 2d(d-1)$ и $|\triangle(d)| = 2^d$:
+Для $d \in \{2,\dots,7\}$ с $N_{\mathrm{ring}}(d) = 2^{1 + 2^d}$, $N_\varphi(d) = 1 + 2d(d-1)$ и $|\triangle(d)| = 2^d$ (`lean/MtCarrier/Spec.lean:101,325`):
 
 $$
 N_\varphi(d) \mid \bigl(N_{\mathrm{ring}}(d) + N_\varphi(d) + |\triangle(d)|\bigr) \quad\Longleftrightarrow\quad d = 3,

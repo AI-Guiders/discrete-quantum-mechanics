@@ -1,7 +1,7 @@
 # Валентные углы гидридов из кванта упаковки кубооктаэдра
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `130/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `chemistry` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `131/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 

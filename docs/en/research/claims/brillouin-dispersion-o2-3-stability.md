@@ -1,7 +1,7 @@
 # Структурный фактор O_2(3) и устойчивый закон дисперсии в зоне Бриллюэна
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `87/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `87/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 
@@ -33,6 +33,7 @@ $$
 ## Dependents
 
 - [Распределение Бозе–Эйнштейна, закон Стефана–Больцмана и снятие УФ-катастрофы](bose-einstein-and-stefan-boltzmann-no-uv.md)
+- [Дискретное уравнение Клейна–Гордона–Фока на O_2(3): обратимость, энергия Верле, предел c_0 и коротковолновой потолок](discrete-klein-gordon.md)
 - [Релятивистский предел вырождения, масштаб Чандрасекара и остановка коллапса на потолке A7](relativistic-degeneracy-and-chandrasekhar-limit.md)
 - [Специальная теория относительности (СТО)](../theories/special-relativity.md)
 

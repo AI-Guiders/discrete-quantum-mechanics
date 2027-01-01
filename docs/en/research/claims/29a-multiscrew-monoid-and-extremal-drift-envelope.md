@@ -1,7 +1,7 @@
 # Матричный моноид многовинтовых каскадов и перестановочная вилка дрейфа
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `79/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 

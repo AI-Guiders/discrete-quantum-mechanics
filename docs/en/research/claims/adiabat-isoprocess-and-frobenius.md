@@ -1,7 +1,7 @@
 # Безлогарифмовый вывод адиабаты P^f V^(f+2) = const и условие Фробениуса в 3D
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `82/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `82/202` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/AdiabatIsoProcess.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/AdiabatIsoProcess.lean)
 
 Без обращения к логарифмам, вещественным степеням и $\mathbb{R}$:

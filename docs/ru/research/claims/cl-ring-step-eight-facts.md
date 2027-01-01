@@ -1,7 +1,7 @@
 # Шаг кольца mod 512: факты CL-1 – CL-8
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `95/201` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `95/202` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/03-evolution.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/03-evolution.tex)
 
 ## Предпосылки

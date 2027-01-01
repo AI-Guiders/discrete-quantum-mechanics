@@ -1,7 +1,7 @@
 # Конечность суммы по путям Фейнмана на решётке без УФ-расходимостей
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `117/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `118/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 

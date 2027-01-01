@@ -1,7 +1,7 @@
 # Дискретный группоид M, необратимость переноса Канала 2 и скачок степени при композиции
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `109/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `110/202` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/DiscreteMorphismsCategory.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/DiscreteMorphismsCategory.lean)
 
 В конструктивной категории дискретных отображений (`idM`, `compM`):

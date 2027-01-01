@@ -1,7 +1,7 @@
 # Нижняя оценка памяти M >= 2^r для однопроходного прохода по мировой линии (EQ_r и IP_r)
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `195/201` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `model-theory` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `196/202` · **Язык:** `ru-RU`
     - **Файл:** [`lean/Constructive/WorldlineRankBound.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/WorldlineRankBound.lean)
 
 ## Предпосылки

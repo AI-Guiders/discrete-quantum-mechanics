@@ -1,7 +1,7 @@
 # Поворотом дизъюнкта ⊕CNF-SAT точно сводится к ⊕2-SAT вдоль мировой линии
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `156/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `model-theory` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `157/202` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/Parity2SatReduction.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/Parity2SatReduction.lean)
 
 ## Prerequisites

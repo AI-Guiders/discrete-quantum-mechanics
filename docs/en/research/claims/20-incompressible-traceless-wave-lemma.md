@@ -1,7 +1,7 @@
 # Лемма: нулевой след безмассовой упругой волны Tr(h^wave) = 0
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/201` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Lemma`) · **Domain:** `gravity` · **Sort:** `M->T` · **Status:** `stable` · **DAG order:** `54/202` · **Language:** `ru-RU`
 
 ## Prerequisites
 
