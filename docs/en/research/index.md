@@ -263,6 +263,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - `cosmology` — [Эвтектики планетных ядер и глубинных карбонатов на второй сфере](next-steps/planetary-eutectic-s2-42.md)
 - `cosmology` — [Зарядовые инварианты планетарных льдов](next-steps/planetary-ices-shell-invariants.md)
 - `cosmology` — [Дифференциация железного ядра и силикатной мантии планет](next-steps/planetary-iron-mantle-differentiation.md)
+- `biology` — [Постковидное учащение панических атак: биохимические и нейроиммунные механизмы (без нумерологии)](next-steps/post-covid-panic-biochemical-mechanisms.md)
 - `quantum-dynamics` — [Механизм переброса фазовой ветви на O_2(3) при касании барионных клик K_3 и сверка с бенчмарком КХД-инстантонов ATLAS](next-steps/qcd-instanton-branch-flip.md)
 - `biology` — [Три режима насыщения мутагенеза, эпигенетический сдвиг CpG и противофазная терапия Bio-CAD](next-steps/saturation-mutagenesis-and-counterphase-bio-cad.md)
 - `condensed-matter` — [Бесфононная кремниевая фотовольтаика: деление синего кванта 441 -> 2 x 882 нм, замок тетрацена 128 и пассивация Паули](next-steps/singlet-fission-silicon-photovoltaics-128-lock.md)
