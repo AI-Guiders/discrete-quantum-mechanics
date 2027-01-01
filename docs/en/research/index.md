@@ -258,6 +258,7 @@ Generated automatically from the OKF bundle via `OpenScienceNetwork`.
 - `quantum-dynamics` — [Дискретные изопроцессы на M, полиномиальные идеалы и мост к Ходжу и Фробениусу](next-steps/discrete-isoprocesses-ideals-and-hodge-bridge.md)
 - `quantum-dynamics` — [Дискретный аналог критерия Лоусона из одного такта g (счёт 81/512 в M и переход к T)](next-steps/discrete-lawson-criterion-on-m-from-g.md)
 - `genetics` — [Динамика сдвига шага чтения кодона (2, 4, 5 оснований) на автомате](next-steps/dynamic-codon-step-length.md)
+- `gravity` — [В. А. Фок (1955): вывод Лоренца из фронта волны, локальность эквивалентности и гармонические координаты](next-steps/fock-1955-harmonic-coordinates-and-wavefront.md)
 - `cosmology` — [Голономное гало вакуума и отношение Omega_halo / Omega_b = 16/3](next-steps/holonomic-halo-ratio-16-3.md)
 - `biology` — [Природная механотрансдукция на одеяле Маркова и сопряжение континуальной биомеханики тела (T) с дискретным коннектомом (M)](next-steps/mechanotransduction-markov-blanket-and-body-connectome-bridge.md)
 - `biology` — [Топологические фазы морфогенеза, шестислойная кортикальная колонка (42, 147, 41) и обратный компилятор фенотипа](next-steps/morphogenesis-topologies-and-cortical-column-41.md)

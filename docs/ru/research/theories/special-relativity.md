@@ -21,6 +21,7 @@
 
 ## Следствия
 
+- [В. А. Фок (1955): вывод Лоренца из фронта волны, локальность эквивалентности и гармонические координаты](../next-steps/fock-1955-harmonic-coordinates-and-wavefront.md)
 - [Квантовая теория поля и Стандартная модель (КТП / QFT)](quantum-field-theory.md)
 
 *[DQM]: Дискретная квантовая механика (Discrete Quantum Mechanics)
