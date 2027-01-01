@@ -1,7 +1,7 @@
 # Тождественное сохранение вихревого заряда без внешних источников
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Proposition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `32/199` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Proposition`) · **Domain:** `electrodynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `32/201` · **Language:** `ru-RU`
 
 ## Prerequisites
 

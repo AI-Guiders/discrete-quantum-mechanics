@@ -1,7 +1,7 @@
 # Торсионное препятствие в целочисленных когомологиях (модель механизма Атьи–Хирцебруха)
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `128/199` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `128/201` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/HodgeTorsionObstruction.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/HodgeTorsionObstruction.lean)
 
 На минимальном целочисленном комплексе $0 \to \mathbb{Z} \xrightarrow{d_0 = 0} \mathbb{Z} \xrightarrow{d_1 = m\cdot(-)} \mathbb{Z} \to 0$ ($m \ge 2$):

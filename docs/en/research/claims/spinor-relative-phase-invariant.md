@@ -1,7 +1,7 @@
 # Инвариант относительной спинорной фазы Δφ = φ₁ − φ₀ и заморозка срабатываний Паули
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `180/199` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `quantum-dynamics` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `181/201` · **Language:** `ru-RU`
 
 ## Prerequisites
 

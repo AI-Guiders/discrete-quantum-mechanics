@@ -1,7 +1,7 @@
 # Кольцевой квадрат q: функция класса и границы инвариантности
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `164/199` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `165/201` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/08-invariant.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/08-invariant.tex)
 
 ## Предпосылки

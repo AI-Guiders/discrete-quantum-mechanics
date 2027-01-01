@@ -1,7 +1,7 @@
 # Каноническая пара фазы и шов замыкания окружности
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `88/199` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `quantum-dynamics` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `88/201` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/sec-descent-phase-disc.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/sec-descent-phase-disc.tex)
 
 ## Предпосылки

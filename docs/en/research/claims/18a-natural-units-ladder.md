@@ -1,7 +1,7 @@
 # Естественная система единиц от одной ступени действия A_0
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `47/199` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `47/201` · **Language:** `ru-RU`
 
 ## Prerequisites
 

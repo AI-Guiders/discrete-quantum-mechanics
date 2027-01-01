@@ -1,7 +1,7 @@
 # Дискретное разложение Ходжа и сохранение секторов под прибором B_N
 
 !!! info "OKF / OSN Passport"
-    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `108/199` · **Language:** `ru-RU`
+    - **Type:** `Claim` (`Theorem`) · **Domain:** `foundations` · **Sort:** `M` · **Status:** `stable` · **DAG order:** `108/201` · **Language:** `ru-RU`
     - **File:** [`lean/Constructive/DiscreteHodge.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/DiscreteHodge.lean)
 
 ## Prerequisites

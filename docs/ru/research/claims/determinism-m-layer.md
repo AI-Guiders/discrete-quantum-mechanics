@@ -1,7 +1,7 @@
 # Детерминизм M-слоя
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Proposition`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `105/199` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Proposition`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `105/201` · **Язык:** `ru-RU`
     - **Файл:** [`book/sources/chapters/02-axioms/sec-determinism.tex`](https://github.com/AI-Guiders/discrete-quantum-mechanics/blob/main/book/sources/chapters/02-axioms/sec-determinism.tex)
 
 ## Предпосылки

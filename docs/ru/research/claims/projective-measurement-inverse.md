@@ -1,7 +1,7 @@
 # Проективная теория обращения сжимающих операторов и вронскиан потери по апертуре
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `158/199` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `159/201` · **Язык:** `ru-RU`
     - **Файл:** [`lean/Constructive/ProjectiveMeasurementInverse.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/ProjectiveMeasurementInverse.lean)
 
 ## Предпосылки

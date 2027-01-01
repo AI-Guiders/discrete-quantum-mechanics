@@ -1,7 +1,7 @@
 # Сертификатор разложимости Плюккера–Клейна и оценка Богомольного в произвольной размерности d >= 4
 
 !!! info "Паспорт OKF / OSN"
-    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `127/199` · **Язык:** `ru-RU`
+    - **Тип:** `Claim` (`Theorem`) · **Домен:** `foundations` · **Сорт:** `M` · **Статус:** `stable` · **Порядок в DAG:** `127/201` · **Язык:** `ru-RU`
     - **Файл:** [`lean/Constructive/HodgePluckerND.lean`](https://github.com/AI-Guiders/dqm-lean/blob/main/Constructive/HodgePluckerND.lean)
 
 Для произвольной 2-формы $F : \mathbb{N} \times \mathbb{N} \to \mathbb{Z}$ в любой размерности $d \ge 4$ и любой четвёрки координат $(i, j, k, l)$ с ограничением `restrict4 F i j k l` $= (F_{ij}, F_{ik}, F_{il}, F_{jk}, F_{jl}, F_{kl})$ и пфаффианом $I_4(F; i, j, k, l) = F_{ij} F_{kl} - F_{ik} F_{jl} + F_{il} F_{jk}$:
