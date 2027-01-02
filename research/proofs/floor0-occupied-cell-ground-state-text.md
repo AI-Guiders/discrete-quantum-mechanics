@@ -1,7 +1,7 @@
 ---
 type: Proof
 title: "Вывод основного состояния занятой ячейки (n_E = 0 при b = 1)"
-description: "Сочетание бинарной занятости b = 1, топологической устойчивости вихря n = +-1 и обнуления n_E в мёртвой зоне |Delta_phi| < 41."
+description: "Сочетание бинарной занятости b = 1, устойчивости вихря n = +-1 и обнуления n_E в мёртвой зоне |Delta_phi| < 41."
 status: stable
 tags: [proof, text-proof, quantum-dynamics, floor0, occupied-cell, dqm]
 domain: quantum-dynamics
